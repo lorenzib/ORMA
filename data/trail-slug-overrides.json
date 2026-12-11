@@ -4628,6 +4628,31 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "casentino-917-borbotto-sorgente-arno": {
+      "name": "From the Fonte del Borbotto along CAI path 917 to the spring of the Arno under Monte Falterona",
+      "slug": "falterona-borbotto-sentiero-917-sorgente-arno",
+      "gloss": "CAI path 917 in the Foreste Casentinesi National Park, from the Fonte del Borbotto picnic area up a mountain path and track past the Gorga Nera and the Valico delle Crocicchie to the spring of the Arno, Capo d’Arno, under Monte Falterona, and back the same way"
+    },
+    "casentino-407-san-benedetto-acquacheta": {
+      "name": "From San Benedetto in Alpe along CAI path 407 up the Acquacheta valley to the waterfall and the Romiti",
+      "slug": "san-benedetto-in-alpe-sentiero-407-cascata-acquacheta",
+      "gloss": "CAI path 407 in the Foreste Casentinesi National Park, from the village of San Benedetto in Alpe up the wooded valley of the Acquacheta stream to the Acquacheta waterfall and the meadow of I Romiti, and back the same way"
+    },
+    "casentino-177-gualchiere-passo-di-serra": {
+      "name": "From Gualchiere up the Mulattiera del Granduca, CAI path 177, through the forest to the Passo di Serra",
+      "slug": "gualchiere-mulattiera-del-granduca-sentiero-177-passo-di-serra",
+      "gloss": "CAI path 177, the Mulattiera del Granduca, in the Foreste Casentinesi National Park, from Gualchiere up the old grand-ducal mule track through the forest past the Nasseto bivouac to the Passo di Serra on the ridge between Tuscany and Romagna, and back the same way"
+    },
+    "casentino-405-osteria-nuova-crocione": {
+      "name": "From Osteria Nuova on the Muraglione road up CAI path 405 through the woods to Il Crocione",
+      "slug": "osteria-nuova-sentiero-405-il-crocione",
+      "gloss": "CAI path 405 in the Foreste Casentinesi National Park, from Osteria Nuova on the Muraglione road up a woodland path past old farmhouses to Il Crocione and the Croce all’Eremo, and back the same way"
+    },
+    "casentino-211-molinaccio-casanova-dell-alpe": {
+      "name": "From Molinaccio up CAI path 211 through the forest to the mountain hamlet of Casanova dell’Alpe",
+      "slug": "molinaccio-sentiero-211-casanova-dell-alpe",
+      "gloss": "CAI path 211 in the Foreste Casentinesi National Park, from Molinaccio in the Bidente valley past the old Cortine mill up through the forest to the mountain hamlet of Casanova dell’Alpe and its church, and back the same way"
     }
   }
 }

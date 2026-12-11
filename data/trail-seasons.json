@@ -2345,6 +2345,66 @@
         "highPoint": 506
       }
     },
+    "casentino-177-gualchiere-passo-di-serra": {
+      "highPoint": 1154,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1154
+      }
+    },
+    "casentino-211-molinaccio-casanova-dell-alpe": {
+      "highPoint": 1001,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1001
+      }
+    },
+    "casentino-405-osteria-nuova-crocione": {
+      "highPoint": 977,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 977
+      }
+    },
+    "casentino-407-san-benedetto-acquacheta": {
+      "highPoint": 747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 747
+      }
+    },
+    "casentino-917-borbotto-sorgente-arno": {
+      "highPoint": 1455,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1455
+      }
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "highPoint": 796,
       "snow": {

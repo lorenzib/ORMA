@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-211-molinaccio-casanova-dell-alpe",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 640,
+    "highestPointM": 1001,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 43.870525,
+    "lng": 11.892415,
+    "label": "Molinaccio on the road from Santa Sofia to Pietrapazza, where CAI path 211 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A long climb of about 560 m: go at your dog’s pace.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Molinaccio up CAI path 211 through the forest to the mountain hamlet of Casanova dell’Alpe": "Da Molinaccio a Casanova dell’Alpe nella foresta, sentiero CAI 211",
+    "Molinaccio on the road from Santa Sofia to Pietrapazza, where CAI path 211 starts": "Molinaccio sulla strada da Santa Sofia a Pietrapazza, dove parte il sentiero CAI 211",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "A long climb of about 560 m: go at your dog’s pace.": "Una lunga salita di circa 560 m: segui il ritmo del cane."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T16:19:07.190Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1068,14 +1068,19 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 10,
+      "trails": "data/regions/apennines-trails.js?v=0adcd816c469",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "casentino-917-borbotto-sorgente-arno": "data/trail-details/casentino-917-borbotto-sorgente-arno.js?v=ee3fdffe0ef3",
+        "casentino-407-san-benedetto-acquacheta": "data/trail-details/casentino-407-san-benedetto-acquacheta.js?v=76a0e8f6bdc6",
+        "casentino-177-gualchiere-passo-di-serra": "data/trail-details/casentino-177-gualchiere-passo-di-serra.js?v=f542a42007df",
+        "casentino-405-osteria-nuova-crocione": "data/trail-details/casentino-405-osteria-nuova-crocione.js?v=43fabba03f70",
+        "casentino-211-molinaccio-casanova-dell-alpe": "data/trail-details/casentino-211-molinaccio-casanova-dell-alpe.js?v=1a9eba397b5b"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2147,6 +2152,11 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "casentino-917-borbotto-sorgente-arno": "apennines",
+    "casentino-407-san-benedetto-acquacheta": "apennines",
+    "casentino-177-gualchiere-passo-di-serra": "apennines",
+    "casentino-405-osteria-nuova-crocione": "apennines",
+    "casentino-211-molinaccio-casanova-dell-alpe": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3274,6 +3284,11 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "casentino-917-borbotto-sorgente-arno": "falterona-borbotto-sentiero-917-sorgente-arno",
+    "casentino-407-san-benedetto-acquacheta": "san-benedetto-in-alpe-sentiero-407-cascata-acquacheta",
+    "casentino-177-gualchiere-passo-di-serra": "gualchiere-mulattiera-del-granduca-sentiero-177-passo-di-serra",
+    "casentino-405-osteria-nuova-crocione": "osteria-nuova-sentiero-405-il-crocione",
+    "casentino-211-molinaccio-casanova-dell-alpe": "molinaccio-sentiero-211-casanova-dell-alpe",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4334,11 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "falterona-borbotto-sentiero-917-sorgente-arno": "casentino-917-borbotto-sorgente-arno",
+    "san-benedetto-in-alpe-sentiero-407-cascata-acquacheta": "casentino-407-san-benedetto-acquacheta",
+    "gualchiere-mulattiera-del-granduca-sentiero-177-passo-di-serra": "casentino-177-gualchiere-passo-di-serra",
+    "osteria-nuova-sentiero-405-il-crocione": "casentino-405-osteria-nuova-crocione",
+    "molinaccio-sentiero-211-casanova-dell-alpe": "casentino-211-molinaccio-casanova-dell-alpe",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

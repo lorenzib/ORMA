@@ -110990,6 +110990,346 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'casentino-917-borbotto-sorgente-arno': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 1).
+      // the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them: “917 Fonte del Borbotto – Sorgente dell’Arno”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 2400076 (CAI 917, operator CAI Firenze, distance tag 2.7 km), 2.68 km chained, from the Fonte del Borbotto car park. Measured by ORMA, EU-DEM 25 m: 1,212 m at the Borbotto to 1,376 m at Capo d’Arno, 232/58 m up and down one way; there and back 5.36 km, 290 m, DIN 2 h 13. Roads: 25 m of unpaved road at the start. Ground: mountain path 1.6 km, track 1.0 km. OSM: drinking water, picnic site and the Rifugio Borbotto at the start; a spring at 1.4 km; Capo d’Arno at 2.68 km. Shade 0% on OSM woods (beech woods are mapped patchily here). No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fonte del Borbotto – Capo d’Arno (Monte Falterona, Foreste Casentinesi)",
+      distance: 5.4,
+      elevation: 290,
+      hours: '2.22',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 917 runs one way (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 290 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Fonte del Borbotto, a spring, picnic area and car park with a small hut on the road below Monte Falterona, where CAI path 917 starts.",
+        "sequence": "Path 917 climbs from the Borbotto on a mountain path and a track past the Gorga Nera and over the Valico delle Crocicchie, past a spring, to Capo d’Arno, the spring of the river Arno, at about 1,360 m under the top of Monte Falterona. Come back the same way.",
+        "switches": "CAI 917 signs at the Fonte del Borbotto; the Gorga Nera; the Valico delle Crocicchie; the spring on the way; Capo d’Arno, the spring of the Arno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 917 (relation 2400076), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/2400076",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The Fonte del Borbotto picnic area and car park under Monte Falterona, where CAI path 917 starts, as the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Fonte del Borbotto car park and follow the CAI 917 signs up past the Gorga Nera and over the Valico delle Crocicchie to Capo d’Arno, the spring of the Arno, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 917 there and back on the same path: 5.4 km with 290 m of climb in all (up and down added), about 2 h 15, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 917: 917 Fonte del Borbotto – Sorgente dell’Arno (relation 2400076)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The start is by the road at the Borbotto car park: keep your dog close there"],
+      terrainType: "Mountain path and track",
+      shadeDescription: "Partly in the beech woods of Monte Falterona; open in places.",
+      terrainDescription: "A short climb through the beech forest of Monte Falterona to Capo d’Arno, the spring where the river Arno is born, one of the best-known places in the park.",
+      waterDescription: "Drinking water at the Fonte del Borbotto at the start, a spring on the way and the Arno spring at the turning point.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Fonte del Borbotto: 2.7 km and about 230 m up to Capo d’Arno, then the same way back, about 2 h 15 in all, measured by ORMA. Water for your dog at both ends.",
+      sourceLinks: [
+        { label: "CAI path 917 Fonte del Borbotto – Sorgente dell’Arno (OpenStreetMap relation 2400076)", url: "https://www.openstreetmap.org/relation/2400076" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.882784, lng: 11.687053, label: "The Fonte del Borbotto picnic area and car park under Monte Falterona, where CAI path 917 starts" },
+      desc: "CAI path 917 from the Fonte del Borbotto through the beech woods of Monte Falterona to the spring of the Arno: 5.4 km there and back with 290 m of climb, about 2 h 15."
+    },
+    'casentino-407-san-benedetto-acquacheta': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 1).
+      // the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them: “407 San Benedetto in Alpe – I Romiti (Acquacheta)”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4029907 (CAI 407, operator CAI Faenza, distance tag 4.4 km), 4.47 km chained, reversed to start at the visitor centre in San Benedetto in Alpe. Measured by ORMA, EU-DEM 25 m: 524 m at San Benedetto, 712 m at I Romiti; there and back 8.95 km, 262 m, DIN 2 h 56. Roads: none; the start is the park visitor centre and car park on the SS67 in the village. Ground: mountain path 4.5 km. OSM: the Acquacheta waterfall viewpoint, the Lavane and Ca’ del Vento waterfalls, drinking water and a picnic site near I Romiti; the Ca’ del Rospo bivouac at 2.4 km. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture (Commons photos of the Lavane waterfall are 26 m off the line, not of the walk).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Benedetto in Alpe – Acquacheta waterfall (Foreste Casentinesi, Romagna side)",
+      distance: 9,
+      elevation: 262,
+      hours: '2.93',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 407 runs one way (4.5 km). ORMA walks it there and back on the same path: 9 km with 262 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in San Benedetto in Alpe, a village on the Muraglione road on the Romagna side of the park, by the park visitor centre and car park, where CAI path 407 starts.",
+        "sequence": "Path 407 leaves the village and follows the wooded valley of the Acquacheta stream upstream, gently up and down on a mountain path, past the Ca’ del Rospo bivouac and a small waterfall, to the viewpoint over the Acquacheta waterfall and the meadow of I Romiti with its old hermitage. Come back the same way.",
+        "switches": "CAI 407 signs at the visitor centre in San Benedetto in Alpe; the path up the Acquacheta valley; the Ca’ del Rospo bivouac; the viewpoint over the Acquacheta waterfall; the meadow of I Romiti; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 407 (relation 4029907), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4029907",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from The park visitor centre in San Benedetto in Alpe, where CAI path 407 starts, as the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the park visitor centre in San Benedetto in Alpe and follow the CAI 407 signs up the Acquacheta valley past the Ca’ del Rospo bivouac to the Acquacheta waterfall and I Romiti, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 407 there and back on the same path: 9 km with 262 m of climb in all (up and down added), about 2 h 55, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 407: 407 San Benedetto in Alpe – I Romiti (Acquacheta) (relation 4029907)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The path runs above the stream in places: keep your dog close where the bank is steep, and away from the rocks at the waterfall"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded almost all the way in the woods of the valley.",
+      terrainDescription: "A classic walk up a wooded stream valley to the Acquacheta waterfall, the cascade Dante describes in the Inferno, and the quiet meadow of the old Romiti hermitage.",
+      waterDescription: "The Acquacheta stream runs beside much of the path; OSM maps drinking water near I Romiti.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the visitor centre in San Benedetto in Alpe: 4.5 km up the valley to the Acquacheta waterfall, then the same way back, about 3 h in all, measured by ORMA. Busy on summer weekends: go early.",
+      sourceLinks: [
+        { label: "CAI path 407 San Benedetto in Alpe – I Romiti (Acquacheta) (OpenStreetMap relation 4029907)", url: "https://www.openstreetmap.org/relation/4029907" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.982113, lng: 11.685979, label: "The park visitor centre in San Benedetto in Alpe, where CAI path 407 starts" },
+      desc: "CAI path 407 from San Benedetto in Alpe up the wooded Acquacheta valley to the Acquacheta waterfall: 9 km there and back with 262 m of climb, about 3 h."
+    },
+    'casentino-177-gualchiere-passo-di-serra': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 1).
+      // the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them: “177 Mulattiera del Granduca (Gualchiere – Passo di Serra)”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 920690 (CAI 177, “Mulattiera del Granduca”, operator CAI Cesena, distance tag 4.9 km), 5.06 km chained, reversed to start at the Gualchiere car park. Measured by ORMA, EU-DEM 25 m: 535 m at Gualchiere to 1,119 m at the Passo di Serra, 601/24 m up and down one way; there and back 10.13 km, 625 m, DIN 4 h 36. Roads: none; the start is the car park at Gualchiere at the end of the road. Ground: mountain path 4.7 km, track 0.4 km. OSM: the Nasseto bivouac at 2.9 km from the start. Shade 96% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gualchiere – Passo di Serra (Mulattiera del Granduca, Foreste Casentinesi)",
+      distance: 10.1,
+      elevation: 625,
+      hours: '4.6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 177 runs one way (5.1 km). ORMA walks it there and back on the same path: 10.1 km with 625 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Gualchiere, at the end of the road in the valley below the Passo di Serra, where CAI path 177, the Mulattiera del Granduca, starts.",
+        "sequence": "Path 177 follows the old grand-ducal mule track up from Gualchiere past the Maestà Balassini shrine, crosses the Fosso della Bura and climbs steadily through the forest past the Nasseto bivouac to the Passo di Serra, at about 1,120 m on the ridge between Tuscany and Romagna. Come back the same way.",
+        "switches": "CAI 177 signs at the Gualchiere car park; the Maestà Balassini; the Fosso della Bura; the Nasseto bivouac; the Passo di Serra; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 177 (relation 920690), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/920690",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.1 km from The car park at Gualchiere, where CAI path 177, the Mulattiera del Granduca, starts, as the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Gualchiere car park and follow the CAI 177 signs up the Mulattiera del Granduca past the Maestà Balassini and the Nasseto bivouac to the Passo di Serra, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 177 there and back on the same path: 10.1 km with 625 m of climb in all (up and down added), about 4 h 35, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 177: 177 Mulattiera del Granduca (Gualchiere – Passo di Serra) (relation 920690)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A steady climb of about 600 m: go at your dog’s pace and carry water"],
+      terrainType: "Old mule track",
+      shadeDescription: "Shaded almost all the way in the forest.",
+      terrainDescription: "A historic mule track built for the grand dukes of Tuscany, climbing through deep forest from a hidden valley to an old pass on the Apennine ridge, part of the pilgrims’ Via Romea.",
+      waterDescription: "Several streams cross the path low down; OSM maps no fountain. Bring water for your dog for the upper part.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Gualchiere car park: 5.1 km and about 600 m up the Mulattiera del Granduca to the Passo di Serra, then the same way back, about 4 h 35 in all, measured by ORMA. The Nasseto bivouac makes a good halfway stop.",
+      sourceLinks: [
+        { label: "CAI path 177 Mulattiera del Granduca (Gualchiere – Passo di Serra) (OpenStreetMap relation 920690)", url: "https://www.openstreetmap.org/relation/920690" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.820971, lng: 11.957972, label: "The car park at Gualchiere, where CAI path 177, the Mulattiera del Granduca, starts" },
+      desc: "CAI path 177, the Mulattiera del Granduca, from Gualchiere through the forest to the Passo di Serra: 10.1 km there and back with 625 m of climb, about 4 h 35."
+    },
+    'casentino-405-osteria-nuova-crocione': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 1).
+      // the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them: “405 Osteria Nuova – Il Crocione”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4030033 (CAI 405, operator CAI Faenza, distance tag 3.2 km), 3.04 km chained, from the SS67 at Osteria Nuova. Measured by ORMA, EU-DEM 25 m: 638 m at Osteria Nuova to 969 m at Il Crocione, 331/0 m up and down one way; there and back 6.09 km, 331 m, DIN 2 h 34. Roads: none beyond the SS67 crossing at the start. Ground: mountain path 2.65 km, track 0.4 km. OSM: a car park and the Croce all’Eremo at the top. Shade 91% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Osteria Nuova – Il Crocione (Foreste Casentinesi, Romagna side)",
+      distance: 6.1,
+      elevation: 331,
+      hours: '2.57',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 405 runs one way (3 km). ORMA walks it there and back on the same path: 6.1 km with 331 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Osteria Nuova, a hamlet on the SS67 Muraglione road between San Benedetto in Alpe and Portico, where CAI path 405 leaves the road.",
+        "sequence": "Path 405 leaves the main road and climbs steadily through the woods past the old farmhouses of Casa Erta and Casa Bargelli, across several streams, to Il Crocione and the Croce all’Eremo, at about 970 m, where it meets path 419. Come back the same way.",
+        "switches": "CAI 405 signs at Osteria Nuova on the SS67; Casa Erta and Casa Bargelli; the stream crossings; Il Crocione and the Croce all’Eremo; the 419 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 405 (relation 4030033), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4030033",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Osteria Nuova on the SS67 Muraglione road, where CAI path 405 leaves the road, as the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at Osteria Nuova on the SS67 and follow the CAI 405 signs up through the woods past Casa Erta and Casa Bargelli to Il Crocione and the 419 junction, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 405 there and back on the same path: 6.1 km with 331 m of climb in all (up and down added), about 2 h 35, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 405: 405 Osteria Nuova – Il Crocione (relation 4030033)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The path starts on the SS67, a main road: keep your dog on a short lead until you are on the path"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A steady woodland climb from the Montone valley past abandoned farmhouses to a cross on the ridge above San Benedetto in Alpe.",
+      waterDescription: "Several streams cross the path; OSM maps no fountain. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Osteria Nuova: 3 km and about 330 m up to Il Crocione, then the same way back, about 2 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 405 Osteria Nuova – Il Crocione (OpenStreetMap relation 4030033)", url: "https://www.openstreetmap.org/relation/4030033" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.965395, lng: 11.66942, label: "Osteria Nuova on the SS67 Muraglione road, where CAI path 405 leaves the road" },
+      desc: "CAI path 405 from Osteria Nuova up through the woods to Il Crocione: 6.1 km there and back with 331 m of climb, about 2 h 35."
+    },
+    'casentino-211-molinaccio-casanova-dell-alpe': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 1).
+      // the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them: “211 Molinaccio – Casanova dell’Alpe”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 3958144 (CAI 211, operator CAI Cesena, distance tag 4.8 km), 4.70 km chained, from the Santa Sofia–Pietrapazza road at Molinaccio. Measured by ORMA, EU-DEM 25 m: 480 m at Molinaccio to 959 m at Casanova dell’Alpe, 560/80 m up and down one way; there and back 9.41 km, 640 m, DIN 4 h 35. Roads: none; the turning point is the end of the road at Casanova dell’Alpe. Ground: mountain path 4.65 km. OSM: the Mulino delle Cortine at 0.6 km, a viewpoint at 0.9 km, the Fonte della Spungazza at 3.0 km, drinking water and the church of Santa Maria del Carmine at Casanova. Shade 98% on OSM woods. No overlap with any ORMA walk. No photo: map picture (Commons photos near the mill are 45 m off or show other places).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Molinaccio – Casanova dell’Alpe (Foreste Casentinesi, upper Bidente valley)",
+      distance: 9.4,
+      elevation: 640,
+      hours: '4.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 211 runs one way (4.7 km). ORMA walks it there and back on the same path: 9.4 km with 640 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Molinaccio, on the road from Santa Sofia to Pietrapazza in the upper Bidente valley, where CAI path 211 leaves the road by the Ponte del Faggio.",
+        "sequence": "Path 211 crosses the stream and climbs past the old Mulino delle Cortine and a viewpoint, then steadily up through the forest past the Fonte della Spungazza to Casanova dell’Alpe, a small mountain hamlet with its church of Santa Maria del Carmine, at about 960 m. Come back the same way.",
+        "switches": "CAI 211 signs at Molinaccio by the Ponte del Faggio; the Mulino delle Cortine; the viewpoint; the Fonte della Spungazza; Casanova dell’Alpe and its church; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 211 (relation 3958144), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/3958144",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.7 km from Molinaccio on the road from Santa Sofia to Pietrapazza, where CAI path 211 starts, as the CAI-numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at Molinaccio by the Ponte del Faggio and follow the CAI 211 signs past the Mulino delle Cortine and the Fonte della Spungazza up to Casanova dell’Alpe, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 211 there and back on the same path: 9.4 km with 640 m of climb in all (up and down added), about 4 h 35, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 211: 211 Molinaccio – Casanova dell’Alpe (relation 3958144)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A long climb of about 560 m: go at your dog’s pace"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded almost all the way in the forest.",
+      terrainDescription: "A long woodland climb from a stream in the wild upper Bidente valley past an old water mill to one of the last lived-in mountain hamlets of the park.",
+      waterDescription: "The stream at Molinaccio, the Fonte della Spungazza on the way and drinking water at Casanova dell’Alpe.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Molinaccio: 4.7 km and about 560 m up to Casanova dell’Alpe, then the same way back, about 4 h 35 in all, measured by ORMA. Water for your dog at the spring and in the hamlet.",
+      sourceLinks: [
+        { label: "CAI path 211 Molinaccio – Casanova dell’Alpe (OpenStreetMap relation 3958144)", url: "https://www.openstreetmap.org/relation/3958144" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.870525, lng: 11.892415, label: "Molinaccio on the road from Santa Sofia to Pietrapazza, where CAI path 211 starts" },
+      desc: "CAI path 211 from Molinaccio through the forest to the mountain hamlet of Casanova dell’Alpe: 9.4 km there and back with 640 m of climb, about 4 h 35."
     }
   };
 

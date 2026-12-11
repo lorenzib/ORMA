@@ -766,6 +766,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "casentino-177-gualchiere-passo-di-serra": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "casentino-211-molinaccio-casanova-dell-alpe": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "casentino-405-osteria-nuova-crocione": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "casentino-407-san-benedetto-acquacheta": {
+      "hours": 2.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "casentino-917-borbotto-sorgente-arno": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
       "noSunShare": 0,

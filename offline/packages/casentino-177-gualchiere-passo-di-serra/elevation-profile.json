@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-177-gualchiere-passo-di-serra",
+  "distanceKm": 10.1,
+  "ascentM": 625,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 547
+    },
+    {
+      "km": 0.1,
+      "elev": 533
+    },
+    {
+      "km": 0.8,
+      "elev": 565
+    },
+    {
+      "km": 1.5,
+      "elev": 610
+    },
+    {
+      "km": 2.3,
+      "elev": 756
+    },
+    {
+      "km": 3.1,
+      "elev": 888
+    },
+    {
+      "km": 3.8,
+      "elev": 902
+    },
+    {
+      "km": 4.6,
+      "elev": 1076
+    },
+    {
+      "km": 5,
+      "elev": 1154
+    },
+    {
+      "km": 5.2,
+      "elev": 1140
+    },
+    {
+      "km": 6,
+      "elev": 897
+    },
+    {
+      "km": 6.8,
+      "elev": 880
+    },
+    {
+      "km": 7.5,
+      "elev": 833
+    },
+    {
+      "km": 8.3,
+      "elev": 683
+    },
+    {
+      "km": 9.1,
+      "elev": 566
+    },
+    {
+      "km": 9.8,
+      "elev": 563
+    },
+    {
+      "km": 10.1,
+      "elev": 547
+    }
+  ]
+}

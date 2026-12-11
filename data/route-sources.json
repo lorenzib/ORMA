@@ -8153,6 +8153,46 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "casentino-917-borbotto-sorgente-arno": {
+      "url": "https://www.openstreetmap.org/relation/2400076",
+      "publisher": "Club Alpino Italiano (sections of Firenze, Cesena and Faenza), on OpenStreetMap",
+      "name": "917 Fonte del Borbotto – Sorgente dell’Arno",
+      "quote": "OSM route 917 · from Fonte del Borbotto to Sorgente dell’Arno · operator CAI Firenze · distance 2.7 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:00:00.000Z"
+    },
+    "casentino-407-san-benedetto-acquacheta": {
+      "url": "https://www.openstreetmap.org/relation/4029907",
+      "publisher": "Club Alpino Italiano (sections of Firenze, Cesena and Faenza), on OpenStreetMap",
+      "name": "407 San Benedetto in Alpe – I Romiti (Acquacheta)",
+      "quote": "OSM route 407 · from San Benedetto in Alpe to I Romiti · operator CAI Faenza · distance 4.4 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:00:00.000Z"
+    },
+    "casentino-177-gualchiere-passo-di-serra": {
+      "url": "https://www.openstreetmap.org/relation/920690",
+      "publisher": "Club Alpino Italiano (sections of Firenze, Cesena and Faenza), on OpenStreetMap",
+      "name": "177 Mulattiera del Granduca (Gualchiere – Passo di Serra)",
+      "quote": "OSM route 177 · Mulattiera del Granduca · from Gualchiere to Passo di Serra · operator CAI Cesena · distance 4.9 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:00:00.000Z"
+    },
+    "casentino-405-osteria-nuova-crocione": {
+      "url": "https://www.openstreetmap.org/relation/4030033",
+      "publisher": "Club Alpino Italiano (sections of Firenze, Cesena and Faenza), on OpenStreetMap",
+      "name": "405 Osteria Nuova – Il Crocione",
+      "quote": "OSM route 405 · from S.S. 67 (Osteria Nuova) to Percorso CAI 419 (il Crocione) · operator CAI Faenza · distance 3.2 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:00:00.000Z"
+    },
+    "casentino-211-molinaccio-casanova-dell-alpe": {
+      "url": "https://www.openstreetmap.org/relation/3958144",
+      "publisher": "Club Alpino Italiano (sections of Firenze, Cesena and Faenza), on OpenStreetMap",
+      "name": "211 Molinaccio – Casanova dell’Alpe",
+      "quote": "OSM route 211 · from Molinaccio to Casanova dell’Alpe · operator CAI Cesena · distance 4.8 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:00:00.000Z"
     }
   }
 }

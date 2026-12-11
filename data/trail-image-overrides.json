@@ -2485,6 +2485,81 @@
       }
     },
     {
+      "id": "casentino-177-gualchiere-passo-di-serra",
+      "approvedReviewId": "orma-route-map-casentino-177-gualchiere-passo-di-serra",
+      "approvedAt": "2026-12-11T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-177-gualchiere-passo-di-serra-route-map.jpg",
+        "heroImage": "images/trails/casentino-177-gualchiere-passo-di-serra-route-map.jpg",
+        "imageAlt": "Route map of From Gualchiere up the Mulattiera del Granduca, CAI path 177, through the forest to the Passo di Serra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-211-molinaccio-casanova-dell-alpe",
+      "approvedReviewId": "orma-route-map-casentino-211-molinaccio-casanova-dell-alpe",
+      "approvedAt": "2026-12-11T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-211-molinaccio-casanova-dell-alpe-route-map.jpg",
+        "heroImage": "images/trails/casentino-211-molinaccio-casanova-dell-alpe-route-map.jpg",
+        "imageAlt": "Route map of From Molinaccio up CAI path 211 through the forest to the mountain hamlet of Casanova dell’Alpe: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-405-osteria-nuova-crocione",
+      "approvedReviewId": "orma-route-map-casentino-405-osteria-nuova-crocione",
+      "approvedAt": "2026-12-11T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-405-osteria-nuova-crocione-route-map.jpg",
+        "heroImage": "images/trails/casentino-405-osteria-nuova-crocione-route-map.jpg",
+        "imageAlt": "Route map of From Osteria Nuova on the Muraglione road up CAI path 405 through the woods to Il Crocione: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-407-san-benedetto-acquacheta",
+      "approvedReviewId": "orma-route-map-casentino-407-san-benedetto-acquacheta",
+      "approvedAt": "2026-12-11T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-407-san-benedetto-acquacheta-route-map.jpg",
+        "heroImage": "images/trails/casentino-407-san-benedetto-acquacheta-route-map.jpg",
+        "imageAlt": "Route map of From San Benedetto in Alpe along CAI path 407 up the Acquacheta valley to the waterfall and the Romiti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-917-borbotto-sorgente-arno",
+      "approvedReviewId": "orma-route-map-casentino-917-borbotto-sorgente-arno",
+      "approvedAt": "2026-12-11T17:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-917-borbotto-sorgente-arno-route-map.jpg",
+        "heroImage": "images/trails/casentino-917-borbotto-sorgente-arno-route-map.jpg",
+        "imageAlt": "Route map of From the Fonte del Borbotto along CAI path 917 to the spring of the Arno under Monte Falterona: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "cavallina-santa-maria-del-misma-cenate-sopra",
       "approvedReviewId": "commons-cavallina-santa-maria-del-misma-cenate-sopra-on-route",
       "approvedAt": "2026-12-07T21:00:00.000Z",
