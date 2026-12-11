@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-col-de-post",
+  "distanceKm": 6.5,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 969
+    },
+    {
+      "km": 0.5,
+      "elev": 1031
+    },
+    {
+      "km": 1,
+      "elev": 1088
+    },
+    {
+      "km": 1.5,
+      "elev": 1138
+    },
+    {
+      "km": 2,
+      "elev": 1224
+    },
+    {
+      "km": 2.4,
+      "elev": 1315
+    },
+    {
+      "km": 2.5,
+      "elev": 1308
+    },
+    {
+      "km": 3,
+      "elev": 1305
+    },
+    {
+      "km": 3.5,
+      "elev": 1207
+    },
+    {
+      "km": 3.9,
+      "elev": 1150
+    },
+    {
+      "km": 4.4,
+      "elev": 1103
+    },
+    {
+      "km": 5,
+      "elev": 1000
+    },
+    {
+      "km": 5.4,
+      "elev": 975
+    },
+    {
+      "km": 5.8,
+      "elev": 922
+    },
+    {
+      "km": 5.9,
+      "elev": 944
+    },
+    {
+      "km": 6.4,
+      "elev": 947
+    },
+    {
+      "km": 6.5,
+      "elev": 969
+    }
+  ]
+}

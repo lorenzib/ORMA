@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-col-de-post",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 410,
+    "highestPointM": 1315,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 46.34528,
+    "lng": 12.595056,
+    "label": "The Rifugio Pussa in the Val Settimana, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Above the Ciol de Tome the path climbs very steeply for about 100 m of height, and the traverse after it is narrow in places on a wooded slope: keep your dog on a short lead and take it slowly.",
+    "The Stuèt stream is crossed on the path: after heavy rain the water can be high, so turn back if the crossing is not easy.",
+    "The last kilometre is on the paved Val Settimana road, used by cars going up to the hut: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col de Post loop from the Rifugio Pussa": "Anello di Col de Post dal Rifugio Pussa",
+    "The Rifugio Pussa in the Val Settimana, the published start": "Il Rifugio Pussa in Val Settimana, la partenza indicata",
+    "Above the Ciol de Tome the path climbs very steeply for about 100 m of height, and the traverse after it is narrow in places on a wooded slope: keep your dog on a short lead and take it slowly.": "Oltre il Ciol de Tome il sentiero sale molto ripido per circa 100 m di dislivello, e il traverso successivo è stretto in alcuni punti su un versante boscoso: tieni il cane al guinzaglio corto e procedi con calma.",
+    "The Stuèt stream is crossed on the path: after heavy rain the water can be high, so turn back if the crossing is not easy.": "Il torrente Stuèt si attraversa sul sentiero: dopo forti piogge l’acqua può essere alta, quindi torna indietro se il passaggio non è facile.",
+    "The last kilometre is on the paved Val Settimana road, used by cars going up to the hut: keep your dog on a short lead there.": "L’ultimo chilometro è sulla strada asfaltata della Val Settimana, percorsa dalle auto dirette al rifugio: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-thurn-friedensweg",
+  "distanceKm": 4.1,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1007
+    },
+    {
+      "km": 0.3,
+      "elev": 1052
+    },
+    {
+      "km": 0.6,
+      "elev": 1103
+    },
+    {
+      "km": 1,
+      "elev": 1146
+    },
+    {
+      "km": 1.3,
+      "elev": 1213
+    },
+    {
+      "km": 1.6,
+      "elev": 1240
+    },
+    {
+      "km": 1.7,
+      "elev": 1317
+    },
+    {
+      "km": 1.9,
+      "elev": 1287
+    },
+    {
+      "km": 2.2,
+      "elev": 1287
+    },
+    {
+      "km": 2.5,
+      "elev": 1240
+    },
+    {
+      "km": 2.8,
+      "elev": 1213
+    },
+    {
+      "km": 3.1,
+      "elev": 1166
+    },
+    {
+      "km": 3.5,
+      "elev": 1103
+    },
+    {
+      "km": 3.8,
+      "elev": 1052
+    },
+    {
+      "km": 4.1,
+      "elev": 1022
+    }
+  ]
+}

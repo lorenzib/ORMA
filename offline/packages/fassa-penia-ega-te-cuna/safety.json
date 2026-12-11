@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-penia-ega-te-cuna",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 61,
+    "highestPointM": 1540,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.457837,
+    "lng": 11.790165,
+    "label": "Penìa di Canazei, by the Hotel Villa Rosella, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4576514,
+      "lng": 11.7918887,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The trail runs right beside the Avisio, a fast mountain stream, and crosses it on footbridges: keep your dog on its lead near the water, especially after rain or snowmelt.",
+    "The start at Penìa and the end at La Sia are by the main road to the Fedaia pass: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "L’ega te cuna water trail at Penìa": "L’ega te cuna a Penìa",
+    "Penìa di Canazei, by the Hotel Villa Rosella, the published start": "Penìa di Canazei, presso l’Hotel Villa Rosella, la partenza indicata",
+    "The trail runs right beside the Avisio, a fast mountain stream, and crosses it on footbridges: keep your dog on its lead near the water, especially after rain or snowmelt.": "Il sentiero corre proprio accanto all’Avisio, un torrente di montagna veloce, e lo attraversa su passerelle: tieni il cane al guinzaglio vicino all’acqua, soprattutto dopo la pioggia o il disgelo.",
+    "The start at Penìa and the end at La Sia are by the main road to the Fedaia pass: keep your dog on a short lead there.": "La partenza a Penìa e la meta a La Sia sono vicine alla strada principale per il passo Fedaia: lì tieni il cane al guinzaglio corto."
+  }
+}

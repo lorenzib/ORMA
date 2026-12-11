@@ -109,6 +109,8 @@ function regionFor(legacy){
     ? { id: 'savoy', name: 'Savoy', countryCode: 'FR' }
     : legacy.region === 'frenchalps'
       ? { id: 'frenchalps', name: 'French Alps', countryCode: 'FR' }
+    : legacy.region === 'provence'
+      ? { id: 'provence', name: 'Provence & Côte d’Azur', countryCode: 'FR' }
     : legacy.region === 'lombardy'
       ? { id: 'lombardy', name: 'Lombardy', countryCode: 'IT' }
     : legacy.region === 'friuli'

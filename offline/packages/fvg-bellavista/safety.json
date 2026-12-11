@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-bellavista",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 185,
+    "highestPointM": 1498,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.572747,
+    "lng": 12.727548,
+    "label": "The little square of Cima Sappada, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The long diagonal of the forest road is steep: take it slowly with an older dog, and carefully on the way down.",
+    "The viewing terrace drops steeply to the valley: keep your dog on a short lead at its edge.",
+    "The first stretch leaves Cima Sappada on the road for the Val Sesis: keep your dog on a short lead until the forest road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle Bellavista from Cima Sappada": "Colle Bellavista da Cima Sappada",
+    "The little square of Cima Sappada, the published start": "La piazzetta di Cima Sappada, la partenza indicata",
+    "The long diagonal of the forest road is steep: take it slowly with an older dog, and carefully on the way down.": "La lunga diagonale della carrareccia è ripida: procedi con calma con un cane anziano, e con attenzione in discesa.",
+    "The viewing terrace drops steeply to the valley: keep your dog on a short lead at its edge.": "Il terrazzo panoramico è a picco sulla vallata: sul bordo tieni il cane al guinzaglio corto.",
+    "The first stretch leaves Cima Sappada on the road for the Val Sesis: keep your dog on a short lead until the forest road.": "Il primo tratto esce da Cima Sappada sulla strada per la Val Sesis: tieni il cane al guinzaglio corto fino alla carrareccia."
+  }
+}

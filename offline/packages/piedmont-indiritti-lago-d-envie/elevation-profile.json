@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-indiritti-lago-d-envie",
+  "distanceKm": 7.3,
+  "ascentM": 625,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1685
+    },
+    {
+      "km": 0.6,
+      "elev": 1811
+    },
+    {
+      "km": 1.1,
+      "elev": 1870
+    },
+    {
+      "km": 1.7,
+      "elev": 1998
+    },
+    {
+      "km": 2.2,
+      "elev": 2064
+    },
+    {
+      "km": 2.8,
+      "elev": 2138
+    },
+    {
+      "km": 3.3,
+      "elev": 2282
+    },
+    {
+      "km": 3.7,
+      "elev": 2320
+    },
+    {
+      "km": 3.8,
+      "elev": 2311
+    },
+    {
+      "km": 4.4,
+      "elev": 2185
+    },
+    {
+      "km": 4.9,
+      "elev": 2095
+    },
+    {
+      "km": 5.5,
+      "elev": 2007
+    },
+    {
+      "km": 6,
+      "elev": 1918
+    },
+    {
+      "km": 6.6,
+      "elev": 1847
+    },
+    {
+      "km": 7.1,
+      "elev": 1724
+    },
+    {
+      "km": 7.3,
+      "elev": 1685
+    }
+  ]
+}

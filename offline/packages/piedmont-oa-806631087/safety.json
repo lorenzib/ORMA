@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-806631087",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 690,
+    "highestPointM": 1619,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.153779,
+    "lng": 7.209085,
+    "label": "Borgata Bigiardi, Bruzolo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the loop is mountain path and mule track (about 8.3 km of T2): watch your dog’s footing, and allow the full 5 hours.",
+    "The board advises against high summer, when it is too hot: go in spring or autumn.",
+    "The last stretch from Meisonardi to Bigiardi is on an asphalt lane: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Colletto loop from Bigiardi (Sentieri degli Ultimi)": "L’anello del Colletto dai Bigiardi (Sentieri degli Ultimi)",
+    "Borgata Bigiardi, Bruzolo, the published start": "Borgata Bigiardi, Bruzolo, la partenza ufficiale",
+    "Most of the loop is mountain path and mule track (about 8.3 km of T2): watch your dog’s footing, and allow the full 5 hours.": "Gran parte dell’anello è su sentiero e mulattiera di montagna (circa 8,3 km di T2): attenzione all’appoggio del cane, e calcola tutte le 5 ore.",
+    "The board advises against high summer, when it is too hot: go in spring or autumn.": "La scheda sconsiglia il pieno dell’estate, quando fa troppo caldo: vai in primavera o in autunno.",
+    "The last stretch from Meisonardi to Bigiardi is on an asphalt lane: keep your dog close there.": "L’ultimo tratto da Meisonardi ai Bigiardi è su strada asfaltata: lì tieni il cane vicino."
+  }
+}

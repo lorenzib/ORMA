@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chateau-de-tourris",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.7,
+    "ascentM": 425,
+    "highestPointM": 400,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.168073,
+    "lng": 5.937655,
+    "label": "The car park opposite the Pharmacie du Béal on the Chemin de la Ripelle (Le Revest-les-Eaux), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The climb to the Col des Bouisses is on a sunken path, and the way back up from Le Masque starts with a very steep concrete slope: take them at your dog’s pace.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Château de Tourris loop from Le Revest-les-Eaux": "Anello del Château de Tourris da Le Revest-les-Eaux",
+    "The car park opposite the Pharmacie du Béal on the Chemin de la Ripelle (Le Revest-les-Eaux), the published start": "Il parcheggio di fronte alla Pharmacie du Béal sul Chemin de la Ripelle (Le Revest-les-Eaux), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The climb to the Col des Bouisses is on a sunken path, and the way back up from Le Masque starts with a very steep concrete slope: take them at your dog’s pace.": "La salita al Col des Bouisses è su un sentiero incassato, e il ritorno da Le Masque comincia con una rampa di cemento molto ripida: affrontale al passo del cane.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

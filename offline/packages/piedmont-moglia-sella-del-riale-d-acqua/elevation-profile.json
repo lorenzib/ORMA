@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-moglia-sella-del-riale-d-acqua",
+  "distanceKm": 7.6,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 786
+    },
+    {
+      "km": 0.6,
+      "elev": 846
+    },
+    {
+      "km": 1.2,
+      "elev": 884
+    },
+    {
+      "km": 1.7,
+      "elev": 971
+    },
+    {
+      "km": 2.3,
+      "elev": 1007
+    },
+    {
+      "km": 2.9,
+      "elev": 1076
+    },
+    {
+      "km": 3.5,
+      "elev": 1152
+    },
+    {
+      "km": 3.9,
+      "elev": 1223
+    },
+    {
+      "km": 4.5,
+      "elev": 1123
+    },
+    {
+      "km": 5.1,
+      "elev": 1042
+    },
+    {
+      "km": 5.7,
+      "elev": 962
+    },
+    {
+      "km": 6.3,
+      "elev": 912
+    },
+    {
+      "km": 6.8,
+      "elev": 861
+    },
+    {
+      "km": 7.4,
+      "elev": 794
+    },
+    {
+      "km": 7.5,
+      "elev": 784
+    },
+    {
+      "km": 7.6,
+      "elev": 786
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rochemolles-grange-garnier",
+  "distanceKm": 10.6,
+  "ascentM": 302,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1650
+    },
+    {
+      "km": 0.8,
+      "elev": 1651
+    },
+    {
+      "km": 1.6,
+      "elev": 1694
+    },
+    {
+      "km": 2.4,
+      "elev": 1707
+    },
+    {
+      "km": 3.2,
+      "elev": 1695
+    },
+    {
+      "km": 4,
+      "elev": 1660
+    },
+    {
+      "km": 4.9,
+      "elev": 1618
+    },
+    {
+      "km": 5.3,
+      "elev": 1578
+    },
+    {
+      "km": 5.5,
+      "elev": 1597
+    },
+    {
+      "km": 6.3,
+      "elev": 1647
+    },
+    {
+      "km": 7.1,
+      "elev": 1679
+    },
+    {
+      "km": 7.9,
+      "elev": 1712
+    },
+    {
+      "km": 8.7,
+      "elev": 1718
+    },
+    {
+      "km": 9.5,
+      "elev": 1660
+    },
+    {
+      "km": 10.3,
+      "elev": 1631
+    },
+    {
+      "km": 10.6,
+      "elev": 1650
+    }
+  ]
+}

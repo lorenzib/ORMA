@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-colle-braida-croce-rossa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 301,
+    "highestPointM": 1009,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 45.083033,
+    "lng": 7.333827,
+    "label": "Borgata Colle Braida, Valgioie, where waymarked path 503A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Croce Rossa from Borgata Colle Braida": "Da Borgata Colle Braida alla Croce Rossa",
+    "Borgata Colle Braida, Valgioie, where waymarked path 503A starts": "Borgata Colle Braida, Valgioie, dove parte il sentiero 503A",
+    "About 1.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

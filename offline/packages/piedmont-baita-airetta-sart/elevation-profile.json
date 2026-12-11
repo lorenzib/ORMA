@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-baita-airetta-sart",
+  "distanceKm": 5.5,
+  "ascentM": 216,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1079
+    },
+    {
+      "km": 0.4,
+      "elev": 1077
+    },
+    {
+      "km": 0.9,
+      "elev": 1063
+    },
+    {
+      "km": 1.3,
+      "elev": 1097
+    },
+    {
+      "km": 1.7,
+      "elev": 1112
+    },
+    {
+      "km": 2.1,
+      "elev": 1130
+    },
+    {
+      "km": 2.5,
+      "elev": 1157
+    },
+    {
+      "km": 2.8,
+      "elev": 1167
+    },
+    {
+      "km": 2.9,
+      "elev": 1156
+    },
+    {
+      "km": 3.3,
+      "elev": 1122
+    },
+    {
+      "km": 3.7,
+      "elev": 1111
+    },
+    {
+      "km": 4.2,
+      "elev": 1109
+    },
+    {
+      "km": 4.6,
+      "elev": 1065
+    },
+    {
+      "km": 5,
+      "elev": 1075
+    },
+    {
+      "km": 5.4,
+      "elev": 1069
+    },
+    {
+      "km": 5.5,
+      "elev": 1079
+    }
+  ]
+}
