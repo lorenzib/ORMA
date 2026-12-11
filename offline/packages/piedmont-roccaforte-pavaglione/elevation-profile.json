@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roccaforte-pavaglione",
+  "distanceKm": 4.8,
+  "ascentM": 472,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 549
+    },
+    {
+      "km": 0.4,
+      "elev": 582
+    },
+    {
+      "km": 0.7,
+      "elev": 679
+    },
+    {
+      "km": 1.1,
+      "elev": 714
+    },
+    {
+      "km": 1.5,
+      "elev": 827
+    },
+    {
+      "km": 1.8,
+      "elev": 942
+    },
+    {
+      "km": 2.2,
+      "elev": 1007
+    },
+    {
+      "km": 2.5,
+      "elev": 1021
+    },
+    {
+      "km": 2.6,
+      "elev": 1041
+    },
+    {
+      "km": 2.9,
+      "elev": 970
+    },
+    {
+      "km": 3.2,
+      "elev": 862
+    },
+    {
+      "km": 3.6,
+      "elev": 747
+    },
+    {
+      "km": 4,
+      "elev": 660
+    },
+    {
+      "km": 4.3,
+      "elev": 595
+    },
+    {
+      "km": 4.7,
+      "elev": 561
+    },
+    {
+      "km": 4.8,
+      "elev": 549
+    }
+  ]
+}

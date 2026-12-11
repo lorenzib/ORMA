@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bracca-fenii",
+  "distanceKm": 2.4,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 675
+    },
+    {
+      "km": 0.2,
+      "elev": 658
+    },
+    {
+      "km": 0.4,
+      "elev": 727
+    },
+    {
+      "km": 0.6,
+      "elev": 784
+    },
+    {
+      "km": 0.7,
+      "elev": 839
+    },
+    {
+      "km": 0.9,
+      "elev": 897
+    },
+    {
+      "km": 1.1,
+      "elev": 965
+    },
+    {
+      "km": 1.2,
+      "elev": 990
+    },
+    {
+      "km": 1.4,
+      "elev": 914
+    },
+    {
+      "km": 1.6,
+      "elev": 849
+    },
+    {
+      "km": 1.8,
+      "elev": 789
+    },
+    {
+      "km": 2,
+      "elev": 740
+    },
+    {
+      "km": 2.1,
+      "elev": 682
+    },
+    {
+      "km": 2.3,
+      "elev": 677
+    },
+    {
+      "km": 2.4,
+      "elev": 675
+    }
+  ]
+}

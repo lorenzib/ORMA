@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castel-merlino-rifugio-santa-maria-di-misma",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 433,
+    "highestPointM": 837,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 45.717544,
+    "lng": 9.832618,
+    "label": "Castel Merlino, Cenate Sopra, where CAI path 607 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Santa Maria di Misma from Castel Merlino": "Da Castel Merlino al Rifugio Santa Maria di Misma",
+    "Castel Merlino, Cenate Sopra, where CAI path 607 starts": "Castel Merlino, Cenate Sopra, dove parte il sentiero CAI 607",
+    "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

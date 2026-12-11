@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-arnodera-meana-biochiasse",
+  "distanceKm": 5,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 690
+    },
+    {
+      "km": 0.4,
+      "elev": 683
+    },
+    {
+      "km": 0.8,
+      "elev": 696
+    },
+    {
+      "km": 1.1,
+      "elev": 711
+    },
+    {
+      "km": 1.5,
+      "elev": 695
+    },
+    {
+      "km": 1.8,
+      "elev": 670
+    },
+    {
+      "km": 1.9,
+      "elev": 696
+    },
+    {
+      "km": 2.3,
+      "elev": 704
+    },
+    {
+      "km": 2.6,
+      "elev": 701
+    },
+    {
+      "km": 3,
+      "elev": 710
+    },
+    {
+      "km": 3.3,
+      "elev": 677
+    },
+    {
+      "km": 3.7,
+      "elev": 713
+    },
+    {
+      "km": 3.8,
+      "elev": 733
+    },
+    {
+      "km": 4.1,
+      "elev": 711
+    },
+    {
+      "km": 4.5,
+      "elev": 685
+    },
+    {
+      "km": 4.8,
+      "elev": 703
+    },
+    {
+      "km": 5,
+      "elev": 690
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castel-merlino-rifugio-santa-maria-di-misma",
+  "distanceKm": 5.4,
+  "ascentM": 433,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 385
+    },
+    {
+      "km": 0.4,
+      "elev": 401
+    },
+    {
+      "km": 0.8,
+      "elev": 480
+    },
+    {
+      "km": 1.2,
+      "elev": 541
+    },
+    {
+      "km": 1.6,
+      "elev": 621
+    },
+    {
+      "km": 2.1,
+      "elev": 740
+    },
+    {
+      "km": 2.5,
+      "elev": 792
+    },
+    {
+      "km": 2.7,
+      "elev": 837
+    },
+    {
+      "km": 2.8,
+      "elev": 815
+    },
+    {
+      "km": 3.2,
+      "elev": 720
+    },
+    {
+      "km": 3.6,
+      "elev": 673
+    },
+    {
+      "km": 4,
+      "elev": 595
+    },
+    {
+      "km": 4.5,
+      "elev": 498
+    },
+    {
+      "km": 4.9,
+      "elev": 420
+    },
+    {
+      "km": 5.3,
+      "elev": 388
+    },
+    {
+      "km": 5.4,
+      "elev": 385
+    }
+  ]
+}

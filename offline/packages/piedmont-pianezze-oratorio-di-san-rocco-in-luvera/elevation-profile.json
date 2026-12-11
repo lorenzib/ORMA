@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pianezze-oratorio-di-san-rocco-in-luvera",
+  "distanceKm": 2.6,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 598
+    },
+    {
+      "km": 0.2,
+      "elev": 634
+    },
+    {
+      "km": 0.4,
+      "elev": 653
+    },
+    {
+      "km": 0.6,
+      "elev": 678
+    },
+    {
+      "km": 0.8,
+      "elev": 693
+    },
+    {
+      "km": 1,
+      "elev": 699
+    },
+    {
+      "km": 1.2,
+      "elev": 705
+    },
+    {
+      "km": 1.4,
+      "elev": 706
+    },
+    {
+      "km": 1.5,
+      "elev": 711
+    },
+    {
+      "km": 1.6,
+      "elev": 707
+    },
+    {
+      "km": 1.8,
+      "elev": 693
+    },
+    {
+      "km": 2,
+      "elev": 678
+    },
+    {
+      "km": 2.2,
+      "elev": 653
+    },
+    {
+      "km": 2.4,
+      "elev": 637
+    },
+    {
+      "km": 2.6,
+      "elev": 604
+    }
+  ]
+}
