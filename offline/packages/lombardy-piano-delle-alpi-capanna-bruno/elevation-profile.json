@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piano-delle-alpi-capanna-bruno",
+  "distanceKm": 10.4,
+  "ascentM": 411,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 969
+    },
+    {
+      "km": 0.8,
+      "elev": 1065
+    },
+    {
+      "km": 1.6,
+      "elev": 1089
+    },
+    {
+      "km": 2.4,
+      "elev": 1096
+    },
+    {
+      "km": 3.2,
+      "elev": 1100
+    },
+    {
+      "km": 4,
+      "elev": 1029
+    },
+    {
+      "km": 4.8,
+      "elev": 1091
+    },
+    {
+      "km": 5.1,
+      "elev": 1144
+    },
+    {
+      "km": 5.5,
+      "elev": 1090
+    },
+    {
+      "km": 6.3,
+      "elev": 1022
+    },
+    {
+      "km": 7.2,
+      "elev": 1100
+    },
+    {
+      "km": 7.9,
+      "elev": 1102
+    },
+    {
+      "km": 8.7,
+      "elev": 1083
+    },
+    {
+      "km": 9.5,
+      "elev": 1067
+    },
+    {
+      "km": 10.3,
+      "elev": 991
+    },
+    {
+      "km": 10.4,
+      "elev": 969
+    }
+  ]
+}

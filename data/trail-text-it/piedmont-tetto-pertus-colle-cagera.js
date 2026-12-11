@@ -1,0 +1,16 @@
+// piedmont-tetto-pertus-colle-cagera in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L31 from Tetto Pertus up through the woods past Madonnina della Valle, Tetto Bunet, Tetto Giona and Tetto Fustin to Colle Cagera, and back the same way": "il sentiero L31 dal Tetto Pertus nel bosco passando per Madonnina della Valle, Tetto Bunet, Tetto Giona e Tetto Fustin fino al Colle Cagera, e ritorno per la stessa via",
+  "Waymarked path L31 from Tetto Pertus up through the woods past Madonnina della Valle, Tetto Bunet, Tetto Giona and Tetto Fustin to Colle Cagera, and back the same way: 9.5 km there and back with 791 m of climb, about 5 h 25.": "Il sentiero L31 dal Tetto Pertus nel bosco passando per Madonnina della Valle, Tetto Bunet, Tetto Giona e Tetto Fustin fino al Colle Cagera, e ritorno per la stessa via: 9,5 km andata e ritorno con 791 m di dislivello, circa 5 h 25.",
+  "Start at Tetto Pertus: 4.8 km and about 778 m up to Colle Cagera, then the same way back, about 5 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Tetto Pertus: 4,8 km e circa 778 m di salita fino al Colle Cagera, poi ritorno per la stessa via, circa 5 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 6.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Tetto Pertus, Vernante, where waymarked path L31 starts": "Tetto Pertus, Vernante, dove parte il sentiero L31",
+  "Route map of Colle Cagera from Tetto Pertus: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Pertus al Colle Cagera: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Tetto Pertus (Vernante), at about 795 m. The red and white signs for waymarked path L31 start here.": "Parti dal Tetto Pertus (Vernante), a circa 795 m. Qui partono i segnavia bianco-rossi del sentiero L31.",
+  "Follow the signs for waymarked path L31 past Madonnina della Valle, Tetto Bunet, Tetto Giona and Tetto Fustin to Colle Cagera. Come back the same way.": "Segui i segnavia del sentiero L31 passando per Madonnina della Valle, Tetto Bunet, Tetto Giona e Tetto Fustin fino al Colle Cagera. Torna per la stessa via.",
+  "Waymarked path L31 signs at Tetto Pertus; Madonnina della Valle; Tetto Bunet; Tetto Giona; Tetto Fustin; Colle Cagera; back the same way.": "Segnavia del sentiero L31 al Tetto Pertus; Madonnina della Valle; Tetto Bunet; Tetto Giona; Tetto Fustin; Colle Cagera; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

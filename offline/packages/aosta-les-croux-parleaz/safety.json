@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-les-croux-parleaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 487,
+    "highestPointM": 1268,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 45.754331,
+    "lng": 7.336233,
+    "label": "Les Croux, Saint-Christophe, where waymarked path 26B starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7542986,
+      "lng": 7.3358069,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7720296,
+      "lng": 7.3476243,
+      "label": "Parleaz",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7721598,
+      "lng": 7.3476963,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7721331,
+      "lng": 7.3465099,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Parléaz from Les Croux": "Da Les Croux a Parléaz",
+    "Les Croux, Saint-Christophe, where waymarked path 26B starts": "Les Croux, Saint-Christophe, dove parte il sentiero 26B",
+    "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

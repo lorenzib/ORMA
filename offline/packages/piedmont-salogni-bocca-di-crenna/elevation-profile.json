@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-salogni-bocca-di-crenna",
+  "distanceKm": 9.7,
+  "ascentM": 593,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 968
+    },
+    {
+      "km": 0.8,
+      "elev": 1084
+    },
+    {
+      "km": 1.5,
+      "elev": 1192
+    },
+    {
+      "km": 2.2,
+      "elev": 1350
+    },
+    {
+      "km": 3,
+      "elev": 1519
+    },
+    {
+      "km": 3.7,
+      "elev": 1539
+    },
+    {
+      "km": 4.4,
+      "elev": 1545
+    },
+    {
+      "km": 5.1,
+      "elev": 1538
+    },
+    {
+      "km": 5.7,
+      "elev": 1559
+    },
+    {
+      "km": 5.8,
+      "elev": 1559
+    },
+    {
+      "km": 6.5,
+      "elev": 1525
+    },
+    {
+      "km": 7.3,
+      "elev": 1428
+    },
+    {
+      "km": 8,
+      "elev": 1229
+    },
+    {
+      "km": 8.7,
+      "elev": 1114
+    },
+    {
+      "km": 9.5,
+      "elev": 995
+    },
+    {
+      "km": 9.7,
+      "elev": 968
+    }
+  ]
+}

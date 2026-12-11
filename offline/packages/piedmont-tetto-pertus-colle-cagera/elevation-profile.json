@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-pertus-colle-cagera",
+  "distanceKm": 9.6,
+  "ascentM": 791,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 795
+    },
+    {
+      "km": 0.7,
+      "elev": 852
+    },
+    {
+      "km": 1.5,
+      "elev": 968
+    },
+    {
+      "km": 2.2,
+      "elev": 1126
+    },
+    {
+      "km": 2.9,
+      "elev": 1282
+    },
+    {
+      "km": 3.6,
+      "elev": 1437
+    },
+    {
+      "km": 4.4,
+      "elev": 1524
+    },
+    {
+      "km": 4.8,
+      "elev": 1561
+    },
+    {
+      "km": 5,
+      "elev": 1537
+    },
+    {
+      "km": 5.7,
+      "elev": 1482
+    },
+    {
+      "km": 6.4,
+      "elev": 1336
+    },
+    {
+      "km": 7.1,
+      "elev": 1140
+    },
+    {
+      "km": 7.9,
+      "elev": 1007
+    },
+    {
+      "km": 8.6,
+      "elev": 855
+    },
+    {
+      "km": 9.3,
+      "elev": 830
+    },
+    {
+      "km": 9.6,
+      "elev": 795
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-caricatore-monte-curto",
+  "distanceKm": 4.5,
+  "ascentM": 382,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 303
+    },
+    {
+      "km": 0.3,
+      "elev": 397
+    },
+    {
+      "km": 0.7,
+      "elev": 440
+    },
+    {
+      "km": 1,
+      "elev": 498
+    },
+    {
+      "km": 1.4,
+      "elev": 554
+    },
+    {
+      "km": 1.8,
+      "elev": 583
+    },
+    {
+      "km": 1.9,
+      "elev": 624
+    },
+    {
+      "km": 2.1,
+      "elev": 602
+    },
+    {
+      "km": 2.3,
+      "elev": 593
+    },
+    {
+      "km": 2.7,
+      "elev": 593
+    },
+    {
+      "km": 3,
+      "elev": 571
+    },
+    {
+      "km": 3.4,
+      "elev": 512
+    },
+    {
+      "km": 3.7,
+      "elev": 448
+    },
+    {
+      "km": 4.1,
+      "elev": 415
+    },
+    {
+      "km": 4.4,
+      "elev": 328
+    },
+    {
+      "km": 4.5,
+      "elev": 303
+    }
+  ]
+}

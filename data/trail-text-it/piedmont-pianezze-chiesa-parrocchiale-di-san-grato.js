@@ -1,0 +1,15 @@
+// piedmont-pianezze-chiesa-parrocchiale-di-san-grato in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L75 from Pianezze up across open slopes and pastures past Oratorio della Madonna di Oropa and Rossi to Chiesa parrocchiale di San Grato, and back the same way": "il sentiero L75 da Pianezze su pendii aperti e pascoli passando per Oratorio della Madonna di Oropa e Rossi fino alla Chiesa parrocchiale di San Grato, e ritorno per la stessa via",
+  "Waymarked path L75 from Pianezze up across open slopes and pastures past Oratorio della Madonna di Oropa and Rossi to Chiesa parrocchiale di San Grato, and back the same way: 4.6 km there and back with 179 m of climb, about 1 h 40.": "Il sentiero L75 da Pianezze su pendii aperti e pascoli passando per Oratorio della Madonna di Oropa e Rossi fino alla Chiesa parrocchiale di San Grato, e ritorno per la stessa via: 4,6 km andata e ritorno con 179 m di dislivello, circa 1 h 40.",
+  "Start at Pianezze: 2.3 km and about 179 m up to Chiesa parrocchiale di San Grato, then the same way back, about 1 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Pianezze: 2,3 km e circa 179 m di salita fino alla Chiesa parrocchiale di San Grato, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Pianezze, Camandona, where waymarked path L75 starts": "Pianezze, Camandona, dove parte il sentiero L75",
+  "Route map of Chiesa parrocchiale di San Grato from Pianezze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianezze alla Chiesa parrocchiale di San Grato: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pianezze (Camandona), at about 587 m. The red and white signs for waymarked path L75 start here.": "Parti da Pianezze (Camandona), a circa 587 m. Qui partono i segnavia bianco-rossi del sentiero L75.",
+  "Follow the signs for waymarked path L75 past Oratorio della Madonna di Oropa and Rossi to Chiesa parrocchiale di San Grato. Come back the same way.": "Segui i segnavia del sentiero L75 passando per Oratorio della Madonna di Oropa e Rossi fino alla Chiesa parrocchiale di San Grato. Torna per la stessa via.",
+  "Waymarked path L75 signs at Pianezze; Oratorio della Madonna di Oropa; Rossi; Chiesa parrocchiale di San Grato; back the same way.": "Segnavia del sentiero L75 a Pianezze; Oratorio della Madonna di Oropa; Rossi; Chiesa parrocchiale di San Grato; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

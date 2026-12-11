@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pianezze-chiesa-parrocchiale-di-san-grato",
+  "distanceKm": 4.6,
+  "ascentM": 179,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 586
+    },
+    {
+      "km": 0.4,
+      "elev": 621
+    },
+    {
+      "km": 0.7,
+      "elev": 669
+    },
+    {
+      "km": 1.1,
+      "elev": 716
+    },
+    {
+      "km": 1.5,
+      "elev": 738
+    },
+    {
+      "km": 1.8,
+      "elev": 761
+    },
+    {
+      "km": 2.1,
+      "elev": 763
+    },
+    {
+      "km": 2.3,
+      "elev": 775
+    },
+    {
+      "km": 2.4,
+      "elev": 765
+    },
+    {
+      "km": 2.8,
+      "elev": 772
+    },
+    {
+      "km": 3.2,
+      "elev": 738
+    },
+    {
+      "km": 3.4,
+      "elev": 722
+    },
+    {
+      "km": 3.8,
+      "elev": 686
+    },
+    {
+      "km": 4.2,
+      "elev": 639
+    },
+    {
+      "km": 4.5,
+      "elev": 593
+    },
+    {
+      "km": 4.6,
+      "elev": 586
+    }
+  ]
+}

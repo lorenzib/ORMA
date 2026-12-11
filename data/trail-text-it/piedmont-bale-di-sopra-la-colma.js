@@ -1,0 +1,16 @@
+// piedmont-bale-di-sopra-la-colma in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T34B from Balè di sopra down through the woods past Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti and Alpe Lauger to La Colma, and back the same way": "il sentiero T34B da Balè di sopra nel bosco passando per Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti e Alpe Lauger fino a La Colma, e ritorno per la stessa via",
+  "Waymarked path T34B from Balè di sopra down through the woods past Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti and Alpe Lauger to La Colma, and back the same way: 5.8 km there and back with 295 m of climb, about 2 h 20.": "Il sentiero T34B da Balè di sopra nel bosco passando per Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti e Alpe Lauger fino a La Colma, e ritorno per la stessa via: 5,8 km andata e ritorno con 295 m di dislivello, circa 2 h 20.",
+  "Start at Balè di sopra: 2.9 km and about 0 m up to La Colma, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Balè di sopra: 2,9 km e circa 0 m di salita fino a La Colma, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 5.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Balè di sopra, Arola, where waymarked path T34B starts": "Balè di sopra, Arola, dove parte il sentiero T34B",
+  "Route map of La Colma from Balè di sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Balè di sopra a La Colma: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Balè di sopra (Arola), at about 945 m; there is a car park. The red and white signs for waymarked path T34B start here.": "Parti da Balè di sopra (Arola), a circa 945 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T34B.",
+  "Follow the signs for waymarked path T34B past Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti and Alpe Lauger to La Colma. Come back the same way.": "Segui i segnavia del sentiero T34B passando per Passo della Colma / Colma di Civiasco, Mangiarone, Valvetti e Alpe Lauger fino a La Colma. Torna per la stessa via.",
+  "Waymarked path T34B signs at Balè di sopra; Passo della Colma / Colma di Civiasco; Mangiarone; Valvetti; Alpe Lauger; La Colma; back the same way.": "Segnavia del sentiero T34B a Balè di sopra; Passo della Colma / Colma di Civiasco; Mangiarone; Valvetti; Alpe Lauger; La Colma; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

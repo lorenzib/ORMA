@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-robustello-valle-inganna",
+  "distanceKm": 6.9,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 455
+    },
+    {
+      "km": 0.5,
+      "elev": 490
+    },
+    {
+      "km": 1.1,
+      "elev": 590
+    },
+    {
+      "km": 1.6,
+      "elev": 642
+    },
+    {
+      "km": 2.1,
+      "elev": 694
+    },
+    {
+      "km": 2.7,
+      "elev": 786
+    },
+    {
+      "km": 3.2,
+      "elev": 858
+    },
+    {
+      "km": 3.5,
+      "elev": 912
+    },
+    {
+      "km": 3.6,
+      "elev": 896
+    },
+    {
+      "km": 4.1,
+      "elev": 820
+    },
+    {
+      "km": 4.7,
+      "elev": 736
+    },
+    {
+      "km": 5.3,
+      "elev": 648
+    },
+    {
+      "km": 5.7,
+      "elev": 595
+    },
+    {
+      "km": 6.3,
+      "elev": 513
+    },
+    {
+      "km": 6.8,
+      "elev": 463
+    },
+    {
+      "km": 6.9,
+      "elev": 455
+    }
+  ]
+}
