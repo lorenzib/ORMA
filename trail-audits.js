@@ -110990,6 +110990,274 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'gantrisch-alp-selibuehl-stierenhuette': {
+      // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
+      // the Naturpark Gantrisch on Outdooractive: “Spaziergang Alp Selibühl”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back on the same track as the board draws it (Outdooractive calls it a loop; the line is 95% walked twice): 2 km, 89 m up and down, 0:40 h, Leicht, T1. Drawn 2.04 km on 13 OSM ways, guide on the line 97%, line on the guide 100%. A broad alp track over open pasture from the Stierenhütte on the Gurnigel pass to the Alp Selibühl, with views to Lake Thun and the Gantrisch chain: a nature walk. Communes: Rüeggisberg, Rüschegg, Guggisberg (none publishes a lead rule). Roads: the Gurnigelstrasse (secondary) crossed at the start, about 10 m in all; lanes 1%. OSM: no T2. Protected areas (geo.admin.ch): about 970 m of the line lies in zone 1b of the Schüpfenfluh wildlife protection area (canton of Bern, WTSchV annex 2 no. 69), where dogs must be on a lead from 1 December to 30 June; Naturpark Gantrisch (regional nature park, no dog rule); Gurnigel/Gantrisch moorland (federal inventory, no dog rule). Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 97% and 100%.
+      area: "Gurnigel – Selibühl",
+      distance: 2,
+      elevation: 89,
+      hours: '0.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as the Naturpark Gantrisch draws it on Outdooractive: 2 km in all, 40 min.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Gurnigel Stierenhütte bus stop on the Gurnigel pass road, by the Stierenhütte alp restaurant (car park at the Stierenhütte).",
+        "sequence": "From the Stierenhütte cross the pass road and follow the broad alp track over the pastures towards the Alp Selibühl. The track climbs gently, a little more steeply just before the end, with views over Lake Thun, the Bernese Oberland and the limestone peaks of the Gantrisch chain. At the Alp Selibühl turn round and come back the same way to the Stierenhütte.",
+        "switches": "From the Stierenhütte across the pass road; up the alp track over the pastures to the Alp Selibühl; back the same way.",
+        "sources": [
+          {
+            "label": "Naturpark Gantrisch, Spaziergang Alp Selibühl",
+            "url": "https://www.outdooractive.com/de/r/806575932",
+            "authority": "Naturpark Gantrisch",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the alp track from the Stierenhütte to the Alp Selibühl on the Gurnigel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from The Gurnigel Stierenhütte stop, as the Naturpark Gantrisch on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2 km, with 97% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Stierenhütte on the Gurnigel pass, up the broad alp track over the pastures to the Alp Selibühl and back the same way, as the Naturpark Gantrisch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2 km, 89 m up and down, 40 min (Naturpark Gantrisch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Gantrisch, “Spaziergang Alp Selibühl”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Canton of Bern, Verordnung über den Wildtierschutz (WTSchV, BSG 922.63), Anhang 2 no. 69 Schüpfenfluh, zones 1a and 1b, Kategorie E: “Hunde sind vom 1. Dezember bis zum 30. Juni an der Leine zu führen” (zone 1c: lead all year); https://www.belex.sites.be.ch/api/de/versions/3075/annexes; also https://www.gantrisch.ch/entdecken/aktivitaeten/im-schnee/wildschutz/",
+          "Commune rules read on 11 December 2026 with no lead rule: Rüeggisberg (no dog or police regulation, rueggisberg.ch/de/online-schalter/reglemente), Rüschegg (dog-tax regulation only, rueschegg.ch/hunde), Guggisberg (no dog or police regulation, guggisberg-be.ch/dokumente), Blumenstein (none, blumenstein.ch/verwaltung/reglemente-und-verordnungen)",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked point by point: about 970 m in zone 1b of the Schüpfenfluh wildlife protection area (canton of Bern); Naturpark Gantrisch (regional nature park); Gurnigel/Gantrisch moorland (federal inventory, no dog rule); no federal hunting reserve, fen, high moor or cantonal nature reserve on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts by crossing the Gurnigel pass road: lead on and cross with care","Cows graze the Selibühl pastures in summer: keep your dog on a short lead near the herds and walk round them calmly","The board asks walkers to stay on the track in the crocus season and the alp season: keep your dog on the track too"],
+      terrainType: "Alp track over open pasture",
+      shadeDescription: "No shade: open alp pasture all the way.",
+      terrainDescription: "A broad gravel alp track over open pastures at about 1,600 to 1,700 m, gentle except for a short steeper pull just before the Alp Selibühl.",
+      waterDescription: "No water on the track. The Stierenhütte restaurant at the start is open in summer, and the upper hut at the Alp Selibühl is sometimes open. Bring water and a bowl.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). From 1 December to 30 June keep your dog on a lead all the way: most of the track runs through the Schüpfenfluh wildlife protection area.",
+      tips: "Start at the Stierenhütte on the Gurnigel: 2 km there and back with 89 m of climb, about 40 min. Come in late spring for the crocuses, but keep your dog on a lead until the end of June.",
+      sourceLinks: [
+        { label: "Naturpark Gantrisch, Spaziergang Alp Selibühl", url: "https://www.outdooractive.com/de/r/806575932" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.732006, lng: 7.447769, label: "The Gurnigel Stierenhütte stop" },
+      desc: "A short, easy alp track from the Gurnigel pass to the Alp Selibühl and back, with views over Lake Thun and the Gantrisch chain; crocuses in spring. 2 km, about 40 min."
+    },
+    'gantrisch-guerbequelle-wasserscheide': {
+      // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
+      // the Naturpark Gantrisch on Outdooractive: “Rundwanderung Gürbequelle”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 8.3 km, 305 m up and down, 2:25 h, Mittel, T1. Drawn 8.27 km on 20 OSM ways, clean loop (7% walked twice), guide on the line 100%. Over alp pastures, past the source of the Gürbe, through the stone-pine wood of the Gyrisberg to the Alp Gustiberg and the Oberwirtneren, and back on an alp road under the Tschingelfluh: a nature walk. Communes: Rüeggisberg, Blumenstein (neither publishes a lead rule). Roads: 137 m of the Gurnigelstrasse (secondary) from the Wasserscheide stop at the start and 7 m at the end, 144 m in all, under the 300 m limit; lanes 8%. OSM mountain_hiking (T2) 55 m: caution line. Protected areas (geo.admin.ch, line checked point by point): Naturpark Gantrisch (regional nature park, no dog rule); the Schüpfenfluh wildlife protection area zone 1c (lead all year) lies beside the line near the Schwändlibach but the line does not enter it; no federal moor, fen or cantonal reserve on the line (cantonal list of nature reserves, 2016: Schwändlibachgraben no. 188 is the high moor HM 332, which the line does not touch). The board notes the route is also a mountain-bike round. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gurnigel – Gürbe – Gustiberg",
+      distance: 8.3,
+      elevation: 305,
+      hours: '2.42',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the Naturpark Gantrisch draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Gurnigel, Wasserscheide bus stop on the Gurnigel pass road (car park at the Wasserscheide).",
+        "sequence": "From the Wasserscheide walk past the Oberer Türliboden car park and take the broad alp track towards the Alp Obernünene, with the valley of the Kalte Sense on your right and the peaks of the Ochsen, Bürglen and Gantrisch ahead. Along the steep slope the track reaches the bridge over the young Gürbe, which rises here from a small lake, and the alp buvette at Obernünene. The path then narrows and climbs through the old stone-pine wood of the Gyrisberg and down to the Alp Gustiberg, under the limestone walls of the Nünenenfluh and the Gustispitz. A rough alp track winds down through dense forest to the pastures of the Oberwirtneren, the turning point, with its view over Lake Thun. Come back on the wide alp road to the Wasserscheide: across a first gully, along the Tschingelfluh to the young Gürbe, past the Gürbe waterfall and the memorial stone of the Bös Tritt, and by the Alp Chüeberg buvette and the Langgrätli restaurant.",
+        "switches": "From the Wasserscheide past the Oberer Türliboden to Obernünene and the bridge over the young Gürbe; through the Gyrisberg stone-pine wood to the Alp Gustiberg; down through the forest to the Oberwirtneren; back on the alp road under the Tschingelfluh past the Gürbe waterfall to the Wasserscheide.",
+        "sources": [
+          {
+            "label": "Naturpark Gantrisch, Rundwanderung Gürbequelle",
+            "url": "https://www.outdooractive.com/de/r/806575894",
+            "authority": "Naturpark Gantrisch",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the alp track or the stone-pine wood on the Gürbe source loop above the Gurnigel Wasserscheide): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from The Gurnigel, Wasserscheide stop, as the Naturpark Gantrisch on Outdooractive publishes it; the stored line is drawn on 20 OSM ways along the published line, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Wasserscheide on the Gurnigel pass, along the alp track to Obernünene and the young Gürbe, through the Gyrisberg wood to the Alp Gustiberg and down to the Oberwirtneren, then back on the alp road past the Gürbe waterfall, as the Naturpark Gantrisch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.3 km, 305 m up and down, 2 h 25 (Naturpark Gantrisch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Gantrisch, “Rundwanderung Gürbequelle”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Commune rules read on 11 December 2026 with no lead rule: Rüeggisberg (no dog or police regulation, rueggisberg.ch/de/online-schalter/reglemente), Rüschegg (dog-tax regulation only, rueschegg.ch/hunde), Guggisberg (no dog or police regulation, guggisberg-be.ch/dokumente), Blumenstein (none, blumenstein.ch/verwaltung/reglemente-und-verordnungen)",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked point by point: Naturpark Gantrisch (regional nature park) and Gurnigel/Gantrisch moorland (federal inventory, no dog rule); the line does not enter the Schüpfenfluh wildlife protection area, any fen or high moor, or the Schwändlibachgraben nature reserve (no. 188, high moor HM 332, cantonal list of nature reserves, January 2016)",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first 140 m run along the Gurnigel pass road from the Wasserscheide stop: keep your dog on a short lead there","Cows graze the alps of Obernünene, Gustiberg, Oberwirtneren and Chüeberg in summer: keep your dog on a short lead near the herds and walk round them calmly","About 55 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed","The board says the route is also a mountain-bike round: keep your dog close where bikes come down the alp roads","Below the Tschingelfluh the road crosses a scree slope under rock walls: do not stop there"],
+      terrainType: "Alp tracks and mountain path",
+      shadeDescription: "Mostly open: short stretches of wood on the Gyrisberg and below the Gustiberg.",
+      terrainDescription: "Mostly broad alp tracks and roads between about 1,490 and 1,780 m, with a narrower, bumpier path through the Gyrisberg wood and a rough track down through forest; a short stretch of the pass road at the start.",
+      waterDescription: "The young Gürbe and its side streams cross the route; alp buvettes at Obernünene and the Alp Chüeberg and a hut at the Oberwirtneren are open in the alp season, and a restaurant at the Langgrätli. Bring water and a bowl.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Wasserscheide on the Gurnigel: an 8.3 km loop with 305 m of climb, about 2 h 25. Check the opening times of the alp buvettes before you go.",
+      sourceLinks: [
+        { label: "Naturpark Gantrisch, Rundwanderung Gürbequelle", url: "https://www.outdooractive.com/de/r/806575894" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.726392, lng: 7.441379, label: "The Gurnigel, Wasserscheide stop" },
+      desc: "A varied loop from the Gurnigel pass over alp pastures and through a stone-pine wood under limestone walls, past the source and the waterfall of the Gürbe, with a view to Lake Thun. 8.3 km, about 2 h 25."
+    },
+    'gantrisch-ochsen-schwefelbergbad': {
+      // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
+      // the Naturpark Gantrisch on Outdooractive: “Gipfelwanderung Ochsen, 2188 m.ü.M”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back on the same path as the board draws it and says ("Der Abstieg erfolgt über die gleiche Route"): 7.9 km, 803 m up and down (under the 810 m cap), 3:25 h, Mittel. Drawn 7.71 km on 15 OSM ways (2% under the published figure), guide on the line 100%, 91% walked twice. From the Schwefelbergbad PostBus stop past the disused sulphur spring up to the Lauigrat, along it to the saddle after the Huerlisboden, across the south-west flank towards the Alpiglen alp and up the south ridge to the 2,188 m summit: a mountain walk. Communes: Rüschegg, Guggisberg (neither publishes a lead rule). Roads: none; 59 m of service lane at the start. OSM mountain_hiking (T2) 5.66 km of 7.71 km, no T3 on OpenStreetMap: caution line. The board says the last stretch up the south ridge is "ziemlich ausgesetzt" (fairly exposed): caution line, owner may want to look at it. Protected areas (geo.admin.ch): Stierenmoos/Im lätzen Hengst fen (federal inventory no. 3135, not a cantonal reserve in the 2016 list; no dog rule), about 220 m each way; Naturpark Gantrisch; Gurnigel/Gantrisch moorland; no wildlife protection area or rest zone on the line. Board months June to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schwefelbergbad – Lauigrat – Ochsen",
+      distance: 7.9,
+      elevation: 803,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as the Naturpark Gantrisch draws it on Outdooractive: 7.9 km in all, 3 h 25.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Schwefelbergbad PostBus stop on the Gurnigel pass road (car park at Schwefelbergbad).",
+        "sequence": "From Schwefelbergbad walk past the disused sulphur spring and climb to the Lauigrat. Follow the ridge to the saddle beyond the Huerlisboden. The mountain path then crosses the south-west flank of the Ochsen towards the Alpiglen alp, where the Bernese Oberland peaks come into view, and finally climbs the south ridge, fairly exposed, to the summit at 2,188 m, the highest point of the Naturpark Gantrisch. Come back down the same way to Schwefelbergbad.",
+        "switches": "From Schwefelbergbad past the old sulphur spring up to the Lauigrat; along the ridge to the saddle after the Huerlisboden; across the south-west flank towards Alpiglen; up the south ridge to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "Naturpark Gantrisch, Gipfelwanderung Ochsen, 2188 m.ü.M",
+            "url": "https://www.outdooractive.com/de/r/802698298",
+            "authority": "Naturpark Gantrisch",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the Lauigrat or the south ridge of the Ochsen above Schwefelbergbad): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.9 km from The Schwefelbergbad PostBus stop, as the Naturpark Gantrisch on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Schwefelbergbad PostBus stop, up past the old sulphur spring to the Lauigrat, along the ridge and across the south-west flank, then up the south ridge to the Ochsen summit and back down the same way, as the Naturpark Gantrisch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.9 km, 803 m up and down, 3 h 25 (Naturpark Gantrisch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Gantrisch, “Gipfelwanderung Ochsen, 2188 m.ü.M”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Commune rules read on 11 December 2026 with no lead rule: Rüeggisberg (no dog or police regulation, rueggisberg.ch/de/online-schalter/reglemente), Rüschegg (dog-tax regulation only, rueschegg.ch/hunde), Guggisberg (no dog or police regulation, guggisberg-be.ch/dokumente), Blumenstein (none, blumenstein.ch/verwaltung/reglemente-und-verordnungen)",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked point by point: Stierenmoos/Im lätzen Hengst fen (federal inventory no. 3135, no dog rule; not a cantonal reserve in the January 2016 list), Naturpark Gantrisch and Gurnigel/Gantrisch moorland; no wildlife protection area, rest zone or federal hunting reserve on the line",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board says the last stretch up the south ridge to the summit is fairly exposed: keep your dog on a short lead there, and turn back if your dog is not sure-footed on rock","About 5.7 km of the walk is graded T2 (mountain hiking) on OpenStreetMap: steep in places, sure footing needed","The path crosses a protected fen below the Lauigrat: keep your dog on the path there","Sheep and cows may graze the flanks in summer: keep your dog on a short lead near the animals","The walk climbs 803 m to 2,188 m with no shade or water: start early, avoid hot days and carry plenty of water"],
+      terrainType: "Mountain path and summit ridge",
+      shadeDescription: "No shade: open ridge and mountain flank above the trees.",
+      terrainDescription: "A mountain path almost all the way, steep in places, from about 1,390 m to 2,188 m: up to a grassy ridge, across a flank and up a fairly exposed rocky summit ridge.",
+      waterDescription: "No water or hut on the way up: carry all the water you and your dog need. Food and drink at Schwefelbergbad.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Schwefelbergbad: 7.9 km there and back with 803 m of climb, about 3 h 25. Only for fit, sure-footed dogs used to mountain paths; on a clear day you may see Mont Blanc from the top.",
+      sourceLinks: [
+        { label: "Naturpark Gantrisch, Gipfelwanderung Ochsen, 2188 m.ü.M", url: "https://www.outdooractive.com/de/r/802698298" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.715279, lng: 7.416576, label: "The Schwefelbergbad PostBus stop" },
+      desc: "A demanding climb from Schwefelbergbad along the Lauigrat to the summit of the Ochsen, the highest peak of the Gantrisch park, and back the same way; the last ridge is fairly exposed. 7.9 km, about 3 h 25."
+    },
+    'gantrisch-guggersbach-senseauen-duetschbachfall': {
+      // Hand audit: 11 December 2026, verified on arrival (Naturpark Gantrisch on Outdooractive, queue row 44, screened 11 December 2026; Bern dog law Art. 7, the Schüpfenfluh wildlife protection area and the Fribourg Sensegraben reserve).
+      // the Naturpark Gantrisch on Outdooractive: “Spaziergang durchs Auenparadies Guggersbach”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop with a stem walked both ways, as the board draws it (lollipop, 52% walked twice; the page says the way back leads "zurück ins Reich der Biber"): 4.5 km, 82 m up and down, 1:30 h, Leicht. Drawn 4.45 km on 32 OSM ways, guide on the line 99.8%, line on the guide 100%. Up the Sense through floodplain woods with new beaver ponds and boardwalks, up to the 13 m Dütschbach waterfall and back by the Füllmattli campsite: a nature walk at the foot of the Fribourg pre-Alps (765–840 m). Commune: Plaffeien (FR; the old communes of Zumholz and Oberschrot). Roads: the Guggersbachstrasse (tertiary) at the start, about 4 m; lanes 16% (campsite and farm lanes). OSM: no T2. Protected areas: the Sensegraben nature reserve (canton of Fribourg; Reglement of 25 February 2003, art. 3 lit. i: no unsupervised dogs, lead from 1 April to 15 July); Senseauen floodplain (federal inventory no. 55), Sense- und Schwarzwassergraben amphibian site and BLN 1320 (no dog rules of their own); Naturpark Gantrisch. Fribourg dog regulation art. 26 and the Plaffeien dog regulation art. 8 also ask for a lead in forest from 1 April to 15 July. Board months January to December. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zumholz – Guggersbach – Dütschbach",
+      distance: 4.5,
+      elevation: 82,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a short stem walked both ways, as the Naturpark Gantrisch draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Zumholz, Guggersbachbrücke bus stop by the bridge over the Sense, or at the car park behind the Zumholz sewage works (ARA).",
+        "sequence": "From the Guggersbach bridge follow the path upstream along the Sense to the new pond landscape in the floodplain forest, where beavers have built dams and gnawed the tree trunks, and cross it on the new boardwalks. The path winds on through the floodplain, then climbs to the right over the Brüchli and the Gradli to the Dütschbach waterfall, where the stream drops 13 m over a conglomerate cliff. Come back by the Füllmattli campsite, which is open all year, down into the floodplain forest again and back the same way past the beaver ponds to the bridge.",
+        "switches": "From the Guggersbach bridge up the Sense to the beaver ponds and boardwalks; up over the Brüchli and the Gradli to the Dütschbach waterfall; back by the Füllmattli campsite into the floodplain and the same way to the bridge.",
+        "sources": [
+          {
+            "label": "Naturpark Gantrisch, Spaziergang durchs Auenparadies Guggersbach",
+            "url": "https://www.outdooractive.com/de/r/806566757",
+            "authority": "Naturpark Gantrisch",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or the boardwalks in the Sense floodplain at Guggersbach, or of the Dütschbach waterfall): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The Zumholz, Guggersbachbrücke stop, as the Naturpark Gantrisch on Outdooractive publishes it; the stored line is drawn on 32 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Guggersbach bridge at Zumholz, upstream along the Sense past the beaver ponds, up over the Brüchli and the Gradli to the Dütschbach waterfall, and back by the Füllmattli campsite, as the Naturpark Gantrisch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.5 km, 82 m up and down, 1 h 30 (Naturpark Gantrisch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Gantrisch, “Spaziergang durchs Auenparadies Guggersbach”",
+          "Canton of Fribourg, Naturschutzgebiet Sensegraben, Reglement of 25 February 2003, art. 3 lit. i: “das unbeaufsichtigte Laufenlassen von Hunden” is forbidden, and “in der Zeit vom 1. April bis zum 15. Juli müssen sie an der Leine geführt werden”; the reserve covers the Fribourg side of the gorge from Zollhaus down to the Untere Far bridge; https://www.fr.ch/sites/default/files/2019-01/reglement-fr_genehmigung_pour_web_2014.pdf",
+          "Canton of Fribourg, Hundehaltungsreglement (HHR, RSF 725.31, of 13 June 2023, in force 1 January 2024), art. 26 para. 1: “Vom 1. April bis am 15. Juli müssen Hunde im Wald an der Leine geführt werden”; https://bdlf.fr.ch/app/de/texts_of_law/725.31",
+          "Gemeinde Plaffeien, Reglement über die Hundehaltung und die Hundesteuer (12 May 2017, in force 14 July 2017), art. 8: lead in forest from 1 April to 15 July; art. 7: lead on school grounds, the cemetery and the Gypsera bathing area (not on this walk); https://www.plaffeien.ch/_doc/1363093",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026: Senseauen floodplain (federal inventory no. 55), Sense- und Schwarzwassergraben amphibian site and BLN 1320 Schwarzenburgerland mit Sense- und Schwarzwasserschlucht (no dog rules of their own), Naturpark Gantrisch; the dog rule is the cantonal Sensegraben reserve’s",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The whole walk is in the Sensegraben nature reserve: from 1 April to 15 July your dog must be on a lead, and at any time it must not roam unsupervised","The beaver ponds are a protected habitat: keep your dog out of the ponds and off the dams","The Sense can rise fast after rain or snowmelt: keep your dog away from the river when the water is high","At the Dütschbach waterfall the conglomerate cliff is undercut and can break off: stay back from the edge","Lead on through the Füllmattli campsite"],
+      terrainType: "Riverside forest paths and boardwalks",
+      shadeDescription: "Mostly shaded by the floodplain forest along the Sense.",
+      terrainDescription: "Mostly paths through floodplain forest beside the Sense, with boardwalks over the ponds, a short climb to the Dütschbach waterfall and short stretches of farm and campsite lanes.",
+      waterDescription: "The Sense and the Dütschbach are along the way; the Füllmattli campsite is open all year. Bring a bowl.",
+      dogNotes: "From 1 April to 15 July keep your dog on a lead all the way: the walk is in the Sensegraben nature reserve, and Fribourg law asks for a lead in forest in that season. The rest of the year the reserve does not allow dogs to roam unsupervised.",
+      tips: "Start at the Guggersbach bridge: 4.5 km with 82 m of climb, about 1 h 30. A good walk in any season; look for beaver tracks by the ponds.",
+      sourceLinks: [
+        { label: "Naturpark Gantrisch, Spaziergang durchs Auenparadies Guggersbach", url: "https://www.outdooractive.com/de/r/806566757" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.760244, lng: 7.301746, label: "The Zumholz, Guggersbachbrücke stop" },
+      desc: "An easy, shady walk up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back; good all year. 4.5 km, about 1 h 30."
     }
   };
 

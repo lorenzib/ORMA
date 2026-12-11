@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T15:08:27.979Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1113,8 +1113,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=94b0c6353504",
+      "trailCount": 67,
+      "trails": "data/regions/switzerland-trails.js?v=b2795684c27c",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -1178,7 +1178,11 @@
         "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=b462126fb0fb",
         "anniviers-st-luc-chandolin-sentier-historique": "data/trail-details/anniviers-st-luc-chandolin-sentier-historique.js?v=d2f9300d7f75",
         "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=d592bb3a9644",
-        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95"
+        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95",
+        "gantrisch-alp-selibuehl-stierenhuette": "data/trail-details/gantrisch-alp-selibuehl-stierenhuette.js?v=b2d1938dbdbc",
+        "gantrisch-guerbequelle-wasserscheide": "data/trail-details/gantrisch-guerbequelle-wasserscheide.js?v=6b3f04053829",
+        "gantrisch-ochsen-schwefelbergbad": "data/trail-details/gantrisch-ochsen-schwefelbergbad.js?v=e85162a3ae18",
+        "gantrisch-guggersbach-senseauen-duetschbachfall": "data/trail-details/gantrisch-guggersbach-senseauen-duetschbachfall.js?v=c15516a72726"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -2229,7 +2233,11 @@
     "heidiland-sargans-mels-wine-route": "switzerland",
     "anniviers-st-luc-chandolin-sentier-historique": "switzerland",
     "anniviers-chandolin-lac-noir-illsee": "switzerland",
-    "anniviers-grimentz-giro-di-roua": "switzerland"
+    "anniviers-grimentz-giro-di-roua": "switzerland",
+    "gantrisch-alp-selibuehl-stierenhuette": "switzerland",
+    "gantrisch-guerbequelle-wasserscheide": "switzerland",
+    "gantrisch-ochsen-schwefelbergbad": "switzerland",
+    "gantrisch-guggersbach-senseauen-duetschbachfall": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -3274,6 +3282,10 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "gantrisch-alp-selibuehl-stierenhuette": "alp-selibuehl-from-gurnigel-stierenhuette",
+    "gantrisch-guerbequelle-wasserscheide": "guerbe-source-loop-from-gurnigel-wasserscheide",
+    "gantrisch-ochsen-schwefelbergbad": "ochsen-summit-from-schwefelbergbad",
+    "gantrisch-guggersbach-senseauen-duetschbachfall": "guggersbach-sense-floodplain-and-duetschbach-falls",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4331,10 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "alp-selibuehl-from-gurnigel-stierenhuette": "gantrisch-alp-selibuehl-stierenhuette",
+    "guerbe-source-loop-from-gurnigel-wasserscheide": "gantrisch-guerbequelle-wasserscheide",
+    "ochsen-summit-from-schwefelbergbad": "gantrisch-ochsen-schwefelbergbad",
+    "guggersbach-sense-floodplain-and-duetschbach-falls": "gantrisch-guggersbach-senseauen-duetschbachfall",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

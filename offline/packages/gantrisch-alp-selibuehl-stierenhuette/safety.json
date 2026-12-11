@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gantrisch-alp-selibuehl-stierenhuette",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 89,
+    "highestPointM": 1721,
+    "expectedDuration": "40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.732006,
+    "lng": 7.447769,
+    "label": "The Gurnigel Stierenhütte stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts by crossing the Gurnigel pass road: lead on and cross with care.",
+    "Cows graze the Selibühl pastures in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The board asks walkers to stay on the track in the crocus season and the alp season: keep your dog on the track too.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Stierenhütte on the Gurnigel to the Alp Selibühl and back": "Dalla Stierenhütte sul Gurnigel all’alpe Selibühl e ritorno",
+    "The Gurnigel Stierenhütte stop": "La fermata Gurnigel Stierenhütte",
+    "The walk starts by crossing the Gurnigel pass road: lead on and cross with care.": "Il percorso inizia attraversando la strada del passo del Gurnigel: guinzaglio e attraversa con attenzione.",
+    "Cows graze the Selibühl pastures in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate le mucche pascolano sui prati del Selibühl: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The board asks walkers to stay on the track in the crocus season and the alp season: keep your dog on the track too.": "L’ente chiede di restare sulla strada nella stagione dei crochi e durante l’alpeggio: tieni anche il cane sulla strada."
+  }
+}

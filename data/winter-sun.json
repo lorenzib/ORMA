@@ -1446,6 +1446,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "hours": 3,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
     "gemona-piana-silans-scluses": {
       "hours": 7.8,
       "noSunShare": 0,

@@ -4692,6 +4692,83 @@
         }
       ]
     },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "highPoint": 1721,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Gantrisch, Spaziergang Alp Selibühl (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/806575932",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "highPoint": 1795,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Gantrisch, Rundwanderung Gürbequelle (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/806575894",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "highPoint": 837,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Naturpark Gantrisch, Spaziergang durchs Auenparadies Guggersbach (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/806566757",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "highPoint": 2126,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Gantrisch, Gipfelwanderung Ochsen, 2188 m.ü.M (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/802698298",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "gemona-piana-silans-scluses": {
       "highPoint": 202,
       "recommended": {

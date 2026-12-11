@@ -1791,6 +1791,30 @@
       ],
       "highPoint": 1910
     },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 1721
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 1795
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "regions": [
+        "CH-1211"
+      ],
+      "highPoint": 837
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "regions": [
+        "CH-1221"
+      ],
+      "highPoint": 2126
+    },
     "gionghi-baita-belem-belvedere": {
       "regions": [
         "IT-32-TN-06",

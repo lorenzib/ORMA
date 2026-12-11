@@ -8153,6 +8153,38 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "url": "https://www.outdooractive.com/de/r/806575932",
+      "publisher": "Naturpark Gantrisch (the regional nature park of the Bern and Fribourg pre-Alps, on Outdooractive)",
+      "name": "Spaziergang Alp Selibühl",
+      "quote": "Leicht · T1 · Strecke 2 km · Dauer 0:40 h · Aufstieg 89 hm · Abstieg 89 hm · Höchster Punkt 1.698 m · Tiefster Punkt 1.609 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "url": "https://www.outdooractive.com/de/r/806575894",
+      "publisher": "Naturpark Gantrisch (the regional nature park of the Bern and Fribourg pre-Alps, on Outdooractive)",
+      "name": "Rundwanderung Gürbequelle",
+      "quote": "Mittel · T1 · Strecke 8,3 km · Dauer 2:25 h · Aufstieg 305 hm · Abstieg 305 hm · Höchster Punkt 1.782 m · Tiefster Punkt 1.487 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "url": "https://www.outdooractive.com/de/r/802698298",
+      "publisher": "Naturpark Gantrisch (the regional nature park of the Bern and Fribourg pre-Alps, on Outdooractive)",
+      "name": "Gipfelwanderung Ochsen, 2188 m.ü.M",
+      "quote": "Mittel · Strecke 7,9 km · Dauer 3:25 h · Aufstieg 803 hm · Abstieg 803 hm · Höchster Punkt 2.187 m · Tiefster Punkt 1.385 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "url": "https://www.outdooractive.com/de/r/806566757",
+      "publisher": "Naturpark Gantrisch (the regional nature park of the Bern and Fribourg pre-Alps, on Outdooractive)",
+      "name": "Spaziergang durchs Auenparadies Guggersbach",
+      "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
     }
   }
 }
