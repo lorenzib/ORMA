@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-crandola-valsassina-chiesa-della-madonna-degli-alpini",
+  "distanceKm": 7.8,
+  "ascentM": 696,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 768
+    },
+    {
+      "km": 0.6,
+      "elev": 884
+    },
+    {
+      "km": 1.2,
+      "elev": 1002
+    },
+    {
+      "km": 1.8,
+      "elev": 1175
+    },
+    {
+      "km": 2.4,
+      "elev": 1283
+    },
+    {
+      "km": 3,
+      "elev": 1383
+    },
+    {
+      "km": 3.6,
+      "elev": 1457
+    },
+    {
+      "km": 3.9,
+      "elev": 1473
+    },
+    {
+      "km": 4,
+      "elev": 1470
+    },
+    {
+      "km": 4.6,
+      "elev": 1432
+    },
+    {
+      "km": 5.2,
+      "elev": 1320
+    },
+    {
+      "km": 5.8,
+      "elev": 1200
+    },
+    {
+      "km": 6.4,
+      "elev": 1053
+    },
+    {
+      "km": 7,
+      "elev": 897
+    },
+    {
+      "km": 7.6,
+      "elev": 810
+    },
+    {
+      "km": 7.8,
+      "elev": 768
+    }
+  ]
+}

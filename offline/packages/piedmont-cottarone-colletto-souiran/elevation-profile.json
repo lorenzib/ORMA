@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cottarone-colletto-souiran",
+  "distanceKm": 7.5,
+  "ascentM": 430,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1470
+    },
+    {
+      "km": 0.6,
+      "elev": 1588
+    },
+    {
+      "km": 1.2,
+      "elev": 1732
+    },
+    {
+      "km": 1.7,
+      "elev": 1702
+    },
+    {
+      "km": 2.3,
+      "elev": 1731
+    },
+    {
+      "km": 2.9,
+      "elev": 1816
+    },
+    {
+      "km": 3.4,
+      "elev": 1813
+    },
+    {
+      "km": 3.7,
+      "elev": 1820
+    },
+    {
+      "km": 3.9,
+      "elev": 1816
+    },
+    {
+      "km": 4.5,
+      "elev": 1805
+    },
+    {
+      "km": 5,
+      "elev": 1763
+    },
+    {
+      "km": 5.6,
+      "elev": 1723
+    },
+    {
+      "km": 6.2,
+      "elev": 1726
+    },
+    {
+      "km": 6.7,
+      "elev": 1623
+    },
+    {
+      "km": 7.3,
+      "elev": 1485
+    },
+    {
+      "km": 7.5,
+      "elev": 1470
+    }
+  ]
+}

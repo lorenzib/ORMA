@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lotschental-haengebruecke-haltsuon-unterbaech",
+  "distanceKm": 3.5,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1225
+    },
+    {
+      "km": 0.3,
+      "elev": 1185
+    },
+    {
+      "km": 0.6,
+      "elev": 1167
+    },
+    {
+      "km": 0.8,
+      "elev": 1152
+    },
+    {
+      "km": 1,
+      "elev": 1098
+    },
+    {
+      "km": 1.1,
+      "elev": 1176
+    },
+    {
+      "km": 1.4,
+      "elev": 1175
+    },
+    {
+      "km": 1.6,
+      "elev": 1202
+    },
+    {
+      "km": 1.9,
+      "elev": 1180
+    },
+    {
+      "km": 2.2,
+      "elev": 1260
+    },
+    {
+      "km": 2.4,
+      "elev": 1296
+    },
+    {
+      "km": 2.7,
+      "elev": 1215
+    },
+    {
+      "km": 3,
+      "elev": 1216
+    },
+    {
+      "km": 3.2,
+      "elev": 1220
+    },
+    {
+      "km": 3.5,
+      "elev": 1213
+    }
+  ]
+}

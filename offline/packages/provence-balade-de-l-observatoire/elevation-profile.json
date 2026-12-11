@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-balade-de-l-observatoire",
+  "distanceKm": 11.4,
+  "ascentM": 291,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 561
+    },
+    {
+      "km": 0.9,
+      "elev": 509
+    },
+    {
+      "km": 1.7,
+      "elev": 518
+    },
+    {
+      "km": 2.6,
+      "elev": 510
+    },
+    {
+      "km": 3.5,
+      "elev": 493
+    },
+    {
+      "km": 3.9,
+      "elev": 475
+    },
+    {
+      "km": 4.2,
+      "elev": 489
+    },
+    {
+      "km": 5,
+      "elev": 550
+    },
+    {
+      "km": 5.9,
+      "elev": 575
+    },
+    {
+      "km": 6.8,
+      "elev": 547
+    },
+    {
+      "km": 7.6,
+      "elev": 591
+    },
+    {
+      "km": 8.5,
+      "elev": 632
+    },
+    {
+      "km": 9.1,
+      "elev": 635
+    },
+    {
+      "km": 9.4,
+      "elev": 623
+    },
+    {
+      "km": 10.2,
+      "elev": 590
+    },
+    {
+      "km": 11.1,
+      "elev": 578
+    },
+    {
+      "km": 11.4,
+      "elev": 561
+    }
+  ]
+}

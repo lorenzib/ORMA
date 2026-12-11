@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-calcinere-meire",
+  "distanceKm": 3.8,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 730
+    },
+    {
+      "km": 0.3,
+      "elev": 749
+    },
+    {
+      "km": 0.6,
+      "elev": 768
+    },
+    {
+      "km": 0.9,
+      "elev": 804
+    },
+    {
+      "km": 1.2,
+      "elev": 896
+    },
+    {
+      "km": 1.5,
+      "elev": 958
+    },
+    {
+      "km": 1.8,
+      "elev": 1034
+    },
+    {
+      "km": 1.9,
+      "elev": 1092
+    },
+    {
+      "km": 2,
+      "elev": 1050
+    },
+    {
+      "km": 2.3,
+      "elev": 970
+    },
+    {
+      "km": 2.6,
+      "elev": 907
+    },
+    {
+      "km": 2.9,
+      "elev": 790
+    },
+    {
+      "km": 3.2,
+      "elev": 766
+    },
+    {
+      "km": 3.5,
+      "elev": 752
+    },
+    {
+      "km": 3.8,
+      "elev": 732
+    }
+  ]
+}

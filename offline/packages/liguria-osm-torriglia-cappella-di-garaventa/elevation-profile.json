@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-torriglia-cappella-di-garaventa",
+  "distanceKm": 4.6,
+  "ascentM": 177,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 873
+    },
+    {
+      "km": 0.4,
+      "elev": 893
+    },
+    {
+      "km": 0.7,
+      "elev": 912
+    },
+    {
+      "km": 1,
+      "elev": 940
+    },
+    {
+      "km": 1.4,
+      "elev": 952
+    },
+    {
+      "km": 1.7,
+      "elev": 951
+    },
+    {
+      "km": 2,
+      "elev": 968
+    },
+    {
+      "km": 2.3,
+      "elev": 1005
+    },
+    {
+      "km": 2.4,
+      "elev": 989
+    },
+    {
+      "km": 2.7,
+      "elev": 942
+    },
+    {
+      "km": 3.1,
+      "elev": 960
+    },
+    {
+      "km": 3.4,
+      "elev": 946
+    },
+    {
+      "km": 3.8,
+      "elev": 917
+    },
+    {
+      "km": 4.1,
+      "elev": 906
+    },
+    {
+      "km": 4.5,
+      "elev": 880
+    },
+    {
+      "km": 4.6,
+      "elev": 873
+    }
+  ]
+}

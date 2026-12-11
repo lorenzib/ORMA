@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cadiano-madonna-del-balmone",
+  "distanceKm": 4.6,
+  "ascentM": 381,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1026
+    },
+    {
+      "km": 0.4,
+      "elev": 1099
+    },
+    {
+      "km": 0.7,
+      "elev": 1204
+    },
+    {
+      "km": 1.1,
+      "elev": 1165
+    },
+    {
+      "km": 1.4,
+      "elev": 1225
+    },
+    {
+      "km": 1.8,
+      "elev": 1255
+    },
+    {
+      "km": 2.1,
+      "elev": 1338
+    },
+    {
+      "km": 2.2,
+      "elev": 1369
+    },
+    {
+      "km": 2.4,
+      "elev": 1363
+    },
+    {
+      "km": 2.8,
+      "elev": 1274
+    },
+    {
+      "km": 3.1,
+      "elev": 1219
+    },
+    {
+      "km": 3.5,
+      "elev": 1261
+    },
+    {
+      "km": 3.8,
+      "elev": 1204
+    },
+    {
+      "km": 4.2,
+      "elev": 1105
+    },
+    {
+      "km": 4.5,
+      "elev": 1052
+    },
+    {
+      "km": 4.6,
+      "elev": 1026
+    }
+  ]
+}

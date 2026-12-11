@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pozzallo-case-sparse-sopra-il-sacro-monte",
+  "distanceKm": 6.7,
+  "ascentM": 334,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 636
+    },
+    {
+      "km": 0.5,
+      "elev": 720
+    },
+    {
+      "km": 1,
+      "elev": 741
+    },
+    {
+      "km": 1.5,
+      "elev": 748
+    },
+    {
+      "km": 2,
+      "elev": 785
+    },
+    {
+      "km": 2.2,
+      "elev": 799
+    },
+    {
+      "km": 2.6,
+      "elev": 771
+    },
+    {
+      "km": 3.1,
+      "elev": 731
+    },
+    {
+      "km": 3.5,
+      "elev": 712
+    },
+    {
+      "km": 4,
+      "elev": 771
+    },
+    {
+      "km": 4.5,
+      "elev": 799
+    },
+    {
+      "km": 5,
+      "elev": 746
+    },
+    {
+      "km": 5.5,
+      "elev": 720
+    },
+    {
+      "km": 6,
+      "elev": 739
+    },
+    {
+      "km": 6.6,
+      "elev": 653
+    },
+    {
+      "km": 6.7,
+      "elev": 636
+    }
+  ]
+}

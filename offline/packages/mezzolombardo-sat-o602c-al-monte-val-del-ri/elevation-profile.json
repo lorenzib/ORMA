@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mezzolombardo-sat-o602c-al-monte-val-del-ri",
+  "distanceKm": 7.1,
+  "ascentM": 499,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 321
+    },
+    {
+      "km": 0.6,
+      "elev": 392
+    },
+    {
+      "km": 1.1,
+      "elev": 494
+    },
+    {
+      "km": 1.6,
+      "elev": 556
+    },
+    {
+      "km": 2.2,
+      "elev": 659
+    },
+    {
+      "km": 2.7,
+      "elev": 701
+    },
+    {
+      "km": 2.9,
+      "elev": 731
+    },
+    {
+      "km": 3.3,
+      "elev": 666
+    },
+    {
+      "km": 3.7,
+      "elev": 631
+    },
+    {
+      "km": 4.2,
+      "elev": 729
+    },
+    {
+      "km": 4.8,
+      "elev": 685
+    },
+    {
+      "km": 5.3,
+      "elev": 596
+    },
+    {
+      "km": 5.8,
+      "elev": 504
+    },
+    {
+      "km": 6.4,
+      "elev": 423
+    },
+    {
+      "km": 6.9,
+      "elev": 345
+    },
+    {
+      "km": 7.1,
+      "elev": 321
+    }
+  ]
+}

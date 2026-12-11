@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fubina-colle-pra-lorenzo",
+  "distanceKm": 8,
+  "ascentM": 777,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 727
+    },
+    {
+      "km": 0.6,
+      "elev": 852
+    },
+    {
+      "km": 1.2,
+      "elev": 976
+    },
+    {
+      "km": 1.9,
+      "elev": 1047
+    },
+    {
+      "km": 2.5,
+      "elev": 1118
+    },
+    {
+      "km": 3.1,
+      "elev": 1192
+    },
+    {
+      "km": 3.7,
+      "elev": 1252
+    },
+    {
+      "km": 4,
+      "elev": 1385
+    },
+    {
+      "km": 4.2,
+      "elev": 1336
+    },
+    {
+      "km": 4.8,
+      "elev": 1166
+    },
+    {
+      "km": 5.4,
+      "elev": 1166
+    },
+    {
+      "km": 6,
+      "elev": 1065
+    },
+    {
+      "km": 6.6,
+      "elev": 1000
+    },
+    {
+      "km": 7.3,
+      "elev": 878
+    },
+    {
+      "km": 7.8,
+      "elev": 770
+    },
+    {
+      "km": 8,
+      "elev": 727
+    }
+  ]
+}

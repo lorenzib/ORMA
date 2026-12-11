@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mottera-le-mulere",
+  "distanceKm": 5.9,
+  "ascentM": 613,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 924
+    },
+    {
+      "km": 0.1,
+      "elev": 920
+    },
+    {
+      "km": 0.5,
+      "elev": 1019
+    },
+    {
+      "km": 0.9,
+      "elev": 1191
+    },
+    {
+      "km": 1.3,
+      "elev": 1327
+    },
+    {
+      "km": 1.8,
+      "elev": 1453
+    },
+    {
+      "km": 2.2,
+      "elev": 1472
+    },
+    {
+      "km": 2.6,
+      "elev": 1429
+    },
+    {
+      "km": 3.1,
+      "elev": 1414
+    },
+    {
+      "km": 3.5,
+      "elev": 1440
+    },
+    {
+      "km": 3.7,
+      "elev": 1474
+    },
+    {
+      "km": 4,
+      "elev": 1453
+    },
+    {
+      "km": 4.4,
+      "elev": 1378
+    },
+    {
+      "km": 4.9,
+      "elev": 1250
+    },
+    {
+      "km": 5.3,
+      "elev": 1086
+    },
+    {
+      "km": 5.8,
+      "elev": 928
+    },
+    {
+      "km": 5.9,
+      "elev": 924
+    }
+  ]
+}

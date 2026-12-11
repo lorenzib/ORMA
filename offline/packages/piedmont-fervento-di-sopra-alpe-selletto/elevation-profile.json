@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fervento-di-sopra-alpe-selletto",
+  "distanceKm": 4.7,
+  "ascentM": 581,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 791
+    },
+    {
+      "km": 0.1,
+      "elev": 784
+    },
+    {
+      "km": 0.4,
+      "elev": 800
+    },
+    {
+      "km": 0.7,
+      "elev": 884
+    },
+    {
+      "km": 1.1,
+      "elev": 951
+    },
+    {
+      "km": 1.4,
+      "elev": 1127
+    },
+    {
+      "km": 1.8,
+      "elev": 1209
+    },
+    {
+      "km": 2.2,
+      "elev": 1308
+    },
+    {
+      "km": 2.4,
+      "elev": 1370
+    },
+    {
+      "km": 2.5,
+      "elev": 1346
+    },
+    {
+      "km": 2.8,
+      "elev": 1231
+    },
+    {
+      "km": 3.2,
+      "elev": 1136
+    },
+    {
+      "km": 3.5,
+      "elev": 998
+    },
+    {
+      "km": 3.9,
+      "elev": 916
+    },
+    {
+      "km": 4.3,
+      "elev": 822
+    },
+    {
+      "km": 4.6,
+      "elev": 785
+    },
+    {
+      "km": 4.7,
+      "elev": 791
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-angrogna-rifugio-vaccera",
+  "distanceKm": 12.2,
+  "ascentM": 749,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 761
+    },
+    {
+      "km": 0.9,
+      "elev": 891
+    },
+    {
+      "km": 1.9,
+      "elev": 1117
+    },
+    {
+      "km": 2.8,
+      "elev": 1211
+    },
+    {
+      "km": 3.7,
+      "elev": 1298
+    },
+    {
+      "km": 4.7,
+      "elev": 1359
+    },
+    {
+      "km": 5.4,
+      "elev": 1491
+    },
+    {
+      "km": 5.6,
+      "elev": 1481
+    },
+    {
+      "km": 6.4,
+      "elev": 1469
+    },
+    {
+      "km": 7.3,
+      "elev": 1373
+    },
+    {
+      "km": 8.2,
+      "elev": 1300
+    },
+    {
+      "km": 9.1,
+      "elev": 1252
+    },
+    {
+      "km": 10.1,
+      "elev": 1159
+    },
+    {
+      "km": 11,
+      "elev": 987
+    },
+    {
+      "km": 11.9,
+      "elev": 775
+    },
+    {
+      "km": 12.2,
+      "elev": 761
+    }
+  ]
+}
