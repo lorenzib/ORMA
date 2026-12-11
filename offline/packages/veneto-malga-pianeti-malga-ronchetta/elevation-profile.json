@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-malga-pianeti-malga-ronchetta",
+  "distanceKm": 6.4,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1287
+    },
+    {
+      "km": 0.5,
+      "elev": 1348
+    },
+    {
+      "km": 1,
+      "elev": 1444
+    },
+    {
+      "km": 1.5,
+      "elev": 1397
+    },
+    {
+      "km": 2,
+      "elev": 1455
+    },
+    {
+      "km": 2.3,
+      "elev": 1467
+    },
+    {
+      "km": 2.4,
+      "elev": 1415
+    },
+    {
+      "km": 2.8,
+      "elev": 1418
+    },
+    {
+      "km": 3.3,
+      "elev": 1354
+    },
+    {
+      "km": 3.8,
+      "elev": 1434
+    },
+    {
+      "km": 4.3,
+      "elev": 1451
+    },
+    {
+      "km": 4.8,
+      "elev": 1423
+    },
+    {
+      "km": 5.3,
+      "elev": 1411
+    },
+    {
+      "km": 5.8,
+      "elev": 1402
+    },
+    {
+      "km": 6.3,
+      "elev": 1302
+    },
+    {
+      "km": 6.4,
+      "elev": 1287
+    }
+  ]
+}

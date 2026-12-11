@@ -951,6 +951,16 @@
       "noSunShare": 0,
       "points": 12
     },
+    "feltre-cai-resistenza": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "feltre-castelli-perduti": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "hours": 3.2,
       "noSunShare": 0.15,
@@ -1996,6 +2006,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2020,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -4101,15 +4121,55 @@
       "noSunShare": 0,
       "points": 20
     },
+    "veneto-anzolone-colletto-piccolo-di-velo": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "veneto-archeovia-campetto-cima-marana": {
       "hours": 8.4,
       "noSunShare": 0,
       "points": 16
     },
+    "veneto-contra-ganna-passo-del-colombo": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "veneto-malga-pianeti-malga-ronchetta": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "veneto-posina-colletto-di-posina": {
+      "hours": 2.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "veneto-sentiero-dei-roccoli": {
       "hours": 7.7,
       "noSunShare": 0,
       "points": 13
+    },
+    "veneto-sentiero-del-sentinello": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "veneto-sentiero-della-lora": {
+      "hours": 3,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "veneto-sentiero-forte-enna": {
       "hours": 6.3,
@@ -4310,16 +4370,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }

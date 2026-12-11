@@ -6817,6 +6817,86 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "veneto-anzolone-colletto-piccolo-di-velo": {
+      "url": "https://www.outdooractive.com/it/r/809463872",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Collegamento Contrà Anzolone - Colletto Piccolo di Velo - Sentiero CAI 464",
+      "quote": "Facile · Distanza 3 km · Durata 1:15 h · Salita 305 m · Discesa 26 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-malga-pianeti-malga-ronchetta": {
+      "url": "https://www.outdooractive.com/it/r/809413208",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Da Malga Pianeti a Malga Ronchetta - Sentiero CAI 415",
+      "quote": "Media · Distanza 3,2 km · Durata 1:15 h · Salita 149 m · Discesa 108 m · Difficoltà T2 · “Rientro lungo lo stesso percorso o proseguimento ad anello”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-contra-ganna-passo-del-colombo": {
+      "url": "https://www.outdooractive.com/it/r/809413296",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Passo del Colombo - Sentiero CAI 505",
+      "quote": "Media · Distanza 2,6 km · Durata 2:05 h · Salita 750 m · Discesa 0 m · Difficoltà T2 · “Per il rientro si consiglia di scendere lungo lo stesso itinerario fino a Contrà Ganna”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "url": "https://www.outdooractive.com/it/r/809386835",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Percorso 7 S.ANTONIO – ZAUNA – TISATI",
+      "quote": "Media · Distanza 6,7 km · Durata 2:25 h · Salita 314 m · Discesa 314 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-posina-colletto-di-posina": {
+      "url": "https://www.outdooractive.com/it/r/809610026",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Posina - Colletto di Posina - Sentiero CAI 499",
+      "quote": "Media · Distanza 2,7 km · Durata 1:40 h · Salita 531 m · Discesa 6 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-del-sentinello": {
+      "url": "https://www.outdooractive.com/it/r/809254052",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero del Sentinello",
+      "quote": "Media · Distanza 2,1 km · Durata 1:25 h · Salita 470 m · Discesa 0 m · Difficoltà T2 · “è possibile scendere a ritroso lungo il medesimo sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-della-lora": {
+      "url": "https://www.outdooractive.com/it/r/809418262",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero della Lora - Sentiero CAI 110",
+      "quote": "Media · Distanza 2,2 km · Durata 1:25 h · Salita 457 m · Discesa 0 m · Difficoltà T2 · “Rientro sullo stesso percorso o proseguimento verso altri sentieri”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "url": "https://www.outdooractive.com/it/r/809460109",
+      "publisher": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) (Outdooractive)",
+      "name": "Sentiero di Malga Ronchetta - Sentiero CAI 411",
+      "quote": "Media · Distanza 5 km · Durata 2:45 h · Salita 696 m · Discesa 70 m · Difficoltà T2 · “Rientro per lo stesso sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "feltre-cai-resistenza": {
+      "url": "https://www.outdooractive.com/it/r/801502923",
+      "publisher": "CAI Dolomiti Bellunesi (Sezione di Feltre) (Outdooractive)",
+      "name": "Percorso della Resistenza",
+      "quote": "Media · Distanza 7 km · Durata 2:45 h · Salita 590 m · Discesa 590 m · Difficoltà T2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "feltre-castelli-perduti": {
+      "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
+      "publisher": "Ente Parco Nazionale Dolomiti Bellunesi",
+      "name": "Il sentiero dei castelli perduti",
+      "quote": "Partenza e arrivo: Località Case Balest – Roncoi di Dentro · Tempo di percorrenza 2 h · Difficoltà T – Turistico · Lunghezza 6 km · Dislivello 250 m · Quota minima 640 m · Quota massima 850 m · Periodo consigliato: da marzo a ottobre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T21:00:00.000Z"
     }
   }
 }

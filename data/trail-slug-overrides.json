@@ -3793,6 +3793,56 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "veneto-anzolone-colletto-piccolo-di-velo": {
+      "name": "Contrà Anzolone to the Colletto Piccolo di Velo (CAI 464)",
+      "slug": "contra-anzolone-colletto-piccolo-di-velo-cai-464",
+      "gloss": "an old mule track and CAI path from the hamlet of Contrà Anzolone above Velo d’Astico, through beech, hornbeam and fir woods to the Colletto Piccolo di Velo on the Novegno ridge, and back"
+    },
+    "veneto-malga-pianeti-malga-ronchetta": {
+      "name": "Malga Pianeti to Malga Ronchetta (CAI 415)",
+      "slug": "malga-pianeti-malga-ronchetta-cai-415",
+      "gloss": "a quiet CAI path between two summer farms on the south side of Monte Novegno, across pastures and clearings and along an old mule track through the woods from Malga Pianeti to Malga Ronchetta, and back"
+    },
+    "veneto-contra-ganna-passo-del-colombo": {
+      "name": "Contrà Ganna to the Passo del Colombo (CAI 505)",
+      "slug": "contra-ganna-passo-del-colombo-cai-505",
+      "gloss": "a steady climb in the Val Posina from the old hamlet of Contrà Ganna, up a paved mule track past Contrà Lambre, Casa Betta and the Spiazzi di Bonén meadow, then by many small zigzags through the woods of Monte Maio to the grassy Passo del Colombo, and back"
+    },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "name": "Sant’Antonio – Zauna – Tisati loop (route 7)",
+      "slug": "percorso-7-santantonio-zauna-tisati",
+      "gloss": "a half-day loop from Sant’Antonio del Pasubio through the stone hamlets of Bariola, Zauna, Lauga and Tisati in the Val Maso, on woodland paths and tracks with views of the Pasubio, back on the last stretch of the Via dell’Acqua"
+    },
+    "veneto-posina-colletto-di-posina": {
+      "name": "Posina to the Colletto di Posina (CAI 499)",
+      "slug": "posina-colletto-di-posina-cai-499",
+      "gloss": "the old way from Posina to the Val Leogra: CAI path 499 from the sports ground of Posina, steep at first, then an easy mule track past Contrà Ballan through beech and fir woods up to the Colletto di Posina below Monte Novegno, and back"
+    },
+    "veneto-sentiero-del-sentinello": {
+      "name": "Sentinello path to the Civillina ridge",
+      "slug": "sentiero-del-sentinello-civillina",
+      "gloss": "a Great War mule track from Contrà Retassene above Recoaro Terme, past caverns and gun posts along the old fortified line, up to the top of the Sentinello on the Monte Civillina ridge, with views of the Piccole Dolomiti, the Pasubio and the Novegno, and back"
+    },
+    "veneto-sentiero-della-lora": {
+      "name": "Rifugio Cesare Battisti to the Passo della Lora (CAI 110)",
+      "slug": "rifugio-battisti-passo-della-lora-cai-110",
+      "gloss": "a panoramic CAI path on the eastern side of the Piccole Dolomiti, from the Rifugio Cesare Battisti at La Gazza above Recoaro Terme, through the wood and then among mountain pines in regular zigzags up to the Passo della Lora (Passo Tre Croci) on the Carega chain, and back"
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "name": "Vallortigara to Malga Ronchetta and the Busa del Novegno (CAI 411)",
+      "slug": "vallortigara-malga-ronchetta-busa-novegno-cai-411",
+      "gloss": "a climb on the south-west side of Monte Novegno from the Vallortigara memorial, up an old wartime mule track through beech and fir woods to the pastures of Malga Ronchetta and on to the open Busa del Novegno, and back"
+    },
+    "feltre-cai-resistenza": {
+      "name": "Percorso della Resistenza above Croce d’Aune",
+      "slug": "percorso-della-resistenza-croce-d-aune",
+      "gloss": "a loop on the southern slopes of the Vette Feltrine from the Passo Croce d’Aune, up through the woods past wooden sculptures to the Col dei Cavai, then down by old shepherds’ paths and Resistance trails past ruined casere and an 18th-century stepped barn into the Vallone di Aune, and back on an old mule track"
+    },
+    "feltre-castelli-perduti": {
+      "name": "Sentiero dei castelli perduti at Roncoi",
+      "slug": "sentiero-dei-castelli-perduti-roncoi",
+      "gloss": "a loop at the gates of the Dolomiti Bellunesi National Park around the hamlets of Roncoi, at the foot of Monte Pizzocco, on forest tracks and quiet lanes across a glacial terrace where four-thousand-year-old fortifications, Roman ways and old watchtowers lie hidden in the woods"
     }
   }
 }

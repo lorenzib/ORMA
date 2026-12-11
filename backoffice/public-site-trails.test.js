@@ -676,8 +676,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 886 and 884 with 10 photo-held Veneto walks built with their
+    // route map (holds-veneto-1): eight UM.PASUBIO paths in the Vicenza
+    // prealps and two walks above Feltre.
+    expect(catalogue).toHaveLength(886);
+    expect(currentSiteTrails(catalogue)).toHaveLength(884);
   });
 
   test('requires the artwork the public trail page needs',()=>{

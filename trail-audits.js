@@ -99351,6 +99351,690 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'veneto-anzolone-colletto-piccolo-di-velo': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Collegamento Contrà Anzolone - Colletto Piccolo di Velo - Sentiero CAI 464”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line (owner rule of 12 November 2026): 6.1 km, 331 m up and down (305 + 26), about 2 h 30 measured by ORMA (DIN 33466). Communes: Velo d’Astico for almost the whole line (Regolamento di polizia urbana e rurale 2016, Art. 40: lead in places open to the public; owner 30 Nov 2026: lead line; the commune’s copy no longer opens online, source unconfirmed), Schio at the Colletto (no rule beyond the national one). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none (lanes 2%, Via Anzolone and Strada del Colletto at the ends). Board grade T1; OSM marks about 1.4 km each way mountain_hiking (T2): caution line. High point 903 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Anzolone – Colletto Piccolo di Velo (Velo d’Astico, Monte Novegno)",
+      distance: 6.1,
+      elevation: 331,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from Contrà Anzolone to the Colletto Piccolo di Velo (3 km, 305 m up and 26 m down, 1 h 15), and gives no return. ORMA walks it there and back on the same path: 6.1 km with 331 m up and 331 m down (the published up and down added). The time, about 2 h 30, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Anzolone, a small hamlet above Velo d’Astico, where the paved lane ends at a fork, the start UM.PASUBIO gives.",
+        "sequence": "At the fork take the dirt road on the right, an old mule track once used by villagers and woodcutters to reach the high pastures. After about 700 m path 465 joins it: follow the two together for a short stretch. At about km 1.4 leave the dirt road for the narrower path on the left, which climbs through mixed woods of beech, hornbeam and fir to the Colletto Piccolo di Velo, a saddle on the ridge between Velo and Monte Novegno, in a little over an hour. Come back the same way.",
+        "switches": "Dirt road on the right at the fork in Contrà Anzolone; path 465 joins for a short stretch after about 700 m; narrower path at about km 1.4 up through the woods to the Colletto Piccolo di Velo; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Collegamento Contrà Anzolone - Colletto Piccolo di Velo - Sentiero CAI 464 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809463872",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 464 between Contrà Anzolone and the Colletto Piccolo di Velo): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Contrà Anzolone above Velo d’Astico, at the end of the paved lane, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Contrà Anzolone, follow CAI path 464 (for a short stretch together with path 465) up to the Colletto Piccolo di Velo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 745898795).",
+        elevation: "Official one way: 3 km, 305 m up and 26 m down, 1 h 15, between 599 m and 903 m (UM.PASUBIO on Outdooractive). There and back on the same path: 6.1 km, 331 m up and 331 m down; about 2 h 30 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Collegamento Contrà Anzolone - Colletto Piccolo di Velo - Sentiero CAI 464” (Outdooractive tour 809463872, with figures, directions and line)",
+          "Comune di Velo d’Astico, Regolamento di polizia urbana e rurale (DCC 43 of 28 November 2016), Art. 40: across the whole commune, in public places or places open to the public, dogs may not roam freely and must be led on a lead (owner, 30 November 2026: build with a lead line). The commune’s copy no longer opens online, so the source is unconfirmed (owner rule of 4 December 2026)",
+          "Comune di Schio, Regolamento di polizia urbana (DCC 10/2021), Art. 44: dogs in public places follow the national rules; no further lead or ban rule",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["OSM marks about 1.4 km of the path each way as a mountain path (T2): wear proper shoes and take it slowly with your dog"],
+      terrainType: "Old mule track, dirt road and woodland path",
+      shadeDescription: "Shaded almost all the way, in mixed woods of beech, hornbeam and fir.",
+      terrainDescription: "A short climb on the Velo d’Astico side of Monte Novegno. The first part follows a historic mule track that villagers and woodcutters used to reach the pastures and work areas higher up; then a path climbs through quiet mixed woods where signs of deer and other wildlife are common, to the Colletto Piccolo di Velo, a natural crossroads on the ridge between Velo and the Novegno massif.",
+      waterDescription: "OSM maps no drinking water on the line and there is no hut on the way: carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Velo d’Astico’s police regulation requires one in places open to the public across the whole commune.",
+      tips: "Start at Contrà Anzolone: 3 km and 305 m of climb one way to the Colletto Piccolo di Velo, and the same way back, about 2 h 30 in all by ORMA’s estimate. From the Colletto, paths go on to the Busa Novegno (CAI 455), Monte Priaforà (CAI 435) and the Summano ridge.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Collegamento Contrà Anzolone - Colletto Piccolo di Velo - Sentiero CAI 464 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809463872" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.778668, lng: 11.363397, label: "Contrà Anzolone above Velo d’Astico, at the end of the paved lane, the published start" },
+      desc: "A short climb above Velo d’Astico on an old mule track and CAI path 464, through mixed woods to the Colletto Piccolo di Velo on the Novegno ridge, and back the same way. 6.1 km, about 2 h 30."
+    },
+    'veneto-malga-pianeti-malga-ronchetta': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Da Malga Pianeti a Malga Ronchetta - Sentiero CAI 415”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives the same way back (“Rientro lungo lo stesso percorso”): 6.4 km, 257 m up and down (149 + 108), about 2 h 15 measured by ORMA (DIN 33466). Communes: Schio at Malga Pianeti (no rule beyond the national one), Valli del Pasubio towards Malga Ronchetta (2021 ordinance: lead on all paths; owner 30 Nov 2026: lead line). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none (lanes 2%). Board grade T2; OSM marks about 2.7 km each way mountain_hiking (T2): caution line. High point 1,425 m. Shares 17% of its line with the Malga Ronchetta walk (CAI 411) built here. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Pianeti – Malga Ronchetta (Schio and Valli del Pasubio, Monte Novegno)",
+      distance: 6.4,
+      elevation: 257,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from Malga Pianeti to Malga Ronchetta (3.2 km, 149 m up and 108 m down, 1 h 15), with the way back on the same path. ORMA draws it there and back: 6.4 km with 257 m up and 257 m down (the published up and down added). The time, about 2 h 15, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Malga Pianeti, a summer farm on the south side of Monte Novegno, where CAI path 415 begins, the start UM.PASUBIO gives.",
+        "sequence": "Take CAI path 415, which first crosses gentle pastures and clearings with views over the valley below, climbing gently. It then enters the wood and follows an old mule track at a moderate gradient, steeper in places and almost level in others. A panoramic stretch across the slope comes before the path leaves the wood; the last part, among wider pastures with Monte Novegno in view, leads straight to Malga Ronchetta in its small grassy hollow. Come back the same way.",
+        "switches": "CAI path 415 from Malga Pianeti across pastures and clearings; into the wood on the old mule track; panoramic stretch across the slope; out into the pastures to Malga Ronchetta; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Da Malga Pianeti a Malga Ronchetta - Sentiero CAI 415 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809413208",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 415 between Malga Pianeti and Malga Ronchetta): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Malga Pianeti on Monte Novegno, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Pianeti, follow CAI path 415 to Malga Ronchetta, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.9, km 3 (OSM nodes 463430929, 463430954).",
+        elevation: "Official one way: 3.2 km, 149 m up and 108 m down, 1 h 15, between 1,276 m and 1,425 m (UM.PASUBIO on Outdooractive). There and back on the same path: 6.4 km, 257 m up and 257 m down; about 2 h 15 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Da Malga Pianeti a Malga Ronchetta - Sentiero CAI 415” (Outdooractive tour 809413208, with figures, directions and line)",
+          "Comune di Schio, Regolamento di polizia urbana (DCC 10/2021), Art. 44: dogs in public places follow the national rules; no further lead or ban rule",
+          "Comune di Valli del Pasubio: a municipal ordinance requires dogs on a lead on all paths (“al guinzaglio lungo tutti i sentieri”), as the mayor recalled in May 2021 (AltoVicentinOnline and L’Eco Vicentino); the ordinance’s own text is not online (owner, 30 November 2026: build with a lead line)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["OSM marks most of the path as a mountain path (T2): wear proper shoes and watch your footing with your dog","Cows graze around Malga Pianeti and Malga Ronchetta in summer: keep your dog on a lead and give the herd room, as the board asks","The board advises against the path in bad weather or after heavy snowfall"],
+      terrainType: "CAI path and old mule track",
+      shadeDescription: "About half in the wood; the pastures at both summer farms are open.",
+      terrainDescription: "A panoramic, quiet link between two summer farms on the south side of Monte Novegno. The path crosses gentle pastures and clearings, then follows an old mule track through the wood, alternating steeper stretches with almost level ones; near the top of the slope the wood opens onto wider pastures and Malga Ronchetta sits in a small grassy hollow, a good place to rest and look over the Piccole Dolomiti.",
+      waterDescription: "OSM marks a spring and a drinking-water point on the line. The Novegno summer farms sometimes serve lunch or sell their produce, but not always: carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one on all paths in the commune.",
+      tips: "Start at Malga Pianeti: 3.2 km one way to Malga Ronchetta, 1 h 15 as UM.PASUBIO lists, and the same way back, about 2 h 15 in all by ORMA’s estimate. Check whether the summer farms are open before counting on lunch.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Da Malga Pianeti a Malga Ronchetta - Sentiero CAI 415 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809413208" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor on the lead ordinance", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "L’Eco Vicentino, May 2021: the Valli del Pasubio lead ordinance", url: "https://www.ecovicentino.it/schio/valli-del-pasubio/cane-senza-guinzaglio-insegue-e-uccide-una-femmina-gravida-di-capriolo/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.757223, lng: 11.308579, label: "Malga Pianeti on Monte Novegno, the published start" },
+      desc: "A quiet CAI path on the south side of Monte Novegno, from Malga Pianeti across pastures and through the woods to Malga Ronchetta, and back the same way. 6.4 km, about 2 h 15."
+    },
+    'veneto-contra-ganna-passo-del-colombo': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Passo del Colombo - Sentiero CAI 505”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page advises the same way back: 5.1 km, 750 m up and down, about 4 h 40 measured by ORMA (DIN 33466). Commune: Posina for the whole line (no police or animal regulation with a lead or ban rule found). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none; the start is at the edge of the SP81 (23 m, parking by the road). Board grade T2; OSM marks about 1.6 km each way mountain_hiking (T2): caution line. The page warns that the straight-on branch at 1,082 m (“sentiero dei giassi”) is not maintained: the line takes the right branch. High point 1,387 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Ganna – Contrà Lambre – Spiazzi di Bonén – Passo del Colombo (Posina, Val Posina)",
+      distance: 5.1,
+      elevation: 750,
+      hours: '4.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from Contrà Ganna to the Passo del Colombo (2.6 km, 750 m up, 2 h 05), and advises coming back the same way. ORMA walks it there and back on the same path: 5.1 km with 750 m up and 750 m down. The time, about 4 h 40, is measured by ORMA (DIN 33466): the descent on the steep zigzags takes time.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Ganna in the Val Posina: park along the Posina–Passo della Borcola road, just before the old school, as UM.PASUBIO describes.",
+        "sequence": "Take the paved mule track on the right, signed CAI 505 for Lambre. It climbs through the wood and soon reaches Contrà Lambre (about 769 m), with its dry-stone walls and terraces; cross the hamlet following the signs for Casa Betta / 505. The mule track goes on into the wood to Casa Betta (887 m), an Italian supply base in the Great War, and climbs through mixed wood to Bonén, where path 506B (“Strada Tedesca”) joins from the right. Pass a lime kiln to the meadow of the Spiazzi di Bonén (920 m), then walk almost on the level through the wood at the foot of Monte Maio. At the fork at 1,082 m take the right branch for the Passo del Colombo (straight on is the unmaintained “sentiero dei giassi”). The path now climbs steeply up the south-west slope of the Maio–Coston ridge, crosses an old landslide at about 1,200 m and gains the grassy ridge by many small zigzags near the Roccolo del Coston, to end at the Passo del Colombo (1,390 m). Come back the same way.",
+        "switches": "Paved mule track CAI 505 from Contrà Ganna to Contrà Lambre; on to Casa Betta; Bonén, where path 506B joins; past the lime kiln to the Spiazzi di Bonén; almost level at the foot of Monte Maio; right at the fork at 1,082 m; steep zigzags across the old landslide to the Passo del Colombo; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Passo del Colombo - Sentiero CAI 505 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809413296",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 505 or of the Passo del Colombo ridge): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Contrà Ganna on the Posina–Passo della Borcola road, just before the old school, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Contrà Ganna, follow CAI path 505 past Contrà Lambre, Casa Betta and the Spiazzi di Bonén, right at the fork at 1,082 m, up to the Passo del Colombo, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.4 (OSM nodes 1638779177).",
+        elevation: "Official one way: 2.6 km, 750 m up and 0 m down, 2 h 05, between 637 m and 1,387 m (UM.PASUBIO on Outdooractive). There and back on the same path: 5.1 km, 750 m up and 750 m down; about 4 h 40 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Passo del Colombo - Sentiero CAI 505” (Outdooractive tour 809413296, with figures, directions and line)",
+          "Comune di Posina: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["OSM marks about 1.6 km of the path each way as a mountain path (T2), steep above 1,082 m with many small zigzags and an old landslide to cross: wear proper boots and take the descent slowly with your dog","At the fork at 1,082 m keep right for the Passo del Colombo: the branch straight on, the “sentiero dei giassi”, is not maintained","The path climbs through the hamlets of Lambre and Ganna: keep your dog close and out of the yards and gardens, as the board asks"],
+      terrainType: "Paved mule track and steep woodland path",
+      shadeDescription: "Shaded almost all the way in beech and conifer woods; the Spiazzi di Bonén meadow and the pass are open.",
+      terrainDescription: "A fine climb in the heart of the Val Posina on the slopes of Monte Maio. A wide paved mule track climbs among old farmhouses and meadows to Contrà Lambre, where dry-stone walls and terraces tell of centuries of mountain farming, and on past Casa Betta, a supply base in the Great War. Beyond the Spiazzi di Bonén, a meadow in the wood where wood was once sent down to the valley on cables, the path runs almost level through cool beech and conifer woods, then climbs steeply by many small zigzags to the Passo del Colombo, a grassy, panoramic ridge joining Cima del Coston, Monte Maio and Monte Maggio.",
+      waterDescription: "OSM marks a drinking fountain at Contrà Ganna, by the start; there is no water higher up and no hut. Carry water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at Contrà Ganna: 2.6 km and 750 m of climb one way to the Passo del Colombo, 2 h 05 as UM.PASUBIO lists, and the same way back, about 4 h 40 in all by ORMA’s estimate. Bring a snack for the pass; from there Monte Maio is about 50 minutes on.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Passo del Colombo - Sentiero CAI 505 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809413296" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.801215, lng: 11.234636, label: "Contrà Ganna on the Posina–Passo della Borcola road, just before the old school, the published start" },
+      desc: "A steady climb from Contrà Ganna in the Val Posina on CAI path 505, past old hamlets and the Spiazzi di Bonén meadow and up through the woods of Monte Maio to the grassy Passo del Colombo, and back the same way. 5.1 km, about 4 h 40."
+    },
+    'veneto-percorso-7-santantonio-zauna-tisati': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Percorso 7 S.ANTONIO – ZAUNA – TISATI”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (0% walked twice). Commune: Valli del Pasubio for the whole line (2021 ordinance: lead on all paths; owner 30 Nov 2026: lead line). No park; no Natura 2000 site on the line. Roads: no tertiary or bigger road; hamlet lanes 37% (Contrà Lauga, Via Bariola), tracks and paths 62%: mostly woods and meadows between the hamlets. Board grade T1; OSM marks only about 10 m mountain_hiking: no T2 line. High point 776 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Antonio – Bariola – Zauna – Lauga – Tisati – Zonera (Valli del Pasubio, Val Leogra)",
+      distance: 6.7,
+      elevation: 314,
+      hours: '2.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as UM.PASUBIO draws it: from Sant’Antonio up to Zauna, across to Lauga and Tisati in the Val Maso and back by Zonera and the Via dell’Acqua (6.7 km, 2:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the square on Via Monte Pasubio in Sant’Antonio, the village of Valli del Pasubio at the foot of the Pasubio, the start UM.PASUBIO gives.",
+        "sequence": "From the square walk up towards Ceolati and Zauna to about 760 m, through Bariola, an old hamlet that becomes the setting of a well-known living nativity scene in winter. Go on through the woods to Contrà Lauga and soon after to Tisati, in the Val Maso. From there climb through Contrà Zonera and Calta to join the last stretch of the Via dell’Acqua path, which ends back at the square.",
+        "switches": "Up from the square towards Ceolati and Zauna through Bariola; through the woods to Contrà Lauga and Tisati in the Val Maso; up through Contrà Zonera and Calta; the last stretch of the Via dell’Acqua back to the square.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Percorso 7 S.ANTONIO – ZAUNA – TISATI (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809386835",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or a stone hamlet on route 7 (Bariola, Zauna, Lauga or Tisati)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.7 km from The square on Via Monte Pasubio in Sant’Antonio del Pasubio, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it; the stored line is drawn on 42 OSM ways along the published line, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the square in Sant’Antonio, follow route 7 up through Bariola to Zauna, along to Contrà Lauga and Tisati, and back by Zonera, Calta and the Via dell’Acqua to the square.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.1 (OSM nodes 410435642, 410435644, 5812636683, 410435643).",
+        elevation: "Official: 6.7 km loop, 314 m up and down, 2:25 h, T1, between 525 m and 776 m (UM.PASUBIO on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Percorso 7 S.ANTONIO – ZAUNA – TISATI” (Outdooractive tour 809386835, with figures, directions and line)",
+          "Comune di Valli del Pasubio: a municipal ordinance requires dogs on a lead on all paths (“al guinzaglio lungo tutti i sentieri”), as the mayor recalled in May 2021 (AltoVicentinOnline and L’Eco Vicentino); the ordinance’s own text is not online (owner, 30 November 2026: build with a lead line)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the loop is on hamlet lanes open to traffic: keep your dog on a short lead there, as the board warns of traffic","The route crosses private hamlets: keep your dog out of the yards and gardens"],
+      terrainType: "Woodland paths, dirt tracks and hamlet lanes",
+      shadeDescription: "About half in pine, beech and hornbeam woods; the hamlets and meadows are open.",
+      terrainDescription: "A loop among the hamlets on the slopes above Valli del Pasubio. Paths and tracks climb gently through woods of pine, beech, hornbeam and chestnut between old stone houses and dry-stone walls, with views of the limestone peaks of the Pasubio above the Val Leogra, before the Via dell’Acqua leads back down to the village.",
+      waterDescription: "OSM marks several drinking fountains on the line, in the hamlets. Carry water and a bowl for your dog anyway in summer.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one on all paths in the commune.",
+      tips: "Start at the square on Via Monte Pasubio in Sant’Antonio: 6.7 km round with 314 m of climb, 2 h 25. Early morning or late afternoon light is best and avoids the heat; the farm restaurants in the area may be open.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Percorso 7 S.ANTONIO – ZAUNA – TISATI (Outdooractive)", url: "https://www.outdooractive.com/it/r/809386835" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor on the lead ordinance", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "L’Eco Vicentino, May 2021: the Valli del Pasubio lead ordinance", url: "https://www.ecovicentino.it/schio/valli-del-pasubio/cane-senza-guinzaglio-insegue-e-uccide-una-femmina-gravida-di-capriolo/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.755573, lng: 11.215202, label: "The square on Via Monte Pasubio in Sant’Antonio del Pasubio, the published start" },
+      desc: "A half-day loop from Sant’Antonio del Pasubio through the stone hamlets of Bariola, Zauna, Lauga and Tisati, on woodland paths and tracks with views of the Pasubio. 6.7 km, about 2 h 25."
+    },
+    'veneto-posina-colletto-di-posina': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Posina - Colletto di Posina - Sentiero CAI 499”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line (owner rule of 12 November 2026): 5.4 km, 537 m up and down (531 + 6), about 3 h 30 measured by ORMA (DIN 33466). Communes: Posina for most of the line (no rule found), Valli del Pasubio at the Colletto (2021 ordinance: lead on all paths; owner 30 Nov 2026: lead line). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none (lanes 6%, a few metres of Via Canova at the start). Board grade T2; OSM marks about 2.5 km each way mountain_hiking (T2): caution line. High point 1,055 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Posina – Contrà Ballan – Colletto di Posina (Posina and Valli del Pasubio, Monte Novegno)",
+      distance: 5.4,
+      elevation: 537,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from Posina to the Colletto di Posina (2.7 km, 531 m up and 6 m down, 1 h 40), and gives no return. ORMA walks it there and back on the same path: 5.4 km with 537 m up and 537 m down (the published up and down added). The time, about 3 h 30, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the sports ground of Posina, in the Val Posina, the start UM.PASUBIO gives.",
+        "sequence": "Cross the bridge over the Posina stream and walk along the paved lane: after a few metres the first waymark of path 499 is on the right. The path climbs steadily, quite steep at first, alternating meadows and woods. Near Contrà Ballan it passes a junction with path 492 (not signed on the ground). Keep climbing through the woods of beech and fir, on an easier mule track, to the Colletto di Posina, a small saddle where several paths meet: path 401 goes up to Forte Rione and the Busa del Novegno, and on the right a path climbs to Monte Alba. Come back the same way.",
+        "switches": "Over the bridge from the sports ground and right onto path 499 after a few metres; steady climb through meadows and woods; past the junction with path 492 near Contrà Ballan; on through the beech and fir woods to the Colletto di Posina; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Posina - Colletto di Posina - Sentiero CAI 499 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809610026",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 499 between Posina and the Colletto di Posina): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The sports ground of Posina, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the sports ground of Posina, follow CAI path 499 past Contrà Ballan up to the Colletto di Posina, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 849678963, 2862312634).",
+        elevation: "Official one way: 2.7 km, 531 m up and 6 m down, 1 h 40, between 524 m and 1,055 m (UM.PASUBIO on Outdooractive). There and back on the same path: 5.4 km, 537 m up and 537 m down; about 3 h 30 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Posina - Colletto di Posina - Sentiero CAI 499” (Outdooractive tour 809610026, with figures, directions and line)",
+          "Comune di Posina: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Comune di Valli del Pasubio: a municipal ordinance requires dogs on a lead on all paths (“al guinzaglio lungo tutti i sentieri”), as the mayor recalled in May 2021 (AltoVicentinOnline and L’Eco Vicentino); the ordinance’s own text is not online (owner, 30 November 2026: build with a lead line)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["OSM marks almost all of the path as a mountain path (T2), steep at first: wear proper shoes and take the descent slowly with your dog","The path is little used: tell someone where you are going, and avoid it in bad weather or fog, as the board advises"],
+      terrainType: "CAI mountain path and mule track",
+      shadeDescription: "Mostly in beech and fir woods; some meadows in the lower part and clearings higher up.",
+      terrainDescription: "For the people of Posina this was once the busiest way to the Val Leogra and Schio. From the valley floor the path climbs past hamlets into beech and fir woods, with regular slopes and zigzags; higher up the wood gives way to clearings and wider views of the nearby ridges, up to the Colletto di Posina, a crossroads of paths on the Novegno massif.",
+      waterDescription: "OSM maps no drinking water on the line and there is no hut on the way: carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one on all paths in the commune.",
+      tips: "Start at the sports ground of Posina: 2.7 km and 531 m of climb one way to the Colletto di Posina, 1 h 40 as UM.PASUBIO lists, and the same way back, about 3 h 30 in all by ORMA’s estimate. The path is quiet: walk softly and you may see wildlife.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Posina - Colletto di Posina - Sentiero CAI 499 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809610026" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor on the lead ordinance", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "L’Eco Vicentino, May 2021: the Valli del Pasubio lead ordinance", url: "https://www.ecovicentino.it/schio/valli-del-pasubio/cane-senza-guinzaglio-insegue-e-uccide-una-femmina-gravida-di-capriolo/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.789623, lng: 11.261346, label: "The sports ground of Posina, the published start" },
+      desc: "The old way from Posina towards the Val Leogra: CAI path 499 through beech and fir woods to the Colletto di Posina below Monte Novegno, and back the same way. 5.4 km, about 3 h 30."
+    },
+    'veneto-sentiero-del-sentinello': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Sentiero del Sentinello”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives the same way back (“scendere a ritroso lungo il medesimo sentiero”): 4.2 km, 470 m up and down, about 3 h measured by ORMA (DIN 33466). Commune: Recoaro Terme for the whole line (only barking and dog-mess rules found). No park; Natura 2000 rules add no dog rule. Roads: none (lanes 1%, Contrada Retassene). Board grade T2; OSM tags the path hiking (T1), no T2. The page’s onward option to the Civillina summit is not drawn. High point 936 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrà Retassene – Sentinello (Recoaro Terme, Monte Civillina)",
+      distance: 4.2,
+      elevation: 470,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from Contrà Retassene to the Sentinello (2.1 km, 470 m up, 1 h 25), and offers the same way back. ORMA draws it there and back on the same path: 4.2 km with 470 m up and 470 m down. The time, about 3 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Contrà Retassene, reached from the hamlet of Bonomini by turning right for Contrada Cappellazzi, right again just above it and on for about 600 m: the Sentinello mule track begins just before the houses, as UM.PASUBIO describes.",
+        "sequence": "Take the mule track of the Sentinello, built in the First World War close behind the fortified line, and climb towards the ridge following the signs “Sentinello / Civillina”. Along the ridge pass the shelters and cavern gun posts of the 1915–18 defensive line, with the view opening to the north, to the top of the Sentinello (about 948 m), the highest point. Come back down the same path.",
+        "switches": "Sentinello mule track from Contrà Retassene; up to the ridge on the “Sentinello / Civillina” signs; past the wartime posts to the top of the Sentinello; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Sentiero del Sentinello (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809254052",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Sentinello mule track or the view from the Civillina ridge): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Contrà Retassene above Bonomini, where the Sentinello mule track begins, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Contrà Retassene, follow the Sentinello mule track, signed Sentinello / Civillina, up to the top of the Sentinello, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.1 km, 470 m up and 0 m down, 1 h 25, between 467 m and 936 m (UM.PASUBIO on Outdooractive). There and back on the same path: 4.2 km, 470 m up and 470 m down; about 3 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Sentiero del Sentinello” (Outdooractive tour 809254052, with figures, directions and line)",
+          "Comune di Recoaro Terme: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some rocky stretches of the mule track can be slippery: wear shoes with a good grip and keep your dog close","Keep out of the wartime shelters and caverns: some structures are unstable, as the board warns"],
+      terrainType: "Wartime mule track and ridge path",
+      shadeDescription: "Shaded almost all the way in the wood; the ridge and the posts at the top are open to the view.",
+      terrainDescription: "A panoramic climb on the historic mule track of the Val d’Agno to the Monte Civillina ridge. Built in the First World War behind the fortified line, it passes shelters and cavern gun posts that show how a defensive line of 1915–18 was organised. At the top, by the remains of trenches, huts and artillery posts, the observatory looks north over the Piccole Dolomiti, the Pasubio and the Novegno.",
+      waterDescription: "There are no fountains on the climb, as the board notes: carry water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at Contrà Retassene: 2.1 km and 470 m of climb one way to the Sentinello, 1 h 25 as UM.PASUBIO lists, and the same way back, about 3 h in all by ORMA’s estimate. Start early in summer; binoculars are worth bringing for the view from the top.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Sentiero del Sentinello (Outdooractive)", url: "https://www.outdooractive.com/it/r/809254052" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.69006, lng: 11.273516, label: "Contrà Retassene above Bonomini, where the Sentinello mule track begins, the published start" },
+      desc: "A Great War mule track from Contrà Retassene above Recoaro Terme, past caverns and gun posts to the top of the Sentinello on the Monte Civillina ridge, and back the same way. 4.2 km, about 3 h."
+    },
+    'veneto-sentiero-della-lora': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Sentiero della Lora - Sentiero CAI 110”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives the same way back (“Rientro sullo stesso percorso”): 4.4 km, 457 m up and down, about 3 h measured by ORMA (DIN 33466). Commune: Recoaro Terme for the whole line (only barking and dog-mess rules found). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none (a few metres of service road by the hut). Board grade T2; OSM marks the whole path mountain_hiking (T2): caution line. High point 1,716 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Cesare Battisti (La Gazza) – Passo della Lora (Recoaro Terme, Piccole Dolomiti)",
+      distance: 4.4,
+      elevation: 457,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from the Rifugio Cesare Battisti to the Passo della Lora (2.2 km, 457 m up, 1 h 25), and gives the same way back. ORMA draws it there and back on the same path: 4.4 km with 457 m up and 457 m down. The time, about 3 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Cesare Battisti (about 1,265 m) at La Gazza, above Recoaro Terme, the start UM.PASUBIO gives.",
+        "sequence": "Take CAI path 110: cross the first meadow and start up the zigzags. The path is at first in the wood, which soon gives way to clearings and mountain pines; it climbs in regular zigzags towards the crest of the chain, with the view opening over the Vicenza plain and the vertical walls of the eastern side. Past the last zigzags, at about 1,700 m, it reaches the Passo della Lora (Passo Tre Croci, about 1,716 m), a viewpoint over the summit chain of the Piccole Dolomiti, the Lessinia and the Valle dell’Agno. Come back the same way.",
+        "switches": "CAI path 110 from the Rifugio Cesare Battisti across the first meadow; zigzags through the wood and then the mountain pines; last zigzags to the Passo della Lora; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Sentiero della Lora - Sentiero CAI 110 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809418262",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 110 or the Passo della Lora): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from The Rifugio Cesare Battisti at La Gazza above Recoaro Terme, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Cesare Battisti, follow CAI path 110 up to the Passo della Lora, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.2 km, 457 m up and 0 m down, 1 h 25, between 1,259 m and 1,716 m (UM.PASUBIO on Outdooractive). There and back on the same path: 4.4 km, 457 m up and 457 m down; about 3 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Sentiero della Lora - Sentiero CAI 110” (Outdooractive tour 809418262, with figures, directions and line)",
+          "Comune di Recoaro Terme: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole path is a mountain path (T2 on OSM) with a steady, steep climb in zigzags: wear proper boots and keep your dog close on the way down","Above the wood the path is open among mountain pines: on a hot day start early and carry plenty of water for your dog","Avoid the path when bad weather is forecast, as the board advises"],
+      terrainType: "CAI mountain path through wood and mountain pines",
+      shadeDescription: "Shaded only at first in the wood; most of the climb is open among mountain pines.",
+      terrainDescription: "A panoramic path on the eastern side of the Piccole Dolomiti. From the Rifugio Cesare Battisti it starts in the wood, which soon gives way to clearings and mountain pines, and climbs in regular zigzags towards the crest of the Carega chain, with the Vicenza plain, the sheer eastern walls and the rock spires of the group coming into view. From the Passo della Lora, or Passo Tre Croci, the view reaches the summit chain of the Piccole Dolomiti, the Lessinia and the Valle dell’Agno.",
+      waterDescription: "The Rifugio Cesare Battisti, at the start, serves food and drink when it is open; there is no water on the path. Carry water and a bowl for your dog.",
+      dogNotes: "No local lead rule was found for this walk; keep your dog under control as the national rule asks, and on a lead near grazing cows and other walkers.",
+      tips: "Start at the Rifugio Cesare Battisti at La Gazza: 2.2 km and 457 m of climb one way to the Passo della Lora, 1 h 25 as UM.PASUBIO lists, and the same way back, about 3 h in all by ORMA’s estimate. Check the hut’s opening days before you go.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Sentiero della Lora - Sentiero CAI 110 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809418262" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.697358, lng: 11.151999, label: "The Rifugio Cesare Battisti at La Gazza above Recoaro Terme, the published start" },
+      desc: "A panoramic CAI path from the Rifugio Cesare Battisti above Recoaro Terme, in zigzags through the wood and the mountain pines up to the Passo della Lora on the Carega chain, and back the same way. 4.4 km, about 3 h."
+    },
+    'veneto-sentiero-di-malga-ronchetta': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Sentiero di Malga Ronchetta - Sentiero CAI 411”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives the same way back (“Rientro per lo stesso sentiero”; another way down is only suggested): 10.0 km, 766 m up and down (696 + 70), about 5 h 20 measured by ORMA (DIN 33466). Communes: Valli del Pasubio for most of the line (2021 ordinance: lead on all paths; owner 30 Nov 2026: lead line), Schio at the Busa del Novegno (no rule beyond the national one). No park; Natura 2000 IT3210040 rules add no dog rule. Roads: none (a few metres of the Strada del Xomo crossed at the start). Board grade T2; OSM marks about 4.2 km each way mountain_hiking (T2): caution line. The page’s note to take the road to the malga after heavy snow is a bad-weather fallback, not a route option. High point 1,546 m. Shares 13% of its line with the Malga Pianeti – Malga Ronchetta walk built here. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monumento di Vallortigara – Malga Ronchetta – Busa del Novegno (Valli del Pasubio and Schio, Monte Novegno)",
+      distance: 10,
+      elevation: 766,
+      hours: '5.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes this path one way on Outdooractive, from the Vallortigara memorial to the Busa del Novegno (5 km, 696 m up and 70 m down, 2 h 45), with the way back on the same path. ORMA draws it there and back: 10 km with 766 m up and 766 m down (the published up and down added). The time, about 5 h 20, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Vallortigara memorial (about 885 m), on the road to the Passo Xomo above Valli del Pasubio, the start UM.PASUBIO gives.",
+        "sequence": "Take CAI path 411 onto the old wartime mule track and climb through the wood of beech and fir, in zigzags in places. Out of the wood, the path reaches the pastures of Malga Ronchetta (about 1,319 m). Go on along CAI 411 to the Busa del Novegno (about 1,521 m), a wide open hollow under the Novegno summits, good for a rest. Come back the same way.",
+        "switches": "CAI path 411 from the Vallortigara memorial up the old mule track; through the beech and fir wood; out of the wood to Malga Ronchetta; on to the Busa del Novegno; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Sentiero di Malga Ronchetta - Sentiero CAI 411 (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/809460109",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 411, Malga Ronchetta or the Busa del Novegno): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from The Vallortigara memorial (about 885 m) on the Passo Xomo road, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Vallortigara memorial, follow CAI path 411 past Malga Ronchetta to the Busa del Novegno, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.7 (OSM nodes 463430954).",
+        elevation: "Official one way: 5 km, 696 m up and 70 m down, 2 h 45, between 890 m and 1,546 m (UM.PASUBIO on Outdooractive). There and back on the same path: 10 km, 766 m up and 766 m down; about 5 h 20 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Sentiero di Malga Ronchetta - Sentiero CAI 411” (Outdooractive tour 809460109, with figures, directions and line)",
+          "Comune di Valli del Pasubio: a municipal ordinance requires dogs on a lead on all paths (“al guinzaglio lungo tutti i sentieri”), as the mayor recalled in May 2021 (AltoVicentinOnline and L’Eco Vicentino); the ordinance’s own text is not online (owner, 30 November 2026: build with a lead line)",
+          "Comune di Schio, Regolamento di polizia urbana (DCC 10/2021), Art. 44: dogs in public places follow the national rules; no further lead or ban rule",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the path is a mountain path (T2 on OSM), steep and exposed in places: wear proper boots and keep your dog close","Cows graze around Malga Ronchetta and the Busa del Novegno in summer: keep your dog on a lead and give the herd room","In fog or strong wind visibility on the Novegno drops fast: check the forecast, and after heavy snowfall do not go beyond the malga, as the board advises"],
+      terrainType: "Old mule track and CAI mountain path",
+      shadeDescription: "Mostly in beech and fir woods; the pastures of Malga Ronchetta and the Busa del Novegno are open.",
+      terrainDescription: "A long climb up the south-west side of the Monte Novegno massif on CAI path 411. An old wartime mule track climbs through woods of conifers and beech, which give way to the clearings and pastures around Malga Ronchetta; the path then goes on to the Busa del Novegno, a wide, open hollow with views over the valley and the surrounding mountains.",
+      waterDescription: "OSM marks a drinking-water point on the line. Malga Ronchetta and the Malga Busa Novegno sometimes serve lunch, but not always: carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: a Valli del Pasubio ordinance requires one on all paths in the commune.",
+      tips: "Start at the Vallortigara memorial: 5 km and 696 m of climb one way to the Busa del Novegno, 2 h 45 as UM.PASUBIO lists, and the same way back, about 5 h 20 in all by ORMA’s estimate. Check whether the summer farms are open before counting on lunch.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Sentiero di Malga Ronchetta - Sentiero CAI 411 (Outdooractive)", url: "https://www.outdooractive.com/it/r/809460109" },
+        { label: "AltoVicentinOnline, 11 May 2021: the Valli del Pasubio mayor on the lead ordinance", url: "https://www.altovicentinonline.it/cronaca/a-valli-un-cane-senza-guinzaglio-azzanna-e-uccide-una-capriola-gravida-lappello-del-sindaco/" },
+        { label: "L’Eco Vicentino, May 2021: the Valli del Pasubio lead ordinance", url: "https://www.ecovicentino.it/schio/valli-del-pasubio/cane-senza-guinzaglio-insegue-e-uccide-una-femmina-gravida-di-capriolo/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.756456, lng: 11.281654, label: "The Vallortigara memorial (about 885 m) on the Passo Xomo road, the published start" },
+      desc: "A long climb on the south-west side of Monte Novegno, from the Vallortigara memorial up an old mule track through the woods to Malga Ronchetta and the open Busa del Novegno, and back the same way. 10 km, about 5 h 20."
+    },
+    'feltre-cai-resistenza': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // CAI Dolomiti Bellunesi (Feltre) on Outdooractive: “Percorso della Resistenza”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop with a short stem, as the board draws it: the first and last 500 m are the same paved lane from the pass (7% of the line each way, a lollipop). Commune: Sovramonte for the whole line (no police or animal regulation with a lead or ban rule found online). Inside the Parco Nazionale Dolomiti Bellunesi (Regolamento, Art. 26 c. 2 c: dogs on a lead, banned only in zone A; the line is in zones B and C on Tavola 20, far from any zone A): lead line. Natura 2000 IT3230083: Veneto measures add no dog rule. Roads: 46 m of the Via Croce d’Aune (secondary) crossed at the pass; lanes 13% (the lane towards the Rifugio Dal Piaz and the concrete road down the Vallone di Aune). Board grade T2; OSM marks about 1.4 km mountain_hiking (T2): caution line. Source: CAI Dolomiti Bellunesi on Outdooractive (Vette Feltrine loops in scope, owner 16 Nov 2026). High point 1,476 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 97% and 97%.
+      area: "Passo Croce d’Aune – Col dei Cavai – Pra’ de Sora – Vallone di Aune (Sovramonte, Vette Feltrine)",
+      distance: 7,
+      elevation: 590,
+      hours: '2.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop, as CAI Dolomiti Bellunesi draws it: from the Passo Croce d’Aune up over the Col dei Cavai and down through the Vallone di Aune, back on an old mule track; the first and last 500 m are the same paved lane from the pass (7 km, 590 m up and down, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo Croce d’Aune (about 1,015 m), above Pedavena and Feltre, by the Albergo Ristorante Croce d’Aune, the start CAI Feltre gives.",
+        "sequence": "Follow the paved lane north towards the Rifugio Dal Piaz. Past the CAI signs by an old fountain, enter the wood; after about half an hour you reach a viewpoint facing west (CAI sign), where the steeper climb begins on a wide path. At about 1,390 m a wooden frog sculpture stands by a window on the Rifugio Dal Piaz and the western Vette Feltrine. Here start along the Col dei Cavai, heading east on the wide, stony path, then bear left (north) and right again; the ground turns to earth, and after about 5 minutes you reach the highest point (about 1,480 m). Leave CAI path 801 and go left at a white-and-blue waymark on a tree with two orange bands. A short level stretch leads to the ruins of an old farm complex and a Second World War “stol”; then descend, gently at first and more steeply later, through a lovely wood past more ruined houses and casere towards the Vallone di Aune. At about 1,260 m, at Pra’ de Sora (wooden signs), the path becomes a grassy, then gravel road; a few minutes on, on the left, stands an 18th-century stepped barn (about 1,154 m). Join the concrete road down the Vallone towards Aune and follow it down, steep in places, to about 880 m, where wooden signs on the left point to Croce d’Aune. The last 1.5 km, with about 60 m of climb, follow an old mule track through the wood back to the lane, and down the lane you came up to the pass, in about half an hour.",
+        "switches": "Paved lane north towards the Rifugio Dal Piaz; into the wood past the old fountain; west-facing viewpoint; wooden frog at about 1,390 m; east along the Col dei Cavai to the high point; left off path 801 at the white-and-blue waymark; ruins and wartime stol; down through the wood to Pra’ de Sora; past the stepped barn; concrete road down the Vallone di Aune; left at about 880 m on the old mule track to the lane, and down it to Croce d’Aune.",
+        "sources": [
+          {
+            "label": "CAI Dolomiti Bellunesi, Percorso della Resistenza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/801502923",
+            "authority": "CAI Dolomiti Bellunesi",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo on the Percorso della Resistenza: the Col dei Cavai path, the ruined casere or the stepped barn): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The Passo Croce d’Aune above Feltre, as CAI Dolomiti Bellunesi (Feltre) on Outdooractive publishes it; the stored line is drawn on 27 OSM ways along the published line, 7 km, with 97% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Passo Croce d’Aune, follow the lane north to the CAI signs, path 801 up to the Col dei Cavai, then the white-and-blue waymarked path down to Pra’ de Sora and the Vallone di Aune, and the old mule track back to Croce d’Aune.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.4, km 0.4, km 1.1 (OSM nodes 3580674867, 12703102446, 4907272042).",
+        elevation: "Official: 7 km loop, 590 m up and down, 2:45 h, T2, between 968 m near Aune and 1,476 m on the Col dei Cavai (CAI Dolomiti Bellunesi on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Dolomiti Bellunesi, “Percorso della Resistenza” (Outdooractive tour 801502923, with figures, directions and line)",
+          "Parco Nazionale Dolomiti Bellunesi, Regolamento del Parco, Art. 26 c. 2 lett. c (Decreto 10.6.2021, G.U. n. 163 of 9.7.2021): dogs are allowed on a lead, “tranne che nelle zone A”; the line is in zones B and C of the park’s zoning map (Tavola 20), far from any zone A",
+          "Comune di Sovramonte: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Natura 2000 IT3230083 Dolomiti Feltrine e Bellunesi: Veneto conservation measures (DGR 786/2016, Art. 99) add no dog rule for walkers beyond the national one",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["OSM marks about 1.4 km as a mountain path (T2), with a steep, stony climb to the Col dei Cavai and a steep concrete road down the Vallone di Aune: wear proper shoes","The first stretch is on the paved lane from the pass, open to cars going up to the Rifugio Dal Piaz: keep your dog on a short lead there","The whole walk is in the Dolomiti Bellunesi National Park: dogs must be on a lead"],
+      terrainType: "Woodland paths, old mule tracks and a short paved and concrete road",
+      shadeDescription: "Mostly in the wood; the Col dei Cavai and the meadows of Pra’ de Sora are open.",
+      terrainDescription: "A technically easy loop of medium effort on the southern slopes of the Vette Feltrine, inside the Dolomiti Bellunesi National Park, on old shepherds’ paths, past the ruins of old casere and along the paths of the local partisan Resistance. Wooden sculptures by local artists line the way, and the descent passes fine examples of “stalle a gradoni”, stepped barns with a distinctive roof, a building type unique in the Italian Alps.",
+      waterDescription: "OSM marks drinking fountains near the pass, among them the old fountain by the CAI signs at the start; the Albergo Ristorante Croce d’Aune is at the start. Carry water and a bowl for your dog on the climb.",
+      dogNotes: "The whole walk is in the Dolomiti Bellunesi National Park, where dogs must be on a lead.",
+      tips: "Park at the Passo Croce d’Aune: 7 km round with 590 m of climb, 2 h 45. Look out for the wooden sculptures on the climb and the 18th-century stepped barn below Pra’ de Sora.",
+      sourceLinks: [
+        { label: "CAI Dolomiti Bellunesi, Percorso della Resistenza (Outdooractive)", url: "https://www.outdooractive.com/it/r/801502923" },
+        { label: "Parco Nazionale Dolomiti Bellunesi, Regolamento del Parco (PDF), Art. 26", url: "https://www.dolomitipark.it/wp-content/uploads/2021/07/Regolamento-PNDB_GU-n.163_20210709.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.061957, lng: 11.829466, label: "The Passo Croce d’Aune above Feltre, the published start" },
+      desc: "A loop on the southern slopes of the Vette Feltrine from the Passo Croce d’Aune, over the Col dei Cavai and down past ruined casere and an old stepped barn through the Vallone di Aune, with dogs on a lead in the national park. 7 km, about 2 h 45."
+    },
+    'feltre-castelli-perduti': {
+      // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-veneto-1: UM.PASUBIO, CAI Dolomiti Bellunesi and Dolomiti Bellunesi park walks, built with their route map).
+      // the Dolomiti Bellunesi National Park on its own website: “Il sentiero dei castelli perduti”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the park’s own line (KML) runs, drawn on OSM with the park’s ~20 m side trip to an information panel at km 4.3 left off (owner, 5 Nov 2026). Commune: San Gregorio nelle Alpi for the whole line (Regolamento comunale per il benessere degli animali 2023, Art. 22: lead in all public areas): lead line. Outside the national park and Natura 2000 (one of the park’s “Due passi alle porte del Parco” walks). Roads: no tertiary or bigger road; quiet village lanes about 38% (Roncoi di Fuori and the Strada comunale di Roncoi di Dentro), forest tracks 56%: mostly woods. Park grade T (Turistico); OSM tags no T2. Figures from the park (6 km, 250 m, 2 h); directions written from the park’s line and OSM, as the page gives none (owner, 5 Nov 2026). Season March–October as the park gives it. High point 850 m. Photo: none on Commons or Mapillary near the loop; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Balest – Roncoi di Fuori – Roncoi di Dentro (San Gregorio nelle Alpi, Monte Pizzocco)",
+      distance: 5.9,
+      elevation: 250,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the Dolomiti Bellunesi National Park draws it: from Case Balest round the hamlets of Roncoi and back (6 km, 250 m, 2 h). The park’s line also makes a ~20 m side trip to an information panel off the path, which is not drawn.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Case Balest, Roncoi di Dentro, above San Gregorio nelle Alpi: from San Gregorio follow the signs for Roncoi di Dentro, as the park describes.",
+        "sequence": "From Case Balest follow the dirt track east through the wood for about 1.4 km to a fountain. Take the lanes down to Roncoi di Fuori, with the Ligont camper area, its fountains and the park’s board “Alle pendici del Monte Pizzocco” (about km 3.4). Follow the Strada comunale di Roncoi di Dentro to Roer and Fontanelle, with another fountain (about km 4.0), then path 851 past a wayside shrine (about km 4.4), and the forest tracks north-east back to Case Balest.",
+        "switches": "Dirt track east from Case Balest to a fountain; lanes down to Roncoi di Fuori and the Ligont camper area; Strada comunale di Roncoi di Dentro to Roer and Fontanelle; path 851 past a wayside shrine; forest tracks north-east back to Case Balest.",
+        "sources": [
+          {
+            "label": "Parco Nazionale Dolomiti Bellunesi, Il sentiero dei castelli perduti (the park’s line, directions written from it and OSM)",
+            "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
+            "authority": "Ente Parco Nazionale Dolomiti Bellunesi",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo on the Sentiero dei castelli perduti: the forest track or the hamlets of Roncoi under Monte Pizzocco): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from Case Balest at Roncoi di Dentro, above San Gregorio nelle Alpi, as the Dolomiti Bellunesi National Park on its own website publishes it; the stored line is drawn on 10 OSM ways along the published line, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Case Balest, follow the forest track east, the lanes down to Roncoi di Fuori, the Strada comunale di Roncoi di Dentro to Fontanelle, path 851 and the forest tracks back to Case Balest.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.8, km 1.6, km 3.2, km 3.3 (OSM nodes 11050990512, 11050989215, 7816978144, 7816978136).",
+        elevation: "Official: 6 km loop, 250 m of climb, 2 h, grade T (Turistico), between 640 m and 850 m (Parco Nazionale Dolomiti Bellunesi)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale Dolomiti Bellunesi, “Il sentiero dei castelli perduti” (the park’s walk page, with figures, and its KML line)",
+          "Comune di San Gregorio nelle Alpi, Regolamento comunale per il benessere degli animali (2023), Art. 22: dogs on a lead in all public areas, with a muzzle where needed; Art. 24: pick up after your dog and carry bags",
+          "Outside the Parco Nazionale Dolomiti Bellunesi and any Natura 2000 site (a “Due passi alle porte del Parco” walk)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Over a third of the loop is on quiet village lanes in Roncoi: keep your dog on a short lead there"],
+      terrainType: "Forest tracks and quiet village lanes",
+      shadeDescription: "Mostly in the wood on the forest tracks; the lanes through the hamlets are open.",
+      terrainDescription: "A walk at the gates of the national park, round the hamlets of Roncoi at the foot of Monte Pizzocco. It runs on a glacial terrace formed about 16,000 years ago, when the Piave glacier was melting and its water left debris between the valley side and the retreating ice. Prehistoric fortifications four thousand years old, ways used by the Romans and old watchtowers lie here, in places now deep in the woods where archaeologists have found very old traces of people.",
+      waterDescription: "OSM marks several drinking fountains on the line: on the forest track, at Roncoi di Fuori and at Fontanelle.",
+      dogNotes: "Keep your dog on a lead: San Gregorio nelle Alpi’s animal regulation requires one in all public areas, and asks you to pick up after your dog.",
+      tips: "Start at Case Balest, Roncoi di Dentro: 6 km round with 250 m of climb, about 2 h, from March to October as the park suggests. Bring bags: San Gregorio asks you to pick up after your dog.",
+      sourceLinks: [
+        { label: "Parco Nazionale Dolomiti Bellunesi, Il sentiero dei castelli perduti", url: "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/" },
+        { label: "Comune di San Gregorio nelle Alpi, Regolamento comunale per il benessere degli animali (PDF), Art. 22", url: "https://comune.sangregorionellealpi.bl.it/wp-content/uploads/2023/10/96_allegato_RegolamentoBenessereanimali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.12874, lng: 12.03595, label: "Case Balest at Roncoi di Dentro, above San Gregorio nelle Alpi, the published start" },
+      desc: "A loop at the gates of the Dolomiti Bellunesi park round the hamlets of Roncoi, at the foot of Monte Pizzocco, on forest tracks and quiet lanes past the sites of prehistoric fortifications and old watchtowers. 6 km, about 2 h."
     }
   };
 

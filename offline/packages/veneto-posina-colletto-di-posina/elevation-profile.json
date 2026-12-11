@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-posina-colletto-di-posina",
+  "distanceKm": 5.4,
+  "ascentM": 537,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 536
+    },
+    {
+      "km": 0.2,
+      "elev": 531
+    },
+    {
+      "km": 0.4,
+      "elev": 589
+    },
+    {
+      "km": 0.8,
+      "elev": 684
+    },
+    {
+      "km": 1.3,
+      "elev": 782
+    },
+    {
+      "km": 1.6,
+      "elev": 840
+    },
+    {
+      "km": 2,
+      "elev": 878
+    },
+    {
+      "km": 2.5,
+      "elev": 1010
+    },
+    {
+      "km": 2.7,
+      "elev": 1056
+    },
+    {
+      "km": 2.8,
+      "elev": 1017
+    },
+    {
+      "km": 3.2,
+      "elev": 893
+    },
+    {
+      "km": 3.6,
+      "elev": 836
+    },
+    {
+      "km": 4,
+      "elev": 783
+    },
+    {
+      "km": 4.5,
+      "elev": 711
+    },
+    {
+      "km": 4.9,
+      "elev": 612
+    },
+    {
+      "km": 5.3,
+      "elev": 535
+    },
+    {
+      "km": 5.4,
+      "elev": 536
+    }
+  ]
+}

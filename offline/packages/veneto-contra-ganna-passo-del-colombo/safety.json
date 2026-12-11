@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-contra-ganna-passo-del-colombo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 750,
+    "highestPointM": 1390,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.801215,
+    "lng": 11.234636,
+    "label": "Contrà Ganna on the Posina–Passo della Borcola road, just before the old school, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8050274,
+      "lng": 11.2321178,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks about 1.6 km of the path each way as a mountain path (T2), steep above 1,082 m with many small zigzags and an old landslide to cross: wear proper boots and take the descent slowly with your dog.",
+    "At the fork at 1,082 m keep right for the Passo del Colombo: the branch straight on, the “sentiero dei giassi”, is not maintained.",
+    "The path climbs through the hamlets of Lambre and Ganna: keep your dog close and out of the yards and gardens, as the board asks.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Contrà Ganna to the Passo del Colombo (CAI 505)": "Da Contrà Ganna al Passo del Colombo (sentiero CAI 505)",
+    "Contrà Ganna on the Posina–Passo della Borcola road, just before the old school, the published start": "Contrà Ganna sulla strada Posina–Passo della Borcola, poco prima dell’ex scuola, la partenza indicata",
+    "OSM marks about 1.6 km of the path each way as a mountain path (T2), steep above 1,082 m with many small zigzags and an old landslide to cross: wear proper boots and take the descent slowly with your dog.": "OSM segna circa 1,6 km del sentiero, a ogni passaggio, come sentiero di montagna (T2), ripido sopra quota 1082 m con numerosi tornantini e i depositi di una frana da attraversare: usa scarponi e affronta la discesa con calma insieme al cane.",
+    "At the fork at 1,082 m keep right for the Passo del Colombo: the branch straight on, the “sentiero dei giassi”, is not maintained.": "Al bivio a quota 1082 m tieni la destra per il Passo del Colombo: il ramo diritto, il “sentiero dei giassi”, non è manutenuto.",
+    "The path climbs through the hamlets of Lambre and Ganna: keep your dog close and out of the yards and gardens, as the board asks.": "Il sentiero attraversa le contrade di Lambre e Ganna: tieni il cane vicino e fuori da cortili e orti, come chiede l’ente."
+  }
+}
