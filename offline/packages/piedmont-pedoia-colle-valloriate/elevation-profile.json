@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pedoia-colle-valloriate",
+  "distanceKm": 8,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1089
+    },
+    {
+      "km": 0.6,
+      "elev": 1121
+    },
+    {
+      "km": 1.2,
+      "elev": 1160
+    },
+    {
+      "km": 1.9,
+      "elev": 1190
+    },
+    {
+      "km": 2.4,
+      "elev": 1235
+    },
+    {
+      "km": 3.1,
+      "elev": 1295
+    },
+    {
+      "km": 3.3,
+      "elev": 1307
+    },
+    {
+      "km": 3.6,
+      "elev": 1292
+    },
+    {
+      "km": 4.2,
+      "elev": 1264
+    },
+    {
+      "km": 4.7,
+      "elev": 1305
+    },
+    {
+      "km": 5.3,
+      "elev": 1261
+    },
+    {
+      "km": 6,
+      "elev": 1179
+    },
+    {
+      "km": 6.6,
+      "elev": 1174
+    },
+    {
+      "km": 7.1,
+      "elev": 1113
+    },
+    {
+      "km": 7.8,
+      "elev": 1110
+    },
+    {
+      "km": 8,
+      "elev": 1089
+    }
+  ]
+}

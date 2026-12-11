@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-laino-bocchetta-di-colonno",
+  "distanceKm": 13.2,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 700
+    },
+    {
+      "km": 1,
+      "elev": 835
+    },
+    {
+      "km": 2,
+      "elev": 903
+    },
+    {
+      "km": 3,
+      "elev": 1002
+    },
+    {
+      "km": 4,
+      "elev": 1100
+    },
+    {
+      "km": 5.1,
+      "elev": 1162
+    },
+    {
+      "km": 6,
+      "elev": 1267
+    },
+    {
+      "km": 6.6,
+      "elev": 1323
+    },
+    {
+      "km": 6.9,
+      "elev": 1289
+    },
+    {
+      "km": 7.9,
+      "elev": 1194
+    },
+    {
+      "km": 8.9,
+      "elev": 1122
+    },
+    {
+      "km": 9.9,
+      "elev": 1050
+    },
+    {
+      "km": 10.9,
+      "elev": 936
+    },
+    {
+      "km": 11.9,
+      "elev": 865
+    },
+    {
+      "km": 12.9,
+      "elev": 720
+    },
+    {
+      "km": 13.2,
+      "elev": 700
+    }
+  ]
+}

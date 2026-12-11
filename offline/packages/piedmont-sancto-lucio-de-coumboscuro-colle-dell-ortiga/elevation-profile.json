@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sancto-lucio-de-coumboscuro-colle-dell-ortiga",
+  "distanceKm": 7.6,
+  "ascentM": 763,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1005
+    },
+    {
+      "km": 0.6,
+      "elev": 1116
+    },
+    {
+      "km": 1.2,
+      "elev": 1251
+    },
+    {
+      "km": 1.8,
+      "elev": 1359
+    },
+    {
+      "km": 2.3,
+      "elev": 1496
+    },
+    {
+      "km": 2.9,
+      "elev": 1570
+    },
+    {
+      "km": 3.5,
+      "elev": 1654
+    },
+    {
+      "km": 3.8,
+      "elev": 1768
+    },
+    {
+      "km": 4,
+      "elev": 1729
+    },
+    {
+      "km": 4.6,
+      "elev": 1578
+    },
+    {
+      "km": 5.1,
+      "elev": 1522
+    },
+    {
+      "km": 5.7,
+      "elev": 1407
+    },
+    {
+      "km": 6.3,
+      "elev": 1274
+    },
+    {
+      "km": 6.9,
+      "elev": 1163
+    },
+    {
+      "km": 7.5,
+      "elev": 1021
+    },
+    {
+      "km": 7.6,
+      "elev": 1005
+    }
+  ]
+}

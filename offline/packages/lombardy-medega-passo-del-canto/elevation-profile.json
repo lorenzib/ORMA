@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-medega-passo-del-canto",
+  "distanceKm": 8,
+  "ascentM": 554,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 363
+    },
+    {
+      "km": 0.2,
+      "elev": 334
+    },
+    {
+      "km": 0.6,
+      "elev": 377
+    },
+    {
+      "km": 1.2,
+      "elev": 443
+    },
+    {
+      "km": 1.8,
+      "elev": 519
+    },
+    {
+      "km": 2.4,
+      "elev": 618
+    },
+    {
+      "km": 3,
+      "elev": 757
+    },
+    {
+      "km": 3.7,
+      "elev": 838
+    },
+    {
+      "km": 3.8,
+      "elev": 843
+    },
+    {
+      "km": 4.2,
+      "elev": 833
+    },
+    {
+      "km": 4.8,
+      "elev": 787
+    },
+    {
+      "km": 5.4,
+      "elev": 672
+    },
+    {
+      "km": 6,
+      "elev": 569
+    },
+    {
+      "km": 6.6,
+      "elev": 466
+    },
+    {
+      "km": 7.2,
+      "elev": 397
+    },
+    {
+      "km": 7.8,
+      "elev": 337
+    },
+    {
+      "km": 8,
+      "elev": 363
+    }
+  ]
+}

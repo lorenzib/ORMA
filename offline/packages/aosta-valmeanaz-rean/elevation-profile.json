@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-valmeanaz-rean",
+  "distanceKm": 3,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 573
+    },
+    {
+      "km": 0.2,
+      "elev": 645
+    },
+    {
+      "km": 0.5,
+      "elev": 700
+    },
+    {
+      "km": 0.7,
+      "elev": 743
+    },
+    {
+      "km": 0.9,
+      "elev": 773
+    },
+    {
+      "km": 1.1,
+      "elev": 832
+    },
+    {
+      "km": 1.4,
+      "elev": 898
+    },
+    {
+      "km": 1.5,
+      "elev": 933
+    },
+    {
+      "km": 1.6,
+      "elev": 915
+    },
+    {
+      "km": 1.8,
+      "elev": 855
+    },
+    {
+      "km": 2,
+      "elev": 776
+    },
+    {
+      "km": 2.2,
+      "elev": 762
+    },
+    {
+      "km": 2.5,
+      "elev": 708
+    },
+    {
+      "km": 2.7,
+      "elev": 659
+    },
+    {
+      "km": 2.9,
+      "elev": 592
+    },
+    {
+      "km": 3,
+      "elev": 573
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lora-alpe-sparavera",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.1,
+    "ascentM": 470,
+    "highestPointM": 1055,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 45.699566,
+    "lng": 8.217266,
+    "label": "Lora, Ailoche, where waymarked path H06 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 290 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Sparavera from Lora": "Da Lora all’Alpe Sparavera",
+    "Lora, Ailoche, where waymarked path H06 starts": "Lora, Ailoche, dove parte il sentiero H06",
+    "The path crosses or follows a road for about 290 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 290 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

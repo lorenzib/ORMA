@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-di-crinco-rifugio-bugone",
+  "distanceKm": 5.6,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1180
+    },
+    {
+      "km": 0.5,
+      "elev": 1160
+    },
+    {
+      "km": 0.9,
+      "elev": 1152
+    },
+    {
+      "km": 1.4,
+      "elev": 1152
+    },
+    {
+      "km": 1.7,
+      "elev": 1169
+    },
+    {
+      "km": 2.2,
+      "elev": 1137
+    },
+    {
+      "km": 2.6,
+      "elev": 1111
+    },
+    {
+      "km": 2.8,
+      "elev": 1104
+    },
+    {
+      "km": 3,
+      "elev": 1111
+    },
+    {
+      "km": 3.4,
+      "elev": 1136
+    },
+    {
+      "km": 3.8,
+      "elev": 1150
+    },
+    {
+      "km": 4,
+      "elev": 1184
+    },
+    {
+      "km": 4.3,
+      "elev": 1152
+    },
+    {
+      "km": 4.7,
+      "elev": 1152
+    },
+    {
+      "km": 5.1,
+      "elev": 1160
+    },
+    {
+      "km": 5.5,
+      "elev": 1172
+    },
+    {
+      "km": 5.6,
+      "elev": 1180
+    }
+  ]
+}

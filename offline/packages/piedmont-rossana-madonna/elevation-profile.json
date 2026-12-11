@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rossana-madonna",
+  "distanceKm": 4.8,
+  "ascentM": 418,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 536
+    },
+    {
+      "km": 0.1,
+      "elev": 535
+    },
+    {
+      "km": 0.4,
+      "elev": 574
+    },
+    {
+      "km": 0.7,
+      "elev": 643
+    },
+    {
+      "km": 1.1,
+      "elev": 671
+    },
+    {
+      "km": 1.5,
+      "elev": 755
+    },
+    {
+      "km": 1.8,
+      "elev": 826
+    },
+    {
+      "km": 2.2,
+      "elev": 884
+    },
+    {
+      "km": 2.4,
+      "elev": 932
+    },
+    {
+      "km": 2.5,
+      "elev": 908
+    },
+    {
+      "km": 2.9,
+      "elev": 855
+    },
+    {
+      "km": 3.3,
+      "elev": 774
+    },
+    {
+      "km": 3.6,
+      "elev": 686
+    },
+    {
+      "km": 4,
+      "elev": 623
+    },
+    {
+      "km": 4.4,
+      "elev": 604
+    },
+    {
+      "km": 4.7,
+      "elev": 539
+    },
+    {
+      "km": 4.8,
+      "elev": 536
+    }
+  ]
+}

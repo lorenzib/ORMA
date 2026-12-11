@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-borno-sentiero-degli-abeti-rossi",
+  "distanceKm": 5.3,
+  "ascentM": 386,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 886
+    },
+    {
+      "km": 0.4,
+      "elev": 931
+    },
+    {
+      "km": 0.8,
+      "elev": 989
+    },
+    {
+      "km": 1.2,
+      "elev": 1028
+    },
+    {
+      "km": 1.6,
+      "elev": 1088
+    },
+    {
+      "km": 2.1,
+      "elev": 1119
+    },
+    {
+      "km": 2.4,
+      "elev": 1174
+    },
+    {
+      "km": 2.8,
+      "elev": 1198
+    },
+    {
+      "km": 2.9,
+      "elev": 1210
+    },
+    {
+      "km": 3.3,
+      "elev": 1183
+    },
+    {
+      "km": 3.6,
+      "elev": 1174
+    },
+    {
+      "km": 4,
+      "elev": 1099
+    },
+    {
+      "km": 4.4,
+      "elev": 1031
+    },
+    {
+      "km": 4.8,
+      "elev": 976
+    },
+    {
+      "km": 5.2,
+      "elev": 923
+    },
+    {
+      "km": 5.3,
+      "elev": 911
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-moncolombone-madonna-della-neve",
+  "distanceKm": 5.2,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 561
+    },
+    {
+      "km": 0.4,
+      "elev": 585
+    },
+    {
+      "km": 0.8,
+      "elev": 633
+    },
+    {
+      "km": 1.2,
+      "elev": 720
+    },
+    {
+      "km": 1.6,
+      "elev": 806
+    },
+    {
+      "km": 2,
+      "elev": 907
+    },
+    {
+      "km": 2.4,
+      "elev": 1016
+    },
+    {
+      "km": 2.6,
+      "elev": 1091
+    },
+    {
+      "km": 2.7,
+      "elev": 1064
+    },
+    {
+      "km": 3.1,
+      "elev": 938
+    },
+    {
+      "km": 3.5,
+      "elev": 832
+    },
+    {
+      "km": 3.9,
+      "elev": 754
+    },
+    {
+      "km": 4.3,
+      "elev": 664
+    },
+    {
+      "km": 4.7,
+      "elev": 602
+    },
+    {
+      "km": 5.1,
+      "elev": 571
+    },
+    {
+      "km": 5.2,
+      "elev": 561
+    }
+  ]
+}

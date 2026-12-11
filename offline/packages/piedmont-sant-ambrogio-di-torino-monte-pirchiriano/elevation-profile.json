@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sant-ambrogio-di-torino-monte-pirchiriano",
+  "distanceKm": 6.2,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 359
+    },
+    {
+      "km": 0.5,
+      "elev": 454
+    },
+    {
+      "km": 0.9,
+      "elev": 568
+    },
+    {
+      "km": 1.4,
+      "elev": 645
+    },
+    {
+      "km": 1.9,
+      "elev": 740
+    },
+    {
+      "km": 2.3,
+      "elev": 849
+    },
+    {
+      "km": 2.7,
+      "elev": 877
+    },
+    {
+      "km": 3.1,
+      "elev": 910
+    },
+    {
+      "km": 3.2,
+      "elev": 872
+    },
+    {
+      "km": 3.7,
+      "elev": 877
+    },
+    {
+      "km": 4.1,
+      "elev": 795
+    },
+    {
+      "km": 4.6,
+      "elev": 687
+    },
+    {
+      "km": 5.1,
+      "elev": 599
+    },
+    {
+      "km": 5.5,
+      "elev": 514
+    },
+    {
+      "km": 6,
+      "elev": 410
+    },
+    {
+      "km": 6.2,
+      "elev": 359
+    }
+  ]
+}
