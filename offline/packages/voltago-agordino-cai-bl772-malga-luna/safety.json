@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "voltago-agordino-cai-bl772-malga-luna",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 500,
+    "highestPointM": 1652,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 46.252796,
+    "lng": 11.97851,
+    "label": "The car park at Frassenè"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2525947,
+      "lng": 11.9776069,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2489047,
+      "lng": 11.9517061,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Voltago Agordino asks for dogs on a lead or muzzled in public places.",
+    "About 996 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Malga Luna in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Luna from Frassenè": "Malga Luna da Frassenè",
+    "The car park at Frassenè": "Il parcheggio di Frassenè",
+    "Voltago Agordino asks for dogs on a lead or muzzled in public places.": "Voltago Agordino chiede i cani al guinzaglio o con la museruola nei luoghi pubblici.",
+    "About 996 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 996 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Malga Luna in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Luna: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

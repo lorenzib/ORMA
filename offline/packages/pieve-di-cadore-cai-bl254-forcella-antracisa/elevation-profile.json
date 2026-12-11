@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-di-cadore-cai-bl254-forcella-antracisa",
+  "distanceKm": 5.3,
+  "ascentM": 705,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 995
+    },
+    {
+      "km": 0.4,
+      "elev": 1075
+    },
+    {
+      "km": 0.8,
+      "elev": 1175
+    },
+    {
+      "km": 1.2,
+      "elev": 1269
+    },
+    {
+      "km": 1.6,
+      "elev": 1394
+    },
+    {
+      "km": 2,
+      "elev": 1502
+    },
+    {
+      "km": 2.5,
+      "elev": 1624
+    },
+    {
+      "km": 2.7,
+      "elev": 1700
+    },
+    {
+      "km": 2.8,
+      "elev": 1651
+    },
+    {
+      "km": 3.2,
+      "elev": 1542
+    },
+    {
+      "km": 3.6,
+      "elev": 1392
+    },
+    {
+      "km": 4,
+      "elev": 1274
+    },
+    {
+      "km": 4.4,
+      "elev": 1202
+    },
+    {
+      "km": 4.9,
+      "elev": 1091
+    },
+    {
+      "km": 5.2,
+      "elev": 1013
+    },
+    {
+      "km": 5.3,
+      "elev": 995
+    }
+  ]
+}

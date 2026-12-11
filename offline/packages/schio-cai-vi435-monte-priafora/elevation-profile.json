@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schio-cai-vi435-monte-priafora",
+  "distanceKm": 9.8,
+  "ascentM": 706,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 917
+    },
+    {
+      "km": 0.7,
+      "elev": 1075
+    },
+    {
+      "km": 1.5,
+      "elev": 1223
+    },
+    {
+      "km": 2.2,
+      "elev": 1334
+    },
+    {
+      "km": 3,
+      "elev": 1398
+    },
+    {
+      "km": 3.7,
+      "elev": 1453
+    },
+    {
+      "km": 4.5,
+      "elev": 1544
+    },
+    {
+      "km": 4.9,
+      "elev": 1586
+    },
+    {
+      "km": 5.1,
+      "elev": 1571
+    },
+    {
+      "km": 5.8,
+      "elev": 1468
+    },
+    {
+      "km": 6.6,
+      "elev": 1424
+    },
+    {
+      "km": 7.3,
+      "elev": 1397
+    },
+    {
+      "km": 8,
+      "elev": 1250
+    },
+    {
+      "km": 8.8,
+      "elev": 1107
+    },
+    {
+      "km": 9.5,
+      "elev": 955
+    },
+    {
+      "km": 9.8,
+      "elev": 917
+    }
+  ]
+}

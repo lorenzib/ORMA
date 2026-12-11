@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-di-cadore-cai-bl254-forcella-antracisa",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 705,
+    "highestPointM": 1700,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 46.429054,
+    "lng": 12.341658,
+    "label": "The car park at Nebbiù, Chiesa Vecchia"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4278325,
+      "lng": 12.3423687,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4459929,
+      "lng": 12.3347237,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 5.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 792 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcella Antracisa from Nebbiù, Chiesa Vecchia": "Forcella Antracisa da Nebbiù, Chiesa Vecchia",
+    "The car park at Nebbiù, Chiesa Vecchia": "Il parcheggio di Nebbiù, Chiesa Vecchia",
+    "About 5.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 792 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 792 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

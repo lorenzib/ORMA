@@ -676,8 +676,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 876 and 874 with two summer mountain walks off the Kühtai road
     // above Oetz (the steep path to the Zwölferköpfl, and the Sattele round
     // by Marlstein and the Feldringalm).
-    expect(catalogue).toHaveLength(876);
-    expect(currentSiteTrails(catalogue)).toHaveLength(874);
+    // Then 916 and 914 with 40 walks on CAI paths from Veneto's regional
+    // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
+    // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
+    // waymarked line with figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(916);
+    expect(currentSiteTrails(catalogue)).toHaveLength(914);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comelico-superiore-cai-bl155-passo-monte-croce-comelico",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 352,
+    "highestPointM": 1643,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.633547,
+    "lng": 12.418476,
+    "label": "The car park at Rifugio Lunelli A Selvapiana"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.6337821,
+      "lng": 12.4187864,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.634167,
+      "lng": 12.4194371,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Comelico Superiore asks for dogs on a lead in places open to the public.",
+    "About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 1.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana": "Passo Monte Croce Comelico da Rifugio Lunelli A Selvapiana",
+    "The car park at Rifugio Lunelli A Selvapiana": "Il parcheggio del Rifugio Lunelli A Selvapiana",
+    "Comelico Superiore asks for dogs on a lead in places open to the public.": "Comelico Superiore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 2.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 1.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,8 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

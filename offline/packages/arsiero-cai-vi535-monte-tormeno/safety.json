@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arsiero-cai-vi535-monte-tormeno",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 810,
+    "highestPointM": 1245,
+    "expectedDuration": "5 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 45.839543,
+    "lng": 11.324976,
+    "label": "Contrà Scattolari, where CAI path 535 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8395733,
+      "lng": 11.3249534,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8396189,
+      "lng": 11.3250401,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8440579,
+      "lng": 11.316382,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8468487,
+      "lng": 11.3097513,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Tormeno from Contrà Scattolari": "Monte Tormeno da Contrà Scattolari",
+    "Contrà Scattolari, where CAI path 535 begins": "Contrà Scattolari, dove inizia il sentiero CAI 535",
+    "About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

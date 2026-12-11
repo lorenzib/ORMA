@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cibiana-di-cadore-cai-bl494-rifugio-g-talamini",
+  "distanceKm": 10.9,
+  "ascentM": 631,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1468
+    },
+    {
+      "km": 0.8,
+      "elev": 1569
+    },
+    {
+      "km": 1.7,
+      "elev": 1651
+    },
+    {
+      "km": 2.5,
+      "elev": 1720
+    },
+    {
+      "km": 3.3,
+      "elev": 1599
+    },
+    {
+      "km": 4.2,
+      "elev": 1621
+    },
+    {
+      "km": 5,
+      "elev": 1596
+    },
+    {
+      "km": 5.7,
+      "elev": 1587
+    },
+    {
+      "km": 6.5,
+      "elev": 1634
+    },
+    {
+      "km": 7.3,
+      "elev": 1579
+    },
+    {
+      "km": 8.1,
+      "elev": 1749
+    },
+    {
+      "km": 8.9,
+      "elev": 1660
+    },
+    {
+      "km": 9.8,
+      "elev": 1574
+    },
+    {
+      "km": 10.6,
+      "elev": 1482
+    },
+    {
+      "km": 10.9,
+      "elev": 1468
+    }
+  ]
+}

@@ -6,6 +6,11 @@
     "url": "https://registry.opendata.aws/terrain-tiles/"
   },
   "trails": {
+    "agordo-cai-bl553-case-campon": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "ahrntal-escursione-rifugio-ponte-di-ghiaccio": {
       "hours": 2.1,
       "noSunShare": 0.35,
@@ -226,6 +231,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "arsiero-cai-vi535-monte-tormeno": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "arsiero-cai-vi544-baito-smaniotto": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aschau-baernsee-naturerlebnisweg": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -263,6 +278,11 @@
     },
     "auronzo-zamberlan": {
       "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "bassano-del-grappa-cai-vi763-monte-caina": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -338,6 +358,11 @@
     },
     "boniprati-malga-baite": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "borca-di-cadore-cai-bl476-malga-ciauta": {
+      "hours": 5,
       "noSunShare": 0,
       "points": 20
     },
@@ -591,6 +616,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cibiana-di-cadore-cai-bl454-casera-de-le-ronces": {
+      "hours": 0,
+      "noSunShare": 0.9,
+      "points": 20
+    },
+    "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cibiana-di-cadore-cai-bl494-rifugio-g-talamini": {
+      "hours": 3.4,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "cimirlo-chegul": {
       "hours": 4.1,
       "noSunShare": 0.15,
@@ -605,6 +645,26 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 6
+    },
+    "comelico-superiore-cai-bl150-casera-ciampobon": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comelico-superiore-cai-bl151-col-dei-bagni": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comelico-superiore-cai-bl155-passo-monte-croce-comelico": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comelico-superiore-cai-bl171-forcella-pian-della-biscia": {
+      "hours": 2.6,
+      "noSunShare": 0.2,
+      "points": 20
     },
     "como-intelvi-rifugio-prabello": {
       "hours": 2.7,
@@ -630,6 +690,26 @@
       "hours": 4,
       "noSunShare": 0,
       "points": 12
+    },
+    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
+      "hours": 6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cortina-d-ampezzo-cai-bl451-campo-di-sotto": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 14
     },
     "cortina-forcella-lerosa": {
       "hours": 2.7,
@@ -1039,6 +1119,11 @@
     "forte-belvedere-strada-nuova-val-d-astico": {
       "hours": 7.3,
       "noSunShare": 0,
+      "points": 20
+    },
+    "foza-cai-vi778-casera-lobba": {
+      "hours": 0.8,
+      "noSunShare": 0.7,
       "points": 20
     },
     "fvg-anello-casera-vas-monte-buoi": {
@@ -1781,6 +1866,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardia-bergamo-colle-maresana": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -1996,6 +2086,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2100,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -2971,6 +3071,16 @@
       "noSunShare": 0.6,
       "points": 20
     },
+    "pieve-di-cadore-cai-bl254-forcella-antracisa": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piovene-rocchette-cai-vi460-santuario-madonna": {
+      "hours": 5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "plazze-di-tret-giro-del-lago": {
       "hours": 7,
       "noSunShare": 0,
@@ -2988,6 +3098,16 @@
     },
     "pontedilegno-case-di-viso-scursai": {
       "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "posina-cai-vi499-colletto-di-posina": {
+      "hours": 2.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "posina-cai-vi505-passo-del-colombo": {
+      "hours": 5.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -3101,6 +3221,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "recoaro-terme-cai-vi133-monte-spitz": {
+      "hours": 2.4,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -3123,6 +3248,11 @@
     },
     "roero-sentiero-del-gioco": {
       "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rotzo-cai-vi802-curva-del-tellale": {
+      "hours": 8.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -3198,6 +3328,31 @@
     },
     "savoie-sentier-des-cretes-de-val-pelouse-refuge-de-la-perriere": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schio-cai-vi400-pozza-lunga-in-busa-novegno": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "schio-cai-vi415-malga-ronchetta": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schio-cai-vi433-ex-cimitero-militare-di-busa-novegno": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schio-cai-vi435-monte-priafora": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "schio-cai-vi455-busa-novegno": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3451,6 +3606,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tonezza-del-cimone-cai-vi536-monte-cimone": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tonezza-del-cimone-cai-vi547-monte-cimone": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "trambileno-eremo-lago-san-colombano": {
       "hours": 3.4,
       "noSunShare": 0,
@@ -3681,6 +3846,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "val-di-zoldo-cai-bl491-casera-del-mugon": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "val-di-zoldo-cai-bl559-bivacco-grisetti": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "val-genova-nardis-lares": {
       "hours": 0,
       "noSunShare": 1,
@@ -3713,6 +3888,11 @@
     },
     "valda-lago-di-valda": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valdastico-cai-vi635-forte-corbin": {
+      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -3951,6 +4131,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "valli-del-pasubio-cai-vi311-ponte-verde": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "valli-del-pasubio-cai-vi401-monte-rione": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valposchiavo-alp-grum-cavaglia-via-palu": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -4096,6 +4286,16 @@
       "noSunShare": 0.5,
       "points": 14
     },
+    "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
+      "hours": 1.8,
+      "noSunShare": 0.47,
+      "points": 17
+    },
+    "velo-d-astico-cai-vi464-passo-colletto-piccolo": {
+      "hours": 4.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "veneto-anello-del-muccion": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -4211,6 +4411,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "vodo-di-cadore-cai-bl478-forti-di-monte-rite": {
+      "hours": 3.5,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "voltago-agordino-cai-bl772-malga-luna": {
+      "hours": 2.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "weissensee-nordic-2-urschitz": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -4310,16 +4520,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }

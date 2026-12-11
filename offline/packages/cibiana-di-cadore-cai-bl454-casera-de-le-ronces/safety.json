@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cibiana-di-cadore-cai-bl454-casera-de-le-ronces",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 466,
+    "highestPointM": 1592,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 46.380241,
+    "lng": 12.282601,
+    "label": "Cibiana - Località Ciarezarego, where CAI path 454 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.",
+    "About 5.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Casera de la Ronces and Casera de le Ronces in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera de le Ronces from Cibiana - Località Ciarezarego": "Casera de le Ronces da Cibiana - Località Ciarezarego",
+    "Cibiana - Località Ciarezarego, where CAI path 454 begins": "Cibiana - Località Ciarezarego, dove inizia il sentiero CAI 454",
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.": "Cibiana di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 5.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Casera de la Ronces and Casera de le Ronces in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera de la Ronces e alla Casera de le Ronces: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

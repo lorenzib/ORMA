@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "posina-cai-vi505-passo-del-colombo",
+  "distanceKm": 5.1,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 646
+    },
+    {
+      "km": 0.4,
+      "elev": 732
+    },
+    {
+      "km": 0.8,
+      "elev": 834
+    },
+    {
+      "km": 1.3,
+      "elev": 938
+    },
+    {
+      "km": 1.6,
+      "elev": 1007
+    },
+    {
+      "km": 2,
+      "elev": 1175
+    },
+    {
+      "km": 2.3,
+      "elev": 1330
+    },
+    {
+      "km": 2.6,
+      "elev": 1366
+    },
+    {
+      "km": 2.7,
+      "elev": 1345
+    },
+    {
+      "km": 3.1,
+      "elev": 1222
+    },
+    {
+      "km": 3.5,
+      "elev": 1018
+    },
+    {
+      "km": 3.8,
+      "elev": 938
+    },
+    {
+      "km": 4.2,
+      "elev": 892
+    },
+    {
+      "km": 4.6,
+      "elev": 774
+    },
+    {
+      "km": 5,
+      "elev": 672
+    },
+    {
+      "km": 5.1,
+      "elev": 646
+    }
+  ]
+}

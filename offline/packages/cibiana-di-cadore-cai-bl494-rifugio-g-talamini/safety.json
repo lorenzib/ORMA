@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cibiana-di-cadore-cai-bl494-rifugio-g-talamini",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.9,
+    "ascentM": 631,
+    "highestPointM": 1749,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.374521,
+    "lng": 12.247153,
+    "label": "Quattro Tabià, where CAI path 494 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3905514,
+      "lng": 12.2244651,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3900148,
+      "lng": 12.21644,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.",
+    "Vodo di Cadore asks for dogs on a lead in places open to the public.",
+    "About 7.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio G. Talamini from Quattro Tabià": "Rifugio G. Talamini da Quattro Tabià",
+    "Quattro Tabià, where CAI path 494 begins": "Quattro Tabià, dove inizia il sentiero CAI 494",
+    "Cibiana di Cadore asks for dogs on a lead in places open to the public.": "Cibiana di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Vodo di Cadore asks for dogs on a lead in places open to the public.": "Vodo di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 7.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 7,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

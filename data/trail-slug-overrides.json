@@ -3793,6 +3793,206 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "schio-cai-vi435-monte-priafora": {
+      "name": "Monte Priaforà from Cerbaro",
+      "slug": "monte-priafora-cerbaro",
+      "gloss": "CAI path 435 from Cerbaro in the Alto Vicentino, up through woods and clearings, past Casara Vecchia, to Monte Priaforà, and back the same way"
+    },
+    "schio-cai-vi400-pozza-lunga-in-busa-novegno": {
+      "name": "Anello di Busa Novegno from Pozza Lunga in Busa Novegno",
+      "slug": "pozza-lunga-in-busa-novegno-pozza-lunga-in-busa-novegno",
+      "gloss": "CAI path 400, a loop from Pozza Lunga in Busa Novegno over open ground, past Ex Cimitero Militare di Busa Novegno, and back to the start"
+    },
+    "velo-d-astico-cai-vi464-passo-colletto-piccolo": {
+      "name": "Passo Colletto Piccolo from Contrà Anzolone di Velo d'Astico",
+      "slug": "passo-colletto-piccolo-contra-anzolone-di-velo-d-astico",
+      "gloss": "CAI path 464 from Contrà Anzolone di Velo d'Astico in the Val d’Astico, up through the woods, past Vallarsa and Soglio Prasalbo, to Passo Colletto Piccolo, and back the same way"
+    },
+    "schio-cai-vi433-ex-cimitero-militare-di-busa-novegno": {
+      "name": "Ex Cimitero Militare di Busa Novegno from Busa Novegno",
+      "slug": "ex-cimitero-militare-di-busa-novegno-busa-novegno",
+      "gloss": "CAI path 433 from Busa Novegno in the Alto Vicentino, up through the woods, past Casara Vecchia, to Ex Cimitero Militare di Busa Novegno, and back the same way"
+    },
+    "rotzo-cai-vi802-curva-del-tellale": {
+      "name": "Altar Knotto loop from Curva del Tellale",
+      "slug": "curva-del-tellale-curva-del-tellale",
+      "gloss": "CAI path 802, a loop from Curva del Tellale through the woods, past Alta Kugela, and back to the start"
+    },
+    "valdastico-cai-vi635-forte-corbin": {
+      "name": "Forte Corbin from Pedescala",
+      "slug": "forte-corbin-pedescala",
+      "gloss": "CAI path 635 from Pedescala in the Val d’Astico, up through the woods to Forte Corbin, and back the same way"
+    },
+    "recoaro-terme-cai-vi133-monte-spitz": {
+      "name": "Monte Spitz from Recoaro Terme",
+      "slug": "monte-spitz-recoaro-terme",
+      "gloss": "CAI path 133 from Recoaro Terme in the Piccole Dolomiti, up through the woods to Monte Spitz, and back the same way"
+    },
+    "posina-cai-vi499-colletto-di-posina": {
+      "name": "Colletto di Posina from Posina",
+      "slug": "colletto-di-posina-posina",
+      "gloss": "CAI path 499 from Posina in the Val Posina, up through woods and clearings to Colletto di Posina, and back the same way"
+    },
+    "valli-del-pasubio-cai-vi401-monte-rione": {
+      "name": "Monte Rione from Colle Xomo",
+      "slug": "monte-rione-colle-xomo",
+      "gloss": "CAI path 401 from Colle Xomo in the Pasubio, up through woods and clearings, past Monte Cogolo and Forte Rione, to Monte Rione, and back the same way"
+    },
+    "arsiero-cai-vi544-baito-smaniotto": {
+      "name": "Baito Smaniotto from Arsiero",
+      "slug": "baito-smaniotto-arsiero",
+      "gloss": "CAI path 544 from Arsiero in the Val d’Astico, up through the woods, past Cavioio, to Baito Smaniotto, and back the same way"
+    },
+    "piovene-rocchette-cai-vi460-santuario-madonna": {
+      "name": "Santuario Madonna from Chiesa dell'Angelo",
+      "slug": "santuario-madonna-chiesa-dell-angelo",
+      "gloss": "CAI path 460 from Chiesa dell'Angelo in the Alto Vicentino, up through the woods to Santuario Madonna, and back the same way"
+    },
+    "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
+      "name": "Passo Colletto Grande di Velo from Contrà Burini",
+      "slug": "passo-colletto-grande-di-velo-contra-burini",
+      "gloss": "CAI path 463 from Contrà Burini in the Val d’Astico, up through the woods to Passo Colletto Grande di Velo, and back the same way"
+    },
+    "schio-cai-vi455-busa-novegno": {
+      "name": "Busa Novegno from Colletto Piccolo di Velo",
+      "slug": "busa-novegno-colletto-piccolo-di-velo",
+      "gloss": "CAI path 455 from Colletto Piccolo di Velo in the Alto Vicentino, up through woods and open meadows, past Monte Rozzo Covole and Pozza Vaccaresse, to Busa Novegno, and back the same way"
+    },
+    "posina-cai-vi505-passo-del-colombo": {
+      "name": "Passo del Colombo from Contrà Ganna",
+      "slug": "passo-del-colombo-contra-ganna",
+      "gloss": "CAI path 505 from Contrà Ganna in the Val Posina, up through the woods to Passo del Colombo, and back the same way"
+    },
+    "arsiero-cai-vi535-monte-tormeno": {
+      "name": "Monte Tormeno from Contrà Scattolari",
+      "slug": "monte-tormeno-contra-scattolari",
+      "gloss": "CAI path 535 from Contrà Scattolari in the Val d’Astico, up through the woods, past Busati Pasquali, to Monte Tormeno, and back the same way"
+    },
+    "tonezza-del-cimone-cai-vi536-monte-cimone": {
+      "name": "Monte Cimone from Contrà Valle",
+      "slug": "monte-cimone-contra-valle",
+      "gloss": "CAI path 536 from Contrà Valle in the Altopiano di Tonezza, up through the woods, past La Spada nella Roccia, to Monte Cimone, and back the same way"
+    },
+    "tonezza-del-cimone-cai-vi547-monte-cimone": {
+      "name": "Monte Cimone from Tonezza",
+      "slug": "monte-cimone-tonezza",
+      "gloss": "CAI path 547 from Tonezza in the Altopiano di Tonezza, up through the woods, past Cimitero Militare Austro-Ungarico dei Crosati and Osservatorio Valeda, to Monte Cimone, and back the same way"
+    },
+    "valli-del-pasubio-cai-vi311-ponte-verde": {
+      "name": "Ponte Verde from Val Canale",
+      "slug": "ponte-verde-val-canale",
+      "gloss": "CAI path 311 from Val Canale in the Pasubio, up through the woods to Ponte Verde, and back the same way"
+    },
+    "schio-cai-vi415-malga-ronchetta": {
+      "name": "Malga Ronchetta from Sotto Malga Pianeti",
+      "slug": "malga-ronchetta-sotto-malga-pianeti",
+      "gloss": "CAI path 415 from Sotto Malga Pianeti in the Alto Vicentino, up through woods and clearings to Malga Ronchetta, and back the same way"
+    },
+    "foza-cai-vi778-casera-lobba": {
+      "name": "Casera Lobba from Lebo di Valstagna",
+      "slug": "casera-lobba-lebo-di-valstagna",
+      "gloss": "CAI path 778 from Lebo di Valstagna in the Altopiano dei Sette Comuni, up through woods and clearings, past Calá del Sasso and Valle del Sasso, to Casera Lobba, and back the same way"
+    },
+    "bassano-del-grappa-cai-vi763-monte-caina": {
+      "name": "Monte Caina from Campese",
+      "slug": "monte-caina-campese",
+      "gloss": "CAI path 763 from Campese in the Monte Grappa, up through the woods, past Casa Valvecchia, to Monte Caina, and back the same way"
+    },
+    "voltago-agordino-cai-bl772-malga-luna": {
+      "name": "Malga Luna from Frassenè",
+      "slug": "malga-luna-frassene",
+      "gloss": "CAI path 772 from Frassenè in the Agordino, up through the woods, past Capitel de San Gabriele, to Malga Luna, and back the same way"
+    },
+    "agordo-cai-bl553-case-campon": {
+      "name": "Case Campon from Taibon - San Cipriano",
+      "slug": "case-campon-taibon-san-cipriano",
+      "gloss": "CAI path 553 from Taibon - San Cipriano in the Agordino, up through the woods to Case Campon, and back the same way"
+    },
+    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
+      "name": "Rifugio Cherz from Varda",
+      "slug": "rifugio-cherz-varda",
+      "gloss": "CAI path 22 from Varda in the Fodom (Livinallongo), up through woods and open meadows to Rifugio Cherz, and back the same way"
+    },
+    "vodo-di-cadore-cai-bl478-forti-di-monte-rite": {
+      "name": "Forti di Monte Rite from Ciandolada",
+      "slug": "forti-di-monte-rite-ciandolada",
+      "gloss": "CAI path 478 from Ciandolada in the Cadore, up through woods and clearings, past Monte Pera and Forte Rite, to Forti di Monte Rite, and back the same way"
+    },
+    "cibiana-di-cadore-cai-bl454-casera-de-le-ronces": {
+      "name": "Casera de le Ronces from Cibiana - Località Ciarezarego",
+      "slug": "casera-de-le-ronces-cibiana-localita-ciarezarego",
+      "gloss": "CAI path 454 from Cibiana - Località Ciarezarego in the Cadore, up through the woods, past Casera de la Ronces, to Casera de le Ronces, and back the same way"
+    },
+    "cortina-d-ampezzo-cai-bl439-rifugio-nuvolau": {
+      "name": "Rifugio Nuvolau from Cian Zopè",
+      "slug": "rifugio-nuvolau-cian-zope",
+      "gloss": "CAI path 439 from Cian Zopè in the Ampezzo, up through woods and open meadows, past Rifugio Cinque Torri, to Rifugio Nuvolau, and back the same way"
+    },
+    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
+      "name": "Ristoro Col Tondo from Alta Val Padeon",
+      "slug": "ristoro-col-tondo-alta-val-padeon",
+      "gloss": "CAI path 204 from Alta Val Padeon in the Ampezzo, up through woods and open meadows, past Cason del Milar and Pale de Zumeles, to Ristoro Col Tondo, and back the same way"
+    },
+    "cibiana-di-cadore-cai-bl494-rifugio-g-talamini": {
+      "name": "Rifugio G. Talamini from Quattro Tabià",
+      "slug": "rifugio-g-talamini-quattro-tabia",
+      "gloss": "CAI path 494 from Quattro Tabià in the Cadore, up through the woods, past Val Lumele, to Rifugio G. Talamini, and back the same way"
+    },
+    "val-di-zoldo-cai-bl491-casera-del-mugon": {
+      "name": "Casera del Mugòn from Ciamber",
+      "slug": "casera-del-mugon-ciamber",
+      "gloss": "CAI path 491 from Ciamber in the Val di Zoldo, up through the woods to Casera del Mugòn, and back the same way"
+    },
+    "borca-di-cadore-cai-bl476-malga-ciauta": {
+      "name": "Malga Ciauta from Borca - Ponte di Cancia",
+      "slug": "malga-ciauta-borca-ponte-di-cancia",
+      "gloss": "CAI path 476 from Borca - Ponte di Cancia in the Cadore, up through the woods to Malga Ciauta, and back the same way"
+    },
+    "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
+      "name": "Lago de Pianozes from Ra Sapada",
+      "slug": "lago-de-pianozes-ra-sapada",
+      "gloss": "CAI path 430 from Ra Sapada in the Ampezzo, up through the woods, past Lago Pian del Conte, to Lago de Pianozes, and back the same way"
+    },
+    "pieve-di-cadore-cai-bl254-forcella-antracisa": {
+      "name": "Forcella Antracisa from Nebbiù, Chiesa Vecchia",
+      "slug": "forcella-antracisa-nebbiu-chiesa-vecchia",
+      "gloss": "CAI path 254 from Nebbiù, Chiesa Vecchia in the Cadore, up through the woods, past Salto del Mus, to Forcella Antracisa, and back the same way"
+    },
+    "val-di-zoldo-cai-bl559-bivacco-grisetti": {
+      "name": "Bivacco Grisetti from Le Vare",
+      "slug": "bivacco-grisetti-le-vare",
+      "gloss": "CAI path 559 from Le Vare in the Val di Zoldo, up through woods and open meadows to Bivacco Grisetti, and back the same way"
+    },
+    "cibiana-di-cadore-cai-bl479-forcella-deona-o-de-rite": {
+      "name": "Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro",
+      "slug": "forcella-deona-o-de-rite-forcella-cibiana-rifugio-remauro",
+      "gloss": "CAI path 479 from Forcella Cibiana - Rifugio Remauro in the Cadore, up over open pastures and slopes, past Col d'Orlando, to Forcella Deona o de Rite, and back the same way"
+    },
+    "cortina-d-ampezzo-cai-bl451-campo-di-sotto": {
+      "name": "Campo di Sotto from Pocol",
+      "slug": "campo-di-sotto-pocol",
+      "gloss": "CAI path 451 from Pocol in the Ampezzo, up through the woods to Campo di Sotto, and back the same way"
+    },
+    "comelico-superiore-cai-bl171-forcella-pian-della-biscia": {
+      "name": "Forcella Pian della Biscia from Bagni di Valgrande",
+      "slug": "forcella-pian-della-biscia-bagni-di-valgrande",
+      "gloss": "CAI path 171 from Bagni di Valgrande in the Comelico, up through the woods, past Rifugio Italo Lunelli, to Forcella Pian della Biscia, and back the same way"
+    },
+    "comelico-superiore-cai-bl151-col-dei-bagni": {
+      "name": "Col dei Bagni from Padola - Lago di Campo",
+      "slug": "col-dei-bagni-padola-lago-di-campo",
+      "gloss": "CAI path 151 from Padola - Lago di Campo in the Comelico, up through woods and clearings to Col dei Bagni, and back the same way"
+    },
+    "comelico-superiore-cai-bl155-passo-monte-croce-comelico": {
+      "name": "Passo Monte Croce Comelico from Rifugio Lunelli A Selvapiana",
+      "slug": "passo-monte-croce-comelico-rifugio-lunelli-a-selvapiana",
+      "gloss": "CAI path 155 from Rifugio Lunelli A Selvapiana in the Comelico, up through woods and clearings to Passo Monte Croce Comelico, and back the same way"
+    },
+    "comelico-superiore-cai-bl150-casera-ciampobon": {
+      "name": "Casera Ciampobon from Dosoledo - Nellere",
+      "slug": "casera-ciampobon-dosoledo-nellere",
+      "gloss": "CAI path 150 from Dosoledo - Nellere in the Comelico, up through the woods, past Crepa Spìza, to Casera Ciampobon, and back the same way"
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borca-di-cadore-cai-bl476-malga-ciauta",
+  "distanceKm": 7.2,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 897
+    },
+    {
+      "km": 0.6,
+      "elev": 967
+    },
+    {
+      "km": 1.1,
+      "elev": 1054
+    },
+    {
+      "km": 1.7,
+      "elev": 1186
+    },
+    {
+      "km": 2.2,
+      "elev": 1283
+    },
+    {
+      "km": 2.8,
+      "elev": 1341
+    },
+    {
+      "km": 3.3,
+      "elev": 1433
+    },
+    {
+      "km": 3.6,
+      "elev": 1482
+    },
+    {
+      "km": 3.8,
+      "elev": 1450
+    },
+    {
+      "km": 4.3,
+      "elev": 1372
+    },
+    {
+      "km": 4.9,
+      "elev": 1298
+    },
+    {
+      "km": 5.4,
+      "elev": 1214
+    },
+    {
+      "km": 6,
+      "elev": 1095
+    },
+    {
+      "km": 6.5,
+      "elev": 990
+    },
+    {
+      "km": 7.1,
+      "elev": 905
+    },
+    {
+      "km": 7.2,
+      "elev": 897
+    }
+  ]
+}

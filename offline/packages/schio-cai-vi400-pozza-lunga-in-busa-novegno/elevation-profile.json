@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schio-cai-vi400-pozza-lunga-in-busa-novegno",
+  "distanceKm": 2.9,
+  "ascentM": 87,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1510
+    },
+    {
+      "km": 0.2,
+      "elev": 1523
+    },
+    {
+      "km": 0.5,
+      "elev": 1552
+    },
+    {
+      "km": 0.7,
+      "elev": 1581
+    },
+    {
+      "km": 0.9,
+      "elev": 1568
+    },
+    {
+      "km": 1.1,
+      "elev": 1553
+    },
+    {
+      "km": 1.3,
+      "elev": 1543
+    },
+    {
+      "km": 1.5,
+      "elev": 1521
+    },
+    {
+      "km": 1.7,
+      "elev": 1511
+    },
+    {
+      "km": 1.9,
+      "elev": 1524
+    },
+    {
+      "km": 2.1,
+      "elev": 1510
+    },
+    {
+      "km": 2.4,
+      "elev": 1511
+    },
+    {
+      "km": 2.6,
+      "elev": 1507
+    },
+    {
+      "km": 2.7,
+      "elev": 1506
+    },
+    {
+      "km": 2.8,
+      "elev": 1507
+    },
+    {
+      "km": 2.9,
+      "elev": 1510
+    }
+  ]
+}

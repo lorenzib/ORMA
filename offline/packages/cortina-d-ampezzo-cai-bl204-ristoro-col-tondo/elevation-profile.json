@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo",
+  "distanceKm": 7,
+  "ascentM": 779,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1436
+    },
+    {
+      "km": 0.5,
+      "elev": 1502
+    },
+    {
+      "km": 1.1,
+      "elev": 1591
+    },
+    {
+      "km": 1.6,
+      "elev": 1686
+    },
+    {
+      "km": 2.2,
+      "elev": 1826
+    },
+    {
+      "km": 2.7,
+      "elev": 1962
+    },
+    {
+      "km": 3,
+      "elev": 2051
+    },
+    {
+      "km": 3.2,
+      "elev": 1960
+    },
+    {
+      "km": 3.7,
+      "elev": 1886
+    },
+    {
+      "km": 4.2,
+      "elev": 2034
+    },
+    {
+      "km": 4.7,
+      "elev": 1865
+    },
+    {
+      "km": 5.3,
+      "elev": 1710
+    },
+    {
+      "km": 5.8,
+      "elev": 1618
+    },
+    {
+      "km": 6.3,
+      "elev": 1528
+    },
+    {
+      "km": 6.9,
+      "elev": 1448
+    },
+    {
+      "km": 7,
+      "elev": 1436
+    }
+  ]
+}

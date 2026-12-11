@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vodo-di-cadore-cai-bl478-forti-di-monte-rite",
+  "distanceKm": 10.8,
+  "ascentM": 756,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1420
+    },
+    {
+      "km": 0.9,
+      "elev": 1539
+    },
+    {
+      "km": 1.6,
+      "elev": 1701
+    },
+    {
+      "km": 2.5,
+      "elev": 1850
+    },
+    {
+      "km": 3.3,
+      "elev": 1967
+    },
+    {
+      "km": 4.1,
+      "elev": 2054
+    },
+    {
+      "km": 4.9,
+      "elev": 2147
+    },
+    {
+      "km": 5.6,
+      "elev": 2156
+    },
+    {
+      "km": 5.8,
+      "elev": 2159
+    },
+    {
+      "km": 6.4,
+      "elev": 2094
+    },
+    {
+      "km": 7.3,
+      "elev": 1985
+    },
+    {
+      "km": 8.1,
+      "elev": 1910
+    },
+    {
+      "km": 8.9,
+      "elev": 1747
+    },
+    {
+      "km": 9.7,
+      "elev": 1584
+    },
+    {
+      "km": 10.7,
+      "elev": 1416
+    },
+    {
+      "km": 10.8,
+      "elev": 1420
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "recoaro-terme-cai-vi133-monte-spitz",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 719,
+    "highestPointM": 1105,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 45.700992,
+    "lng": 11.218401,
+    "label": "The car park at Recoaro Terme"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6940165,
+      "lng": 11.2177645,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6933589,
+      "lng": 11.2163477,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6932638,
+      "lng": 11.2196528,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 26 m in all): keep your dog on a short lead there.",
+    "About 584 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Spitz from Recoaro Terme": "Monte Spitz da Recoaro Terme",
+    "The car park at Recoaro Terme": "Il parcheggio di Recoaro Terme",
+    "The walk crosses or briefly follows a main road (about 26 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 26 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 584 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 584 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}
