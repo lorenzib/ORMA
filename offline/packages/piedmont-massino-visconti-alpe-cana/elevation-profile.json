@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-massino-visconti-alpe-cana",
+  "distanceKm": 8.9,
+  "ascentM": 322,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 477
+    },
+    {
+      "km": 0.7,
+      "elev": 610
+    },
+    {
+      "km": 1.4,
+      "elev": 648
+    },
+    {
+      "km": 2,
+      "elev": 648
+    },
+    {
+      "km": 2.7,
+      "elev": 710
+    },
+    {
+      "km": 3.4,
+      "elev": 752
+    },
+    {
+      "km": 3.7,
+      "elev": 775
+    },
+    {
+      "km": 4.2,
+      "elev": 752
+    },
+    {
+      "km": 4.6,
+      "elev": 749
+    },
+    {
+      "km": 5.3,
+      "elev": 767
+    },
+    {
+      "km": 6,
+      "elev": 715
+    },
+    {
+      "km": 6.6,
+      "elev": 662
+    },
+    {
+      "km": 7.3,
+      "elev": 650
+    },
+    {
+      "km": 8,
+      "elev": 636
+    },
+    {
+      "km": 8.6,
+      "elev": 504
+    },
+    {
+      "km": 8.9,
+      "elev": 477
+    }
+  ]
+}

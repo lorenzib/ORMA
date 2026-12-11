@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vaglio-chiesa-parrocchiale-di-san-defendente",
+  "distanceKm": 2.5,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 580
+    },
+    {
+      "km": 0.1,
+      "elev": 573
+    },
+    {
+      "km": 0.2,
+      "elev": 594
+    },
+    {
+      "km": 0.4,
+      "elev": 613
+    },
+    {
+      "km": 0.6,
+      "elev": 628
+    },
+    {
+      "km": 0.8,
+      "elev": 646
+    },
+    {
+      "km": 1,
+      "elev": 674
+    },
+    {
+      "km": 1.2,
+      "elev": 677
+    },
+    {
+      "km": 1.3,
+      "elev": 677
+    },
+    {
+      "km": 1.5,
+      "elev": 674
+    },
+    {
+      "km": 1.7,
+      "elev": 649
+    },
+    {
+      "km": 1.9,
+      "elev": 628
+    },
+    {
+      "km": 2.1,
+      "elev": 613
+    },
+    {
+      "km": 2.3,
+      "elev": 594
+    },
+    {
+      "km": 2.5,
+      "elev": 576
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-funtano-panfilo-case-comba",
+  "distanceKm": 4.5,
+  "ascentM": 466,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 843
+    },
+    {
+      "km": 0.4,
+      "elev": 918
+    },
+    {
+      "km": 0.7,
+      "elev": 969
+    },
+    {
+      "km": 1,
+      "elev": 1043
+    },
+    {
+      "km": 1.4,
+      "elev": 1130
+    },
+    {
+      "km": 1.8,
+      "elev": 1222
+    },
+    {
+      "km": 2.1,
+      "elev": 1282
+    },
+    {
+      "km": 2.2,
+      "elev": 1317
+    },
+    {
+      "km": 2.3,
+      "elev": 1298
+    },
+    {
+      "km": 2.7,
+      "elev": 1232
+    },
+    {
+      "km": 3,
+      "elev": 1148
+    },
+    {
+      "km": 3.4,
+      "elev": 1055
+    },
+    {
+      "km": 3.7,
+      "elev": 997
+    },
+    {
+      "km": 4,
+      "elev": 952
+    },
+    {
+      "km": 4.4,
+      "elev": 853
+    },
+    {
+      "km": 4.5,
+      "elev": 843
+    }
+  ]
+}

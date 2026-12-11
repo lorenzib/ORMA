@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-villaret-souches",
+  "distanceKm": 12.6,
+  "ascentM": 632,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1481
+    },
+    {
+      "km": 1,
+      "elev": 1571
+    },
+    {
+      "km": 1.9,
+      "elev": 1671
+    },
+    {
+      "km": 2.9,
+      "elev": 1792
+    },
+    {
+      "km": 3.8,
+      "elev": 1890
+    },
+    {
+      "km": 4.8,
+      "elev": 1976
+    },
+    {
+      "km": 5.7,
+      "elev": 2070
+    },
+    {
+      "km": 6.3,
+      "elev": 2113
+    },
+    {
+      "km": 6.5,
+      "elev": 2098
+    },
+    {
+      "km": 7.5,
+      "elev": 2002
+    },
+    {
+      "km": 8.5,
+      "elev": 1914
+    },
+    {
+      "km": 9.4,
+      "elev": 1812
+    },
+    {
+      "km": 10.4,
+      "elev": 1722
+    },
+    {
+      "km": 11.3,
+      "elev": 1590
+    },
+    {
+      "km": 12.3,
+      "elev": 1492
+    },
+    {
+      "km": 12.6,
+      "elev": 1481
+    }
+  ]
+}

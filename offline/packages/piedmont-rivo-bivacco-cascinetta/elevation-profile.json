@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rivo-bivacco-cascinetta",
+  "distanceKm": 10.9,
+  "ascentM": 746,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 767
+    },
+    {
+      "km": 0.8,
+      "elev": 853
+    },
+    {
+      "km": 1.7,
+      "elev": 840
+    },
+    {
+      "km": 2.5,
+      "elev": 906
+    },
+    {
+      "km": 3.3,
+      "elev": 884
+    },
+    {
+      "km": 4.2,
+      "elev": 958
+    },
+    {
+      "km": 4.8,
+      "elev": 1099
+    },
+    {
+      "km": 5.4,
+      "elev": 1211
+    },
+    {
+      "km": 5.7,
+      "elev": 1127
+    },
+    {
+      "km": 6.5,
+      "elev": 1004
+    },
+    {
+      "km": 7.3,
+      "elev": 877
+    },
+    {
+      "km": 8.2,
+      "elev": 897
+    },
+    {
+      "km": 9,
+      "elev": 882
+    },
+    {
+      "km": 9.8,
+      "elev": 824
+    },
+    {
+      "km": 10.6,
+      "elev": 765
+    },
+    {
+      "km": 10.9,
+      "elev": 767
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chatellair-cappella-di-santa-margherita",
+  "distanceKm": 9.7,
+  "ascentM": 599,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1471
+    },
+    {
+      "km": 0.8,
+      "elev": 1591
+    },
+    {
+      "km": 1.5,
+      "elev": 1452
+    },
+    {
+      "km": 2.2,
+      "elev": 1450
+    },
+    {
+      "km": 2.9,
+      "elev": 1479
+    },
+    {
+      "km": 3.7,
+      "elev": 1469
+    },
+    {
+      "km": 4.4,
+      "elev": 1477
+    },
+    {
+      "km": 5,
+      "elev": 1481
+    },
+    {
+      "km": 5.8,
+      "elev": 1459
+    },
+    {
+      "km": 6.5,
+      "elev": 1454
+    },
+    {
+      "km": 7.3,
+      "elev": 1455
+    },
+    {
+      "km": 7.9,
+      "elev": 1440
+    },
+    {
+      "km": 8,
+      "elev": 1478
+    },
+    {
+      "km": 8.9,
+      "elev": 1591
+    },
+    {
+      "km": 9.4,
+      "elev": 1450
+    },
+    {
+      "km": 9.7,
+      "elev": 1471
+    }
+  ]
+}

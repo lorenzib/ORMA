@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-creton-l-arp-du-bois",
+  "distanceKm": 2.4,
+  "ascentM": 298,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1304
+    },
+    {
+      "km": 0.2,
+      "elev": 1347
+    },
+    {
+      "km": 0.4,
+      "elev": 1397
+    },
+    {
+      "km": 0.6,
+      "elev": 1456
+    },
+    {
+      "km": 0.7,
+      "elev": 1508
+    },
+    {
+      "km": 0.9,
+      "elev": 1562
+    },
+    {
+      "km": 1.1,
+      "elev": 1585
+    },
+    {
+      "km": 1.2,
+      "elev": 1603
+    },
+    {
+      "km": 1.3,
+      "elev": 1585
+    },
+    {
+      "km": 1.5,
+      "elev": 1565
+    },
+    {
+      "km": 1.7,
+      "elev": 1508
+    },
+    {
+      "km": 1.8,
+      "elev": 1462
+    },
+    {
+      "km": 2,
+      "elev": 1397
+    },
+    {
+      "km": 2.2,
+      "elev": 1347
+    },
+    {
+      "km": 2.4,
+      "elev": 1304
+    }
+  ]
+}

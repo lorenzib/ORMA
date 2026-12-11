@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vedeseta-reggetto",
+  "distanceKm": 5.5,
+  "ascentM": 325,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 822
+    },
+    {
+      "km": 0.4,
+      "elev": 882
+    },
+    {
+      "km": 0.8,
+      "elev": 967
+    },
+    {
+      "km": 1.3,
+      "elev": 1012
+    },
+    {
+      "km": 1.7,
+      "elev": 1046
+    },
+    {
+      "km": 2,
+      "elev": 1064
+    },
+    {
+      "km": 2.1,
+      "elev": 1062
+    },
+    {
+      "km": 2.5,
+      "elev": 1006
+    },
+    {
+      "km": 2.9,
+      "elev": 1013
+    },
+    {
+      "km": 3.3,
+      "elev": 1044
+    },
+    {
+      "km": 3.7,
+      "elev": 1055
+    },
+    {
+      "km": 4.1,
+      "elev": 1028
+    },
+    {
+      "km": 4.5,
+      "elev": 973
+    },
+    {
+      "km": 4.9,
+      "elev": 896
+    },
+    {
+      "km": 5.4,
+      "elev": 844
+    },
+    {
+      "km": 5.5,
+      "elev": 822
+    }
+  ]
+}

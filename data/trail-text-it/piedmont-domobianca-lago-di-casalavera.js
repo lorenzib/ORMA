@@ -1,0 +1,16 @@
+// piedmont-domobianca-lago-di-casalavera in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path D01D from Domobianca up across open slopes and pastures past Alpe Lusentino and Oratorio di San Bernardo to Lago di Casalavera, and back the same way": "il sentiero D01D da Domobianca su pendii aperti e pascoli passando per Alpe Lusentino e Oratorio di San Bernardo fino al Lago di Casalavera, e ritorno per la stessa via",
+  "Waymarked path D01D from Domobianca up across open slopes and pastures past Alpe Lusentino and Oratorio di San Bernardo to Lago di Casalavera, and back the same way: 10.0 km there and back with 593 m of climb, about 4 h 25.": "Il sentiero D01D da Domobianca su pendii aperti e pascoli passando per Alpe Lusentino e Oratorio di San Bernardo fino al Lago di Casalavera, e ritorno per la stessa via: 10,0 km andata e ritorno con 593 m di dislivello, circa 4 h 25.",
+  "Start at Domobianca: 5.0 km and about 553 m up to Lago di Casalavera, then the same way back, about 4 h 25 in all, measured by ORMA. The top is at about 1,612 m, where snow lies late: a walk for summer and early autumn.": "Parti da Domobianca: 5,0 km e circa 553 m di salita fino al Lago di Casalavera, poi ritorno per la stessa via, circa 4 h 25 in tutto, misurati da ORMA. Il punto più alto è a circa 1.612 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 6.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Domobianca, Domodossola, where waymarked path D01D starts": "Domobianca, Domodossola, dove parte il sentiero D01D",
+  "Route map of Lago di Casalavera from Domobianca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Domobianca al Lago di Casalavera: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Domobianca (Domodossola), at about 1,085 m. The red and white signs for waymarked path D01D start here.": "Parti da Domobianca (Domodossola), a circa 1.085 m. Qui partono i segnavia bianco-rossi del sentiero D01D.",
+  "Follow the signs for waymarked path D01D past Alpe Lusentino and Oratorio di San Bernardo to Lago di Casalavera. Come back the same way.": "Segui i segnavia del sentiero D01D passando per Alpe Lusentino e Oratorio di San Bernardo fino al Lago di Casalavera. Torna per la stessa via.",
+  "Waymarked path D01D signs at Domobianca; Alpe Lusentino; Oratorio di San Bernardo; Lago di Casalavera; back the same way.": "Segnavia del sentiero D01D a Domobianca; Alpe Lusentino; Oratorio di San Bernardo; Lago di Casalavera; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

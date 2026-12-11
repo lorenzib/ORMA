@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-dalley-bou-di-baou",
+  "distanceKm": 5.6,
+  "ascentM": 723,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1020
+    },
+    {
+      "km": 0.4,
+      "elev": 1100
+    },
+    {
+      "km": 0.9,
+      "elev": 1149
+    },
+    {
+      "km": 1.3,
+      "elev": 1236
+    },
+    {
+      "km": 1.7,
+      "elev": 1394
+    },
+    {
+      "km": 2.1,
+      "elev": 1503
+    },
+    {
+      "km": 2.6,
+      "elev": 1639
+    },
+    {
+      "km": 2.8,
+      "elev": 1723
+    },
+    {
+      "km": 2.9,
+      "elev": 1681
+    },
+    {
+      "km": 3.4,
+      "elev": 1533
+    },
+    {
+      "km": 3.8,
+      "elev": 1414
+    },
+    {
+      "km": 4.2,
+      "elev": 1284
+    },
+    {
+      "km": 4.6,
+      "elev": 1184
+    },
+    {
+      "km": 5.1,
+      "elev": 1119
+    },
+    {
+      "km": 5.5,
+      "elev": 1039
+    },
+    {
+      "km": 5.6,
+      "elev": 1020
+    }
+  ]
+}
