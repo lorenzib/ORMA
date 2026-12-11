@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-casanova-di-rovegno-monte-montarlone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.69,
+    "ascentM": 599,
+    "highestPointM": 1469,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 44.554811,
+    "lng": 9.311097,
+    "label": "Casanova di Rovegno, where path 205 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.2 km of path 205 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The path crosses or briefly follows a road (about 270 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casanova di Rovegno to Monte Montarlone": "Da Casanova di Rovegno al Monte Montarlone",
+    "Casanova di Rovegno, where path 205 starts": "Casanova di Rovegno, dove parte il sentiero 205",
+    "About 5.2 km of path 205 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 5,2 km del sentiero 205 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The path crosses or briefly follows a road (about 270 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 270 m): lì tieni il cane al guinzaglio corto."
+  }
+}

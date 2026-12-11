@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-809848066",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 350,
+    "highestPointM": 1963,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 45.179483,
+    "lng": 7.164606,
+    "label": "The small car park on the dirt road to Alpe le Druge, by Alpe Combe, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km of mountain path (T2), steep in bends on the mule track: watch your dog’s footing on the way down.",
+    "Mostly open slope: carry water for your dog on warm days.",
+    "Cattle may graze the alps in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Balmafol from Alpe Combe": "L’Alpe Balmafol dall’Alpe Combe",
+    "The small car park on the dirt road to Alpe le Druge, by Alpe Combe, the published start": "Il piccolo parcheggio sulla strada sterrata per l’Alpe le Druge, presso l’Alpe Combe, la partenza ufficiale",
+    "About 2.4 km of mountain path (T2), steep in bends on the mule track: watch your dog’s footing on the way down.": "Circa 2,4 km di sentiero di montagna (T2), ripido nei tornanti della mulattiera: attenzione all’appoggio del cane in discesa.",
+    "Mostly open slope: carry water for your dog on warm days.": "Versante per lo più aperto: nelle giornate calde porta acqua per il cane.",
+    "Cattle may graze the alps in summer: keep your dog on a short lead near them.": "D’estate negli alpeggi può pascolare il bestiame: tieni il cane al guinzaglio corto vicino agli animali."
+  }
+}

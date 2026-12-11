@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-sat-o355-malga-scale-ruderi",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.9,
+    "ascentM": 453,
+    "highestPointM": 1668,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 46.264229,
+    "lng": 10.859911,
+    "label": "Malga Prà del Maza, where SAT path 355 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Pinzolo asks for dogs on a lead everywhere that is not fenced.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.",
+    "Cows may graze around Malga Scale and Malga Scale - Ruderi in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Scale - Ruderi from Malga Prà del Maza": "Malga Scale - Ruderi da Malga Prà del Maza",
+    "Malga Prà del Maza, where SAT path 355 begins": "La Malga Prà del Maza, dove inizia il sentiero SAT 355",
+    "Pinzolo asks for dogs on a lead everywhere that is not fenced.": "Pinzolo chiede i cani al guinzaglio ovunque non sia recintato.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco.",
+    "Cows may graze around Malga Scale and Malga Scale - Ruderi in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Scale e alla Malga Scale - Ruderi: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}
