@@ -6817,6 +6817,118 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "saastal-saumweg-saas-grund-saas-fee": {
+      "url": "https://www.outdooractive.com/de/r/23425844",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee",
+      "quote": "T2 · Media · Distanza 1,5 km · Durata 0:45 h · Salita 260 m · Discesa 0 m · Punto più alto 1.820 m · Punto più basso 1.560 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-kapellenweg-saas-fee": {
+      "url": "https://www.outdooractive.com/de/r/23425838",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Kapellenweg",
+      "quote": "T1 · Facile · Distanza 1,7 km · Durata 0:45 h · Salita 214 m · Discesa 0 m · Punto più alto 1.800 m · Punto più basso 1.575 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-suone-unnerwasser": {
+      "url": "https://www.outdooractive.com/de/r/800410805",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Bisse Unnerwasser",
+      "quote": "T1 · Facile · Distanza 2,7 km · Durata 1:00 h · Salita 81 m · Discesa 109 m · Punto più alto 1.899 m · Punto più basso 1.790 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-familienweg-hannig": {
+      "url": "https://www.outdooractive.com/de/r/23425861",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Percorso della famiglia Hannig",
+      "quote": "T1 · Facile · Distanza 5,6 km · Durata 2:30 h · Salita 516 m · Discesa 0 m · Punto più alto 2.336 m · Punto più basso 1.818 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-dorfrundweg-saas-fee": {
+      "url": "https://www.outdooractive.com/de/r/23425674",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Sentiero del villaggio di Saas-Fee",
+      "quote": "T1 · Facile · Distanza 8 km · Durata 2:30 h · Salita 227 m · Discesa 227 m · Punto più alto 1.955 m · Punto più basso 1.743 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-weg-der-stille-saas-grund": {
+      "url": "https://www.outdooractive.com/de/r/23425725",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Percorso della quiete Saas-Grund",
+      "quote": "T1 · Facile · Distanza 1,9 km · Durata 1:00 h · Salita 50 m · Discesa 67 m · Punto più alto 1.606 m · Punto più basso 1.541 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-schluchtrundweg-saas-fee": {
+      "url": "https://www.outdooractive.com/de/r/23425681",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Percorso ad anello nella gola Saas-Fee",
+      "quote": "T2 · Facile · Distanza 2,6 km · Durata 1:00 h · Salita 134 m · Discesa 132 m · Punto più alto 1.804 m · Punto più basso 1.692 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-waldweg-bodmen": {
+      "url": "https://www.outdooractive.com/de/r/23425853",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Sentiero forestale Bodmen verso Saas-Almagell",
+      "quote": "T1 · Facile · Distanza 3,1 km · Durata 0:45 h · Salita 1 m · Discesa 153 m · Punto più alto 1.803 m · Punto più basso 1.671 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-carl-zuckmayer-weg": {
+      "url": "https://www.outdooractive.com/de/r/23425818",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Sentiero Carl Zuckmayer",
+      "quote": "T2 · Facile · Distanza 4,5 km · Durata 1:30 h · Salita 220 m · Discesa 220 m · Punto più alto 2.040 m · Punto più basso 1.831 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-suonenrundweg-saas-fee": {
+      "url": "https://www.outdooractive.com/de/r/800398994",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Percorso delle Suonen Saas-Fee",
+      "quote": "T1 · Media · Distanza 6,4 km · Durata 1:50 h · Salita 138 m · Discesa 138 m · Punto più alto 1.923 m · Punto più basso 1.785 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-im-sengg": {
+      "url": "https://www.outdooractive.com/de/r/23425978",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "A Sengg",
+      "quote": "T1 · Facile · Distanza 3,2 km · Durata 1:15 h · Salita 300 m · Discesa 10 m · Punto più alto 1.886 m · Punto più basso 1.541 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-suone-rittmal-saas-balen": {
+      "url": "https://www.outdooractive.com/de/r/60214311",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Suone Rittmal Saas-Balen",
+      "quote": "T2 · Media · Distanza 7,7 km · Durata 2:55 h · Salita 521 m · Discesa 521 m · Punto più alto 2.008 m · Punto più basso 1.487 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-mattmark-rundgang": {
+      "url": "https://www.outdooractive.com/de/r/23425755",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Percorso di Mattmark",
+      "quote": "T2 · Facile · Distanza 8 km · Durata 2:30 h · Salita 57 m · Discesa 49 m · Punto più alto 2.253 m · Punto più basso 2.198 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "saastal-alpentour-saas-balen": {
+      "url": "https://www.outdooractive.com/de/r/44773303",
+      "publisher": "Saastal Tourismus AG (the Saas valley tourist board, on Outdooractive)",
+      "name": "Alpentour Saas-Balen",
+      "quote": "T2 · Difficile · Distanza 10,5 km · Durata 4:15 h · Salita 784 m · Discesa 784 m · Punto più alto 2.271 m · Punto più basso 1.486 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

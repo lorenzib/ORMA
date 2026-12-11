@@ -3793,6 +3793,76 @@
       "name": "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
       "slug": "sattele-runde-ochsengarten",
       "gloss": "a loop from the Sattele car park above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up through the forest to the Grünwasl cross below the Faltegartenköpfl, across the pastures, bogs and small lakes of the Feldringer Böden and through the stone-pine forest to the Feldringalm, and back to the Sattele"
+    },
+    "saastal-saumweg-saas-grund-saas-fee": {
+      "name": "The old mule path from Saas-Grund up to Saas-Fee",
+      "slug": "saumweg-saas-grund-saas-fee",
+      "gloss": "a there-and-back walk on the old mule path from Saas-Grund up through the forest past the St. Joseph chapel to the Wildi at Saas-Fee"
+    },
+    "saastal-kapellenweg-saas-fee": {
+      "name": "The Kapellenweg past fifteen chapels up to Saas-Fee",
+      "slug": "kapellenweg-saas-fee",
+      "gloss": "a there-and-back walk on the historic Kapellenweg from below Saas-Fee up through the forest past fifteen small chapels to the chapel of the Hohe Stiege and Saas-Fee"
+    },
+    "saastal-suone-unnerwasser": {
+      "name": "Along the Unnerwasser water channel above Saas-Fee",
+      "slug": "suone-unnerwasser-saas-fee",
+      "gloss": "a there-and-back walk along the restored Unnerwasser irrigation channel on the slope above Saas-Fee, from the Wildi past the Zuckmayer house to the Stafelwald and the village square"
+    },
+    "saastal-familienweg-hannig": {
+      "name": "Up to the Hannig on the family path from Saas-Fee",
+      "slug": "familienweg-hannig-saas-fee",
+      "gloss": "a there-and-back walk from Saas-Fee on the wide family track of the Hannig sledge run, up through the larch forest past Bärufalla and Mälchbodu to the Hannig at 2,336 m"
+    },
+    "saastal-dorfrundweg-saas-fee": {
+      "name": "The round of Saas-Fee by the Hohenegg and the Stafelwald",
+      "slug": "dorfrundweg-saas-fee",
+      "gloss": "a loop round the glacier village of Saas-Fee on the slopes above it, up past the Wildi and Bärufalla to the Hohenegg, along the Stafelwald and the avalanche wall, and back past the old water mill"
+    },
+    "saastal-weg-der-stille-saas-grund": {
+      "name": "The Path of Silence above Saas-Grund",
+      "slug": "weg-der-stille-saas-grund",
+      "gloss": "a there-and-back walk on the Path of Silence above Saas-Grund, from the Hohsaas valley station up to Ziebel and through the larch forest past meditation stations to the St. Antonius chapel and Bidermatten"
+    },
+    "saastal-schluchtrundweg-saas-fee": {
+      "name": "The gorge round below Saas-Fee",
+      "slug": "schluchtrundweg-saas-fee",
+      "gloss": "a short loop from Saas-Fee down the Kapellenweg to the gorge of the Feevispa, past Bodmen and back over the Panoramabrücke suspension bridge"
+    },
+    "saastal-waldweg-bodmen": {
+      "name": "Through the Bodmen larch forest from Saas-Fee to Saas-Almagell",
+      "slug": "waldweg-bodmen-saas-almagell",
+      "gloss": "a there-and-back walk on the Bodmen forest track through the larch forest from the Panoramabrücke at Saas-Fee past the Waldhaus Bodmen to Saas-Almagell"
+    },
+    "saastal-carl-zuckmayer-weg": {
+      "name": "The Carl Zuckmayer path above Saas-Fee",
+      "slug": "carl-zuckmayer-weg-saas-fee",
+      "gloss": "a loop from Saas-Fee up through the larch forest to Bärefalla and Mälchbodu and on to the Alpenblick restaurant, on a route the writer Carl Zuckmayer often walked"
+    },
+    "saastal-suonenrundweg-saas-fee": {
+      "name": "The water-channel round of Saas-Fee",
+      "slug": "suonenrundweg-saas-fee",
+      "gloss": "a loop round Saas-Fee along its old irrigation channels, the Suonen, from the Wildi past the Zuckmayer house and the Stafelwald to Wolfsgrüeba, Bifig and Grundbiel"
+    },
+    "saastal-im-sengg": {
+      "name": "From Bidermatten by the hamlet of Sengg to Saas-Fee",
+      "slug": "im-sengg-bidermatten-saas-fee",
+      "gloss": "a there-and-back walk from the Bidermatten bus stop up through the larch forest to the old hamlet of Sengg and past the Waldhotel Fletschhorn to the Wildi at Saas-Fee"
+    },
+    "saastal-suone-rittmal-saas-balen": {
+      "name": "The Rittmal water channel above Saas-Balen",
+      "slug": "suone-rittmal-saas-balen",
+      "gloss": "a loop from Saas-Balen up to the Rittmal meadows and along the old Rittmal irrigation channel by the Längflüe to Matt, and back down past the waterfall"
+    },
+    "saastal-mattmark-rundgang": {
+      "name": "Round the Mattmark lake",
+      "slug": "mattmark-rundgang",
+      "gloss": "a loop round the Mattmark reservoir at 2,200 m at the head of the Saas valley, from the dam to the Distelalp below the glaciers and back along the other shore"
+    },
+    "saastal-alpentour-saas-balen": {
+      "name": "The alp round above Saas-Balen",
+      "slug": "alpentour-saas-balen",
+      "gloss": "a demanding loop from Saas-Balen up to the quiet alps and summer meadows of Siwine, Siwibode and Heimischgarte on the Gsponer Höhenweg, and back down by Unneri Brend and Rittmal"
     }
   }
 }

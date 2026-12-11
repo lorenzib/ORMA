@@ -10668,6 +10668,216 @@
       }
     },
     {
+      "id": "saastal-alpentour-saas-balen",
+      "approvedReviewId": "orma-route-map-saastal-alpentour-saas-balen",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-alpentour-saas-balen-route-map.jpg",
+        "heroImage": "images/trails/saastal-alpentour-saas-balen-route-map.jpg",
+        "imageAlt": "Route map of The alp round above Saas-Balen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-carl-zuckmayer-weg",
+      "approvedReviewId": "orma-route-map-saastal-carl-zuckmayer-weg",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-carl-zuckmayer-weg-route-map.jpg",
+        "heroImage": "images/trails/saastal-carl-zuckmayer-weg-route-map.jpg",
+        "imageAlt": "Route map of The Carl Zuckmayer path above Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-dorfrundweg-saas-fee",
+      "approvedReviewId": "orma-route-map-saastal-dorfrundweg-saas-fee",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-dorfrundweg-saas-fee-route-map.jpg",
+        "heroImage": "images/trails/saastal-dorfrundweg-saas-fee-route-map.jpg",
+        "imageAlt": "Route map of The round of Saas-Fee by the Hohenegg and the Stafelwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-familienweg-hannig",
+      "approvedReviewId": "orma-route-map-saastal-familienweg-hannig",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-familienweg-hannig-route-map.jpg",
+        "heroImage": "images/trails/saastal-familienweg-hannig-route-map.jpg",
+        "imageAlt": "Route map of Up to the Hannig on the family path from Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-im-sengg",
+      "approvedReviewId": "orma-route-map-saastal-im-sengg",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-im-sengg-route-map.jpg",
+        "heroImage": "images/trails/saastal-im-sengg-route-map.jpg",
+        "imageAlt": "Route map of From Bidermatten by the hamlet of Sengg to Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-kapellenweg-saas-fee",
+      "approvedReviewId": "orma-route-map-saastal-kapellenweg-saas-fee",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-kapellenweg-saas-fee-route-map.jpg",
+        "heroImage": "images/trails/saastal-kapellenweg-saas-fee-route-map.jpg",
+        "imageAlt": "Route map of The Kapellenweg past fifteen chapels up to Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-mattmark-rundgang",
+      "approvedReviewId": "orma-route-map-saastal-mattmark-rundgang",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-mattmark-rundgang-route-map.jpg",
+        "heroImage": "images/trails/saastal-mattmark-rundgang-route-map.jpg",
+        "imageAlt": "Route map of Round the Mattmark lake: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-saumweg-saas-grund-saas-fee",
+      "approvedReviewId": "orma-route-map-saastal-saumweg-saas-grund-saas-fee",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-saumweg-saas-grund-saas-fee-route-map.jpg",
+        "heroImage": "images/trails/saastal-saumweg-saas-grund-saas-fee-route-map.jpg",
+        "imageAlt": "Route map of The old mule path from Saas-Grund up to Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-schluchtrundweg-saas-fee",
+      "approvedReviewId": "orma-route-map-saastal-schluchtrundweg-saas-fee",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-schluchtrundweg-saas-fee-route-map.jpg",
+        "heroImage": "images/trails/saastal-schluchtrundweg-saas-fee-route-map.jpg",
+        "imageAlt": "Route map of The gorge round below Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-suone-rittmal-saas-balen",
+      "approvedReviewId": "orma-route-map-saastal-suone-rittmal-saas-balen",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-suone-rittmal-saas-balen-route-map.jpg",
+        "heroImage": "images/trails/saastal-suone-rittmal-saas-balen-route-map.jpg",
+        "imageAlt": "Route map of The Rittmal water channel above Saas-Balen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-suone-unnerwasser",
+      "approvedReviewId": "orma-route-map-saastal-suone-unnerwasser",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-suone-unnerwasser-route-map.jpg",
+        "heroImage": "images/trails/saastal-suone-unnerwasser-route-map.jpg",
+        "imageAlt": "Route map of Along the Unnerwasser water channel above Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-suonenrundweg-saas-fee",
+      "approvedReviewId": "orma-route-map-saastal-suonenrundweg-saas-fee",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-suonenrundweg-saas-fee-route-map.jpg",
+        "heroImage": "images/trails/saastal-suonenrundweg-saas-fee-route-map.jpg",
+        "imageAlt": "Route map of The water-channel round of Saas-Fee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-waldweg-bodmen",
+      "approvedReviewId": "orma-route-map-saastal-waldweg-bodmen",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-waldweg-bodmen-route-map.jpg",
+        "heroImage": "images/trails/saastal-waldweg-bodmen-route-map.jpg",
+        "imageAlt": "Route map of Through the Bodmen larch forest from Saas-Fee to Saas-Almagell: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saastal-weg-der-stille-saas-grund",
+      "approvedReviewId": "orma-route-map-saastal-weg-der-stille-saas-grund",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saastal-weg-der-stille-saas-grund-route-map.jpg",
+        "heroImage": "images/trails/saastal-weg-der-stille-saas-grund-route-map.jpg",
+        "imageAlt": "Route map of The Path of Silence above Saas-Grund: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "san-martin-vi-goma",
       "approvedReviewId": "commons-san-martin-vi-goma-on-route",
       "approvedAt": "2026-12-03T18:00:00.000Z",

@@ -3378,6 +3378,92 @@
       ],
       "highPoint": 362
     },
+    "saastal-alpentour-saas-balen": {
+      "regions": [
+        "CH-4221",
+        "CH-4223"
+      ],
+      "highPoint": 2264
+    },
+    "saastal-carl-zuckmayer-weg": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 2072
+    },
+    "saastal-dorfrundweg-saas-fee": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1997
+    },
+    "saastal-familienweg-hannig": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 2380
+    },
+    "saastal-im-sengg": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1862
+    },
+    "saastal-kapellenweg-saas-fee": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1807
+    },
+    "saastal-mattmark-rundgang": {
+      "regions": [
+        "CH-4225"
+      ],
+      "highPoint": 2268
+    },
+    "saastal-saumweg-saas-grund-saas-fee": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1817
+    },
+    "saastal-schluchtrundweg-saas-fee": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1807
+    },
+    "saastal-suone-rittmal-saas-balen": {
+      "regions": [
+        "CH-4221",
+        "CH-4223"
+      ],
+      "highPoint": 2012
+    },
+    "saastal-suone-unnerwasser": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1989
+    },
+    "saastal-suonenrundweg-saas-fee": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1962
+    },
+    "saastal-waldweg-bodmen": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1805
+    },
+    "saastal-weg-der-stille-saas-grund": {
+      "regions": [
+        "CH-4223"
+      ],
+      "highPoint": 1632
+    },
     "san-martin-vi-goma": {
       "regions": [
         "IT-32-BZ-18",

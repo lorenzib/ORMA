@@ -597,6 +597,11 @@
     ['Saint-Luc', 46.2205, 7.5975, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Chandolin', 46.2522, 7.5973, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Grimentz', 46.1805, 7.5763, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Saas-Fee', 46.1086, 7.9277, 'Saastal', 'switzerland', 'valais'],
+    ['Saas-Grund', 46.1228, 7.9372, 'Saastal', 'switzerland', 'valais'],
+    ['Saas-Almagell', 46.0942, 7.9575, 'Saastal', 'switzerland', 'valais'],
+    ['Saas-Balen', 46.1547, 7.9268, 'Saastal', 'switzerland', 'valais'],
+    ['Mattmark', 46.0480, 7.9640, 'Saastal', 'switzerland', 'valais'],
     // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],

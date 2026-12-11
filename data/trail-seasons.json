@@ -10059,6 +10059,258 @@
         "highPoint": 362
       }
     },
+    "saastal-alpentour-saas-balen": {
+      "highPoint": 2264,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Alpentour Saas-Balen (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/44773303",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-carl-zuckmayer-weg": {
+      "highPoint": 2072,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Sentiero Carl Zuckmayer (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425818",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-dorfrundweg-saas-fee": {
+      "highPoint": 1997,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Sentiero del villaggio di Saas-Fee (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425674",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-familienweg-hannig": {
+      "highPoint": 2380,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Percorso della famiglia Hannig (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425861",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-im-sengg": {
+      "highPoint": 1862,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, A Sengg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425978",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-kapellenweg-saas-fee": {
+      "highPoint": 1807,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Kapellenweg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425838",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-mattmark-rundgang": {
+      "highPoint": 2268,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Percorso di Mattmark (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425755",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-saumweg-saas-grund-saas-fee": {
+      "highPoint": 1817,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425844",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-schluchtrundweg-saas-fee": {
+      "highPoint": 1807,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Percorso ad anello nella gola Saas-Fee (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425681",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-suone-rittmal-saas-balen": {
+      "highPoint": 2012,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Suone Rittmal Saas-Balen (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/60214311",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-suone-unnerwasser": {
+      "highPoint": 1989,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Bisse Unnerwasser (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/800410805",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-suonenrundweg-saas-fee": {
+      "highPoint": 1962,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Percorso delle Suonen Saas-Fee (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/800398994",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-waldweg-bodmen": {
+      "highPoint": 1805,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Sentiero forestale Bodmen verso Saas-Almagell (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425853",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "saastal-weg-der-stille-saas-grund": {
+      "highPoint": 1632,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Saastal Tourismus AG, Percorso della quiete Saas-Grund (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23425725",
+          "accessedAt": "2026-12-10"
+        }
+      }
+    },
     "san-martin-vi-goma": {
       "highPoint": 2058,
       "recommended": {

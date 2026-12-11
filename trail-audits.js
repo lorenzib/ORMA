@@ -99351,6 +99351,938 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'saastal-saumweg-saas-grund-saas-fee': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way uphill, T2: 1.5 km, 260 m up, 0:45 h; built there and back (3 km, 260 m up and down). Drawn 1.48 km on 9 OSM ways, clean line. Commune: Saas-Grund, then Saas-Fee (lead on all communal roads and paths). Roads: 100 m of the Saastalstrasse (secondary) at the start in Saas-Grund, 200 m there and back, under the 300 m limit. Page grade T2 (OSM: hiking): T2 caution line. Board months May to November. Map picture (Commons API throttled).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Grund – Saas-Fee (Saumweg)",
+      distance: 3,
+      elevation: 260,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (1.5 km, 260 m up, 45 minutes) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 3 km with 260 m up and 260 m down. The time, about 1 h 45, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Saas-Grund Post bus stop (Postbus 511 from Visp); parking at the Hohsaas valley station.",
+        "sequence": "From Saas-Grund cross the valley road and take the old Saumweg, the mule path that was once the only way up to Saas-Fee. It climbs through the forest past Leeni to the pretty St. Joseph chapel and comes out at the Wildi, on the edge of Saas-Fee. Come back down the same way.",
+        "switches": "Across the valley road onto the Saumweg; up through the forest past Leeni and the St. Joseph chapel; at the Wildi in Saas-Fee, back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee",
+            "url": "https://www.outdooractive.com/de/r/23425844",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the old Saumweg in the forest or the St. Joseph chapel between Saas-Grund and Saas-Fee): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from The Post bus stop in Saas-Grund, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The old Saumweg from Saas-Grund past the St. Joseph chapel to the Wildi in Saas-Fee, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.5 km, 260 m up, 45 minutes (Saastal Tourismus AG on Outdooractive). There and back on the same path: 3 km with 260 m up and 260 m down, between 1,560 m in Saas-Grund and 1,820 m at the Wildi in Saas-Fee; about 1 h 45 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start crosses the valley road in Saas-Grund (about 100 m): keep your dog on a short lead there","The old mule path is stony and steep in places (graded T2): wear proper shoes and keep your dog close"],
+      terrainType: "Old stony mule path through the forest",
+      shadeDescription: "Partly shaded: forest on the climb, open slopes near the villages.",
+      terrainDescription: "The old mule path between Saas-Grund and Saas-Fee: a steady climb through the forest on a stony path, past a small chapel, to the edge of the glacier village.",
+      waterDescription: "Fountains and restaurants in Saas-Grund and Saas-Fee. Bring water and a bowl for the climb.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Saas-Grund Post bus stop: about 3 km there and back with 260 m of climb, about 1 h 45.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Sentiero dei muli / vecchio sentiero Saumweg Saas-Fee", url: "https://www.outdooractive.com/de/r/23425844" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.123529, lng: 7.936859, label: "The Post bus stop in Saas-Grund" },
+      desc: "The old mule path from Saas-Grund up through the forest past the St. Joseph chapel to Saas-Fee, and back down. 3 km, about 1 h 45."
+    },
+    'saastal-kapellenweg-saas-fee': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Kapellenweg”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way uphill, T1: 1.7 km, 214 m up, 0:45 h; built there and back (3.4 km). Drawn 1.62 km on 12 OSM ways, clean line. Historic path with fifteen wayside chapels through the forest: a nature walk on a mountain path. Commune: Saas-Fee (lead on all communal roads and paths). Roads: none. Board months May to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Grund – Kapellenweg – Saas-Fee",
+      distance: 3.4,
+      elevation: 214,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (1.7 km, 214 m up, 45 minutes) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 3.4 km with 214 m up and 214 m down. The time, about 1 h 35, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Zenlauinen bus stop by the Kapellenweg campsite below Saas-Fee (Postbus from Saas-Grund towards Saas-Almagell).",
+        "sequence": "From the campsite follow the historic Kapellenweg up through the forest. The stone path climbs past fifteen small chapels like wayside shrines to the chapel of the Hohe Stiege, and on into Saas-Fee. Come back down the same way.",
+        "switches": "Up the Kapellenweg from the campsite; past the fifteen chapels to the Hohe Stiege chapel; into Saas-Fee and back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Kapellenweg",
+            "url": "https://www.outdooractive.com/de/r/23425838",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Kapellenweg chapels in the larch forest or the Hohe Stiege chapel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from The Zenlauinen bus stop by the Kapellenweg campsite, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Kapellenweg from the campsite past the fifteen chapels and the Hohe Stiege to Saas-Fee, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.7 km, 214 m up, 45 minutes (Saastal Tourismus AG on Outdooractive). There and back on the same path: 3.4 km with 214 m up and 214 m down, between 1,575 m and 1,800 m; about 1 h 35 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Kapellenweg”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The old path has stone steps and is slippery when wet: keep your dog close"],
+      terrainType: "Old stone-paved path through the forest",
+      shadeDescription: "Half shaded: larch forest with open stretches.",
+      terrainDescription: "A short, steady climb on an old stone-paved path through the larch forest, lined with fifteen small chapels, up to the baroque chapel of the Hohe Stiege above the gorge.",
+      waterDescription: "Restaurants at the Hohe Stiege and in Saas-Fee in season. Bring water and a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Zenlauinen bus stop: about 3.4 km there and back with 214 m of climb, about 1 h 35.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Kapellenweg", url: "https://www.outdooractive.com/de/r/23425838" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.116434, lng: 7.938529, label: "The Zenlauinen bus stop by the Kapellenweg campsite" },
+      desc: "The historic chapel path from below Saas-Fee up through the forest past fifteen small chapels to the Hohe Stiege, and back. 3.4 km, about 1 h 35."
+    },
+    'saastal-suone-unnerwasser': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Bisse Unnerwasser”, drawn there and back on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way: 2.7 km, 81 m up, 109 m down, 1:00 h; built there and back (5.4 km, 190 m up and down). Drawn 2.65 km on 25 OSM ways, clean line. Restored irrigation channel (Suone) above Saas-Fee: a nature walk. Commune: Saas-Fee (lead on all communal paths). Roads: none for cars (Saas-Fee is car-free); lanes 31% on the board’s figures, under half. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Wildi – Stafelwald",
+      distance: 5.4,
+      elevation: 190,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (2.7 km, 81 m up and 109 m down, 1 h) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 5.4 km with 190 m up and 190 m down. The time, about 1 h 50, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal (Postbus 511 from Visp; car park at the village entrance).",
+        "sequence": "From the Wildi follow the Unnerwasser, an old irrigation channel brought back to life, along the slope above Saas-Fee, past the Zuckmayer house and along the Hohneggweg to the Stafelwald, then down to the village square. Walk back the same way.",
+        "switches": "Wildi; along the Unnerwasser channel past the Zuckmayer house; Hohneggweg to the Stafelwald; down to the village square and back.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Bisse Unnerwasser",
+            "url": "https://www.outdooractive.com/de/r/800410805",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Unnerwasser channel above Saas-Fee with the glaciers behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The Wildi on the north edge of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Unnerwasser channel from the Wildi past the Zuckmayer house and the Hohneggweg to the Stafelwald, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 81 m up and 109 m down, 1 h (Saastal Tourismus AG on Outdooractive). There and back on the same path: 5.4 km with 190 m up and 190 m down, between 1,790 m and 1,899 m; about 1 h 50 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Bisse Unnerwasser”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there"],
+      terrainType: "Channel path, forest path and car-free village lanes",
+      shadeDescription: "Mostly open: the channel runs along sunny meadows, with shade in the Stafelwald.",
+      terrainDescription: "An almost level path beside an old irrigation channel (a Suone) on the slope above Saas-Fee, with the glaciers of the Mischabel in front, then down through the Stafelwald to the village.",
+      waterDescription: "The channel carries water in summer, and Saas-Fee has fountains. Bring a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Wildi in Saas-Fee: about 5.4 km there and back with 190 m of climb, about 1 h 50.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Bisse Unnerwasser", url: "https://www.outdooractive.com/de/r/800410805" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.116393, lng: 7.93239, label: "The Wildi on the north edge of Saas-Fee" },
+      desc: "An easy walk along a restored irrigation channel on the slope above Saas-Fee, with the glaciers in view, and back. 5.4 km, about 1 h 50."
+    },
+    'saastal-familienweg-hannig': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Percorso della famiglia Hannig”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way uphill: 5.6 km, 516 m up, 2:30 h, T1, on the summer track of the Hannig sledge run; the page suggests the Hannig gondola down. Built there and back on foot on the same track (11.2 km, 516 m up and down; owner rule of 1 Dec 2026 on lift and bus returns: the lift is information only). Drawn 5.64 km on 14 OSM ways, clean line. Commune: Saas-Fee (lead on all communal paths). Roads: none. Board months June to October; the Hannig wildlife rest zone is winter only (1 Dec–15 Apr). Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Hannig",
+      distance: 11.2,
+      elevation: 516,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (5.6 km, 516 m up, 2 h 30) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 11.2 km with 516 m up and 516 m down. The time, about 4 h 10, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal.",
+        "sequence": "From the Wildi follow the track of the sledge run up past Bärufalla and Mälchbodu, in wide bends through the larch forest and over alpine meadows, to the Hannig at 2,336 m, with the Mischabel peaks and glaciers opposite. Come back down the same track.",
+        "switches": "Wildi; up the sledge-run track past Bärufalla and Mälchbodu; to the Hannig and back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Percorso della famiglia Hannig",
+            "url": "https://www.outdooractive.com/de/r/23425861",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Hannig track in the larch forest or the view from the Hannig to the Mischabel glaciers): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.6 km from The Wildi on the north edge of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The family path on the Hannig sledge-run track from the Wildi past Bärufalla and Mälchbodu to the Hannig, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.6 km, 516 m up, 2 h 30 (Saastal Tourismus AG on Outdooractive). There and back on the same path: 11.2 km with 516 m up and 516 m down, between 1,818 m in Saas-Fee and 2,336 m at the Hannig; about 4 h 10 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Percorso della famiglia Hannig”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Mountain bikes and the gondola service vehicles use the track: keep your dog close","Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there"],
+      terrainType: "Wide track through the larch forest and alpine meadows",
+      shadeDescription: "Mostly shaded: larch forest for most of the climb, open meadows near the Hannig.",
+      terrainDescription: "A wide, even track, the summer face of the Hannig sledge run, that climbs in long bends through the larch forest and over alpine meadows to the Hannig terrace high above Saas-Fee.",
+      waterDescription: "The Hannig restaurant serves food and drink in season. Bring water and a bowl for the climb.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Wildi in Saas-Fee: about 11.2 km there and back with 516 m of climb, about 4 h 10. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Percorso della famiglia Hannig", url: "https://www.outdooractive.com/de/r/23425861" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.116393, lng: 7.93239, label: "The Wildi on the north edge of Saas-Fee" },
+      desc: "A steady climb from Saas-Fee on the wide sledge-run track through the larch forest to the Hannig, facing the glaciers, and back down. 11.2 km, about 4 h 10."
+    },
+    'saastal-dorfrundweg-saas-fee': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Sentiero del villaggio di Saas-Fee”, drawn on 61 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 8 km, 227 m up and down, 2:30 h, T1. Drawn 7.97 km on 61 OSM ways, clean loop. A round of the glacier village on the slopes above it (Hannigweg, Hohenegg, Stafelwald, the avalanche wall and the dam): mostly forest and meadow paths, a nature walk. Commune: Saas-Fee (lead on all communal paths). Roads: none for cars (car-free village); lanes about 15%. Board months May to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Hohenegg – Stafelwald",
+      distance: 8,
+      elevation: 227,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bus terminal of Saas-Fee (Postbus 511 from Visp; car park at the village entrance).",
+        "sequence": "From the bus terminal walk to the Wildi and climb past Bärufalla and Melchbodo to the Upper and Old Hohenegg. Follow the upper Hoheneggweg to the Stafelwald, then go through the tunnel and along the avalanche wall, past the Lehn lift and over the dam to the old water mill. Pass the Felskinn valley station and follow the water channel back to the bus terminal.",
+        "switches": "Wildi; up past Bärufalla and Melchbodo to the Hohenegg; upper Hoheneggweg to the Stafelwald; tunnel, avalanche wall and dam; water mill; past the Felskinn valley station; along the channel back to the terminal.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Sentiero del villaggio di Saas-Fee",
+            "url": "https://www.outdooractive.com/de/r/23425674",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the paths above Saas-Fee with the village and the glaciers): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The bus terminal of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 61 OSM ways along the published line, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The village round from the bus terminal up past the Wildi to the Hohenegg, along the Stafelwald and back by the water mill, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km, 227 m up and down, 2:30 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Sentiero del villaggio di Saas-Fee”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (61 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there"],
+      terrainType: "Forest and meadow paths and car-free lanes",
+      shadeDescription: "Half shaded: larch forest above the village, open meadows and lanes.",
+      terrainDescription: "A gentle round of the glacier village on paths through larch forest and meadows above it, with wide views of the Mischabel peaks and glaciers, and a few car-free lanes at the start and end.",
+      waterDescription: "Fountains and restaurants in Saas-Fee and along the way in season. Bring a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Saas-Fee bus terminal: an 8 km loop with 227 m of climb, about 2 h 30.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Sentiero del villaggio di Saas-Fee", url: "https://www.outdooractive.com/de/r/23425674" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.108818, lng: 7.929224, label: "The bus terminal of Saas-Fee" },
+      desc: "A loop round Saas-Fee on the slopes above the village, through larch forest and meadows with the glaciers in front, and back by the old water mill. 8 km, about 2 h 30."
+    },
+    'saastal-weg-der-stille-saas-grund': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Percorso della quiete Saas-Grund”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way: 1.9 km, 50 m up and 67 m down, 1:00 h, T1; built there and back (3.8 km). Drawn 1.90 km on 12 OSM ways, clean line. A meditation path with stations through the larch forest: a nature walk. Starts at the Hohsaas valley station (landmark only, liftMentions). Commune: Saas-Grund (no communal lead rule: Valais law, art. 30). Roads: none; lanes about 31% (the asphalt ski-run track and Börterstrasse), under half. Board months May to November (a winter version is published separately). Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Grund – Ziebel – Bidermatten",
+      distance: 3.8,
+      elevation: 117,
+      hours: '1.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (1.9 km, 50 m up and 67 m down, 1 h) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 3.8 km with 117 m up and 117 m down. The time, about 1 h 15, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hohsaas valley station in Saas-Grund (parking there; Postbus to Saas-Grund).",
+        "sequence": "From the valley station follow the Path of Silence up to Ziebel and through the larch forest, where stations invite you to stop and listen, to the St. Antonius chapel. Then go down to the Bidermatten bus stop. Walk back the same way.",
+        "switches": "Hohsaas valley station; up to Ziebel; through the forest to the St. Antonius chapel; down to Bidermatten and back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Percorso della quiete Saas-Grund",
+            "url": "https://www.outdooractive.com/de/r/23425725",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Path of Silence in the larch forest above Saas-Grund): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from The Hohsaas valley station in Saas-Grund, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Path of Silence from the Hohsaas valley station by Ziebel and the St. Antonius chapel to Bidermatten, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.9 km, 50 m up and 67 m down, 1 h (Saastal Tourismus AG on Outdooractive). There and back on the same path: 3.8 km with 117 m up and 117 m down, between 1,541 m and 1,606 m; about 1 h 15 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Percorso della quiete Saas-Grund”",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start and the end at Bidermatten are on short stretches of lane: keep your dog on a short lead there"],
+      terrainType: "Forest path and a ski-run track",
+      shadeDescription: "Half shaded: larch forest with open stretches on the ski-run track.",
+      terrainDescription: "A short, gentle path on the slope above Saas-Grund, through a quiet larch forest with stations that invite you to stop, to a small chapel.",
+      waterDescription: "Restaurants in Saas-Grund. Bring water and a bowl.",
+      dogNotes: "Valais law asks for a lead in villages, at bus stops, beside busy roads, near livestock and wherever a sign asks; elsewhere keep your dog under control.",
+      tips: "Start at the Hohsaas valley station in Saas-Grund: about 3.8 km there and back with 117 m of climb, about 1 h 15.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Percorso della quiete Saas-Grund", url: "https://www.outdooractive.com/de/r/23425725" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.127996, lng: 7.938749, label: "The Hohsaas valley station in Saas-Grund" },
+      desc: "A quiet meditation path above Saas-Grund through the larch forest to the St. Antonius chapel, and back. 3.8 km, about 1 h 15."
+    },
+    'saastal-schluchtrundweg-saas-fee': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Percorso ad anello nella gola Saas-Fee”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 2.6 km, 134 m up and down, 1:00 h, T2 on the page. Drawn 2.62 km on 18 OSM ways, clean loop. Down the Kapellenweg to the gorge, past the entrance of the Gorge Alpine adventure (a landmark only, not part of the walk), to Bodmen and back over the Panoramabrücke. Commune: Saas-Fee (lead on all communal paths). Roads: none for cars. Page grade T2: caution line. Board months June to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Feevispa gorge – Bodmen",
+      distance: 2.6,
+      elevation: 134,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the bus terminal of Saas-Fee.",
+        "sequence": "From the bus terminal go down the Kapellenweg to the chapel of the Hohe Stiege and on down to the stream. Continue past the entrance to the Gorge Alpine to the hamlet of Bodmen and its forest restaurant, then cross the Panoramabrücke, the suspension bridge high over the gorge, and walk back up to the bus terminal.",
+        "switches": "Down the Kapellenweg to the Hohe Stiege; down to the stream past the Gorge Alpine entrance; to Bodmen; over the Panoramabrücke; back up to the terminal.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Percorso ad anello nella gola Saas-Fee",
+            "url": "https://www.outdooractive.com/de/r/23425681",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Panoramabrücke over the gorge or the Kapellenweg down to it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.6 km from The bus terminal of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the bus terminal down the Kapellenweg to the gorge, past the Gorge Alpine entrance to Bodmen and back over the Panoramabrücke, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.6 km, 134 m up and down, 1:00 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Percorso ad anello nella gola Saas-Fee”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Panoramabrücke is a long suspension bridge high over the gorge: some dogs dislike its movement, so keep yours on a short lead and close","The stone path down to the gorge is steep in places (graded T2 by the board): keep your dog close"],
+      terrainType: "Stone path, forest track and a suspension bridge",
+      shadeDescription: "Mostly shaded: larch forest in and above the gorge.",
+      terrainDescription: "A short family loop down an old stone path to a wild gorge below Saas-Fee and back over a high suspension bridge, through larch forest.",
+      waterDescription: "The Waldhüs Bodmen restaurant is on the way, and the stream runs through the gorge. Bring a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Saas-Fee bus terminal: a 2.6 km loop with 134 m of climb, about 1 h. It can be walked either way round.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Percorso ad anello nella gola Saas-Fee", url: "https://www.outdooractive.com/de/r/23425681" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.10889, lng: 7.929152, label: "The bus terminal of Saas-Fee" },
+      desc: "A short loop from Saas-Fee down to the gorge, past the chapel of the Hohe Stiege and Bodmen, and back over a suspension bridge high above the gorge. 2.6 km, about 1 h."
+    },
+    'saastal-waldweg-bodmen': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Sentiero forestale Bodmen verso Saas-Almagell”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, gently downhill: 3.1 km, 153 m down, 0:45 h, T1; the page says it can be walked either way and the ends are reached by Postbus. Built there and back (6.2 km, 154 m up and down). Drawn 3.13 km on 15 OSM ways, clean line. Larch-forest track: a nature walk. Communes: Saas-Fee (lead on all communal paths), then Saas-Almagell (lead in the residential zone). Roads: none for cars; the first stretch after the bridge is an asphalt lane closed to traffic. Board months May to November (a lit winter version is published too). Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Bodmen – Saas-Almagell",
+      distance: 6.2,
+      elevation: 154,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (3.1 km, 1 m up and 153 m down, 45 minutes) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 6.2 km with 154 m up and 154 m down. The time, about 2 h, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Panoramabrücke at the south end of Saas-Fee, a few minutes from the bus terminal.",
+        "sequence": "Cross the Panoramabrücke over the gorge and turn north-east straight after it on a lane that is still asphalt. The forest track goes gently through the larch forest, with views of Saas-Grund and the valley, to the Waldhaus Bodmen with its small animal zoo, and on down to the Webstube at the bridge in Saas-Almagell. Walk back the same way.",
+        "switches": "Over the Panoramabrücke; north-east on the lane; the forest track past the Waldhaus Bodmen; down to the Webstube in Saas-Almagell and back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Sentiero forestale Bodmen verso Saas-Almagell",
+            "url": "https://www.outdooractive.com/de/r/23425853",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Bodmen forest track in the larch forest between Saas-Fee and Saas-Almagell): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from The Panoramabrücke at the south end of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Bodmen forest track from the Panoramabrücke past the Waldhaus Bodmen to the Webstube in Saas-Almagell, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.1 km, 1 m up and 153 m down, 45 minutes (Saastal Tourismus AG on Outdooractive). There and back on the same path: 6.2 km with 154 m up and 154 m down, between 1,671 m in Saas-Almagell and 1,803 m at the Panoramabrücke; about 2 h measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Sentiero forestale Bodmen verso Saas-Almagell”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Waldhaus Bodmen keeps small animals in an open zoo: keep your dog on a short lead there","The Panoramabrücke is a suspension bridge high over the gorge: keep your dog close on it"],
+      terrainType: "Wide forest track",
+      shadeDescription: "Almost all in the shade of the larch forest.",
+      terrainDescription: "A wide, gentle forest track through a larch forest between Saas-Fee and Saas-Almagell, with views across the valley, good for every walker and dog.",
+      waterDescription: "The Waldhaus Bodmen restaurant is half way. Bring a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Panoramabrücke in Saas-Fee: about 6.2 km there and back with 154 m of climb, about 2 h.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Sentiero forestale Bodmen verso Saas-Almagell", url: "https://www.outdooractive.com/de/r/23425853" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.108818, lng: 7.929224, label: "The Panoramabrücke at the south end of Saas-Fee" },
+      desc: "An easy forest track through the larch forest from Saas-Fee past the Waldhaus Bodmen to Saas-Almagell, and back. 6.2 km, about 2 h."
+    },
+    'saastal-carl-zuckmayer-weg': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Sentiero Carl Zuckmayer”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 4.5 km, 220 m up and down, 1:30 h, T2. Drawn 4.47 km on 29 OSM ways, clean loop. Laid out in 1996 on a route the writer Carl Zuckmayer often walked. Commune: Saas-Fee (lead on all communal paths). Roads: none for cars. OSM: 220 m mountain_hiking: T2 caution line. Board months May to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Bärefalla – Mälchbodu",
+      distance: 4.5,
+      elevation: 220,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Saas-Fee near the Zuckmayer house, a few minutes from the bus terminal.",
+        "sequence": "From Saas-Fee climb through the larch forest to Bärefalla and Mälchbodu, on the route the writer Carl Zuckmayer loved to walk. Carry on to the Alpenblick restaurant, with its view of the Mischabel peaks and glaciers, and come back down to Saas-Fee.",
+        "switches": "Up through the forest to Bärefalla and Mälchbodu; on to the Alpenblick restaurant; back down to Saas-Fee.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Sentiero Carl Zuckmayer",
+            "url": "https://www.outdooractive.com/de/r/23425818",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Carl Zuckmayer path in the larch forest above Saas-Fee): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from Saas-Fee, near the Zuckmayer house, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 29 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Carl Zuckmayer path from Saas-Fee up through Bärefalla and Mälchbodu to the Alpenblick restaurant and back, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.5 km, 220 m up and down, 1:30 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Sentiero Carl Zuckmayer”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 220 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close"],
+      terrainType: "Forest paths",
+      shadeDescription: "Mostly shaded by the larch forest.",
+      terrainDescription: "A forest loop on the slope above Saas-Fee, on paths through the larches to a viewpoint restaurant facing the Mischabel glaciers, with a short narrower stretch.",
+      waterDescription: "The Alpenblick restaurant is on the way in season. Bring water and a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start in Saas-Fee: a 4.5 km loop with 220 m of climb, about 1 h 30.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Sentiero Carl Zuckmayer", url: "https://www.outdooractive.com/de/r/23425818" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.114467, lng: 7.930867, label: "Saas-Fee, near the Zuckmayer house" },
+      desc: "A loop above Saas-Fee through the larch forest to the Alpenblick restaurant, on the writer Carl Zuckmayer’s favourite walk, with the glaciers in view. 4.5 km, about 1 h 30."
+    },
+    'saastal-suonenrundweg-saas-fee': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Percorso delle Suonen Saas-Fee”, drawn on 60 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.4 km, 138 m up and down, 1:50 h, T1. Drawn 6.32 km on 60 OSM ways, clean loop. The old irrigation channels (Suonen) round the village: a nature walk. Commune: Saas-Fee (lead on all communal paths). Roads: none for cars; lanes about 30% on the board’s figures, under half. OSM: 250 m mountain_hiking on a short channel stretch. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Fee – Suonen – Grundbiel",
+      distance: 6.4,
+      elevation: 138,
+      hours: '1.83',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Postrondell, the bus terminal of Saas-Fee.",
+        "sequence": "From the Postrondell walk to the Wildi and follow the old water channels, the Suonen, past the Zuckmayer house and along the Hohneggweg to the Stafelwald. Carry on by Hyner de Zy and the Felskinn valley station to Wolfsgrüeba and Bifig, and round by Grundbiel back to the Postrondell.",
+        "switches": "Wildi; along the channels past the Zuckmayer house and the Hohneggweg to the Stafelwald; Hyner de Zy and the Felskinn valley station; Wolfsgrüeba, Bifig and Grundbiel; back to the Postrondell.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Percorso delle Suonen Saas-Fee",
+            "url": "https://www.outdooractive.com/de/r/800398994",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of a Suone water channel round Saas-Fee with the glaciers): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.4 km from The Postrondell, the bus terminal of Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 60 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Suonen round from the Postrondell along the channels past the Wildi, the Stafelwald, the Felskinn valley station and Grundbiel, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.4 km, 138 m up and down, 1:50 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Percorso delle Suonen Saas-Fee”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (60 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there","A short stretch beside a channel is narrow: keep your dog close"],
+      terrainType: "Channel paths, meadow paths and car-free lanes",
+      shadeDescription: "Mostly open: meadows round the village, with some larch forest.",
+      terrainDescription: "A gentle round of the glacier village on the paths beside its old irrigation channels, through meadows and patches of larch forest, with a few car-free lanes.",
+      waterDescription: "The channels carry water in summer, and Saas-Fee has fountains. Bring a bowl.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Saas-Fee Postrondell: a 6.4 km loop with 138 m of climb, about 1 h 50.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Percorso delle Suonen Saas-Fee", url: "https://www.outdooractive.com/de/r/800398994" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.108818, lng: 7.929224, label: "The Postrondell, the bus terminal of Saas-Fee" },
+      desc: "A gentle loop round Saas-Fee along its old irrigation channels, with the glaciers in front. 6.4 km, about 1 h 50."
+    },
+    'saastal-im-sengg': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “A Sengg”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way uphill: 3.2 km, 300 m up, 1:15 h, T1; built there and back (6.4 km, 310 m up and down). Drawn 3.25 km on 17 OSM ways, clean line. Communes: Saas-Grund (Bidermatten), then Saas-Fee (lead on all communal paths): lead throughout. Roads: none; lanes about 39% (Wildistrasse, Biderwaldstrasse), under half. OSM: 720 m mountain_hiking: T2 caution line. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Bidermatten – Sengg – Saas-Fee",
+      distance: 6.4,
+      elevation: 310,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Saastal Tourismus AG publishes this path one way on Outdooractive (3.2 km, 300 m up and 10 m down, 1 h 15) and gives the bus or the lift for the way back. ORMA walks it there and back on the same path: 6.4 km with 310 m up and 310 m down. The time, about 2 h 25, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bidermatten bus stop below Saas-Fee (Postbus 511); park in Saas-Grund or Saas-Fee.",
+        "sequence": "From Bidermatten climb through the larch forest to the old hamlet of Sengg, then on past the Waldhotel Fletschhorn to the Wildi at the edge of Saas-Fee. Come back down the same way.",
+        "switches": "Bidermatten; up through the forest to Sengg; past the Waldhotel Fletschhorn to the Wildi; back the same way.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, A Sengg",
+            "url": "https://www.outdooractive.com/de/r/23425978",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the hamlet of Sengg in the larch forest): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from The Bidermatten bus stop below Saas-Fee, as Saastal Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Bidermatten by Sengg and the Waldhotel Fletschhorn to the Wildi in Saas-Fee, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.2 km, 300 m up and 10 m down, 1 h 15 (Saastal Tourismus AG on Outdooractive). There and back on the same path: 6.4 km with 310 m up and 310 m down, between 1,541 m at Bidermatten and 1,886 m; about 2 h 25 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “A Sengg”",
+          "Gemeinde Saas-Fee, Reglement Verkehr und Lärmbekämpfung, art. 4 (Urversammlung 13 December 2021, homologated 25 May 2022): „Hunde sind an der Leine zu führen“ on all roads and paths the commune owns",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 720 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close","The lanes to the Waldhotel Fletschhorn carry hotel vehicles: keep your dog on a short lead there"],
+      terrainType: "Forest paths and quiet lanes",
+      shadeDescription: "Mostly shaded by the larch forest.",
+      terrainDescription: "A steady climb through a larch forest to a hamlet of old wooden houses, with a stretch of narrower mountain path, and on to the edge of Saas-Fee.",
+      waterDescription: "The Waldhotel Fletschhorn and Saas-Fee serve food and drink. Bring water and a bowl for the climb.",
+      dogNotes: "Saas-Fee’s commune regulation (2021) asks for a lead on all its roads and paths, so keep your dog on a lead for the whole walk. Valais law also asks for a lead near livestock and at bus stops.",
+      tips: "Start at the Bidermatten bus stop: about 6.4 km there and back with 310 m of climb, about 2 h 25.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, A Sengg", url: "https://www.outdooractive.com/de/r/23425978" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.13764, lng: 7.930966, label: "The Bidermatten bus stop below Saas-Fee" },
+      desc: "A climb from Bidermatten through the larch forest to the old hamlet of Sengg and on to Saas-Fee, and back down. 6.4 km, about 2 h 25."
+    },
+    'saastal-suone-rittmal-saas-balen': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Suone Rittmal Saas-Balen”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // A lollipop as the board draws it: 7.7 km, 521 m up and down, 2:55 h, T2. Drawn 7.48 km on 25 OSM ways, 14% walked twice (the first and last half kilometre from Saas-Balen). Along the Rittmal irrigation channel from the Fellbach to the Rittmal meadows and back by the waterfall. Commune: Saas-Balen (no communal lead rule: Valais law, art. 30). Roads: none for through traffic; lanes about 43% (Fellbachstrasse, Brendstrasse and the Grubenalp permit track), under half. OSM: 2.55 km mountain_hiking: T2 caution line. Board months June to October. Map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Saas-Balen – Rittmal – Matt",
+      distance: 7.7,
+      elevation: 521,
+      hours: '2.92',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Saas-Balen, with the first and last half kilometre on the same lane, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the public car park of Saas-Balen, right after the bridge (Postbus 511 to “Saas-Balen, Dorf”).",
+        "sequence": "From Saas-Balen climb to Rittmal, where the Rittmal water channel winds almost unseen along the slope from the Fellbach to the Rittmal meadows. Follow it by the Längflüe to Matt, then come back down past the waterfall to Saas-Balen.",
+        "switches": "Up from Saas-Balen to Rittmal; along the channel by the Längflüe to Matt; down past the waterfall to Saas-Balen.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Suone Rittmal Saas-Balen",
+            "url": "https://www.outdooractive.com/de/r/60214311",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Rittmal water channel or the waterfall above Saas-Balen): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from The public car park of Saas-Balen, after the bridge, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 25 OSM ways along the published line, 7.5 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Saas-Balen to Rittmal, along the Rittmal channel by the Längflüe to Matt and back by the waterfall, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.7 km, 521 m up and down, 2:55 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Suone Rittmal Saas-Balen”",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.5 km is a narrow mountain path beside the channel (graded T2), with drops in places: wear proper shoes and keep your dog close","Cattle may graze the Rittmal meadows in summer: Valais law asks for a lead near livestock"],
+      terrainType: "Farm lanes, forest tracks and a channel path",
+      shadeDescription: "Almost all shaded by the forest.",
+      terrainDescription: "A real mountain loop above the quiet village of Saas-Balen: up on farm lanes and tracks, along a narrow path beside an old irrigation channel through the forest, and down past a waterfall.",
+      waterDescription: "The channel carries water in summer and the walk passes a waterfall. Bring water and a bowl.",
+      dogNotes: "Valais law asks for a lead in villages, at bus stops, beside busy roads, near livestock and wherever a sign asks; elsewhere keep your dog under control.",
+      tips: "Start at the Saas-Balen car park: about 7.7 km with 521 m of climb, about 2 h 55. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Suone Rittmal Saas-Balen", url: "https://www.outdooractive.com/de/r/60214311" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.5, note: "The lane from Saas-Balen up to the loop, on the way out, as the board’s own line goes." },
+        { from: 6.95, to: 7.44, note: "The same lane back down to Saas-Balen at the end of the loop." }
+      ],
+      startPoint: { lat: 46.15314, lng: 7.928504, label: "The public car park of Saas-Balen, after the bridge" },
+      desc: "A mountain loop from Saas-Balen up to the old Rittmal irrigation channel, along it through the forest to Matt, and back down past a waterfall. 7.7 km, about 2 h 55."
+    },
+    'saastal-mattmark-rundgang': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Percorso di Mattmark”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 8 km, 57 m up and 49 m down, 2:30 h, T2 on the page. Drawn 7.99 km on 31 OSM ways, clean loop. Round the reservoir at 2,200 m from the dam to the Distelalp. Commune: Saas-Almagell (lead in the residential zone only; Valais law near livestock). Roads: none for cars beyond the dam car park; the east shore is an asphalt service track closed to traffic (about a third), under half. Board months June to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mattmark – Distelalp (Saas-Almagell)",
+      distance: 8,
+      elevation: 57,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Mattmark dam at the head of the Saas valley (Postbus from Saas-Grund to Mattmark in summer).",
+        "sequence": "From the dam walk round the Mattmark lake on the shore path and track to the Distelalp at the far end, below the glaciers of the Monte Moro pass, and back along the other shore to the dam.",
+        "switches": "From the dam along one shore to the Distelalp; back along the other shore to the dam.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Percorso di Mattmark",
+            "url": "https://www.outdooractive.com/de/r/23425755",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Mattmark lake and its glaciers from the shore path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The car park at the Mattmark dam, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Round the Mattmark lake from the dam along the shore to the Distelalp and back, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km, 57 m up and down, 2:30 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Percorso di Mattmark”",
+          "Gemeinde Saas-Almagell, Polizeireglement art. 36 (homologated 12 March 2025): lead in the residential zone",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk is at 2,200 m with no shade: watch your dog for heat and sun on clear days","Sheep or cattle may graze round the Distelalp in summer: Valais law asks for a lead near livestock","Mountain bikes and joggers use the shore track: keep your dog close"],
+      terrainType: "Lakeside path and service track",
+      shadeDescription: "No shade: above the tree line all the way.",
+      terrainDescription: "A level high-alpine walk round a turquoise reservoir above the tree line, on a shore path and a closed service track, with glaciers and the peaks of the Monte Moro pass all round.",
+      waterDescription: "The Mattmark restaurant is at the dam, and streams run into the lake. Bring water and a bowl; the sun is strong at 2,200 m.",
+      dogNotes: "Saas-Almagell asks for a lead in the village; on the walk Valais law asks for a lead near livestock and wherever a sign asks, and elsewhere for your dog to be under control.",
+      tips: "Start at the Mattmark dam car park: an 8 km loop with 57 m of climb, about 2 h 30. The board lists it from June to October.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Percorso di Mattmark", url: "https://www.outdooractive.com/de/r/23425755" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.04826, lng: 7.954989, label: "The car park at the Mattmark dam" },
+      desc: "An almost flat high-alpine loop round the Mattmark lake at 2,200 m, below glaciers and peaks, from the dam to the Distelalp and back. 8 km, about 2 h 30."
+    },
+    'saastal-alpentour-saas-balen': {
+      // Hand audit: 10 December 2026, verified on arrival (Saastal Tourismus AG on Outdooractive, queue row 63, screened 10 December 2026; Valais dog law art. 30 and the Saas-Fee and Saas-Almagell regulations).
+      // Saastal Tourismus AG on Outdooractive: “Alpentour Saas-Balen”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 10.5 km, 784 m up and down, 4:15 h, T2, “Schwer” on the page. Drawn 10.25 km on 45 OSM ways, clean loop. Up to the alps and Maiensässe of Saas-Balen by Matt, Siwine, Siwibode and Heimischgarte, and back by Unneri Brend and Rittmal. Commune: Saas-Balen (Valais law, art. 30). Roads: none for through traffic; lanes about 19%. OSM: about 2.2 km mountain_hiking (Gsponer Höhenweg): T2 caution line. 784 m of climb, under the 810 m limit. Board months June to August and October, as the board gives them. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saas-Balen – Siwibode – Heimischgarte",
+      distance: 10.5,
+      elevation: 784,
+      hours: '4.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the public car park of Saas-Balen, right after the bridge (Postbus 511 to “Saas-Balen, Dorf”).",
+        "sequence": "From Saas-Balen climb to Matt and on up through the forest to the alp of Siwine and the meadows of Siwibode. Follow the Gsponer Höhenweg to Heimischgarte, then come down by Unneri Brend and Rittmal to Saas-Balen.",
+        "switches": "Up to Matt; through the forest to Siwine and Siwibode; the Gsponer Höhenweg to Heimischgarte; down by Unneri Brend and Rittmal.",
+        "sources": [
+          {
+            "label": "Saastal Tourismus AG, Alpentour Saas-Balen",
+            "url": "https://www.outdooractive.com/de/r/44773303",
+            "authority": "Saastal Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the alps of Siwibode or Heimischgarte above Saas-Balen): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.5 km from The public car park of Saas-Balen, after the bridge, as Saastal Tourismus AG on Outdooractive publishes it; the stored line is drawn on 45 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Saas-Balen by Matt, Siwine, Siwibode and Heimischgarte, back by Unneri Brend and Rittmal, as Saastal Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.5 km, 784 m up and down, 4:15 h (Saastal Tourismus AG on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Saastal Tourismus AG, “Alpentour Saas-Balen”",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal), 10 December 2026: no federal hunting reserve in the Saas valley; the wildlife rest zones (Hannig, Fewald, Furwald, Furggtälli) are recommended and apply 1 December to 15 April only",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["784 m of climb and descent: a long day for fit dogs only","About 2.2 km is a rocky mountain path (graded T2): wear proper shoes and keep your dog close","Cattle graze the alps in summer: Valais law asks for a lead near livestock"],
+      terrainType: "Mountain paths, forest tracks and farm lanes",
+      shadeDescription: "Mostly shaded by the forest, open on the alps.",
+      terrainDescription: "A long climb from the quiet village of Saas-Balen through the forest to old alps and summer meadows, a rocky high path, and a long descent: a full mountain day.",
+      waterDescription: "No inn on the way. Streams run past the alps; bring plenty of water and a bowl.",
+      dogNotes: "Valais law asks for a lead in villages, at bus stops, beside busy roads, near livestock and wherever a sign asks; elsewhere keep your dog under control.",
+      tips: "Start at the Saas-Balen car park: a 10.5 km loop with 784 m of climb, about 4 h 15. A long mountain day.",
+      sourceLinks: [
+        { label: "Saastal Tourismus AG, Alpentour Saas-Balen", url: "https://www.outdooractive.com/de/r/44773303" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.15334, lng: 7.928385, label: "The public car park of Saas-Balen, after the bridge" },
+      desc: "A demanding loop from Saas-Balen up to quiet alps and summer meadows far from the crowds, on a high path, and back down. 10.5 km, about 4 h 15."
     }
   };
 
