@@ -110990,6 +110990,142 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'emilia-045-gambaro-monte-carevolo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Piacenza Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “045 Gambaro – Monte Carevolo”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Ferriere. No park; no Natura 2000 site on the line. Register: REER CAIPCNHPCO0450, grade E, kept by CAI Piacenza (updated 29 Apr 2024): 3,931 m one way, 602/7 m up and down, 2 h out and 1 h 30 back. Roads: about 175 m of minor road out of Gambaro; ground: tracks 2.6 km, mountain path 1.1 km. The line is the register’s GPX, drawn from Gambaro (3.84 km); OSM relation 9944229 has the same two ends. EU-DEM: 863 m at Gambaro to 1,457 m. No overlap with any ORMA walk. Shade 40% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gambaro – Monte Carevolo (Ferriere, upper Nure valley)",
+      distance: 7.9,
+      elevation: 609,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 045, 3.9 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Gambaro, a village of the upper Nure valley in the commune of Ferriere, below the ruins of the Malaspina castle, where CAI path 045 leaves the village road.",
+        "sequence": "Path 045 leaves Gambaro on the road past the castle ruins, then climbs on farm and forest tracks and a mountain path up the slope above the village to Monte Carevolo and the open ground of the Pian del Lupo, at about 1,450 m. Come back the same way.",
+        "switches": "CAI 045 signs in Gambaro below the Malaspina castle; the road out of the village; the tracks up the slope; the mountain path to Monte Carevolo; the Pian del Lupo; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 045 (CAIPCNHPCO0450)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0450.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from The village of Gambaro in the upper Nure valley (Ferriere), where CAI path 045 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Gambaro below the castle and follow the CAI 045 signs up the tracks and the mountain path to Monte Carevolo and the Pian del Lupo, then come back the same way to Gambaro.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 7.9 km, 609 m of climb (up and down added), about 3 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 045, 045 Gambaro – Monte Carevolo (CAIPCNHPCO0450, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms","The first stretch out of Gambaro is on the road: keep your dog close"],
+      terrainType: "Tracks and mountain path",
+      shadeDescription: "Partly in the woods; open on the upper slopes.",
+      terrainDescription: "A steady climb of about 600 m from an old village of the upper Nure valley, guarded by the ruins of a Malaspina castle, through woods and pastures to the open top of Monte Carevolo.",
+      waterDescription: "Water in Gambaro at the start; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Gambaro: 3.9 km and about 600 m up to Monte Carevolo, then the same way back, about 3 h 30 by the register’s times.",
+      sourceLinks: [
+        { label: "Path 045: 045 Gambaro – Monte Carevolo (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0450.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 045, 045 Gambaro – Monte Carevolo (CAIPCNHPCO0450, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0450.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.614852, lng: 9.482195, label: "The village of Gambaro in the upper Nure valley (Ferriere), where CAI path 045 starts" },
+      desc: "CAI path 045 from Gambaro below its Malaspina castle up to Monte Carevolo and the Pian del Lupo: 7.9 km there and back with 609 m of climb, about 3 h 30."
+    },
+    'emilia-017-selva-cascate-pertuso': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Piacenza Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “017 Selva – Pertuso”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Ferriere. No park; no Natura 2000 site on the line. Register: REER CAIPCNHPCO0170, grade E, kept by CAI Piacenza (updated 29 Apr 2024): 3,741 m one way, 170/261 m up and down, 1 h 30 each way. Roads: about 75 m of concrete lane; the start is about 100 m from the SS654 in Selva. Ground: mountain path 2.2 km, tracks 1.4 km. The line is the register’s GPX, drawn from Selva (3.74 km); OSM relation 9945224 has the same two ends. EU-DEM: 1,104 m at Selva, 1,024 m at Pertuso. OSM maps the Cascate Selva at about 0.85 km. No overlap with any ORMA walk. Shade 66% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selva – Pertuso (Ferriere, upper Nure valley)",
+      distance: 7.5,
+      elevation: 431,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 017, 3.7 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Selva, a village of the upper Nure valley in the commune of Ferriere, just off the SS654, where CAI path 017 leaves the village.",
+        "sequence": "Path 017 leaves Selva on a mountain path to the Selva waterfalls, then runs along the slope through the woods on paths and tracks, up and down a little, to the hamlet of Pertuso and its trattoria. Come back the same way.",
+        "switches": "CAI 017 signs in Selva; the Selva waterfalls; the path and tracks through the woods; the hamlet of Pertuso; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 017 (CAIPCNHPCO0170)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0170.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The village of Selva in the upper Nure valley (Ferriere), where CAI path 017 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Selva and follow the CAI 017 signs past the Selva waterfalls and along the wooded slope to the hamlet of Pertuso, then come back the same way to Selva.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 7.5 km, 431 m of climb (up and down added), about 3 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 017, 017 Selva – Pertuso (CAIPCNHPCO0170, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","The path by the waterfalls can be slippery when wet: keep your dog close there"],
+      terrainType: "Mountain path and tracks",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A rolling walk from the village of Selva past its waterfalls and along the wooded slopes of the upper Nure valley to the hamlet of Pertuso.",
+      waterDescription: "The stream at the Selva waterfalls; a trattoria at Pertuso. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Selva: 3.7 km past the waterfalls to Pertuso, then the same way back, about 3 h by the register’s times. The way back climbs a little more than the way out.",
+      sourceLinks: [
+        { label: "Path 017: 017 Selva – Pertuso (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0170.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 017, 017 Selva – Pertuso (CAIPCNHPCO0170, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0170.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.584142, lng: 9.483912, label: "The village of Selva in the upper Nure valley (Ferriere), where CAI path 017 starts" },
+      desc: "CAI path 017 from Selva past the Selva waterfalls through the woods to Pertuso: 7.5 km there and back with 431 m of climb, about 3 h."
     }
   };
 

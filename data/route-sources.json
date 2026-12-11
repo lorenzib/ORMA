@@ -8153,6 +8153,22 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "emilia-045-gambaro-monte-carevolo": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0450.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "045 Gambaro – Monte Carevolo",
+      "quote": "REER CAIPCNHPCO0450 · 045 · Gambaro - Monte Carevolo · Difficoltà: E · Lunghezza: 3931 m · Dislivello salita/discesa: 602/7 m · Tempo andata 02:00, ritorno 01:30 · Gestore: CAI Piacenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "emilia-017-selva-cascate-pertuso": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPCNHPCO0170.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "017 Selva – Pertuso",
+      "quote": "REER CAIPCNHPCO0170 · 017 · Selva - Pertuso · Difficoltà: E · Lunghezza: 3741 m · Dislivello salita/discesa: 170/261 m · Tempo andata 01:30, ritorno 01:30 · Gestore: CAI Piacenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
     }
   }
 }

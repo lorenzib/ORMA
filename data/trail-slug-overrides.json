@@ -4628,6 +4628,16 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "emilia-045-gambaro-monte-carevolo": {
+      "name": "From Gambaro below its Malaspina castle up CAI path 045 to Monte Carevolo and the Pian del Lupo",
+      "slug": "ferriere-gambaro-sentiero-045-monte-carevolo",
+      "gloss": "CAI path 045 in the Piacenza Apennines, from the village of Gambaro in the upper Nure valley, below the ruins of its Malaspina castle, up tracks and a mountain path to Monte Carevolo and the Pian del Lupo, and back the same way"
+    },
+    "emilia-017-selva-cascate-pertuso": {
+      "name": "From Selva along CAI path 017 past the Selva waterfalls through the woods to Pertuso",
+      "slug": "ferriere-selva-sentiero-017-cascate-pertuso",
+      "gloss": "CAI path 017 in the Piacenza Apennines, from the village of Selva in the upper Nure valley along a mountain path past the Selva waterfalls and through the woods to the hamlet of Pertuso, and back the same way"
     }
   }
 }

@@ -210,6 +210,8 @@
     'eggental-passo-nigra-malga-hagner': "Passo Nigra to the Malga Hagner Alm",
     'eggental-pietralba-petersberger-leger': "Pietralba to the Petersberger Leger",
     'eisacktal-raas-raiermoos': "From Raas to the Raiermoos biotope",
+    'emilia-017-selva-cascate-pertuso': "From Selva along CAI path 017 past the Selva waterfalls through the woods to Pertuso",
+    'emilia-045-gambaro-monte-carevolo': "From Gambaro below its Malaspina castle up CAI path 045 to Monte Carevolo and the Pian del Lupo",
     'engadin-around-lake-st-moritz': "Lake St. Moritz shore loop",
     'engadin-chapella-val-susauna': "Val Susauna from Chapella",
     'engadin-corvatsch-hahnensee-st-moritz': "Hahnensee from Murtèl to St. Moritz",

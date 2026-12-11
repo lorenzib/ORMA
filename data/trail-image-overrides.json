@@ -3384,6 +3384,36 @@
       }
     },
     {
+      "id": "emilia-017-selva-cascate-pertuso",
+      "approvedReviewId": "orma-route-map-emilia-017-selva-cascate-pertuso",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-017-selva-cascate-pertuso-route-map.jpg",
+        "heroImage": "images/trails/emilia-017-selva-cascate-pertuso-route-map.jpg",
+        "imageAlt": "Route map of From Selva along CAI path 017 past the Selva waterfalls through the woods to Pertuso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-045-gambaro-monte-carevolo",
+      "approvedReviewId": "orma-route-map-emilia-045-gambaro-monte-carevolo",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-045-gambaro-monte-carevolo-route-map.jpg",
+        "heroImage": "images/trails/emilia-045-gambaro-monte-carevolo-route-map.jpg",
+        "imageAlt": "Route map of From Gambaro below its Malaspina castle up CAI path 045 to Monte Carevolo and the Pian del Lupo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
