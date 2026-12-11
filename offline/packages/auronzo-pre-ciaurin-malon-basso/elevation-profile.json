@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-pre-ciaurin-malon-basso",
+  "distanceKm": 5.9,
+  "ascentM": 396,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.2,
+      "elev": 970
+    },
+    {
+      "km": 0.5,
+      "elev": 1016
+    },
+    {
+      "km": 0.9,
+      "elev": 1082
+    },
+    {
+      "km": 1.4,
+      "elev": 1164
+    },
+    {
+      "km": 1.8,
+      "elev": 1303
+    },
+    {
+      "km": 2.3,
+      "elev": 1326
+    },
+    {
+      "km": 2.7,
+      "elev": 1343
+    },
+    {
+      "km": 2.9,
+      "elev": 1354
+    },
+    {
+      "km": 3.1,
+      "elev": 1349
+    },
+    {
+      "km": 3.5,
+      "elev": 1338
+    },
+    {
+      "km": 4,
+      "elev": 1287
+    },
+    {
+      "km": 4.4,
+      "elev": 1190
+    },
+    {
+      "km": 4.9,
+      "elev": 1046
+    },
+    {
+      "km": 5.3,
+      "elev": 1012
+    },
+    {
+      "km": 5.8,
+      "elev": 970
+    },
+    {
+      "km": 5.9,
+      "elev": 991
+    }
+  ]
+}

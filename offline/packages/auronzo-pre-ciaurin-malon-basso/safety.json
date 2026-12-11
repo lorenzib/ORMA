@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-pre-ciaurin-malon-basso",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 396,
+    "highestPointM": 1354,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 46.556556,
+    "lng": 12.38851,
+    "label": "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it.",
+    "The page grades the walk T2 for the steep forest road above the junction with path 21a: take the climb steadily and the descent slowly with your dog.",
+    "The forest road is used by forestry vehicles: keep your dog close if one comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 21 from Pre Ciaurin to Malon Basso": "21 – Pre Ciaurin-Malon Basso (Auronzo)",
+    "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start": "Il guado del Rio da Rin a Pre Ciaurin in Val da Rin, la partenza indicata",
+    "The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it.": "La camminata inizia con il guado del Rio da Rin: dopo la pioggia o il disgelo l’acqua può essere alta e veloce, quindi attraversa con attenzione e tieni vicino o porta in braccio un cane piccolo.",
+    "The page grades the walk T2 for the steep forest road above the junction with path 21a: take the climb steadily and the descent slowly with your dog.": "La pagina classifica la camminata T2 per la ripida strada forestale sopra il bivio con il sentiero 21a: affronta la salita con calma e scendi piano con il cane.",
+    "The forest road is used by forestry vehicles: keep your dog close if one comes.": "La strada forestale è percorsa da mezzi forestali: tieni il cane vicino se ne arriva uno."
+  }
+}

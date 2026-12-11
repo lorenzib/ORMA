@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-piates",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 230,
+    "highestPointM": 1045,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 46.555341,
+    "lng": 12.43478,
+    "label": "The end of Via Aiarnola in the Pais quarter of Villagrande, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Both ends of path 10 are steep, the descent to the Tarin quarter especially: take it slowly with an older dog, and carefully on the way back.",
+    "The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 10 to Piates above Auronzo": "10 - Piates (Auronzo)",
+    "The end of Via Aiarnola in the Pais quarter of Villagrande, the published start": "Il fondo di via Aiarnola nella borgata Pais di Villagrande, la partenza indicata",
+    "Both ends of path 10 are steep, the descent to the Tarin quarter especially: take it slowly with an older dog, and carefully on the way back.": "Entrambe le estremità del sentiero 10 sono ripide, soprattutto la discesa verso la borgata Tarin: procedi con calma con un cane anziano, e con attenzione al ritorno.",
+    "The CAI 125 road at the start is open to residents’ and forestry vehicles: keep your dog close there.": "La strada del CAI 125 alla partenza è aperta ai mezzi dei residenti e forestali: lì tieni il cane vicino."
+  }
+}
