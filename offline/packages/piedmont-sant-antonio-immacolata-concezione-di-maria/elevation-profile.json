@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sant-antonio-immacolata-concezione-di-maria",
+  "distanceKm": 4.7,
+  "ascentM": 548,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 995
+    },
+    {
+      "km": 0.4,
+      "elev": 1102
+    },
+    {
+      "km": 0.7,
+      "elev": 1197
+    },
+    {
+      "km": 1.1,
+      "elev": 1283
+    },
+    {
+      "km": 1.4,
+      "elev": 1352
+    },
+    {
+      "km": 1.8,
+      "elev": 1445
+    },
+    {
+      "km": 2.1,
+      "elev": 1496
+    },
+    {
+      "km": 2.2,
+      "elev": 1479
+    },
+    {
+      "km": 2.4,
+      "elev": 1474
+    },
+    {
+      "km": 2.8,
+      "elev": 1489
+    },
+    {
+      "km": 3.2,
+      "elev": 1387
+    },
+    {
+      "km": 3.5,
+      "elev": 1299
+    },
+    {
+      "km": 3.9,
+      "elev": 1209
+    },
+    {
+      "km": 4.2,
+      "elev": 1135
+    },
+    {
+      "km": 4.6,
+      "elev": 1015
+    },
+    {
+      "km": 4.7,
+      "elev": 995
+    }
+  ]
+}

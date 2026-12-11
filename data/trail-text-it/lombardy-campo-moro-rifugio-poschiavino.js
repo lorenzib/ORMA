@@ -1,0 +1,16 @@
+// lombardy-campo-moro-rifugio-poschiavino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 346 from Campo Moro up across open slopes and pastures past Rifugio Poschiavino and Rifugio Zoia to Rifugio Poschiavino, and back the same way": "il sentiero 346 da Campo Moro su pendii aperti e pascoli passando per Rifugio Poschiavino e Rifugio Zoia fino al Rifugio Poschiavino, e ritorno per la stessa via",
+  "Waymarked path 346 from Campo Moro up across open slopes and pastures past Rifugio Poschiavino and Rifugio Zoia to Rifugio Poschiavino, and back the same way: 7.4 km there and back with 382 m of climb, about 3 h.": "Il sentiero 346 da Campo Moro su pendii aperti e pascoli passando per Rifugio Poschiavino e Rifugio Zoia fino al Rifugio Poschiavino, e ritorno per la stessa via: 7,4 km andata e ritorno con 382 m di dislivello, circa 3 h.",
+  "Start at Campo Moro: 3.7 km and about 358 m up to Rifugio Poschiavino, then the same way back, about 3 h in all, measured by ORMA. The top is at about 2,324 m, where snow lies late: a walk for summer and early autumn.": "Parti da Campo Moro: 3,7 km e circa 358 m di salita fino al Rifugio Poschiavino, poi ritorno per la stessa via, circa 3 h in tutto, misurati da ORMA. Il punto più alto è a circa 2.324 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 6.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Campo Moro, Lanzada, where waymarked path 346 starts": "Campo Moro, Lanzada, dove parte il sentiero 346",
+  "Route map of Rifugio Poschiavino from Campo Moro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campo Moro al Rifugio Poschiavino: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Campo Moro (Lanzada), at about 1,990 m; there is a car park. The red and white signs for waymarked path 346 start here.": "Parti da Campo Moro (Lanzada), a circa 1.990 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 346.",
+  "Follow the signs for waymarked path 346 past Rifugio Poschiavino and Rifugio Zoia to Rifugio Poschiavino. Come back the same way.": "Segui i segnavia del sentiero 346 passando per Rifugio Poschiavino e Rifugio Zoia fino al Rifugio Poschiavino. Torna per la stessa via.",
+  "Waymarked path 346 signs at Campo Moro; Rifugio Poschiavino; Rifugio Zoia; Rifugio Poschiavino; back the same way.": "Segnavia del sentiero 346 a Campo Moro; Rifugio Poschiavino; Rifugio Zoia; Rifugio Poschiavino; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

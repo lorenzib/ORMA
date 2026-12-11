@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-boleto-santuario-della-madonna-del-sasso",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 177,
+    "highestPointM": 788,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 45.788365,
+    "lng": 8.3733,
+    "label": "Boleto, Madonna del Sasso, where waymarked path T36A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 20 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santuario della Madonna del Sasso from Boleto": "Da Boleto al Santuario della Madonna del Sasso",
+    "Boleto, Madonna del Sasso, where waymarked path T36A starts": "Boleto, Madonna del Sasso, dove parte il sentiero T36A",
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 20 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

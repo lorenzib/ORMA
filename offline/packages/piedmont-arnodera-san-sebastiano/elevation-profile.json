@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-arnodera-san-sebastiano",
+  "distanceKm": 3.7,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 702
+    },
+    {
+      "km": 0.3,
+      "elev": 723
+    },
+    {
+      "km": 0.6,
+      "elev": 754
+    },
+    {
+      "km": 0.9,
+      "elev": 816
+    },
+    {
+      "km": 1.1,
+      "elev": 836
+    },
+    {
+      "km": 1.2,
+      "elev": 842
+    },
+    {
+      "km": 1.4,
+      "elev": 831
+    },
+    {
+      "km": 1.7,
+      "elev": 797
+    },
+    {
+      "km": 1.9,
+      "elev": 784
+    },
+    {
+      "km": 2.2,
+      "elev": 813
+    },
+    {
+      "km": 2.5,
+      "elev": 842
+    },
+    {
+      "km": 2.8,
+      "elev": 828
+    },
+    {
+      "km": 3.1,
+      "elev": 763
+    },
+    {
+      "km": 3.4,
+      "elev": 732
+    },
+    {
+      "km": 3.7,
+      "elev": 705
+    }
+  ]
+}

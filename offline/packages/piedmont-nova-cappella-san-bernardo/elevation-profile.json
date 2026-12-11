@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-nova-cappella-san-bernardo",
+  "distanceKm": 4.7,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 972
+    },
+    {
+      "km": 0.4,
+      "elev": 951
+    },
+    {
+      "km": 0.7,
+      "elev": 945
+    },
+    {
+      "km": 1.1,
+      "elev": 954
+    },
+    {
+      "km": 1.4,
+      "elev": 993
+    },
+    {
+      "km": 1.8,
+      "elev": 1047
+    },
+    {
+      "km": 2.1,
+      "elev": 1077
+    },
+    {
+      "km": 2.3,
+      "elev": 1109
+    },
+    {
+      "km": 2.5,
+      "elev": 1083
+    },
+    {
+      "km": 2.8,
+      "elev": 1061
+    },
+    {
+      "km": 3.2,
+      "elev": 1009
+    },
+    {
+      "km": 3.5,
+      "elev": 973
+    },
+    {
+      "km": 3.9,
+      "elev": 967
+    },
+    {
+      "km": 4.2,
+      "elev": 919
+    },
+    {
+      "km": 4.3,
+      "elev": 944
+    },
+    {
+      "km": 4.6,
+      "elev": 969
+    },
+    {
+      "km": 4.7,
+      "elev": 972
+    }
+  ]
+}

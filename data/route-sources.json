@@ -8969,6 +8969,406 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "piedmont-boleto-santuario-della-madonna-del-sasso": {
+      "url": "https://www.openstreetmap.org/relation/12221747",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "T36a - Madonna del Sasso - Bivio T36",
+      "quote": "OpenStreetMap hiking route 12221747 · name T36a - Madonna del Sasso - Bivio T36 · ref T36A · to Bivio T36 · source survey:CAI · RPE/REI code EVBAT36A · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-vedeseta-chiesa-di-sant-antonio-abate": {
+      "url": "https://www.openstreetmap.org/relation/14674653",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Vedeseta – Chiesa di Sant'Antonio Abate",
+      "quote": "OpenStreetMap hiking route 14674653 · ref 156A · to Incrocio 156 · source survey:CAI · RPE/REI code DBGA156A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-lunassi-chiesa-di-san-secondo": {
+      "url": "https://www.openstreetmap.org/relation/6651125",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Lunassi – Chiesa di San Secondo",
+      "quote": "OpenStreetMap hiking route 6651125 · ref 109 · to Bivio ALA111 presso Rio Stassone · source Provincia di Alessandria;survey:CAI · RPE/REI code EALA1090 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cappella-del-crocifisso-colma-galmanna": {
+      "url": "https://www.openstreetmap.org/relation/15913190",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Cappella del Crocifisso – Colma Galmanna",
+      "quote": "OpenStreetMap hiking route 15913190 · ref 574 · to Cravagliana, Colma Galmanna, bivio VCA574-VCA405 · source survey:CAI · RPE/REI code EVCA5740 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-beata-panacea-monte-tucri": {
+      "url": "https://www.openstreetmap.org/relation/9090935",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Beata Panacea – Monte Tucri",
+      "quote": "OpenStreetMap hiking route 9090935 · ref 733 · to Monte Tucri · source survey:CAI · RPE/REI code EVCA7330 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cappella-olocco-seccatoio": {
+      "url": "https://www.openstreetmap.org/relation/1110018",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Cappella Olocco – Seccatoio",
+      "quote": "OpenStreetMap hiking route 1110018 · ref H19E · to Roccaforte Mondovì, località Seccatoio, bivio H19-H19E · source survey:CAI · RPE/REI code ECNAH19E · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-pian-della-palla-colle-di-zambla": {
+      "url": "https://www.openstreetmap.org/relation/15913734",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Pian della Palla – Colle di Zambla",
+      "quote": "OpenStreetMap hiking route 15913734 · ref H22 · to Passo di Zambla · source survey:CAI · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/13605557",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Borgo di Valcasotto – Cappella di San Rocco",
+      "quote": "OpenStreetMap hiking route 13605557 · ref C38 · to Garessio, presso Colla di Casotto, bivio CNAA38, CNAA40: CNAC38, CNAC42 · source survey:CAI · RPE/REI code ECNAC380 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-staffa-macugnaga": {
+      "url": "https://www.openstreetmap.org/relation/14542353",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "B36 - Sentiero Spagnolli",
+      "quote": "OpenStreetMap hiking route 14542353 · name B36 - Sentiero Spagnolli · ref B36 · to Bivio B99 presso Alpe Sonobierg · source survey:CAI · RPE/REI code EVBAB360 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": {
+      "url": "https://www.openstreetmap.org/relation/12905202",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "T14 - Montebuglio - Alpe Rusa",
+      "quote": "OpenStreetMap hiking route 12905202 · name T14 - Montebuglio - Alpe Rusa · ref T14 · to Bivio T12 sotto Alpe Rusa · source survey:CAI · RPE/REI code EVBAT140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
+      "url": "https://www.openstreetmap.org/relation/7631956",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Foresto – Chiesa Parrocchiale di San Giovanni Battista",
+      "quote": "OpenStreetMap hiking route 7631956 · ref 536B · to Bivio 536-536B · source survey:CAI · RPE/REI code ETOS536B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-arcesaz-cappella-di-san-giacomo": {
+      "url": "https://www.openstreetmap.org/relation/14687271",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Arcésaz – Cappella di San Giacomo",
+      "quote": "OpenStreetMap hiking route 14687271 · ref 1A · to Strada regionale 33 nei pressi del torrente Evançon (Brusson) · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-prese-damon-prese-di-mezzo": {
+      "url": "https://www.openstreetmap.org/relation/11905333",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Prese Damon – Prese di Mezzo",
+      "quote": "OpenStreetMap hiking route 11905333 · ref 408A · to Bivio TOS408A-TOS409 · source survey:CAI · RPE/REI code ETOS408A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-piaro-oratorio-di-sant-antonio-abate": {
+      "url": "https://www.openstreetmap.org/relation/7760912",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Piaro – Oratorio di Sant'Antonio Abate",
+      "quote": "OpenStreetMap hiking route 7760912 · ref E82 · to Bivio E25A-E28-E82, Piaro · source survey:CAI · RPE/REI code EBIAE820 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-calcinere-parrocchiale-di-sant-antonio-abate": {
+      "url": "https://www.openstreetmap.org/relation/11919408",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Calcinere – Parrocchiale di Sant'Antonio Abate",
+      "quote": "OpenStreetMap hiking route 11919408 · ref V39 · to Bivio CNAV41-CNAV39 · source survey:CAI · RPE/REI code ECNAV390 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-colletta-cappella-fina": {
+      "url": "https://www.openstreetmap.org/relation/8028731",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "P02d - Cappella Fina - bivio P02 sotto Monte Todun",
+      "quote": "OpenStreetMap hiking route 8028731 · name P02d - Cappella Fina - bivio P02 sotto Monte Todun · ref P02D · to bivio P02 sotto Monte Todun · source survey:CAI · RPE/REI code EVBAP02D · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pratobotrile-cappella-maria-immacolata": {
+      "url": "https://www.openstreetmap.org/relation/7610968",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Pratobotrile – Cappella Maria Immacolata",
+      "quote": "OpenStreetMap hiking route 7610968 · ref 552A · to Bivio 552A-569, Pratobotrile · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETOS552A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-sant-antonio-immacolata-concezione-di-maria": {
+      "url": "https://www.openstreetmap.org/relation/12700844",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Sant'Antonio – Immacolata Concezione di Maria",
+      "quote": "OpenStreetMap hiking route 12700844 · ref 810A · to Bivio TOS810A-TOS810, presso Amburnet, Exilles · source survey:CAI · RPE/REI code ETOS810A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-venasca-maria-vergine-assunta": {
+      "url": "https://www.openstreetmap.org/relation/15051708",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Venasca – Maria Vergine Assunta",
+      "quote": "OpenStreetMap hiking route 15051708 · ref U89 · to Venasca, presso Meira Pritallo, bivio CNAU88, CNAU89, CNAU90 · source survey:CAI · RPE/REI code ECNAU890 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-valpelline-chiesa-parrocchiale-di-san-pantaleone": {
+      "url": "https://www.openstreetmap.org/relation/14606244",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Valpelline – Chiesa parrocchiale di San Pantaleone",
+      "quote": "OpenStreetMap hiking route 14606244 · ref 2 · to Ollomont · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazza-del-santuario-chiesa-del-sassello": {
+      "url": "https://www.openstreetmap.org/relation/15020846",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piazza del Santuario – Chiesa del Sassello",
+      "quote": "OpenStreetMap hiking route 15020846 · ref 540B · to SS300 · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 540.2 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto": {
+      "url": "https://www.openstreetmap.org/relation/12303800",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Vilmorone – Santuario Maria Santissima Assunta in Monte Oliveto",
+      "quote": "OpenStreetMap hiking route 12303800 · ref 719A · to Incrocio 701 · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA719A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cappella-san-giovanni-ca-d-sout": {
+      "url": "https://www.openstreetmap.org/relation/7587849",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Cappella San Giovanni – Cà d'Sout",
+      "quote": "OpenStreetMap hiking route 7587849 · ref 101B · to Bivio 101-101B, Colbeltramo · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON101B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-serre-elva": {
+      "url": "https://www.openstreetmap.org/relation/15012900",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Serre – Elva",
+      "quote": "OpenStreetMap hiking route 15012900 · ref T23A · to Elva, presso colle Terziere, bivio CNAT23, CNAT23A · source survey:CAI · RPE/REI code ECNAT23A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta": {
+      "url": "https://www.openstreetmap.org/relation/15014051",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Acceglio – Chiesa parrocchiale Maria Vergine Assunta",
+      "quote": "OpenStreetMap hiking route 15014051 · ref T36 · to Acceglio, bivio CNAS09, CNAT36 · source survey:CAI · RPE/REI code ECNAT360 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-monte-madonna-della-cintura": {
+      "url": "https://www.openstreetmap.org/relation/16717435",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "VH6 - Anello basso di San Salvatore",
+      "quote": "OpenStreetMap hiking route 16717435 · name VH6 - Anello basso di San Salvatore · ref VH6 · to Monte bivio VH2 · source survey:CAI · RPE/REI code ENOAVH60 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire": {
+      "url": "https://www.openstreetmap.org/relation/14982588",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Teglio – Chiesa parrocchiale di Sant'Eufemia Martire",
+      "quote": "OpenStreetMap hiking route 14982588 · ref 392A · to Innesto Sentiero 388 · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 392.1 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-miragolo-san-marco-chiesa-di-san-marco": {
+      "url": "https://www.openstreetmap.org/relation/16685412",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Miragolo San Marco – Chiesa di San Marco",
+      "quote": "OpenStreetMap hiking route 16685412 · ref H50 · to Incrocio H53 · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-crivella-cappella-di-santa-caterina": {
+      "url": "https://www.openstreetmap.org/relation/13329612",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Crivella – Cappella di Santa Caterina",
+      "quote": "OpenStreetMap hiking route 13329612 · ref B02B · to Viola, presso Rocca Gasa, bivio B02-B02B · source survey:CAI · RPE/REI code ECNAB02B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-gulo-madonna-della-cintura-tra-santi": {
+      "url": "https://www.openstreetmap.org/relation/9326003",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Gulo – Madonna della Cintura tra Santi",
+      "quote": "OpenStreetMap hiking route 9326003 · ref A49 · to Casa Fontàn · source survey:CAI · RPE/REI code EVBAA490 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-otra-oratorio-della-santissima-trinita": {
+      "url": "https://www.openstreetmap.org/relation/15880365",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Otra – Oratorio della Santissima Trinità",
+      "quote": "OpenStreetMap hiking route 15880365 · ref 271A · to Campertogno, bivio VCA271-VCA272 · source survey:CAI · RPE/REI code EVCA271A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-boschi-oratorio-di-san-bernardo": {
+      "url": "https://www.openstreetmap.org/relation/11293087",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Boschi – Oratorio di San Bernardo",
+      "quote": "OpenStreetMap hiking route 11293087 · ref L01B · to Bivio BIAL01-BIAL01B, Boschi · source survey:CAI · RPE/REI code EBIAL01B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-celle-rifugio-rocca-sella": {
+      "url": "https://www.openstreetmap.org/relation/7615762",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Celle – Rifugio Rocca Sella",
+      "quote": "OpenStreetMap hiking route 7615762 · ref 553 · to Bivio 553-571, Celle · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETOS5530 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-la-gomba-immacolata-concezione": {
+      "url": "https://www.openstreetmap.org/relation/14097794",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "D16 - Alpe la Gomba - bivio D98 presso alpe Oriaccia",
+      "quote": "OpenStreetMap hiking route 14097794 · name D16 - Alpe la Gomba - bivio D98 presso alpe Oriaccia · ref D16 · to bivio D98 presso alpe Oriaccia · source survey:CAI · RPE/REI code EVBAD160 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-arnodera-san-sebastiano": {
+      "url": "https://www.openstreetmap.org/relation/16774932",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Sentiero Montabone",
+      "quote": "OpenStreetMap hiking route 16774932 · name Sentiero Montabone · ref 831B · to Gravere, bivio su Via Santa Maria · source survey:CAI · RPE/REI code ETOS831B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pizzanco-madonna-del-sangue-di-re": {
+      "url": "https://www.openstreetmap.org/relation/12645830",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "D18c - Pizzanco - bivio D98",
+      "quote": "OpenStreetMap hiking route 12645830 · name D18c - Pizzanco - bivio D98 · ref D18C · to bivio D98 · source survey:CAI · RPE/REI code EVBAD18C · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-case-forcola-sant-antonio-di-padova": {
+      "url": "https://www.openstreetmap.org/relation/7576681",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Case Forcola – Sant'Antonio di Padova",
+      "quote": "OpenStreetMap hiking route 7576681 · ref 414 · to Bivio, 414-415A, Ritornato · operator Associazione Sentieri Alta Val Malone · source survey:CAI · RPE/REI code ETON4140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pian-della-valle-madonna-degli-alpini": {
+      "url": "https://www.openstreetmap.org/relation/15924023",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Pian della Valle – Madonna degli Alpini",
+      "quote": "OpenStreetMap hiking route 15924023 · ref 636B · to Bivio VCA636-VCA636B · source survey:CAI · RPE/REI code EVCA636B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-pioi-oratorio-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/12943990",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "D07 - Bei - Pioi",
+      "quote": "OpenStreetMap hiking route 12943990 · name D07 - Bei - Pioi · ref D07 · to Pioi · operator Comune di Bognanco · source survey:CAI · RPE/REI code EVBAD070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-campo-moro-rifugio-poschiavino": {
+      "url": "https://www.openstreetmap.org/relation/14563211",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Campo Moro – Rifugio Poschiavino",
+      "quote": "OpenStreetMap hiking route 14563211 · ref 346 · to Innesto Sentiero 301 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-nova-cappella-san-bernardo": {
+      "url": "https://www.openstreetmap.org/relation/14917571",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Nova – Cappella San Bernardo",
+      "quote": "OpenStreetMap hiking route 14917571 · ref P77A · to Valloriate, presso frazione Motta Soprana, bivio CNAP04, CNAP77A · source survey:CAI · RPE/REI code ECNAP77A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chialvetta-sant-anna": {
+      "url": "https://www.openstreetmap.org/relation/12341181",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Chialvetta – Sant'Anna",
+      "quote": "OpenStreetMap hiking route 12341181 · ref S09A · to Acceglio, borgata Chialvetta, bivio CNAS09, CNAS09A · source survey:CAI · RPE/REI code ECNAS09A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-falletti-guelpa": {
+      "url": "https://www.openstreetmap.org/relation/9725358",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Falletti – Guelpa",
+      "quote": "OpenStreetMap hiking route 9725358 · ref L63 · to Bivio BIAL63-BIAL71 · source survey:CAI · RPE/REI code EBIAL630 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-tetto-vierm-cappella-sant-anna": {
+      "url": "https://www.openstreetmap.org/relation/13737639",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Tetto Vierm – Cappella Sant'Anna",
+      "quote": "OpenStreetMap hiking route 13737639 · ref L02A · to Robilante, presso Tetto Ghee, binio CNAL02, CNAL02A · source survey:CAI · RPE/REI code ECNAL02A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-san-salvatore-camoglieres": {
+      "url": "https://www.openstreetmap.org/relation/18330381",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "San Salvatore – Camoglieres",
+      "quote": "OpenStreetMap hiking route 18330381 · ref T03A · to San Salvatore · source survey:CAI · RPE/REI code ECNAT03A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chateau-beaulard-san-michele": {
+      "url": "https://www.openstreetmap.org/relation/13685213",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Château Beaulard – San Michele",
+      "quote": "OpenStreetMap hiking route 13685213 · ref 715C · to Bivio TOS750-TOS715B · source survey:CAI · RPE/REI code ETOS715C · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-rocca-canavese-chiesa-parrocchiale-assunzione-di-maria-vergin": {
+      "url": "https://www.openstreetmap.org/relation/7576209",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Rocca Canavese – Chiesa Parrocchiale Assunzione di Maria Vergine",
+      "quote": "OpenStreetMap hiking route 7576209 · ref 462 · to Bivio TON418-TON462 · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON4620 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-fontana-d-minigin-passo-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/7656392",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Fontana 'd Minigin – Passo della Croce",
+      "quote": "OpenStreetMap hiking route 7656392 · ref 090 · to Bivio 090-101A-151, Passo della Croce · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON0900 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-chiesa-di-san-rocco-monte-san-grato": {
+      "url": "https://www.openstreetmap.org/relation/9083992",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Chiesa di San Rocco – Monte San Grato",
+      "quote": "OpenStreetMap hiking route 9083992 · ref 737 · to Monte San Grato · source survey:CAI · RPE/REI code EVCA7370 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-font-niera-bivacco-fauniera": {
+      "url": "https://www.openstreetmap.org/relation/14998008",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Font Niera – Bivacco Fauniera",
+      "quote": "OpenStreetMap hiking route 14998008 · ref R55A · to Castelmagno, bivio CNAR28-CNAR55A · source survey:CAI · RPE/REI code ECNAR55A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }
