@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-la-pissine-ermitage-de-saint-grat",
+  "distanceKm": 9.2,
+  "ascentM": 573,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1311
+    },
+    {
+      "km": 0.7,
+      "elev": 1448
+    },
+    {
+      "km": 1.4,
+      "elev": 1517
+    },
+    {
+      "km": 2.1,
+      "elev": 1521
+    },
+    {
+      "km": 2.8,
+      "elev": 1593
+    },
+    {
+      "km": 3.5,
+      "elev": 1685
+    },
+    {
+      "km": 4.2,
+      "elev": 1783
+    },
+    {
+      "km": 4.8,
+      "elev": 1780
+    },
+    {
+      "km": 4.9,
+      "elev": 1783
+    },
+    {
+      "km": 5.5,
+      "elev": 1707
+    },
+    {
+      "km": 6.2,
+      "elev": 1618
+    },
+    {
+      "km": 6.9,
+      "elev": 1536
+    },
+    {
+      "km": 7.6,
+      "elev": 1535
+    },
+    {
+      "km": 8.3,
+      "elev": 1462
+    },
+    {
+      "km": 9,
+      "elev": 1360
+    },
+    {
+      "km": 9.2,
+      "elev": 1311
+    }
+  ]
+}

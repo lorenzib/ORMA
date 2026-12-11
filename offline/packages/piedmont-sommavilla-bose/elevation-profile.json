@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sommavilla-bose",
+  "distanceKm": 2.6,
+  "ascentM": 468,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 586
+    },
+    {
+      "km": 0.2,
+      "elev": 656
+    },
+    {
+      "km": 0.4,
+      "elev": 702
+    },
+    {
+      "km": 0.6,
+      "elev": 764
+    },
+    {
+      "km": 0.8,
+      "elev": 838
+    },
+    {
+      "km": 1,
+      "elev": 912
+    },
+    {
+      "km": 1.2,
+      "elev": 1032
+    },
+    {
+      "km": 1.3,
+      "elev": 1055
+    },
+    {
+      "km": 1.4,
+      "elev": 1039
+    },
+    {
+      "km": 1.6,
+      "elev": 913
+    },
+    {
+      "km": 1.8,
+      "elev": 844
+    },
+    {
+      "km": 2,
+      "elev": 769
+    },
+    {
+      "km": 2.2,
+      "elev": 702
+    },
+    {
+      "km": 2.4,
+      "elev": 662
+    },
+    {
+      "km": 2.6,
+      "elev": 592
+    }
+  ]
+}

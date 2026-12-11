@@ -1,0 +1,16 @@
+// piedmont-tetto-rivoira-tetti-polin in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L26A from Tetto Rivoira up through the woods past Tetto Firenset, Tetto Culunel, Tetti Curunel and Tetto Buin to Tetti Polin, and back the same way": "il sentiero L26A dal Tetto Rivoira nel bosco passando per Tetto Firenset, Tetto Culunel, Tetti Curunel e Tetto Buin fino ai Tetti Polin, e ritorno per la stessa via",
+  "Waymarked path L26A from Tetto Rivoira up through the woods past Tetto Firenset, Tetto Culunel, Tetti Curunel and Tetto Buin to Tetti Polin, and back the same way: 7.4 km there and back with 458 m of climb, about 3 h 20.": "Il sentiero L26A dal Tetto Rivoira nel bosco passando per Tetto Firenset, Tetto Culunel, Tetti Curunel e Tetto Buin fino ai Tetti Polin, e ritorno per la stessa via: 7,4 km andata e ritorno con 458 m di dislivello, circa 3 h 20.",
+  "Start at Tetto Rivoira: 3.7 km and about 325 m up to Tetti Polin, then the same way back, about 3 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Tetto Rivoira: 3,7 km e circa 325 m di salita fino ai Tetti Polin, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 1.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Tetto Rivoira, Vernante, where waymarked path L26A starts": "Tetto Rivoira, Vernante, dove parte il sentiero L26A",
+  "Route map of Tetti Polin from Tetto Rivoira: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Rivoira ai Tetti Polin: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Tetto Rivoira (Vernante), at about 1,001 m. The red and white signs for waymarked path L26A start here.": "Parti dal Tetto Rivoira (Vernante), a circa 1.001 m. Qui partono i segnavia bianco-rossi del sentiero L26A.",
+  "Follow the signs for waymarked path L26A past Tetto Firenset, Tetto Culunel, Tetti Curunel and Tetto Buin to Tetti Polin. Come back the same way.": "Segui i segnavia del sentiero L26A passando per Tetto Firenset, Tetto Culunel, Tetti Curunel e Tetto Buin fino ai Tetti Polin. Torna per la stessa via.",
+  "Waymarked path L26A signs at Tetto Rivoira; Tetto Firenset; Tetto Culunel; Tetti Curunel; Tetto Buin; Tetti Polin; back the same way.": "Segnavia del sentiero L26A al Tetto Rivoira; Tetto Firenset; Tetto Culunel; Tetti Curunel; Tetto Buin; Tetti Polin; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

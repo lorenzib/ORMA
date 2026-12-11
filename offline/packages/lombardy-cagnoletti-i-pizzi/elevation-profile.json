@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cagnoletti-i-pizzi",
+  "distanceKm": 4.7,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 705
+    },
+    {
+      "km": 0.4,
+      "elev": 700
+    },
+    {
+      "km": 0.7,
+      "elev": 782
+    },
+    {
+      "km": 1.1,
+      "elev": 857
+    },
+    {
+      "km": 1.4,
+      "elev": 905
+    },
+    {
+      "km": 1.8,
+      "elev": 1004
+    },
+    {
+      "km": 2.1,
+      "elev": 1038
+    },
+    {
+      "km": 2.4,
+      "elev": 1027
+    },
+    {
+      "km": 2.5,
+      "elev": 1039
+    },
+    {
+      "km": 2.8,
+      "elev": 1011
+    },
+    {
+      "km": 3.1,
+      "elev": 946
+    },
+    {
+      "km": 3.5,
+      "elev": 880
+    },
+    {
+      "km": 3.8,
+      "elev": 802
+    },
+    {
+      "km": 4.2,
+      "elev": 720
+    },
+    {
+      "km": 4.3,
+      "elev": 697
+    },
+    {
+      "km": 4.5,
+      "elev": 709
+    },
+    {
+      "km": 4.7,
+      "elev": 705
+    }
+  ]
+}

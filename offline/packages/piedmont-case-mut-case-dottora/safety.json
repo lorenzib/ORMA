@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-mut-case-dottora",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 169,
+    "highestPointM": 831,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 48
+  },
+  "trailhead": {
+    "lat": 45.316533,
+    "lng": 7.527671,
+    "label": "Case Mut, Corio, where waymarked path 412A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 100 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case Dottora from Case Mut": "Dalle Case Mut alle Case Dottora",
+    "Case Mut, Corio, where waymarked path 412A starts": "Case Mut, Corio, dove parte il sentiero 412A",
+    "The path crosses or follows a road for about 100 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

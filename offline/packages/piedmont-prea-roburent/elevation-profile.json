@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-prea-roburent",
+  "distanceKm": 14.5,
+  "ascentM": 773,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 839
+    },
+    {
+      "km": 1.1,
+      "elev": 1013
+    },
+    {
+      "km": 2.2,
+      "elev": 1166
+    },
+    {
+      "km": 3.3,
+      "elev": 1224
+    },
+    {
+      "km": 4.5,
+      "elev": 1266
+    },
+    {
+      "km": 5.5,
+      "elev": 1309
+    },
+    {
+      "km": 6.4,
+      "elev": 1411
+    },
+    {
+      "km": 7.2,
+      "elev": 1498
+    },
+    {
+      "km": 7.6,
+      "elev": 1479
+    },
+    {
+      "km": 8.7,
+      "elev": 1350
+    },
+    {
+      "km": 9.8,
+      "elev": 1278
+    },
+    {
+      "km": 10.9,
+      "elev": 1245
+    },
+    {
+      "km": 12,
+      "elev": 1191
+    },
+    {
+      "km": 13.1,
+      "elev": 1075
+    },
+    {
+      "km": 14.2,
+      "elev": 904
+    },
+    {
+      "km": 14.5,
+      "elev": 839
+    }
+  ]
+}

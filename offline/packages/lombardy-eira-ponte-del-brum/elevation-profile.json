@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-eira-ponte-del-brum",
+  "distanceKm": 8.1,
+  "ascentM": 618,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2212
+    },
+    {
+      "km": 0.6,
+      "elev": 2274
+    },
+    {
+      "km": 1.3,
+      "elev": 2346
+    },
+    {
+      "km": 1.9,
+      "elev": 2343
+    },
+    {
+      "km": 2.5,
+      "elev": 2325
+    },
+    {
+      "km": 3.1,
+      "elev": 2149
+    },
+    {
+      "km": 3.7,
+      "elev": 1993
+    },
+    {
+      "km": 4,
+      "elev": 1891
+    },
+    {
+      "km": 4.3,
+      "elev": 1974
+    },
+    {
+      "km": 5,
+      "elev": 2116
+    },
+    {
+      "km": 5.6,
+      "elev": 2311
+    },
+    {
+      "km": 6.1,
+      "elev": 2361
+    },
+    {
+      "km": 6.2,
+      "elev": 2351
+    },
+    {
+      "km": 6.8,
+      "elev": 2350
+    },
+    {
+      "km": 7.5,
+      "elev": 2290
+    },
+    {
+      "km": 8.1,
+      "elev": 2218
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+// piedmont-camasco-passo-del-ranghetto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 625 from Camasco up through the woods past Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista and Corte to Passo del Ranghetto, and back the same way": "il sentiero 625 da Camasco nel bosco passando per Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista e Corte fino al Passo del Ranghetto, e ritorno per la stessa via",
+  "Waymarked path 625 from Camasco up through the woods past Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista and Corte to Passo del Ranghetto, and back the same way: 7.3 km there and back with 541 m of climb, about 3 h 50.": "Il sentiero 625 da Camasco nel bosco passando per Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista e Corte fino al Passo del Ranghetto, e ritorno per la stessa via: 7,3 km andata e ritorno con 541 m di dislivello, circa 3 h 50.",
+  "Start at Camasco: 3.7 km and about 513 m up to Passo del Ranghetto, then the same way back, about 3 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti da Camasco: 3,7 km e circa 513 m di salita fino al Passo del Ranghetto, poi ritorno per la stessa via, circa 3 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Camasco, Varallo, where waymarked path 625 starts": "Camasco, Varallo, dove parte il sentiero 625",
+  "Route map of Passo del Ranghetto from Camasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camasco al Passo del Ranghetto: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Camasco (Varallo), at about 764 m; there is a car park. The red and white signs for waymarked path 625 start here.": "Parti da Camasco (Varallo), a circa 764 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 625.",
+  "Follow the signs for waymarked path 625 past Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista and Corte to Passo del Ranghetto. Come back the same way.": "Segui i segnavia del sentiero 625 passando per Chiesa della Madonna Addolorata, Oratorio di San Giovanni Battista e Corte fino al Passo del Ranghetto. Torna per la stessa via.",
+  "Waymarked path 625 signs at Camasco; Chiesa della Madonna Addolorata; Oratorio di San Giovanni Battista; Corte; Passo del Ranghetto; back the same way.": "Segnavia del sentiero 625 a Camasco; Chiesa della Madonna Addolorata; Oratorio di San Giovanni Battista; Corte; Passo del Ranghetto; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

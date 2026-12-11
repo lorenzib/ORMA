@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-mut-case-dottora",
+  "distanceKm": 2.5,
+  "ascentM": 169,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 658
+    },
+    {
+      "km": 0.2,
+      "elev": 668
+    },
+    {
+      "km": 0.4,
+      "elev": 683
+    },
+    {
+      "km": 0.6,
+      "elev": 708
+    },
+    {
+      "km": 0.8,
+      "elev": 734
+    },
+    {
+      "km": 0.9,
+      "elev": 774
+    },
+    {
+      "km": 1.1,
+      "elev": 812
+    },
+    {
+      "km": 1.2,
+      "elev": 831
+    },
+    {
+      "km": 1.3,
+      "elev": 822
+    },
+    {
+      "km": 1.5,
+      "elev": 780
+    },
+    {
+      "km": 1.7,
+      "elev": 743
+    },
+    {
+      "km": 1.9,
+      "elev": 712
+    },
+    {
+      "km": 2,
+      "elev": 690
+    },
+    {
+      "km": 2.2,
+      "elev": 673
+    },
+    {
+      "km": 2.4,
+      "elev": 662
+    },
+    {
+      "km": 2.5,
+      "elev": 658
+    }
+  ]
+}

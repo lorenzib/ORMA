@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villaggio-residenziale-cascina-del-campanile",
+  "distanceKm": 5,
+  "ascentM": 180,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 863
+    },
+    {
+      "km": 0.4,
+      "elev": 866
+    },
+    {
+      "km": 0.8,
+      "elev": 834
+    },
+    {
+      "km": 1.1,
+      "elev": 832
+    },
+    {
+      "km": 1.5,
+      "elev": 877
+    },
+    {
+      "km": 1.9,
+      "elev": 890
+    },
+    {
+      "km": 2.3,
+      "elev": 922
+    },
+    {
+      "km": 2.4,
+      "elev": 936
+    },
+    {
+      "km": 2.6,
+      "elev": 933
+    },
+    {
+      "km": 3,
+      "elev": 903
+    },
+    {
+      "km": 3.3,
+      "elev": 891
+    },
+    {
+      "km": 3.7,
+      "elev": 861
+    },
+    {
+      "km": 4,
+      "elev": 807
+    },
+    {
+      "km": 4.1,
+      "elev": 820
+    },
+    {
+      "km": 4.5,
+      "elev": 866
+    },
+    {
+      "km": 4.8,
+      "elev": 855
+    },
+    {
+      "km": 5,
+      "elev": 863
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bassura-di-celle-chiotto",
+  "distanceKm": 4.6,
+  "ascentM": 271,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1069
+    },
+    {
+      "km": 0.4,
+      "elev": 1097
+    },
+    {
+      "km": 0.7,
+      "elev": 1115
+    },
+    {
+      "km": 1.1,
+      "elev": 1130
+    },
+    {
+      "km": 1.4,
+      "elev": 1199
+    },
+    {
+      "km": 1.8,
+      "elev": 1293
+    },
+    {
+      "km": 2,
+      "elev": 1323
+    },
+    {
+      "km": 2.1,
+      "elev": 1305
+    },
+    {
+      "km": 2.4,
+      "elev": 1296
+    },
+    {
+      "km": 2.8,
+      "elev": 1303
+    },
+    {
+      "km": 3.2,
+      "elev": 1199
+    },
+    {
+      "km": 3.5,
+      "elev": 1139
+    },
+    {
+      "km": 3.8,
+      "elev": 1121
+    },
+    {
+      "km": 4.2,
+      "elev": 1106
+    },
+    {
+      "km": 4.5,
+      "elev": 1078
+    },
+    {
+      "km": 4.6,
+      "elev": 1069
+    }
+  ]
+}
