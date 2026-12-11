@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-meira-cru-san-bernardo-delle-sottole",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 97,
+    "highestPointM": 1154,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.579607,
+    "lng": 7.28565,
+    "label": "Meira Cru, Frassino, where waymarked path U77 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Bernardo delle Sottole from Meira Cru": "Da Meira Cru a San Bernardo delle Sottole",
+    "Meira Cru, Frassino, where waymarked path U77 starts": "Meira Cru, Frassino, dove parte il sentiero U77",
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

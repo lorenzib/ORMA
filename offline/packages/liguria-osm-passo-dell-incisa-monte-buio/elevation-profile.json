@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-dell-incisa-monte-buio",
+  "distanceKm": 8.2,
+  "ascentM": 353,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1071
+    },
+    {
+      "km": 0.7,
+      "elev": 1131
+    },
+    {
+      "km": 1.3,
+      "elev": 1161
+    },
+    {
+      "km": 1.9,
+      "elev": 1183
+    },
+    {
+      "km": 2.5,
+      "elev": 1271
+    },
+    {
+      "km": 3.2,
+      "elev": 1305
+    },
+    {
+      "km": 3.7,
+      "elev": 1352
+    },
+    {
+      "km": 4.1,
+      "elev": 1377
+    },
+    {
+      "km": 4.3,
+      "elev": 1366
+    },
+    {
+      "km": 5,
+      "elev": 1319
+    },
+    {
+      "km": 5.5,
+      "elev": 1289
+    },
+    {
+      "km": 6.2,
+      "elev": 1210
+    },
+    {
+      "km": 6.8,
+      "elev": 1156
+    },
+    {
+      "km": 7.4,
+      "elev": 1128
+    },
+    {
+      "km": 8,
+      "elev": 1078
+    },
+    {
+      "km": 8.2,
+      "elev": 1071
+    }
+  ]
+}

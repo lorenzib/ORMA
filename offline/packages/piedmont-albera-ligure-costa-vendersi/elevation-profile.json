@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-albera-ligure-costa-vendersi",
+  "distanceKm": 3.9,
+  "ascentM": 270,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 423
+    },
+    {
+      "km": 0.3,
+      "elev": 454
+    },
+    {
+      "km": 0.6,
+      "elev": 504
+    },
+    {
+      "km": 0.9,
+      "elev": 544
+    },
+    {
+      "km": 1.2,
+      "elev": 597
+    },
+    {
+      "km": 1.5,
+      "elev": 638
+    },
+    {
+      "km": 1.8,
+      "elev": 690
+    },
+    {
+      "km": 1.9,
+      "elev": 701
+    },
+    {
+      "km": 2.1,
+      "elev": 692
+    },
+    {
+      "km": 2.4,
+      "elev": 645
+    },
+    {
+      "km": 2.7,
+      "elev": 601
+    },
+    {
+      "km": 3,
+      "elev": 549
+    },
+    {
+      "km": 3.2,
+      "elev": 507
+    },
+    {
+      "km": 3.5,
+      "elev": 458
+    },
+    {
+      "km": 3.8,
+      "elev": 427
+    },
+    {
+      "km": 3.9,
+      "elev": 423
+    }
+  ]
+}

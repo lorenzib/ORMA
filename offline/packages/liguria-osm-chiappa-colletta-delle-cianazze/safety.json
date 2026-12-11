@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-chiappa-colletta-delle-cianazze",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.97,
+    "ascentM": 530,
+    "highestPointM": 1344,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 44.561,
+    "lng": 9.118035,
+    "label": "Chiappa, where path 620 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.9 km of path 620 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiappa to Colletta delle Cianazze": "Da Chiappa alla Colletta delle Cianazze",
+    "Chiappa, where path 620 starts": "Chiappa, dove parte il sentiero 620",
+    "About 3.9 km of path 620 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,9 km del sentiero 620 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

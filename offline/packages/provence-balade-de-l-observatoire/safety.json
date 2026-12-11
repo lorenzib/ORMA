@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-balade-de-l-observatoire",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.4,
+    "ascentM": 291,
+    "highestPointM": 635,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 43.909081,
+    "lng": 5.717256,
+    "label": "The Bardouin car park, south of the town hall (Saint-Michel-l’Observatoire), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "After the Petit Sauvan junction the walk follows the D305 for 200 m: keep your dog on a short lead on your side of the road and watch for traffic.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire": "Anello della Tour de Porchères e dell’altopiano da Saint-Michel-l’Observatoire",
+    "The Bardouin car park, south of the town hall (Saint-Michel-l’Observatoire), the published start": "Il parcheggio Bardouin, a sud del municipio (Saint-Michel-l’Observatoire), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "After the Petit Sauvan junction the walk follows the D305 for 200 m: keep your dog on a short lead on your side of the road and watch for traffic.": "Dopo l’incrocio Petit Sauvan il percorso segue la D305 per 200 m: tieni il cane al guinzaglio corto dal tuo lato della strada e fai attenzione al traffico."
+  }
+}

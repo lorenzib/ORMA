@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-schluchtrundweg-saas-fee",
+  "distanceKm": 2.6,
+  "ascentM": 134,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1803
+    },
+    {
+      "km": 0.2,
+      "elev": 1807
+    },
+    {
+      "km": 0.4,
+      "elev": 1793
+    },
+    {
+      "km": 0.6,
+      "elev": 1769
+    },
+    {
+      "km": 0.8,
+      "elev": 1710
+    },
+    {
+      "km": 0.9,
+      "elev": 1703
+    },
+    {
+      "km": 1,
+      "elev": 1724
+    },
+    {
+      "km": 1.2,
+      "elev": 1739
+    },
+    {
+      "km": 1.4,
+      "elev": 1750
+    },
+    {
+      "km": 1.6,
+      "elev": 1761
+    },
+    {
+      "km": 1.8,
+      "elev": 1789
+    },
+    {
+      "km": 2,
+      "elev": 1791
+    },
+    {
+      "km": 2.2,
+      "elev": 1790
+    },
+    {
+      "km": 2.4,
+      "elev": 1776
+    },
+    {
+      "km": 2.6,
+      "elev": 1803
+    }
+  ]
+}

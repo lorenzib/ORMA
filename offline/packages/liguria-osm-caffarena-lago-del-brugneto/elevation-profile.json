@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-caffarena-lago-del-brugneto",
+  "distanceKm": 2.2,
+  "ascentM": 169,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 952
+    },
+    {
+      "km": 0.2,
+      "elev": 931
+    },
+    {
+      "km": 0.4,
+      "elev": 894
+    },
+    {
+      "km": 0.5,
+      "elev": 880
+    },
+    {
+      "km": 0.7,
+      "elev": 849
+    },
+    {
+      "km": 0.8,
+      "elev": 820
+    },
+    {
+      "km": 1,
+      "elev": 812
+    },
+    {
+      "km": 1.1,
+      "elev": 788
+    },
+    {
+      "km": 1.3,
+      "elev": 822
+    },
+    {
+      "km": 1.5,
+      "elev": 834
+    },
+    {
+      "km": 1.7,
+      "elev": 864
+    },
+    {
+      "km": 1.8,
+      "elev": 890
+    },
+    {
+      "km": 2,
+      "elev": 914
+    },
+    {
+      "km": 2.2,
+      "elev": 945
+    }
+  ]
+}

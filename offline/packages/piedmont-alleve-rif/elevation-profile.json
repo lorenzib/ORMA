@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alleve-rif",
+  "distanceKm": 3.2,
+  "ascentM": 145,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1820
+    },
+    {
+      "km": 0.3,
+      "elev": 1817
+    },
+    {
+      "km": 0.5,
+      "elev": 1839
+    },
+    {
+      "km": 0.7,
+      "elev": 1853
+    },
+    {
+      "km": 1,
+      "elev": 1884
+    },
+    {
+      "km": 1.2,
+      "elev": 1866
+    },
+    {
+      "km": 1.5,
+      "elev": 1862
+    },
+    {
+      "km": 1.7,
+      "elev": 1854
+    },
+    {
+      "km": 2,
+      "elev": 1868
+    },
+    {
+      "km": 2.2,
+      "elev": 1888
+    },
+    {
+      "km": 2.4,
+      "elev": 1852
+    },
+    {
+      "km": 2.7,
+      "elev": 1847
+    },
+    {
+      "km": 2.9,
+      "elev": 1824
+    },
+    {
+      "km": 3,
+      "elev": 1805
+    },
+    {
+      "km": 3.2,
+      "elev": 1819
+    }
+  ]
+}

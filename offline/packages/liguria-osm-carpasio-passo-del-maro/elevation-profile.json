@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-carpasio-passo-del-maro",
+  "distanceKm": 6.8,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 717
+    },
+    {
+      "km": 0.5,
+      "elev": 637
+    },
+    {
+      "km": 1,
+      "elev": 692
+    },
+    {
+      "km": 1.5,
+      "elev": 783
+    },
+    {
+      "km": 2.1,
+      "elev": 847
+    },
+    {
+      "km": 2.6,
+      "elev": 948
+    },
+    {
+      "km": 3.1,
+      "elev": 983
+    },
+    {
+      "km": 3.4,
+      "elev": 1024
+    },
+    {
+      "km": 3.5,
+      "elev": 1005
+    },
+    {
+      "km": 4,
+      "elev": 944
+    },
+    {
+      "km": 4.5,
+      "elev": 873
+    },
+    {
+      "km": 5,
+      "elev": 812
+    },
+    {
+      "km": 5.6,
+      "elev": 717
+    },
+    {
+      "km": 6.1,
+      "elev": 643
+    },
+    {
+      "km": 6.3,
+      "elev": 633
+    },
+    {
+      "km": 6.6,
+      "elev": 664
+    },
+    {
+      "km": 6.8,
+      "elev": 717
+    }
+  ]
+}

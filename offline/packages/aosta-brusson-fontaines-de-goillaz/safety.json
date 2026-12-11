@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-brusson-fontaines-de-goillaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 165,
+    "highestPointM": 1533,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 3
+  },
+  "trailhead": {
+    "lat": 45.760808,
+    "lng": 7.733396,
+    "label": "Brusson, where waymarked path 2 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7634843,
+      "lng": 7.7299139,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7667824,
+      "lng": 7.7273505,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7680339,
+      "lng": 7.7246945,
+      "label": "Fontana del Goillaz",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fontaines de Goillaz from Brusson": "Da Brusson a Fontaines de Goillaz",
+    "Brusson, where waymarked path 2 starts": "Brusson, dove parte il sentiero 2",
+    "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

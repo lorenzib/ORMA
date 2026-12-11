@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hintersteiner-see-runde",
+  "distanceKm": 5.3,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 901
+    },
+    {
+      "km": 0.1,
+      "elev": 882
+    },
+    {
+      "km": 0.4,
+      "elev": 904
+    },
+    {
+      "km": 0.8,
+      "elev": 888
+    },
+    {
+      "km": 1.2,
+      "elev": 935
+    },
+    {
+      "km": 1.6,
+      "elev": 898
+    },
+    {
+      "km": 2,
+      "elev": 918
+    },
+    {
+      "km": 2.4,
+      "elev": 934
+    },
+    {
+      "km": 2.7,
+      "elev": 921
+    },
+    {
+      "km": 3.1,
+      "elev": 892
+    },
+    {
+      "km": 3.5,
+      "elev": 882
+    },
+    {
+      "km": 3.9,
+      "elev": 882
+    },
+    {
+      "km": 4.3,
+      "elev": 926
+    },
+    {
+      "km": 4.7,
+      "elev": 882
+    },
+    {
+      "km": 5.1,
+      "elev": 889
+    },
+    {
+      "km": 5.3,
+      "elev": 889
+    }
+  ]
+}

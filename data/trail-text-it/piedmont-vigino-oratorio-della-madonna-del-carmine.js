@@ -1,0 +1,15 @@
+// piedmont-vigino-oratorio-della-madonna-del-carmine in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path B96A from Vigino up through the woods past Capella dul Signur and Ronchi Fuori to Oratorio della Madonna del Carmine, and back the same way": "il sentiero B96A da Vigino nel bosco passando per Capella dul Signur e Ronchi Fuori fino all’Oratorio della Madonna del Carmine, e ritorno per la stessa via",
+  "Waymarked path B96A from Vigino up through the woods past Capella dul Signur and Ronchi Fuori to Oratorio della Madonna del Carmine, and back the same way: 3.8 km there and back with 346 m of climb, about 2 h 20.": "Il sentiero B96A da Vigino nel bosco passando per Capella dul Signur e Ronchi Fuori fino all’Oratorio della Madonna del Carmine, e ritorno per la stessa via: 3,8 km andata e ritorno con 346 m di dislivello, circa 2 h 20.",
+  "Start at Vigino: 1.9 km and about 283 m up to Oratorio della Madonna del Carmine, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Vigino: 1,9 km e circa 283 m di salita fino all’Oratorio della Madonna del Carmine, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 3.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Vigino, Calasca-Castiglione, where waymarked path B96A starts": "Vigino, Calasca-Castiglione, dove parte il sentiero B96A",
+  "Route map of Oratorio della Madonna del Carmine from Vigino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vigino all’Oratorio della Madonna del Carmine: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Vigino (Calasca-Castiglione), at about 606 m. The red and white signs for waymarked path B96A start here.": "Parti da Vigino (Calasca-Castiglione), a circa 606 m. Qui partono i segnavia bianco-rossi del sentiero B96A.",
+  "Follow the signs for waymarked path B96A past Capella dul Signur and Ronchi Fuori to Oratorio della Madonna del Carmine. Come back the same way.": "Segui i segnavia del sentiero B96A passando per Capella dul Signur e Ronchi Fuori fino all’Oratorio della Madonna del Carmine. Torna per la stessa via.",
+  "Waymarked path B96A signs at Vigino; Capella dul Signur; Ronchi Fuori; Oratorio della Madonna del Carmine; back the same way.": "Segnavia del sentiero B96A a Vigino; Capella dul Signur; Ronchi Fuori; Oratorio della Madonna del Carmine; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
