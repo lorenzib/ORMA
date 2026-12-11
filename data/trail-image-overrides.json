@@ -1319,6 +1319,21 @@
       }
     },
     {
+      "id": "arabba-passo-campolongo-cherz",
+      "approvedReviewId": "orma-route-map-arabba-passo-campolongo-cherz",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/arabba-passo-campolongo-cherz-route-map.jpg",
+        "heroImage": "images/trails/arabba-passo-campolongo-cherz-route-map.jpg",
+        "imageAlt": "Route map of Passo Campolongo to the Cherz plateau: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "arco-sentiero-dell-olivo",
       "approvedReviewId": "mapillary-arco-sentiero-dell-olivo-on-route",
       "approvedAt": "2026-12-01T18:00:00.000Z",
@@ -7159,6 +7174,66 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Auf_dem_Gantkofel.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "marmolada-davare-col-de-le-casiere",
+      "approvedReviewId": "orma-route-map-marmolada-davare-col-de-le-casiere",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marmolada-davare-col-de-le-casiere-route-map.jpg",
+        "heroImage": "images/trails/marmolada-davare-col-de-le-casiere-route-map.jpg",
+        "imageAlt": "Route map of Davare to the Col de le Casière by Malga Laste: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marmolada-malga-ciapela-franzedaz",
+      "approvedReviewId": "orma-route-map-marmolada-malga-ciapela-franzedaz",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marmolada-malga-ciapela-franzedaz-route-map.jpg",
+        "heroImage": "images/trails/marmolada-malga-ciapela-franzedaz-route-map.jpg",
+        "imageAlt": "Route map of Malga Ciapela to the Franzedaz pasture (CAI 689): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marmolada-sottoguda-val-franzei",
+      "approvedReviewId": "orma-route-map-marmolada-sottoguda-val-franzei",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marmolada-sottoguda-val-franzei-route-map.jpg",
+        "heroImage": "images/trails/marmolada-sottoguda-val-franzei-route-map.jpg",
+        "imageAlt": "Route map of Sottoguda to the Val Franzei: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marmolada-troi-ronch",
+      "approvedReviewId": "orma-route-map-marmolada-troi-ronch",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marmolada-troi-ronch-route-map.jpg",
+        "heroImage": "images/trails/marmolada-troi-ronch-route-map.jpg",
+        "imageAlt": "Route map of Troi to the village of Ronch by the Col dei Pioge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -16594,6 +16669,36 @@
       }
     },
     {
+      "id": "veneto-asiago-monte-zebio-cai-832",
+      "approvedReviewId": "orma-route-map-veneto-asiago-monte-zebio-cai-832",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-asiago-monte-zebio-cai-832-route-map.jpg",
+        "heroImage": "images/trails/veneto-asiago-monte-zebio-cai-832-route-map.jpg",
+        "imageAlt": "Route map of Monte Zebio loop from the Croce di Sant’Antonio (CAI 832): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "veneto-asiago-rifugio-larici-cai-825",
+      "approvedReviewId": "orma-route-map-veneto-asiago-rifugio-larici-cai-825",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-asiago-rifugio-larici-cai-825-route-map.jpg",
+        "heroImage": "images/trails/veneto-asiago-rifugio-larici-cai-825-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Larici to Bocchetta Larici (CAI 825): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "veneto-sentiero-dei-roccoli",
       "approvedReviewId": "mapillary-veneto-sentiero-dei-roccoli-on-route",
       "approvedAt": "2026-11-21T12:00:00.000Z",
@@ -16608,6 +16713,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1429897548532056",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "veneto-sentiero-di-santa-giuliana",
+      "approvedReviewId": "orma-route-map-veneto-sentiero-di-santa-giuliana",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-sentiero-di-santa-giuliana-route-map.jpg",
+        "heroImage": "images/trails/veneto-sentiero-di-santa-giuliana-route-map.jpg",
+        "imageAlt": "Route map of Santa Giuliana hill loop above Recoaro Terme: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -16628,6 +16748,21 @@
       }
     },
     {
+      "id": "veneto-strada-tagliafuoco",
+      "approvedReviewId": "orma-route-map-veneto-strada-tagliafuoco",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-strada-tagliafuoco-route-map.jpg",
+        "heroImage": "images/trails/veneto-strada-tagliafuoco-route-map.jpg",
+        "imageAlt": "Route map of Strada Tagliafuoco on Monte Summano (CAI 456): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "veneto-tre-croci-bertagnoli-passo-laghetto",
       "approvedReviewId": "commons-veneto-tre-croci-bertagnoli-passo-laghetto-on-route",
       "approvedAt": "2026-11-30T23:00:00.000Z",
@@ -16645,6 +16780,21 @@
       }
     },
     {
+      "id": "veneto-tre-croci-lovati-malga-prat-cai-212",
+      "approvedReviewId": "orma-route-map-veneto-tre-croci-lovati-malga-prat-cai-212",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-tre-croci-lovati-malga-prat-cai-212-route-map.jpg",
+        "heroImage": "images/trails/veneto-tre-croci-lovati-malga-prat-cai-212-route-map.jpg",
+        "imageAlt": "Route map of Lovati di Campodalbero to above Malga Prat (CAI 212): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "veneto-tre-croci-marana-passo-della-porta",
       "approvedReviewId": "commons-veneto-tre-croci-marana-passo-della-porta-on-route",
       "approvedAt": "2026-11-30T23:00:00.000Z",
@@ -16659,6 +16809,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Hiking_trails_Vicenza_203_(4).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "veneto-trincee-del-novegno-cai-440",
+      "approvedReviewId": "orma-route-map-veneto-trincee-del-novegno-cai-440",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-trincee-del-novegno-cai-440-route-map.jpg",
+        "heroImage": "images/trails/veneto-trincee-del-novegno-cai-440-route-map.jpg",
+        "imageAlt": "Route map of Trenches of the Novegno from Passo Campedello (CAI 440): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "veneto-val-brazome-cai-444",
+      "approvedReviewId": "orma-route-map-veneto-val-brazome-cai-444",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veneto-val-brazome-cai-444-route-map.jpg",
+        "heroImage": "images/trails/veneto-val-brazome-cai-444-route-map.jpg",
+        "imageAlt": "Route map of Val Brazome from Bosco di Tretto to Passo Campedello (CAI 444): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -17254,6 +17434,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Caterina_(Dont,_Val_di_Zoldo)_03.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "zoldo-casera-la-grava-spiz-zuel",
+      "approvedReviewId": "orma-route-map-zoldo-casera-la-grava-spiz-zuel",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zoldo-casera-la-grava-spiz-zuel-route-map.jpg",
+        "heroImage": "images/trails/zoldo-casera-la-grava-spiz-zuel-route-map.jpg",
+        "imageAlt": "Route map of Spiz Zuel from Casera della Grava: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "zoldo-costa-monte-punta",
+      "approvedReviewId": "orma-route-map-zoldo-costa-monte-punta",
+      "approvedAt": "2026-12-11T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/zoldo-costa-monte-punta-route-map.jpg",
+        "heroImage": "images/trails/zoldo-costa-monte-punta-route-map.jpg",
+        "imageAlt": "Route map of Monte Punta loop from Costa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

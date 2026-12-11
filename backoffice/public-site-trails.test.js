@@ -691,8 +691,13 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1057 and 1055 with 14 photo-held Veneto and Dolomites walks
+    // built with their route map (holds-veneto-2): four in the Vicenza
+    // prealps, two on the Asiago plateau, one in the Catena delle Tre
+    // Croci, two in Val di Zoldo, four under the Marmolada and one at
+    // Arabba.
+    expect(catalogue).toHaveLength(1057);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1055);
   });
 
   test('requires the artwork the public trail page needs',()=>{

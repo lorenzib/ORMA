@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arabba-passo-campolongo-cherz",
+  "distanceKm": 3.4,
+  "ascentM": 204,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1878
+    },
+    {
+      "km": 0.1,
+      "elev": 1873
+    },
+    {
+      "km": 0.3,
+      "elev": 1909
+    },
+    {
+      "km": 0.5,
+      "elev": 1938
+    },
+    {
+      "km": 0.8,
+      "elev": 1966
+    },
+    {
+      "km": 1,
+      "elev": 2016
+    },
+    {
+      "km": 1.4,
+      "elev": 2049
+    },
+    {
+      "km": 1.6,
+      "elev": 2075
+    },
+    {
+      "km": 1.8,
+      "elev": 2075
+    },
+    {
+      "km": 2.1,
+      "elev": 2042
+    },
+    {
+      "km": 2.3,
+      "elev": 2016
+    },
+    {
+      "km": 2.6,
+      "elev": 1987
+    },
+    {
+      "km": 2.8,
+      "elev": 1954
+    },
+    {
+      "km": 3.1,
+      "elev": 1909
+    },
+    {
+      "km": 3.3,
+      "elev": 1878
+    },
+    {
+      "km": 3.4,
+      "elev": 1878
+    }
+  ]
+}

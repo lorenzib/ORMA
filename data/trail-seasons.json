@@ -1257,6 +1257,24 @@
         "highPoint": 1176
       }
     },
+    "arabba-passo-campolongo-cherz": {
+      "highPoint": 2081,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Arabba Fodom Turismo on Outdooractive, Passo Campolongo - Altipiano del \"Cherz\": periodo consigliato da maggio a ottobre",
+          "url": "https://www.outdooractive.com/it/r/57235214",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "arco-sentiero-dell-olivo": {
       "highPoint": 250,
       "snow": {
@@ -6652,6 +6670,84 @@
         ],
         "likelihood": "likely",
         "highPoint": 1851
+      }
+    },
+    "marmolada-davare-col-de-le-casiere": {
+      "highPoint": 1866,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Consorzio Turistico Marmolada on Outdooractive, Davare - Col de le Casière (Malga Laste): periodo consigliato da aprile a novembre",
+          "url": "https://www.outdooractive.com/it/r/49547666",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "marmolada-malga-ciapela-franzedaz": {
+      "highPoint": 2022,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Consorzio Turistico Marmolada on Outdooractive, Malga Ciapela - Val Franzedaz: periodo consigliato da maggio a novembre",
+          "url": "https://www.outdooractive.com/it/r/62200544",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "marmolada-sottoguda-val-franzei": {
+      "highPoint": 1756,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Consorzio Turistico Marmolada on Outdooractive, Sottoguda - Val Franzei: periodo consigliato da aprile a novembre",
+          "url": "https://www.outdooractive.com/it/r/62089660",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "marmolada-troi-ronch": {
+      "highPoint": 1568,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Consorzio Turistico Marmolada on Outdooractive, Rocca Pietore - Villaggio di Ronch: periodo consigliato da maggio a novembre",
+          "url": "https://www.outdooractive.com/it/r/57361210",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -15853,6 +15949,89 @@
         }
       }
     },
+    "veneto-asiago-monte-zebio-cai-832": {
+      "highPoint": 1781,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Vicenza on Outdooractive, Altopiano di Asiago sentiero CAI 832 Monte Zebio: periodo consigliato da maggio a ottobre",
+          "url": "https://www.outdooractive.com/it/r/53557722",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "veneto-asiago-rifugio-larici-cai-825": {
+      "highPoint": 1857,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Vicenza on Outdooractive, Altopiano di Asiago sentiero CAI 825 Larici: periodo consigliato da giugno a ottobre",
+          "url": "https://www.outdooractive.com/it/r/53554527",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "veneto-sentiero-di-santa-giuliana": {
+      "highPoint": 738,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "UM.PASUBIO on Outdooractive, SENTIERO DI SANTA GIULIANA: “Un percorso classico, che si presta ad essere percorso tutto l’anno”",
+          "url": "https://www.outdooractive.com/it/r/805303775",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "veneto-strada-tagliafuoco": {
+      "highPoint": 649,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "UM.PASUBIO on Outdooractive, Strada Tagliafuoco: periodo consigliato da gennaio a dicembre",
+          "url": "https://www.outdooractive.com/it/r/809284329",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {
       "highPoint": 1526,
       "snow": {
@@ -15865,6 +16044,25 @@
         "highPoint": 1526
       }
     },
+    "veneto-tre-croci-lovati-malga-prat-cai-212": {
+      "highPoint": 1244,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 212: periodo consigliato da maggio a novembre",
+          "url": "https://www.outdooractive.com/it/r/58453711",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "veneto-tre-croci-marana-passo-della-porta": {
       "highPoint": 1501,
       "snow": {
@@ -15875,6 +16073,48 @@
         ],
         "likelihood": "possible",
         "highPoint": 1501
+      }
+    },
+    "veneto-trincee-del-novegno-cai-440": {
+      "highPoint": 1600,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "UM.PASUBIO on Outdooractive, Le trincee del Novegno - Sentiero CAI 440: periodo consigliato da marzo a novembre",
+          "url": "https://www.outdooractive.com/it/r/809463561",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "veneto-val-brazome-cai-444": {
+      "highPoint": 1407,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "UM.PASUBIO on Outdooractive, Val Brazome - Sentiero CAI 444: periodo consigliato da marzo a novembre",
+          "url": "https://www.outdooractive.com/it/r/809463668",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "vermenagna-bric-berciassa": {
@@ -16736,6 +16976,41 @@
         ],
         "likelihood": "possible",
         "highPoint": 1599
+      }
+    },
+    "zoldo-casera-la-grava-spiz-zuel": {
+      "highPoint": 2014,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Val di Zoldo Turismo on Outdooractive, SPIZ ZUEL (DA CASERA LA GRAVA): periodo consigliato da giugno a ottobre",
+          "url": "https://www.outdooractive.com/it/r/803923795",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "zoldo-costa-monte-punta": {
+      "highPoint": 1934,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio Val di Zoldo Turismo on Outdooractive, MONTE PONTA DALLA FRAZ. DI COSTA: periodo consigliato da maggio a ottobre",
+          "url": "https://www.outdooractive.com/it/r/803900586",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "zoldo-passo-duran-rifugio-carestiato": {

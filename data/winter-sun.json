@@ -416,6 +416,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "arabba-passo-campolongo-cherz": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 15
+    },
     "arco-sentiero-dell-olivo": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -2154,6 +2159,26 @@
     "malga-di-fondo-monte-macaion": {
       "hours": 6.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "marmolada-davare-col-de-le-casiere": {
+      "hours": 2.6,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "marmolada-malga-ciapela-franzedaz": {
+      "hours": 0.8,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "marmolada-sottoguda-val-franzei": {
+      "hours": 0.4,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "marmolada-troi-ronch": {
+      "hours": 3.8,
+      "noSunShare": 0.2,
       "points": 20
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -5016,14 +5041,34 @@
       "noSunShare": 0,
       "points": 16
     },
+    "veneto-asiago-monte-zebio-cai-832": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "veneto-asiago-rifugio-larici-cai-825": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 11
+    },
     "veneto-sentiero-dei-roccoli": {
       "hours": 7.7,
       "noSunShare": 0,
       "points": 13
     },
+    "veneto-sentiero-di-santa-giuliana": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "veneto-sentiero-forte-enna": {
       "hours": 6.3,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "veneto-strada-tagliafuoco": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     },
     "veneto-tre-croci-bertagnoli-passo-laghetto": {
@@ -5031,8 +5076,23 @@
       "noSunShare": 0,
       "points": 18
     },
+    "veneto-tre-croci-lovati-malga-prat-cai-212": {
+      "hours": 3.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "veneto-tre-croci-marana-passo-della-porta": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "veneto-trincee-del-novegno-cai-440": {
+      "hours": 4.8,
+      "noSunShare": 0.22,
+      "points": 18
+    },
+    "veneto-val-brazome-cai-444": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -5208,6 +5268,16 @@
     },
     "zoldo-bosco-secolare": {
       "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "zoldo-casera-la-grava-spiz-zuel": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "zoldo-costa-monte-punta": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },

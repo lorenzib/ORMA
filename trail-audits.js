@@ -110990,6 +110990,958 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'veneto-trincee-del-novegno-cai-440': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Le trincee del Novegno - Sentiero CAI 440”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Owner, 11 December 2026: "Build it" — CAI 440 is its own numbered path, so a walk of its own, not a variant, though the page calls it a "variante alta" of path 400. Built as a there-and-back on the board’s one-way line, which stops where 440 meets paths 400/401 (the page’s way back to the pass on 400/401 is not drawn): 4.2 km, 194 m up and down, about 1 h 35 measured by ORMA (DIN 33466). Communes: Velo d’Astico (start; Art. 40 lead rule, owner 30 Nov 2026: lead line), Posina and Schio (national rule). No park; Natura 2000 rules add no dog rule. Roads: none (military mule track and path). Board grade T2; OSM tags the path hiking (T1), no T2 stretch. High point 1,588 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Campedello – Cima Alta – Passo di Vaccaresse (Velo d’Astico, Posina and Schio, Monte Novegno)",
+      distance: 4.2,
+      elevation: 194,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes path 440 on Outdooractive as a line from Passo Campedello round Cima Alta to the junction with paths 400/401 (2.1 km, 144 m up and 50 m down, 45 min). ORMA draws it there and back on the same path: 4.2 km with 194 m up and 194 m down. The time, about 1 h 35, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo Campedello (about 1,437 m) on the Novegno, where the CAI signs for path 440, “Sentiero delle Trincee del Novegno”, begin, the start UM.PASUBIO gives.",
+        "sequence": "Take path 440 towards the Passo di Vaccaresse and Cima Alta. The first stretch runs through the wood and along the slopes of Cima Alta on an easy, at times wide military mule track with gentle ups and downs. Along the north-east side of Cima Alta pass the first trenches and communication trenches; three short signed branches lead to trenches in tunnels, covered posts and observatories restored in 2007. At the Passo di Vaccaresse (about 1,500 m) the rock walls hold gun posts and an observatory over the Valle di Arsiero. Path 440 then runs on above path 400 towards the Busa del Novegno to its junction with paths 400/401, where the published line ends. Come back the same way.",
+        "switches": "CAI path 440 from Passo Campedello towards the Passo di Vaccaresse and Cima Alta; past the trenches on the north-east side of Cima Alta; the Passo di Vaccaresse posts; on to the junction with paths 400/401; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Le trincee del Novegno - Sentiero CAI 440",
+            "url": "https://www.outdooractive.com/it/r/809463561",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 440 or the restored trenches round Cima Alta): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 2.1 km line of CAI path 440 from Passo Campedello round Cima Alta to its junction with paths 400/401, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it (144 m up, 50 m down, 0:45 h, T2). The page closes the ring round Cima Alta back to the pass on path 400/401, which its line does not draw; ORMA walks the published line there and back on the same path (owner rule of 12 November 2026), 4.2 km on the OSM ways along the published line.",
+        routeNumbers: "From Passo Campedello, follow CAI path 440, “Sentiero delle Trincee del Novegno”, round Cima Alta past the Passo di Vaccaresse to its junction with paths 400/401, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official line: 2.1 km, 144 m up and 50 m down, 45 min, between 1,443 m and 1,588 m (UM.PASUBIO on Outdooractive). There and back on the same path: 4.2 km, 194 m up and 194 m down; about 1 h 35 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Le trincee del Novegno - Sentiero CAI 440”",
+          "Comune di Velo d’Astico, Regolamento di polizia urbana e rurale (DCC 43 of 28 November 2016), Art. 40: across the whole commune, in public places or places open to the public, dogs may not roam freely and must be led on a lead (owner, 30 November 2026: build with a lead line). The commune’s copy no longer opens online, so the source is unconfirmed (owner rule of 4 December 2026)",
+          "Comuni di Posina and Schio: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Keep to the signed structures and out of the other wartime tunnels and posts, which may not be safe, as the board warns","Short rocky stretches near the Passo di Vaccaresse: keep your dog close where the path runs above the rock walls","Cows graze on the Novegno in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Military mule track and mountain path",
+      shadeDescription: "About two fifths in thin wood; the meadows and the Passo di Vaccaresse are open.",
+      terrainDescription: "A short history walk on the Novegno ridge above Schio: a comfortable military mule track and a well-marked path round the north-east side of Cima Alta, through meadows, thin wood and short rocky stretches, past trenches, caverns and gun posts built in 1917 and restored by the Ecomuseo della Grande Guerra, to the posts cut into the rock walls of the Passo di Vaccaresse.",
+      waterDescription: "There are no fountains or refreshment points on the path, as the board notes: carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Velo d’Astico’s police regulation requires one in places open to the public across the whole commune, where the walk starts.",
+      tips: "Start at Passo Campedello: 2.1 km one way round Cima Alta, as UM.PASUBIO lists, and the same way back, about 1 h 35 in all by ORMA’s estimate. Bring a torch for the tunnel posts. Reaching Passo Campedello takes its own walk or drive; the Novegno huts sometimes serve lunch.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Le trincee del Novegno - Sentiero CAI 440", url: "https://www.outdooractive.com/it/r/809463561" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.77682, lng: 11.314989, label: "Passo Campedello (about 1,437 m) on the Novegno, the published start" },
+      desc: "A short CAI path from Passo Campedello round Cima Alta on the Novegno, past restored First World War trenches and caverns to the gun posts of the Passo di Vaccaresse, and back the same way. 4.2 km, about 1 h 35."
+    },
+    'veneto-sentiero-di-santa-giuliana': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “SENTIERO DI SANTA GIULIANA”, drawn on 30 OSM ways along its published line (data/board-line-routes.geojson).
+      // Owner, 11 December 2026: "Build it" — the share on Recoaro’s village lanes (OSM unclassified and residential, about 50% of the drawn line) is within the lanes rule. A loop, as the board draws it (0% walked twice). Commune: Recoaro Terme for the whole line (national rule). No park; Natura 2000 rules add no dog rule. Roads: 77 m on the SP246 in Piazza Dolomiti (well under 300 m); the rest lanes, tracks and paths. Board grade T1; OSM no T2. High point 751 m. Photo: none usable (Mapillary frames are car and town shots); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 96%.
+      area: "Recoaro Terme – Santa Giuliana (Recoaro Terme, Piccole Dolomiti)",
+      distance: 4.9,
+      elevation: 308,
+      hours: '1.92',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as UM.PASUBIO draws it: from the centre of Recoaro Terme up through the hamlets to the top of the Santa Giuliana hill and back down on quiet ways behind the houses (4.9 km, 1:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Recoaro Terme, at Piazza Dolomiti, where the board’s loop begins.",
+        "sequence": "From the centre walk up through the streets towards the Fonte Giuliana and on along the lanes of Contrada Tezzetta and Santa Giuliana di Sotto, among hamlets and dry-stone walls on the south-facing slope. Tracks and paths climb on to Santa Giuliana di Sopra and the top of the hill, where the Hostaria al Colle stands and the view opens all round over the Piccole Dolomiti. The way down avoids the busy roads and follows the hidden paths and lanes behind the houses back to the start.",
+        "switches": "Up from Piazza Dolomiti towards the Fonte Giuliana; the lanes of Contrada Tezzetta and Santa Giuliana di Sotto; tracks and paths to Santa Giuliana di Sopra and the top; down on the paths and lanes behind the houses to the centre.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, SENTIERO DI SANTA GIULIANA",
+            "url": "https://www.outdooractive.com/it/r/805303775",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path, the dry-stone walls or the view from the top of the Santa Giuliana hill): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.9 km from Piazza Dolomiti in the centre of Recoaro Terme, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it; the stored line is drawn on 30 OSM ways along the published line, 5 km, with 99% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "No path number: from Piazza Dolomiti in Recoaro Terme, follow the board’s loop up through Tezzetta and Santa Giuliana di Sotto to Santa Giuliana di Sopra and the hilltop, and back down behind the houses to the centre.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 1.6 (OSM nodes 8025819995, 8025819990, 8628657044, 7807208243).",
+        elevation: "Official: 4.9 km loop, 308 m up and 307 m down, 1 h 55, T1, between 444 m and 751 m (UM.PASUBIO on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “SENTIERO DI SANTA GIULIANA”",
+          "Comune di Recoaro Terme: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (30 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About half the loop is on village lanes open to traffic, and it crosses the SP246 in the centre: keep your dog on a short lead there","The route passes private hamlets: keep your dog out of the yards and gardens"],
+      terrainType: "Village lanes, tracks and paths",
+      shadeDescription: "About half in woods and along hedges; the south-facing hamlets and the hilltop are open.",
+      terrainDescription: "A classic loop on the sunny hill above Recoaro Terme: quiet lanes and paths through old hamlets and dry-stone walls climb to the top of Santa Giuliana, the town’s finest hill, with a view all round over the Piccole Dolomiti, the Carega and the Val d’Agno. Facing south, the path is often clear of snow in winter.",
+      waterDescription: "The Fonte Giuliana is near the start and the Hostaria al Colle at the top serves drinks when open; carry water for your dog anyway.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at Piazza Dolomiti in Recoaro Terme: 4.9 km round with 308 m of climb, 1 h 55, a walk for every month. The Hostaria al Colle at the top is good for a coffee or a snack.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, SENTIERO DI SANTA GIULIANA", url: "https://www.outdooractive.com/it/r/805303775" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.704839, lng: 11.224836, label: "Piazza Dolomiti in the centre of Recoaro Terme, the published start" },
+      desc: "A year-round loop from Recoaro Terme through the sunny hamlets of the Santa Giuliana hill to its top, with a view over the Piccole Dolomiti, and back on quiet ways behind the houses. 4.9 km, about 1 h 55."
+    },
+    'veneto-strada-tagliafuoco': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Strada Tagliafuoco”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line (“può essere percorso in entrambi i sensi”): 8 km, 316 m up and down, about 2 h 50 measured by ORMA (DIN 33466). Communes: Piovene Rocchette (start; Art. 48 repeats the national rule) and Santorso (national rule). No park; Natura 2000 rules add no dog rule. Roads: none; 27 m of residential lane at the sanctuary, the rest an unpaved forest track. Board grade T2; OSM no T2 stretch. High point 597 m. Photo: none usable (Mapillary frames are March, bare trees, tilted); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santuario della Madonna dell’Angelo – Strada Tagliafuoco – Via Crucis del Summano (Piovene Rocchette and Santorso, Monte Summano)",
+      distance: 8,
+      elevation: 316,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes the Strada Tagliafuoco one way on Outdooractive, from the Madonna dell’Angelo to the Via Crucis of the Summano (4 km, 148 m up and 168 m down, 1 h 25), and says it can be walked either way. ORMA draws it there and back on the same track: 8 km with 316 m up and 316 m down. The time, about 2 h 50, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the sanctuary of the Madonna dell’Angelo above Piovene Rocchette, the start UM.PASUBIO gives.",
+        "sequence": "From the church take path 456, following the signs for Rovrea. Stay on the Strada Tagliafuoco, an old track once used by the mountain hamlets to bring down wood, hay and tools, through mixed beech and hornbeam woods with open stretches looking over the valley, past old dry-stone walls and stretches of ancient paving, until it meets the mule track of the Via Crucis that climbs Monte Summano. Come back the same way.",
+        "switches": "Path 456 from the Madonna dell’Angelo towards Rovrea; the whole Strada Tagliafuoco through the woods; to the junction with the Via Crucis mule track of the Summano; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Strada Tagliafuoco",
+            "url": "https://www.outdooractive.com/it/r/809284329",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Strada Tagliafuoco in leaf (spring to autumn)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The sanctuary of the Madonna dell’Angelo above Piovene Rocchette, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Madonna dell’Angelo, follow path 456 and the Strada Tagliafuoco, signed for Rovrea, to the Via Crucis of the Summano, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 148 m up and 168 m down, 1 h 25, between 509 m and 597 m (UM.PASUBIO on Outdooractive). There and back on the same track: 8 km, 316 m up and 316 m down; about 2 h 50 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Strada Tagliafuoco”",
+          "Comune di Piovene Rocchette, Regolamento di Polizia Urbana e Rurale (DCC 38 of 20 October 2015), Art. 48: a lead of at most 1.5 m in urban areas and places open to the public and a muzzle carried, repeating the national rule",
+          "Comune di Santorso: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The track is low and in good part in the sun, as the board warns: avoid the hot hours in summer and carry plenty of water for your dog","Forest vehicles and bikes may use the track: keep your dog close when one passes"],
+      terrainType: "Unpaved forest track",
+      shadeDescription: "Much of the track runs through beech and hornbeam woods, but the board warns that a good part is in the sun, with open stretches over the valley.",
+      terrainDescription: "A quiet walk on the slopes of Monte Summano: an old firebreak track, built for the managed clearing of dead wood, runs through mixed beech and hornbeam woods past dry-stone walls and old paving, with open views over the Val Leogra and the Vicenza hills.",
+      waterDescription: "There are no fountains on the way, as the board notes: carry water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at the Madonna dell’Angelo: 4 km one way to the Via Crucis, as UM.PASUBIO lists, and the same way back, about 2 h 50 in all by ORMA’s estimate. Start early in summer; the walk is good in every month the track is clear.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Strada Tagliafuoco", url: "https://www.outdooractive.com/it/r/809284329" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.758397, lng: 11.418202, label: "The sanctuary of the Madonna dell’Angelo above Piovene Rocchette, the published start" },
+      desc: "An old firebreak track through the woods of Monte Summano from the sanctuary of the Madonna dell’Angelo above Piovene Rocchette to the Via Crucis of the Summano, and back the same way. 8 km, about 2 h 50."
+    },
+    'veneto-val-brazome-cai-444': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive: “Val Brazome - Sentiero CAI 444”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives the same way back (“Il rientro può avvenire sullo stesso itinerario”): 6.6 km, 592 m up and down, about 4 h measured by ORMA (DIN 33466). Commune: Schio for the whole line (Art. 44: national rule). No park; Natura 2000 rules add no dog rule. Roads: no tertiary or bigger road (a crossing of the SP65 at most); hamlet lanes about 21% (Contrà Alba, Contrà Greselini), the rest path and track. Board grade T2; OSM marks about 4.1 km of the drawn line mountain_hiking (T2): caution line. High point 1,371 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bosco di Tretto – Val Brazome – Passo Campedello (Schio, Monte Novegno)",
+      distance: 6.6,
+      elevation: 592,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "UM.PASUBIO publishes path 444 one way on Outdooractive, from Bosco di Tretto to Passo Campedello (3.3 km, 592 m up, 1 h 55), and gives the same way back. ORMA draws it there and back on the same path: 6.6 km with 592 m up and 592 m down. The time, about 4 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Bosco di Tretto (about 780–800 m), on the Tretto plateau above Schio, at the CAI sign “Sentiero 444 – Passo Campedello / Priaforà”, the start UM.PASUBIO gives.",
+        "sequence": "Path 444 climbs between the houses and soon enters the wood, where the climb gets steeper. It enters the narrow, shady Val Brazome and follows its floor with a steady gradient and zigzags. High up it reaches the ruins of Malga Brazome at the head of the valley, then leaves the valley at its top, where it crosses other paths, and soon reaches Passo Campedello, a viewpoint over the Busa del Novegno and the crossroads with paths 455, 440, 435 and the Anello del Novegno (400–401). Come back the same way.",
+        "switches": "CAI path 444 up between the houses of Bosco di Tretto into the wood; along the floor of the Val Brazome; past the ruins of Malga Brazome; out of the valley to Passo Campedello; back the same way.",
+        "sources": [
+          {
+            "label": "UM.PASUBIO, Val Brazome - Sentiero CAI 444",
+            "url": "https://www.outdooractive.com/it/r/809463668",
+            "authority": "UM.PASUBIO (Unione Montana Pasubio Alto Vicentino)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 444 in the Val Brazome or the ruins of Malga Brazome): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from Bosco di Tretto (about 780 m) above Schio, where CAI path 444 begins, as UM.PASUBIO (Unione Montana Pasubio Alto Vicentino) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Bosco di Tretto, follow CAI path 444, signed Passo Campedello / Priaforà, up the Val Brazome to Passo Campedello, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 503346909).",
+        elevation: "Official one way: 3.3 km, 592 m up and 0 m down, 1 h 55, between 779 m and 1,371 m (UM.PASUBIO on Outdooractive). There and back on the same path: 6.6 km, 592 m up and 592 m down; about 4 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UM.PASUBIO, “Val Brazome - Sentiero CAI 444”",
+          "Comune di Schio, Regolamento di polizia urbana (DCC 10/2021), Art. 44: dogs in public places follow the national rules; no further lead or ban rule",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4 km of the walk is mountain path (T2 on OSM), steep in places and slippery after rain, as the board warns: wear proper boots and keep your dog close on the way down","The first stretch climbs on hamlet lanes in Bosco di Tretto: keep your dog on a short lead there","Cows graze around Passo Campedello in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Steep CAI mountain path and hamlet lanes",
+      shadeDescription: "The narrow Val Brazome is wooded and shady; the hamlets at the start and Passo Campedello are open.",
+      terrainDescription: "The wildest way up the Novegno: an old link path from the Tretto plateau up the narrow, shady Val Brazome, with a steady climb in zigzags through the woods to the ruins of Malga Brazome and out onto Passo Campedello, among the many historic paths of the Novegno.",
+      waterDescription: "There are no refreshment points on the path, as the board notes: carry water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at Bosco di Tretto: 3.3 km and 592 m of climb one way to Passo Campedello, 1 h 55 as UM.PASUBIO lists, and the same way back, about 4 h in all by ORMA’s estimate. Poles help on the descent; the Novegno huts sometimes serve lunch.",
+      sourceLinks: [
+        { label: "UM.PASUBIO, Val Brazome - Sentiero CAI 444", url: "https://www.outdooractive.com/it/r/809463668" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.759932, lng: 11.336285, label: "Bosco di Tretto (about 780 m) above Schio, where CAI path 444 begins, the published start" },
+      desc: "A wild CAI path from Bosco di Tretto above Schio up the narrow Val Brazome past the ruins of Malga Brazome to Passo Campedello on the Novegno, and back the same way. 6.6 km, about 4 h."
+    },
+    'veneto-asiago-monte-zebio-cai-832': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “Altopiano di Asiago sentiero CAI 832 Monte Zebio”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as CAI Vicenza draws it (0% walked twice). Commune: Asiago for the whole line (national rule). No park; Natura 2000 rules add no dog rule. Roads: none; about 3 km of unpaved track and 5.2 km of path. CAI grade Media; OSM marks about 2.75 km mountain_hiking (T2): caution line. The page’s suggested car park 2 km lower at Val Giardini and the short side trip to the Crocetta dello Zebio are options, not drawn. High point 1,717 m. Photo: none on Commons or Mapillary; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Croce di Sant’Antonio – Monte Zebio – Malga Zebio (Asiago, Altopiano dei Sette Comuni)",
+      distance: 8.3,
+      elevation: 437,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as CAI Vicenza draws it: from the Croce di Sant’Antonio over Monte Zebio and back by Malga Zebio and the Lom (8.3 km, 3 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Croce di Sant’Antonio (about 1,395 m), about 3 km north of Asiago airport on the dirt road to Malga Zebio, where CAI Vicenza starts the loop. CAI suggests leaving the car 2 km lower, at Val Giardini (1,161 m), which adds about 40 minutes each way.",
+        "sequence": "Follow path 832 to the Mina di Scalambron and the Austrian positions of the Crocetta dello Zebio, part of the open-air museum of the Great War that the Comune di Asiago restored from 1997 on the Sentiero della Pace. Go on over the summit of Monte Zebio (1,717 m) and down by the Pastorile to Malga Zebio, then by the Lom back to the Croce di Sant’Antonio.",
+        "switches": "Path 832 from the Croce di Sant’Antonio to the Mina di Scalambron; over Monte Zebio; down by the Pastorile to Malga Zebio; by the Lom back to the start.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, Altopiano di Asiago sentiero CAI 832 Monte Zebio (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/53557722",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 832, the Monte Zebio trenches or Malga Zebio): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from The Croce di Sant’Antonio (about 1,395 m) on the dirt road to Malga Zebio, north of Asiago airport, as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Croce di Sant’Antonio, follow CAI path 832 by the Mina di Scalambron over Monte Zebio, down by the Pastorile to Malga Zebio and by the Lom back to the start.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.8 (OSM nodes 3247426604).",
+        elevation: "Official: 8.3 km loop, 437 m up and down, 3 h 30, between 1,403 m and 1,717 m (CAI Vicenza on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “Altopiano di Asiago sentiero CAI 832 Monte Zebio” (its tour page, with figures and line)",
+          "Comune di Asiago: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.7 km is mountain path (T2 on OSM) round the summit: wear proper boots and watch your dog’s footing on roots and stones","Keep out of the wartime tunnels and the mine crater, and keep your dog close among the trenches","Cows graze around Malga Zebio in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Mountain path and forest tracks",
+      shadeDescription: "About two thirds in spruce and larch woods; the summit and the Malga Zebio pastures are open.",
+      terrainDescription: "A loop through some of the most bitterly fought ground of the First World War on the Asiago plateau, the places Emilio Lussu wrote of in “Un anno sull’Altipiano”: the Mina di Scalambron, the Austrian and Italian positions of the Crocetta and the Stalder, and the summit of Monte Zebio, then down through spruce woods and pastures by Malga Zebio.",
+      waterDescription: "No drinking fountain is mapped on the loop; Malga Zebio may sell drinks in summer. Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at the Croce di Sant’Antonio: 8.3 km round with 437 m of climb, 3 h 30 as CAI Vicenza lists. A short detour climbs to the Crocetta dello Zebio and the best part of the open-air museum.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, Altopiano di Asiago sentiero CAI 832 Monte Zebio", url: "https://www.outdooractive.com/it/r/53557722" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.916598, lng: 11.524683, label: "The Croce di Sant’Antonio (about 1,395 m) on the dirt road to Malga Zebio, north of Asiago airport, the published start" },
+      desc: "A loop on the Asiago plateau from the Croce di Sant’Antonio past the Mina di Scalambron and the open-air Great War museum over Monte Zebio, and back by Malga Zebio. 8.3 km, about 3 h 30."
+    },
+    'veneto-asiago-rifugio-larici-cai-825': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “Altopiano di Asiago sentiero CAI 825 Larici”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Built as a there-and-back on CAI’s one-way line, with no return given (the page only suggests a ring by paths 209 and 826): 2.4 km, 199 m up and down, about 1 h 20 measured by ORMA (DIN 33466). Commune: Asiago for the whole line (national rule). No park; Natura 2000 rules add no dog rule. Roads: none; path throughout. CAI grade Facile; OSM marks the whole path mountain_hiking (T2): caution line. High point 1,858 m. Photo: only a 2015 Mapillary frame 50 m off the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Larici – Pontarina – Bocchetta Larici (Asiago, Altopiano dei Sette Comuni)",
+      distance: 2.4,
+      elevation: 199,
+      hours: '1.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes path 825 one way on Outdooractive, from the Rifugio Larici to Bocchetta Larici (1.2 km, 199 m up, 40 min), and gives no return. ORMA walks it there and back on the same path: 2.4 km with 199 m up and 199 m down. The time, about 1 h 20, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Rifugio Larici (about 1,658 m), reached by turning off the Val d’Assa road into the Val Renzola, the start CAI Vicenza gives.",
+        "sequence": "Take path 825 north from the hut and climb across the wide Pontarina pastures to about 1,771 m, then go on almost level for a short stretch. Cross a larch wood with wide clearings, where roe deer often graze, and climb again to Bocchetta Larici (about 1,858 m on the line), where path 825 ends on path 209 along the ridge. Come back the same way.",
+        "switches": "Path 825 north from the Rifugio Larici; across the Pontarina pastures; level through the larch wood; up to Bocchetta Larici and path 209; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, Altopiano di Asiago sentiero CAI 825 Larici (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/53554527",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 825 on the Pontarina pastures or at Bocchetta Larici): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from The car park of the Rifugio Larici (about 1,658 m) in the Val Renzola, as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Larici, follow CAI path 825 to Bocchetta Larici, where it meets path 209, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.2 km, 199 m up and 0 m down, 40 min, between 1,659 m and 1,858 m (CAI Vicenza on Outdooractive). There and back on the same path: 2.4 km, 199 m up and 199 m down; about 1 h 20 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “Altopiano di Asiago sentiero CAI 825 Larici” (its tour page, with figures and line)",
+          "Comune di Asiago: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The whole path is mountain path (T2 on OSM), short but steady: wear proper boots and keep your dog close on the way down","Cows graze on the Pontarina pastures in summer and roe deer feed in the clearings: keep your dog on the lead"],
+      terrainType: "Mountain path over pastures and through larch wood",
+      shadeDescription: "Open across the pastures; the middle stretch is in a larch wood with wide clearings.",
+      terrainDescription: "A short climb on the northern edge of the Asiago plateau, from the Rifugio Larici across the wide Pontarina pastures and through a larch wood with clearings to the ridge at Bocchetta Larici, where the crest paths of the plateau begin.",
+      waterDescription: "The Rifugio Larici at the start serves food and drink when open. There is no water on the path: bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at the Rifugio Larici: 1.2 km and 199 m of climb one way to Bocchetta Larici, 40 min as CAI Vicenza lists, and the same way back, about 1 h 20 in all by ORMA’s estimate. Go quietly through the larch wood to see the roe deer.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, Altopiano di Asiago sentiero CAI 825 Larici", url: "https://www.outdooractive.com/it/r/53554527" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.971192, lng: 11.412361, label: "The car park of the Rifugio Larici (about 1,658 m) in the Val Renzola, the published start" },
+      desc: "A short CAI path from the Rifugio Larici across the Pontarina pastures and a larch wood to Bocchetta Larici on the ridge of the Asiago plateau, and back the same way. 2.4 km, about 1 h 20."
+    },
+    'veneto-tre-croci-lovati-malga-prat-cai-212': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive: “CATENA TRE CROCI sentiero CAI 212”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as CAI gives the path one way only.
+      // Built as a there-and-back on CAI’s one-way line, with no return given: 5.2 km, 490 m up and down (425 + 65), about 3 h 15 measured by ORMA (DIN 33466). Commune: Crespadoro for the whole line (national rule). No park; Natura 2000 rules add no dog rule. Roads: none; 145 m of residential lane at Lovati, about 1.5 km of forest track, the rest path. CAI grade Media; OSM marks about 3.2 km mountain_hiking (T2): caution line. High point about 1,286 m on the line. Photo: Commons has only signposts; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 98% and 99%.
+      area: "Lovati – Vaio Fontana Fredda – Malga Prat (Crespadoro, Piccole Dolomiti)",
+      distance: 5.2,
+      elevation: 490,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI Vicenza publishes path 212 one way on Outdooractive, from Lovati to the paths above Malga Prat (2.6 km, 425 m up and 65 m down, 2 h 30), and gives no return. ORMA walks it there and back on the same path: 5.2 km with 490 m up and 490 m down. The time, about 3 h 15, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Lovati (about 947 m) above Campodalbero, in the upper Valle del Chiampo, where CAI Vicenza starts path 212.",
+        "sequence": "From Lovati path 212 goes down to about 898 m to cross the torrent and path 208 (about 30 minutes). From there it climbs steeply through the Vaio Fontana Fredda and past an old quarry to meet paths 206 and 209 above Malga Prat, where the published line ends. Come back the same way.",
+        "switches": "Path 212 down from Lovati across the torrent and path 208; steeply up the Vaio Fontana Fredda past the old quarry; to paths 206 and 209 above Malga Prat; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Vicenza, CATENA TRE CROCI sentiero CAI 212 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/58453711",
+            "authority": "CAI Sezione di Vicenza",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 212 in the Vaio Fontana Fredda): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The hamlet of Lovati (about 947 m) above Campodalbero, Crespadoro, as the CAI (Club Alpino Italiano, Sezione di Vicenza) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.1 km, with 98% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Lovati, follow CAI path 212 across the torrent and path 208, up the Vaio Fontana Fredda to paths 206 and 209 above Malga Prat, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.4, km 1.8 (OSM nodes 2313351355, 2313351357, 2315233934, 2315233679).",
+        elevation: "Official one way: 2.6 km, 425 m up and 65 m down, 2 h 30, between 890 m and 1,286 m (CAI Vicenza on Outdooractive). There and back on the same path: 5.2 km, 490 m up and 490 m down; about 3 h 15 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Vicenza on Outdooractive, “CATENA TRE CROCI sentiero CAI 212” (its tour page, with figures and line)",
+          "Comune di Crespadoro: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line (the Vicenza prealps and the Asiago plateau lie outside Veneto’s parks)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km is steep mountain path (T2 on OSM): wear proper boots and keep your dog close on the way down","The path crosses the torrent below Lovati: after heavy rain the crossing can be wet and slippery","Keep away from the edge of the old quarry with your dog"],
+      terrainType: "Steep CAI woodland path and forest track",
+      shadeDescription: "Mostly shaded in the beech and mixed woods of the Vaio Fontana Fredda.",
+      terrainDescription: "One of the link paths on the west side of the upper Valle del Chiampo, below the Catena delle Tre Croci: down from the stone hamlet of Lovati across the torrent, then a steep woodland climb through the Vaio Fontana Fredda, past an old quarry, to the high paths above Malga Prat.",
+      waterDescription: "The torrent below Lovati runs most of the year; there is no fountain or hut on the path. Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at Lovati above Campodalbero: 2.6 km one way with 425 m up and 65 m down, 2 h 30 as CAI Vicenza lists, and the same way back, about 3 h 15 in all by ORMA’s estimate. Poles help on the steep descent.",
+      sourceLinks: [
+        { label: "CAI Vicenza on Outdooractive, CATENA TRE CROCI sentiero CAI 212", url: "https://www.outdooractive.com/it/r/58453711" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.661199, lng: 11.176341, label: "The hamlet of Lovati (about 947 m) above Campodalbero, Crespadoro, the published start" },
+      desc: "A steep woodland CAI path from the hamlet of Lovati above Campodalbero across the torrent and up the Vaio Fontana Fredda to the paths above Malga Prat, and back the same way. 5.2 km, about 3 h 15."
+    },
+    'zoldo-costa-monte-punta': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Val di Zoldo Turismo on Outdooractive: “MONTE PONTA DALLA FRAZ. DI COSTA”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (0% walked twice). Commune: Val di Zoldo for the whole line (DCC 25/2025, Art. 9: lead and muzzle in places open to the public). Outside the Parco Nazionale Dolomiti Bellunesi (about 5.5 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; village lanes in Costa about 200 m, the Strada Costa Tamai (service, then forest road) and paths. Board grade Facile; OSM marks about 6.1 km of the ridge and descent paths mountain_hiking (T2): caution line. The page’s other ways up (the military road from Casal, the short path from Tamai) are background, not variants of this loop. High point 1,948 m. Photo: none on Commons or Mapillary; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Costa – Passo Tamai – Monte Punta – Col de Salèra (Val di Zoldo)",
+      distance: 8.3,
+      elevation: 634,
+      hours: '3.83',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the Consorzio Val di Zoldo Turismo draws it: from Costa up to Passo Tamai, along the ridge to Monte Punta and back by the Col de Salèra (8.3 km, 3 h 50).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Costa (about 1,425 m) in Val di Zoldo, the start the Consorzio Val di Zoldo Turismo gives.",
+        "sequence": "From Costa take the forest road (497) that, just before the village, climbs east to Passo Tamai. From the pass follow path 499 south along the ridge, with small ups and downs, past La Forzèla (1,723 m), and climb more steeply to the top of Monte Punta (about 1,950 m). Go down from the top on path 499 to the junction with CAI path 492 at the Col de Salèra, and follow it back to Costa.",
+        "switches": "Forest road 497 from Costa east to Passo Tamai; path 499 south along the ridge past La Forzèla; up to the top of Monte Punta; down on 499 to the Col de Salèra and path 492; on 492 back to Costa.",
+        "sources": [
+          {
+            "label": "Val di Zoldo Turismo, MONTE PONTA DALLA FRAZ. DI COSTA (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/803900586",
+            "authority": "Consorzio Val di Zoldo Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 499 on the ridge or the view from the top of Monte Punta): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from The village of Costa (about 1,425 m), Val di Zoldo, as the Consorzio Val di Zoldo Turismo on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Costa, follow forest road 497 to Passo Tamai, path 499 along the ridge to the top of Monte Punta and down to the Col de Salèra, and path 492 back to Costa.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 3677400563, 12567687654, 12567687655, 12782087067).",
+        elevation: "Official: 8.3 km loop, 634 m up and 612 m down, 3 h 50, between 1,401 m and 1,948 m (Consorzio Val di Zoldo Turismo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Val di Zoldo Turismo on Outdooractive, “MONTE PONTA DALLA FRAZ. DI COSTA” (its tour page, with figures and line)",
+          "Comune di Val di Zoldo, Regolamento comunale di igiene urbana veterinaria e per il benessere dei cani (DCC n. 25 of 28 May 2025), Art. 9(2): dogs always on a lead of at most 1.5 m in public places and places open to the public; Art. 9(3): a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 5.5 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 6 km is mountain path (T2 on OSM), with a steeper climb to the top: wear proper boots and keep your dog close on the descent","Cows and horses may graze on the ridge in summer: keep your dog on the lead and give them room"],
+      terrainType: "Forest road and mountain ridge path",
+      shadeDescription: "The forest road and the descent run through larch and spruce woods; the ridge and the top are open.",
+      terrainDescription: "A loop to the “navel” of Zoldo: from the old village of Costa a forest road climbs to Passo Tamai, then a ridge path with gentle ups and downs leads past La Forzèla to the top of Monte Punta, with a view all round the mountains of the valley, wild flowers, animals and wartime remains, before the descent by the Col de Salèra.",
+      waterDescription: "No fountain is mapped on the loop away from Costa: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: Val di Zoldo’s dog regulation (2025, Art. 9) asks for both in places open to the public, and the whole walk is in Val di Zoldo.",
+      tips: "Start in Costa: 8.3 km round with 634 m of climb, 3 h 50 as the board lists. On the way back the board suggests a look at the Mas de Sabe, an old hay barn with a fine view of the Civetta.",
+      sourceLinks: [
+        { label: "Val di Zoldo Turismo on Outdooractive, MONTE PONTA DALLA FRAZ. DI COSTA", url: "https://www.outdooractive.com/it/r/803900586" },
+        { label: "Comune di Val di Zoldo, deliberations 2025 (DCC n. 25, dog regulation)", url: "https://servizi.comune.valdizoldo.bl.it/ServiziOnLine/Atti/ElencoAtti?anno=2025&numero=25&Documento=Delibere" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.381804, lng: 12.142696, label: "The village of Costa (about 1,425 m), Val di Zoldo, the published start" },
+      desc: "A loop from the village of Costa in Val di Zoldo to Passo Tamai, along the ridge to the top of Monte Punta with its view all round the valley, and back by the Col de Salèra. 8.3 km, about 3 h 50."
+    },
+    'zoldo-casera-la-grava-spiz-zuel': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Val di Zoldo Turismo on Outdooractive: “SPIZ ZUEL (DA CASERA LA GRAVA)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // An out-and-back on the same military road, as the board draws it and says (“Il ritorno è per lo stesso tragitto”): 5.8 km, 394 m up and down, 2 h 15, the board’s own figures. Commune: Val di Zoldo for the whole line (DCC 25/2025, Art. 9: lead and muzzle in places open to the public). Outside the Parco Nazionale Dolomiti Bellunesi (about 5.6 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; the cobbled military road (track) almost all the way. Board grade Media; OSM marks only about 100 m of path at the top mountain_hiking (T2): caution line. High point 2,027 m. Photo: only Mapillary frames from a car sequence; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera della Grava – Col della Bissa – Spiz Zuel (Val di Zoldo, Val di Goima)",
+      distance: 5.8,
+      elevation: 394,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "An out-and-back on the same road, as the Consorzio Val di Zoldo Turismo draws it: from Casera della Grava up the military road 584 to the Spiz Zuel and back (5.8 km, 2 h 15).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casera della Grava (about 1,627 m), which can be reached by car from the hamlet of Chiesa in the Val di Goima, the start the Consorzio Val di Zoldo Turismo gives.",
+        "sequence": "Walk up the military cart road waymarked 584, built in 1916 under Lieutenant Alberto Alpago Novello: about 2 m wide, at an even gradient of about 10% and cobbled all the way, past the large fountain at about 1,930 m. It climbs first to the Col della Bissa (1,897 m) and then to the Spiz Zuel (about 2,030 m), with the tunnels and posts along the ridge and a wide Dolomite view to the Pelmo and the Civetta. Come back the same way.",
+        "switches": "Military road 584 from Casera della Grava; past the fountain at about 1,930 m to the Col della Bissa; on to the Spiz Zuel and its posts; back the same way.",
+        "sources": [
+          {
+            "label": "Val di Zoldo Turismo, SPIZ ZUEL (DA CASERA LA GRAVA) (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/803923795",
+            "authority": "Consorzio Val di Zoldo Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the cobbled military road 584 or the view from the Spiz Zuel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 5.8 km out-and-back from Casera della Grava to the Spiz Zuel on the military road numbered 584, as the Consorzio Val di Zoldo Turismo publishes it on Outdooractive (394 m up and down, 2:15 h, “Il ritorno è per lo stesso tragitto”), on the board’s own line.",
+        routeNumbers: "From Casera della Grava, follow the military road waymarked 584 by the Col della Bissa to the Spiz Zuel, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.2 (OSM nodes 1261968475, 5002055301).",
+        elevation: "Official: 5.8 km out and back, 394 m up and down, 2 h 15, between 1,633 m and 2,027 m (Consorzio Val di Zoldo Turismo on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Val di Zoldo Turismo on Outdooractive, “SPIZ ZUEL (DA CASERA LA GRAVA)” (its tour page, with figures and line)",
+          "Comune di Val di Zoldo, Regolamento comunale di igiene urbana veterinaria e per il benessere dei cani (DCC n. 25 of 28 May 2025), Art. 9(2): dogs always on a lead of at most 1.5 m in public places and places open to the public; Art. 9(3): a muzzle carried",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 5.6 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The last metres to the top are mountain path (T2 on OSM): keep your dog close near the posts and the edges of the ridge","Keep out of the wartime tunnels with your dog","Cows and horses graze on the Spiz Zuel in summer: keep your dog on the lead and give them room","The road is also ridden by mountain bikes and e-bikes, as the board notes: keep your dog close when one passes"],
+      terrainType: "Cobbled military road",
+      shadeDescription: "The lower road runs through larch and spruce woods; the Col della Bissa and the summit ridge are open.",
+      terrainDescription: "A walk on a perfectly kept military road of 1916, cobbled all the way at an even gradient, to the Spiz Zuel (or Col de l’Agnelessa), a lone summit on the right of the Maè north-west of Forno di Zoldo. It held part of the Italian “yellow line” between the Cadore and Agordo defences; today cows and horses graze there, with the Civetta and the Pelmo to the north and the San Sebastiano and the Spiz di Mezzodì to the south.",
+      waterDescription: "The old military fountain at about 1,930 m is still in place on the road; check it runs before relying on it, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: Val di Zoldo’s dog regulation (2025, Art. 9) asks for both in places open to the public, and the whole walk is in Val di Zoldo.",
+      tips: "Start at Casera della Grava: 5.8 km there and back with 394 m of climb, 2 h 15 as the board lists. Bring a torch if you want to look into the posts from the entrance.",
+      sourceLinks: [
+        { label: "Val di Zoldo Turismo on Outdooractive, SPIZ ZUEL (DA CASERA LA GRAVA)", url: "https://www.outdooractive.com/it/r/803923795" },
+        { label: "Comune di Val di Zoldo, deliberations 2025 (DCC n. 25, dog regulation)", url: "https://servizi.comune.valdizoldo.bl.it/ServiziOnLine/Atti/ElencoAtti?anno=2025&numero=25&Documento=Delibere" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.363007, lng: 12.090508, label: "Casera della Grava (about 1,627 m), reached by car from Chiesa in the Val di Goima, the published start" },
+      desc: "A cobbled First World War military road from Casera della Grava above the Val di Goima to the Spiz Zuel, a balcony over the Civetta and the Pelmo, and back the same way. 5.8 km, about 2 h 15."
+    },
+    'marmolada-troi-ronch': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive: “Rocca Pietore - Villaggio di Ronch”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, with no return given: 7 km, 580 m up and down (514 + 66), about 4 h measured by ORMA (DIN 33466). The page’s tip that one can also start from Saviner di Laste is a second start, built as the board’s own drawn line from Troi (as for Passo Duran – Carestiato, owner rules of 30 November 2026). Commune: Rocca Pietore for the whole line (national rule). No park (the Parco Nazionale Dolomiti Bellunesi is about 18 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; village lanes in Troi and Ronch about 21% (Via Capoluogo, Via Ronch), the rest path and track. Board grade Media; OSM marks about 4.3 km mountain_hiking (T2): caution line. High point 1,566 m. Photo: none near the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Troi – Col dei Pioge – Ronch di Laste (Rocca Pietore, Val Cordevole)",
+      distance: 7,
+      elevation: 580,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Consorzio Turistico Marmolada publishes this walk one way on Outdooractive, from Troi to Ronch (3.5 km, 514 m up and 66 m down, 1 h 36), and gives no return. ORMA draws it there and back on the same path: 7 km with 580 m up and 580 m down. The time, about 4 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of the hamlet of Troi in Rocca Pietore (about 1,110 m), the start the Consorzio Turistico Marmolada gives.",
+        "sequence": "From the centre of Troi take the path into the wood and climb through the forest to the Col dei Pioge, a panoramic terrace over the whole Val Cordevole. Go on through the wood to the village of Ronch di Laste (about 1,508 m), which sits on a very panoramic shelf looking out to the Civetta and the Pelmo. Come back the same way.",
+        "switches": "Path from the centre of Troi into the wood; up to the Col dei Pioge; on through the wood to Ronch di Laste; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Marmolada, Rocca Pietore - Villaggio di Ronch (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/57361210",
+            "authority": "Consorzio Turistico Marmolada Rocca Pietore Dolomiti",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path through the wood, the Col dei Pioge or the village of Ronch): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from The centre of the hamlet of Troi, Rocca Pietore (about 1,110 m), as the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Troi, follow the board’s path through the wood by the Col dei Pioge up to Ronch di Laste, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.1, km 3.1 (OSM nodes 3219491003, 3227910872).",
+        elevation: "Official one way: 3.5 km, 514 m up and 66 m down, 1 h 36, between 1,110 m and 1,566 m (Consorzio Turistico Marmolada on Outdooractive). There and back on the same path: 7 km, 580 m up and 580 m down; about 4 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive, “Rocca Pietore - Villaggio di Ronch” (its tour page, with figures and line)",
+          "Comune di Rocca Pietore: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 18 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.3 km is mountain path (T2 on OSM), steady through the wood, with a short flight of steps: wear proper boots and keep your dog close on the way down","The walk starts and ends on village lanes in Troi and Ronch: keep your dog on a short lead there"],
+      terrainType: "Woodland mountain path and village lanes",
+      shadeDescription: "Mostly in spruce and larch wood; the Col dei Pioge and Ronch are open.",
+      terrainDescription: "A woodland climb above the Val Cordevole, under the Marmolada: from the hamlet of Troi a path rises through the forest to the Col dei Pioge, a natural terrace over the valley, and on to Ronch di Laste, a characteristic village of old wooden barns on a shelf facing the Civetta and the Pelmo.",
+      waterDescription: "Village fountains in Troi and Ronch; none on the path between. Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start in Troi: 3.5 km one way with 514 m up, 1 h 36 as the board lists, and the same way back, about 4 h in all by ORMA’s estimate. Pause at the Col dei Pioge for the view down the Val Cordevole.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Marmolada on Outdooractive, Rocca Pietore - Villaggio di Ronch", url: "https://www.outdooractive.com/it/r/57361210" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.43242, lng: 11.975956, label: "The centre of the hamlet of Troi, Rocca Pietore (about 1,110 m), the published start" },
+      desc: "A woodland path from Troi in Rocca Pietore by the Col dei Pioge to the panoramic village of Ronch di Laste, facing the Civetta and the Pelmo, and back the same way. 7 km, about 4 h."
+    },
+    'marmolada-davare-col-de-le-casiere': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive: “Davare - Col de le Casière (Malga Laste)”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, with no return given: 5.8 km, 344 m up and down (343 + 1), about 2 h 35 measured by ORMA (DIN 33466). Commune: Rocca Pietore for the whole line (national rule). No park (the Parco Nazionale Dolomiti Bellunesi is about 20 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; about 270 m of lane in Davare, then farm tracks and path. Board grade Facile; OSM marks about 2.2 km mountain_hiking (T2): caution line. High point 1,879 m. Photo: none near the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Davare – Rifugio Migòn – Malga Laste – Col de le Casière (Rocca Pietore, Laste)",
+      distance: 5.8,
+      elevation: 344,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Consorzio Turistico Marmolada publishes this walk one way on Outdooractive, from Davare to the Col de le Casière (2.9 km, 343 m up and 1 m down, 1 h 23), and gives no return. ORMA draws it there and back on the same way: 5.8 km with 344 m up and 344 m down. The time, about 2 h 35, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the car in the hamlet of Davare, Laste di Rocca Pietore (about 1,536 m), the start the Consorzio Turistico Marmolada gives.",
+        "sequence": "From Davare climb on the farm track to the Rifugio Migòn (1,666 m), then go on up the steep meadows of the Mont da Laste, once mown with crampons and dotted with hay barns, to Malga Laste (1,868 m). A short climb leads on to the Col de le Casière, where crossing the brow suddenly reveals the Marmolada and the gun posts of the Great War look across to the Col di Lana. Come back the same way.",
+        "switches": "Farm track from Davare to the Rifugio Migòn; up the meadows of the Mont da Laste to Malga Laste; on to the Col de le Casière; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Marmolada, Davare - Col de le Casière (Malga Laste) (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/49547666",
+            "authority": "Consorzio Turistico Marmolada Rocca Pietore Dolomiti",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path over the Mont da Laste, Malga Laste or the Col de le Casière): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The hamlet of Davare, Laste di Rocca Pietore, as the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Davare, follow the board’s route by the Rifugio Migòn and Malga Laste to the Col de le Casière, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 9931811427).",
+        elevation: "Official one way: 2.9 km, 343 m up and 1 m down, 1 h 23, between 1,536 m and 1,879 m (Consorzio Turistico Marmolada on Outdooractive). There and back on the same way: 5.8 km, 344 m up and 344 m down; about 2 h 35 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive, “Davare - Col de le Casière (Malga Laste)” (its tour page, with figures and line)",
+          "Comune di Rocca Pietore: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 20 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.2 km is mountain path (T2 on OSM) over steep meadows: keep your dog close on the way down","Cows graze around Malga Laste in summer: keep your dog on the lead and give the herd room","The slopes are open and sunny: carry water and avoid the midday heat with your dog"],
+      terrainType: "Farm tracks and mountain path over hay meadows",
+      shadeDescription: "Mostly open on the meadows and pastures of the Mont da Laste.",
+      terrainDescription: "The perfect warm-up walk for a first day in the mountains: from Davare over the steep hay meadows of the Mont da Laste, where the people of Laste once cut hay with crampons and stored it in scattered barns, by the Rifugio Migòn and Malga Laste to the Col de le Casière, with the Pelmo and the Civetta all the way and the Marmolada over the brow.",
+      waterDescription: "The Rifugio Migòn and Malga Laste on the way serve food and drink when open (summer); Malga Laste offers a board of its cheeses. Bring water and a bowl for your dog anyway.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start in Davare: 2.9 km one way with 343 m up, 1 h 23 as the board lists, and the same way back, about 2 h 35 in all by ORMA’s estimate. Stop at Malga Laste for its cheeses on the way back.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Marmolada on Outdooractive, Davare - Col de le Casière (Malga Laste)", url: "https://www.outdooractive.com/it/r/49547666" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.453623, lng: 11.967961, label: "The hamlet of Davare, Laste di Rocca Pietore, the published start" },
+      desc: "An easy climb from Davare above Laste over the hay meadows of the Mont da Laste by Malga Laste to the Col de le Casière, with Great War gun posts and a view of the Marmolada, and back the same way. 5.8 km, about 2 h 35."
+    },
+    'marmolada-malga-ciapela-franzedaz': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive: “Malga Ciapela - Val Franzedaz”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, with no return given (the page’s onward option to the Passo Forca Rossa is not drawn): 6.8 km, 560 m up and down (547 + 13), about 3 h 50 measured by ORMA (DIN 33466). Commune: Rocca Pietore for the whole line (national rule). No park (the Parco Nazionale Dolomiti Bellunesi is about 21 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; about 2.1 km of gravel road (OSM unclassified, unpaved), forest track and path. Board grade Media; OSM marks about 4.4 km mountain_hiking (T2): caution line. High point 2,003 m. Photo: none near the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Ciapela – Franzedaz (Rocca Pietore, under the Marmolada)",
+      distance: 6.8,
+      elevation: 560,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Consorzio Turistico Marmolada publishes this walk one way on Outdooractive, from Malga Ciapela to Franzedaz on CAI path 689 (3.4 km, 547 m up and 13 m down, 1 h 35), and gives no return. ORMA draws it there and back on the same way: 6.8 km with 560 m up and 560 m down. The time, about 3 h 50, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Malga Ciapela (about 1,455 m), at the foot of the Marmolada, where CAI path 689 begins, the start the Consorzio Turistico Marmolada gives.",
+        "sequence": "Follow CAI path 689, part of the Alta Via n. 2 (Bressanone – Feltre): at first it runs in the wood along the forest road from Malga Ciapela, then climbs on the easy road and path to the Franzedaz pasture (about 1,980 m), a quiet, remote meadow slope between Monte Fop and the Cime d’Auta, south of the Marmolada. Come back the same way.",
+        "switches": "CAI path 689 from Malga Ciapela along the forest road in the wood; on up the road and path to the Franzedaz pasture; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Marmolada, Malga Ciapela - Val Franzedaz (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62200544",
+            "authority": "Consorzio Turistico Marmolada Rocca Pietore Dolomiti",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of CAI path 689 or the Franzedaz pasture): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Malga Ciapela (about 1,455 m), where CAI path 689 starts, as the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Malga Ciapela, follow CAI path 689 (Alta Via n. 2) up to the Franzedaz pasture, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, the start (OSM nodes 2982572522, 2982572747, 3666982769, 5039958029).",
+        elevation: "Official one way: 3.4 km, 547 m up and 13 m down, 1 h 35, between 1,455 m and 2,003 m (Consorzio Turistico Marmolada on Outdooractive). There and back on the same way: 6.8 km, 560 m up and 560 m down; about 3 h 50 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive, “Malga Ciapela - Val Franzedaz” (its tour page, with figures and line)",
+          "Comune di Rocca Pietore: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 21 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.4 km is mountain path (T2 on OSM), a steady climb of about 550 m: wear proper boots and keep your dog close on the way down","The forest road is used by farm and forestry vehicles: keep your dog close when one passes","Cows may graze at Franzedaz in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Forest road and CAI mountain path",
+      shadeDescription: "The lower half runs in spruce and larch wood; the Franzedaz meadows are open.",
+      terrainDescription: "A climb on the Alta Via n. 2 from Malga Ciapela, at the foot of the Marmolada: a forest road and then a CAI path through the wood to Franzedaz, a high pasture at about 1,980 m between Monte Fop and the Cime d’Auta, a quiet, remote meadow slope in every season.",
+      waterDescription: "Malga Gran Pian, near the route, serves food and drink when open. Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at Malga Ciapela: 3.4 km one way with 547 m up, 1 h 35 as the board lists, and the same way back, about 3 h 50 in all by ORMA’s estimate. From Franzedaz the path goes on to the Passo Forca Rossa for a longer day.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Marmolada on Outdooractive, Malga Ciapela - Val Franzedaz", url: "https://www.outdooractive.com/it/r/62200544" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.425245, lng: 11.903951, label: "Malga Ciapela (about 1,455 m), where CAI path 689 starts, the published start" },
+      desc: "A CAI path on the Alta Via n. 2 from Malga Ciapela under the Marmolada, up through the wood to the remote Franzedaz pasture between Monte Fop and the Cime d’Auta, and back the same way. 6.8 km, about 3 h 50."
+    },
+    'marmolada-sottoguda-val-franzei': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive: “Sottoguda - Val Franzei”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, with no return given (the page’s optional extensions to the Forcella Pianezze or Forcella Franzei are not drawn; owner rule of 3 Dec 2026: an optional extension is not a variant): 5.4 km, 382 m up and down (374 + 8), about 2 h 45 measured by ORMA (DIN 33466). Commune: Rocca Pietore for the whole line (national rule). No park (the Parco Nazionale Dolomiti Bellunesi is about 20 km away); Veneto Natura 2000 rules add no dog rule. Roads: none; path throughout. Board grade Media; OSM no T2 stretch. High point 1,746 m. Photo: none within 50 m of the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sottoguda – Val Franzei (Rocca Pietore, under the Cime d’Auta)",
+      distance: 5.4,
+      elevation: 382,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Consorzio Turistico Marmolada publishes this walk one way on Outdooractive, from Sottoguda to the Val Franzei (2.7 km, 374 m up and 8 m down, 1 h 10), and gives no return. ORMA draws it there and back on the same path: 5.4 km with 382 m up and 382 m down. The time, about 2 h 45, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the lay-by on the SP641 at Sottoguda, on the side towards Malga Ciapela, the start the Consorzio Turistico Marmolada gives.",
+        "sequence": "Take the path into the wood and climb on a comfortable path through the forest, with views opening to the Marmolada, the Piz de Guda, the Monte Sasso Bianco, the Cernera group and the Pelmo. Higher up the wood thins out onto the flat of the Val Franzei, a quiet valley of meadows and hay barns under the Cime d’Auta, where the published line ends. Come back the same way.",
+        "switches": "Path from the lay-by at Sottoguda into the wood; up through the forest; onto the flat meadows of the Val Franzei; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio Turistico Marmolada, Sottoguda - Val Franzei (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62089660",
+            "authority": "Consorzio Turistico Marmolada Rocca Pietore Dolomiti",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path through the wood or the meadows of the Val Franzei): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The lay-by on the SP641 at Sottoguda, towards Malga Ciapela, as the Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the lay-by on the SP641 at Sottoguda, follow the board’s path up through the wood to the Val Franzei, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.7 km, 374 m up and 8 m down, 1 h 10, between 1,372 m and 1,746 m (Consorzio Turistico Marmolada on Outdooractive). There and back on the same path: 5.4 km, 382 m up and 382 m down; about 2 h 45 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio Turistico Marmolada Rocca Pietore Dolomiti on Outdooractive, “Sottoguda - Val Franzei” (its tour page, with figures and line)",
+          "Comune di Rocca Pietore: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 20 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start is a lay-by on the SP641: keep your dog on a short lead until you are on the path","A steady climb of about 370 m: keep your dog close on the way back down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly in spruce and larch wood; the Val Franzei meadows are open.",
+      terrainDescription: "An enchanted valley reached by a comfortable woodland path from Sottoguda: the climb opens views to the Marmolada, the Piz de Guda, the Monte Sasso Bianco, the Cernera group and the Pelmo, until the wood thins and gives way to the meadows and hay barns of the Val Franzei, with the Cime d’Auta behind.",
+      waterDescription: "No fountain is mapped on the path: bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near grazing cows, hamlets and other walkers.",
+      tips: "Start at the lay-by on the SP641 at Sottoguda: 2.7 km one way with 374 m up, 1 h 10 as the board lists, and the same way back, about 2 h 45 in all by ORMA’s estimate. Fitter walkers can go on towards the Forcella Pianezze or the Forcella Franzei.",
+      sourceLinks: [
+        { label: "Consorzio Turistico Marmolada on Outdooractive, Sottoguda - Val Franzei", url: "https://www.outdooractive.com/it/r/62089660" },
+        { label: "Veneto Natura 2000 conservation measures, DGR 786/2016 Allegato A (PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.422458, lng: 11.930885, label: "The lay-by on the SP641 at Sottoguda, towards Malga Ciapela, the published start" },
+      desc: "A comfortable woodland path from Sottoguda, below the Marmolada, up to the quiet meadows and hay barns of the Val Franzei under the Cime d’Auta, and back the same way. 5.4 km, about 2 h 45."
+    },
+    'arabba-passo-campolongo-cherz': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map).
+      // Arabba Fodom Turismo on Outdooractive: “Passo Campolongo - Altipiano del "Cherz"”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line; the page gives an easy way back to the pass (“Il ritorno verso passo Campolongo è sempre agevole”): 3.4 km, 204 m up and down, about 1 h 30 measured by ORMA (DIN 33466). Commune: Livinallongo del Col di Lana for the whole line (no commune dog regulation; Arabba Fodom Turismo asks for a lead on every path). No park; Veneto Natura 2000 rules add no dog rule. Roads: none; path and gravel road (track). Board grade Media; OSM marks about 1.1 km of the path mountain_hiking (T2): caution line. The start is beside the base of the Cherz chairlift, which the walk does not use (seal-season-review entry). The page’s circular walks beyond the plateau are onward options, not drawn. Shares only its walk-in with the live Roda de Cherz loop (osm-11855879). High point 2,079 m. Photo: only snow photos near the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Campolongo – Altipiano del Cherz (Livinallongo del Col di Lana, Arabba)",
+      distance: 3.4,
+      elevation: 204,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Arabba Fodom Turismo publishes this walk one way on Outdooractive, from Passo Campolongo to the Cherz plateau (1.7 km, 204 m up, 40 min), and gives an easy way back. ORMA draws it there and back on the same way: 3.4 km with 204 m up and 204 m down. The time, about 1 h 30, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo Campolongo (about 1,875 m), between Arabba and Corvara, where the path starts beside the base of the Cherz chairlift, the start Arabba Fodom Turismo gives.",
+        "sequence": "Take the path from beside the chairlift, which climbs in a very scenic setting first to a fine viewpoint. From there it meets a gravel road that climbs in wide zigzags to the broad pastures of the Cherz plateau and its hut, at about 2,080 m. Come back the same way, an easy descent to the pass.",
+        "switches": "The path from beside the Cherz chairlift at Passo Campolongo up to the viewpoint; the gravel road in wide zigzags to the Cherz plateau; back the same way.",
+        "sources": [
+          {
+            "label": "Arabba Fodom Turismo, Passo Campolongo - Altipiano del \"Cherz\" (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/57235214",
+            "authority": "Arabba Fodom Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo, without snow, of the path or the gravel road up to the Cherz plateau, or the plateau itself): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from Passo Campolongo (about 1,875 m), beside the base of the Cherz chairlift, as Arabba Fodom Turismo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Passo Campolongo, take the path beside the Cherz chairlift to the viewpoint and the gravel road up to the Cherz plateau, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 796379952).",
+        elevation: "Official one way: 1.7 km, 204 m up and 0 m down, 40 min, between 1,876 m and 2,079 m (Arabba Fodom Turismo on Outdooractive). There and back on the same way: 3.4 km, 204 m up and 204 m down; about 1 h 30 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Arabba Fodom Turismo on Outdooractive, “Passo Campolongo - Altipiano del \"Cherz\"” (its tour page, with figures and line)",
+          "Arabba Fodom Turismo, on holiday with your dog: “Il cane deve essere necessariamente accompagnato al guinzaglio, anche all’aperto e sui sentieri, è infatti facile trovare animali al pascolo”",
+          "Comune di Livinallongo del Col di Lana: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Veneto Natura 2000 conservation measures (DGR 786/2016, Allegato A, Art. 99) and Veneto regional law (LR 60/1993, Art. 18 bis): no dog rule for walkers beyond the national one",
+          "No regional or national park on the line: the Parco Nazionale Dolomiti Bellunesi boundary is about 29 km away (OSM relation 7761352)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km of the path is mountain path (T2 on OSM): keep your dog close on the way down","Cows graze on the Cherz plateau in summer: keep your dog on the lead, as the board asks, and give the herd room","The gravel road serves the hut and the ski area and is ridden by mountain bikes: keep your dog close when a vehicle or bike passes","There is little shade at over 1,900 m: carry water and sun protection"],
+      terrainType: "Mountain path and gravel road",
+      shadeDescription: "Almost all open, on the slopes and pastures above the pass.",
+      terrainDescription: "A panoramic walk from Passo Campolongo to the wide pastures of the Cherz plateau above Arabba: a path climbs to a fine viewpoint and a gravel road winds up in wide zigzags to the green meadows of the plateau, an invitation to spread a blanket and stay a while high up, with the Dolomites all round.",
+      waterDescription: "The Hotel Monte Cherz hut on the plateau serves food and drink when open. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Arabba Fodom Turismo asks for one on every path, as animals graze on the slopes, and carry a muzzle as the national rule asks.",
+      tips: "Start at Passo Campolongo: 1.7 km one way with 204 m up, 40 min as Arabba Fodom Turismo lists, and the same way back, about 1 h 30 in all by ORMA’s estimate. On the plateau the Roda de Cherz loop and other circular walks start, for a longer day.",
+      sourceLinks: [
+        { label: "Arabba Fodom Turismo on Outdooractive, Passo Campolongo - Altipiano del \"Cherz\"", url: "https://www.outdooractive.com/it/r/57235214" },
+        { label: "Arabba Fodom Turismo, on holiday with your dog", url: "https://www.arabba.it/it/info-eventi/servizi-informazioni-utili/in-vacanza-con-l-amico-a-quattro-zampe/175-0.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.513644, lng: 11.872552, label: "Passo Campolongo (about 1,875 m), beside the base of the Cherz chairlift, the published start" },
+      desc: "A short panoramic walk from Passo Campolongo by a path and a gravel road up to the wide pastures of the Cherz plateau above Arabba, and back the same way. 3.4 km, about 1 h 30."
     }
   };
 

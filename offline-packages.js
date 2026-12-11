@@ -88,6 +88,7 @@
     'aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande': "Alpenzù Piccolo and Alpenzù Grande",
     'aosta-villair-chateau': "Château from Villair",
     'arabba-castello-di-andraz-passeggiata-per-famiglie': "Castello di Andraz",
+    'arabba-passo-campolongo-cherz': "Passo Campolongo to the Cherz plateau",
     'arco-sentiero-dell-olivo': "The Sentiero dell’Olivo in Arco",
     'aschau-baernsee-naturerlebnisweg': "The Bärnsee nature trail near Aschau im Chiemgau",
     'aschau-bankerlweg': "The Bankerlweg bench path above Aschau im Chiemgau",
