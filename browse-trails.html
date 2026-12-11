@@ -25,7 +25,7 @@
     // The Italian copy of this page forwards to the Italian list.
     // './' on the website (the homepage has one address); the app's bundle
     // is opened by file name.
-    var inApp = window.location.protocol === 'capacitor:' || document.documentElement.classList.contains('orma-app');
+    var inApp = window.location.protocol === 'capacitor:' || (typeof document !== 'undefined' && document.documentElement.classList.contains('orma-app'));
     var home = /^\/it\//.test(window.location.pathname) ? '/it/' : inApp ? 'index.html' : './';
     window.location.replace(home + '?' + out.toString());
   } catch(error){

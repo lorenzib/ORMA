@@ -137,7 +137,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261210-1');
+    expect(html).toContain('homepage-search.js?v=20261211-1');
     expect(html).toContain('guest-context.js?v=20261208-2');
   });
 });

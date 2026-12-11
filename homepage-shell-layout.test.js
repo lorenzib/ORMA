@@ -109,7 +109,7 @@ describe('logged-in discovery workspace layout', () => {
       expect(html).not.toContain(gone);
     }
     // Browse all trails moved to the foot of the list.
-    expect(html).toContain('<a class="li-list-foot" href="browse-trails.html" data-i18n="page.index.browseAllTrails">Browse all trails →</a>');
+    expect(html).toContain('<a class="li-list-foot" href="./?view=explore&amp;all=1" data-i18n="page.index.browseAllTrails">Browse all trails →</a>');
   });
 
   test('keeps place, day, search, Filters and Record a walk on screen', () => {

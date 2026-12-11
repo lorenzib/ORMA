@@ -342,7 +342,9 @@ function liIsAllTrailsContext(context){
 let liLocationContext = liLoadLocationContext();
 // A theme or search link ("Below the snow") is about every area, as it was on
 // the Trails page, unless the link names a region itself.
-if(liOpenedByLink && LI_LINKED_REGION === 'all' && (liTheme || liQuery)) liLocationContext = LI_ALL_TRAILS_CONTEXT;
+// "Browse all trails" under the list asks for every area in so many words.
+const liAskedForAll = (() => { try{ return new URLSearchParams(window.location.search).get('all') === '1'; }catch(e){ return false; } })();
+if(LI_LINKED_REGION === 'all' && (liAskedForAll || (liOpenedByLink && (liTheme || liQuery)))) liLocationContext = LI_ALL_TRAILS_CONTEXT;
 let liAreaChoices = [];
 let liLocationForecastKey = '';
 
