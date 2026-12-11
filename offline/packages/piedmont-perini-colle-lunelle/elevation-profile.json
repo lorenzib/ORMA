@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-perini-colle-lunelle",
+  "distanceKm": 7.5,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 0.6,
+      "elev": 746
+    },
+    {
+      "km": 1.1,
+      "elev": 839
+    },
+    {
+      "km": 1.7,
+      "elev": 961
+    },
+    {
+      "km": 2.3,
+      "elev": 1075
+    },
+    {
+      "km": 2.8,
+      "elev": 1157
+    },
+    {
+      "km": 3.4,
+      "elev": 1284
+    },
+    {
+      "km": 3.8,
+      "elev": 1323
+    },
+    {
+      "km": 3.9,
+      "elev": 1316
+    },
+    {
+      "km": 4.5,
+      "elev": 1182
+    },
+    {
+      "km": 5,
+      "elev": 1099
+    },
+    {
+      "km": 5.6,
+      "elev": 1006
+    },
+    {
+      "km": 6.2,
+      "elev": 865
+    },
+    {
+      "km": 6.7,
+      "elev": 776
+    },
+    {
+      "km": 7.3,
+      "elev": 664
+    },
+    {
+      "km": 7.5,
+      "elev": 637
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-frera-lago-verde",
+  "distanceKm": 9,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1385
+    },
+    {
+      "km": 0.7,
+      "elev": 1519
+    },
+    {
+      "km": 1.4,
+      "elev": 1602
+    },
+    {
+      "km": 2.1,
+      "elev": 1711
+    },
+    {
+      "km": 2.7,
+      "elev": 1857
+    },
+    {
+      "km": 3.4,
+      "elev": 1979
+    },
+    {
+      "km": 4.1,
+      "elev": 2061
+    },
+    {
+      "km": 4.4,
+      "elev": 2088
+    },
+    {
+      "km": 4.7,
+      "elev": 2087
+    },
+    {
+      "km": 5.4,
+      "elev": 2016
+    },
+    {
+      "km": 6,
+      "elev": 1914
+    },
+    {
+      "km": 6.7,
+      "elev": 1774
+    },
+    {
+      "km": 7.4,
+      "elev": 1636
+    },
+    {
+      "km": 8.1,
+      "elev": 1550
+    },
+    {
+      "km": 8.8,
+      "elev": 1451
+    },
+    {
+      "km": 9,
+      "elev": 1385
+    }
+  ]
+}

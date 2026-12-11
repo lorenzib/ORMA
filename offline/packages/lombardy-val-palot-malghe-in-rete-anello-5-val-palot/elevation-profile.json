@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-val-palot-malghe-in-rete-anello-5-val-palot",
+  "distanceKm": 15,
+  "ascentM": 710,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1046
+    },
+    {
+      "km": 1.1,
+      "elev": 1108
+    },
+    {
+      "km": 2.3,
+      "elev": 1199
+    },
+    {
+      "km": 3.4,
+      "elev": 1307
+    },
+    {
+      "km": 4.6,
+      "elev": 1331
+    },
+    {
+      "km": 5.7,
+      "elev": 1484
+    },
+    {
+      "km": 6.5,
+      "elev": 1566
+    },
+    {
+      "km": 6.8,
+      "elev": 1536
+    },
+    {
+      "km": 8,
+      "elev": 1456
+    },
+    {
+      "km": 9.1,
+      "elev": 1428
+    },
+    {
+      "km": 10.3,
+      "elev": 1436
+    },
+    {
+      "km": 11.4,
+      "elev": 1509
+    },
+    {
+      "km": 12.5,
+      "elev": 1450
+    },
+    {
+      "km": 13.7,
+      "elev": 1243
+    },
+    {
+      "km": 14.8,
+      "elev": 1038
+    },
+    {
+      "km": 15,
+      "elev": 1046
+    }
+  ]
+}

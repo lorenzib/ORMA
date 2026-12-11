@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e367-malga-val-del-lago",
+  "distanceKm": 8.6,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1206
+    },
+    {
+      "km": 0.7,
+      "elev": 1357
+    },
+    {
+      "km": 1.3,
+      "elev": 1509
+    },
+    {
+      "km": 2,
+      "elev": 1624
+    },
+    {
+      "km": 2.6,
+      "elev": 1704
+    },
+    {
+      "km": 3.3,
+      "elev": 1818
+    },
+    {
+      "km": 3.9,
+      "elev": 1802
+    },
+    {
+      "km": 4.3,
+      "elev": 1828
+    },
+    {
+      "km": 4.5,
+      "elev": 1813
+    },
+    {
+      "km": 5.1,
+      "elev": 1827
+    },
+    {
+      "km": 5.8,
+      "elev": 1755
+    },
+    {
+      "km": 6.4,
+      "elev": 1680
+    },
+    {
+      "km": 7.1,
+      "elev": 1561
+    },
+    {
+      "km": 7.7,
+      "elev": 1404
+    },
+    {
+      "km": 8.4,
+      "elev": 1259
+    },
+    {
+      "km": 8.6,
+      "elev": 1206
+    }
+  ]
+}

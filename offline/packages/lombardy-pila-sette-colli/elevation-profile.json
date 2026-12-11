@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pila-sette-colli",
+  "distanceKm": 2.6,
+  "ascentM": 88,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 896
+    },
+    {
+      "km": 0.1,
+      "elev": 913
+    },
+    {
+      "km": 0.3,
+      "elev": 923
+    },
+    {
+      "km": 0.5,
+      "elev": 933
+    },
+    {
+      "km": 0.7,
+      "elev": 957
+    },
+    {
+      "km": 1,
+      "elev": 976
+    },
+    {
+      "km": 1.2,
+      "elev": 984
+    },
+    {
+      "km": 1.3,
+      "elev": 987
+    },
+    {
+      "km": 1.4,
+      "elev": 984
+    },
+    {
+      "km": 1.7,
+      "elev": 976
+    },
+    {
+      "km": 2,
+      "elev": 957
+    },
+    {
+      "km": 2.2,
+      "elev": 933
+    },
+    {
+      "km": 2.4,
+      "elev": 923
+    },
+    {
+      "km": 2.5,
+      "elev": 913
+    },
+    {
+      "km": 2.6,
+      "elev": 896
+    }
+  ]
+}
