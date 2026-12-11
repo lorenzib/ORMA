@@ -8969,6 +8969,38 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "liguria-osm-gallaneto-passo-prato-leone": {
+      "url": "https://www.openstreetmap.org/relation/13728150",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "238: Gallaneto – Passo Prato Leone (AVML)",
+      "quote": "238 · Gallaneto – Passo Prato Leone (AVML) · difficoltà E · 3.22 km · salita 540 m · tempo 4:30 · codice GGEA23895PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "liguria-osm-valgiuncata-monte-stronzo": {
+      "url": "https://www.openstreetmap.org/relation/5414018",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "133: Valgiuncata – Monte Stronzo (AVML)",
+      "quote": "133 · Valgiuncata – Monte Stronzo (AVML) · difficoltà E · 3.1 km · salita 605 m · tempo 2:15 · codice GSPA13346PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "liguria-osm-pornassio-forte-bellarasco": {
+      "url": "https://www.openstreetmap.org/relation/15964234",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "332C: Forte Bellarasco (AVML) – Pornassio",
+      "quote": "332C · Forte Bellarasco (AVML) – Pornassio · difficoltà E · 1.72 km · salita 288 m · tempo 1:15 · codice GIMA33259CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "liguria-osm-borgo-fornari-case-novella-superiore": {
+      "url": "https://www.openstreetmap.org/relation/17137344",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "261C: Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia)",
+      "quote": "261C · Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia) · difficoltà E · 2.834 km · salita 260 m · tempo 1:00 · codice GGEA261B3CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

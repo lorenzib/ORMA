@@ -5138,6 +5138,26 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "liguria-osm-gallaneto-passo-prato-leone": {
+      "name": "Gallaneto to Passo Prato Leone",
+      "slug": "gallaneto-to-passo-prato-leone",
+      "gloss": "path 238 from Gallaneto up through the woods and open slopes of the Val Polcevera hills to Passo Prato Leone, and back the same way"
+    },
+    "liguria-osm-valgiuncata-monte-stronzo": {
+      "name": "Valgiuncata to Monte Stronzo",
+      "slug": "valgiuncata-to-monte-stronzo",
+      "gloss": "path 133 from Valgiuncata up through the woods and open slopes of the Val di Vara to Monte Stronzo, and back the same way"
+    },
+    "liguria-osm-pornassio-forte-bellarasco": {
+      "name": "Pornassio to Forte Bellarasco",
+      "slug": "pornassio-to-forte-bellarasco",
+      "gloss": "path 332C from Pornassio up through the woods and open slopes of the hills to Forte Bellarasco, and back the same way"
+    },
+    "liguria-osm-borgo-fornari-case-novella-superiore": {
+      "name": "Borgo Fornari to Case Novella Superiore",
+      "slug": "borgo-fornari-to-case-novella-superiore",
+      "gloss": "path 261C from Borgo Fornari up through the woods and open slopes of the hills to Case Novella Superiore, and back the same way"
     }
   }
 }

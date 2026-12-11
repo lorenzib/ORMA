@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-11T18:06:58.836Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1029,8 +1029,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 17,
-      "trails": "data/regions/liguria-trails.js?v=d57f0466b1cd",
+      "trailCount": 21,
+      "trails": "data/regions/liguria-trails.js?v=976ca1b46d4f",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -1048,7 +1048,11 @@
         "liguria-beactive-sestri-punta-manara": "data/trail-details/liguria-beactive-sestri-punta-manara.js?v=6c3560381a53",
         "liguria-beactive-montenero-riomaggiore": "data/trail-details/liguria-beactive-montenero-riomaggiore.js?v=569ae0eec3ea",
         "liguria-beactive-biassa-monesteroli": "data/trail-details/liguria-beactive-biassa-monesteroli.js?v=45ceffbd82d9",
-        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=d98c1f062795"
+        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=d98c1f062795",
+        "liguria-osm-gallaneto-passo-prato-leone": "data/trail-details/liguria-osm-gallaneto-passo-prato-leone.js?v=4424d6038613",
+        "liguria-osm-valgiuncata-monte-stronzo": "data/trail-details/liguria-osm-valgiuncata-monte-stronzo.js?v=fc7aa43ebef4",
+        "liguria-osm-pornassio-forte-bellarasco": "data/trail-details/liguria-osm-pornassio-forte-bellarasco.js?v=89579bba981c",
+        "liguria-osm-borgo-fornari-case-novella-superiore": "data/trail-details/liguria-osm-borgo-fornari-case-novella-superiore.js?v=1698f18e9a62"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -2252,6 +2256,10 @@
     "liguria-beactive-montenero-riomaggiore": "liguria",
     "liguria-beactive-biassa-monesteroli": "liguria",
     "liguria-finale-balcone-sul-mare": "liguria",
+    "liguria-osm-gallaneto-passo-prato-leone": "liguria",
+    "liguria-osm-valgiuncata-monte-stronzo": "liguria",
+    "liguria-osm-pornassio-forte-bellarasco": "liguria",
+    "liguria-osm-borgo-fornari-case-novella-superiore": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -3580,6 +3588,10 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "liguria-osm-gallaneto-passo-prato-leone": "gallaneto-to-passo-prato-leone",
+    "liguria-osm-valgiuncata-monte-stronzo": "valgiuncata-to-monte-stronzo",
+    "liguria-osm-pornassio-forte-bellarasco": "pornassio-to-forte-bellarasco",
+    "liguria-osm-borgo-fornari-case-novella-superiore": "borgo-fornari-to-case-novella-superiore",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4739,10 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "gallaneto-to-passo-prato-leone": "liguria-osm-gallaneto-passo-prato-leone",
+    "valgiuncata-to-monte-stronzo": "liguria-osm-valgiuncata-monte-stronzo",
+    "pornassio-to-forte-bellarasco": "liguria-osm-pornassio-forte-bellarasco",
+    "borgo-fornari-to-case-novella-superiore": "liguria-osm-borgo-fornari-case-novella-superiore",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

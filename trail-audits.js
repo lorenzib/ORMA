@@ -117898,6 +117898,274 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'liguria-osm-gallaneto-passo-prato-leone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 4).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “238: Gallaneto – Passo Prato Leone (AVML)”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Campomorone (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 60 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.3 km of quiet lanes (9%); the rest path and track. OSM sac_scale: 2.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 238 (relation 13728150, register code GGEA23895PE, kept by the Comune di Campomorone), 3.4 km one way, chained with no gaps and drawn from the other end, so it starts at Gallaneto; figures measured by ORMA (EU-DEM 25 m: 240 to 780 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gallaneto – Passo Prato Leone (Campomorone)",
+      distance: 6.72,
+      elevation: 531,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 238 runs one way, from Gallaneto to Passo Prato Leone (3.4 km). ORMA walks it there and back on the same path: 6.7 km with 531 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gallaneto. Path 238 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 238 to Passo Prato Leone. Come back the same way.",
+        "switches": "Path 238 waymarks from Gallaneto; Passo Prato Leone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 238 (relation 13728150), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13728150",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Gallaneto, where path 238 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 238 from Gallaneto to Passo Prato Leone, as the Comune di Campomorone numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 238 one way: 3.4 km from Gallaneto (about 240 m) to Passo Prato Leone (about 780 m), grade E. There and back on the same path: 6.7 km with 531 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.22 km, 540 m of climb, 4:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 238 (relation 13728150), 238: Gallaneto – Passo Prato Leone (AVML)",
+          "No commune dog rule found online for Campomorone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.7 km of path 238 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 238, waymarked by the Comune di Campomorone, grade E: from Gallaneto (about 240 m) to Passo Prato Leone (about 780 m), between 240 m and 780 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Campomorone publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Gallaneto: 3.4 km and about 530 m up to Passo Prato Leone, then the same way back, about 3 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 238: 238: Gallaneto – Passo Prato Leone (AVML) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13728150" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 238 (relation 13728150), the waymarked line", url: "https://www.openstreetmap.org/relation/13728150" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.529339, lng: 8.860637, label: "Gallaneto, where path 238 starts" },
+      desc: "Path 238 from Gallaneto to Passo Prato Leone, through the woods and open slopes of the Val Polcevera hills: 6.7 km there and back with 531 m of climb, about 3 h 40."
+    },
+    'liguria-osm-valgiuncata-monte-stronzo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 4).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “133: Valgiuncata – Monte Stronzo (AVML)”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Zignago (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 150 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. OSM sac_scale: 2.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 133 (relation 5414018, register code GSPA13346PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 3.0 km one way, chained with no gaps and drawn from the other end, so it starts at Valgiuncata; figures measured by ORMA (EU-DEM 25 m: 450 to 990 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valgiuncata – Monte Stronzo (Zignago)",
+      distance: 6.09,
+      elevation: 537,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 133 runs one way, from Valgiuncata to Monte Stronzo (3.0 km). ORMA walks it there and back on the same path: 6.1 km with 537 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Valgiuncata. Path 133 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 133 to Monte Stronzo. Come back the same way.",
+        "switches": "Path 133 waymarks from Valgiuncata; Monte Stronzo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 133 (relation 5414018), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5414018",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Valgiuncata, where path 133 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 133 from Valgiuncata to Monte Stronzo, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 133 one way: 3.0 km from Valgiuncata (about 450 m) to Monte Stronzo (about 990 m), grade E. There and back on the same path: 6.1 km with 537 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.1 km, 605 m of climb, 2:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 133 (relation 5414018), 133: Valgiuncata – Monte Stronzo (AVML)",
+          "No commune dog rule found online for Zignago, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.7 km of path 133 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The path crosses or briefly follows a road (about 150 m): keep your dog on a short lead there"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 133, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Valgiuncata (about 450 m) to Monte Stronzo (about 990 m), between 450 m and 990 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Zignago publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Valgiuncata: 3.0 km and about 540 m up to Monte Stronzo, then the same way back, about 3 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 133: 133: Valgiuncata – Monte Stronzo (AVML) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5414018" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 133 (relation 5414018), the waymarked line", url: "https://www.openstreetmap.org/relation/5414018" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.305662, lng: 9.736471, label: "Valgiuncata, where path 133 starts" },
+      desc: "Path 133 from Valgiuncata to Monte Stronzo, through the woods and open slopes of the Val di Vara: 6.1 km there and back with 537 m of climb, about 3 h 35."
+    },
+    'liguria-osm-pornassio-forte-bellarasco': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 4).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “332C: Forte Bellarasco (AVML) – Pornassio”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Pornassio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 332C (relation 15964234, register code GIMA33259CE, kept by the Comune di Pornassio), 1.7 km one way, chained with no gaps and drawn from the other end, so it starts at Pornassio; figures measured by ORMA (EU-DEM 25 m: 630 to 920 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pornassio – Forte Bellarasco (Pornassio)",
+      distance: 3.37,
+      elevation: 288,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 332C runs one way, from Pornassio to Forte Bellarasco (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 288 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pornassio. Path 332C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 332C to Forte Bellarasco. Come back the same way.",
+        "switches": "Path 332C waymarks from Pornassio; Forte Bellarasco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 332C (relation 15964234), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15964234",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from Pornassio, where path 332C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 332C from Pornassio to Forte Bellarasco, as the Comune di Pornassio numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 332C one way: 1.7 km from Pornassio (about 630 m) to Forte Bellarasco (about 920 m), grade E. There and back on the same path: 3.4 km with 288 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.72 km, 288 m of climb, 1:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 332C (relation 15964234), 332C: Forte Bellarasco (AVML) – Pornassio",
+          "No commune dog rule found online for Pornassio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 332C, waymarked by the Comune di Pornassio, grade E: from Pornassio (about 630 m) to Forte Bellarasco (about 920 m), between 630 m and 920 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Pornassio publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pornassio: 1.7 km and about 290 m up to Forte Bellarasco, then the same way back, about 1 h 55 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 332C: 332C: Forte Bellarasco (AVML) – Pornassio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15964234" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 332C (relation 15964234), the waymarked line", url: "https://www.openstreetmap.org/relation/15964234" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.069456, lng: 7.868529, label: "Pornassio, where path 332C starts" },
+      desc: "Path 332C from Pornassio to Forte Bellarasco, through the woods and open slopes of the hills: 3.4 km there and back with 288 m of climb, about 1 h 55."
+    },
+    'liguria-osm-borgo-fornari-case-novella-superiore': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 4).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “261C: Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia)”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ronco Scrivia (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 261C (relation 17137344, register code GGEA261B3CE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 350 to 610 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Borgo Fornari – Case Novella Superiore (Ronco Scrivia)",
+      distance: 5.63,
+      elevation: 247,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 261C runs one way, from Borgo Fornari to Case Novella Superiore (2.8 km). ORMA walks it there and back on the same path: 5.6 km with 247 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Borgo Fornari. Path 261C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 261C to Case Novella Superiore. Come back the same way.",
+        "switches": "Path 261C waymarks from Borgo Fornari; Case Novella Superiore; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 261C (relation 17137344), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17137344",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Borgo Fornari, where path 261C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 261C from Borgo Fornari to Case Novella Superiore, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 261C one way: 2.8 km from Borgo Fornari (about 350 m) to Case Novella Superiore (about 590 m), grade E. There and back on the same path: 5.6 km with 247 m of climb in all, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.834 km, 260 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 261C (relation 17137344), 261C: Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia)",
+          "No commune dog rule found online for Ronco Scrivia, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 261C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Borgo Fornari (about 350 m) to Case Novella Superiore (about 590 m), between 350 m and 610 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ronco Scrivia publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Borgo Fornari: 2.8 km and about 250 m up to Case Novella Superiore, then the same way back, about 2 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 261C: 261C: Borgo Fornari – C. Novella Superiore (Incrocio con Anello Ronco Scrivia) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17137344" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 261C (relation 17137344), the waymarked line", url: "https://www.openstreetmap.org/relation/17137344" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.592967, lng: 8.938233, label: "Borgo Fornari, where path 261C starts" },
+      desc: "Path 261C from Borgo Fornari to Case Novella Superiore, through the woods and open slopes of the hills: 5.6 km there and back with 247 m of climb, about 2 h 05."
     }
   };
 
