@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-809202167",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 775,
+    "highestPointM": 1502,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.136108,
+    "lng": 7.291605,
+    "label": "The square in front of the church of San Saturnino, Mocchie (Condove), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1 km of mountain path (T2), on the last climb to the Truc Castelletto: watch your dog’s footing.",
+    "A long walk (4:45 h): carry water for your dog, as there is none on the way.",
+    "The hamlets at the start and end have short stretches of lane: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Truc Castelletto loop from Mocchie": "L’anello del Truc Castelletto da Mocchie",
+    "The square in front of the church of San Saturnino, Mocchie (Condove), the published start": "Il piazzale davanti alla chiesa di San Saturnino, Mocchie (Condove), la partenza ufficiale",
+    "About 1 km of mountain path (T2), on the last climb to the Truc Castelletto: watch your dog’s footing.": "Circa 1 km di sentiero di montagna (T2), nell’ultima salita al Truc Castelletto: attenzione all’appoggio del cane.",
+    "A long walk (4:45 h): carry water for your dog, as there is none on the way.": "Una gita lunga (4:45 h): porta acqua per il cane, lungo il percorso non ce n’è.",
+    "The hamlets at the start and end have short stretches of lane: keep your dog close there.": "Le borgate all’inizio e alla fine hanno brevi tratti di strada: lì tieni il cane vicino."
+  }
+}

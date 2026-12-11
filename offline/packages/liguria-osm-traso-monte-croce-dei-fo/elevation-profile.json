@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-traso-monte-croce-dei-fo",
+  "distanceKm": 8.9,
+  "ascentM": 609,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 345
+    },
+    {
+      "km": 0.7,
+      "elev": 464
+    },
+    {
+      "km": 1.4,
+      "elev": 573
+    },
+    {
+      "km": 2,
+      "elev": 647
+    },
+    {
+      "km": 2.7,
+      "elev": 716
+    },
+    {
+      "km": 3.4,
+      "elev": 815
+    },
+    {
+      "km": 4.1,
+      "elev": 870
+    },
+    {
+      "km": 4.5,
+      "elev": 956
+    },
+    {
+      "km": 4.6,
+      "elev": 931
+    },
+    {
+      "km": 5.3,
+      "elev": 826
+    },
+    {
+      "km": 6,
+      "elev": 755
+    },
+    {
+      "km": 6.7,
+      "elev": 662
+    },
+    {
+      "km": 7.3,
+      "elev": 591
+    },
+    {
+      "km": 8,
+      "elev": 476
+    },
+    {
+      "km": 8.7,
+      "elev": 370
+    },
+    {
+      "km": 8.9,
+      "elev": 345
+    }
+  ]
+}

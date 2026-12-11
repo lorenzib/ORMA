@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-vetan-dessous-loe",
+  "distanceKm": 7.7,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1697
+    },
+    {
+      "km": 0.7,
+      "elev": 1769
+    },
+    {
+      "km": 1.2,
+      "elev": 1810
+    },
+    {
+      "km": 1.8,
+      "elev": 1879
+    },
+    {
+      "km": 2.3,
+      "elev": 1903
+    },
+    {
+      "km": 2.9,
+      "elev": 1910
+    },
+    {
+      "km": 3.5,
+      "elev": 1960
+    },
+    {
+      "km": 3.8,
+      "elev": 1982
+    },
+    {
+      "km": 4,
+      "elev": 1969
+    },
+    {
+      "km": 4.6,
+      "elev": 1929
+    },
+    {
+      "km": 5.2,
+      "elev": 1941
+    },
+    {
+      "km": 5.8,
+      "elev": 1895
+    },
+    {
+      "km": 6.4,
+      "elev": 1820
+    },
+    {
+      "km": 7,
+      "elev": 1772
+    },
+    {
+      "km": 7.5,
+      "elev": 1713
+    },
+    {
+      "km": 7.7,
+      "elev": 1697
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "levico-terme-sat-e235-busa-delle-scandole",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.1,
+    "ascentM": 385,
+    "highestPointM": 1457,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 45.921714,
+    "lng": 11.324414,
+    "label": "The car park at Luserna"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9215085,
+      "lng": 11.3249096,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Levico Terme asks for dogs on a lead in places open to the public.",
+    "Luserna asks for dogs on a lead in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 76 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Busa delle Scandole from Luserna": "Busa delle Scandole da Luserna",
+    "The car park at Luserna": "Il parcheggio di Luserna",
+    "Levico Terme asks for dogs on a lead in places open to the public.": "Levico Terme chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Luserna asks for dogs on a lead in places open to the public.": "Luserna chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 76 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 76 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "capriana-sat-e483-monte-corno",
+  "distanceKm": 13.6,
+  "ascentM": 803,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1001
+    },
+    {
+      "km": 1,
+      "elev": 1093
+    },
+    {
+      "km": 2.1,
+      "elev": 1290
+    },
+    {
+      "km": 3.1,
+      "elev": 1409
+    },
+    {
+      "km": 4.2,
+      "elev": 1563
+    },
+    {
+      "km": 5.2,
+      "elev": 1707
+    },
+    {
+      "km": 6.2,
+      "elev": 1716
+    },
+    {
+      "km": 6.9,
+      "elev": 1762
+    },
+    {
+      "km": 7.1,
+      "elev": 1743
+    },
+    {
+      "km": 8.1,
+      "elev": 1725
+    },
+    {
+      "km": 9.1,
+      "elev": 1668
+    },
+    {
+      "km": 10.2,
+      "elev": 1449
+    },
+    {
+      "km": 11.2,
+      "elev": 1330
+    },
+    {
+      "km": 12.3,
+      "elev": 1153
+    },
+    {
+      "km": 13.3,
+      "elev": 1034
+    },
+    {
+      "km": 13.6,
+      "elev": 1001
+    }
+  ]
+}

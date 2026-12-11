@@ -1,0 +1,17 @@
+// civezzano-sat-e471-montepiano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 471 from Civezzano in the Trento – Monte Bondone, up through woods and open meadows, past Chiesa di San Giovanni Battista and Dos del Cuz, to Montepiano, and back the same way": "il sentiero SAT 471 da Civezzano nella zona Trento – Monte Bondone, su tra boschi e prati aperti, oltre la Chiesa di San Giovanni Battista e oltre Dos del Cuz, fino a Montepiano, e ritorno per la stessa via",
+  "SAT path 471 from Civezzano through woods and open meadows, past Chiesa di San Giovanni Battista and Dos del Cuz, to Montepiano at about 921 m: 8.6 km there and back with 482 m of climb, about 3 h 40.": "Il sentiero SAT 471 da Civezzano tra boschi e prati aperti, oltre la Chiesa di San Giovanni Battista e oltre Dos del Cuz, fino a Montepiano a circa 921 m: 8,6 km andata e ritorno con 482 m di dislivello, circa 3 h 40.",
+  "Start at Civezzano: 4.3 km and about 467 m of climbing to Montepiano, then the same way back, about 3 h 40 in all, measured by ORMA.": "Parti da Civezzano: 4,3 km e circa 467 m di salita fino a Montepiano, poi ritorno per la stessa via, circa 3 h 40 in tutto, misurate da ORMA.",
+  "Fornace asks for dogs on a lead in places open to the public": "Fornace chiede i cani al guinzaglio nei luoghi aperti al pubblico",
+  "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 3,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "Parcheggio cimitero at Civezzano": "Parcheggio cimitero a Civezzano",
+  "Route map of Montepiano from Civezzano: its line and its climb, drawn by ORMA": "Mappa del percorso Montepiano da Civezzano: il tracciato e la salita, disegnati da ORMA",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the car park at Civezzano (about 469 m), where SAT path 471 begins.": "Parti dal parcheggio di Civezzano (circa 469 m), dove inizia il sentiero SAT 471.",
+  "Follow the red and white signs for SAT path 471 towards Montepiano. On the way the path passes Chiesa di San Giovanni Battista after about 1.4 km and Dos del Cuz after about 3.0 km. It reaches Montepiano (about 921 m) after 4.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 471 in direzione Montepiano. Lungo il percorso il sentiero passa per la Chiesa di San Giovanni Battista dopo circa 1,4 km e per Dos del Cuz dopo circa 3,0 km. Arriva a Montepiano (circa 921 m) dopo 4,3 km. Torna per la stessa via.",
+  "SAT 471 signs from Civezzano; past Chiesa di San Giovanni Battista; past Dos del Cuz; on to Montepiano; back the same way.": "Segnavia SAT 471 da Civezzano; oltre la Chiesa di San Giovanni Battista; oltre Dos del Cuz; fino a Montepiano; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

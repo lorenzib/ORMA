@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "caldonazzo-sat-e220-monte-cimone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 313,
+    "highestPointM": 1512,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 45.963382,
+    "lng": 11.297824,
+    "label": "The car park at Fratesele"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Caldonazzo asks for dogs on a lead in places open to the public.",
+    "About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "The walk crosses or briefly follows a main road (about 116 m in all): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Cimone from Fratesele": "Monte Cimone da Fratesele",
+    "The car park at Fratesele": "Il parcheggio di Fratesele",
+    "Caldonazzo asks for dogs on a lead in places open to the public.": "Caldonazzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "The walk crosses or briefly follows a main road (about 116 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 116 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

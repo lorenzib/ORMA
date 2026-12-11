@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-sat-o459b-bochet-de-zori",
+  "distanceKm": 4,
+  "ascentM": 400,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 801
+    },
+    {
+      "km": 0.3,
+      "elev": 855
+    },
+    {
+      "km": 0.6,
+      "elev": 921
+    },
+    {
+      "km": 0.9,
+      "elev": 960
+    },
+    {
+      "km": 1.2,
+      "elev": 1033
+    },
+    {
+      "km": 1.5,
+      "elev": 1126
+    },
+    {
+      "km": 1.7,
+      "elev": 1189
+    },
+    {
+      "km": 1.8,
+      "elev": 1140
+    },
+    {
+      "km": 2.1,
+      "elev": 1163
+    },
+    {
+      "km": 2.4,
+      "elev": 1126
+    },
+    {
+      "km": 2.7,
+      "elev": 1033
+    },
+    {
+      "km": 3,
+      "elev": 950
+    },
+    {
+      "km": 3.3,
+      "elev": 891
+    },
+    {
+      "km": 3.6,
+      "elev": 855
+    },
+    {
+      "km": 3.9,
+      "elev": 803
+    },
+    {
+      "km": 4,
+      "elev": 801
+    }
+  ]
+}
