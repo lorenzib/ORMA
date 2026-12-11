@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e330-monte-lefre",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 682,
+    "highestPointM": 1407,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 46.071111,
+    "lng": 11.591557,
+    "label": "Passo Forcella, where SAT path 330 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0709937,
+      "lng": 11.5916533,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0688271,
+      "lng": 11.5866938,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0610187,
+      "lng": 11.5561472,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Castel Ivano asks for dogs on a lead on all public land, at most 2 m.",
+    "About 5.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 2.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Lefre from Passo Forcella": "Monte Lefre da Passo Forcella",
+    "Passo Forcella, where SAT path 330 begins": "Il Passo Forcella, dove inizia il sentiero SAT 330",
+    "Castel Ivano asks for dogs on a lead on all public land, at most 2 m.": "Castel Ivano chiede i cani al guinzaglio su tutto il suolo pubblico, lungo al massimo 2 m.",
+    "About 5.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 2.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,8 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

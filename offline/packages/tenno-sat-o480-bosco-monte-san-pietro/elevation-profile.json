@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tenno-sat-o480-bosco-monte-san-pietro",
+  "distanceKm": 8.1,
+  "ascentM": 574,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 492
+    },
+    {
+      "km": 0.3,
+      "elev": 455
+    },
+    {
+      "km": 0.6,
+      "elev": 497
+    },
+    {
+      "km": 1.2,
+      "elev": 564
+    },
+    {
+      "km": 1.8,
+      "elev": 649
+    },
+    {
+      "km": 2.5,
+      "elev": 804
+    },
+    {
+      "km": 3.1,
+      "elev": 889
+    },
+    {
+      "km": 3.6,
+      "elev": 984
+    },
+    {
+      "km": 3.7,
+      "elev": 1024
+    },
+    {
+      "km": 4.2,
+      "elev": 1009
+    },
+    {
+      "km": 4.8,
+      "elev": 927
+    },
+    {
+      "km": 5.4,
+      "elev": 816
+    },
+    {
+      "km": 6,
+      "elev": 717
+    },
+    {
+      "km": 6.6,
+      "elev": 625
+    },
+    {
+      "km": 7.3,
+      "elev": 516
+    },
+    {
+      "km": 7.9,
+      "elev": 472
+    },
+    {
+      "km": 8.1,
+      "elev": 492
+    }
+  ]
+}

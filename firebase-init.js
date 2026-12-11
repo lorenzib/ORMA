@@ -9,7 +9,8 @@ const firebaseConfig = {
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js";
 import {
-  getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword,
+  getAuth, initializeAuth, indexedDBLocalPersistence, browserLocalPersistence,
+  createUserWithEmailAndPassword, signInWithEmailAndPassword,
   signOut as fbSignOut, onAuthStateChanged, GoogleAuthProvider, OAuthProvider, signInWithPopup,
   sendPasswordResetEmail, deleteUser, reauthenticateWithCredential,
   EmailAuthProvider, reauthenticateWithPopup, verifyBeforeUpdateEmail,
@@ -30,7 +31,15 @@ function tx(text, vars){
 }
 
 const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
+// The iPhone app (capacitor://) can't load Firebase's hidden sign-in page
+// from auth.app-orma.com, and getAuth() waits for it before it says who is
+// signed in or lets anyone log in, so logging in in the app hung (11 Dec).
+// The app only offers email sign-in, which needs no hidden page: set up auth
+// without the pop-up helper there, keeping the session on the device.
+const IN_NATIVE_APP = typeof location !== 'undefined' && location.protocol === 'capacitor:';
+const auth = IN_NATIVE_APP
+  ? initializeAuth(app, { persistence: [indexedDBLocalPersistence, browserLocalPersistence] })
+  : getAuth(app);
 const db = getFirestore(app);
 
 // Product analytics were retired in September 2026. Remove the old consented

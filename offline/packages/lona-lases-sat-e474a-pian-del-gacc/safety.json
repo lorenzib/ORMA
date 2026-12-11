@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lona-lases-sat-e474a-pian-del-gacc",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 143,
+    "highestPointM": 1012,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.130669,
+    "lng": 11.20422,
+    "label": "The car park at Bosch dei Siori"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1302689,
+      "lng": 11.2040492,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1305162,
+      "lng": 11.2036136,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Fornace asks for dogs on a lead in places open to the public.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian del Gacc from Bosch dei Siori": "Pian del Gacc da Bosch dei Siori",
+    "The car park at Bosch dei Siori": "Il parcheggio di Bosch dei Siori",
+    "Fornace asks for dogs on a lead in places open to the public.": "Fornace chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

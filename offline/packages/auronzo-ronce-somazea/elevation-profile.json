@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-ronce-somazea",
+  "distanceKm": 8.8,
+  "ascentM": 628,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 887
+    },
+    {
+      "km": 0.1,
+      "elev": 870
+    },
+    {
+      "km": 0.7,
+      "elev": 999
+    },
+    {
+      "km": 1.3,
+      "elev": 1183
+    },
+    {
+      "km": 2,
+      "elev": 1341
+    },
+    {
+      "km": 2.7,
+      "elev": 1420
+    },
+    {
+      "km": 3.4,
+      "elev": 1439
+    },
+    {
+      "km": 4.1,
+      "elev": 1493
+    },
+    {
+      "km": 4.6,
+      "elev": 1489
+    },
+    {
+      "km": 5.3,
+      "elev": 1449
+    },
+    {
+      "km": 6,
+      "elev": 1409
+    },
+    {
+      "km": 6.6,
+      "elev": 1371
+    },
+    {
+      "km": 7.3,
+      "elev": 1282
+    },
+    {
+      "km": 7.9,
+      "elev": 1046
+    },
+    {
+      "km": 8.6,
+      "elev": 910
+    },
+    {
+      "km": 8.8,
+      "elev": 887
+    }
+  ]
+}
