@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-11T17:07:11.175Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1056,8 +1056,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 84,
-      "trails": "data/regions/tyrol-trails.js?v=9bf5c49514e1",
+      "trailCount": 89,
+      "trails": "data/regions/tyrol-trails.js?v=bd66719c6cef",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -1142,7 +1142,12 @@
         "hall-wattens-walderalm-krokus": "data/trail-details/hall-wattens-walderalm-krokus.js?v=bd74ed60a107",
         "hall-wattens-besinnungsweg-absam-gnadenwald": "data/trail-details/hall-wattens-besinnungsweg-absam-gnadenwald.js?v=2a97ef88c7ba",
         "hall-wattens-gnadenwald-baumpfad": "data/trail-details/hall-wattens-gnadenwald-baumpfad.js?v=88ee16e51018",
-        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3"
+        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3",
+        "wilder-kaiser-sonnseit-runde-ellmau": "data/trail-details/wilder-kaiser-sonnseit-runde-ellmau.js?v=ca452ddb4bc2",
+        "wilder-kaiser-wegscheid-hochalm-runde": "data/trail-details/wilder-kaiser-wegscheid-hochalm-runde.js?v=dbf18cdd2a88",
+        "wilder-kaiser-sunnseitweg-soell": "data/trail-details/wilder-kaiser-sunnseitweg-soell.js?v=d077d72d9ae4",
+        "wilder-kaiser-asten-runde-going": "data/trail-details/wilder-kaiser-asten-runde-going.js?v=4efa82dbc689",
+        "wilder-kaiser-hintersteiner-see-walleralm": "data/trail-details/wilder-kaiser-hintersteiner-see-walleralm.js?v=007b42f3b93b"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -2336,6 +2341,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "tyrol",
     "hall-wattens-gnadenwald-baumpfad": "tyrol",
     "hall-wattens-piepmatzweg-wattens": "tyrol",
+    "wilder-kaiser-sonnseit-runde-ellmau": "tyrol",
+    "wilder-kaiser-wegscheid-hochalm-runde": "tyrol",
+    "wilder-kaiser-sunnseitweg-soell": "tyrol",
+    "wilder-kaiser-asten-runde-going": "tyrol",
+    "wilder-kaiser-hintersteiner-see-walleralm": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -3580,6 +3590,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "wilder-kaiser-sonnseit-runde-ellmau": "sonnseit-runde-ellmau",
+    "wilder-kaiser-wegscheid-hochalm-runde": "wegscheid-hochalm-runde",
+    "wilder-kaiser-sunnseitweg-soell": "sunnseitweg-soell",
+    "wilder-kaiser-asten-runde-going": "asten-runde-going",
+    "wilder-kaiser-hintersteiner-see-walleralm": "hintersteiner-see-walleralm",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4742,11 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "sonnseit-runde-ellmau": "wilder-kaiser-sonnseit-runde-ellmau",
+    "wegscheid-hochalm-runde": "wilder-kaiser-wegscheid-hochalm-runde",
+    "sunnseitweg-soell": "wilder-kaiser-sunnseitweg-soell",
+    "asten-runde-going": "wilder-kaiser-asten-runde-going",
+    "hintersteiner-see-walleralm": "wilder-kaiser-hintersteiner-see-walleralm",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

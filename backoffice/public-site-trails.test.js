@@ -710,8 +710,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1150 and 1148 with five more walks round Ellmau, Going, Scheffau
+    // and Söll below the Wilder Kaiser (all with the map picture until a
+    // photo comes).
+    expect(catalogue).toHaveLength(1150);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1148);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -6326,6 +6326,14 @@
       ],
       "highPoint": 1018
     },
+    "wilder-kaiser-asten-runde-going": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1296
+    },
     "wilder-kaiser-ellmauer-steinkreis": {
       "regions": [
         "AT-07-06"
@@ -6345,6 +6353,12 @@
         "AT-07-06"
       ],
       "highPoint": 935
+    },
+    "wilder-kaiser-hintersteiner-see-walleralm": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1167
     },
     "wilder-kaiser-hochsoell-runde": {
       "regions": [
@@ -6385,6 +6399,27 @@
         "AT-07-17-02"
       ],
       "highPoint": 737
+    },
+    "wilder-kaiser-sonnseit-runde-ellmau": {
+      "regions": [
+        "AT-07-06",
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1308
+    },
+    "wilder-kaiser-sunnseitweg-soell": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 1045
+    },
+    "wilder-kaiser-wegscheid-hochalm-runde": {
+      "regions": [
+        "AT-07-06"
+      ],
+      "highPoint": 1192
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [

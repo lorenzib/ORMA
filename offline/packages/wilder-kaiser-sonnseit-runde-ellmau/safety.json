@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-sonnseit-runde-ellmau",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.5,
+    "ascentM": 530,
+    "highestPointM": 1308,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 47.513475,
+    "lng": 12.303945,
+    "label": "The Wanderstartplatz opposite the tourist office in the centre of Ellmau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start and the end are on village lanes in Ellmau and Biedring, and the Wochenbrunnweg crosses the golf course: keep your dog on a short lead there and stay on the path.",
+    "About 350 m from the stone circle up to the Riedlhütte is a woodland path over roots and stones (graded T2): wear proper shoes and keep your dog close.",
+    "There is a game enclosure with deer and goats at the Wochenbrunner Alm, and cattle may graze the alm meadows in summer: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sonnseit round from Ellmau by the Wochenbrunner Alm and the Riedlhütte": "Il giro Sonnseit da Ellmau per la Wochenbrunner Alm e la Riedlhütte",
+    "The Wanderstartplatz opposite the tourist office in the centre of Ellmau": "Il Wanderstartplatz di fronte all’ufficio turistico nel centro di Ellmau",
+    "The start and the end are on village lanes in Ellmau and Biedring, and the Wochenbrunnweg crosses the golf course: keep your dog on a short lead there and stay on the path.": "L’inizio e la fine sono su stradine di paese a Ellmau e a Biedring, e il Wochenbrunnweg attraversa il campo da golf: tieni il cane al guinzaglio corto e resta sul sentiero.",
+    "About 350 m from the stone circle up to the Riedlhütte is a woodland path over roots and stones (graded T2): wear proper shoes and keep your dog close.": "Circa 350 m dal cerchio di pietre alla Riedlhütte sono un sentiero nel bosco tra radici e sassi (T2): porta scarpe adatte e tieni il cane vicino.",
+    "There is a game enclosure with deer and goats at the Wochenbrunner Alm, and cattle may graze the alm meadows in summer: keep your dog on a short lead there.": "Alla Wochenbrunner Alm c’è un recinto con cervi e capre, e d’estate le mucche possono pascolare sui prati della malga: tieni il cane al guinzaglio corto."
+  }
+}

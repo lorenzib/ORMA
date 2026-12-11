@@ -5138,6 +5138,31 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "wilder-kaiser-sonnseit-runde-ellmau": {
+      "name": "The Sonnseit round from Ellmau by the Wochenbrunner Alm and the Riedlhütte",
+      "slug": "sonnseit-runde-ellmau",
+      "gloss": "a loop from the centre of Ellmau up the Wochenbrunnweg (path 14) across the golf course and through the Spatlahner gorge to the Wochenbrunner Alm, on past the Ellmau stone circle and up a woodland path to the Riedlhütte, and back down the forest road past the Haflingertränke and through the hamlet of Biedring"
+    },
+    "wilder-kaiser-wegscheid-hochalm-runde": {
+      "name": "Over the alm meadows to the Wegscheid-Hochalm from the Jägerwirt",
+      "slug": "wegscheid-hochalm-runde",
+      "gloss": "a loop from the Jägerwirt above Scheffau up path 826 over alm meadows at the foot of the Wilder Kaiser to the unstaffed Wegscheid-Hochalm, a picnic meadow under the Scheffauer and the Hackenköpfe, and back down the forest road beside the Wegscheidbach"
+    },
+    "wilder-kaiser-sunnseitweg-soell": {
+      "name": "The Sunnseitweg above Söll to the Stallhäusl inn",
+      "slug": "sunnseitweg-soell",
+      "gloss": "a loop from the Franzlhof above Söll along the forest edge of the sunny side to the Reiter Dörfl, up past the Schwazerbauer and the Lengau chapel to the Stallhäusl inn, and back down through the wood by the Badhausgraben and the Alpenschlössl"
+    },
+    "wilder-kaiser-asten-runde-going": {
+      "name": "Up to the Astberg and the Astbergsee from Going",
+      "slug": "asten-runde-going",
+      "gloss": "a loop from the centre of Going up path 7 to the Hollenauer Kreuz inn, on over meadows and through the wood to the Blattlalm and the Astbergsee, round the Astberg on path 9 by the pastures to the jezz AlmResort and back along the forest edge, and down from the Hollenauer Kreuz across the meadows to the Lanzenweg"
+    },
+    "wilder-kaiser-hintersteiner-see-walleralm": {
+      "name": "From the Hintersteiner See up to the Walleralm",
+      "slug": "hintersteiner-see-walleralm",
+      "gloss": "a loop from the Seestüberl on the east shore of the Hintersteiner See up the steep path 45a to the Walleralm, a small village of alm huts at 1,170 m, down path 45 to the Maier inn and back along the woodland path on the south shore (path 822)"
     }
   }
 }

@@ -8969,6 +8969,46 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "wilder-kaiser-sonnseit-runde-ellmau": {
+      "url": "https://www.outdooractive.com/de/r/12967154",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Percorso Sonnseit (n. 14)",
+      "quote": "Media · Distanza 13,5 km · Durata 4:30 h · Salita 530 m · Discesa 530 m · Punto più alto 1.270 m · Punto più basso 767 m · “Escursione circolare esperienziale dal centro del paese di Ellmau, lungo il sentiero n. 14 fino al maso Wochenbrunner Alm”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "wilder-kaiser-wegscheid-hochalm-runde": {
+      "url": "https://www.outdooractive.com/de/r/12967106",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Attraverso gli alpeggi",
+      "quote": "Media · Distanza 5,1 km · Durata 2:00 h · Salita 350 m · Discesa 350 m · Punto più alto 1.224 m · Punto più basso 884 m · “Escursione ad anello con picnic in famiglia sul prato alpino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "wilder-kaiser-sunnseitweg-soell": {
+      "url": "https://www.outdooractive.com/de/r/804447245",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Sentiero Sunnseit",
+      "quote": "Media · Distanza 11 km · Durata 3:45 h · Salita 420 m · Discesa 420 m · Punto più alto 1.018 m · Punto più basso 701 m · “Una tappa obbligata per un escursionista a Söll”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "wilder-kaiser-asten-runde-going": {
+      "url": "https://www.outdooractive.com/de/r/30805340",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Percorso Asten",
+      "quote": "Media · Distanza 8,9 km · Durata 3:30 h · Salita 560 m · Discesa 560 m · Punto più alto 1.298 m · Punto più basso 758 m · “Da Going all’Astberg con un piccolo percorso panoramico e una vista panoramica imponente”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "wilder-kaiser-hintersteiner-see-walleralm": {
+      "url": "https://www.outdooractive.com/de/r/12967067",
+      "publisher": "Tourismusverband Wilder Kaiser (on Outdooractive)",
+      "name": "Dal lago Hintersteiner alla malga Waller",
+      "quote": "Media · Distanza 9,3 km · Durata 3:15 h · Salita 360 m · Discesa 360 m · Punto più alto 1.172 m · Punto più basso 879 m · “Escursione panoramica in montagna dall’acqua turchese del più bel lago di montagna del Tirolo fino al caratteristico villaggio di malghe”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

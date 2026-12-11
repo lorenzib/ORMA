@@ -5166,6 +5166,31 @@
       "noSunShare": 0.64,
       "points": 11
     },
+    "wilder-kaiser-asten-runde-going": {
+      "hours": 2.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "wilder-kaiser-hintersteiner-see-walleralm": {
+      "hours": 5.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "wilder-kaiser-sonnseit-runde-ellmau": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-sunnseitweg-soell": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-wegscheid-hochalm-runde": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "winter-carezza-baita-haeusler-sam": {
       "hours": 3.1,
       "noSunShare": 0.2,
