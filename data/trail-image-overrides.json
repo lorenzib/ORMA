@@ -2650,6 +2650,81 @@
       }
     },
     {
+      "id": "casentino-303-fiumicello-poggio-coloreto",
+      "approvedReviewId": "orma-route-map-casentino-303-fiumicello-poggio-coloreto",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-303-fiumicello-poggio-coloreto-route-map.jpg",
+        "heroImage": "images/trails/casentino-303-fiumicello-poggio-coloreto-route-map.jpg",
+        "imageAlt": "Route map of From Fiumicello up park path 303 over Monte Pozzone to the Poggio di Coloreto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-307-fiumicello-colla-pian-di-mezzano",
+      "approvedReviewId": "orma-route-map-casentino-307-fiumicello-colla-pian-di-mezzano",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-307-fiumicello-colla-pian-di-mezzano-route-map.jpg",
+        "heroImage": "images/trails/casentino-307-fiumicello-colla-pian-di-mezzano-route-map.jpg",
+        "imageAlt": "Route map of From Fiumicello up park path 307 past the Mengozzi mill to the Pian di Mezzano pass: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-323-premilcuore-piansegni",
+      "approvedReviewId": "orma-route-map-casentino-323-premilcuore-piansegni",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-323-premilcuore-piansegni-route-map.jpg",
+        "heroImage": "images/trails/casentino-323-premilcuore-piansegni-route-map.jpg",
+        "imageAlt": "Route map of From Premilcuore up park path 323 through the woods of the Rabbi valley to Piansegni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-421-bocconi-monte-mandria",
+      "approvedReviewId": "orma-route-map-casentino-421-bocconi-monte-mandria",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-421-bocconi-monte-mandria-route-map.jpg",
+        "heroImage": "images/trails/casentino-421-bocconi-monte-mandria-route-map.jpg",
+        "imageAlt": "Route map of From Bocconi past the Brusia waterfall up park path 421 to Monte Mandria: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-920-gamberali-colla-del-pretagnolo",
+      "approvedReviewId": "orma-route-map-casentino-920-gamberali-colla-del-pretagnolo",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-920-gamberali-colla-del-pretagnolo-route-map.jpg",
+        "heroImage": "images/trails/casentino-920-gamberali-colla-del-pretagnolo-route-map.jpg",
+        "imageAlt": "Route map of From Gamberali above San Godenzo up CAI path 920 past Casale to the Colla del Pretagnolo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
       "approvedReviewId": "orma-route-map-castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
       "approvedAt": "2026-12-10T21:00:00.000Z",

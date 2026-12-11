@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-303-fiumicello-poggio-coloreto",
+  "distanceKm": 9.8,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 620
+    },
+    {
+      "km": 0.8,
+      "elev": 739
+    },
+    {
+      "km": 1.5,
+      "elev": 894
+    },
+    {
+      "km": 2.2,
+      "elev": 977
+    },
+    {
+      "km": 3,
+      "elev": 1022
+    },
+    {
+      "km": 3.7,
+      "elev": 1040
+    },
+    {
+      "km": 4.5,
+      "elev": 1005
+    },
+    {
+      "km": 5.1,
+      "elev": 1014
+    },
+    {
+      "km": 5.8,
+      "elev": 1037
+    },
+    {
+      "km": 6.5,
+      "elev": 1074
+    },
+    {
+      "km": 6.6,
+      "elev": 1068
+    },
+    {
+      "km": 7.3,
+      "elev": 1035
+    },
+    {
+      "km": 8.1,
+      "elev": 902
+    },
+    {
+      "km": 8.8,
+      "elev": 774
+    },
+    {
+      "km": 9.5,
+      "elev": 671
+    },
+    {
+      "km": 9.8,
+      "elev": 620
+    }
+  ]
+}

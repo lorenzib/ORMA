@@ -2491,6 +2491,66 @@
         "highPoint": 1762
       }
     },
+    "casentino-303-fiumicello-poggio-coloreto": {
+      "highPoint": 1074,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1074
+      }
+    },
+    "casentino-307-fiumicello-colla-pian-di-mezzano": {
+      "highPoint": 1033,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1033
+      }
+    },
+    "casentino-323-premilcuore-piansegni": {
+      "highPoint": 888,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 888
+      }
+    },
+    "casentino-421-bocconi-monte-mandria": {
+      "highPoint": 1013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1013
+      }
+    },
+    "casentino-920-gamberali-colla-del-pretagnolo": {
+      "highPoint": 1092,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1092
+      }
+    },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
       "highPoint": 2150,
       "snow": {

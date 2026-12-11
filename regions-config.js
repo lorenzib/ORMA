@@ -499,6 +499,7 @@
     ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
     ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
     ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Premilcuore', 43.9787, 11.7787, 'Valle del Rabbi', 'apennines', 'forli-cesena'],
     ['Pievepelago', 44.2048, 10.6166, 'Appennino Modenese', 'apennines', 'modena'],
     ['Fiumalbo', 44.1800, 10.6477, 'Appennino Modenese', 'apennines', 'modena'],
     ['Lago Santo Modenese', 44.1372, 10.5843, 'Appennino Modenese', 'apennines', 'modena'],
