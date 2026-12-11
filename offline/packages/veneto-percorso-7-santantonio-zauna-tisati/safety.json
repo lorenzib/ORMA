@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-percorso-7-santantonio-zauna-tisati",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 314,
+    "highestPointM": 802,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.755573,
+    "lng": 11.215202,
+    "label": "The square on Via Monte Pasubio in Sant’Antonio del Pasubio, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.756789,
+      "lng": 11.2159845,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7558892,
+      "lng": 11.2158751,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7559161,
+      "lng": 11.2157957,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7574541,
+      "lng": 11.21621,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.76221,
+      "lng": 11.2120453,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7627933,
+      "lng": 11.2151725,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.763183,
+      "lng": 11.2245381,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7605493,
+      "lng": 11.2315191,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7558389,
+      "lng": 11.2221414,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About a third of the loop is on hamlet lanes open to traffic: keep your dog on a short lead there, as the board warns of traffic.",
+    "The route crosses private hamlets: keep your dog out of the yards and gardens.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sant’Antonio – Zauna – Tisati loop (route 7)": "Percorso 7: Sant’Antonio – Zauna – Tisati",
+    "The square on Via Monte Pasubio in Sant’Antonio del Pasubio, the published start": "Il piazzale di via Monte Pasubio a Sant’Antonio del Pasubio, la partenza indicata",
+    "About a third of the loop is on hamlet lanes open to traffic: keep your dog on a short lead there, as the board warns of traffic.": "Circa un terzo dell’anello è su strade di contrada aperte al traffico: lì tieni il cane al guinzaglio corto, perché l’ente segnala il traffico.",
+    "The route crosses private hamlets: keep your dog out of the yards and gardens.": "Il percorso attraversa contrade private: tieni il cane fuori da cortili e orti."
+  }
+}

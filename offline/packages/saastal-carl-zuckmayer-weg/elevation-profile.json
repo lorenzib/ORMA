@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-carl-zuckmayer-weg",
+  "distanceKm": 4.5,
+  "ascentM": 220,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1838
+    },
+    {
+      "km": 0.3,
+      "elev": 1845
+    },
+    {
+      "km": 0.7,
+      "elev": 1903
+    },
+    {
+      "km": 1.1,
+      "elev": 1911
+    },
+    {
+      "km": 1.4,
+      "elev": 1934
+    },
+    {
+      "km": 1.7,
+      "elev": 1972
+    },
+    {
+      "km": 2,
+      "elev": 2015
+    },
+    {
+      "km": 2.4,
+      "elev": 2063
+    },
+    {
+      "km": 2.5,
+      "elev": 2072
+    },
+    {
+      "km": 2.7,
+      "elev": 2056
+    },
+    {
+      "km": 3.1,
+      "elev": 2004
+    },
+    {
+      "km": 3.3,
+      "elev": 1950
+    },
+    {
+      "km": 3.7,
+      "elev": 1900
+    },
+    {
+      "km": 4.1,
+      "elev": 1897
+    },
+    {
+      "km": 4.4,
+      "elev": 1869
+    },
+    {
+      "km": 4.5,
+      "elev": 1838
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+// lombardy-capanna-bruno-bocchetta-d-orimento in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path VML1 from Capanna Bruno up across open slopes and pastures past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento, and back the same way": "il sentiero VML1 dalla Capanna Bruno su pendii aperti e pascoli passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento, e ritorno per la stessa via",
+  "Waymarked path VML1 from Capanna Bruno up across open slopes and pastures past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento, and back the same way: 8.9 km there and back with 330 m of climb, about 3 h 05.": "Il sentiero VML1 dalla Capanna Bruno su pendii aperti e pascoli passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento, e ritorno per la stessa via: 8,9 km andata e ritorno con 330 m di dislivello, circa 3 h 05.",
+  "Start at Capanna Bruno: 4.5 km and about 226 m up to Bocchetta d'Orimento, then the same way back, about 3 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Capanna Bruno: 4,5 km e circa 226 m di salita fino alla Bocchetta d'Orimento, poi ritorno per la stessa via, circa 3 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Capanna Bruno, Centro Valle Intelvi, where waymarked path VML1 starts": "Capanna Bruno, Centro Valle Intelvi, dove parte il sentiero VML1",
+  "Route map of Bocchetta d'Orimento from Capanna Bruno: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Capanna Bruno alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Capanna Bruno (Centro Valle Intelvi), at about 1,155 m. The red and white signs for waymarked path VML1 start here.": "Parti dalla Capanna Bruno (Centro Valle Intelvi), a circa 1.155 m. Qui partono i segnavia bianco-rossi del sentiero VML1.",
+  "Follow the signs for waymarked path VML1 past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero VML1 passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento. Torna per la stessa via.",
+  "Waymarked path VML1 signs at Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero VML1 alla Capanna Bruno; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

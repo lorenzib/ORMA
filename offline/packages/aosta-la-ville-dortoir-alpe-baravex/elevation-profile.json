@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-la-ville-dortoir-alpe-baravex",
+  "distanceKm": 8.9,
+  "ascentM": 596,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1405
+    },
+    {
+      "km": 0.7,
+      "elev": 1431
+    },
+    {
+      "km": 1.4,
+      "elev": 1508
+    },
+    {
+      "km": 2,
+      "elev": 1615
+    },
+    {
+      "km": 2.7,
+      "elev": 1825
+    },
+    {
+      "km": 3.4,
+      "elev": 1906
+    },
+    {
+      "km": 4.1,
+      "elev": 1922
+    },
+    {
+      "km": 4.6,
+      "elev": 1933
+    },
+    {
+      "km": 4.7,
+      "elev": 1922
+    },
+    {
+      "km": 5.4,
+      "elev": 1901
+    },
+    {
+      "km": 6.1,
+      "elev": 1848
+    },
+    {
+      "km": 6.7,
+      "elev": 1671
+    },
+    {
+      "km": 7.4,
+      "elev": 1513
+    },
+    {
+      "km": 8.1,
+      "elev": 1440
+    },
+    {
+      "km": 8.8,
+      "elev": 1396
+    },
+    {
+      "km": 8.9,
+      "elev": 1405
+    }
+  ]
+}
