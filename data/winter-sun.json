@@ -216,6 +216,146 @@
       "noSunShare": 0,
       "points": 15
     },
+    "apuane-osm-basati-minazzana": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "apuane-osm-basati-terrinca": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-colle-della-tecchia-passo-della-greppia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "apuane-osm-equi-terme-ugliancaldo": {
+      "hours": 2.7,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "apuane-osm-fabbiano-minazzana": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-farnocchia-sant-anna-di-stazzema": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-fornovolasco-foce-di-valli": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-fornovolasco-le-rocchette": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-gabellaccia-case-respettolo": {
+      "hours": 3.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "apuane-osm-gramolazzo-poggio-baldozzana": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-groppa-foce-del-crocione": {
+      "hours": 5.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-isola-santa-foce-di-mosceta": {
+      "hours": 3.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-levigliani-foce-di-mosceta": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-mazzola-turlago": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-palagnana-foce-del-pallone": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pascoso-casoli": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pizzorno-piglionico": {
+      "hours": 1.2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "apuane-osm-ponte-merletti-fociomboli": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-pruno-passo-dell-alpino": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-retignano-levigliani": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apuane-osm-stazzema-alpe-della-grotta": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "apuane-osm-stazzema-farnocchia": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-terrinca-levigliani": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "apuane-osm-turlago-fivizzano": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-val-seranaia-orto-di-donna": {
+      "hours": 1.4,
+      "noSunShare": 0.32,
+      "points": 19
+    },
+    "apuane-osm-vergemoli-le-rocchette-loop": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "apuane-osm-vinca-foce-di-giovo": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apuane-osm-virolo-chiesina-tergagliana": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 18
+    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -1791,6 +1931,251 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "lombardy-osm-ca-bossi-alpe-piella": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-carenno-pertus": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-chiesetta-di-val-piana-pozza-dei-sette-termini": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-chignolo-oneta-passo-della-crocetta": {
+      "hours": 3.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "lombardy-osm-chignolo-oneta-passo-di-pradaccio": {
+      "hours": 1.2,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-colle-di-caf-foppalupo": {
+      "hours": 6.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-colle-san-fermo-bossico": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-cornalba-loop": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-costa-serina-monte-suchello": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-dossena-costa-villa-monte-vaccareggio": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-dossena-loop": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "lombardy-osm-duadell-roccolo-caravina": {
+      "hours": 3.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "hours": 2.5,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-erve-monte-magnodeno": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-feniletto-brembilla-rifugio-lupi-di-brembilla": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-osm-forcella-alta-carenno": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-forcella-di-bura-zucco-di-pralongone": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-frerola-algua-pizzo-rabbioso": {
+      "hours": 3.2,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-fuipiano-tre-faggi": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-gorno-rifugio-baita-grem": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-la-costa-lavaggio": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "lombardy-osm-locatello-tre-faggi": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-morterone-monte-resegone": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-palot-passabocche": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "lombardy-osm-passabocche-pozzette-agolo": {
+      "hours": 1.8,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "lombardy-osm-peghera-piavigin": {
+      "hours": 1.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-piani-d-erna-capanna-alpinisti-monzesi": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-pontasio-passabocche": {
+      "hours": 1.3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-ponte-lavina-bocca-del-grassello": {
+      "hours": 1.3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-rifugio-murelli-rifugio-prabello": {
+      "hours": 5.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-valcava-convento-del-pertus": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-valsecca-capanna-alpinisti-monzesi": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "hours": 1.5,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "lombardy-osm-vertova-dasla": {
+      "hours": 5.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-zone-malga-aguina": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,
@@ -1996,6 +2381,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2395,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -4310,16 +4705,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
