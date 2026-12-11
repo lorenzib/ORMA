@@ -340,6 +340,9 @@ function liIsAllTrailsContext(context){
     && (context.country || 'all') === 'all' && (context.region || 'all') === 'all' && (context.valley || 'all') === 'all';
 }
 let liLocationContext = liLoadLocationContext();
+// A theme or search link ("Below the snow") is about every area, as it was on
+// the Trails page, unless the link names a region itself.
+if(liOpenedByLink && LI_LINKED_REGION === 'all' && (liTheme || liQuery)) liLocationContext = LI_ALL_TRAILS_CONTEXT;
 let liAreaChoices = [];
 let liLocationForecastKey = '';
 
@@ -3914,7 +3917,67 @@ function liEmptyStateHtml(buttonId){
   };
 }
 
+// ---- Compare (owner, 11 Dec 2026). The tick and tray lived on the Trails
+// page; that page is retired and this list is the only one, so they are
+// here. Up to three trails, kept in this browser (comparison-state.js). The
+// app's cards have their own two buttons and no room for a third.
+let liCompareIds = [];
+function liCompareButtonHtml(trail, inApp){
+  const api = window.DoloPawsComparisonState;
+  if(!api || inApp) return '';
+  const on = liCompareIds.includes(trail.id);
+  const full = !on && liCompareIds.length >= api.MAX_TRAILS;
+  return `<button type="button" class="li-compare" data-compare-id="${trail.id}" aria-pressed="${on ? 'true' : 'false'}"${full ? ' disabled' : ''}>${tx('Compare')}</button>`;
+}
+function liRenderCompareTray(profile){
+  const api = window.DoloPawsComparisonState;
+  if(!api) return;
+  let tray = document.getElementById('compareTray');
+  if(!tray){
+    if(!liCompareIds.length) return;
+    tray = document.createElement('aside');
+    tray.id = 'compareTray';
+    tray.className = 'compare-tray';
+    tray.setAttribute('aria-label', tx('Selected trails to compare'));
+    document.body.appendChild(tray);
+  }
+  tray.hidden = liCompareIds.length === 0;
+  if(!liCompareIds.length) return;
+  const selected = liCompareIds.map(id => trails.find(trail => trail.id === id)).filter(Boolean);
+  const ready = selected.length >= 2;
+  tray.innerHTML = '';
+  const copy = document.createElement('div');
+  copy.className = 'compare-tray__copy';
+  const count = document.createElement('strong');
+  count.textContent = tx('{n} of 3 selected', { n:selected.length });
+  const names = document.createElement('span');
+  names.className = 'compare-tray__names';
+  names.textContent = selected.map(trail => trailDisplayName(trail)).join(' · ');
+  copy.append(count, names);
+  const actions = document.createElement('div');
+  actions.className = 'compare-tray__actions';
+  const clear = document.createElement('button');
+  clear.type = 'button';
+  clear.className = 'compare-tray__clear';
+  clear.textContent = tx('Clear');
+  clear.addEventListener('click', () => {
+    liCompareIds = api.save(localStorage, []);
+    renderReturningHomepage(profile);
+  });
+  const go = document.createElement('a');
+  go.className = 'compare-tray__go';
+  // The Compare page takes its way back from this address, which forwards here.
+  go.href = api.compareHref(liCompareIds, { from:'browse-trails.html' });
+  go.setAttribute('aria-disabled', ready ? 'false' : 'true');
+  go.textContent = ready ? tx('Compare trails') : tx('Choose 1 more');
+  actions.append(clear, go);
+  tray.append(copy, actions);
+}
+
 async function renderReturningHomepage(profile, options = {}){
+  if(window.DoloPawsComparisonState && Array.isArray(typeof trails !== 'undefined' ? trails : null)){
+    liCompareIds = window.DoloPawsComparisonState.load(localStorage, trails.map(trail => trail.id));
+  }
   profile = liResolveActiveProfile(profile);
   const heading = document.getElementById('returningHeading');
   const listEl = document.getElementById('returningTrailList');
@@ -4084,7 +4147,7 @@ async function renderReturningHomepage(profile, options = {}){
     // way to a walk on the trail); the website has them on the trail page.
     const inApp = document.documentElement.classList.contains('orma-app');
     const saveLabel = isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) });
-    return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span><a href="browse-trails.html">${tx('See the full catalogue →')}</a></div>` : ''}
+    return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span></div>` : ''}
     <div class="li-row li-card li-row--compact${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>
       <div class="li-card-photo">
         ${thumb}
@@ -4098,6 +4161,7 @@ async function renderReturningHomepage(profile, options = {}){
         ${newBadge ? `<div class="li-row-badges">${newBadge}</div>` : ''}
         ${liCardFactsHtml(t, { compact:true })}
         ${explanation}
+        ${liCompareButtonHtml(t, inApp)}
       </div>
       ${inApp ? `<div class="li-card-actions">
         <button type="button" class="li-act locate-btn" data-id="${t.id}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><span>${tx('On the map')}</span></button>
@@ -4105,6 +4169,18 @@ async function renderReturningHomepage(profile, options = {}){
       </div>` : ''}
     </div>`;
   }).join('');
+
+  listEl.querySelectorAll('.li-compare').forEach(button => {
+    button.addEventListener('click', event => {
+      event.stopPropagation();
+      const api = window.DoloPawsComparisonState;
+      if(!api) return;
+      liCompareIds = api.toggle(liCompareIds, button.dataset.compareId);
+      api.save(localStorage, liCompareIds);
+      renderReturningHomepage(profile);
+    });
+  });
+  liRenderCompareTray(profile);
 
   // Whole row opens the trail page, except clicks on the heart, links,
   // or the thumbnail (which locates the trail on the map instead).
@@ -4559,7 +4635,7 @@ async function applyHomepageAuthState(e){
   if(browseNavLink){
     // Primary navigation must be predictable: "Trails" always opens the
     // complete browse experience, regardless of authentication state.
-    browseNavLink.href = 'browse-trails.html';
+    browseNavLink.href = 'index.html?view=explore';
     const navSpan = browseNavLink.querySelector('span');
     if(navSpan) navSpan.textContent = tx('Trails');
   }
@@ -4570,6 +4646,11 @@ async function applyHomepageAuthState(e){
     returningHome.hidden = false;
     document.documentElement.classList.remove('early-member');
     document.body.dataset.homepageView = 'returning';
+    // A visitor on the website's list keeps the shared top bar (Log in, no
+    // Saved); the list's own bar is a member's (styles.css). The app has its
+    // own header for everyone.
+    if(!user && !document.documentElement.classList.contains('orma-app')) document.body.dataset.exploreGuest = '1';
+    else delete document.body.dataset.exploreGuest;
     adjustOverride = null;
     // The guest homepage may already be fetching a catalogue-centroid
     // forecast. It must not leak into a location-scoped member ranking.

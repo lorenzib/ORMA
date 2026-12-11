@@ -130,7 +130,7 @@
       steepnessLimit: typeof base.steepnessLimit === 'number' ? base.steepnessLimit : null,
     };
     try { localStorage.setItem(KEY, JSON.stringify(profile)); } catch (err) {}
-    window.location.href = 'browse-trails.html';
+    window.location.href = 'index.html?view=explore';
   });
 
 })();

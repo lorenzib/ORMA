@@ -478,7 +478,9 @@
   function installTopbarSearch(host, after, prefix, homeSearch){
     if(!host || host.querySelector(':scope > .topbar-search')) return null;
     const italian = /^\/it\//.test(window.location.pathname);
-    const target = italian ? '/it/browse-trails.html' : prefix + 'browse-trails.html';
+    // One Explore screen (owner, 11 Dec 2026): the list on the homepage is
+    // the only one, at index.html?view=explore for everyone.
+    const target = italian ? '/it/' : prefix + 'index.html';
     const form = document.createElement('form');
     form.className = 'topbar-search';
     form.setAttribute('role', 'search');
@@ -496,7 +498,11 @@
     input.setAttribute('data-i18n-ph', 'topbar.search.ph');
     input.setAttribute('data-i18n-aria-label', 'topbar.search.ph');
     field.appendChild(input);
-    form.append(field);
+    const view = document.createElement('input');
+    view.type = 'hidden';
+    view.name = 'view';
+    view.value = 'explore';
+    form.append(view, field);
 
     function relabel(){
       const words = copy('topbar.search.ph', 'Search trails');
@@ -635,6 +641,14 @@
       if(active){ a.classList.add('active'); a.setAttribute('aria-current', 'page'); }
       if(i18nKey) a.setAttribute('data-i18n', i18nKey);
       return a;
+    }
+
+    // The one list of trails: the homepage, which shows it to a member and,
+    // with ?view=explore, to everyone (owner, 11 Dec 2026).
+    const EXPLORE_HREF = 'index.html?view=explore';
+    function exploreHere(loggedIn){
+      if(pageFile.toLowerCase() !== 'index.html') return false;
+      return !!loggedIn || /[?&]view=(?:explore|returning)(?:&|$)/.test(window.location.search);
     }
 
     function activeKey(){
@@ -964,7 +978,7 @@
       }
       // In the app Trails is the Explore map, as its tab is.
       const inApp = document.documentElement.classList.contains('orma-app');
-      item('saved.nav.browse', 'Trails', inApp ? 'index.html' : 'browse-trails.html', key === 'trails');
+      item('topbar.tab.explore', 'Explore', inApp ? 'index.html' : EXPLORE_HREF, key === 'trails');
       item('saved.nav.collections', 'Collections', 'collections.html', key === 'collections');
       item('saved.nav.safety', 'Dog safety', 'safety-guide.html', key === 'safety');
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved');
@@ -990,7 +1004,7 @@
     function renderHeader(loggedIn, dogName){
       navEl.classList.toggle('nav-authed', !!loggedIn);
       syncMemberLinks(loggedIn);
-      const key = activeKey();
+      const key = activeKey() || (exploreHere(loggedIn) ? 'trails' : '');
       // Other scripts append their own widgets into .links (i18n.js adds
       // the language toggle on DOMContentLoaded). Rebuilding must not eat
       // them, so anything that isn't ours is kept and re-appended last.
@@ -999,7 +1013,9 @@
       linksEl.innerHTML = '';
       // Both states share the same link row now; only the right-hand
       // controls change (login pill vs bell + dog pill).
-      linksEl.appendChild(navItem('Trails', 'browse-trails.html', key === 'trails', 'saved.nav.browse'));
+      // One name on every device: Explore (it was Trails here and Explore on
+      // phones), and one list behind it.
+      linksEl.appendChild(navItem('Explore', EXPLORE_HREF, key === 'trails', 'topbar.tab.explore'));
       linksEl.appendChild(navItem('Collections', 'collections.html', key === 'collections', 'saved.nav.collections'));
       linksEl.appendChild(navItem('Dog safety', 'safety-guide.html', key === 'safety', 'saved.nav.safety'));
       // Saved has its own place: it used to light up Trails in the header
@@ -1136,7 +1152,7 @@
       const file = pageFile.toLowerCase();
       if(inApp && file === 'walk.html') return;
       const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
-        : inApp && file === 'index.html' ? 'trails' : activeKey();
+        : inApp && file === 'index.html' ? 'trails' : (activeKey() || (exploreHere(!!authSummary()) ? 'trails' : ''));
       tabbarMode = false;
       const bar = document.createElement('nav');
       bar.className = 'site-tabbar';
@@ -1147,7 +1163,7 @@
       // is also drawn from there) and Journal: the dog, its walks and,
       // later, the community.
       [
-        ['trails', 'browse-trails.html', 'trails', 'topbar.tab.explore', 'Explore'],
+        ['trails', EXPLORE_HREF, 'trails', 'topbar.tab.explore', 'Explore'],
         ['saved', 'saved.html', 'heart', 'saved.nav.saved', 'Saved'],
         ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
         ['dog', 'dog.html', 'book', 'topbar.tab.journalTab', 'Journal'],

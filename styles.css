@@ -523,6 +523,29 @@ img,svg{max-width:100%;height:auto;}
 .topbar-field input::placeholder{color:#6F7A71;}
 /* On the Trails page the bar's search is the page's search. */
 body.topbar-drives-page-search .browse-search-group{display:none;}
+/* Compare, moved here from the retired Trails page (owner, 11 Dec 2026): a
+   tick on each card of the list, and the tray that opens the Compare page. */
+.li-compare{display:inline-flex;align-items:center;gap:7px;margin-top:6px;padding:4px 0;min-height:28px;border:0;background:none;color:var(--ink-soft);font:600 12px 'Inter',sans-serif;cursor:pointer;}
+.li-compare::before{content:'';width:14px;height:14px;box-sizing:border-box;border:1.5px solid #9AA69B;border-radius:4px;background:#fff;}
+.li-compare[aria-pressed="true"]{color:#24462E;}
+.li-compare[aria-pressed="true"]::before{border-color:#3E7A91;background:#3E7A91 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/10px no-repeat;}
+.li-compare:disabled{cursor:not-allowed;opacity:.48;}
+.compare-tray{position:fixed;left:50%;bottom:18px;z-index:80;width:min(680px,calc(100% - 28px));transform:translateX(-50%);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 14px 13px 18px;border:1px solid rgba(242,238,226,.09);border-radius:16px;background:rgba(38,53,42,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#DCE1D4;box-shadow:0 18px 45px rgba(18,30,22,.34);}
+.compare-tray[hidden]{display:none;}
+.compare-tray__copy{min-width:0;}
+.compare-tray__copy strong{display:block;font:600 13.5px 'Inter',sans-serif;color:#F2EEE2;}
+.compare-tray__names{display:block;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#DCE1D4;font:400 12px 'Inter',sans-serif;}
+.compare-tray__actions{display:flex;align-items:center;gap:10px;flex:none;}
+.compare-tray__clear{border:0;background:transparent;color:#DCE1D4;font:400 13px 'Inter',sans-serif;cursor:pointer;padding:8px;}
+.compare-tray__clear:hover{color:#fff;font-weight:500;}
+.compare-tray__go{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 18px;border-radius:var(--radius-pill);background:#F7F4EB;color:#1b1f19;text-decoration:none;font:600 13.5px 'Inter',sans-serif;}
+.compare-tray__go:hover{opacity:.9;color:#1b1f19;}
+.compare-tray__go[aria-disabled="true"]{background:rgba(247,244,235,.35);color:rgba(247,244,235,.85);pointer-events:none;}
+@media(max-width:560px){
+.compare-tray{bottom:76px;align-items:flex-end;padding:11px 12px;}
+.compare-tray__clear{display:none;}
+.compare-tray__go{padding-inline:11px;}
+}
 /* One search box per page (owner, 11 Dec 2026). The signed-in homepage's
    list is searched from the bar; a visitor's homepage keeps the search card
    in its picture, so the bar's copy steps aside there. */
@@ -2931,6 +2954,10 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
    bottom tab bar. */
 body[data-homepage-view="returning"] .topnav,
 body[data-homepage-view="returning"] .hp-quote{display:none;}
+/* One Explore screen (owner, 11 Dec 2026): a visitor sees this list too, with
+   the shared top bar (Log in, no Saved) instead of the member's bar. */
+body[data-homepage-view="returning"][data-explore-guest] .topnav{display:flex;}
+body[data-explore-guest] #returningCustomerHomepage .li-top{display:none;}
 
 #returningCustomerHomepage[hidden]{display:none !important;}
 #returningCustomerHomepage{
