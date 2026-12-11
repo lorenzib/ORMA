@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-valcolombe-villecroze",
   "name": "Valcolombe hillside loop from the Domaine de Valcolombe",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:15.230Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:25:41.160Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 335540,
@@ -217,7 +217,7 @@
       "label": "Valcolombe hillside loop from the Domaine de Valcolombe routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50542,
-      "sha256": "97353f7cc9da7182fbeb887c2272ca16bfea09cb7053d6a995e5eb68a7c509d5"
+      "sha256": "2c35a7b51900d0533151eda332b82fd3b6cb8e73f61027a385d9de2af1cf6737"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Valcolombe hillside loop from the Domaine de Valcolombe safety information",
       "url": "safety.json",
       "bytes": 3140,
-      "sha256": "e04fe6f97b8d16c10d7da4963db6a5b2dba3109b279b3140a9b9018655f40bcc"
+      "sha256": "e9499e42e6870179bb446234154037006ef1879b56691a4ca37ad9cf07469b2d"
     }
   ]
 }

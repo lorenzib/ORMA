@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-cime-des-collettes-toudon",
   "name": "Cime des Collettes loop from Toudon",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:13.758Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:20:54.367Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374588,
+  "packageBytes": 372528,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.8978,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1386,
-    "edgeCount": 1380,
+    "nodeCount": 1343,
+    "edgeCount": 1336,
     "trailNodeCount": 477,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Cime des Collettes loop from Toudon routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 65478,
-      "sha256": "7c413fca1f805655172a0c6497dde58d444dc11457be83ef7daa2d0735ac848f"
+      "bytes": 63418,
+      "sha256": "a6bc0a783dcc797414a440ccfb56a180cae3aa68e7b8740c4ea8d94ca8037a49"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Cime des Collettes loop from Toudon safety information",
       "url": "safety.json",
       "bytes": 2888,
-      "sha256": "423374f83ccdf98409fba865e70b811fe9703995482352029cd8f26aee346afa"
+      "sha256": "2e221d3a5de74f548584dac7e75c7e30e682e08600eda602ce53d5496d9887ea"
     }
   ]
 }

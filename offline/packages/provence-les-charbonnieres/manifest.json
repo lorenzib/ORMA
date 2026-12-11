@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-les-charbonnieres",
   "name": "Les Charbonnières loop from the Bergerie des Cuillerets",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:34:13.605Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:44:07.457Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 321296,
@@ -217,7 +217,7 @@
       "label": "Les Charbonnières loop from the Bergerie des Cuillerets routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76395,
-      "sha256": "6f584b318235e4885b6c8aa137999778f02fb43b2527452efa72d64707855053"
+      "sha256": "f648320d8ad1862dd2f0dafa42f19f53dde98c4ccd2ea46650807f012273ad1e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Les Charbonnières loop from the Bergerie des Cuillerets safety information",
       "url": "safety.json",
       "bytes": 3574,
-      "sha256": "c0abc3c061d2ab55cac9219ca0584e5b633f873ce039522f3d072fd0106dc312"
+      "sha256": "d94a869bf2adf593ca94a0ffd7f0e008a254ddbde49517fadc29f113f6630c4f"
     }
   ]
 }

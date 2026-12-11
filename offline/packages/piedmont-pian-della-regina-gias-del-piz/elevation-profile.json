@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pian-della-regina-gias-del-piz",
+  "distanceKm": 9.3,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1507
+    },
+    {
+      "km": 0.3,
+      "elev": 1492
+    },
+    {
+      "km": 0.7,
+      "elev": 1596
+    },
+    {
+      "km": 1.4,
+      "elev": 1662
+    },
+    {
+      "km": 2.1,
+      "elev": 1791
+    },
+    {
+      "km": 2.8,
+      "elev": 1890
+    },
+    {
+      "km": 3.6,
+      "elev": 1962
+    },
+    {
+      "km": 4.3,
+      "elev": 2005
+    },
+    {
+      "km": 4.7,
+      "elev": 2070
+    },
+    {
+      "km": 4.9,
+      "elev": 2034
+    },
+    {
+      "km": 5.6,
+      "elev": 1973
+    },
+    {
+      "km": 6.3,
+      "elev": 1896
+    },
+    {
+      "km": 7,
+      "elev": 1871
+    },
+    {
+      "km": 7.7,
+      "elev": 1693
+    },
+    {
+      "km": 8.4,
+      "elev": 1622
+    },
+    {
+      "km": 9.1,
+      "elev": 1515
+    },
+    {
+      "km": 9.3,
+      "elev": 1507
+    }
+  ]
+}

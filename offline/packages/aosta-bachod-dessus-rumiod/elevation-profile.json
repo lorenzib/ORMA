@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-bachod-dessus-rumiod",
+  "distanceKm": 4.9,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 903
+    },
+    {
+      "km": 0.4,
+      "elev": 996
+    },
+    {
+      "km": 0.8,
+      "elev": 1071
+    },
+    {
+      "km": 1.1,
+      "elev": 1092
+    },
+    {
+      "km": 1.5,
+      "elev": 1135
+    },
+    {
+      "km": 1.9,
+      "elev": 1213
+    },
+    {
+      "km": 2.3,
+      "elev": 1244
+    },
+    {
+      "km": 2.4,
+      "elev": 1263
+    },
+    {
+      "km": 2.6,
+      "elev": 1260
+    },
+    {
+      "km": 2.9,
+      "elev": 1221
+    },
+    {
+      "km": 3.3,
+      "elev": 1184
+    },
+    {
+      "km": 3.7,
+      "elev": 1108
+    },
+    {
+      "km": 4.1,
+      "elev": 1057
+    },
+    {
+      "km": 4.5,
+      "elev": 1007
+    },
+    {
+      "km": 4.8,
+      "elev": 907
+    },
+    {
+      "km": 4.9,
+      "elev": 903
+    }
+  ]
+}

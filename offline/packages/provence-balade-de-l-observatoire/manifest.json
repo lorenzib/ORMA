@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-balade-de-l-observatoire",
   "name": "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:33:45.488Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T13:07:00.316Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 792315,
@@ -217,7 +217,7 @@
       "label": "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 307550,
-      "sha256": "5991d6c8b2bfd42c177093340e586932a89f3d638f73e26b9a13053b7af52dca"
+      "sha256": "6769a9a591473f2108aca9a2dc80789a1ecb351a6db519066952d8900757cf26"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire safety information",
       "url": "safety.json",
       "bytes": 3095,
-      "sha256": "699a840fc85ef1c38cd5e84d703476a168d0d28c5db9b46be1414e393d0eba04"
+      "sha256": "d0c558d9caebb0428bad03029396bf25c9a1470af47668811c0d53bc2e53c28f"
     }
   ]
 }

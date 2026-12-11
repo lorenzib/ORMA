@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-tirivel-costablinaz-desot",
+  "distanceKm": 3.5,
+  "ascentM": 305,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1069
+    },
+    {
+      "km": 0.3,
+      "elev": 1151
+    },
+    {
+      "km": 0.5,
+      "elev": 1183
+    },
+    {
+      "km": 0.8,
+      "elev": 1242
+    },
+    {
+      "km": 1.1,
+      "elev": 1296
+    },
+    {
+      "km": 1.4,
+      "elev": 1344
+    },
+    {
+      "km": 1.6,
+      "elev": 1361
+    },
+    {
+      "km": 1.8,
+      "elev": 1378
+    },
+    {
+      "km": 1.9,
+      "elev": 1361
+    },
+    {
+      "km": 2.2,
+      "elev": 1344
+    },
+    {
+      "km": 2.4,
+      "elev": 1296
+    },
+    {
+      "km": 2.7,
+      "elev": 1225
+    },
+    {
+      "km": 2.9,
+      "elev": 1199
+    },
+    {
+      "km": 3.2,
+      "elev": 1151
+    },
+    {
+      "km": 3.5,
+      "elev": 1069
+    }
+  ]
+}

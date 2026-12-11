@@ -45,10 +45,10 @@ describe('empty states and long-form navigation', () => {
     const reports = read('trail-reports.js');
     expect(browse).toContain('data-clear-empty');
     expect(browse).toContain('No trails match this combination');
-    expect(reports).toContain('No trail photos yet');
+    // Photos and reviews share one card (owner, 10 Dec): no photos leaves
+    // the strip out, so the card has one empty line, not two.
     expect(reports).toContain('No reviews yet');
     expect(trail).toContain('No recent hazard reports');
-    expect(trail).toContain('No trail photos yet');
     expect(trail).toContain('No reviews yet');
   });
 

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-bauxite-les-baux",
   "name": "Bauxite quarries loop from the Pavillon de la Reine Jeanne",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:12:12.299Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T14:18:20.979Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1117869,
+  "packageBytes": 1112300,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72826,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 5590,
-    "edgeCount": 5720,
-    "trailNodeCount": 516,
+    "nodeCount": 5496,
+    "edgeCount": 5591,
+    "trailNodeCount": 514,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bauxite quarries loop from the Pavillon de la Reine Jeanne OSM offline map",
       "url": "map.svg",
-      "bytes": 684823,
-      "sha256": "3a9d8b15a506f69b62e7c7a421e3dddd8ceeef3fa3217b84acced36f11b2c704"
+      "bytes": 684876,
+      "sha256": "28055e4443d4ff6207514b2fae7b631d1155aa97f96abfaa3121060be626bfc8"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Bauxite quarries loop from the Pavillon de la Reine Jeanne routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 270354,
-      "sha256": "2023235633a8f49121aef0ff9724cc97ae857f5aab201d62f98f6a7531bb3153"
+      "bytes": 264732,
+      "sha256": "ea49a4ca071d4e89262eca01f46ff3f517ea9083ec193b13787331fe28b76f3d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bauxite quarries loop from the Pavillon de la Reine Jeanne safety information",
       "url": "safety.json",
       "bytes": 3371,
-      "sha256": "d06f5fec29edc49c6c8259d262bfc4296a85445abb9588b893052dfcc0712eb7"
+      "sha256": "7bfdababb468db829aef875c4987cf351b6d2c391d94718f1a7f8748c13eee08"
     }
   ]
 }

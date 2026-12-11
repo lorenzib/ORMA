@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-q7-ponte-del-nibbio-valle-lattara",
+  "distanceKm": 12.5,
+  "ascentM": 563,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1036
+    },
+    {
+      "km": 1,
+      "elev": 1096
+    },
+    {
+      "km": 1.9,
+      "elev": 1189
+    },
+    {
+      "km": 2.9,
+      "elev": 1245
+    },
+    {
+      "km": 3.8,
+      "elev": 1349
+    },
+    {
+      "km": 4.7,
+      "elev": 1465
+    },
+    {
+      "km": 5.7,
+      "elev": 1537
+    },
+    {
+      "km": 6.2,
+      "elev": 1567
+    },
+    {
+      "km": 6.5,
+      "elev": 1548
+    },
+    {
+      "km": 7.4,
+      "elev": 1505
+    },
+    {
+      "km": 8.4,
+      "elev": 1366
+    },
+    {
+      "km": 9.3,
+      "elev": 1258
+    },
+    {
+      "km": 10.3,
+      "elev": 1206
+    },
+    {
+      "km": 11.2,
+      "elev": 1132
+    },
+    {
+      "km": 12.1,
+      "elev": 1050
+    },
+    {
+      "km": 12.5,
+      "elev": 1036
+    }
+  ]
+}
