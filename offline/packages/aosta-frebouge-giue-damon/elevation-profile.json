@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-frebouge-giue-damon",
+  "distanceKm": 6.1,
+  "ascentM": 526,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1697
+    },
+    {
+      "km": 0.5,
+      "elev": 1779
+    },
+    {
+      "km": 0.9,
+      "elev": 1870
+    },
+    {
+      "km": 1.4,
+      "elev": 1950
+    },
+    {
+      "km": 1.8,
+      "elev": 1994
+    },
+    {
+      "km": 2.3,
+      "elev": 2081
+    },
+    {
+      "km": 2.8,
+      "elev": 2187
+    },
+    {
+      "km": 3,
+      "elev": 2223
+    },
+    {
+      "km": 3.1,
+      "elev": 2211
+    },
+    {
+      "km": 3.6,
+      "elev": 2122
+    },
+    {
+      "km": 4.1,
+      "elev": 2028
+    },
+    {
+      "km": 4.5,
+      "elev": 1966
+    },
+    {
+      "km": 5,
+      "elev": 1891
+    },
+    {
+      "km": 5.5,
+      "elev": 1794
+    },
+    {
+      "km": 5.9,
+      "elev": 1717
+    },
+    {
+      "km": 6.1,
+      "elev": 1697
+    }
+  ]
+}

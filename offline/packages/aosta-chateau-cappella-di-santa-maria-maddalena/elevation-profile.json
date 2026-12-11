@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chateau-cappella-di-santa-maria-maddalena",
+  "distanceKm": 5.1,
+  "ascentM": 472,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1157
+    },
+    {
+      "km": 0.4,
+      "elev": 1217
+    },
+    {
+      "km": 0.8,
+      "elev": 1315
+    },
+    {
+      "km": 1.2,
+      "elev": 1405
+    },
+    {
+      "km": 1.6,
+      "elev": 1481
+    },
+    {
+      "km": 1.9,
+      "elev": 1517
+    },
+    {
+      "km": 2.3,
+      "elev": 1589
+    },
+    {
+      "km": 2.5,
+      "elev": 1634
+    },
+    {
+      "km": 2.7,
+      "elev": 1598
+    },
+    {
+      "km": 3.1,
+      "elev": 1521
+    },
+    {
+      "km": 3.5,
+      "elev": 1487
+    },
+    {
+      "km": 3.9,
+      "elev": 1405
+    },
+    {
+      "km": 4.3,
+      "elev": 1321
+    },
+    {
+      "km": 4.7,
+      "elev": 1210
+    },
+    {
+      "km": 5,
+      "elev": 1169
+    },
+    {
+      "km": 5.1,
+      "elev": 1157
+    }
+  ]
+}

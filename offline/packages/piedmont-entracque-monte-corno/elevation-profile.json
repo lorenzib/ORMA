@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-entracque-monte-corno",
+  "distanceKm": 6.6,
+  "ascentM": 536,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 908
+    },
+    {
+      "km": 0.5,
+      "elev": 987
+    },
+    {
+      "km": 1,
+      "elev": 1098
+    },
+    {
+      "km": 1.5,
+      "elev": 1260
+    },
+    {
+      "km": 2,
+      "elev": 1314
+    },
+    {
+      "km": 2.5,
+      "elev": 1369
+    },
+    {
+      "km": 3,
+      "elev": 1446
+    },
+    {
+      "km": 3.3,
+      "elev": 1461
+    },
+    {
+      "km": 3.4,
+      "elev": 1452
+    },
+    {
+      "km": 3.9,
+      "elev": 1424
+    },
+    {
+      "km": 4.4,
+      "elev": 1314
+    },
+    {
+      "km": 4.9,
+      "elev": 1300
+    },
+    {
+      "km": 5.4,
+      "elev": 1128
+    },
+    {
+      "km": 5.9,
+      "elev": 1014
+    },
+    {
+      "km": 6.4,
+      "elev": 925
+    },
+    {
+      "km": 6.6,
+      "elev": 908
+    }
+  ]
+}

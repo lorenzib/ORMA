@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ronchetti-dosso-dei-camosci",
+  "distanceKm": 4.2,
+  "ascentM": 415,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 282
+    },
+    {
+      "km": 0.3,
+      "elev": 340
+    },
+    {
+      "km": 0.6,
+      "elev": 384
+    },
+    {
+      "km": 1,
+      "elev": 447
+    },
+    {
+      "km": 1.3,
+      "elev": 536
+    },
+    {
+      "km": 1.6,
+      "elev": 563
+    },
+    {
+      "km": 1.9,
+      "elev": 651
+    },
+    {
+      "km": 2.1,
+      "elev": 695
+    },
+    {
+      "km": 2.2,
+      "elev": 676
+    },
+    {
+      "km": 2.5,
+      "elev": 570
+    },
+    {
+      "km": 2.8,
+      "elev": 559
+    },
+    {
+      "km": 3.2,
+      "elev": 461
+    },
+    {
+      "km": 3.5,
+      "elev": 398
+    },
+    {
+      "km": 3.8,
+      "elev": 345
+    },
+    {
+      "km": 4.1,
+      "elev": 296
+    },
+    {
+      "km": 4.2,
+      "elev": 282
+    }
+  ]
+}

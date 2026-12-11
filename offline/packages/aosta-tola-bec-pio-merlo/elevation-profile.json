@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-tola-bec-pio-merlo",
+  "distanceKm": 9.8,
+  "ascentM": 751,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1860
+    },
+    {
+      "km": 0.7,
+      "elev": 1940
+    },
+    {
+      "km": 1.5,
+      "elev": 2060
+    },
+    {
+      "km": 2.2,
+      "elev": 2152
+    },
+    {
+      "km": 3,
+      "elev": 2290
+    },
+    {
+      "km": 3.7,
+      "elev": 2370
+    },
+    {
+      "km": 4.5,
+      "elev": 2487
+    },
+    {
+      "km": 4.8,
+      "elev": 2591
+    },
+    {
+      "km": 5.1,
+      "elev": 2548
+    },
+    {
+      "km": 5.8,
+      "elev": 2361
+    },
+    {
+      "km": 6.5,
+      "elev": 2319
+    },
+    {
+      "km": 7.3,
+      "elev": 2204
+    },
+    {
+      "km": 8,
+      "elev": 2076
+    },
+    {
+      "km": 8.8,
+      "elev": 1970
+    },
+    {
+      "km": 9.5,
+      "elev": 1872
+    },
+    {
+      "km": 9.8,
+      "elev": 1860
+    }
+  ]
+}

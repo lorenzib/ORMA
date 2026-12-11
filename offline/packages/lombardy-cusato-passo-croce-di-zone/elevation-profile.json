@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cusato-passo-croce-di-zone",
+  "distanceKm": 5,
+  "ascentM": 380,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 0.4,
+      "elev": 762
+    },
+    {
+      "km": 0.8,
+      "elev": 822
+    },
+    {
+      "km": 1.2,
+      "elev": 888
+    },
+    {
+      "km": 1.5,
+      "elev": 938
+    },
+    {
+      "km": 1.9,
+      "elev": 981
+    },
+    {
+      "km": 2.3,
+      "elev": 961
+    },
+    {
+      "km": 2.6,
+      "elev": 929
+    },
+    {
+      "km": 3,
+      "elev": 997
+    },
+    {
+      "km": 3.2,
+      "elev": 997
+    },
+    {
+      "km": 3.3,
+      "elev": 970
+    },
+    {
+      "km": 3.7,
+      "elev": 889
+    },
+    {
+      "km": 4.1,
+      "elev": 837
+    },
+    {
+      "km": 4.5,
+      "elev": 782
+    },
+    {
+      "km": 4.9,
+      "elev": 714
+    },
+    {
+      "km": 5,
+      "elev": 694
+    }
+  ]
+}
