@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T13:42:24.382Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1068,14 +1068,17 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 8,
+      "trails": "data/regions/apennines-trails.js?v=b9f9e2f2304b",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "emilia-413-ospitale-croce-arcana": "data/trail-details/emilia-413-ospitale-croce-arcana.js?v=876420bd500e",
+        "emilia-419-ospitale-passo-del-colombino": "data/trail-details/emilia-419-ospitale-passo-del-colombino.js?v=a6d021afc713",
+        "emilia-583-barigazzo-monte-cantiere": "data/trail-details/emilia-583-barigazzo-monte-cantiere.js?v=83c152028d04"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2147,6 +2150,9 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "emilia-413-ospitale-croce-arcana": "apennines",
+    "emilia-419-ospitale-passo-del-colombino": "apennines",
+    "emilia-583-barigazzo-monte-cantiere": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3274,6 +3280,9 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "emilia-413-ospitale-croce-arcana": "fanano-ospitale-sentiero-413-croce-arcana",
+    "emilia-419-ospitale-passo-del-colombino": "fanano-ospitale-sentiero-419-passo-del-colombino",
+    "emilia-583-barigazzo-monte-cantiere": "lama-mocogno-barigazzo-sentiero-583-monte-cantiere",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4328,9 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "fanano-ospitale-sentiero-413-croce-arcana": "emilia-413-ospitale-croce-arcana",
+    "fanano-ospitale-sentiero-419-passo-del-colombino": "emilia-419-ospitale-passo-del-colombino",
+    "lama-mocogno-barigazzo-sentiero-583-monte-cantiere": "emilia-583-barigazzo-monte-cantiere",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

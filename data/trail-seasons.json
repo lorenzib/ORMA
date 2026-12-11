@@ -3190,6 +3190,44 @@
         "highPoint": 845
       }
     },
+    "emilia-413-ospitale-croce-arcana": {
+      "highPoint": 1674,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1674
+      }
+    },
+    "emilia-419-ospitale-passo-del-colombino": {
+      "highPoint": 1544,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1544
+      }
+    },
+    "emilia-583-barigazzo-monte-cantiere": {
+      "highPoint": 1595,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1595
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

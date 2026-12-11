@@ -8153,6 +8153,30 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "emilia-413-ospitale-croce-arcana": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4130.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "413 Ospitale – Schiena dell’Asino – Passo della Croce Arcana",
+      "quote": "REER CAIHMOC4130 · Ospitale - Schiena dell’Asino - Passo di Croce Arcana · Partenza: Ospitale · Arrivo: Passo della Croce Arcana · Difficoltà: E · Lunghezza: 4568 m · Dislivello salita/discesa: 743/11 m · Tempo andata 02:15, ritorno 01:45 · Gestore: CAI Modena",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T02:00:00.000Z"
+    },
+    "emilia-419-ospitale-passo-del-colombino": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC4190.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "419 Ospitale – Mirandola – Il Colombino (Monte Lancio)",
+      "quote": "REER CAIHMOC4190 · Ospitale - Mirandola - Il Colombano · Partenza: Ospitale · Arrivo: Monte Lancio · Difficoltà: E · Lunghezza: 3321 m · Dislivello salita/discesa: 595/8 m · Tempo andata 02:00, ritorno 01:30 · Gestore: CAI Modena",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T02:00:00.000Z"
+    },
+    "emilia-583-barigazzo-monte-cantiere": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHMOC5830.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "583 Barigazzo – Monte Cantiere",
+      "quote": "REER CAIHMOC5830 · Barigazzo - Monte Cantiere · Partenza: Barigazzo · Arrivo: Monte Cantiere · Difficoltà: E · Lunghezza: 3026 m · Dislivello salita/discesa: 425/21 m · Tempo andata 01:30, ritorno 01:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T02:00:00.000Z"
     }
   }
 }
