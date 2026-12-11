@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-thures-cima-del-bosco",
+  "distanceKm": 6.7,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1686
+    },
+    {
+      "km": 0.5,
+      "elev": 1813
+    },
+    {
+      "km": 1,
+      "elev": 1962
+    },
+    {
+      "km": 1.5,
+      "elev": 2052
+    },
+    {
+      "km": 2,
+      "elev": 2128
+    },
+    {
+      "km": 2.5,
+      "elev": 2234
+    },
+    {
+      "km": 3,
+      "elev": 2313
+    },
+    {
+      "km": 3.3,
+      "elev": 2368
+    },
+    {
+      "km": 3.5,
+      "elev": 2328
+    },
+    {
+      "km": 4,
+      "elev": 2234
+    },
+    {
+      "km": 4.5,
+      "elev": 2159
+    },
+    {
+      "km": 5,
+      "elev": 2085
+    },
+    {
+      "km": 5.5,
+      "elev": 2009
+    },
+    {
+      "km": 6,
+      "elev": 1874
+    },
+    {
+      "km": 6.5,
+      "elev": 1718
+    },
+    {
+      "km": 6.7,
+      "elev": 1686
+    }
+  ]
+}

@@ -572,6 +572,7 @@
     'filters.chip.veneto': 'Veneto region',
     'filters.chip.liguria': 'Liguria region',
     'filters.chip.frenchalps': 'French Alps region',
+    'filters.chip.provence': 'Provence & Côte d’Azur region',
     'filters.chip.switzerland': 'Switzerland',
     'filters.chip.swissRegion': 'Switzerland region',
     'filters.chip.germany': 'Germany',
@@ -1081,6 +1082,7 @@
     'browse.geo.veneto': 'Veneto',
     'browse.geo.liguria': 'Liguria',
     'browse.geo.frenchalps': 'French Alps',
+    'browse.geo.provence': 'Provence & Côte d’Azur',
     'browse.geo.tyrol': 'Austrian Alps',
     'browse.geo.austria': 'Austria',
     'browse.geo.switzerland': 'Switzerland',
@@ -2177,6 +2179,7 @@
     'page.trail.tile.photos': 'Photos of this walk',
     'page.trail.menu.people': 'Photos and reviews',
     'page.trail.rateQuestion': 'How was this walk with your dog?',
+    'page.trail.reviewGuestLine': 'Log in to rate this walk, write a review or add a photo.',
     'page.trail.shareLink': 'Share',
     'page.trail.importantForDog': 'Important for your dog',
     'page.trail.alongTheWay': 'For your dog, along the way',
@@ -2869,6 +2872,7 @@
     'filters.chip.veneto': 'Regione Veneto',
     'filters.chip.liguria': 'Regione Liguria',
     'filters.chip.frenchalps': 'Regione Alpi francesi',
+    'filters.chip.provence': 'Regione Provenza e Costa Azzurra',
     'filters.chip.switzerland': 'Svizzera',
     'filters.chip.swissRegion': 'Regione Svizzera',
     'filters.chip.germany': 'Germania',
@@ -3378,6 +3382,7 @@
     'browse.geo.veneto': 'Veneto',
     'browse.geo.liguria': 'Liguria',
     'browse.geo.frenchalps': 'Alpi francesi',
+    'browse.geo.provence': 'Provenza e Costa Azzurra',
     'browse.geo.tyrol': 'Alpi austriache',
     'browse.geo.austria': 'Austria',
     'browse.geo.switzerland': 'Svizzera',
@@ -4474,6 +4479,7 @@
     'page.trail.tile.photos': 'Foto di questo percorso',
     'page.trail.menu.people': 'Foto e recensioni',
     'page.trail.rateQuestion': 'Com’è andata questa passeggiata con il tuo cane?',
+    'page.trail.reviewGuestLine': 'Accedi per valutare questa passeggiata, scrivere una recensione o aggiungere una foto.',
     'page.trail.shareLink': 'Condividi',
     'page.trail.importantForDog': 'Importante per il tuo cane',
     'page.trail.alongTheWay': 'Per il tuo cane, lungo il percorso',
@@ -4649,7 +4655,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261207-1"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261210-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

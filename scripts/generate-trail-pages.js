@@ -455,7 +455,7 @@ function displayStartLabel(t, label) {
   return L('Suggested start from map data, {label}. Check current access before travelling.', { label: tr(plainStartLabel(tr(label))) });
 }
 
-const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany', apennines: 'Apennines, Italy' };
+const REGION_LABEL = { dolomites: 'Dolomites, Italy', savoy: 'Savoy, France', frenchalps: 'French Alps, France', lombardy: 'Lombardy, Italy', friuli: 'Friuli Venezia Giulia, Italy', aosta: 'Valle d\'Aosta, Italy', piedmont: 'Piedmont, Italy', veneto: 'Veneto, Italy', liguria: 'Liguria, Italy', tyrol: 'Austrian Alps, Austria', switzerland: 'Switzerland', bavaria: 'Bavarian Alps, Germany', apennines: 'Apennines, Italy', provence: 'Provence & Côte d’Azur, France' };
 const REGION_COUNTRY = { savoy: 'FR', tyrol: 'AT', switzerland: 'CH', bavaria: 'DE' };
 
 // REGION_LABEL in the page's language (the browse index stays English).
@@ -469,6 +469,7 @@ function regionLabelText(region) {
     case 'veneto': return L('Veneto, Italy');
     case 'liguria': return L('Liguria, Italy');
     case 'frenchalps': return L('French Alps, France');
+    case 'provence': return L('Provence & Côte d’Azur, France');
     case 'tyrol': return L('Austrian Alps, Austria');
     case 'switzerland': return L('Switzerland');
     case 'bavaria': return L('Bavarian Alps, Germany');
@@ -813,7 +814,7 @@ function photoCreditHtml(t){
   // Creator and licence stay, as the licence asks.
   const quiet=(href,text,rel)=>`<a class="q-src" href="${escapeHtml(href)}" rel="${rel}">${escapeHtml(text)}</a>`;
   let content=credit.url?quiet(credit.url,credit.label,'noopener nofollow'):escapeHtml(credit.label);
-  if(t.imageCreator&&t.imageLicence&&!credit.isIllustration){
+  if(t.imageCreator&&t.imageLicence&&!credit.notAPhoto){
     const creator=credit.url?quiet(credit.url,t.imageCreator,'noopener nofollow'):escapeHtml(t.imageCreator);
     const licence=t.imageLicenceUrl?quiet(t.imageLicenceUrl,t.imageLicence,'license noopener'):escapeHtml(t.imageLicence);
     content=`${L('Photo:')} ${creator} <span aria-hidden="true">·</span> ${licence}`;
@@ -1320,7 +1321,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261210-1">
+<link rel="stylesheet" href="${up}styles.css?v=20261210-2">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1619,11 +1620,11 @@ function updateBrowseIndex(entries) {
   const b = html.indexOf(END);
   if (a === -1 || b === -1) return console.warn('Index markers not found in browse-trails.html, skipping.');
 
-  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [], apennines: [] };
+  const byRegion = { dolomites: [], savoy: [], frenchalps: [], lombardy: [], friuli: [], aosta: [], piedmont: [], veneto: [], liguria: [], tyrol: [], switzerland: [], bavaria: [], apennines: [], provence: [] };
   for (const e of entries) (byRegion[e.region] || byRegion.dolomites).push(e);
   for (const k of Object.keys(byRegion)) byRegion[k].sort((x, y) => x.name.localeCompare(y.name));
 
-  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines']
+  const block = ['dolomites', 'savoy', 'frenchalps', 'lombardy', 'friuli', 'aosta', 'piedmont', 'veneto', 'liguria', 'tyrol', 'switzerland', 'bavaria', 'apennines', 'provence']
     .filter((r) => byRegion[r].length)
     .map(
       (r) =>

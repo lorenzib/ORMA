@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-colle-braida-croce-rossa",
+  "distanceKm": 4,
+  "ascentM": 301,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1009
+    },
+    {
+      "km": 0.3,
+      "elev": 973
+    },
+    {
+      "km": 0.6,
+      "elev": 918
+    },
+    {
+      "km": 0.9,
+      "elev": 901
+    },
+    {
+      "km": 1.2,
+      "elev": 847
+    },
+    {
+      "km": 1.5,
+      "elev": 795
+    },
+    {
+      "km": 1.8,
+      "elev": 737
+    },
+    {
+      "km": 1.9,
+      "elev": 728
+    },
+    {
+      "km": 2.1,
+      "elev": 733
+    },
+    {
+      "km": 2.4,
+      "elev": 774
+    },
+    {
+      "km": 2.7,
+      "elev": 845
+    },
+    {
+      "km": 3,
+      "elev": 897
+    },
+    {
+      "km": 3.3,
+      "elev": 917
+    },
+    {
+      "km": 3.6,
+      "elev": 964
+    },
+    {
+      "km": 3.9,
+      "elev": 1007
+    },
+    {
+      "km": 4,
+      "elev": 1009
+    }
+  ]
+}
