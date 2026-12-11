@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-lagnes-sentier-decouverte",
   "name": "Sentier découverte loop from Lagnes",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:46:47.482Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:06:29.775Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 537641,
@@ -217,7 +217,7 @@
       "label": "Sentier découverte loop from Lagnes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 139129,
-      "sha256": "e755483d23c7c8cb75e59f15d9fbe2bf095af313c1d4cb70347b4177f14a2c0f"
+      "sha256": "ab0d9b536ad4775d58331ed8db01714a89892c1b8d78bed6ac5069f51176ef84"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Sentier découverte loop from Lagnes safety information",
       "url": "safety.json",
       "bytes": 2984,
-      "sha256": "9639b488933fc02965e18c2d6e35192d248b3f4297fa4f058225e5226fa387b4"
+      "sha256": "9c00b5d1cd0f7abd29bb00024075527118c72079043cc22c1561ea392464666a"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-ocres-des-blaces",
   "name": "Ochre hills loop from Les Blaces",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:17:58.082Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:05:51.552Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 602007,
@@ -217,7 +217,7 @@
       "label": "Ochre hills loop from Les Blaces routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 150332,
-      "sha256": "c4928a49011d39f6905cc1aa47e26352059b411eb0f6e301ab24ff0ef4963d83"
+      "sha256": "258348aa7117da43de809666b6701cdda1eb664987c59f613718b9646564d743"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Ochre hills loop from Les Blaces safety information",
       "url": "safety.json",
       "bytes": 3553,
-      "sha256": "d6b409dc2a53c247e5b0fa0d44aad6c2053a9477d99cd0974074be6b349a1857"
+      "sha256": "e8dcd62fb84602f5a583c7288bc10e3657444368f6de7cb71aaf04b461f0ad79"
     }
   ]
 }

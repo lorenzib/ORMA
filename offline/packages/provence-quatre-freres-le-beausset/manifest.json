@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-quatre-freres-le-beausset",
   "name": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:15:46.117Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:05:46.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 289347,
+  "packageBytes": 285252,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.22745,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères OSM offline map",
       "url": "map.svg",
-      "bytes": 72175,
-      "sha256": "fb4af3dafc561998a8a06cd29fa5126846451f4b00e70c34c1a833d181c2d023"
+      "bytes": 68080,
+      "sha256": "4b88c479ec5bb70f925575111f4a5029925b430b4e5fc1d82e84efbec36a9a5b"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 72235,
-      "sha256": "36be74d9ff95f3a964379fa8fec536c470fac1ee5e95397f2d48ac3885ce2c51"
+      "sha256": "6cb48b7644eda889f9e9f80b716369b1bc3006bece07fe06f47b0f48a59e49f9"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Vallon de l’Oure loop from the Maison de la nature des Quatre Frères safety information",
       "url": "safety.json",
       "bytes": 2787,
-      "sha256": "ba6ba65f4066058df804b251f6139ca50dc343aea17fc7b58bd32de3ef33fe10"
+      "sha256": "e87e1c52889714ba5538a8b1af0829092cc6a226d3d6bf9b34769b33e8884c45"
     }
   ]
 }

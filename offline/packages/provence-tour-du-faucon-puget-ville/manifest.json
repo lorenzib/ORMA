@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-tour-du-faucon-puget-ville",
   "name": "Tour du Faucon loop from Puget-Ville",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:50:05.792Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:06:37.559Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 424099,
@@ -217,7 +217,7 @@
       "label": "Tour du Faucon loop from Puget-Ville routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 54881,
-      "sha256": "d76db6d1fc01888c91dce3eddefa64fe070f17aa5452bd59d27febcd4706debe"
+      "sha256": "1460fe0080c8f3afce27de54a7e2174be9e2c08034cad0b4f802b39640ef46e7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Tour du Faucon loop from Puget-Ville safety information",
       "url": "safety.json",
       "bytes": 3288,
-      "sha256": "abecdf632b0e2419dcb6b60bd7d67c5564db7be007123d9e46ef6052e24ec49f"
+      "sha256": "6beb1995b0a7166835299290449d4e621acd0c48483fff1441f7523ca3476563"
     }
   ]
 }

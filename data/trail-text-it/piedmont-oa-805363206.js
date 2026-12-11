@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.8 km of mountain path (T2), with a steep, at first faint descent from Vallossera: watch your dog’s footing": "Circa 2,8 km di sentiero di montagna (T2), con una discesa ripida e all’inizio poco evidente da Vallossera: attenzione all’appoggio del cane",
   "You ford the Vernetto and cross the Piova and the Rio Gavia: the streams run higher after rain or snowmelt": "Si guada il Vernetto e si attraversano il Piova e il rio Gavia: dopo la pioggia o il disgelo i torrenti portano più acqua",
   "Cows graze the alps in summer: keep your dog on a short lead near the herds": "D’estate le mucche pascolano negli alpeggi: tieni il cane al guinzaglio corto vicino alle mandrie",
-  "Mountain path and track": "Sentiero di montagna e sterrate",
+  "Mountain path and track": "Sentiero di montagna e carrareccia",
   "Località Ponte Romano, by the road bridge over the Piova, Cintano, the published start": "Località Ponte Romano, presso il ponte carrozzabile sul Piova, Cintano, la partenza ufficiale",
   "Route map of The Basilisk Path loop above Cintano: its line and its climb, drawn by ORMA": "Mappa del percorso L’anello sul Sentiero del Basilisco sopra Cintano: il tracciato e la salita, disegnati da ORMA",
   "Shaded in the chestnut and oak woods of the lower half; the alps and pastures above are open.": "All’ombra nei boschi di castagni e roveri della metà bassa; gli alpeggi e i pascoli in alto sono aperti.",

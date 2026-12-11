@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-quatre-freres-decouverte",
   "name": "Discovery trail loop from the Maison de la Nature des Quatre Frères",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:26:28.707Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:06:03.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 194575,
@@ -217,7 +217,7 @@
       "label": "Discovery trail loop from the Maison de la Nature des Quatre Frères routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 23168,
-      "sha256": "12f29d34adf07a3bcd0ab1a74c4d2e46d0fbb849d57b61de1f16cd7402d80348"
+      "sha256": "8798f62ca8ac7d422dd96eb5b12d19dc4cd88f706ac4356dfe5ea2795e4da786"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Discovery trail loop from the Maison de la Nature des Quatre Frères safety information",
       "url": "safety.json",
       "bytes": 2781,
-      "sha256": "d9ca5e9fa3d942f0b3af1fff775c550bef4e155a6bc4a40451ae0cd6767f7f64"
+      "sha256": "0928c25749af0090d17898d2d3f7743ceba2dee669c4215f6c76dcad60d1574a"
     }
   ]
 }

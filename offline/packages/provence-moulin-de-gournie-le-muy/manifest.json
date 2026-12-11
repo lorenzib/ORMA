@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-moulin-de-gournie-le-muy",
   "name": "Moulin de Gournié loop from the Vallée de l’Endre car park",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:42:18.402Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:06:16.776Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 424645,
@@ -217,7 +217,7 @@
       "label": "Moulin de Gournié loop from the Vallée de l’Endre car park routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 134059,
-      "sha256": "65bfac86b0720350546ea7d2fd08a812446d02e0336364399e638095211c7d56"
+      "sha256": "eca7a0e4b014b325fe8223fba1f31ddf9ecb5e64f42a23cda4ed075e60a2584b"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Moulin de Gournié loop from the Vallée de l’Endre car park safety information",
       "url": "safety.json",
       "bytes": 3038,
-      "sha256": "270ff8fd5737416f3179d3aab513f7dedebaa033302611f9d5902be9d7f91e54"
+      "sha256": "8bd243d3394e6e81a504f545070b117795421541ea3f6cde3f9d4ae9125f16d8"
     }
   ]
 }

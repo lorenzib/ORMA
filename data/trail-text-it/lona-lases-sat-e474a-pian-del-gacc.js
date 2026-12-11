@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Bosch dei Siori: 1.9 km and about 143 m of climbing to Pian del Gacc, then the same way back, about 1 h 20 in all, measured by ORMA.": "Parti da Bosch dei Siori: 1,9 km e circa 143 m di salita fino al Pian del Gacc, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurate da ORMA.",
   "Fornace asks for dogs on a lead in places open to the public": "Fornace chiede i cani al guinzaglio nei luoghi aperti al pubblico",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "The car park at Bosch dei Siori": "Il parcheggio di Bosch dei Siori",
   "Route map of Pian del Gacc from Bosch dei Siori: its line and its climb, drawn by ORMA": "Mappa del percorso Pian del Gacc da Bosch dei Siori: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",

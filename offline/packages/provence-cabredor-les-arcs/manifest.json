@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-cabredor-les-arcs",
   "name": "Cabredor loop from the Tournavelle car park",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:14:19.194Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:05:43.646Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 395301,
@@ -217,7 +217,7 @@
       "label": "Cabredor loop from the Tournavelle car park routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81602,
-      "sha256": "7dab1625a824b1127a2bdf393ed2018614fbc6366535ae683af8e6d24cb31a79"
+      "sha256": "3d64d5686d802ff404c94c6762cefa8e8d1bf9dd91e2fa5a53fe2a4be0ce6d84"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Cabredor loop from the Tournavelle car park safety information",
       "url": "safety.json",
       "bytes": 3254,
-      "sha256": "fd87e2daa75afe0d6dc758a6c2c2aa3d5e8c4c2e7273a433e314a64cac5f95b6"
+      "sha256": "01152d2d3c31da93378e52fd7a890b065e4a8e9b2f7eda84800b672c6ef2b67e"
     }
   ]
 }

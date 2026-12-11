@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The waymarked path from Bardineto to Bric Agnellino, through the woods and open slopes of the upper Val Bormida: 13.8 km there and back with 663 m of climb, about 5 h 15.": "Il sentiero segnato da Bardineto al Bric Agnellino, tra i boschi e i pendii aperti dell’alta Val Bormida: 13,8 km andata e ritorno con 663 m di dislivello, circa 5 h 15.",
   "Start at Bardineto: 6.9 km and about 630 m up to Bric Agnellino, then the same way back, about 5 h 15 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.": "Parti da Bardineto: 6,9 km e circa 630 m di salita fino al Bric Agnellino, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurate da ORMA. Meglio dalla tarda primavera all’autunno: d’inverno in cima è probabile la neve.",
   "About 0.9 km of the waymarked path is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,9 km del sentiero segnato sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "Bardineto, where the waymarked path starts": "Bardineto, dove parte il sentiero segnato",
   "Route map of Bardineto to Bric Agnellino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bardineto al Bric Agnellino: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",

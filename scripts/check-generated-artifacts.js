@@ -38,6 +38,7 @@ function run(command, args, cwd, options = {}){
   const result = spawnSync(command, args, {
     cwd,
     encoding:'utf8',
+    maxBuffer:512 * 1024 * 1024,
     stdio:options.capture ? 'pipe' : 'inherit',
     ...(options.env ? { env:options.env } : {}),
   });

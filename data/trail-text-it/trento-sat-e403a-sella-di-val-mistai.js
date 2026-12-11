@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Ristorante Campel: 3.2 km and about 307 m of climbing to Sella di Val Mistai, then the same way back, about 2 h 30 in all, measured by ORMA.": "Parti da Ristorante Campel: 3,2 km e circa 307 m di salita fino alla Sella di Val Mistai, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
   "Trento asks for dogs on a lead in places open to the public": "Trento chiede i cani al guinzaglio nei luoghi aperti al pubblico",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "The car park at Ristorante Campel": "Il parcheggio di Ristorante Campel",
   "Route map of Sella di Val Mistai from Ristorante Campel: its line and its climb, drawn by ORMA": "Mappa del percorso Sella di Val Mistai da Ristorante Campel: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",

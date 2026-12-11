@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-perini-colle-lunelle",
   "name": "Colle Lunelle from Perini",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:14.539Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T17:25:52.698Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504178,
@@ -225,7 +225,7 @@
       "label": "Colle Lunelle from Perini stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 934,
-      "sha256": "636f4c0d7e97a74075f07d33bbd644fbf16e5dec69e7bf2ec65e4d7ece3eb173"
+      "sha256": "8ad85237d391f3eda47d18cf8f0fd0136493fb286de88bc160336e7ca2abf59d"
     },
     {
       "role": "safety",

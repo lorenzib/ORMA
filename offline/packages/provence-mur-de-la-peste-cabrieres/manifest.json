@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-mur-de-la-peste-cabrieres",
   "name": "Cédraie and Mur de la Peste loop from Cabrières-d’Avignon",
-  "version": "2026.12.11-beta.2",
-  "generatedAt": "2026-12-11T13:06:13.819Z",
+  "version": "2026.12.11-beta.3",
+  "generatedAt": "2026-12-11T17:05:32.199Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 660386,
@@ -217,7 +217,7 @@
       "label": "Cédraie and Mur de la Peste loop from Cabrières-d’Avignon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 168103,
-      "sha256": "9b4478177617dcd7d8f0b64d0da17df5de86cd4c7cba9d8f0bf96e8ca673911d"
+      "sha256": "bd5e17602eaf324d921d6f6383db21e32e4cbe3cb6df510df582ea8d15417b5c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Cédraie and Mur de la Peste loop from Cabrières-d’Avignon safety information",
       "url": "safety.json",
       "bytes": 3362,
-      "sha256": "7449f3aa74ee976ac1551ffbb7bb7b2c492fa3a00219971f684dbc655962384b"
+      "sha256": "86a58d26d443ec5ec594e338d15a85092e5d56e812fd7bb2f7f6279c56659edf"
     }
   ]
 }
