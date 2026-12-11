@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-mandrou-santuario-de-notre-dame-de-bon-secours",
+  "distanceKm": 11.9,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1892
+    },
+    {
+      "km": 0.9,
+      "elev": 1995
+    },
+    {
+      "km": 1.8,
+      "elev": 1991
+    },
+    {
+      "km": 2.7,
+      "elev": 1961
+    },
+    {
+      "km": 3.3,
+      "elev": 2024
+    },
+    {
+      "km": 3.6,
+      "elev": 1974
+    },
+    {
+      "km": 4.5,
+      "elev": 1988
+    },
+    {
+      "km": 5.4,
+      "elev": 1962
+    },
+    {
+      "km": 6.2,
+      "elev": 1943
+    },
+    {
+      "km": 7.1,
+      "elev": 1973
+    },
+    {
+      "km": 8,
+      "elev": 1980
+    },
+    {
+      "km": 8.9,
+      "elev": 1992
+    },
+    {
+      "km": 9.8,
+      "elev": 1987
+    },
+    {
+      "km": 10.7,
+      "elev": 1976
+    },
+    {
+      "km": 11.6,
+      "elev": 1952
+    },
+    {
+      "km": 11.9,
+      "elev": 1892
+    }
+  ]
+}

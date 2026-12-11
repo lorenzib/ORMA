@@ -15,6 +15,7 @@ const { applyRoadSeasons } = require('./road-seasons');
 const { applyDogSeasons } = require('./dog-seasons');
 const { applyStartAccessPaths } = require('./start-access-paths');
 const { applyTrailAbout } = require('./trail-about');
+const { applyRoadStretches } = require('./road-stretches');
 const { normaliseRouteRef, applyRouteNumberEvidence } = require('./route-number-evidence');
 // The same slug the static page generator names its files after, from the same
 // function and the same trail list, so trails/<slug>.html and
@@ -64,10 +65,11 @@ const regionsApi = (() => {
 // Ossola lies west of 9°E too.
 // The French Alps south of Savoy are France too, so a French lift there
 // follows its nearest locality rather than going to Savoy.
-const WEST_REGIONS = ['aosta', 'piedmont', 'switzerland', 'frenchalps'];
+const WEST_REGIONS = ['aosta', 'piedmont', 'switzerland', 'frenchalps', 'provence'];
 let anchorTrails = [];
 function frenchRegionForPoint(lng, lat) {
-  return regionForPoint(lng, lat) === 'frenchalps' ? 'frenchalps' : 'savoy';
+  const region = regionForPoint(lng, lat);
+  return region === 'frenchalps' || region === 'provence' ? region : 'savoy';
 }
 function regionForPoint(lng, lat) {
   if (!Number.isFinite(lng) || !Number.isFinite(lat)) return null;
@@ -108,7 +110,8 @@ function loadTrails() {
   const dogSeasons = JSON.parse(fs.readFileSync(path.join(root, 'data', 'dog-seasons.json'), 'utf8'));
   const access = JSON.parse(fs.readFileSync(path.join(root, 'data', 'start-access-paths.json'), 'utf8'));
   const about = JSON.parse(fs.readFileSync(path.join(root, 'data', 'trail-about.json'), 'utf8'));
-  const withOverrides = applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about);
+  const roadStretches = JSON.parse(fs.readFileSync(path.join(root, 'data', 'road-stretches.json'), 'utf8'));
+  const withOverrides = applyRoadStretches(applyTrailAbout(applyStartAccessPaths(applyDogSeasons(applyRoadSeasons(applyLiftSeasons(applyTrailSeasons(applyLiftAccess(applyTrailGalleryPhotos(applyTrailImageOverrides(applyVerifiedTrailOverrides(trails, overrides), images), gallery), liftAccess), seasons), liftSeasons), roadSeasons), dogSeasons), access), about), roadStretches);
   // Last, as load-production-trails does: the regional and detail files fed the
   // dynamic page and the cards the importer's name ("Itinerario \"Raststeinweg\"")
   // while the static page printed the published one.
@@ -155,7 +158,7 @@ const trails = loadTrails();
 // point east of it: a lift by Lake Como is not an Aosta lift because the
 // Gressoney walks happen to be the nearest trails.
 anchorTrails = trails.filter(trail => trail.region && trail.region !== 'savoy' && trail.region !== 'aosta'
-  && trail.region !== 'piedmont' && trail.region !== 'frenchalps'
+  && trail.region !== 'piedmont' && trail.region !== 'frenchalps' && trail.region !== 'provence'
   && Number.isFinite(trail.lat) && Number.isFinite(trail.lng));
 const gondolas = loadGondolas();
 const regionIds = Object.keys(regionsApi.REGIONS);

@@ -111,6 +111,15 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     return responsivePhotos[source] ? source.replace(/\.webp$/, '.jpg') : source;
   }
 
+  // The picture is the walk's route map or an ORMA drawing, not a photo
+  // (owner, 10 Dec 2026): a small "Photo wanted" chip on it. The one test
+  // is trail-photo-provenance.js needsPhoto().
+  function photoWanted(trail){
+    var provenance = global.DoloPawsPhotoProvenance;
+    if(!provenance || typeof provenance.needsPhoto !== 'function' || !provenance.needsPhoto(trail)) return '';
+    return '<span class="trail-photo-wanted">' + escapeHtml(tx('Photo wanted')) + '</span>';
+  }
+
   function render(trail, options){
     options = options || {};
     trail = trail || {};
@@ -125,7 +134,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     if(typeof trail.imageIcon === 'string' && trail.imageIcon.trim()){
       var photoSource = responsivePhotoByTrailId[trail.id] || trail.imageIcon;
       classes.push('trail-visual--photo');
-      return '<div class="' + classes.join(' ') + '"' + attrs + '><img src="' + escapeHtml(photoFallback(photoSource)) + '"' + photoAttributes(photoSource) + ' alt="' + escapeHtml(name) + '" loading="lazy"></div>';
+      return '<div class="' + classes.join(' ') + '"' + attrs + '><img src="' + escapeHtml(photoFallback(photoSource)) + '"' + photoAttributes(photoSource) + ' alt="' + escapeHtml(name) + '" loading="lazy">' + photoWanted(trail) + '</div>';
     }
     if(usablePath(trail.path)){
       classes.push('trail-visual--route');
@@ -138,7 +147,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     return '<div class="' + classes.join(' ') + '" role="img" aria-label="' + escapeHtml(placeholderAria) + '"' + attrs + '><span class="trail-visual-placeholder-icon" aria-hidden="true">' + fallbackIcon() + '</span><span class="trail-visual-placeholder-label">' + escapeHtml(placeholder) + '</span></div>';
   }
 
-  var api = { render:render, routeSvg:routeSvg, usablePath:usablePath };
+  var api = { render:render, routeSvg:routeSvg, usablePath:usablePath, photoWanted:photoWanted };
   global.DoloPawsTrailVisual = api;
   if(typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comano-terme-sat-o410-ex-malga-lomasone",
+  "distanceKm": 10.6,
+  "ascentM": 489,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 947
+    },
+    {
+      "km": 0.8,
+      "elev": 968
+    },
+    {
+      "km": 1.6,
+      "elev": 913
+    },
+    {
+      "km": 2.4,
+      "elev": 778
+    },
+    {
+      "km": 3.2,
+      "elev": 668
+    },
+    {
+      "km": 4,
+      "elev": 609
+    },
+    {
+      "km": 4.9,
+      "elev": 565
+    },
+    {
+      "km": 5.4,
+      "elev": 541
+    },
+    {
+      "km": 5.6,
+      "elev": 556
+    },
+    {
+      "km": 6.3,
+      "elev": 601
+    },
+    {
+      "km": 7.1,
+      "elev": 632
+    },
+    {
+      "km": 7.9,
+      "elev": 759
+    },
+    {
+      "km": 8.7,
+      "elev": 860
+    },
+    {
+      "km": 9.6,
+      "elev": 959
+    },
+    {
+      "km": 9.9,
+      "elev": 982
+    },
+    {
+      "km": 10.3,
+      "elev": 962
+    },
+    {
+      "km": 10.6,
+      "elev": 947
+    }
+  ]
+}

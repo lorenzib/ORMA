@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "caldonazzo-sat-e220-monte-cimone",
+  "distanceKm": 6.4,
+  "ascentM": 313,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1257
+    },
+    {
+      "km": 0.5,
+      "elev": 1273
+    },
+    {
+      "km": 1,
+      "elev": 1333
+    },
+    {
+      "km": 1.5,
+      "elev": 1370
+    },
+    {
+      "km": 2,
+      "elev": 1409
+    },
+    {
+      "km": 2.4,
+      "elev": 1434
+    },
+    {
+      "km": 2.9,
+      "elev": 1475
+    },
+    {
+      "km": 3.2,
+      "elev": 1512
+    },
+    {
+      "km": 3.3,
+      "elev": 1498
+    },
+    {
+      "km": 3.8,
+      "elev": 1464
+    },
+    {
+      "km": 4.3,
+      "elev": 1416
+    },
+    {
+      "km": 4.8,
+      "elev": 1394
+    },
+    {
+      "km": 5.3,
+      "elev": 1328
+    },
+    {
+      "km": 5.8,
+      "elev": 1288
+    },
+    {
+      "km": 6.3,
+      "elev": 1271
+    },
+    {
+      "km": 6.4,
+      "elev": 1257
+    }
+  ]
+}

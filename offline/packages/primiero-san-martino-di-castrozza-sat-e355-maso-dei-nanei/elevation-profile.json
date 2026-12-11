@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei",
+  "distanceKm": 4.9,
+  "ascentM": 533,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 761
+    },
+    {
+      "km": 0.4,
+      "elev": 829
+    },
+    {
+      "km": 0.7,
+      "elev": 933
+    },
+    {
+      "km": 1.1,
+      "elev": 1004
+    },
+    {
+      "km": 1.5,
+      "elev": 1107
+    },
+    {
+      "km": 1.9,
+      "elev": 1182
+    },
+    {
+      "km": 2.2,
+      "elev": 1246
+    },
+    {
+      "km": 2.4,
+      "elev": 1301
+    },
+    {
+      "km": 2.5,
+      "elev": 1284
+    },
+    {
+      "km": 2.9,
+      "elev": 1207
+    },
+    {
+      "km": 3.3,
+      "elev": 1134
+    },
+    {
+      "km": 3.7,
+      "elev": 1038
+    },
+    {
+      "km": 4,
+      "elev": 934
+    },
+    {
+      "km": 4.4,
+      "elev": 857
+    },
+    {
+      "km": 4.8,
+      "elev": 773
+    },
+    {
+      "km": 4.9,
+      "elev": 761
+    }
+  ]
+}

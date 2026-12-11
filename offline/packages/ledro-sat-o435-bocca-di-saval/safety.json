@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-sat-o435-bocca-di-saval",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 362,
+    "highestPointM": 1790,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 45.924015,
+    "lng": 10.761572,
+    "label": "The car park at Malga Trat"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.924177,
+      "lng": 10.7614562,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bocca di Saval from Malga Trat": "Bocca di Saval da Malga Trat",
+    "The car park at Malga Trat": "Il parcheggio della Malga Trat",
+    "Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains.": "Ledro chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico, e i cani non possono bere direttamente dalla cannella delle fontane pubbliche.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

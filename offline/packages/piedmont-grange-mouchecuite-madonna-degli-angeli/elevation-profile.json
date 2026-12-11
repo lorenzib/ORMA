@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-mouchecuite-madonna-degli-angeli",
+  "distanceKm": 12,
+  "ascentM": 449,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1728
+    },
+    {
+      "km": 0.9,
+      "elev": 1819
+    },
+    {
+      "km": 1.8,
+      "elev": 1957
+    },
+    {
+      "km": 2.7,
+      "elev": 1991
+    },
+    {
+      "km": 3.7,
+      "elev": 1981
+    },
+    {
+      "km": 4.6,
+      "elev": 2044
+    },
+    {
+      "km": 5.5,
+      "elev": 2161
+    },
+    {
+      "km": 5.8,
+      "elev": 2181
+    },
+    {
+      "km": 6.3,
+      "elev": 2181
+    },
+    {
+      "km": 7.2,
+      "elev": 2074
+    },
+    {
+      "km": 8.1,
+      "elev": 1998
+    },
+    {
+      "km": 9,
+      "elev": 1989
+    },
+    {
+      "km": 9.9,
+      "elev": 1991
+    },
+    {
+      "km": 10.8,
+      "elev": 1844
+    },
+    {
+      "km": 11.7,
+      "elev": 1761
+    },
+    {
+      "km": 12,
+      "elev": 1728
+    }
+  ]
+}

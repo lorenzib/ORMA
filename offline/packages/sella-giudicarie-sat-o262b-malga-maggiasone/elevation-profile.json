@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sella-giudicarie-sat-o262b-malga-maggiasone",
+  "distanceKm": 5,
+  "ascentM": 147,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1574
+    },
+    {
+      "km": 0.4,
+      "elev": 1582
+    },
+    {
+      "km": 0.8,
+      "elev": 1636
+    },
+    {
+      "km": 1.1,
+      "elev": 1654
+    },
+    {
+      "km": 1.5,
+      "elev": 1701
+    },
+    {
+      "km": 1.9,
+      "elev": 1717
+    },
+    {
+      "km": 2.3,
+      "elev": 1721
+    },
+    {
+      "km": 2.6,
+      "elev": 1719
+    },
+    {
+      "km": 2.8,
+      "elev": 1730
+    },
+    {
+      "km": 3,
+      "elev": 1719
+    },
+    {
+      "km": 3.4,
+      "elev": 1692
+    },
+    {
+      "km": 3.8,
+      "elev": 1666
+    },
+    {
+      "km": 4.2,
+      "elev": 1638
+    },
+    {
+      "km": 4.6,
+      "elev": 1582
+    },
+    {
+      "km": 4.8,
+      "elev": 1572
+    },
+    {
+      "km": 4.9,
+      "elev": 1572
+    },
+    {
+      "km": 5,
+      "elev": 1574
+    }
+  ]
+}
