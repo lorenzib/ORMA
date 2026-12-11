@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cascina-veirera-rossiglione",
+  "distanceKm": 5.9,
+  "ascentM": 403,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 307
+    },
+    {
+      "km": 0.2,
+      "elev": 302
+    },
+    {
+      "km": 0.5,
+      "elev": 356
+    },
+    {
+      "km": 0.9,
+      "elev": 455
+    },
+    {
+      "km": 1.4,
+      "elev": 521
+    },
+    {
+      "km": 1.8,
+      "elev": 545
+    },
+    {
+      "km": 2.3,
+      "elev": 495
+    },
+    {
+      "km": 2.7,
+      "elev": 444
+    },
+    {
+      "km": 3.2,
+      "elev": 431
+    },
+    {
+      "km": 3.6,
+      "elev": 508
+    },
+    {
+      "km": 4.1,
+      "elev": 540
+    },
+    {
+      "km": 4.2,
+      "elev": 555
+    },
+    {
+      "km": 4.5,
+      "elev": 522
+    },
+    {
+      "km": 5,
+      "elev": 461
+    },
+    {
+      "km": 5.4,
+      "elev": 366
+    },
+    {
+      "km": 5.9,
+      "elev": 306
+    }
+  ]
+}

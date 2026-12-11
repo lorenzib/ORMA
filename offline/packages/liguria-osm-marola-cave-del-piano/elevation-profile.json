@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-marola-cave-del-piano",
+  "distanceKm": 5.9,
+  "ascentM": 405,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 5
+    },
+    {
+      "km": 0.5,
+      "elev": 37
+    },
+    {
+      "km": 0.9,
+      "elev": 118
+    },
+    {
+      "km": 1.4,
+      "elev": 209
+    },
+    {
+      "km": 1.8,
+      "elev": 275
+    },
+    {
+      "km": 2.3,
+      "elev": 344
+    },
+    {
+      "km": 2.7,
+      "elev": 379
+    },
+    {
+      "km": 3,
+      "elev": 406
+    },
+    {
+      "km": 3.1,
+      "elev": 392
+    },
+    {
+      "km": 3.5,
+      "elev": 346
+    },
+    {
+      "km": 4,
+      "elev": 280
+    },
+    {
+      "km": 4.4,
+      "elev": 229
+    },
+    {
+      "km": 4.9,
+      "elev": 145
+    },
+    {
+      "km": 5.3,
+      "elev": 66
+    },
+    {
+      "km": 5.8,
+      "elev": 17
+    },
+    {
+      "km": 5.9,
+      "elev": 5
+    }
+  ]
+}

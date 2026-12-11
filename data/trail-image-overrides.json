@@ -7368,6 +7368,1311 @@
       }
     },
     {
+      "id": "liguria-osm-acquasanta-passo-del-turchino",
+      "approvedReviewId": "orma-route-map-liguria-osm-acquasanta-passo-del-turchino",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-acquasanta-passo-del-turchino-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-acquasanta-passo-del-turchino-route-map.jpg",
+        "imageAlt": "Route map of Acquasanta to Passo del Turchino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-airole-fanghetto",
+      "approvedReviewId": "orma-route-map-liguria-osm-airole-fanghetto",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-airole-fanghetto-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-airole-fanghetto-route-map.jpg",
+        "imageAlt": "Route map of Airole to Fanghetto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-apricale-perinaldo",
+      "approvedReviewId": "orma-route-map-liguria-osm-apricale-perinaldo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-apricale-perinaldo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-apricale-perinaldo-route-map.jpg",
+        "imageAlt": "Route map of Apricale to Perinaldo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-arenzano-sentiero-inglesi-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-arenzano-sentiero-inglesi-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-arenzano-sentiero-inglesi-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-arenzano-sentiero-inglesi-loop-route-map.jpg",
+        "imageAlt": "Route map of Sentiero degli Inglesi loop from Arenzano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-bastremoli-sella-del-monte-croce",
+      "approvedReviewId": "orma-route-map-liguria-osm-bastremoli-sella-del-monte-croce",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-bastremoli-sella-del-monte-croce-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-bastremoli-sella-del-monte-croce-route-map.jpg",
+        "imageAlt": "Route map of Bastremoli to Sella del Monte Croce: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-biscaccia-passo-del-turchino",
+      "approvedReviewId": "orma-route-map-liguria-osm-biscaccia-passo-del-turchino",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-biscaccia-passo-del-turchino-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-biscaccia-passo-del-turchino-route-map.jpg",
+        "imageAlt": "Route map of Biscaccia to Passo del Turchino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-bonassola-montaretto",
+      "approvedReviewId": "orma-route-map-liguria-osm-bonassola-montaretto",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-bonassola-montaretto-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-bonassola-montaretto-route-map.jpg",
+        "imageAlt": "Route map of Bonassola to Montaretto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-bonassola-scernio",
+      "approvedReviewId": "orma-route-map-liguria-osm-bonassola-scernio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-bonassola-scernio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-bonassola-scernio-route-map.jpg",
+        "imageAlt": "Route map of Bonassola to Scernio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-bovecchio-baccadore",
+      "approvedReviewId": "orma-route-map-liguria-osm-bovecchio-baccadore",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-bovecchio-baccadore-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-bovecchio-baccadore-route-map.jpg",
+        "imageAlt": "Route map of Bovecchio to Baccadore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-caffarella-scorticata",
+      "approvedReviewId": "orma-route-map-liguria-osm-caffarella-scorticata",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-caffarella-scorticata-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-caffarella-scorticata-route-map.jpg",
+        "imageAlt": "Route map of Caffarella to Scorticata: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-calizzano-fonte-della-greppia",
+      "approvedReviewId": "orma-route-map-liguria-osm-calizzano-fonte-della-greppia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-calizzano-fonte-della-greppia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-calizzano-fonte-della-greppia-route-map.jpg",
+        "imageAlt": "Route map of Calizzano to Fonte della Greppia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-calvisio-colla-magnone",
+      "approvedReviewId": "orma-route-map-liguria-osm-calvisio-colla-magnone",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-calvisio-colla-magnone-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-calvisio-colla-magnone-route-map.jpg",
+        "imageAlt": "Route map of Calvisio to Colla Magnone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-carozzo-la-pieve",
+      "approvedReviewId": "orma-route-map-liguria-osm-carozzo-la-pieve",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-carozzo-la-pieve-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-carozzo-la-pieve-route-map.jpg",
+        "imageAlt": "Route map of Carozzo to La Pieve: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-casa-alpe-lungo-borsa",
+      "approvedReviewId": "orma-route-map-liguria-osm-casa-alpe-lungo-borsa",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-casa-alpe-lungo-borsa-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-casa-alpe-lungo-borsa-route-map.jpg",
+        "imageAlt": "Route map of Casa Alpe to Lungo Borsa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-casali-masso",
+      "approvedReviewId": "orma-route-map-liguria-osm-casali-masso",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-casali-masso-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-casali-masso-route-map.jpg",
+        "imageAlt": "Route map of Casali to Masso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-cascina-veirera-rossiglione",
+      "approvedReviewId": "orma-route-map-liguria-osm-cascina-veirera-rossiglione",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-cascina-veirera-rossiglione-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-cascina-veirera-rossiglione-route-map.jpg",
+        "imageAlt": "Route map of Cascina Veirera to Rossiglione: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-case-palazzo-monte-croce-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-case-palazzo-monte-croce-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-case-palazzo-monte-croce-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-case-palazzo-monte-croce-loop-route-map.jpg",
+        "imageAlt": "Route map of Monte Croce loop from Case Palazzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-casun-du-rissu-case-luxiata",
+      "approvedReviewId": "orma-route-map-liguria-osm-casun-du-rissu-case-luxiata",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-casun-du-rissu-case-luxiata-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-casun-du-rissu-case-luxiata-route-map.jpg",
+        "imageAlt": "Route map of Casun du Rissu to Case Luxiata: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-ciappo-dei-ceci-calvisio",
+      "approvedReviewId": "orma-route-map-liguria-osm-ciappo-dei-ceci-calvisio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-ciappo-dei-ceci-calvisio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-ciappo-dei-ceci-calvisio-route-map.jpg",
+        "imageAlt": "Route map of Ciappo dei Ceci to Calvisio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-corvara-sant-anna",
+      "approvedReviewId": "orma-route-map-liguria-osm-corvara-sant-anna",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-corvara-sant-anna-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-corvara-sant-anna-route-map.jpg",
+        "imageAlt": "Route map of Corvara to Sant’Anna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-cravasco-via-mea-pizzo-guercio",
+      "approvedReviewId": "orma-route-map-liguria-osm-cravasco-via-mea-pizzo-guercio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-cravasco-via-mea-pizzo-guercio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-cravasco-via-mea-pizzo-guercio-route-map.jpg",
+        "imageAlt": "Route map of Cravasco (Via Mea) to Pizzo Guercio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-deiva-marina-sughere-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-deiva-marina-sughere-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-deiva-marina-sughere-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-deiva-marina-sughere-loop-route-map.jpg",
+        "imageAlt": "Route map of Anello delle Sughere from Deiva Marina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-dolcina-alta-costa-secca",
+      "approvedReviewId": "orma-route-map-liguria-osm-dolcina-alta-costa-secca",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-dolcina-alta-costa-secca-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-dolcina-alta-costa-secca-route-map.jpg",
+        "imageAlt": "Route map of Dolcina Alta to Costa Secca: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-dosso-foce-di-dosso-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-dosso-foce-di-dosso-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-dosso-foce-di-dosso-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-dosso-foce-di-dosso-loop-route-map.jpg",
+        "imageAlt": "Route map of Foce di Dosso loop from Dosso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-fezzano-case-villano",
+      "approvedReviewId": "orma-route-map-liguria-osm-fezzano-case-villano",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-fezzano-case-villano-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-fezzano-case-villano-route-map.jpg",
+        "imageAlt": "Route map of Fezzano to Case Villano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-fondocrosa-santuario-dell-acquasanta",
+      "approvedReviewId": "orma-route-map-liguria-osm-fondocrosa-santuario-dell-acquasanta",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-fondocrosa-santuario-dell-acquasanta-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-fondocrosa-santuario-dell-acquasanta-route-map.jpg",
+        "imageAlt": "Route map of Fondocrosa to Santuario dell’Acquasanta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-fornola-santa-maria",
+      "approvedReviewId": "orma-route-map-liguria-osm-fornola-santa-maria",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-fornola-santa-maria-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-fornola-santa-maria-route-map.jpg",
+        "imageAlt": "Route map of Fornola to Santa Maria: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-forte-crocetta-torre-di-granarolo",
+      "approvedReviewId": "orma-route-map-liguria-osm-forte-crocetta-torre-di-granarolo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-forte-crocetta-torre-di-granarolo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-forte-crocetta-torre-di-granarolo-route-map.jpg",
+        "imageAlt": "Route map of Forte Crocetta to Torre di Granarolo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-ghiaia-costa",
+      "approvedReviewId": "orma-route-map-liguria-osm-ghiaia-costa",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-ghiaia-costa-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-ghiaia-costa-route-map.jpg",
+        "imageAlt": "Route map of Ghiaia to Costa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-il-frate-monte-croci",
+      "approvedReviewId": "orma-route-map-liguria-osm-il-frate-monte-croci",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-il-frate-monte-croci-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-il-frate-monte-croci-route-map.jpg",
+        "imageAlt": "Route map of Il Frate to Monte Croci: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-il-piano-case-villano",
+      "approvedReviewId": "orma-route-map-liguria-osm-il-piano-case-villano",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-il-piano-case-villano-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-il-piano-case-villano-route-map.jpg",
+        "imageAlt": "Route map of Il Piano to Case Villano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-la-chiappa-stra",
+      "approvedReviewId": "orma-route-map-liguria-osm-la-chiappa-stra",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-la-chiappa-stra-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-la-chiappa-stra-route-map.jpg",
+        "imageAlt": "Route map of La Chiappa to Stra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-la-piana-la-madonnetta",
+      "approvedReviewId": "orma-route-map-liguria-osm-la-piana-la-madonnetta",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-la-piana-la-madonnetta-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-la-piana-la-madonnetta-route-map.jpg",
+        "imageAlt": "Route map of La Piana to La Madonnetta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-la-serra-campo-di-gia",
+      "approvedReviewId": "orma-route-map-liguria-osm-la-serra-campo-di-gia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-la-serra-campo-di-gia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-la-serra-campo-di-gia-route-map.jpg",
+        "imageAlt": "Route map of La Serra to Campo di Già: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-le-grazie-la-martina",
+      "approvedReviewId": "orma-route-map-liguria-osm-le-grazie-la-martina",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-le-grazie-la-martina-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-le-grazie-la-martina-route-map.jpg",
+        "imageAlt": "Route map of Le Grazie to La Martina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-le-grazie-sant-antonio",
+      "approvedReviewId": "orma-route-map-liguria-osm-le-grazie-sant-antonio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-le-grazie-sant-antonio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-le-grazie-sant-antonio-route-map.jpg",
+        "imageAlt": "Route map of Le Grazie to Sant’Antonio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-levanto-colla-dei-bagari",
+      "approvedReviewId": "orma-route-map-liguria-osm-levanto-colla-dei-bagari",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-levanto-colla-dei-bagari-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-levanto-colla-dei-bagari-route-map.jpg",
+        "imageAlt": "Route map of Levanto to Colla dei Bagari: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-luceto-pian-del-pero-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-luceto-pian-del-pero-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-luceto-pian-del-pero-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-luceto-pian-del-pero-loop-route-map.jpg",
+        "imageAlt": "Route map of Pian del Pero loop from Luceto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-madonna-di-reggio-san-bernardino",
+      "approvedReviewId": "orma-route-map-liguria-osm-madonna-di-reggio-san-bernardino",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-madonna-di-reggio-san-bernardino-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-madonna-di-reggio-san-bernardino-route-map.jpg",
+        "imageAlt": "Route map of Madonna di Reggio to San Bernardino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-marola-cave-del-piano",
+      "approvedReviewId": "orma-route-map-liguria-osm-marola-cave-del-piano",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-marola-cave-del-piano-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-marola-cave-del-piano-route-map.jpg",
+        "imageAlt": "Route map of Marola to Cave del Piano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-mezzema-sella-crocetta",
+      "approvedReviewId": "orma-route-map-liguria-osm-mezzema-sella-crocetta",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-mezzema-sella-crocetta-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-mezzema-sella-crocetta-route-map.jpg",
+        "imageAlt": "Route map of Mezzema to Sella Crocetta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-molino-del-piano-vallecchia",
+      "approvedReviewId": "orma-route-map-liguria-osm-molino-del-piano-vallecchia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-molino-del-piano-vallecchia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-molino-del-piano-vallecchia-route-map.jpg",
+        "imageAlt": "Route map of Molino del Piano to Vallecchia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-molino-i-boschi-vezzanelli",
+      "approvedReviewId": "orma-route-map-liguria-osm-molino-i-boschi-vezzanelli",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-molino-i-boschi-vezzanelli-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-molino-i-boschi-vezzanelli-route-map.jpg",
+        "imageAlt": "Route map of Molino i Boschi to Vezzanelli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-montale-san-gottardo",
+      "approvedReviewId": "orma-route-map-liguria-osm-montale-san-gottardo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-montale-san-gottardo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-montale-san-gottardo-route-map.jpg",
+        "imageAlt": "Route map of Montale to San Gottardo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-montemarcello-monte-marana-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-montemarcello-monte-marana-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-montemarcello-monte-marana-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-montemarcello-monte-marana-loop-route-map.jpg",
+        "imageAlt": "Route map of Monte Marana loop from Montemarcello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-nozarego-molini-di-san-fruttuoso",
+      "approvedReviewId": "orma-route-map-liguria-osm-nozarego-molini-di-san-fruttuoso",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-nozarego-molini-di-san-fruttuoso-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-nozarego-molini-di-san-fruttuoso-route-map.jpg",
+        "imageAlt": "Route map of Nozarego to Molini di San Fruttuoso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-olmarello-monticello-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-olmarello-monticello-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-olmarello-monticello-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-olmarello-monticello-loop-route-map.jpg",
+        "imageAlt": "Route map of Monticello loop from Olmarello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-panaceto-boscaccio-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-panaceto-boscaccio-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-panaceto-boscaccio-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-panaceto-boscaccio-loop-route-map.jpg",
+        "imageAlt": "Route map of Boscaccio loop from Panaceto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-passo-di-ri-polverara",
+      "approvedReviewId": "orma-route-map-liguria-osm-passo-di-ri-polverara",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-passo-di-ri-polverara-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-passo-di-ri-polverara-route-map.jpg",
+        "imageAlt": "Route map of Passo di Ri to Polverara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-piazza-case-ghiara",
+      "approvedReviewId": "orma-route-map-liguria-osm-piazza-case-ghiara",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-piazza-case-ghiara-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-piazza-case-ghiara-route-map.jpg",
+        "imageAlt": "Route map of Piazza to Case Ghiara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-pietre-rosse-rovereto",
+      "approvedReviewId": "orma-route-map-liguria-osm-pietre-rosse-rovereto",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-pietre-rosse-rovereto-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-pietre-rosse-rovereto-route-map.jpg",
+        "imageAlt": "Route map of Pietre Rosse to Rovereto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-ponteacqua-fumeri",
+      "approvedReviewId": "orma-route-map-liguria-osm-ponteacqua-fumeri",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-ponteacqua-fumeri-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-ponteacqua-fumeri-route-map.jpg",
+        "imageAlt": "Route map of Ponteacqua to Fumeri: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-ponterosso-torre",
+      "approvedReviewId": "orma-route-map-liguria-osm-ponterosso-torre",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-ponterosso-torre-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-ponterosso-torre-route-map.jpg",
+        "imageAlt": "Route map of Ponterosso to Torre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-quaratica-porcale-superiore",
+      "approvedReviewId": "orma-route-map-liguria-osm-quaratica-porcale-superiore",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-quaratica-porcale-superiore-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-quaratica-porcale-superiore-route-map.jpg",
+        "imageAlt": "Route map of Quaratica to Porcale Superiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-rebocco-sant-anna",
+      "approvedReviewId": "orma-route-map-liguria-osm-rebocco-sant-anna",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-rebocco-sant-anna-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-rebocco-sant-anna-route-map.jpg",
+        "imageAlt": "Route map of Rebocco to Sant’Anna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-recco-sant-uberto",
+      "approvedReviewId": "orma-route-map-liguria-osm-recco-sant-uberto",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-recco-sant-uberto-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-recco-sant-uberto-route-map.jpg",
+        "imageAlt": "Route map of Recco to Sant’Uberto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-romito-magra-san-lorenzo",
+      "approvedReviewId": "orma-route-map-liguria-osm-romito-magra-san-lorenzo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-romito-magra-san-lorenzo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-romito-magra-san-lorenzo-route-map.jpg",
+        "imageAlt": "Route map of Romito Magra to San Lorenzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-s-anna-ponte-negrone",
+      "approvedReviewId": "orma-route-map-liguria-osm-s-anna-ponte-negrone",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-s-anna-ponte-negrone-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-s-anna-ponte-negrone-route-map.jpg",
+        "imageAlt": "Route map of S. Anna to Ponte Negrone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-benedetto-beverino-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-benedetto-beverino-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-benedetto-beverino-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-benedetto-beverino-loop-route-map.jpg",
+        "imageAlt": "Route map of San Benedetto and Beverino loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-desiderio-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-desiderio-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-desiderio-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-desiderio-loop-route-map.jpg",
+        "imageAlt": "Route map of San Desiderio loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-giacomo-costigliolo",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-giacomo-costigliolo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-giacomo-costigliolo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-giacomo-costigliolo-route-map.jpg",
+        "imageAlt": "Route map of San Giacomo to Costigliolo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-giacomo-san-salvatore",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-giacomo-san-salvatore",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-giacomo-san-salvatore-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-giacomo-san-salvatore-route-map.jpg",
+        "imageAlt": "Route map of San Giacomo to San Salvatore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-lorenzo-cambia",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-lorenzo-cambia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-lorenzo-cambia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-lorenzo-cambia-route-map.jpg",
+        "imageAlt": "Route map of San Lorenzo to Cambia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-lorenzo-della-costa-sella-gaixella",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-lorenzo-della-costa-sella-gaixella",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-lorenzo-della-costa-sella-gaixella-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-lorenzo-della-costa-sella-gaixella-route-map.jpg",
+        "imageAlt": "Route map of San Lorenzo della Costa to Sella Gaixella: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-nicolo-castellaro-loop",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-nicolo-castellaro-loop",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-nicolo-castellaro-loop-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-nicolo-castellaro-loop-route-map.jpg",
+        "imageAlt": "Route map of Castellaro loop from San Nicolò: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-rocco-passo-del-barbiere",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-rocco-passo-del-barbiere",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-rocco-passo-del-barbiere-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-rocco-passo-del-barbiere-route-map.jpg",
+        "imageAlt": "Route map of San Rocco to Passo del Barbiere: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-sant-eusebio-forte-ratti",
+      "approvedReviewId": "orma-route-map-liguria-osm-sant-eusebio-forte-ratti",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-sant-eusebio-forte-ratti-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-sant-eusebio-forte-ratti-route-map.jpg",
+        "imageAlt": "Route map of Sant’Eusebio to Forte Ratti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-santa-margherita-ligure-pietre-strette",
+      "approvedReviewId": "orma-route-map-liguria-osm-santa-margherita-ligure-pietre-strette",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-santa-margherita-ligure-pietre-strette-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-santa-margherita-ligure-pietre-strette-route-map.jpg",
+        "imageAlt": "Route map of Santa Margherita Ligure to Pietre Strette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-santo-stefano-al-mare-costa-dell-omo",
+      "approvedReviewId": "orma-route-map-liguria-osm-santo-stefano-al-mare-costa-dell-omo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-santo-stefano-al-mare-costa-dell-omo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-santo-stefano-al-mare-costa-dell-omo-route-map.jpg",
+        "imageAlt": "Route map of Santo Stefano al Mare to Costa dell’Omo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-santo-stefano-d-aveto-monte-roncalla",
+      "approvedReviewId": "orma-route-map-liguria-osm-santo-stefano-d-aveto-monte-roncalla",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-santo-stefano-d-aveto-monte-roncalla-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-santo-stefano-d-aveto-monte-roncalla-route-map.jpg",
+        "imageAlt": "Route map of Santo Stefano d’Aveto to Monte Roncalla: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+      "approvedReviewId": "orma-route-map-liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-santo-stefano-d-aveto-passo-della-roncalla-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-santo-stefano-d-aveto-passo-della-roncalla-route-map.jpg",
+        "imageAlt": "Route map of Santo Stefano d’Aveto to Passo della Roncalla: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-santuario-dell-acquasanta-pietra-di-issel",
+      "approvedReviewId": "orma-route-map-liguria-osm-santuario-dell-acquasanta-pietra-di-issel",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-santuario-dell-acquasanta-pietra-di-issel-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-santuario-dell-acquasanta-pietra-di-issel-route-map.jpg",
+        "imageAlt": "Route map of Santuario dell’Acquasanta to Pietra di Issel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-teglia-cancello-dell-avvocato",
+      "approvedReviewId": "orma-route-map-liguria-osm-teglia-cancello-dell-avvocato",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-teglia-cancello-dell-avvocato-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-teglia-cancello-dell-avvocato-route-map.jpg",
+        "imageAlt": "Route map of Teglia to Cancello dell’Avvocato: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-termine-di-roverano-carrodano-inferiore",
+      "approvedReviewId": "orma-route-map-liguria-osm-termine-di-roverano-carrodano-inferiore",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-termine-di-roverano-carrodano-inferiore-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-termine-di-roverano-carrodano-inferiore-route-map.jpg",
+        "imageAlt": "Route map of Termine di Roverano to Carrodano Inferiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-terrizzo-forte-cavour",
+      "approvedReviewId": "orma-route-map-liguria-osm-terrizzo-forte-cavour",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-terrizzo-forte-cavour-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-terrizzo-forte-cavour-route-map.jpg",
+        "imageAlt": "Route map of Terrizzo to Forte Cavour: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-tonno-monte-buio",
+      "approvedReviewId": "orma-route-map-liguria-osm-tonno-monte-buio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-tonno-monte-buio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-tonno-monte-buio-route-map.jpg",
+        "imageAlt": "Route map of Tonno to Monte Buio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-tuvo-monte-focone",
+      "approvedReviewId": "orma-route-map-liguria-osm-tuvo-monte-focone",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-tuvo-monte-focone-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-tuvo-monte-focone-route-map.jpg",
+        "imageAlt": "Route map of Tuvo to Monte Focone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-valdipino-ponzo",
+      "approvedReviewId": "orma-route-map-liguria-osm-valdipino-ponzo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-valdipino-ponzo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-valdipino-ponzo-route-map.jpg",
+        "imageAlt": "Route map of Valdipino to Ponzò: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-valle-di-malacqua-foce-di-lavaggio",
+      "approvedReviewId": "orma-route-map-liguria-osm-valle-di-malacqua-foce-di-lavaggio",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-valle-di-malacqua-foce-di-lavaggio-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-valle-di-malacqua-foce-di-lavaggio-route-map.jpg",
+        "imageAlt": "Route map of Valle di Malacqua to Foce di Lavaggio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-vallesanta-colletto",
+      "approvedReviewId": "orma-route-map-liguria-osm-vallesanta-colletto",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-vallesanta-colletto-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-vallesanta-colletto-route-map.jpg",
+        "imageAlt": "Route map of Vallesanta to Colletto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-vara-pie-di-foce",
+      "approvedReviewId": "orma-route-map-liguria-osm-vara-pie-di-foce",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-vara-pie-di-foce-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-vara-pie-di-foce-route-map.jpg",
+        "imageAlt": "Route map of Vara to Pie’ di Foce: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-velva-cottarzo",
+      "approvedReviewId": "orma-route-map-liguria-osm-velva-cottarzo",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-velva-cottarzo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-velva-cottarzo-route-map.jpg",
+        "imageAlt": "Route map of Velva to Cottarzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-velva-monte-pietra-di-vasca-west-side",
+      "approvedReviewId": "orma-route-map-liguria-osm-velva-monte-pietra-di-vasca-west-side",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-velva-monte-pietra-di-vasca-west-side-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-velva-monte-pietra-di-vasca-west-side-route-map.jpg",
+        "imageAlt": "Route map of Velva to Monte Pietra di Vasca (west side): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-venere-azzurra-pugliola",
+      "approvedReviewId": "orma-route-map-liguria-osm-venere-azzurra-pugliola",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-venere-azzurra-pugliola-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-venere-azzurra-pugliola-route-map.jpg",
+        "imageAlt": "Route map of Venere Azzurra to Pugliola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-vezzola-la-debbia",
+      "approvedReviewId": "orma-route-map-liguria-osm-vezzola-la-debbia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-vezzola-la-debbia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-vezzola-la-debbia-route-map.jpg",
+        "imageAlt": "Route map of Vezzola to La Debbia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-volastra-case-pianca",
+      "approvedReviewId": "orma-route-map-liguria-osm-volastra-case-pianca",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-volastra-case-pianca-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-volastra-case-pianca-route-map.jpg",
+        "imageAlt": "Route map of Volastra to Case Pianca: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-zanego-ameglia",
+      "approvedReviewId": "orma-route-map-liguria-osm-zanego-ameglia",
+      "approvedAt": "2026-12-12T10:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-zanego-ameglia-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-zanego-ameglia-route-map.jpg",
+        "imageAlt": "Route map of Zanego to Ameglia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-portofino-vetta-paraggi-loop",
       "approvedReviewId": "mapillary-liguria-portofino-vetta-paraggi-loop-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",

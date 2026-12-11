@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-venere-azzurra-pugliola",
+  "distanceKm": 1.8,
+  "ascentM": 91,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 8
+    },
+    {
+      "km": 0.1,
+      "elev": 14
+    },
+    {
+      "km": 0.3,
+      "elev": 21
+    },
+    {
+      "km": 0.4,
+      "elev": 45
+    },
+    {
+      "km": 0.5,
+      "elev": 71
+    },
+    {
+      "km": 0.7,
+      "elev": 91
+    },
+    {
+      "km": 0.8,
+      "elev": 101
+    },
+    {
+      "km": 0.9,
+      "elev": 103
+    },
+    {
+      "km": 1.1,
+      "elev": 91
+    },
+    {
+      "km": 1.2,
+      "elev": 74
+    },
+    {
+      "km": 1.3,
+      "elev": 48
+    },
+    {
+      "km": 1.5,
+      "elev": 23
+    },
+    {
+      "km": 1.6,
+      "elev": 14
+    },
+    {
+      "km": 1.8,
+      "elev": 9
+    }
+  ]
+}

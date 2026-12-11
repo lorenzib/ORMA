@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-terrizzo-forte-cavour",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.07,
+    "ascentM": 163,
+    "highestPointM": 173,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.047666,
+    "lng": 9.846783,
+    "label": "Terrizzo, where path 511 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km of path 511 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Terrizzo to Forte Cavour": "Da Terrizzo al Forte Cavour",
+    "Terrizzo, where path 511 starts": "Terrizzo, dove parte il sentiero 511",
+    "About 0.9 km of path 511 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,9 km del sentiero 511 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

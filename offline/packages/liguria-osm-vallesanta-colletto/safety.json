@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-vallesanta-colletto",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.41,
+    "ascentM": 479,
+    "highestPointM": 464,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.172988,
+    "lng": 9.603676,
+    "label": "Vallesanta, where path 671 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vallesanta to Colletto": "Da Vallesanta a Colletto",
+    "Vallesanta, where path 671 starts": "Vallesanta, dove parte il sentiero 671",
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 120 m): lì tieni il cane al guinzaglio corto."
+  }
+}

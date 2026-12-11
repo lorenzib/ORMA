@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-ciappo-dei-ceci-calvisio",
+  "distanceKm": 6.9,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 123
+    },
+    {
+      "km": 0.5,
+      "elev": 171
+    },
+    {
+      "km": 1.1,
+      "elev": 180
+    },
+    {
+      "km": 1.6,
+      "elev": 259
+    },
+    {
+      "km": 2.1,
+      "elev": 288
+    },
+    {
+      "km": 2.6,
+      "elev": 293
+    },
+    {
+      "km": 3.2,
+      "elev": 312
+    },
+    {
+      "km": 3.5,
+      "elev": 325
+    },
+    {
+      "km": 3.6,
+      "elev": 316
+    },
+    {
+      "km": 4.1,
+      "elev": 305
+    },
+    {
+      "km": 4.6,
+      "elev": 279
+    },
+    {
+      "km": 5.2,
+      "elev": 261
+    },
+    {
+      "km": 5.7,
+      "elev": 190
+    },
+    {
+      "km": 6.2,
+      "elev": 168
+    },
+    {
+      "km": 6.7,
+      "elev": 129
+    },
+    {
+      "km": 6.9,
+      "elev": 123
+    }
+  ]
+}

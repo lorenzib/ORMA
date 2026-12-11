@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.59,
+    "ascentM": 574,
+    "highestPointM": 1591,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.547632,
+    "lng": 9.451028,
+    "label": "Santo Stefano d’Aveto, where path 309 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.4 km of path 309 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 290 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santo Stefano d’Aveto to Passo della Roncalla": "Da Santo Stefano d’Aveto al Passo della Roncalla",
+    "Santo Stefano d’Aveto, where path 309 starts": "Santo Stefano d’Aveto, dove parte il sentiero 309",
+    "About 1.4 km of path 309 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,4 km del sentiero 309 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 290 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 290 m): lì tieni il cane al guinzaglio corto."
+  }
+}

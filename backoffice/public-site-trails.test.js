@@ -710,8 +710,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1232 and 1230 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    expect(catalogue).toHaveLength(1232);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1230);
   });
 
   test('requires the artwork the public trail page needs',()=>{

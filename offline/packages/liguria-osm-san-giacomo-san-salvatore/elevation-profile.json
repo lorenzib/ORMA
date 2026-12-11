@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-giacomo-san-salvatore",
+  "distanceKm": 4.8,
+  "ascentM": 518,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 26
+    },
+    {
+      "km": 0.4,
+      "elev": 93
+    },
+    {
+      "km": 0.7,
+      "elev": 171
+    },
+    {
+      "km": 1.1,
+      "elev": 242
+    },
+    {
+      "km": 1.5,
+      "elev": 266
+    },
+    {
+      "km": 1.8,
+      "elev": 356
+    },
+    {
+      "km": 2.2,
+      "elev": 482
+    },
+    {
+      "km": 2.4,
+      "elev": 522
+    },
+    {
+      "km": 2.5,
+      "elev": 514
+    },
+    {
+      "km": 2.8,
+      "elev": 392
+    },
+    {
+      "km": 3.2,
+      "elev": 293
+    },
+    {
+      "km": 3.6,
+      "elev": 269
+    },
+    {
+      "km": 3.9,
+      "elev": 195
+    },
+    {
+      "km": 4.3,
+      "elev": 119
+    },
+    {
+      "km": 4.7,
+      "elev": 45
+    },
+    {
+      "km": 4.8,
+      "elev": 26
+    }
+  ]
+}

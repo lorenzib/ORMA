@@ -5138,6 +5138,441 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-roncalla": {
+      "name": "Santo Stefano d’Aveto to Monte Roncalla",
+      "slug": "santo-stefano-d-aveto-to-monte-roncalla",
+      "gloss": "path 307 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Monte Roncalla, past Monte Groppo Rosso, and back the same way"
+    },
+    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
+      "name": "Santo Stefano d’Aveto to Passo della Roncalla",
+      "slug": "santo-stefano-d-aveto-to-passo-della-roncalla",
+      "gloss": "path 309 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Passo della Roncalla, and back the same way"
+    },
+    "liguria-osm-tonno-monte-buio": {
+      "name": "Tonno to Monte Buio",
+      "slug": "tonno-to-monte-buio",
+      "gloss": "path 608 from Tonno up through the woods and open slopes of the Valbrevenna to Monte Buio, past Prato del Prete, and back the same way"
+    },
+    "liguria-osm-case-palazzo-monte-croce-loop": {
+      "name": "Monte Croce loop from Case Palazzo",
+      "slug": "monte-croce-loop-from-case-palazzo",
+      "gloss": "a loop on path 241 from Case Palazzo, through the woods and open slopes of the lower Val di Vara"
+    },
+    "liguria-osm-acquasanta-passo-del-turchino": {
+      "name": "Acquasanta to Passo del Turchino",
+      "slug": "acquasanta-to-passo-del-turchino",
+      "gloss": "path 211 from Acquasanta up through the woods and open slopes of the Apennine ridge above Genoa to Passo del Turchino, and back the same way"
+    },
+    "liguria-osm-biscaccia-passo-del-turchino": {
+      "name": "Biscaccia to Passo del Turchino",
+      "slug": "biscaccia-to-passo-del-turchino",
+      "gloss": "path 243C from Biscaccia up through the woods and open slopes of the Apennine ridge above Genoa to Passo del Turchino, and back the same way"
+    },
+    "liguria-osm-olmarello-monticello-loop": {
+      "name": "Monticello loop from Olmarello",
+      "slug": "monticello-loop-from-olmarello",
+      "gloss": "a loop on path 304 from Olmarello, through the woods and open slopes of the hills of the Val di Magra"
+    },
+    "liguria-osm-bastremoli-sella-del-monte-croce": {
+      "name": "Bastremoli to Sella del Monte Croce",
+      "slug": "bastremoli-to-sella-del-monte-croce",
+      "gloss": "path 265 from Bastremoli up through the woods and open slopes of the lower Val di Vara to Sella del Monte Croce, and back the same way"
+    },
+    "liguria-osm-bovecchio-baccadore": {
+      "name": "Bovecchio to Baccadore",
+      "slug": "bovecchio-to-baccadore",
+      "gloss": "path 555C from Bovecchio up through the woods and open slopes of the lower Val di Vara to Baccadore, and back the same way"
+    },
+    "liguria-osm-velva-monte-pietra-di-vasca-west-side": {
+      "name": "Velva to Monte Pietra di Vasca (west side)",
+      "slug": "velva-to-monte-pietra-di-vasca-west-side",
+      "gloss": "path 419 from Velva up through the woods and open slopes of the hills behind Moneglia to Monte Pietra di Vasca (west side), and back the same way"
+    },
+    "liguria-osm-san-giacomo-costigliolo": {
+      "name": "San Giacomo to Costigliolo",
+      "slug": "san-giacomo-to-costigliolo",
+      "gloss": "path 427 from San Giacomo up through the woods and open slopes of the hills above the Tigullio to Costigliolo, and back the same way"
+    },
+    "liguria-osm-valle-di-malacqua-foce-di-lavaggio": {
+      "name": "Valle di Malacqua to Foce di Lavaggio",
+      "slug": "valle-di-malacqua-to-foce-di-lavaggio",
+      "gloss": "path 676 from Valle di Malacqua up through the woods and open slopes of the coast and hills of the Riviera spezzina to Foce di Lavaggio, and back the same way"
+    },
+    "liguria-osm-recco-sant-uberto": {
+      "name": "Recco to Sant’Uberto",
+      "slug": "recco-to-sant-uberto",
+      "gloss": "path 412 from Recco up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Sant’Uberto, past Chiesa dell’Ascensione, and back the same way"
+    },
+    "liguria-osm-tuvo-monte-focone": {
+      "name": "Tuvo to Monte Focone",
+      "slug": "tuvo-to-monte-focone",
+      "gloss": "path 571 from Tuvo up through the woods and open slopes of the coast and hills of the Riviera spezzina to Monte Focone, and back the same way"
+    },
+    "liguria-osm-vallesanta-colletto": {
+      "name": "Vallesanta to Colletto",
+      "slug": "vallesanta-to-colletto",
+      "gloss": "path 671 from Vallesanta up through the woods and open slopes of the coast and hills of the Riviera spezzina to Colletto, and back the same way"
+    },
+    "liguria-osm-santa-margherita-ligure-pietre-strette": {
+      "name": "Santa Margherita Ligure to Pietre Strette",
+      "slug": "santa-margherita-ligure-to-pietre-strette",
+      "gloss": "path 106 from Santa Margherita Ligure up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Pietre Strette, and back the same way"
+    },
+    "liguria-osm-caffarella-scorticata": {
+      "name": "Caffarella to Scorticata",
+      "slug": "caffarella-to-scorticata",
+      "gloss": "path 240C from Caffarella across through the woods and open slopes of the Val Polcevera hills to Scorticata, and back the same way"
+    },
+    "liguria-osm-ponterosso-torre": {
+      "name": "Ponterosso to Torre",
+      "slug": "ponterosso-to-torre",
+      "gloss": "path 208C from Ponterosso up through the woods and open slopes of the Val Polcevera to Torre, and back the same way"
+    },
+    "liguria-osm-dosso-foce-di-dosso-loop": {
+      "name": "Foce di Dosso loop from Dosso",
+      "slug": "foce-di-dosso-loop-from-dosso",
+      "gloss": "a loop on path 675 from Dosso - Foce di Dosso, through the woods and open slopes of the coast and hills of the Riviera spezzina"
+    },
+    "liguria-osm-teglia-cancello-dell-avvocato": {
+      "name": "Teglia to Cancello dell’Avvocato",
+      "slug": "teglia-to-cancello-dell-avvocato",
+      "gloss": "path 306 from Teglia up through the woods and open slopes of the hills above Genoa to Cancello dell’Avvocato, and back the same way"
+    },
+    "liguria-osm-san-lorenzo-della-costa-sella-gaixella": {
+      "name": "San Lorenzo della Costa to Sella Gaixella",
+      "slug": "san-lorenzo-della-costa-to-sella-gaixella",
+      "gloss": "path 111 from San Lorenzo della Costa up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Sella Gaixella, and back the same way"
+    },
+    "liguria-osm-quaratica-porcale-superiore": {
+      "name": "Quaratica to Porcale Superiore",
+      "slug": "quaratica-to-porcale-superiore",
+      "gloss": "path 565 from Quaratica across through the woods and open slopes of the lower Val di Vara to Porcale Superiore, and back the same way"
+    },
+    "liguria-osm-santo-stefano-al-mare-costa-dell-omo": {
+      "name": "Santo Stefano al Mare to Costa dell’Omo",
+      "slug": "santo-stefano-al-mare-to-costa-dell-omo",
+      "gloss": "path 215C from Santo Stefano al Mare up through the woods and open slopes of the hills above the Riviera dei Fiori to Costa dell’Omo, past Terzorio, and back the same way"
+    },
+    "liguria-osm-nozarego-molini-di-san-fruttuoso": {
+      "name": "Nozarego to Molini di San Fruttuoso",
+      "slug": "nozarego-to-molini-di-san-fruttuoso",
+      "gloss": "path 110 from Nozarego up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Molini di San Fruttuoso, and back the same way"
+    },
+    "liguria-osm-ponteacqua-fumeri": {
+      "name": "Ponteacqua to Fumeri",
+      "slug": "ponteacqua-to-fumeri",
+      "gloss": "path 205C from Ponteacqua up through the woods and open slopes of the Val Polcevera to Fumeri, past Monte, and back the same way"
+    },
+    "liguria-osm-apricale-perinaldo": {
+      "name": "Apricale to Perinaldo",
+      "slug": "apricale-to-perinaldo",
+      "gloss": "path 196C from Apricale up through the woods and open slopes of the hills behind Bordighera to Perinaldo, and back the same way"
+    },
+    "liguria-osm-ciappo-dei-ceci-calvisio": {
+      "name": "Ciappo dei Ceci to Calvisio",
+      "slug": "ciappo-dei-ceci-to-calvisio",
+      "gloss": "path 419 from Ciappo dei Ceci up through the woods and open slopes of the Finalese to Calvisio, past Casa Del Vacchè, and back the same way"
+    },
+    "liguria-osm-mezzema-sella-crocetta": {
+      "name": "Mezzema to Sella Crocetta",
+      "slug": "mezzema-to-sella-crocetta",
+      "gloss": "path 641 from Mezzema across through the woods and open slopes of the hills behind Moneglia to Sella Crocetta, and back the same way"
+    },
+    "liguria-osm-le-grazie-la-martina": {
+      "name": "Le Grazie to La Martina",
+      "slug": "le-grazie-to-la-martina",
+      "gloss": "path 516 from Le Grazie up through the woods and open slopes of the hills of the Gulf of La Spezia to La Martina, past Forte Muzzerone, and back the same way"
+    },
+    "liguria-osm-rebocco-sant-anna": {
+      "name": "Rebocco to Sant’Anna",
+      "slug": "rebocco-to-sant-anna",
+      "gloss": "path 521 from Rebocco up through the woods and open slopes of the hills of the Gulf of La Spezia to Sant’Anna, past Maggiano and S. Anna, and back the same way"
+    },
+    "liguria-osm-luceto-pian-del-pero-loop": {
+      "name": "Pian del Pero loop from Luceto",
+      "slug": "pian-del-pero-loop-from-luceto",
+      "gloss": "a loop on the waymarked path from Luceto, through the woods and open slopes of the hills above Albisola"
+    },
+    "liguria-osm-arenzano-sentiero-inglesi-loop": {
+      "name": "Sentiero degli Inglesi loop from Arenzano",
+      "slug": "sentiero-degli-inglesi-loop-arenzano",
+      "gloss": "a loop on path 123 from Arenzano, through the woods and open slopes of the hills above Arenzano"
+    },
+    "liguria-osm-montale-san-gottardo": {
+      "name": "Montale to San Gottardo",
+      "slug": "montale-to-san-gottardo",
+      "gloss": "path 670 from Montale down through the woods and open slopes of the coast and hills of the Riviera spezzina to San Gottardo, and back the same way"
+    },
+    "liguria-osm-il-piano-case-villano": {
+      "name": "Il Piano to Case Villano",
+      "slug": "il-piano-to-case-villano",
+      "gloss": "path 513 from Il Piano across through the woods and open slopes of the hills of the Gulf of La Spezia to Case Villano, and back the same way"
+    },
+    "liguria-osm-zanego-ameglia": {
+      "name": "Zanego to Ameglia",
+      "slug": "zanego-to-ameglia",
+      "gloss": "path 424 from Zanego down through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Ameglia, and back the same way"
+    },
+    "liguria-osm-romito-magra-san-lorenzo": {
+      "name": "Romito Magra to San Lorenzo",
+      "slug": "romito-magra-to-san-lorenzo",
+      "gloss": "path 415 from Romito Magra up through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to San Lorenzo, and back the same way"
+    },
+    "liguria-osm-s-anna-ponte-negrone": {
+      "name": "S. Anna to Ponte Negrone",
+      "slug": "s-anna-to-ponte-negrone",
+      "gloss": "path 120 from S. Anna across through the woods and open slopes of the hills above Arenzano to Ponte Negrone, past Motta, and back the same way"
+    },
+    "liguria-osm-deiva-marina-sughere-loop": {
+      "name": "Anello delle Sughere from Deiva Marina",
+      "slug": "anello-delle-sughere-deiva-marina",
+      "gloss": "path 642 from Deiva Marina across through the woods and open slopes of the coast and hills of the Riviera spezzina to Deiva Marina, and back the same way"
+    },
+    "liguria-osm-venere-azzurra-pugliola": {
+      "name": "Venere Azzurra to Pugliola",
+      "slug": "venere-azzurra-to-pugliola",
+      "gloss": "path 458 from Venere Azzurra up through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Pugliola, and back the same way"
+    },
+    "liguria-osm-calizzano-fonte-della-greppia": {
+      "name": "Calizzano to Fonte della Greppia",
+      "slug": "calizzano-to-fonte-della-greppia",
+      "gloss": "path 359C from Calizzano up through the woods and open slopes of the upper Val Bormida to Fonte della Greppia, and back the same way"
+    },
+    "liguria-osm-casa-alpe-lungo-borsa": {
+      "name": "Casa Alpe to Lungo Borsa",
+      "slug": "casa-alpe-to-lungo-borsa",
+      "gloss": "path 618C from Casa Alpe up through the woods and open slopes of the upper Val di Vara to Lungo Borsa, and back the same way"
+    },
+    "liguria-osm-molino-i-boschi-vezzanelli": {
+      "name": "Molino i Boschi to Vezzanelli",
+      "slug": "molino-i-boschi-to-vezzanelli",
+      "gloss": "path 137 from Molino i Boschi up through the woods and open slopes of the Val di Vara to Vezzanelli, and back the same way"
+    },
+    "liguria-osm-cravasco-via-mea-pizzo-guercio": {
+      "name": "Cravasco (Via Mea) to Pizzo Guercio",
+      "slug": "cravasco-via-mea-to-pizzo-guercio",
+      "gloss": "path 235 from Cravasco (Via Mea) up through the woods and open slopes of the Val Polcevera hills to Pizzo Guercio, and back the same way"
+    },
+    "liguria-osm-panaceto-boscaccio-loop": {
+      "name": "Boscaccio loop from Panaceto",
+      "slug": "boscaccio-loop-from-panaceto",
+      "gloss": "a loop on path 658 from Panaceto, through the woods and open slopes of the coast and hills of the Riviera spezzina"
+    },
+    "liguria-osm-cascina-veirera-rossiglione": {
+      "name": "Cascina Veirera to Rossiglione",
+      "slug": "cascina-veirera-to-rossiglione",
+      "gloss": "path 124 from Cascina Veirera up through the woods and open slopes of the Apennine ridge above Genoa to Rossiglione, past Cascina Marinetti, and back the same way"
+    },
+    "liguria-osm-sant-eusebio-forte-ratti": {
+      "name": "Sant’Eusebio to Forte Ratti",
+      "slug": "sant-eusebio-to-forte-ratti",
+      "gloss": "path 415 from Sant’Eusebio up through the woods and open slopes of the hills above Genoa to Forte Ratti, and back the same way"
+    },
+    "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
+      "name": "Santuario dell’Acquasanta to Pietra di Issel",
+      "slug": "santuario-dell-acquasanta-to-pietra-di-issel",
+      "gloss": "path 229 from Santuario dell’Acquasanta up through the woods and open slopes of the Apennine ridge above Genoa to Pietra di Issel, and back the same way"
+    },
+    "liguria-osm-san-giacomo-san-salvatore": {
+      "name": "San Giacomo to San Salvatore",
+      "slug": "san-giacomo-to-san-salvatore",
+      "gloss": "path 424 from San Giacomo up through the woods and open slopes of the hills above the Tigullio to San Salvatore, and back the same way"
+    },
+    "liguria-osm-vezzola-la-debbia": {
+      "name": "Vezzola to La Debbia",
+      "slug": "vezzola-to-la-debbia",
+      "gloss": "path 135C from Vezzola across through the woods and open slopes of the Val di Vara to La Debbia, and back the same way"
+    },
+    "liguria-osm-san-desiderio-loop": {
+      "name": "San Desiderio loop",
+      "slug": "san-desiderio-loop",
+      "gloss": "a loop on path 414 from San Desiderio, past Pomà, through the woods and open slopes of the hills above Genoa"
+    },
+    "liguria-osm-casun-du-rissu-case-luxiata": {
+      "name": "Casun du Rissu to Case Luxiata",
+      "slug": "casun-du-rissu-to-case-luxiata",
+      "gloss": "path 621C from Casun du Rissu across through the woods and open slopes of the coast and hills of the Riviera spezzina to Case Luxiata, and back the same way"
+    },
+    "liguria-osm-madonna-di-reggio-san-bernardino": {
+      "name": "Madonna di Reggio to San Bernardino",
+      "slug": "madonna-di-reggio-to-san-bernardino",
+      "gloss": "path 581 from Madonna di Reggio across through the woods and open slopes of the Cinque Terre to San Bernardino, and back the same way"
+    },
+    "liguria-osm-corvara-sant-anna": {
+      "name": "Corvara to Sant’Anna",
+      "slug": "corvara-to-sant-anna",
+      "gloss": "path 562 from Corvara up through the woods and open slopes of the lower Val di Vara to Sant’Anna, and back the same way"
+    },
+    "liguria-osm-volastra-case-pianca": {
+      "name": "Volastra to Case Pianca",
+      "slug": "volastra-to-case-pianca",
+      "gloss": "path 586 from Volastra across through the woods and open slopes of the Cinque Terre to Case Pianca, and back the same way"
+    },
+    "liguria-osm-marola-cave-del-piano": {
+      "name": "Marola to Cave del Piano",
+      "slug": "marola-to-cave-del-piano",
+      "gloss": "path 529 from Marola up through the woods and open slopes of the hills of the Gulf of La Spezia to Cave del Piano, and back the same way"
+    },
+    "liguria-osm-molino-del-piano-vallecchia": {
+      "name": "Molino del Piano to Vallecchia",
+      "slug": "molino-del-piano-to-vallecchia",
+      "gloss": "path 302 from Molino del Piano up through the woods and open slopes of the hills of the Val di Magra to Vallecchia, past Molino Dogliotti, Marciano and Orbagnano, and back the same way"
+    },
+    "liguria-osm-velva-cottarzo": {
+      "name": "Velva to Cottarzo",
+      "slug": "velva-to-cottarzo",
+      "gloss": "path 409C from Velva down through the woods and open slopes of the hills behind Moneglia to Cottarzo, and back the same way"
+    },
+    "liguria-osm-dolcina-alta-costa-secca": {
+      "name": "Dolcina Alta to Costa Secca",
+      "slug": "dolcina-alta-to-costa-secca",
+      "gloss": "path 113 from Dolcina Alta up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Costa Secca, and back the same way"
+    },
+    "liguria-osm-levanto-colla-dei-bagari": {
+      "name": "Levanto to Colla dei Bagari",
+      "slug": "levanto-to-colla-dei-bagari",
+      "gloss": "path 573 from Levanto up through the woods and open slopes of the coast and hills of the Riviera spezzina to Colla dei Bagari, and back the same way"
+    },
+    "liguria-osm-san-benedetto-beverino-loop": {
+      "name": "San Benedetto and Beverino loop",
+      "slug": "san-benedetto-beverino-loop",
+      "gloss": "a loop on path 240 from San Benedetto, past Debbio and Cima del Perdono, through the woods and open slopes of the lower Val di Vara"
+    },
+    "liguria-osm-san-lorenzo-cambia": {
+      "name": "San Lorenzo to Cambia",
+      "slug": "san-lorenzo-to-cambia",
+      "gloss": "path 417 from San Lorenzo down through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Cambia, and back the same way"
+    },
+    "liguria-osm-la-serra-campo-di-gia": {
+      "name": "La Serra to Campo di Già",
+      "slug": "la-serra-to-campo-di-gia",
+      "gloss": "path 426 from La Serra up through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets to Campo di Già, and back the same way"
+    },
+    "liguria-osm-passo-di-ri-polverara": {
+      "name": "Passo di Ri to Polverara",
+      "slug": "passo-di-ri-to-polverara",
+      "gloss": "path 241C from Passo di Ri down through the woods and open slopes of the lower Val di Vara to Polverara, and back the same way"
+    },
+    "liguria-osm-il-frate-monte-croci": {
+      "name": "Il Frate to Monte Croci",
+      "slug": "il-frate-to-monte-croci",
+      "gloss": "path 108C from Il Frate up through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Monte Croci, and back the same way"
+    },
+    "liguria-osm-calvisio-colla-magnone": {
+      "name": "Calvisio to Colla Magnone",
+      "slug": "calvisio-to-colla-magnone",
+      "gloss": "path 421 from Calvisio up through the woods and open slopes of the Finalese to Colla Magnone, past Val Ponci, and back the same way"
+    },
+    "liguria-osm-la-piana-la-madonnetta": {
+      "name": "La Piana to La Madonnetta",
+      "slug": "la-piana-to-la-madonnetta",
+      "gloss": "path 630C from La Piana up through the woods and open slopes of the coast and hills of the Riviera spezzina to La Madonnetta, and back the same way"
+    },
+    "liguria-osm-valdipino-ponzo": {
+      "name": "Valdipino to Ponzò",
+      "slug": "valdipino-to-ponzo",
+      "gloss": "path 561C from Valdipino up through the woods and open slopes of the lower Val di Vara to Ponzò, and back the same way"
+    },
+    "liguria-osm-termine-di-roverano-carrodano-inferiore": {
+      "name": "Termine di Roverano to Carrodano Inferiore",
+      "slug": "termine-di-roverano-to-carrodano-inferiore",
+      "gloss": "path 546C from Termine di Roverano up through the woods and open slopes of the coast and hills of the Riviera spezzina to Carrodano Inferiore, and back the same way"
+    },
+    "liguria-osm-vara-pie-di-foce": {
+      "name": "Vara to Pie’ di Foce",
+      "slug": "vara-to-pie-di-foce",
+      "gloss": "path 262 from Vara down through the woods and open slopes of the lower Val di Vara to Pie’ di Foce, and back the same way"
+    },
+    "liguria-osm-ghiaia-costa": {
+      "name": "Ghiaia to Costa",
+      "slug": "ghiaia-to-costa",
+      "gloss": "path 652 from Ghiaia up through the woods and open slopes of the coast and hills of the Riviera spezzina to Costa, and back the same way"
+    },
+    "liguria-osm-bonassola-montaretto": {
+      "name": "Bonassola to Montaretto",
+      "slug": "bonassola-to-montaretto",
+      "gloss": "path 661 from Bonassola up through the woods and open slopes of the coast and hills of the Riviera spezzina to Montaretto, and back the same way"
+    },
+    "liguria-osm-forte-crocetta-torre-di-granarolo": {
+      "name": "Forte Crocetta to Torre di Granarolo",
+      "slug": "forte-crocetta-to-torre-di-granarolo",
+      "gloss": "path 304C from Forte Crocetta up through the woods and open slopes of the hills above Genoa to Torre di Granarolo, and back the same way"
+    },
+    "liguria-osm-casali-masso": {
+      "name": "Casali to Masso",
+      "slug": "casali-to-masso",
+      "gloss": "path 408C from Casali up through the woods and open slopes of the hills behind Moneglia to Masso, and back the same way"
+    },
+    "liguria-osm-montemarcello-monte-marana-loop": {
+      "name": "Monte Marana loop from Montemarcello",
+      "slug": "monte-marana-loop-from-montemarcello",
+      "gloss": "a loop on path 423 from Montemarcello, through the woods and open slopes of the Montemarcello promontory and the Gulf of Poets"
+    },
+    "liguria-osm-airole-fanghetto": {
+      "name": "Airole to Fanghetto",
+      "slug": "airole-to-fanghetto",
+      "gloss": "path 111 from Airole across through the woods and open slopes of the lower Val Roia to Fanghetto, and back the same way"
+    },
+    "liguria-osm-fezzano-case-villano": {
+      "name": "Fezzano to Case Villano",
+      "slug": "fezzano-to-case-villano",
+      "gloss": "path 512 from Fezzano up through the woods and open slopes of the hills of the Gulf of La Spezia to Case Villano, and back the same way"
+    },
+    "liguria-osm-pietre-rosse-rovereto": {
+      "name": "Pietre Rosse to Rovereto",
+      "slug": "pietre-rosse-to-rovereto",
+      "gloss": "path 654 from Pietre Rosse up through the woods and open slopes of the coast and hills of the Riviera spezzina to Rovereto, and back the same way"
+    },
+    "liguria-osm-la-chiappa-stra": {
+      "name": "La Chiappa to Stra",
+      "slug": "la-chiappa-to-stra",
+      "gloss": "path 223 from La Chiappa up through the woods and open slopes of the hills of the Gulf of La Spezia to Stra, and back the same way"
+    },
+    "liguria-osm-piazza-case-ghiara": {
+      "name": "Piazza to Case Ghiara",
+      "slug": "piazza-to-case-ghiara",
+      "gloss": "path 646 from Piazza down through the woods and open slopes of the coast and hills of the Riviera spezzina to Case Ghiara, and back the same way"
+    },
+    "liguria-osm-bonassola-scernio": {
+      "name": "Bonassola to Scernio",
+      "slug": "bonassola-to-scernio",
+      "gloss": "path 664 from Bonassola up through the woods and open slopes of the coast and hills of the Riviera spezzina to Scernio, and back the same way"
+    },
+    "liguria-osm-san-rocco-passo-del-barbiere": {
+      "name": "San Rocco to Passo del Barbiere",
+      "slug": "san-rocco-to-passo-del-barbiere",
+      "gloss": "path 136C from San Rocco down through the woods and open slopes of the Portofino promontory and the Golfo Paradiso to Passo del Barbiere, and back the same way"
+    },
+    "liguria-osm-terrizzo-forte-cavour": {
+      "name": "Terrizzo to Forte Cavour",
+      "slug": "terrizzo-to-forte-cavour",
+      "gloss": "path 511 from Terrizzo up through the woods and open slopes of the hills of the Gulf of La Spezia to Forte Cavour, and back the same way"
+    },
+    "liguria-osm-fornola-santa-maria": {
+      "name": "Fornola to Santa Maria",
+      "slug": "fornola-to-santa-maria",
+      "gloss": "path 201C from Fornola up through the woods and open slopes of the lower Val di Vara to Santa Maria, and back the same way"
+    },
+    "liguria-osm-carozzo-la-pieve": {
+      "name": "Carozzo to La Pieve",
+      "slug": "carozzo-to-la-pieve",
+      "gloss": "path 233 from Carozzo down through the woods and open slopes of the hills of the Gulf of La Spezia to La Pieve, and back the same way"
+    },
+    "liguria-osm-san-nicolo-castellaro-loop": {
+      "name": "Castellaro loop from San Nicolò",
+      "slug": "castellaro-loop-from-san-nicolo",
+      "gloss": "a loop on the waymarked path from Chiesa di San Nicolò, through the woods and open slopes of the hills above Albisola"
+    },
+    "liguria-osm-fondocrosa-santuario-dell-acquasanta": {
+      "name": "Fondocrosa to Santuario dell’Acquasanta",
+      "slug": "fondocrosa-to-santuario-dell-acquasanta",
+      "gloss": "path 132C from Fondocrosa up through the woods and open slopes of the Apennine ridge above Genoa to Santuario dell’Acquasanta, past Mele, and back the same way"
+    },
+    "liguria-osm-le-grazie-sant-antonio": {
+      "name": "Le Grazie to Sant’Antonio",
+      "slug": "le-grazie-to-sant-antonio",
+      "gloss": "path 518C from Le Grazie up through the woods and open slopes of the hills of the Gulf of La Spezia to Sant’Antonio, and back the same way"
     }
   }
 }

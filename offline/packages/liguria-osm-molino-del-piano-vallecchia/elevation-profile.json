@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-molino-del-piano-vallecchia",
+  "distanceKm": 11.3,
+  "ascentM": 519,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 37
+    },
+    {
+      "km": 0.9,
+      "elev": 66
+    },
+    {
+      "km": 1.7,
+      "elev": 117
+    },
+    {
+      "km": 2.6,
+      "elev": 213
+    },
+    {
+      "km": 3.4,
+      "elev": 299
+    },
+    {
+      "km": 4.3,
+      "elev": 401
+    },
+    {
+      "km": 4.5,
+      "elev": 403
+    },
+    {
+      "km": 5.1,
+      "elev": 356
+    },
+    {
+      "km": 5.9,
+      "elev": 353
+    },
+    {
+      "km": 6.7,
+      "elev": 390
+    },
+    {
+      "km": 7.6,
+      "elev": 339
+    },
+    {
+      "km": 8.5,
+      "elev": 215
+    },
+    {
+      "km": 9.3,
+      "elev": 171
+    },
+    {
+      "km": 10.2,
+      "elev": 74
+    },
+    {
+      "km": 11.1,
+      "elev": 39
+    },
+    {
+      "km": 11.2,
+      "elev": 35
+    },
+    {
+      "km": 11.3,
+      "elev": 37
+    }
+  ]
+}

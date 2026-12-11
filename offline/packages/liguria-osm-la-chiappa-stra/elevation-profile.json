@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-la-chiappa-stra",
+  "distanceKm": 2,
+  "ascentM": 134,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 53
+    },
+    {
+      "km": 0.1,
+      "elev": 52
+    },
+    {
+      "km": 0.2,
+      "elev": 57
+    },
+    {
+      "km": 0.3,
+      "elev": 75
+    },
+    {
+      "km": 0.5,
+      "elev": 96
+    },
+    {
+      "km": 0.6,
+      "elev": 122
+    },
+    {
+      "km": 0.8,
+      "elev": 155
+    },
+    {
+      "km": 0.9,
+      "elev": 181
+    },
+    {
+      "km": 1,
+      "elev": 195
+    },
+    {
+      "km": 1.1,
+      "elev": 183
+    },
+    {
+      "km": 1.2,
+      "elev": 155
+    },
+    {
+      "km": 1.4,
+      "elev": 129
+    },
+    {
+      "km": 1.5,
+      "elev": 96
+    },
+    {
+      "km": 1.7,
+      "elev": 78
+    },
+    {
+      "km": 1.8,
+      "elev": 59
+    },
+    {
+      "km": 2,
+      "elev": 52
+    }
+  ]
+}

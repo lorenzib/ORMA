@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-piazza-case-ghiara",
+  "distanceKm": 3.2,
+  "ascentM": 124,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 191
+    },
+    {
+      "km": 0.2,
+      "elev": 170
+    },
+    {
+      "km": 0.5,
+      "elev": 162
+    },
+    {
+      "km": 0.7,
+      "elev": 139
+    },
+    {
+      "km": 1,
+      "elev": 138
+    },
+    {
+      "km": 1.2,
+      "elev": 94
+    },
+    {
+      "km": 1.5,
+      "elev": 78
+    },
+    {
+      "km": 1.6,
+      "elev": 69
+    },
+    {
+      "km": 1.7,
+      "elev": 77
+    },
+    {
+      "km": 1.9,
+      "elev": 89
+    },
+    {
+      "km": 2.2,
+      "elev": 131
+    },
+    {
+      "km": 2.4,
+      "elev": 139
+    },
+    {
+      "km": 2.6,
+      "elev": 152
+    },
+    {
+      "km": 2.9,
+      "elev": 168
+    },
+    {
+      "km": 3.1,
+      "elev": 189
+    },
+    {
+      "km": 3.2,
+      "elev": 191
+    }
+  ]
+}

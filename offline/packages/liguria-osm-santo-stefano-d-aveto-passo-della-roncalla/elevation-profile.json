@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+  "distanceKm": 7.6,
+  "ascentM": 574,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.6,
+      "elev": 1079
+    },
+    {
+      "km": 1.2,
+      "elev": 1154
+    },
+    {
+      "km": 1.7,
+      "elev": 1231
+    },
+    {
+      "km": 2.3,
+      "elev": 1330
+    },
+    {
+      "km": 2.9,
+      "elev": 1450
+    },
+    {
+      "km": 3.5,
+      "elev": 1564
+    },
+    {
+      "km": 3.8,
+      "elev": 1591
+    },
+    {
+      "km": 3.9,
+      "elev": 1586
+    },
+    {
+      "km": 4.5,
+      "elev": 1503
+    },
+    {
+      "km": 5.1,
+      "elev": 1374
+    },
+    {
+      "km": 5.7,
+      "elev": 1257
+    },
+    {
+      "km": 6.2,
+      "elev": 1172
+    },
+    {
+      "km": 6.8,
+      "elev": 1103
+    },
+    {
+      "km": 7.4,
+      "elev": 1029
+    },
+    {
+      "km": 7.6,
+      "elev": 1010
+    }
+  ]
+}

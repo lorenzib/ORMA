@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-le-grazie-sant-antonio",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.65,
+    "ascentM": 57,
+    "highestPointM": 74,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.065714,
+    "lng": 9.834247,
+    "label": "Le Grazie, where path 518C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Grazie to Sant’Antonio": "Dalle Grazie a Sant’Antonio",
+    "Le Grazie, where path 518C starts": "Le Grazie, dove parte il sentiero 518C",
+    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

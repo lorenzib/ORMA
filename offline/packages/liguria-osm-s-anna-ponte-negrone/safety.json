@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-s-anna-ponte-negrone",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.79,
+    "ascentM": 209,
+    "highestPointM": 190,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.406988,
+    "lng": 8.644551,
+    "label": "S. Anna, where path 120 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km of path 120 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 260 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "S. Anna to Ponte Negrone": "Da S. Anna al Ponte Negrone",
+    "S. Anna, where path 120 starts": "S. Anna, dove parte il sentiero 120",
+    "About 2.4 km of path 120 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,4 km del sentiero 120 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 260 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 260 m): lì tieni il cane al guinzaglio corto."
+  }
+}

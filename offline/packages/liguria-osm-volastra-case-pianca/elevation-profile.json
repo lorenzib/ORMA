@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-volastra-case-pianca",
+  "distanceKm": 4.6,
+  "ascentM": 240,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 339
+    },
+    {
+      "km": 0.4,
+      "elev": 331
+    },
+    {
+      "km": 0.7,
+      "elev": 369
+    },
+    {
+      "km": 1.1,
+      "elev": 353
+    },
+    {
+      "km": 1.4,
+      "elev": 384
+    },
+    {
+      "km": 1.8,
+      "elev": 379
+    },
+    {
+      "km": 2.1,
+      "elev": 373
+    },
+    {
+      "km": 2.4,
+      "elev": 368
+    },
+    {
+      "km": 2.8,
+      "elev": 374
+    },
+    {
+      "km": 3,
+      "elev": 431
+    },
+    {
+      "km": 3.1,
+      "elev": 403
+    },
+    {
+      "km": 3.5,
+      "elev": 359
+    },
+    {
+      "km": 3.8,
+      "elev": 368
+    },
+    {
+      "km": 4.2,
+      "elev": 339
+    },
+    {
+      "km": 4.5,
+      "elev": 337
+    },
+    {
+      "km": 4.6,
+      "elev": 339
+    }
+  ]
+}

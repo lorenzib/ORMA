@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-airole-fanghetto",
+  "distanceKm": 7.6,
+  "ascentM": 313,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 160
+    },
+    {
+      "km": 0.6,
+      "elev": 125
+    },
+    {
+      "km": 1.2,
+      "elev": 182
+    },
+    {
+      "km": 1.7,
+      "elev": 208
+    },
+    {
+      "km": 2.4,
+      "elev": 193
+    },
+    {
+      "km": 2.9,
+      "elev": 207
+    },
+    {
+      "km": 3.5,
+      "elev": 212
+    },
+    {
+      "km": 4,
+      "elev": 188
+    },
+    {
+      "km": 4.5,
+      "elev": 175
+    },
+    {
+      "km": 5,
+      "elev": 254
+    },
+    {
+      "km": 5.1,
+      "elev": 215
+    },
+    {
+      "km": 5.7,
+      "elev": 202
+    },
+    {
+      "km": 6.3,
+      "elev": 190
+    },
+    {
+      "km": 6.9,
+      "elev": 143
+    },
+    {
+      "km": 7.1,
+      "elev": 123
+    },
+    {
+      "km": 7.5,
+      "elev": 171
+    },
+    {
+      "km": 7.6,
+      "elev": 160
+    }
+  ]
+}

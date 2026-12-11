@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-recco-sant-uberto",
+  "distanceKm": 7.6,
+  "ascentM": 556,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 21
+    },
+    {
+      "km": 0.6,
+      "elev": 123
+    },
+    {
+      "km": 1.2,
+      "elev": 132
+    },
+    {
+      "km": 1.7,
+      "elev": 183
+    },
+    {
+      "km": 2.3,
+      "elev": 285
+    },
+    {
+      "km": 2.9,
+      "elev": 389
+    },
+    {
+      "km": 3.5,
+      "elev": 478
+    },
+    {
+      "km": 3.9,
+      "elev": 464
+    },
+    {
+      "km": 4.1,
+      "elev": 479
+    },
+    {
+      "km": 4.5,
+      "elev": 412
+    },
+    {
+      "km": 5.1,
+      "elev": 312
+    },
+    {
+      "km": 5.7,
+      "elev": 234
+    },
+    {
+      "km": 6.2,
+      "elev": 114
+    },
+    {
+      "km": 6.8,
+      "elev": 139
+    },
+    {
+      "km": 7.4,
+      "elev": 65
+    },
+    {
+      "km": 7.6,
+      "elev": 21
+    }
+  ]
+}

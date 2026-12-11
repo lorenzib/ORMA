@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-panaceto-boscaccio-loop",
+  "distanceKm": 1.6,
+  "ascentM": 0,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 561
+    },
+    {
+      "km": 0.1,
+      "elev": 555
+    },
+    {
+      "km": 0.2,
+      "elev": 536
+    },
+    {
+      "km": 0.4,
+      "elev": 514
+    },
+    {
+      "km": 0.5,
+      "elev": 504
+    },
+    {
+      "km": 0.6,
+      "elev": 499
+    },
+    {
+      "km": 0.7,
+      "elev": 482
+    },
+    {
+      "km": 0.9,
+      "elev": 479
+    },
+    {
+      "km": 1,
+      "elev": 460
+    },
+    {
+      "km": 1.1,
+      "elev": 440
+    },
+    {
+      "km": 1.2,
+      "elev": 430
+    },
+    {
+      "km": 1.3,
+      "elev": 435
+    },
+    {
+      "km": 1.5,
+      "elev": 443
+    },
+    {
+      "km": 1.6,
+      "elev": 437
+    }
+  ]
+}

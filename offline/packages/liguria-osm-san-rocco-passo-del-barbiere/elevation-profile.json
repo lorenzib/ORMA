@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-rocco-passo-del-barbiere",
+  "distanceKm": 2.2,
+  "ascentM": 68,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 172
+    },
+    {
+      "km": 0.1,
+      "elev": 180
+    },
+    {
+      "km": 0.2,
+      "elev": 173
+    },
+    {
+      "km": 0.3,
+      "elev": 150
+    },
+    {
+      "km": 0.5,
+      "elev": 153
+    },
+    {
+      "km": 0.7,
+      "elev": 165
+    },
+    {
+      "km": 0.8,
+      "elev": 161
+    },
+    {
+      "km": 1,
+      "elev": 135
+    },
+    {
+      "km": 1.1,
+      "elev": 132
+    },
+    {
+      "km": 1.2,
+      "elev": 135
+    },
+    {
+      "km": 1.3,
+      "elev": 158
+    },
+    {
+      "km": 1.5,
+      "elev": 160
+    },
+    {
+      "km": 1.7,
+      "elev": 156
+    },
+    {
+      "km": 1.8,
+      "elev": 150
+    },
+    {
+      "km": 2,
+      "elev": 173
+    },
+    {
+      "km": 2.2,
+      "elev": 174
+    }
+  ]
+}

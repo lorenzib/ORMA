@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-deiva-marina-sughere-loop",
+  "distanceKm": 3.3,
+  "ascentM": 215,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 24
+    },
+    {
+      "km": 0.3,
+      "elev": 56
+    },
+    {
+      "km": 0.5,
+      "elev": 87
+    },
+    {
+      "km": 0.8,
+      "elev": 114
+    },
+    {
+      "km": 1,
+      "elev": 134
+    },
+    {
+      "km": 1.3,
+      "elev": 93
+    },
+    {
+      "km": 1.5,
+      "elev": 61
+    },
+    {
+      "km": 1.8,
+      "elev": 54
+    },
+    {
+      "km": 2,
+      "elev": 93
+    },
+    {
+      "km": 2.3,
+      "elev": 132
+    },
+    {
+      "km": 2.5,
+      "elev": 114
+    },
+    {
+      "km": 2.8,
+      "elev": 85
+    },
+    {
+      "km": 3,
+      "elev": 68
+    },
+    {
+      "km": 3.3,
+      "elev": 26
+    }
+  ]
+}

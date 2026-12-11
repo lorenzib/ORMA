@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-teglia-cancello-dell-avvocato",
+  "distanceKm": 13.5,
+  "ascentM": 545,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 33
+    },
+    {
+      "km": 1,
+      "elev": 154
+    },
+    {
+      "km": 2.1,
+      "elev": 237
+    },
+    {
+      "km": 3.1,
+      "elev": 274
+    },
+    {
+      "km": 4.1,
+      "elev": 254
+    },
+    {
+      "km": 5.1,
+      "elev": 327
+    },
+    {
+      "km": 6.2,
+      "elev": 410
+    },
+    {
+      "km": 7.2,
+      "elev": 407
+    },
+    {
+      "km": 7.4,
+      "elev": 413
+    },
+    {
+      "km": 8.2,
+      "elev": 350
+    },
+    {
+      "km": 9.3,
+      "elev": 264
+    },
+    {
+      "km": 10.3,
+      "elev": 294
+    },
+    {
+      "km": 11.3,
+      "elev": 271
+    },
+    {
+      "km": 12.3,
+      "elev": 166
+    },
+    {
+      "km": 13.3,
+      "elev": 54
+    },
+    {
+      "km": 13.5,
+      "elev": 33
+    }
+  ]
+}
