@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-deccia-inferiore-cristo-in-croce",
+  "distanceKm": 4.4,
+  "ascentM": 507,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1616
+    },
+    {
+      "km": 0.3,
+      "elev": 1534
+    },
+    {
+      "km": 0.7,
+      "elev": 1412
+    },
+    {
+      "km": 1,
+      "elev": 1322
+    },
+    {
+      "km": 1.3,
+      "elev": 1264
+    },
+    {
+      "km": 1.7,
+      "elev": 1194
+    },
+    {
+      "km": 2,
+      "elev": 1145
+    },
+    {
+      "km": 2.2,
+      "elev": 1109
+    },
+    {
+      "km": 2.3,
+      "elev": 1122
+    },
+    {
+      "km": 2.6,
+      "elev": 1191
+    },
+    {
+      "km": 3,
+      "elev": 1244
+    },
+    {
+      "km": 3.3,
+      "elev": 1302
+    },
+    {
+      "km": 3.6,
+      "elev": 1380
+    },
+    {
+      "km": 4,
+      "elev": 1486
+    },
+    {
+      "km": 4.3,
+      "elev": 1615
+    },
+    {
+      "km": 4.4,
+      "elev": 1616
+    }
+  ]
+}

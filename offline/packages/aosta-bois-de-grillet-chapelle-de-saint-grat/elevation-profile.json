@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-bois-de-grillet-chapelle-de-saint-grat",
+  "distanceKm": 9.6,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1980
+    },
+    {
+      "km": 0.7,
+      "elev": 2072
+    },
+    {
+      "km": 1.5,
+      "elev": 2183
+    },
+    {
+      "km": 2.2,
+      "elev": 2267
+    },
+    {
+      "km": 2.9,
+      "elev": 2374
+    },
+    {
+      "km": 3.6,
+      "elev": 2426
+    },
+    {
+      "km": 4.4,
+      "elev": 2475
+    },
+    {
+      "km": 5,
+      "elev": 2456
+    },
+    {
+      "km": 5.3,
+      "elev": 2497
+    },
+    {
+      "km": 5.7,
+      "elev": 2451
+    },
+    {
+      "km": 6.4,
+      "elev": 2412
+    },
+    {
+      "km": 7.2,
+      "elev": 2302
+    },
+    {
+      "km": 7.9,
+      "elev": 2238
+    },
+    {
+      "km": 8.6,
+      "elev": 2106
+    },
+    {
+      "km": 9.4,
+      "elev": 2037
+    },
+    {
+      "km": 9.6,
+      "elev": 1980
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asmara-santuario-di-san-giovanni-d-andorno",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 246,
+    "highestPointM": 1013,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 32
+  },
+  "trailhead": {
+    "lat": 45.656814,
+    "lng": 8.006513,
+    "label": "Asmara, Campiglia Cervo, where waymarked path E21 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santuario di San Giovanni d'Andorno from Asmara": "Da Asmara al Santuario di San Giovanni d'Andorno",
+    "Asmara, Campiglia Cervo, where waymarked path E21 starts": "Asmara, Campiglia Cervo, dove parte il sentiero E21",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}
