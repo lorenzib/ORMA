@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-10T23:18:18.805Z",
+  "generatedAt": "2026-12-11T02:25:45.514Z",
   "hazards": [
     {
       "id": "avalanche-switzerland:avalanche-4:ch-3222",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heidiland-sargans-mels-wine-route"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heidiland-sargans-mels-wine-route"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -112,15 +112,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for B - Alta Valle Di Gressoney",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The sometimes storm force wind will transport the new snow and, in some cases, old snow as well.",
+      "summary": "In the early morning danger level 3 (considerable) will be reached along the border with France and along the border with Switzerland.",
       "sourceKey": "avalanche-aineva",
       "sourceLabel": "AINEVA",
       "sourceUrl": "https://bollettini.aineva.it/",
-      "identifier": "d91890df-6f85-419e-b0e9-de9cd7faa665",
-      "effectiveAt": "2026-12-09T23:00:00Z",
-      "expiresAt": "2026-12-10T23:00:00Z",
+      "identifier": "12b96b43-9da1-48b5-946b-2bd1d6588188",
+      "effectiveAt": "2026-12-10T23:00:00Z",
+      "expiresAt": "2026-12-11T23:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-blanchard-lago-blu"
@@ -152,7 +152,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -165,6 +165,41 @@
         "Lago Bianco loop from Ospizio Bernina"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-05",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Brandenberg Alps",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-05"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Brandenberg Alps",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "14010136-0658-45bc-88ed-71ff889b6d7e",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "kufsteinerland-winterspaziergang-um-den-thiersee",
+        "alpbachtal-berglsteiner-see",
+        "alpbachtal-reintalersee-kramsach"
+      ],
+      "trailNames": [
+        "Around the Thiersee",
+        "Up to the Berglsteiner See",
+        "Round the Reintaler See"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-7111",
@@ -188,7 +223,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -224,7 +259,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "interlaken-sigriswil-blueme",
@@ -260,7 +295,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -288,11 +323,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "88441ce1-c98c-4662-8801-797055185c3d",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -320,11 +355,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "88441ce1-c98c-4662-8801-797055185c3d",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -356,7 +391,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-interlaken-harder-kulm",
@@ -369,6 +404,73 @@
         "Sigriswil suspension bridge and Gummi gorge"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-04-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Karwendel Mountains West",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-04-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Karwendel Mountains West",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "ea94d062-ee5a-43d9-a092-9a3a16b8c18a",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "seefeld-rundwanderung-gleirschhoehe",
+        "seefeld-winterrundwanderung-hoelltal",
+        "hall-wattens-baumkirchner-tal"
+      ],
+      "trailNames": [
+        "Over the Gleirschhöhe from Scharnitz",
+        "The Hölltal panorama loop above Reith",
+        "Through the Baumkirchner Tal"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-04-01-at-07-03",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Karwendel Mountains West / Mieming Mountains",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-04-01",
+        "AT-07-03"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Karwendel Mountains West / Mieming Mountains",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "ea94d062-ee5a-43d9-a092-9a3a16b8c18a",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "seefeld-wanderung-zum-hochleithenkopf"
+      ],
+      "trailNames": [
+        "From Seefeld past the Wildsee to the Hochleithenkopf"
+      ]
     },
     {
       "id": "avalanche-euregio:avalanche-3:at-07-14-02",
@@ -388,11 +490,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "88441ce1-c98c-4662-8801-797055185c3d",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -420,11 +522,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "2ff9c607-7352-4b6a-9e0b-0528a5373686",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "182ddd95-f561-4239-90d5-ad2b0089f499",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -458,7 +560,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -467,6 +569,55 @@
         "Hahnenmoos pass from Bergläger by Bütschi"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-03",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Mieming Mountains",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-03"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Mieming Mountains",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "ea94d062-ee5a-43d9-a092-9a3a16b8c18a",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "seefeld-wanderung-zur-haemmermoosalm",
+        "seefeld-rundwanderung-um-den-weidachsee",
+        "seefeld-winterrundwanderung-moeserer-see",
+        "seefeld-wanderung-zur-wildmoosalm",
+        "seefeld-wanderung-entlang-dem-achweg",
+        "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+        "seefeld-w18-winterwanderung-wildmoos",
+        "seefeld-w30-winterwanderung-friedensweg",
+        "seefeld-rundwanderung-wildmoos-lottenseehuette",
+        "seefeld-rundwanderung-aussichtsplattform-brunschkopf"
+      ],
+      "trailNames": [
+        "To the Hämmermoosalm",
+        "Round the Weidachsee",
+        "Round the Möserer See from Mösern",
+        "Up to the Wildmoosalm from Seefeld",
+        "Along the Achweg in the Leutasch valley",
+        "Into the Gaistal to the Gaistalalm and the Tillfussalm",
+        "From Ostbach through the Muggenmoos to the Wildmoosalm",
+        "The Path of Peace round the Möserer See to the Friedensglocke",
+        "From the Möserer See over the Wildmoos to the Lottenseehütte",
+        "From Mösern round the Brunschkopf to its viewing platform"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1221",
@@ -490,7 +641,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-wimmis-oey-maerzenbecher"
@@ -522,7 +673,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "viamala-lueschersee-glaspass"
@@ -531,6 +682,37 @@
         "Lüschersee and Glaspass loop"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-bz-12",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Rieserferner Mountains",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-BZ-12"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Rieserferner Mountains",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "182ddd95-f561-4239-90d5-ad2b0089f499",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "antholz-mittertaler-hoehenweg-loop"
+      ],
+      "trailNames": [
+        "The Antholz Mittertal high walk loop"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-7114",
@@ -554,7 +736,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -582,11 +764,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "62bca0da-ab7c-434f-9dbc-c6b85fb484b4",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "88441ce1-c98c-4662-8801-797055185c3d",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -620,7 +802,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-alp-grum-cavaglia-via-stablini",
@@ -656,7 +838,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "anniviers-st-luc-chandolin-sentier-historique",
@@ -690,7 +872,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -699,6 +881,45 @@
         "S-charl to Alp Sesvenna and back"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:at-07-24",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Venediger Group South",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "AT-07-24"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Venediger Group South",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and weakly bonded old snow represent the main danger.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "ea94d062-ee5a-43d9-a092-9a3a16b8c18a",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
+      "firstPublishedAt": "2026-12-11T02:25:45.514Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "osttirol-naturkraftweg-umbalfaelle",
+        "osttirol-spazierweg-nikolauskirche",
+        "osttirol-weg-der-sinne-virgen",
+        "osttirol-themenweg-kreuzweg-virgen",
+        "osttirol-berghaus-aussergschloess"
+      ],
+      "trailNames": [
+        "Umbal Falls nature walk",
+        "St. Nikolaus church walk, Matrei",
+        "Weg der Sinne, Virgen",
+        "Kreuzweg to Maria Schnee, Virgen",
+        "Berghaus Außergschlöß from the Matreier Tauernhaus"
+      ]
     },
     {
       "id": "avalanche-salzburg:avalanche-3:at-05-03",
@@ -718,11 +939,11 @@
       "sourceKey": "avalanche-salzburg",
       "sourceLabel": "Lawinenwarndienst Salzburg",
       "sourceUrl": "https://lawine.salzburg.at/",
-      "identifier": "eae2fa25-cb61-4518-98c0-806a7abe91b6",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "132c79d5-b9cd-4eaa-a850-8d09dfd58553",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -750,11 +971,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "2ff9c607-7352-4b6a-9e0b-0528a5373686",
-      "effectiveAt": "2026-12-09T16:00:00Z",
-      "expiresAt": "2026-12-10T16:00:00Z",
+      "identifier": "182ddd95-f561-4239-90d5-ad2b0089f499",
+      "effectiveAt": "2026-12-10T16:00:00Z",
+      "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -786,7 +1007,7 @@
       "effectiveAt": "2026-12-10T16:00:00Z",
       "expiresAt": "2026-12-11T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-chapella-val-susauna",
@@ -813,7 +1034,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -846,7 +1067,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle"
@@ -873,7 +1094,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -940,7 +1161,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -995,7 +1216,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1034,7 +1255,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -1155,7 +1376,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1222,7 +1443,7 @@
       "effectiveAt": "2026-12-10T15:00:00+00:00",
       "expiresAt": "2026-12-11T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -1343,7 +1564,7 @@
       "effectiveAt": "2026-12-10T10:23:14+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lesachtal-spazierweg-maria-luggau-gailweg",
@@ -1376,7 +1597,7 @@
       "effectiveAt": "2026-12-09T08:56:17+00:00",
       "expiresAt": "2026-12-10T09:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -1409,7 +1630,7 @@
       "effectiveAt": "2026-12-09T08:56:17+00:00",
       "expiresAt": "2026-12-10T09:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "seefeld-wanderung-zur-haemmermoosalm",
@@ -1462,7 +1683,7 @@
       "effectiveAt": "2026-12-09T08:56:17+00:00",
       "expiresAt": "2026-12-10T09:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "kufsteinerland-winterspaziergang-um-den-thiersee",
@@ -1495,7 +1716,7 @@
       "effectiveAt": "2026-12-09T08:56:17+00:00",
       "expiresAt": "2026-12-10T09:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-schloss-weissenstein",
@@ -1554,7 +1775,7 @@
       "effectiveAt": "2026-12-09T08:56:15+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "weissensee-nordic-6-rothns-bichl",
@@ -1607,7 +1828,7 @@
       "effectiveAt": "2026-12-10T10:23:14+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "villach-hundsmarhof",
@@ -1636,7 +1857,7 @@
       "effectiveAt": "2026-12-10T10:23:14+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "faak-burgarena-finkenstein"
@@ -1661,7 +1882,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -1686,7 +1907,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -1721,7 +1942,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-10T23:18:18.805Z",
+      "lastSeenAt": "2026-12-11T02:25:45.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
