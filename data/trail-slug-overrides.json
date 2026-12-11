@@ -4628,6 +4628,81 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "borso-del-grappa-osmcai-190-localita-busa": {
+      "name": "Località Busa from Località Campocroce",
+      "slug": "localita-busa-localita-campocroce",
+      "gloss": "CAI path 190 from Località Campocroce in the Monte Grappa, up through the woods, past Casot de Tecia and Prati di Borso, to Località Busa, and back the same way"
+    },
+    "pedemonte-osmcai-599-sella-del-cavallo": {
+      "name": "Sella del Cavallo from Ponte Rio Torto",
+      "slug": "sella-del-cavallo-ponte-rio-torto",
+      "gloss": "CAI path 599 from Ponte Rio Torto in the Val d’Astico, up through the woods, past La Casa del masadór and Valle dei Frati, to Sella del Cavallo, and back the same way"
+    },
+    "pedemonte-osmcai-595-baiti-dei-sordi": {
+      "name": "Baiti dei Sordi from Carotte di Pedemonte",
+      "slug": "baiti-dei-sordi-carotte-di-pedemonte",
+      "gloss": "CAI path 595 from Carotte di Pedemonte in the Val d’Astico, up through woods and clearings to Baiti dei Sordi, and back the same way"
+    },
+    "folgaria-osmsat-295-baiti-dei-sordi": {
+      "name": "Baiti dei Sordi from Dazio",
+      "slug": "baiti-dei-sordi-dazio",
+      "gloss": "SAT path 295 from Dazio in the Alpe Cimbra, down through the woods, past Covelo di Rio Malo, to Baiti dei Sordi, and back the same way"
+    },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "name": "Sotto Forcella dell’Arghena from Malga Rinbianco",
+      "slug": "sotto-forcella-dellarghena-malga-rinbianco",
+      "gloss": "CAI path 105A from Malga Rinbianco in the Cadore, up through the woods to Sotto Forcella dell’Arghena, and back the same way"
+    },
+    "auronzo-di-cadore-osmcai-120a-bus-de-pogofa": {
+      "name": "Bus de Pogofa from Misurina",
+      "slug": "bus-de-pogofa-misurina",
+      "gloss": "CAI path 120A from Misurina in the Cadore, up through woods and clearings to Bus de Pogofa, and back the same way"
+    },
+    "prato-carnico-osmcai-201-rifugio-de-gasperi": {
+      "name": "Rifugio de Gasperi from Pian di Casa",
+      "slug": "rifugio-de-gasperi-pian-di-casa",
+      "gloss": "CAI path 201 from Pian di Casa in the Carnia, up through woods and open meadows, past Cavernetta di Clap Grande, to Rifugio de Gasperi, and back the same way"
+    },
+    "tarvisio-osmcai-509a-cima-muli": {
+      "name": "Cima Muli from Val Bartolo",
+      "slug": "cima-muli-val-bartolo",
+      "gloss": "CAI path 509a from Val Bartolo in the Tarvisio – Alpi Giulie, up through the woods to Cima Muli, and back the same way"
+    },
+    "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
+      "name": "Sella Monte Cosici e Monte Debeli from Redipuglia",
+      "slug": "sella-monte-cosici-e-monte-debeli-redipuglia",
+      "gloss": "CAI path 80 from Redipuglia in the Carso, along over open ground, past Monte sopra Selz and Grotta sopra la Costa Lunga (ingresso 1), to Sella Monte Cosici e Monte Debeli, and back the same way"
+    },
+    "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": {
+      "name": "Sella Monte Cosici e Monte Deboli from Monfalcone",
+      "slug": "sella-monte-cosici-e-monte-deboli-monfalcone",
+      "gloss": "CAI path 82 from Monfalcone in the Carso, along through woods and open meadows to Sella Monte Cosici e Monte Deboli, and back the same way"
+    },
+    "savogna-cai-755-monte-san-canziano": {
+      "name": "Monte San Canziano from Savogna",
+      "slug": "monte-san-canziano-savogna",
+      "gloss": "CAI path 755 from Savogna in the Prealpi Giulie, up through woods and clearings, past Chiesa dei Santi Ermacora e Fortunato and santi Primo e Feliciano, to Monte San Canziano, and back the same way"
+    },
+    "prato-carnico-cai-204a-casera-malins": {
+      "name": "Casera Malìns from Val Pesarina",
+      "slug": "casera-malins-val-pesarina",
+      "gloss": "CAI path 204A from Val Pesarina in the Dolomiti Pesarine e Monti di Sauris, up through woods and clearings, past Malga Malins, to Casera Malìns, and back the same way"
+    },
+    "tarvisio-cai-522-monte-forno": {
+      "name": "Monte Forno from Fusine",
+      "slug": "monte-forno-fusine",
+      "gloss": "CAI path 522 from Fusine in the Alpi Giulie, up through woods and clearings, past Bivacco Senza Confini, to Monte Forno, and back the same way"
+    },
+    "tarvisio-cai-612a-malga-lussari": {
+      "name": "Malga Lussari from Riofreddo",
+      "slug": "malga-lussari-riofreddo",
+      "gloss": "CAI path 612A from Riofreddo in the Alpi Giulie, up through the woods, past Prato Alto, to Malga Lussari, and back the same way"
+    },
+    "selva-di-cadore-cai-bl462-sorgenti-zonia": {
+      "name": "Sorgenti Zonia from Forcella Zonia",
+      "slug": "sorgenti-zonia-forcella-zonia",
+      "gloss": "CAI path 462 from Forcella Zonia in the Val Fiorentina, up through woods and open meadows to Sorgenti Zonia, and back the same way"
     }
   }
 }

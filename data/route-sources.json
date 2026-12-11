@@ -8153,6 +8153,126 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "borso-del-grappa-osmcai-190-localita-busa": {
+      "url": "https://www.openstreetmap.org/relation/6457315",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Campocroce – Località Busa",
+      "quote": "Club Alpino Italiano sottosezione Pedemontana Grappa · sentiero 190 · località Busa – località Campocroce",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "pedemonte-osmcai-599-sella-del-cavallo": {
+      "url": "https://www.openstreetmap.org/relation/6022026",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponte Rio Torto – Sella del Cavallo",
+      "quote": "Club Alpino Italiano · sentiero 599 · Valle Rio Torto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "pedemonte-osmcai-595-baiti-dei-sordi": {
+      "url": "https://www.openstreetmap.org/relation/6033773",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Carotte di Pedemonte – Baiti dei Sordi",
+      "quote": "CAI · sentiero 595 · Via dell’Ancino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "folgaria-osmsat-295-baiti-dei-sordi": {
+      "url": "https://www.openstreetmap.org/relation/7134377",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Dazio – Baiti dei Sordi",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 295 · Via dell'Ancino, sentiero dell'Ancino o del Lanzino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "url": "https://www.openstreetmap.org/relation/7392619",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Malga Rinbianco – Sotto Forcella dell’Arghena",
+      "quote": "Club Alpino Italiano · sentiero 105A · Dai pressi di Malga Rinbianco, da strada per le Tre CIme – Sotto Forcella de l Arghéna – innesto sentiero 108a",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "auronzo-di-cadore-osmcai-120a-bus-de-pogofa": {
+      "url": "https://www.openstreetmap.org/relation/7450133",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Misurina – Bus de Pogofa",
+      "quote": "Club Alpino Italiano · sentiero 120A · Misurina - Istituto Pio XII – Bus de Pogofa, innesto su sentiero 120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "prato-carnico-osmcai-201-rifugio-de-gasperi": {
+      "url": "https://www.openstreetmap.org/relation/140764",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pian di Casa – Rifugio de Gasperi",
+      "quote": "Club Alpino Italiano · sentiero 201 · Località Lavadin/Pian di Casa (quota 1236 m) – Rifugio De Gasperi (quota 1767 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "tarvisio-osmcai-509a-cima-muli": {
+      "url": "https://www.openstreetmap.org/relation/3835891",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Val Bartolo – Cima Muli",
+      "quote": "Club Alpino Italiano · sentiero 509a · Val Bartolo (quota 935 m) – Cima Muli (quota 1495 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-080/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Redipuglia – Sella Monte Cosici e Monte Debeli",
+      "quote": "Sentieri CAI FVG · 80 · Redipuglia – Monte Sei Busi – Monte Cosici – Sella Monte Cosici e Monte Debeli · Dislivello 91 m · Lunghezza 5,2 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-082/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Monfalcone – Sella Monte Cosici e Monte Deboli",
+      "quote": "Sentieri CAI FVG · 82 · Monfalcone – Sella monti Cosici e Debeli · Dislivello 120 m · Lunghezza 2,25 km · Tempo 45′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "savogna-cai-755-monte-san-canziano": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-755/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Savogna – Monte San Canziano",
+      "quote": "Sentieri CAI FVG · 755 · Savogna – Vernassino di Sopra – Passo S. Canziano – Monte S. Canziano · Dislivello 530 m · Lunghezza 3,4 km · Tempo 1h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "prato-carnico-cai-204a-casera-malins": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-2-dolomiti-pesarine-monti-di-sauris/s2-204a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Val Pesarina – Casera Malìns",
+      "quote": "Sentieri CAI FVG · 204A · SENTIERO DEL CODARUL · Dislivello 520 m · Lunghezza 6 km · Tempo 2h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "tarvisio-cai-522-monte-forno": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-5-alpi-giulie/s5-522/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Fusine – Monte Forno",
+      "quote": "Sentieri CAI FVG · 522 · Fusine Valromana (ex caserma G.D.F.) – Strada Monte Cavallar – Monte Forno · Dislivello 705 m (450 m + 255 m) · Lunghezza 6 km · Tempo 2h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "tarvisio-cai-612a-malga-lussari": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-612a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Riofreddo – Malga Lussari",
+      "quote": "Sentieri CAI FVG · 612A · SENTIERO “DELLE CROCI” · Dislivello 750 m · Lunghezza 4,7 · Tempo 2 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
+    },
+    "selva-di-cadore-cai-bl462-sorgenti-zonia": {
+      "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+      "publisher": "Regione del Veneto, Elenco regionale dei sentieri alpini (DGR 952/2016, Allegato A; LR 11/2013, art. 48 bis)",
+      "name": "Forcella Zonia – Sorgenti Zonia",
+      "quote": "Elenco regionale dei sentieri alpini (DGR 952/2016) · BL · 462 · Croda da Lago/Cernera Selva di Cadore Sorgenti Zonia - S.P. 638 tornante Passo Giau Forcella Zonia - inn. sent. 436 · E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T15:00:00.000Z"
     }
   }
 }

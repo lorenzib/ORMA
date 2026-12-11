@@ -451,6 +451,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "auronzo-di-cadore-osmcai-120a-bus-de-pogofa": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "auronzo-larieto": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -589,6 +599,11 @@
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "borso-del-grappa-osmcai-190-localita-busa": {
+      "hours": 8.4,
+      "noSunShare": 0,
       "points": 20
     },
     "bosentino-castel-vigolo": {
@@ -1323,6 +1338,16 @@
     },
     "fiemme-varena-spianez": {
       "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "folgaria-osmsat-295-baiti-dei-sordi": {
+      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -2245,6 +2270,11 @@
       "hours": 3.1,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 19
     },
     "monferrato-alfiano-natta-colli-pietrosi": {
       "hours": 8.2,
@@ -3266,6 +3296,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "pedemonte-osmcai-595-baiti-dei-sordi": {
+      "hours": 1.6,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "pedemonte-osmcai-599-sella-del-cavallo": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "peio-fontanino-malga-palu": {
       "hours": 0,
       "noSunShare": 0.9,
@@ -3761,6 +3801,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "prato-carnico-cai-204a-casera-malins": {
+      "hours": 2,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "prato-carnico-osmcai-201-rifugio-de-gasperi": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "prato-piazza": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -4016,6 +4066,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "savogna-cai-755-monte-san-canziano": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -4196,6 +4251,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "selva-di-cadore-cai-bl462-sorgenti-zonia": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "sentiero-del-trenino": {
       "hours": 2.1,
       "noSunShare": 0.2,
@@ -4288,6 +4348,21 @@
     },
     "talucco-ecomuseo-carbonaie": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tarvisio-cai-522-monte-forno": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tarvisio-cai-612a-malga-lussari": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tarvisio-osmcai-509a-cima-muli": {
+      "hours": 5.8,
       "noSunShare": 0,
       "points": 20
     },

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borso-del-grappa-osmcai-190-localita-busa",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 781,
+    "highestPointM": 1055,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 45.82065,
+    "lng": 11.792253,
+    "label": "Località Campocroce, where CAI path 190 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8207073,
+      "lng": 11.7923229,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Borso del Grappa asks for dogs on a lead in public places, and a muzzle on large dogs.",
+    "About 6.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Località Busa from Località Campocroce": "Località Busa da Località Campocroce",
+    "Località Campocroce, where CAI path 190 begins": "La Località Campocroce, dove inizia il sentiero CAI 190",
+    "Borso del Grappa asks for dogs on a lead in public places, and a muzzle on large dogs.": "Borso del Grappa chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
+    "About 6.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 6,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

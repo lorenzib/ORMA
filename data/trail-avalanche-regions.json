@@ -544,6 +544,19 @@
       ],
       "highPoint": 1353
     },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "regions": [
+        "IT-32-BZ-20",
+        "IT-34-BL-03"
+      ],
+      "highPoint": 2083
+    },
+    "auronzo-di-cadore-osmcai-120a-bus-de-pogofa": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 2054
+    },
     "auronzo-larieto": {
       "regions": [
         "IT-34-BL-03"
@@ -718,6 +731,12 @@
         "IT-25-SO-03"
       ],
       "highPoint": 2131
+    },
+    "borso-del-grappa-osmcai-190-localita-busa": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1055
     },
     "bosentino-castel-vigolo": {
       "regions": [
@@ -1639,6 +1658,12 @@
         "IT-32-TN-09"
       ],
       "highPoint": 1200
+    },
+    "folgaria-osmsat-295-baiti-dei-sordi": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 1024
     },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "regions": [
@@ -3500,6 +3525,19 @@
       ],
       "highPoint": 2130
     },
+    "pedemonte-osmcai-595-baiti-dei-sordi": {
+      "regions": [
+        "IT-32-TN-06",
+        "IT-34-VI-01"
+      ],
+      "highPoint": 717
+    },
+    "pedemonte-osmcai-599-sella-del-cavallo": {
+      "regions": [
+        "IT-34-VI-01"
+      ],
+      "highPoint": 820
+    },
     "peio-fontanino-malga-palu": {
       "regions": [
         "IT-32-TN-19"
@@ -4133,6 +4171,18 @@
       ],
       "highPoint": 1878
     },
+    "prato-carnico-cai-204a-casera-malins": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1691
+    },
+    "prato-carnico-osmcai-201-rifugio-de-gasperi": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1777
+    },
     "prato-piazza": {
       "regions": [
         "IT-32-BZ-19"
@@ -4320,6 +4370,12 @@
       ],
       "highPoint": 1744
     },
+    "savogna-cai-755-monte-san-canziano": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 699
+    },
     "seceda": {
       "regions": [
         "IT-32-BZ-18",
@@ -4486,6 +4542,12 @@
       ],
       "highPoint": 1008
     },
+    "selva-di-cadore-cai-bl462-sorgenti-zonia": {
+      "regions": [
+        "IT-34-BL-01"
+      ],
+      "highPoint": 2223
+    },
     "sentiero-del-trenino": {
       "regions": [
         "IT-32-BZ-18",
@@ -4601,6 +4663,25 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1095
+    },
+    "tarvisio-cai-522-monte-forno": {
+      "regions": [
+        "AT-02-17",
+        "IT-36-UD-03"
+      ],
+      "highPoint": 1492
+    },
+    "tarvisio-cai-612a-malga-lussari": {
+      "regions": [
+        "IT-36-UD-03"
+      ],
+      "highPoint": 1573
+    },
+    "tarvisio-osmcai-509a-cima-muli": {
+      "regions": [
+        "IT-36-UD-03"
+      ],
+      "highPoint": 1498
     },
     "tegernsee-baumgartenschneid": {
       "regions": [

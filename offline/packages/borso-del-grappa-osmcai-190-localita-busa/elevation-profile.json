@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borso-del-grappa-osmcai-190-localita-busa",
+  "distanceKm": 6.5,
+  "ascentM": 781,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 263
+    },
+    {
+      "km": 0.5,
+      "elev": 373
+    },
+    {
+      "km": 1,
+      "elev": 489
+    },
+    {
+      "km": 1.5,
+      "elev": 616
+    },
+    {
+      "km": 2,
+      "elev": 745
+    },
+    {
+      "km": 2.5,
+      "elev": 837
+    },
+    {
+      "km": 3,
+      "elev": 1003
+    },
+    {
+      "km": 3.1,
+      "elev": 1055
+    },
+    {
+      "km": 3.4,
+      "elev": 1054
+    },
+    {
+      "km": 3.9,
+      "elev": 900
+    },
+    {
+      "km": 4.3,
+      "elev": 778
+    },
+    {
+      "km": 4.8,
+      "elev": 655
+    },
+    {
+      "km": 5.3,
+      "elev": 518
+    },
+    {
+      "km": 5.8,
+      "elev": 412
+    },
+    {
+      "km": 6.3,
+      "elev": 290
+    },
+    {
+      "km": 6.5,
+      "elev": 263
+    }
+  ]
+}

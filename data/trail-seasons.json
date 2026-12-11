@@ -1377,6 +1377,38 @@
         }
       }
     },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "highPoint": 2083,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2083
+      }
+    },
+    "auronzo-di-cadore-osmcai-120a-bus-de-pogofa": {
+      "highPoint": 2054,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2054
+      }
+    },
     "auronzo-larieto": {
       "highPoint": 1331,
       "recommended": {
@@ -1796,6 +1828,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2131
+      }
+    },
+    "borso-del-grappa-osmcai-190-localita-busa": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
       }
     },
     "bosentino-castel-vigolo": {
@@ -4305,6 +4349,30 @@
           "url": "https://www.outdooractive.com/it/r/12575463",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": {
+      "highPoint": 105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 105
+      }
+    },
+    "folgaria-osmsat-295-baiti-dei-sordi": {
+      "highPoint": 1024,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1024
       }
     },
     "forte-belvedere-strada-nuova-val-d-astico": {
@@ -7026,6 +7094,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2289
+      }
+    },
+    "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": {
+      "highPoint": 70,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 70
       }
     },
     "monferrato-alfiano-natta-colli-pietrosi": {
@@ -10278,6 +10358,30 @@
         "highPoint": 2130
       }
     },
+    "pedemonte-osmcai-595-baiti-dei-sordi": {
+      "highPoint": 717,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 717
+      }
+    },
+    "pedemonte-osmcai-599-sella-del-cavallo": {
+      "highPoint": 820,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 820
+      }
+    },
     "peio-fontanino-malga-palu": {
       "highPoint": 1814,
       "snow": {
@@ -11586,6 +11690,34 @@
         }
       }
     },
+    "prato-carnico-cai-204a-casera-malins": {
+      "highPoint": 1691,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1691
+      }
+    },
+    "prato-carnico-osmcai-201-rifugio-de-gasperi": {
+      "highPoint": 1777,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1777
+      }
+    },
     "prato-piazza": {
       "highPoint": 2298,
       "recommended": {
@@ -12414,6 +12546,18 @@
         "highPoint": 1744
       }
     },
+    "savogna-cai-755-monte-san-canziano": {
+      "highPoint": 699,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 699
+      }
+    },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "highPoint": 2214,
       "snow": {
@@ -13010,6 +13154,22 @@
         "highPoint": 1008
       }
     },
+    "selva-di-cadore-cai-bl462-sorgenti-zonia": {
+      "highPoint": 2223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2223
+      }
+    },
     "sentiero-del-trenino": {
       "highPoint": 1535,
       "recommended": {
@@ -13307,6 +13467,42 @@
           "url": "https://www.outdooractive.com/it/r/804474829",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "tarvisio-cai-522-monte-forno": {
+      "highPoint": 1492,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1492
+      }
+    },
+    "tarvisio-cai-612a-malga-lussari": {
+      "highPoint": 1573,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1573
+      }
+    },
+    "tarvisio-osmcai-509a-cima-muli": {
+      "highPoint": 1498,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1498
       }
     },
     "tegernsee-baumgartenschneid": {
