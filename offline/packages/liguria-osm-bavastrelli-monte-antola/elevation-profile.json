@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bavastrelli-monte-antola",
+  "distanceKm": 9.5,
+  "ascentM": 666,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 924
+    },
+    {
+      "km": 0.7,
+      "elev": 1032
+    },
+    {
+      "km": 1.4,
+      "elev": 1143
+    },
+    {
+      "km": 2.2,
+      "elev": 1245
+    },
+    {
+      "km": 2.9,
+      "elev": 1402
+    },
+    {
+      "km": 3.6,
+      "elev": 1439
+    },
+    {
+      "km": 4.3,
+      "elev": 1519
+    },
+    {
+      "km": 4.7,
+      "elev": 1571
+    },
+    {
+      "km": 4.9,
+      "elev": 1528
+    },
+    {
+      "km": 5.7,
+      "elev": 1476
+    },
+    {
+      "km": 6.4,
+      "elev": 1441
+    },
+    {
+      "km": 7.1,
+      "elev": 1303
+    },
+    {
+      "km": 7.8,
+      "elev": 1182
+    },
+    {
+      "km": 8.5,
+      "elev": 1065
+    },
+    {
+      "km": 9.3,
+      "elev": 929
+    },
+    {
+      "km": 9.5,
+      "elev": 924
+    }
+  ]
+}

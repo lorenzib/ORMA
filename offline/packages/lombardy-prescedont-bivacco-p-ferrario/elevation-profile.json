@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-prescedont-bivacco-p-ferrario",
+  "distanceKm": 9.4,
+  "ascentM": 624,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1750
+    },
+    {
+      "km": 0.1,
+      "elev": 1733
+    },
+    {
+      "km": 0.7,
+      "elev": 1782
+    },
+    {
+      "km": 1.4,
+      "elev": 1885
+    },
+    {
+      "km": 2.2,
+      "elev": 1923
+    },
+    {
+      "km": 2.9,
+      "elev": 1973
+    },
+    {
+      "km": 3.6,
+      "elev": 2167
+    },
+    {
+      "km": 4.3,
+      "elev": 2257
+    },
+    {
+      "km": 4.8,
+      "elev": 2311
+    },
+    {
+      "km": 4.9,
+      "elev": 2279
+    },
+    {
+      "km": 5.6,
+      "elev": 2213
+    },
+    {
+      "km": 6.3,
+      "elev": 2014
+    },
+    {
+      "km": 7,
+      "elev": 1943
+    },
+    {
+      "km": 7.8,
+      "elev": 1886
+    },
+    {
+      "km": 8.5,
+      "elev": 1818
+    },
+    {
+      "km": 9.2,
+      "elev": 1750
+    },
+    {
+      "km": 9.4,
+      "elev": 1750
+    }
+  ]
+}
