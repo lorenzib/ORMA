@@ -8153,6 +8153,38 @@
       "quote": "OpenStreetMap hiking route 6294876 · ref L05A · to Bivio BIAL05-BIAL05A, Bellavista · source survey:CAI · RPE/REI code EBIAL05A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "emilia-725-lagdei-bocchetta-del-tavola": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7250.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "725 Rifugio Lagdei – Bocchetta di Monte Tavola",
+      "quote": "REER CAIPRMHPRO7250 · Rifugio Lagdei - Bocchetta di Monte Tavola - Percorso 725A · Difficoltà: E · Lunghezza: 3434 m · Dislivello salita/discesa: 74/380 m · Tempo andata 01:45, ritorno 01:30 · Gestore: CAI Parma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "emilia-831-passo-del-chiodo-sella-del-penna": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO8310.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "831 Passo del Chiodo – Sella del Penna",
+      "quote": "REER CAIPRMHPRO8310 · 831 · Passo del Chiodo - Percorso 871 · Difficoltà: E · Lunghezza: 2044 m · Dislivello salita/discesa: 54/199 m · Tempo andata 00:45, ritorno 00:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "emilia-804a-careno-monte-santa-cristina": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRFHPRO804A.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "804A Careno – Monte Santa Cristina",
+      "quote": "REER CAIPRFHPRO804A · 804A · Careno - Monte Santa Cristina · Difficoltà: E · Lunghezza: 2878 m · Dislivello salita/discesa: 380/3 m · Tempo andata 01:30, ritorno 01:00 · Gestore: CAI Parma, sottosezione di Fidenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "emilia-835-corchia-termine-del-gatto": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/COMBRCHPRO8350.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "835 Corchia – Groppo dell’Asino – Termine del Gatto",
+      "quote": "REER COMBRCHPRO8350 · Corchia - Percorso 837 · Corchia - Groppo dell’Asino - Percorso 837 · Difficoltà: E · Lunghezza: 4898 m · Dislivello salita/discesa: 711/58 m · Tempo andata 03:15, ritorno 02:45 · Gestore: Comune di Berceto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
     }
   }
 }

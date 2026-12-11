@@ -4628,6 +4628,26 @@
       "name": "Bellavista from Barbato",
       "slug": "bellavista-from-barbato",
       "gloss": "waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way"
+    },
+    "emilia-725-lagdei-bocchetta-del-tavola": {
+      "name": "From the Rifugio Lagdei up CAI path 725 past the Chiastra and Gramigneto springs to the Bocchetta del Tavola",
+      "slug": "corniglio-lagdei-sentiero-725-bocchetta-del-tavola",
+      "gloss": "CAI path 725 in the Parma Apennines, from the Rifugio Lagdei in the upper Parma valley up through meadows and past mountain springs to the Bocchetta del Tavola and the open ground of the Ronchi di Luciano, and back the same way"
+    },
+    "emilia-831-passo-del-chiodo-sella-del-penna": {
+      "name": "From the Passo del Chiodo along path 831 through the beech forest of Monte Penna to the Sella del Penna",
+      "slug": "tornolo-passo-del-chiodo-sentiero-831-sella-del-penna",
+      "gloss": "path 831 in the Parma Apennines, from the Passo del Chiodo on the road over Monte Penna along a forest track through the great beech forest of the Penna, past the Nave del Penna and a viewpoint, to the Sella del Penna under the summit, and back the same way"
+    },
+    "emilia-804a-careno-monte-santa-cristina": {
+      "name": "From Careno up CAI path 804A through the oak woods to Monte Santa Cristina and its hermitage",
+      "slug": "pellegrino-parmense-careno-sentiero-804a-monte-santa-cristina",
+      "gloss": "CAI path 804A in the Parma hills, from the hamlet of Careno by its sanctuary up farm tracks and paths through oak and chestnut woods to the top of Monte Santa Cristina and the ruins of its hermitage, and back the same way"
+    },
+    "emilia-835-corchia-termine-del-gatto": {
+      "name": "From Corchia up path 835 over the Groppo dell’Asino and the Pian della Faggeta to the Termine del Gatto",
+      "slug": "berceto-corchia-sentiero-835-termine-del-gatto",
+      "gloss": "path 835 in the Parma Apennines, from the old mining village of Corchia in the Manubiola valley up a mountain path past the Pian della Faggeta and over the Groppo dell’Asino to the Termine del Gatto on the ridge, and back the same way"
     }
   }
 }

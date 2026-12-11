@@ -3384,6 +3384,66 @@
       }
     },
     {
+      "id": "emilia-725-lagdei-bocchetta-del-tavola",
+      "approvedReviewId": "orma-route-map-emilia-725-lagdei-bocchetta-del-tavola",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-725-lagdei-bocchetta-del-tavola-route-map.jpg",
+        "heroImage": "images/trails/emilia-725-lagdei-bocchetta-del-tavola-route-map.jpg",
+        "imageAlt": "Route map of From the Rifugio Lagdei up CAI path 725 past the Chiastra and Gramigneto springs to the Bocchetta del Tavola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-804a-careno-monte-santa-cristina",
+      "approvedReviewId": "orma-route-map-emilia-804a-careno-monte-santa-cristina",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-804a-careno-monte-santa-cristina-route-map.jpg",
+        "heroImage": "images/trails/emilia-804a-careno-monte-santa-cristina-route-map.jpg",
+        "imageAlt": "Route map of From Careno up CAI path 804A through the oak woods to Monte Santa Cristina and its hermitage: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-831-passo-del-chiodo-sella-del-penna",
+      "approvedReviewId": "orma-route-map-emilia-831-passo-del-chiodo-sella-del-penna",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-831-passo-del-chiodo-sella-del-penna-route-map.jpg",
+        "heroImage": "images/trails/emilia-831-passo-del-chiodo-sella-del-penna-route-map.jpg",
+        "imageAlt": "Route map of From the Passo del Chiodo along path 831 through the beech forest of Monte Penna to the Sella del Penna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-835-corchia-termine-del-gatto",
+      "approvedReviewId": "orma-route-map-emilia-835-corchia-termine-del-gatto",
+      "approvedAt": "2026-12-11T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-835-corchia-termine-del-gatto-route-map.jpg",
+        "heroImage": "images/trails/emilia-835-corchia-termine-del-gatto-route-map.jpg",
+        "imageAlt": "Route map of From Corchia up path 835 over the Groppo dell’Asino and the Pian della Faggeta to the Termine del Gatto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

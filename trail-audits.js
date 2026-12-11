@@ -110990,6 +110990,280 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'emilia-725-lagdei-bocchetta-del-tavola': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, western Parma Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “725 Rifugio Lagdei – Bocchetta di Monte Tavola”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Corniglio. Protected areas: Parco regionale Valli del Cedra e del Parma (Cento Laghi) and the Parco Nazionale dell’Appennino Tosco-Emiliano (no dog rule in either); Natura 2000 site IT4020020, dogs on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIPRMHPRO7250, grade E, kept by CAI Parma (updated 29 Apr 2024): 3,434 m one way, drawn from the top (74 m up, 380 m down that way), 1 h 45 and 1 h 30; ORMA walks it up from Lagdei. Roads: none; the path starts by the Rifugio Lagdei and its car park. Ground: mountain path 2.5 km, track 0.7 km. The line is the register’s GPX reversed to run from Lagdei (3.43 km); OSM relation 418976 has the same two ends. EU-DEM: 1,252 m at Lagdei to 1,571 m. OSM maps the Chiastra and Gramigneto springs and a drinking-water point at about 1.4 km. Shares only the Lagdei start with the 727 walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lagdei – Bocchetta del Tavola (Corniglio, upper Parma valley)",
+      distance: 6.9,
+      elevation: 454,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 725, 3.4 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Lagdei, a hut at the end of the road up the Parma valley above Bosco di Corniglio, by the car park and the boards of the old peat bog; CAI path 725 starts by the hut.",
+        "sequence": "Path 725 leaves Lagdei past the nature-trail boards and the fork with path 725B, climbs past the Chiastra spring and the meadows of Prato della Valle and Roncobuono, past a drinking-water point and the Gramigneto spring, to the Bocchetta del Tavola with its old boundary stone, and on to the open ground of the Ronchi di Luciano, where path 725A branches off. Come back the same way.",
+        "switches": "CAI 725 signs by the Rifugio Lagdei; the 725–725B fork; the Chiastra spring; Prato della Valle and Roncobuono; the Gramigneto spring; the Bocchetta del Tavola; the Ronchi di Luciano and the 725A fork; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 725 (CAIPRMHPRO7250)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7250.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from The Rifugio Lagdei in the upper Parma valley, where CAI path 725 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Rifugio Lagdei and follow the CAI 725 signs up past the Chiastra and Gramigneto springs to the Bocchetta del Tavola and the Ronchi di Luciano, then come back the same way to Lagdei.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 6.9 km, 454 m of climb (up and down added), about 3 h 15 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 725, 725 Rifugio Lagdei – Bocchetta di Monte Tavola (CAIPRMHPRO7250, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4020020 “Crinale dell’Appennino parmense”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “L’accesso al sito dei cani è consentito solo se condotti al guinzaglio” where the site overlaps a protected area (here the Parco regionale Valli del Cedra e del Parma and the Parco Nazionale dell’Appennino Tosco-Emiliano)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms"],
+      terrainType: "Mountain path and track",
+      shadeDescription: "Partly in beech woods low down; open in the meadows and at the top.",
+      terrainDescription: "A climb from the Lagdei hut through meadows and patches of beech wood, past several mountain springs, to a saddle under Monte Tavola in the lakes country of the Parma Apennines.",
+      waterDescription: "Water at the Rifugio Lagdei; OSM maps the Chiastra and Gramigneto springs and a drinking-water point along the path.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Natura 2000 site of the Parma ridge allows dogs only on a lead where it lies in the parks, as here.",
+      tips: "Start at the Rifugio Lagdei: 3.4 km and about 380 m up to the Bocchetta del Tavola and the Ronchi di Luciano, then the same way back, about 3 h 15 by the register’s times. Springs on the way for your dog.",
+      sourceLinks: [
+        { label: "Path 725: 725 Rifugio Lagdei – Bocchetta di Monte Tavola (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7250.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 725, 725 Rifugio Lagdei – Bocchetta di Monte Tavola (CAIPRMHPRO7250, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7250.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.411888, lng: 10.008863, label: "The Rifugio Lagdei in the upper Parma valley, where CAI path 725 starts" },
+      desc: "CAI path 725 from the Rifugio Lagdei past mountain springs to the Bocchetta del Tavola: 6.9 km there and back with 454 m of climb, about 3 h 15."
+    },
+    'emilia-831-passo-del-chiodo-sella-del-penna': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, western Parma Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “831 Passo del Chiodo – Sella del Penna”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Tornolo (Santa Maria del Taro), on the Emilia–Liguria border. Natura 2000 site IT4020007 Monte Penna, Monte Trevine (no dog clause). No park. Register: REER CAIPRMHPRO8310, grade E (updated 10 Apr 2025; keeper not given): 2,044 m one way, 54/199 m up and down as drawn from the Sella del Penna, 45 min each way; ORMA walks it up from the Passo del Chiodo, on the Strada Provinciale del Penna. Roads: none on the line; the start is by the road at the pass. Ground: forest track 1.7 km, mountain path 0.3 km. The line is the register’s GPX reversed to run from the Passo del Chiodo (2.04 km); OSM relation 1114296 has the same two ends. EU-DEM: 1,454 m at the pass to 1,603 m at the Sella del Penna. OSM maps a viewpoint at about 1.5 km and old charcoal hearths at the Sella. No overlap with any ORMA walk. Shade 67% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Chiodo – Sella del Penna (Tornolo, upper Taro valley)",
+      distance: 4.1,
+      elevation: 253,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 831, 2 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo del Chiodo, a pass on the Strada Provinciale del Penna above Santa Maria del Taro, by the Alta Via board where path 831 leaves the road.",
+        "sequence": "Path 831 leaves the Passo del Chiodo on a forest track through the beech forest of Monte Penna, past the boards of the Sentiero Cuori Verdi and the Nave del Penna and a viewpoint, to the Sella del Penna, a saddle at about 1,600 m under the summit where old charcoal hearths lie in the woods. Come back the same way.",
+        "switches": "Path 831 and Alta Via board at the Passo del Chiodo; the forest track through the beech forest; the Sentiero Cuori Verdi boards; the Nave del Penna and the viewpoint; the Sella del Penna and the charcoal hearths; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 831 (CAIPRMHPRO8310)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO8310.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from The Passo del Chiodo on the Strada Provinciale del Penna (Tornolo), where path 831 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Passo del Chiodo by the Alta Via board and follow the path 831 signs along the forest track through the beech forest past the Nave del Penna to the Sella del Penna, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 4.1 km, 253 m of climb (up and down added), about 1 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 831, 831 Passo del Chiodo – Sella del Penna (CAIPRMHPRO8310, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","The start is on the road over the pass: keep your dog close at the car park"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in the beech forest.",
+      terrainDescription: "An easy walk through the old beech forest of Monte Penna, one of the finest in the northern Apennines, from a road pass to a saddle under the summit, with views towards the Ligurian Alps on clear days.",
+      waterDescription: "OSM maps no water on the track. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at the Passo del Chiodo: 2 km and about 200 m up through the beech forest to the Sella del Penna, then the same way back, about 1 h 30 by the register’s times. An easy walk, cool in summer.",
+      sourceLinks: [
+        { label: "Path 831: 831 Passo del Chiodo – Sella del Penna (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO8310.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 831, 831 Passo del Chiodo – Sella del Penna (CAIPRMHPRO8310, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO8310.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.496873, lng: 9.494647, label: "The Passo del Chiodo on the Strada Provinciale del Penna (Tornolo), where path 831 starts" },
+      desc: "Path 831 from the Passo del Chiodo through the beech forest of Monte Penna to the Sella del Penna: 4.1 km there and back with 253 m of climb, about 1 h 30."
+    },
+    'emilia-804a-careno-monte-santa-cristina': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, western Parma Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “804A Careno – Monte Santa Cristina”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Pellegrino Parmense. Natura 2000 site IT4020003 Torrente Stirone: its lead clause applies only where it overlaps a protected area, and this line is outside any park or reserve, so no dog rule beyond the national one. Register: REER CAIPRFHPRO804A, grade E, kept by CAI Parma (Fidenza sub-section; updated 26 Jul 2024): 2,878 m one way, 380/3 m up and down, 1 h 30 out and 1 h back. Roads: about 225 m of gravel lane and 25 m of asphalt at the start in Careno; ground: farm tracks 2 km, path 0.6 km. The line is the register’s GPX, drawn from Careno (2.84 km); OSM relation 3283002 has the same two ends. EU-DEM: 580 m at Careno to 930 m on the top. No overlap with any ORMA walk. Shade 80% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Careno – Monte Santa Cristina (Pellegrino Parmense)",
+      distance: 5.8,
+      elevation: 383,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 804A, 2.9 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Careno, a hamlet above Pellegrino Parmense, by the sanctuary and the board where CAI path 804A leaves the lane.",
+        "sequence": "Path 804A leaves Careno on a gravel lane, then climbs on farm tracks and a path through oak and chestnut woods, past a rock outcrop, to the top of Monte Santa Cristina at about 930 m, where the ruins of the hermitage of Santa Cristina stand. Come back the same way.",
+        "switches": "CAI 804A board by the sanctuary of Careno; the gravel lane out of the hamlet; the farm tracks through the woods; the rock outcrop; the top of Monte Santa Cristina and the hermitage ruins; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 804A (CAIPRFHPRO804A)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRFHPRO804A.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The hamlet of Careno by its sanctuary (Pellegrino Parmense), where CAI path 804A starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the sanctuary in Careno and follow the CAI 804A signs up the lane and the farm tracks through the woods to the top of Monte Santa Cristina and its hermitage, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.8 km, 383 m of climb (up and down added), about 2 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 804A, 804A Careno – Monte Santa Cristina (CAIPRFHPRO804A, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","The first stretch out of Careno is on a lane: keep your dog close"],
+      terrainType: "Farm tracks and woodland path",
+      shadeDescription: "Mostly shaded in oak and chestnut woods.",
+      terrainDescription: "A steady climb from the hamlet of Careno through oak and chestnut woods to a wooded hilltop of the Parma Apennine foothills, crowned by the ruins of an old hermitage.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start by the sanctuary in Careno: 2.9 km and about 380 m up to Monte Santa Cristina, then the same way back, about 2 h 30 by the register’s times. Mostly in the shade.",
+      sourceLinks: [
+        { label: "Path 804A: 804A Careno – Monte Santa Cristina (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRFHPRO804A.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 804A, 804A Careno – Monte Santa Cristina (CAIPRFHPRO804A, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRFHPRO804A.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.722334, lng: 9.924963, label: "The hamlet of Careno by its sanctuary (Pellegrino Parmense), where CAI path 804A starts" },
+      desc: "CAI path 804A from Careno through the woods to Monte Santa Cristina and its hermitage: 5.8 km there and back with 383 m of climb, about 2 h 30."
+    },
+    'emilia-835-corchia-termine-del-gatto': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, western Parma Apennines batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “835 Corchia – Groppo dell’Asino – Termine del Gatto”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Berceto. Natura 2000 site IT4020013 Belforte, Corchia, Alta Val Manubiola (no dog clause). No park. Register: REER COMBRCHPRO8350, grade E, kept by the Comune di Berceto (updated 4 Jun 2024): 4,898 m one way, 711/58 m up and down, 3 h 15 out and 2 h 45 back. Roads: none on the line; the path leaves Corchia from the village lanes. Ground: mountain path 3.9 km, tracks 0.9 km. The line is the register’s GPX, drawn from Corchia (4.80 km); OSM relation 1246947 has the same two ends. EU-DEM: 652 m at Corchia to 1,299 m at the Termine del Gatto. OSM maps a drinking-water point at about 0.6 km and the bridge over the Manubiola. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Corchia – Termine del Gatto (Berceto, Manubiola valley)",
+      distance: 9.8,
+      elevation: 769,
+      hours: '6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 835, 4.9 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Corchia, an old stone village of copper miners in the Manubiola valley in the commune of Berceto, by the board at the top of the village where path 835 leaves the lanes.",
+        "sequence": "Path 835 leaves Corchia, crosses the Manubiola on a bridge past a drinking-water point, and climbs a mountain path through the woods to the Pian della Faggeta, then on over the Groppo dell’Asino to the Termine del Gatto, a crossing of paths on the ridge at about 1,300 m. Come back the same way.",
+        "switches": "Path 835 board in Corchia; the bridge over the Manubiola and the water point; the climb through the woods; the Pian della Faggeta; the Groppo dell’Asino; the Termine del Gatto; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 835 (COMBRCHPRO8350)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/COMBRCHPRO8350.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from The village of Corchia in the Manubiola valley (Berceto), where path 835 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the top of Corchia and follow the path 835 signs over the Manubiola bridge and up through the woods past the Pian della Faggeta and the Groppo dell’Asino to the Termine del Gatto, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 9.8 km, 769 m of climb (up and down added), about 6 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 835, 835 Corchia – Groppo dell’Asino – Termine del Gatto (COMBRCHPRO8350, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth","Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms","A long climb of about 700 m: allow the whole day and turn back in mist, snow or storms"],
+      terrainType: "Mountain path",
+      shadeDescription: "Partly in the woods; open on the Groppo dell’Asino and the ridge.",
+      terrainDescription: "A long climb from the old copper-mining village of Corchia, one of the best-kept stone villages of the Parma Apennines, through the woods and over the Groppo dell’Asino to the ridge between the Manubiola and the Taro valleys.",
+      waterDescription: "A drinking-water point by the Manubiola bridge at the start, per OSM; none higher up. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Corchia: 4.9 km and about 700 m up to the Termine del Gatto, then the same way back, about 6 h by the register’s times. A full day: start early.",
+      sourceLinks: [
+        { label: "Path 835: 835 Corchia – Groppo dell’Asino – Termine del Gatto (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/COMBRCHPRO8350.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 835, 835 Corchia – Groppo dell’Asino – Termine del Gatto (COMBRCHPRO8350, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/COMBRCHPRO8350.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.499308, lng: 9.930259, label: "The village of Corchia in the Manubiola valley (Berceto), where path 835 starts" },
+      desc: "Path 835 from the stone village of Corchia over the Groppo dell’Asino to the Termine del Gatto: 9.8 km there and back with 769 m of climb, about 6 h by the register."
     }
   };
 

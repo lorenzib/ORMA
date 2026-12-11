@@ -691,8 +691,12 @@ describe('the existing-site verification boundary',()=>{
     // route map as the picture (owner, 10 December 2026).
     // Then 1043 and 1041 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 2).
-    expect(catalogue).toHaveLength(1043);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1041);
+    // Then 1047 and 1045 with four more paths of the Emilia-Romagna path
+    // register in the western Parma Apennines: Lagdei to the Bocchetta del
+    // Tavola, the Passo del Chiodo to the Sella del Penna, Careno to Monte
+    // Santa Cristina and Corchia to the Termine del Gatto.
+    expect(catalogue).toHaveLength(1047);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1045);
   });
 
   test('requires the artwork the public trail page needs',()=>{
