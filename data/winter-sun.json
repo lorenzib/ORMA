@@ -151,6 +151,16 @@
       "noSunShare": 0,
       "points": 18
     },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -220,6 +230,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 10
+    },
+    "arco-sat-o609-monte-velo": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "arco-sentiero-dell-olivo": {
       "hours": 5.8,
@@ -605,6 +620,16 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 6
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "como-intelvi-rifugio-prabello": {
       "hours": 2.7,
@@ -1036,6 +1061,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -1138,6 +1173,11 @@
     },
     "gailtal-auernig-hoehenweg": {
       "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -1396,6 +1436,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isera-sat-o642-malga-somator": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "isere-boucle-du-couzon": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -1626,6 +1671,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 13
+    },
     "lavaux-cully-epesses-rivaz": {
       "hours": 8,
       "noSunShare": 0,
@@ -1650,6 +1700,26 @@
       "hours": 0,
       "noSunShare": 1,
       "points": 11
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "hours": 4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "hours": 3.4,
+      "noSunShare": 0.12,
+      "points": 17
     },
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
@@ -1976,6 +2046,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "nassfeld-ruine-khuenburg": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -1996,6 +2071,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2085,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -3126,10 +3211,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "rovereto-camminando-nella-pace": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 8
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
     },
     "san-martin-vi-goma": {
       "hours": 6.8,
@@ -3326,6 +3426,21 @@
       "noSunShare": 0,
       "points": 17
     },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 13
+    },
     "sentiero-del-trenino": {
       "hours": 2.1,
       "noSunShare": 0.2,
@@ -3369,6 +3484,11 @@
     "storo-castagneti-di-darzo": {
       "hours": 5.3,
       "noSunShare": 0,
+      "points": 20
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "hours": 0.5,
+      "noSunShare": 0.7,
       "points": 20
     },
     "surselva-brigels-la-cuorta": {
@@ -3436,9 +3556,29 @@
       "noSunShare": 0,
       "points": 19
     },
+    "tenno-sat-o412-malga-di-tenno": {
+      "hours": 6.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "terragnolo-forra-del-lupo": {
       "hours": 7.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "hours": 2.4,
+      "noSunShare": 0.3,
       "points": 20
     },
     "thun-sigriswil-panoramabruecke-gumischlucht": {
@@ -3454,6 +3594,16 @@
     "trambileno-eremo-lago-san-colombano": {
       "hours": 3.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
       "points": 20
     },
     "traversella-le-miniere": {
@@ -3916,6 +4066,26 @@
       "noSunShare": 0,
       "points": 6
     },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "hours": 1.9,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "hours": 2.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "hours": 3.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "valle-gesso-colletto-della-lausa": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -4310,16 +4480,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
