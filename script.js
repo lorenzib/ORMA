@@ -1485,7 +1485,9 @@ function liRefineState(){
 
 function liMatchesRefineFilters(x){
   const filters = window.DoloPawsDiscoveryFilters;
-  if(filters) return filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe });
+  // A saved walk stays on the Saved view out of its season, as it did on the
+  // Trails page: it was saved to be found again.
+  if(filters) return filters.matches(x, liRefineState(), { chairliftSafe: liChairliftSafe, includeOutOfSeason: showingSavedOnly });
   const lift = x && x.liftAccess;
   if(liFilters.lifts !== 'include' && !liChairliftSafe && lift && lift.dependency === 'required' && lift.type !== 'none' && lift.type !== 'gondola') return false;
   // Fallback if the shared filter has not loaded: the same thresholds inline.
@@ -2935,6 +2937,25 @@ function renderLiChips(){
     }
   });
 
+  // A seasonal theme a link asked for ("Below the snow") has no chip of its
+  // own on the bar: it shows here, switched on, and a press removes it.
+  if(liTheme){
+    const themes = window.OrmaSeasonalChips;
+    const label = (themes && themes.themeLabel(liTheme)) || liTheme;
+    const theme = document.createElement('button');
+    theme.type = 'button';
+    theme.className = 'li-chip on li-chip-theme';
+    theme.setAttribute('aria-pressed', 'true');
+    theme.setAttribute('aria-label', tx('Remove filter: {label}', { label }));
+    theme.textContent = `${label} ×`;
+    theme.addEventListener('click', (e) => {
+      e.stopPropagation();
+      liOpenChipKey = null;
+      apply(() => { liTheme = ''; });
+    });
+    wrap.appendChild(theme);
+  }
+
   if(liChipFilterOn()){
     const clearAll = document.createElement('button');
     clearAll.type = 'button';
@@ -3274,6 +3295,19 @@ function initLoggedInShell(){
   if(search){
     // A link that carried a search (?search=) shows it in the box.
     if(liQuery && !search.value) search.value = liQuery;
+    // A town or an Italian name in that link is only known once the towns
+    // and names have loaded, so they are fetched on arrival and the list is
+    // drawn again (the Trails page did the same).
+    if(liQuery){
+      const arrive = () => {
+        const finder = window.DoloPawsTrailSearch;
+        const again = () => { if(liQuery.trim()) renderReturningHomepage(currentProfileForAdjust); };
+        if(finder && finder.ensureItalianNames) finder.ensureItalianNames(again);
+        if(finder && finder.ensureTowns) finder.ensureTowns(again);
+      };
+      if(window.DoloPawsTrailSearch) arrive();
+      else window.addEventListener('orma-search-index', arrive, { once:true });
+    }
     // The search box is the geography control now: typing narrows the ranked
     // list itself (liQuery), not just the typeahead popover. Debounce the list
     // repaint so every keystroke stays cheap; suggestions update immediately.
@@ -4635,7 +4669,7 @@ async function applyHomepageAuthState(e){
   if(browseNavLink){
     // Primary navigation must be predictable: "Trails" always opens the
     // complete browse experience, regardless of authentication state.
-    browseNavLink.href = 'index.html?view=explore';
+    browseNavLink.href = './?view=explore';
     const navSpan = browseNavLink.querySelector('span');
     if(navSpan) navSpan.textContent = tx('Trails');
   }

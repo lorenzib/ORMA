@@ -205,7 +205,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   <header class="li-top">
     <a class="li-brand" href="/it/" aria-label="ORMA: Sentieri a misura di cane" data-i18n-aria-label="page.index.ormaDogTrailsTerrainGuide"><img src="/logo.svg?v=6" alt="">ORMA</a>
     <nav class="li-nav" aria-label="Sito" data-i18n-aria-label="page.index.site">
-      <a href="/it/browse-trails.html" data-i18n="account.nav.browse">Sentieri</a>
+      <a href="/?view=explore" aria-current="page" data-i18n="topbar.tab.explore">Esplora</a>
       <a href="/collections.html" data-i18n="account.nav.collections">Raccolte</a>
       <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
       <a href="/saved.html" data-i18n="saved.nav.saved">Salvati</a>
@@ -502,7 +502,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         </div>
       </div>
       <div class="li-rows" id="returningTrailList"></div>
-      <a class="li-list-foot" href="/it/browse-trails.html" data-i18n="page.index.browseAllTrails">Vedi tutti i sentieri →</a>
+      <a class="li-list-foot" href="/?view=explore&amp;all=1" data-i18n="page.index.browseAllTrails">Vedi tutti i sentieri →</a>
     </aside>
 
     <button type="button" id="liCollapseTrailsBtn" class="li-trails-toggle" aria-expanded="true" aria-label="Comprimi il pannello della classifica" title="Nascondi l’elenco dei sentieri" data-i18n-title="page.index.hideTheTrailList" data-i18n-aria-label="page.index.collapseRankedTrailsPanel">⇥</button>
@@ -646,6 +646,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/guest-context.js?v=20261208-2" defer></script>
 <script src="/auth-ui.js?v=20261210-1" defer></script>
 <script src="/discovery-state.js?v=20261125-4" defer></script>
+<script src="/comparison-state.js?v=20260815-4" defer></script>
 <script src="/map-runtime.js?v=20261128-14" defer></script>
 <script src="/map-style.js?v=20261120-3" defer></script>
 <script src="/basemap-poi-click.js" defer></script>
@@ -658,7 +659,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/script.js?v=20261211-1" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261210-1" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261210-1" defer></script><script src="/homepage-dog-first.js?v=20261211-1" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261211-1" defer></script><script src="/homepage-dog-first.js?v=20261211-1" defer></script>
 <script src="/homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

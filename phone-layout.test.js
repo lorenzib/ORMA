@@ -1,4 +1,5 @@
 'use strict';
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 
 // The phone layouts the owner chose on 4 December ("A, build as shown"):
 // compact rows on Trails, bottom sheets for every choice, one reading order
@@ -8,22 +9,7 @@ const path = require('path');
 const read = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
 
 describe('phone layouts', () => {
-  test('Trails shows compact rows: a small photo beside the words', () => {
-    const html = read('browse-trails.html');
-    expect(html).toMatch(/@media\(max-width:700px\)\{[\s\S]*\.browse-list-pane \.tcard--tall\{display:grid;grid-template-columns:100px minmax\(0,1fr\);/);
-    expect(html).toMatch(/#browseChipRow\{display:contents;\}/);
-  });
-
   test('one row of chips fits the screen; the rest are inside Filters (option B)', () => {
-    const trails = read('browse-trails.html');
-    expect(trails).toContain('#browseTools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start;overflow:visible;padding:4px 16px;}');
-    expect(trails).toContain('#browseChipRow>.browse-chipmenu,#browseTools>.browse-saved-only{display:none;}');
-    expect(trails).toContain('<div class="li-seg" id="brDistSeg"></div>');
-    expect(trails).toContain('<div class="li-seg" id="brTerrainSeg"></div>');
-    // No Saved only chip in the sheet: the Saved tab lists them (owner, 7 Dec).
-    expect(trails).not.toContain('id="browseSavedSheet"');
-    // Wide screens keep the chips, so the sheet groups stay hidden there.
-    expect(trails).toContain('#browseFiltersMenu .browse-filter-group--phone{display:none;}');
     const home = read('homepage-editorial.css');
     expect(home).toContain('html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{display:none;}');
     expect(home).not.toMatch(/\.li-chipscroll\{[^}]*overflow-x/);

@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 
@@ -60,20 +61,6 @@ describe('guest homepage editorial structure', () => {
     const controller = read('homepage-search.js');
     expect(controller).toContain('catalogue.fitsMonth(c, month)');
     expect(controller).toContain('var month = now.getMonth() + 1;');
-  });
-
-  test('the ranking catalogue says whose dog the scores are for, on the title row', () => {
-    const browse = read('browse-trails.html');
-
-    // 3 Dec redesign: the wide guest band became one line beside the title.
-    // 8 Dec (owner): a guest gets the site's "Add your dog" banner on Trails
-    // too, so the line is the member's and no longer switches that banner off.
-    expect(browse).not.toContain('hp-guestbar--compact');
-    expect(browse).toContain('<p class="browse-dogline section-page-subtitle" id="browseDogLine" hidden>');
-    expect(browse).not.toContain('data-inline-dog-profile');
-    expect(browse).not.toContain('id="browseAddDog"');
-    expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
-    expect(browse).not.toContain('hp-guestbar--homepage');
   });
 
   // Ideas, then a preview (owner, 5 Dec 2026): tiles with the week's

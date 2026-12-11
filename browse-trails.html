@@ -23,10 +23,13 @@
     out.set('view', 'explore');
     asked.forEach(function(value, key){ if(key !== 'view' && key !== 'page') out.append(key, value); });
     // The Italian copy of this page forwards to the Italian list.
-    var home = /^\/it\//.test(window.location.pathname) ? '/it/' : 'index.html';
+    // './' on the website (the homepage has one address); the app's bundle
+    // is opened by file name.
+    var inApp = window.location.protocol === 'capacitor:' || document.documentElement.classList.contains('orma-app');
+    var home = /^\/it\//.test(window.location.pathname) ? '/it/' : inApp ? 'index.html' : './';
     window.location.replace(home + '?' + out.toString());
   } catch(error){
-    window.location.replace('index.html?view=explore');
+    window.location.replace('./?view=explore');
   }
 })();
 </script>
@@ -34,7 +37,7 @@
 <body>
 <main style="max-width:760px;margin:0 auto;padding:32px 18px;">
   <h1 data-i18n="saved.nav.browse">Trails</h1>
-  <p><a href="index.html?view=explore">Open the trail list</a></p>
+  <p><a href="./?view=explore">Open the trail list</a></p>
   <!-- Kept for search engines: every trail page, by name. -->
   <details hidden style="margin-top:34px;font-size:13.5px;color:var(--ink-soft);">
     <summary style="cursor:pointer;font-weight:700;color:var(--ink);" data-i18n="page.browseTrails.fullTrailIndexAz">Full trail index (A–Z)</summary>

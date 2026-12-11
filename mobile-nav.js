@@ -645,7 +645,8 @@
 
     // The one list of trails: the homepage, which shows it to a member and,
     // with ?view=explore, to everyone (owner, 11 Dec 2026).
-    const EXPLORE_HREF = 'index.html?view=explore';
+    // './' and not index.html: the homepage has one address (canonical-home-url).
+    const EXPLORE_HREF = './?view=explore';
     function exploreHere(loggedIn){
       if(pageFile.toLowerCase() !== 'index.html') return false;
       return !!loggedIn || /[?&]view=(?:explore|returning)(?:&|$)/.test(window.location.search);

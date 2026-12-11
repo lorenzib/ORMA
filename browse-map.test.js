@@ -1,3 +1,5 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
+// browse-map.js is still shipped and loaded by index.html, so its own rules stay tested here.
 const fs = require('fs');
 const { coordinateFor, withinBounds, trailFeature, trailLineFeature, LINE_MIN_ZOOM } = require('./browse-map.js');
 
@@ -81,54 +83,20 @@ describe('Trails page map', () => {
     const source=fs.readFileSync('browse-map.js','utf8');
     ['explore.mapOptions(', 'explore.addChrome(map', 'explore.setupBase(map)', 'explore.addOverlays(map, containerId)']
       .forEach(call => expect(source).toContain(call));
-    const html=fs.readFileSync('browse-trails.html','utf8');
-    expect(html).toContain('class="browse-map-pane li-map"');
-    expect(html).toContain('id="browseMapDrawBtn" class="li-map-draw"');
-    expect(html).toContain('id="browseMapExpandBtn"');
-    expect(html).not.toContain('data-browse-map-style');
-    expect(html.indexOf('explore-map.js')).toBeLessThan(html.indexOf('browse-map.js'));
+    const html=fs.readFileSync('index.html','utf8');
+    expect(html.indexOf('<script src="explore-map.js')).toBeGreaterThan(-1);
+    expect(html.indexOf('<script src="explore-map.js')).toBeLessThan(html.indexOf('<script src="browse-map.js'));
   });
 
   test('the popup says the verdict, not a heading with nothing under it', () => {
     const source=fs.readFileSync('browse-map.js','utf8');
     expect(source).not.toContain('Dog suitability at a glance');
     expect(source).toContain('browse-map-popup__verdict');
-    const html=fs.readFileSync('browse-trails.html','utf8');
-    expect(html).toContain('verdictFor:matchVerdict');
-    expect(html).toContain('subjectLabel:scoredSubjectLabel');
   });
 
-  test('the map has a key, in the pins\' own colours and the verdicts\' own words', () => {
-    const html=fs.readFileSync('browse-trails.html','utf8');
-    expect(html).toContain('id="browseMapKey"');
-    ['strong-option','possible-with-cautions','not-recommended'].forEach(category => {
-      expect(html).toContain(`data-category="${category}"`);
-    });
-    expect(html).toContain('OrmaMatchVerdict.categoryLabel(label.dataset.category, window.t)');
-    ['good','fair','poor'].forEach(fit => expect(html).toContain(`data-fit="${fit}"`));
-    expect(html).toContain('window.ORMAMapStyle.MATCH_COLOURS[dot.dataset.fit]');
-  });
-
-  test('the Trails page includes the linked catalogue and map controls', () => {
-    const html=fs.readFileSync('browse-trails.html','utf8');
-    expect(html).toContain('<title>Trails, ORMA</title>');
-    expect(html).toContain('id="browseExplorer"');
-    expect(html).toContain('id="browseMap"');
-    expect(html).toContain('id="browseSearchBtn"');
-    expect(html).toContain('id="browseSearchArea"');
-    expect(html).toContain('data-browse-view="list"');
-    expect(html).toContain('data-browse-view="map"');
-    expect(html).toContain('src="browse-map.js?v=20261120-1"');
-    expect(html).toContain('scoreFor:matchScore');
-    expect(html).toContain('savedFor:trail => !!currentFavorites[trail.id]');
-  });
-
-  test('uses the same map-left, results-right desktop order as the logged-in homepage', () => {
-    const explore=fs.readFileSync('browse-trails.html','utf8');
+  test('the one list keeps the map on the left and the results on the right', () => {
     const homepage=fs.readFileSync('index.html','utf8');
-    expect(explore.indexOf('<div class="browse-map-pane li-map"')).toBeLessThan(
-      explore.indexOf('<div class="browse-list-pane"')
-    );
+    expect(homepage.indexOf('<div class="li-map"')).toBeGreaterThan(-1);
     expect(homepage.indexOf('<div class="li-map"')).toBeLessThan(
       homepage.indexOf('<aside class="li-list"')
     );

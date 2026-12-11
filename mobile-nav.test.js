@@ -15,13 +15,19 @@ describe('shared navigation hardening', () => {
     window.eval(mobileNav);
   });
 
-  test('builds the green bar search after the logo, sending ?search= to the Trails page', () => {
+  test('builds the green bar search after the logo, sending ?search= to the one Explore list', () => {
     const nav = document.querySelector('.topnav');
     const form = nav.querySelector(':scope > .topbar-search');
     expect(form).not.toBeNull();
     expect(nav.querySelector('.brand').nextElementSibling).toBe(form);
-    expect(form.getAttribute('action')).toBe('browse-trails.html');
+    // One Explore screen (owner, 11 Dec 2026): the list on the homepage.
+    expect(form.getAttribute('action')).toBe('index.html');
     expect(form.getAttribute('method')).toBe('get');
+    const view = form.querySelector('input[type="hidden"]');
+    expect(view.name).toBe('view');
+    expect(view.value).toBe('explore');
+    // Submitting sends exactly view=explore and the search, nothing else.
+    expect([...form.querySelectorAll('input')].map(field => field.name)).toEqual(['view', 'search']);
     const input = form.querySelector('input[type="search"]');
     expect(input.name).toBe('search');
     expect(input.placeholder).toBe('Search trails');
@@ -42,7 +48,7 @@ describe('shared navigation hardening', () => {
     expect(bar).not.toBeNull();
     expect(document.body.classList.contains('has-site-tabbar')).toBe(true);
     expect([...bar.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')])).toEqual([
-      ['Explore', 'browse-trails.html'],
+      ['Explore', './?view=explore'],
       ['Saved', 'saved.html'],
       ['Record', 'walk.html'],
       ['Journal', 'dog.html'],
@@ -101,7 +107,10 @@ describe('shared navigation hardening', () => {
   test('a guest sees four sections and Log in, with no Saved, Record button or dog pill', () => {
     const links = document.querySelector('.topnav .links');
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Dog safety','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','My walks']);
+    const explore = links.querySelector(':scope > a');
+    expect(explore.getAttribute('href')).toBe('./?view=explore');
+    expect(explore.getAttribute('data-i18n')).toBe('topbar.tab.explore');
     expect(links.querySelector('#accountBtn')).not.toBeNull();
     expect(links.querySelector('.topnav-record')).toBeNull();
     expect(links.querySelector('.nav-userwrap')).toBeNull();
@@ -327,7 +336,7 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a:not(.topnav-record)')].map(a => a.textContent))
-      .toEqual(['Trails','Collections','Dog safety','Saved','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','Saved','My walks']);
 
     // Record a walk and Draw a route are reachable from the menu, and log
     // out goes through the one dialog on the Account page.
@@ -542,7 +551,7 @@ describe('shared navigation hardening', () => {
     expect(guest.links.querySelectorAll('.nav-menubtn')).toHaveLength(1);
     expect(guestMenu.hidden).toBe(true);
     expect([...guestMenu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(['browse-trails.html', 'collections.html', 'safety-guide.html', 'journal.html']);
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html']);
     expect(guestMenu.querySelector('[aria-current="page"]').getAttribute('href')).toBe('collections.html');
     guest.links.querySelector('.nav-menubtn').click();
     expect(guestMenu.hidden).toBe(false);
@@ -551,7 +560,7 @@ describe('shared navigation hardening', () => {
 
     const member = freshNav('/saved.html', { name:'Eddie', dogs:[] });
     expect([...member.links.querySelectorAll('.nav-phonemenu a')].map(a => a.getAttribute('href')))
-      .toEqual(['browse-trails.html', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html',
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html',
         'account.html#notifications', 'account.html#details', 'account.html?logout=1']);
     member.frame.remove();
 
@@ -607,32 +616,72 @@ describe('shared navigation hardening', () => {
     expect(bell.querySelector('.nav-bell-badge')).toBeNull();
   });
 
-  test('on the Trails page the bar drives the page search and opens the page Area chooser', () => {
+  // One Explore screen (owner, 11 Dec 2026): the Trails page is retired, so the
+  // bar drives the list on the homepage, the only list there is.
+  test('on the Explore list the bar drives the list search instead of reloading', () => {
     const frame = document.createElement('iframe');
     document.body.appendChild(frame);
     const isolated = frame.contentWindow;
     isolated.localStorage.clear();
+    isolated.document.body.dataset.homepageView = 'returning';
     isolated.document.body.innerHTML = `
       <nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>
-      <input id="browseSearch" value="braies"><button id="browseSearchBtn">Search</button>
-      <button id="browseAreaBtn" aria-expanded="false"><span id="browseAreaLabel">Dolomites</span></button>`;
+      <div id="returningCustomerHomepage"><input id="liSearch" value="braies"></div>`;
     const typed = [];
-    isolated.document.getElementById('browseSearch').addEventListener('input', event => typed.push(event.target.value));
-    const searched = jest.fn();
-    isolated.document.getElementById('browseSearchBtn').addEventListener('click', searched);
-    const opened = jest.fn();
-    isolated.document.getElementById('browseAreaBtn').addEventListener('click', opened);
+    isolated.document.getElementById('liSearch').addEventListener('input', event => typed.push(event.target.value));
     isolated.eval(mobileNav);
 
-    const form = isolated.document.querySelector('.topbar-search');
-    const input = form.querySelector('input');
-    expect(isolated.document.body.classList.contains('topbar-drives-page-search')).toBe(true);
+    const form = isolated.document.querySelector('.topnav > .topbar-search');
+    const input = form.querySelector('input[type="search"]');
+    expect(isolated.document.body.classList.contains('topbar-drives-home-search')).toBe(true);
     input.value = 'seceda';
     input.dispatchEvent(new isolated.Event('input', { bubbles:true }));
     expect(typed).toEqual(['seceda']);
+    expect(isolated.document.getElementById('liSearch').value).toBe('seceda');
+    const sent = new isolated.Event('submit', { bubbles:true, cancelable:true });
+    form.dispatchEvent(sent);
+    expect(sent.defaultPrevented).toBe(true);
+    expect(typed).toEqual(['seceda', 'seceda']);
+  });
+
+  test('on the guest homepage the same bar leaves the page and opens the Explore list', () => {
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const isolated = frame.contentWindow;
+    isolated.localStorage.clear();
+    isolated.document.body.dataset.homepageView = 'guest';
+    isolated.document.body.innerHTML = `
+      <nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>
+      <div id="returningCustomerHomepage"><input id="liSearch" value=""></div>`;
+    const typed = [];
+    isolated.document.getElementById('liSearch').addEventListener('input', event => typed.push(event.target.value));
+    isolated.eval(mobileNav);
+
+    const form = isolated.document.querySelector('.topnav > .topbar-search');
+    const input = form.querySelector('input[type="search"]');
+    input.value = 'seceda';
+    input.dispatchEvent(new isolated.Event('input', { bubbles:true }));
+    expect(typed).toEqual([]);
+    // The form is left to submit: index.html?view=explore&search=seceda.
+    let prevented = null;
+    form.addEventListener('submit', event => { prevented = event.defaultPrevented; event.preventDefault(); });
     form.dispatchEvent(new isolated.Event('submit', { bubbles:true, cancelable:true }));
-    expect(searched).toHaveBeenCalledTimes(1);
-    expect(opened).not.toHaveBeenCalled();
+    expect(prevented).toBe(false);
+    expect(form.getAttribute('action')).toBe('/index.html');
+    expect(form.querySelector('input[name="view"]').value).toBe('explore');
+  });
+
+  test('Explore is the current section on the list, and not on a guest homepage', () => {
+    const current = nav => [...nav.links.querySelectorAll(':scope > a[aria-current="page"]')].map(a => a.getAttribute('href'));
+    const list = freshNav('/?view=explore', null);
+    expect(current(list)).toEqual(['./?view=explore']);
+    list.frame.remove();
+    const member = freshNav('/index.html', { name:'Teo' });
+    expect(current(member)).toEqual(['./?view=explore']);
+    member.frame.remove();
+    const guest = freshNav('/index.html', null);
+    expect(current(guest)).toEqual([]);
+    guest.frame.remove();
   });
 
   test('the signed-in homepage bar gets the same search after its logo', () => {
@@ -646,7 +695,8 @@ describe('shared navigation hardening', () => {
     isolated.eval(mobileNav);
     const top = isolated.document.querySelector('.li-top');
     expect(top.querySelector('.li-brand').nextElementSibling.className).toBe('topbar-search');
-    expect(top.querySelector('.topbar-search').getAttribute('action')).toBe('/browse-trails.html');
+    expect(top.querySelector('.topbar-search').getAttribute('action')).toBe('/index.html');
+    expect(top.querySelector('.topbar-search input[name="view"]').value).toBe('explore');
   });
 
   test('the iPhone app uses the same tab bar, with Trails on its map and list', () => {

@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs=require('fs');
 const {verdictFor,evidenceLine,confidenceLabel,CONFIDENCE_LABELS,VERDICTS,STRONG_AT,POSSIBLE_AT}=require('./match-verdict.js');
 const { generatedDirectoryPattern } = require('./scripts/generated-directories');
@@ -103,35 +104,27 @@ describe('the engine’s verdict outranks the number', () => {
 });
 
 describe('both surfaces ask the same question', () => {
-  const browse=fs.readFileSync('browse-trails.html','utf8');
   const home=fs.readFileSync('script.js','utf8');
   const page=fs.readFileSync('index.html','utf8');
   const guestSearch=fs.readFileSync('homepage-search.js','utf8');
-
-  test('browse reads the engine’s recommendation, not just the score', () => {
-    expect(browse).toContain('window.DoloPawsScoring.recommendTrail(');
-    expect(browse).toContain('const verdict = matchVerdict(t);');
-    // The old thresholds are gone.
-    expect(browse).not.toContain("match >= 75 ? 'Great match'");
-  });
 
   test('the homepage search and list both defer to it', () => {
     expect(home).toContain('window.OrmaMatchVerdict');
     expect(home).not.toContain("score >= 65 ? { color: '#C98A2E', label: 'Good' }");
   });
 
-  test('both pages load it', () => {
+  test('the homepage loads it before the list that uses it', () => {
     expect(page).toContain('match-verdict.js');
-    expect(browse).toContain('match-verdict.js');
+    expect(page.indexOf('<script src="match-verdict.js')).toBeLessThan(page.indexOf('<script src="script.js'));
   });
 
-  // The guard that used to run here read browse and the logged-in homepage and
+  // The guard that used to run here read the Trails page and the logged-in homepage and
   // stopped, which is how the guest homepage kept its own table -- with its own
   // words AND its own cut-offs -- for as long as this file has existed. A trail
   // scoring 80 was "Great match" on the first screen a visitor sees and
   // "Good with care" on every screen after it.
   test('no surface keeps a private vocabulary', () => {
-    [browse,home,guestSearch].forEach(source=>{
+    [home,guestSearch].forEach(source=>{
       expect(source).not.toMatch(/'Great match'/);
       expect(source).not.toMatch(/'Check first'/);
     });
@@ -227,7 +220,6 @@ describe('both surfaces ask the same question', () => {
 // the reader is being asked to trust. recommendation-decision.js has had the
 // honest word since it was written, and trail.html has always used it.
 describe('the score says whose it is', () => {
-  const browse=fs.readFileSync('browse-trails.html','utf8');
   const home=fs.readFileSync('script.js','utf8');
   const decision=require('./recommendation-decision.js');
 
@@ -251,13 +243,6 @@ describe('the score says whose it is', () => {
     expect(home).not.toContain("'Chosen for your dog'");
   });
 
-  test('browse names the dog it actually scored', () => {
-    expect(browse).toContain('function scoredSubjectLabel()');
-    // The card no longer repeats it: the line by the page title and the map key do.
-    expect(browse).toContain("bt('browse.scoredFor', 'Scored for {name}', { name: scoredSubjectName() })");
-    // The claim that was there before, made of whatever was in the scorer.
-    expect(browse).not.toContain('<small>FOR YOUR DOG</small>');
-  });
 });
 
 // Six signals on the homepage card and five on browse, for one question. The
@@ -310,26 +295,8 @@ describe('how well a verdict is known, in one line', () => {
   });
 });
 
-describe('the number is gone from browse', () => {
-  const browse=require('fs').readFileSync('browse-trails.html','utf8');
+describe('the number is gone from the list', () => {
   const home=require('fs').readFileSync('script.js','utf8');
-
-  test('the card leads with the verdict, not a percentage', () => {
-    expect(browse).toContain('<span class="tcard__verdict tcard__verdict--${tierClass}">${VERDICT_MARK[tierClass] || \'\'}${esc(tier)}');
-    expect(browse).not.toContain('<strong>${match}<span>%</span></strong>');
-    expect(browse).not.toContain('MATCH FOR YOUR DOG');
-  });
-
-  test('the styling that sized two digits went with it', () => {
-    expect(browse).not.toContain('.simple-card__tier{');
-    expect(browse).not.toContain(".simple-card__match strong span{font-size:11px;}");
-  });
-
-  test('nothing is left computing a score the card no longer shows', () => {
-    expect(browse).not.toContain('const match = matchScore(t);');
-    // matchScore still sorts and filters, so it stays.
-    expect(browse).toContain('function matchScore(trail)');
-  });
 
   test('confidence left the homepage verdict column for the evidence line', () => {
     expect(home).not.toContain('li-match-confidence');

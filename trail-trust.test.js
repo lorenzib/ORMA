@@ -207,12 +207,11 @@ describe('trail data trust states', () => {
   });
 
   test('catalog and detail templates include trust explanations', () => {
-    const browse = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
     const detail = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
     const home = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8');
 
-    expect(browse).toContain('browse.trustNote');
-    expect(browse).toContain('window.DoloPawsTrailLevel.assess(trail)');
+    // The list reads the trail level from the shared module (trail-level.js).
+    expect(home).toContain('window.DoloPawsTrailLevel');
     expect(detail).toContain('trust.exposureAssessment(t)');
     expect(detail).toContain('trust.livestockAssessment(t, text)');
     // The logged-in homepage now states confidence and provenance directly

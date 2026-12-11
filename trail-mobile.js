@@ -115,7 +115,7 @@
       top.className = 'mtrail-top';
       top.id = 'mtrailTop';
       top.innerHTML =
-        '<a class="back" href="index.html?view=explore">← <span>' + tx('Explore') + '</span></a>' +
+        '<a class="back" href="./?view=explore">← <span>' + tx('Explore') + '</span></a>' +
         '<a class="brand" href="/"><img src="logo.svg" alt="">ORMA</a>' +
         '<a class="avlink" href="account.html" aria-label="' + tx('Your account') + '">' + dogAvatarHtml() + '</a>' +
         '<div class="mtrail-progress" aria-hidden="true"><span id="mtrailProgress"></span></div>';

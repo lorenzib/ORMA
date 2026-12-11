@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 const words = require('./trail-season-words');
@@ -42,7 +43,6 @@ describe('where it is used', () => {
   const read = (file) => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
   test('the lists put the walks in season first', () => {
-    expect(read('browse-trails.html')).toMatch(/inSeasonFirst\(ranked/);
     expect(read('script.js')).toMatch(/inSeasonFirst\(displayList/);
     expect(read('homepage-search.js')).toMatch(/inSeasonFirst\(ranked/);
   });
@@ -55,9 +55,8 @@ describe('where it is used', () => {
   });
 
   test('the tags say when the walk is back', () => {
-    // Audit 6: both go through the one season chip, which says when it is back.
+    // Audit 6: the one season chip says when it is back.
     expect(read('trail-blueprint.js')).toContain('seasonChip(');
-    expect(read('browse-trails.html')).toContain('seasonChip(');
     // The guest homepage has no trail cards since 5 Dec 2026 (ideas, then one
     // preview walk from a collection that suits the month), so no tag there.
     expect(read('homepage-search.js')).not.toContain('tcard__chips');
