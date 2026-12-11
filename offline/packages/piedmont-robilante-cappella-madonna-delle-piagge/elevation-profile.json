@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-robilante-cappella-madonna-delle-piagge",
+  "distanceKm": 9.3,
+  "ascentM": 691,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 687
+    },
+    {
+      "km": 0.7,
+      "elev": 704
+    },
+    {
+      "km": 1.4,
+      "elev": 752
+    },
+    {
+      "km": 2.1,
+      "elev": 859
+    },
+    {
+      "km": 2.8,
+      "elev": 966
+    },
+    {
+      "km": 3.5,
+      "elev": 1097
+    },
+    {
+      "km": 4.3,
+      "elev": 1254
+    },
+    {
+      "km": 4.7,
+      "elev": 1350
+    },
+    {
+      "km": 5,
+      "elev": 1297
+    },
+    {
+      "km": 5.7,
+      "elev": 1126
+    },
+    {
+      "km": 6.4,
+      "elev": 980
+    },
+    {
+      "km": 7.1,
+      "elev": 866
+    },
+    {
+      "km": 7.8,
+      "elev": 767
+    },
+    {
+      "km": 8.5,
+      "elev": 694
+    },
+    {
+      "km": 9.2,
+      "elev": 697
+    },
+    {
+      "km": 9.3,
+      "elev": 687
+    }
+  ]
+}

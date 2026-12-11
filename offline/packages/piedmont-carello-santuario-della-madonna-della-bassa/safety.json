@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-carello-santuario-della-madonna-della-bassa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.4,
+    "ascentM": 792,
+    "highestPointM": 1166,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 45.170309,
+    "lng": 7.360968,
+    "label": "Carello, Rubiana, where CAI path 580 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santuario della Madonna della Bassa from Carello": "Da Carello al Santuario della Madonna della Bassa",
+    "Carello, Rubiana, where CAI path 580 starts": "Carello, Rubiana, dove parte il sentiero CAI 580",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}
