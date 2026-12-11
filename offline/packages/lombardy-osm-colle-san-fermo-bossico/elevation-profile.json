@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-colle-san-fermo-bossico",
+  "distanceKm": 7,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 883
+    },
+    {
+      "km": 0.5,
+      "elev": 952
+    },
+    {
+      "km": 1.1,
+      "elev": 974
+    },
+    {
+      "km": 1.6,
+      "elev": 1032
+    },
+    {
+      "km": 2.2,
+      "elev": 1066
+    },
+    {
+      "km": 2.7,
+      "elev": 1130
+    },
+    {
+      "km": 3.2,
+      "elev": 1208
+    },
+    {
+      "km": 3.5,
+      "elev": 1243
+    },
+    {
+      "km": 3.8,
+      "elev": 1224
+    },
+    {
+      "km": 4.3,
+      "elev": 1143
+    },
+    {
+      "km": 4.8,
+      "elev": 1077
+    },
+    {
+      "km": 5.4,
+      "elev": 1039
+    },
+    {
+      "km": 5.9,
+      "elev": 978
+    },
+    {
+      "km": 6.4,
+      "elev": 956
+    },
+    {
+      "km": 7,
+      "elev": 894
+    }
+  ]
+}

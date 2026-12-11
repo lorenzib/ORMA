@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-valcava-convento-del-pertus",
+  "distanceKm": 9.5,
+  "ascentM": 459,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1331
+    },
+    {
+      "km": 0.7,
+      "elev": 1374
+    },
+    {
+      "km": 1.5,
+      "elev": 1298
+    },
+    {
+      "km": 2.2,
+      "elev": 1399
+    },
+    {
+      "km": 2.9,
+      "elev": 1296
+    },
+    {
+      "km": 3.6,
+      "elev": 1281
+    },
+    {
+      "km": 4.3,
+      "elev": 1199
+    },
+    {
+      "km": 4.8,
+      "elev": 1161
+    },
+    {
+      "km": 5,
+      "elev": 1184
+    },
+    {
+      "km": 5.7,
+      "elev": 1274
+    },
+    {
+      "km": 6.4,
+      "elev": 1295
+    },
+    {
+      "km": 7.1,
+      "elev": 1354
+    },
+    {
+      "km": 7.9,
+      "elev": 1321
+    },
+    {
+      "km": 8.6,
+      "elev": 1338
+    },
+    {
+      "km": 9.3,
+      "elev": 1339
+    },
+    {
+      "km": 9.5,
+      "elev": 1331
+    }
+  ]
+}

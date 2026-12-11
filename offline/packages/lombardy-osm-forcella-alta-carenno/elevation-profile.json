@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-forcella-alta-carenno",
+  "distanceKm": 6,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1292
+    },
+    {
+      "km": 0.5,
+      "elev": 1186
+    },
+    {
+      "km": 0.9,
+      "elev": 1109
+    },
+    {
+      "km": 1.4,
+      "elev": 989
+    },
+    {
+      "km": 1.8,
+      "elev": 892
+    },
+    {
+      "km": 2.3,
+      "elev": 808
+    },
+    {
+      "km": 2.7,
+      "elev": 723
+    },
+    {
+      "km": 3,
+      "elev": 668
+    },
+    {
+      "km": 3.1,
+      "elev": 686
+    },
+    {
+      "km": 3.6,
+      "elev": 783
+    },
+    {
+      "km": 4,
+      "elev": 878
+    },
+    {
+      "km": 4.5,
+      "elev": 978
+    },
+    {
+      "km": 4.9,
+      "elev": 1068
+    },
+    {
+      "km": 5.4,
+      "elev": 1161
+    },
+    {
+      "km": 5.8,
+      "elev": 1257
+    },
+    {
+      "km": 6,
+      "elev": 1292
+    }
+  ]
+}

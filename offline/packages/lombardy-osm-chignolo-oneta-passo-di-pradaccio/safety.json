@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-chignolo-oneta-passo-di-pradaccio",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.77,
+    "ascentM": 735,
+    "highestPointM": 1485,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 45.860165,
+    "lng": 9.828504,
+    "label": "Chignolo (Oneta), where path 526 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.1 km of path 526 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chignolo (Oneta) to Passo di Pradaccio": "Da Chignolo (Oneta) al Passo di Pradaccio",
+    "Chignolo (Oneta), where path 526 starts": "Chignolo (Oneta), dove parte il sentiero 526",
+    "About 2.1 km of path 526 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,1 km del sentiero 526 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-chignolo-oneta-passo-di-pradaccio",
+  "distanceKm": 7.7,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 828
+    },
+    {
+      "km": 0.6,
+      "elev": 871
+    },
+    {
+      "km": 1.2,
+      "elev": 876
+    },
+    {
+      "km": 1.8,
+      "elev": 877
+    },
+    {
+      "km": 2.4,
+      "elev": 1030
+    },
+    {
+      "km": 2.9,
+      "elev": 1162
+    },
+    {
+      "km": 3.5,
+      "elev": 1353
+    },
+    {
+      "km": 3.9,
+      "elev": 1485
+    },
+    {
+      "km": 4,
+      "elev": 1456
+    },
+    {
+      "km": 4.6,
+      "elev": 1226
+    },
+    {
+      "km": 5.2,
+      "elev": 1046
+    },
+    {
+      "km": 5.8,
+      "elev": 910
+    },
+    {
+      "km": 6.4,
+      "elev": 871
+    },
+    {
+      "km": 7,
+      "elev": 872
+    },
+    {
+      "km": 7.6,
+      "elev": 870
+    },
+    {
+      "km": 7.7,
+      "elev": 828
+    }
+  ]
+}

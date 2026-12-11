@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-colle-di-caf-foppalupo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.26,
+    "ascentM": 478,
+    "highestPointM": 1314,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 45.75205,
+    "lng": 9.965593,
+    "label": "Colle di Caf, where path 612A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle di Caf to Foppalupo": "Da Colle di Caf a Foppalupo",
+    "Colle di Caf, where path 612A starts": "Colle di Caf, dove parte il sentiero 612A",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
+  }
+}

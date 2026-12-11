@@ -7041,6 +7041,398 @@
       "quote": "SAV T02 · Fabbiano – Minazzana · difficoltà E · tempo 0:55",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T09:00:00.000Z"
+    },
+    "lombardy-osm-morterone-monte-resegone": {
+      "url": "https://www.openstreetmap.org/relation/14598508",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "916: Morterone – Monte Resegone",
+      "quote": "916 · Morterone – Monte Resegone · difficoltà E · codice DLCA9160",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-duadell-roccolo-caravina": {
+      "url": "https://www.openstreetmap.org/relation/15023131",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "213: Duadell – Roccolo Caravina",
+      "quote": "213 · Duadell – Roccolo Caravina",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-cornalba-loop": {
+      "url": "https://www.openstreetmap.org/relation/12148544",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "503: Cornalba – Cornalba",
+      "quote": "503 · Cornalba – Cornalba · difficoltà E · codice DBGA5030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-costa-serina-monte-suchello": {
+      "url": "https://www.openstreetmap.org/relation/12148779",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "519A: Costa Serina – Monte Suchello",
+      "quote": "519A · Costa Serina – Monte Suchello · difficoltà E · tempo 1:30 · codice DBGA519A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-chignolo-oneta-passo-di-pradaccio": {
+      "url": "https://www.openstreetmap.org/relation/1554624",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "526: Chignolo (Oneta) – Passo di Pradaccio",
+      "quote": "526 · Chignolo (Oneta) – Passo di Pradaccio · difficoltà E · tempo 2:00 · codice DBGA5260",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-forcella-di-bura-zucco-di-pralongone": {
+      "url": "https://www.openstreetmap.org/relation/14664136",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "570: Forcella di Bura – Zucco di Pralongone",
+      "quote": "570 · Forcella di Bura – Zucco di Pralongone · difficoltà E · 4.0 km · tempo 2:00 · codice DBGA5700",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-dossena-costa-villa-monte-vaccareggio": {
+      "url": "https://www.openstreetmap.org/relation/12214986",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599A: Dossena (Costa Villa) – Monte Vaccareggio",
+      "quote": "599A · Dossena (Costa Villa) – Monte Vaccareggio · difficoltà E · tempo 1:30 · codice DBGA599A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-fuipiano-tre-faggi": {
+      "url": "https://www.openstreetmap.org/relation/10740989",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "579A: Fuipiano – Tre Faggi",
+      "quote": "579A · Fuipiano – Tre Faggi · difficoltà E · tempo 0:50 · codice DBGA579A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-valcava-convento-del-pertus": {
+      "url": "https://www.openstreetmap.org/relation/11730817",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "801C: Ripetitori (Valcava) – Convento del Pertus",
+      "quote": "801C · Ripetitori (Valcava) – Convento del Pertus · difficoltà E · codice DBGA801C",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-pontasio-passabocche": {
+      "url": "https://www.openstreetmap.org/relation/3861183",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "210: Pontasio – Passabocche",
+      "quote": "210 · Pontasio – Passabocche · difficoltà E · 4.2 km · salita 650 m · tempo 1:30 · codice DBSN2100",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-ponte-lavina-bocca-del-grassello": {
+      "url": "https://www.openstreetmap.org/relation/14664283",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "569B: Ponte Lavina – Bocca del Grassello",
+      "quote": "569B · Ponte Lavina – Bocca del Grassello · difficoltà E · tempo 1:50 · codice DBGA569B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "url": "https://www.openstreetmap.org/relation/10736388",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "578: Strada Brumano/Fuipiano – Bocca di Palio",
+      "quote": "578 · Strada Brumano/Fuipiano – Bocca di Palio · difficoltà E · tempo 0:45 · codice DBGA5780",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-passabocche-pozzette-agolo": {
+      "url": "https://www.openstreetmap.org/relation/3860924",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "208: Passabocche – Pozzette Agolo",
+      "quote": "208 · Passabocche – Pozzette Agolo · difficoltà E · 4.0 km · salita 200 m · tempo 1:30 · codice DBSN2080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "url": "https://www.openstreetmap.org/relation/11162424",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "577: Brumano – Passo del Palio",
+      "quote": "577 · Brumano – Passo del Palio · difficoltà E · tempo 1:10 · codice DBGA5770",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-locatello-tre-faggi": {
+      "url": "https://www.openstreetmap.org/relation/10740934",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "580: Locatello – Tre Faggi",
+      "quote": "580 · Locatello – Tre Faggi · difficoltà E · tempo 2:30 · codice DBGA5800",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-colle-di-caf-foppalupo": {
+      "url": "https://www.openstreetmap.org/relation/12286392",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "612A: Colle di Caf – Foppalupo (Colli di San Fermo)",
+      "quote": "612A · Colle di Caf – Foppalupo (Colli di San Fermo) · difficoltà E · tempo 1:20 · codice DBGA612A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-chiesetta-di-val-piana-pozza-dei-sette-termini": {
+      "url": "https://www.openstreetmap.org/relation/12249962",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "544B: Chiesetta di Val Piana – Pozza dei Sette Termini",
+      "quote": "544B · Chiesetta di Val Piana – Pozza dei Sette Termini · difficoltà E · tempo 0:50 · codice DBGA544B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-piani-d-erna-capanna-alpinisti-monzesi": {
+      "url": "https://www.openstreetmap.org/relation/14598352",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "907: Piani d’Erna – Capanna Alpinisti Monzesi",
+      "quote": "907 · Piani d’Erna – Capanna Alpinisti Monzesi · difficoltà E · codice DLCA9070",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-ca-bossi-alpe-piella": {
+      "url": "https://www.openstreetmap.org/relation/13573229",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "VML1: Ca’ Bossi – Alpe Piella",
+      "quote": "VML1 · Ca’ Bossi – Alpe Piella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "url": "https://www.openstreetmap.org/relation/1723601",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "549A: Monte Farno – Tribulina di Guazza",
+      "quote": "549A · Monte Farno – Tribulina di Guazza · difficoltà E · tempo 0:40 · codice DBGA549A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-forcella-alta-carenno": {
+      "url": "https://www.openstreetmap.org/relation/11729853",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "817: Forcella Alta – Carenno",
+      "quote": "817 · Forcella Alta – Carenno · difficoltà E · tempo 2:00 · codice DLCA8170",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-palot-passabocche": {
+      "url": "https://www.openstreetmap.org/relation/3861184",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "211: Palot – Passabocche",
+      "quote": "211 · Palot – Passabocche · difficoltà E · 1.7 km · salita 240 m · tempo 0:45 · codice DBSN2110",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "url": "https://www.openstreetmap.org/relation/20059465",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "556: Songavazzo – Bossico (San Fermo)",
+      "quote": "556 · Songavazzo – Bossico (San Fermo) · difficoltà E · codice DBGA5560",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-rifugio-murelli-rifugio-prabello": {
+      "url": "https://www.openstreetmap.org/relation/16682140",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "939: Rif. Murelli – Rif. Prabello",
+      "quote": "939 · Rif. Murelli – Rif. Prabello · difficoltà E · 5.06 km · salita 211 m · codice DCOA9390",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "url": "https://www.openstreetmap.org/relation/19950335",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "71: Ballabio – Rifugio Rocca Locatelli",
+      "quote": "71 · Ballabio – Rifugio Rocca Locatelli · difficoltà E · 4.7 km · salita 700 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "url": "https://www.openstreetmap.org/relation/12151909",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "529A: Gaernài (Val Vertova) – Passo di Bliben",
+      "quote": "529A · Gaernài (Val Vertova) – Passo di Bliben · difficoltà E · tempo 1:45 · codice DBGA529A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-chignolo-oneta-passo-della-crocetta": {
+      "url": "https://www.openstreetmap.org/relation/12151973",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "526B: Chignolo (Oneta) – Passo della Crocetta",
+      "quote": "526B · Chignolo (Oneta) – Passo della Crocetta · difficoltà E · tempo 2:10 · codice DBGA526B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-valsecca-capanna-alpinisti-monzesi": {
+      "url": "https://www.openstreetmap.org/relation/1662303",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "575: Valsecca – Capanna Alpinisti Monzesi",
+      "quote": "575 · Valsecca – Capanna Alpinisti Monzesi · difficoltà E · tempo 2:30 · codice DBGA5750",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "url": "https://www.openstreetmap.org/relation/12247035",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "548: Cirano (Gandino) – Campo d’Avene",
+      "quote": "548 · Cirano (Gandino) – Campo d’Avene · difficoltà E · tempo 2:00 · codice DBGA5480",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-colle-san-fermo-bossico": {
+      "url": "https://www.openstreetmap.org/relation/7495206",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "553: Colle San Fermo – Bossico",
+      "quote": "553 · Colle San Fermo – Bossico · difficoltà E · tempo 2:00 · codice DBGA5530",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-erve-monte-magnodeno": {
+      "url": "https://www.openstreetmap.org/relation/14597744",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "835: Erve – Monte Magnodeno",
+      "quote": "835 · Erve – Monte Magnodeno · difficoltà E · codice DLCA8350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-la-costa-lavaggio": {
+      "url": "https://www.openstreetmap.org/relation/14996213",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599H: La Costa – Lavaggio",
+      "quote": "599H · La Costa – Lavaggio · difficoltà T · codice DBGA599H",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "url": "https://www.openstreetmap.org/relation/12304502",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "757: Campolerone (Vigolo) – Gombo alto",
+      "quote": "757 · Campolerone (Vigolo) – Gombo alto · difficoltà T · tempo 2:00 · codice DBGA7570",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-peghera-piavigin": {
+      "url": "https://www.openstreetmap.org/relation/14664145",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "570A: Peghera – Piavigin",
+      "quote": "570A · Peghera – Piavigin · difficoltà T · tempo 1:10 · codice DBGA570A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-zone-malga-aguina": {
+      "url": "https://www.openstreetmap.org/relation/3872815",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "228: Zone – Malga Aguina",
+      "quote": "228 · Zone – Malga Aguina · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-carenno-pertus": {
+      "url": "https://www.openstreetmap.org/relation/11726558",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "811: Carenno – Pertüs",
+      "quote": "811 · Carenno – Pertüs · difficoltà E · tempo 2:15 · codice DLCA8110",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "url": "https://www.openstreetmap.org/relation/3873037",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "226: Englar – Croce di Marone",
+      "quote": "226 · Englar – Croce di Marone · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "url": "https://www.openstreetmap.org/relation/10736304",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "574: Valsecca – Pertüs",
+      "quote": "574 · Valsecca – Pertüs · difficoltà E · tempo 1:00 · codice DBGA5740",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "url": "https://www.openstreetmap.org/relation/11787565",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "592E: Cadelfoglia – Bocchetta di Piazzacava",
+      "quote": "592E · Cadelfoglia – Bocchetta di Piazzacava · difficoltà E · tempo 2:30 · codice DBGA592E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-gorno-rifugio-baita-grem": {
+      "url": "https://www.openstreetmap.org/relation/12271964",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "249: Gorno – Rifugio Baita Grem",
+      "quote": "249 · Gorno – Rifugio Baita Grem · difficoltà E · tempo 1:10 · codice DBGA2490",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-feniletto-brembilla-rifugio-lupi-di-brembilla": {
+      "url": "https://www.openstreetmap.org/relation/11787531",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "596B: Feniletto (Brembilla) – Rifugio Lupi di Brembilla",
+      "quote": "596B · Feniletto (Brembilla) – Rifugio Lupi di Brembilla · difficoltà E · codice DBGA596B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-vertova-dasla": {
+      "url": "https://www.openstreetmap.org/relation/12151792",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "528: Vertova – Dasla",
+      "quote": "528 · Vertova – Dasla · difficoltà E · tempo 2:15 · codice DBGA5280",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "url": "https://www.openstreetmap.org/relation/9975080",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "504: Poscante – Canto Alto",
+      "quote": "504 · Poscante – Canto Alto · difficoltà E · codice DBGA5040",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "url": "https://www.openstreetmap.org/relation/14389138",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "302: Forte di Orino – Orino",
+      "quote": "302 · Forte di Orino – Orino · difficoltà E · 3.4 km · salita 700 m · codice DVAA3020",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "url": "https://www.openstreetmap.org/relation/12219888",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "131: Pianca (San Giovanni Bianco) – Cantiglio",
+      "quote": "131 · Pianca (San Giovanni Bianco) – Cantiglio · difficoltà E · tempo 2:00 · codice DBGA1310",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "url": "https://www.openstreetmap.org/relation/12303862",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "724: Recursone (Vigolo) – Punta del Bert",
+      "quote": "724 · Recursone (Vigolo) – Punta del Bert · difficoltà E · tempo 1:15 · codice DBGA7240",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "url": "https://www.openstreetmap.org/relation/14996194",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599L: Villa – Miniere del Paglio",
+      "quote": "599L · Villa – Miniere del Paglio · difficoltà T · codice DBGA599L",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-frerola-algua-pizzo-rabbioso": {
+      "url": "https://www.openstreetmap.org/relation/14942742",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "593: Frerola (Algua) – Pizzo Rabbioso",
+      "quote": "593 · Frerola (Algua) – Pizzo Rabbioso · difficoltà E · codice DBGA5930",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
+    },
+    "lombardy-osm-dossena-loop": {
+      "url": "https://www.openstreetmap.org/relation/15050923",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "599P: Dossena – Dossena",
+      "quote": "599P · Dossena – Dossena · difficoltà T · codice DBGA599P",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T10:00:00.000Z"
     }
   }
 }

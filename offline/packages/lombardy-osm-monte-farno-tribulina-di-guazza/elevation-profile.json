@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-monte-farno-tribulina-di-guazza",
+  "distanceKm": 4.8,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1245
+    },
+    {
+      "km": 0.4,
+      "elev": 1286
+    },
+    {
+      "km": 0.7,
+      "elev": 1288
+    },
+    {
+      "km": 1.1,
+      "elev": 1264
+    },
+    {
+      "km": 1.5,
+      "elev": 1272
+    },
+    {
+      "km": 1.8,
+      "elev": 1281
+    },
+    {
+      "km": 2.2,
+      "elev": 1267
+    },
+    {
+      "km": 2.5,
+      "elev": 1264
+    },
+    {
+      "km": 2.8,
+      "elev": 1261
+    },
+    {
+      "km": 3.1,
+      "elev": 1297
+    },
+    {
+      "km": 3.2,
+      "elev": 1289
+    },
+    {
+      "km": 3.6,
+      "elev": 1266
+    },
+    {
+      "km": 3.9,
+      "elev": 1284
+    },
+    {
+      "km": 4.3,
+      "elev": 1294
+    },
+    {
+      "km": 4.7,
+      "elev": 1250
+    },
+    {
+      "km": 4.8,
+      "elev": 1245
+    }
+  ]
+}

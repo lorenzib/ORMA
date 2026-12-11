@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-colle-di-caf-foppalupo",
+  "distanceKm": 9.2,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1241
+    },
+    {
+      "km": 0.7,
+      "elev": 1238
+    },
+    {
+      "km": 1.4,
+      "elev": 1314
+    },
+    {
+      "km": 2.1,
+      "elev": 1281
+    },
+    {
+      "km": 2.8,
+      "elev": 1179
+    },
+    {
+      "km": 3.5,
+      "elev": 1126
+    },
+    {
+      "km": 4.1,
+      "elev": 1043
+    },
+    {
+      "km": 4.2,
+      "elev": 1046
+    },
+    {
+      "km": 4.8,
+      "elev": 1082
+    },
+    {
+      "km": 5.5,
+      "elev": 1093
+    },
+    {
+      "km": 6.2,
+      "elev": 1151
+    },
+    {
+      "km": 6.9,
+      "elev": 1233
+    },
+    {
+      "km": 7.6,
+      "elev": 1279
+    },
+    {
+      "km": 7.7,
+      "elev": 1314
+    },
+    {
+      "km": 8.3,
+      "elev": 1231
+    },
+    {
+      "km": 9,
+      "elev": 1224
+    },
+    {
+      "km": 9.2,
+      "elev": 1241
+    }
+  ]
+}

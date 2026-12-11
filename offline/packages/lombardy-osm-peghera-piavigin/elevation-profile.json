@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-peghera-piavigin",
+  "distanceKm": 4.6,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 803
+    },
+    {
+      "km": 0.4,
+      "elev": 840
+    },
+    {
+      "km": 0.7,
+      "elev": 875
+    },
+    {
+      "km": 1.1,
+      "elev": 929
+    },
+    {
+      "km": 1.4,
+      "elev": 985
+    },
+    {
+      "km": 1.7,
+      "elev": 1087
+    },
+    {
+      "km": 2.1,
+      "elev": 1146
+    },
+    {
+      "km": 2.3,
+      "elev": 1177
+    },
+    {
+      "km": 2.4,
+      "elev": 1161
+    },
+    {
+      "km": 2.7,
+      "elev": 1110
+    },
+    {
+      "km": 3.1,
+      "elev": 1001
+    },
+    {
+      "km": 3.5,
+      "elev": 941
+    },
+    {
+      "km": 3.8,
+      "elev": 885
+    },
+    {
+      "km": 4.1,
+      "elev": 846
+    },
+    {
+      "km": 4.5,
+      "elev": 809
+    },
+    {
+      "km": 4.6,
+      "elev": 803
+    }
+  ]
+}

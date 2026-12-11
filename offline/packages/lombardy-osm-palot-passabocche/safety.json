@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-palot-passabocche",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.44,
+    "ascentM": 264,
+    "highestPointM": 1290,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 45.797815,
+    "lng": 10.174316,
+    "label": "Palot, where path 211 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Palot to Passabocche": "Da Palot a Passabocche",
+    "Palot, where path 211 starts": "Palot, dove parte il sentiero 211",
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

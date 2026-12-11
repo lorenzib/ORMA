@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-piani-d-erna-capanna-alpinisti-monzesi",
+  "distanceKm": 6.1,
+  "ascentM": 488,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1310
+    },
+    {
+      "km": 0.1,
+      "elev": 1313
+    },
+    {
+      "km": 0.5,
+      "elev": 1285
+    },
+    {
+      "km": 0.9,
+      "elev": 1177
+    },
+    {
+      "km": 1.4,
+      "elev": 1149
+    },
+    {
+      "km": 1.9,
+      "elev": 1129
+    },
+    {
+      "km": 2.3,
+      "elev": 1225
+    },
+    {
+      "km": 2.8,
+      "elev": 1282
+    },
+    {
+      "km": 3.2,
+      "elev": 1223
+    },
+    {
+      "km": 3.6,
+      "elev": 1259
+    },
+    {
+      "km": 4.1,
+      "elev": 1153
+    },
+    {
+      "km": 4.3,
+      "elev": 1125
+    },
+    {
+      "km": 4.6,
+      "elev": 1144
+    },
+    {
+      "km": 5,
+      "elev": 1167
+    },
+    {
+      "km": 5.5,
+      "elev": 1246
+    },
+    {
+      "km": 6,
+      "elev": 1310
+    },
+    {
+      "km": 6.1,
+      "elev": 1310
+    }
+  ]
+}

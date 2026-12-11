@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-valsecca-capanna-alpinisti-monzesi",
+  "distanceKm": 9.9,
+  "ascentM": 778,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 654
+    },
+    {
+      "km": 0.1,
+      "elev": 639
+    },
+    {
+      "km": 0.8,
+      "elev": 654
+    },
+    {
+      "km": 1.5,
+      "elev": 807
+    },
+    {
+      "km": 2.3,
+      "elev": 1032
+    },
+    {
+      "km": 3,
+      "elev": 1215
+    },
+    {
+      "km": 3.8,
+      "elev": 1229
+    },
+    {
+      "km": 4.5,
+      "elev": 1167
+    },
+    {
+      "km": 5.2,
+      "elev": 1182
+    },
+    {
+      "km": 5.9,
+      "elev": 1205
+    },
+    {
+      "km": 6.4,
+      "elev": 1265
+    },
+    {
+      "km": 6.7,
+      "elev": 1243
+    },
+    {
+      "km": 7.4,
+      "elev": 1099
+    },
+    {
+      "km": 8.2,
+      "elev": 892
+    },
+    {
+      "km": 8.9,
+      "elev": 688
+    },
+    {
+      "km": 9.7,
+      "elev": 640
+    },
+    {
+      "km": 9.9,
+      "elev": 654
+    }
+  ]
+}

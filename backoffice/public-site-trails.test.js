@@ -678,8 +678,10 @@ describe('the existing-site verification boundary',()=>{
     // by Marlstein and the Feldringalm).
     // Then 904 and 902 with walks on the CAI paths of the Apuan Alps and
     // the Garfagnana.
-    expect(catalogue).toHaveLength(904);
-    expect(currentSiteTrails(catalogue)).toHaveLength(902);
+    // Then 953 and 951 with walks on the CAI paths of the Lombard pre-Alps
+    // between the lakes.
+    expect(catalogue).toHaveLength(953);
+    expect(currentSiteTrails(catalogue)).toHaveLength(951);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -3933,6 +3933,251 @@
       "name": "Fabbiano to Minazzana",
       "slug": "fabbiano-to-minazzana",
       "gloss": "path SAV T02 from Fabbiano up through the woods and open slopes of the Alta Versilia to Minazzana, past La Cappella, and back the same way"
+    },
+    "lombardy-osm-morterone-monte-resegone": {
+      "name": "Morterone to Monte Resegone",
+      "slug": "morterone-to-monte-resegone",
+      "gloss": "path 916 from Morterone up through the woods and open slopes of the Lecco pre-Alps to Monte Resegone, and back the same way"
+    },
+    "lombardy-osm-duadell-roccolo-caravina": {
+      "name": "Duadell to Roccolo Caravina",
+      "slug": "duadell-to-roccolo-caravina",
+      "gloss": "path 213 from Duadell up through the woods and open slopes of the mountains above Lake Iseo to Roccolo Caravina, and back the same way"
+    },
+    "lombardy-osm-cornalba-loop": {
+      "name": "Cornalba loop",
+      "slug": "cornalba-loop",
+      "gloss": "a loop on path 503 from Cornalba, past Baita Sura, through the woods and open slopes of the Bergamo pre-Alps"
+    },
+    "lombardy-osm-costa-serina-monte-suchello": {
+      "name": "Costa Serina to Monte Suchello",
+      "slug": "costa-serina-to-monte-suchello",
+      "gloss": "path 519A from Costa Serina up through the woods and open slopes of the Bergamo pre-Alps to Monte Suchello, and back the same way"
+    },
+    "lombardy-osm-chignolo-oneta-passo-di-pradaccio": {
+      "name": "Chignolo (Oneta) to Passo di Pradaccio",
+      "slug": "chignolo-oneta-to-passo-di-pradaccio",
+      "gloss": "path 526 from Chignolo (Oneta) up through the woods and open slopes of the Bergamo pre-Alps to Passo di Pradaccio, and back the same way"
+    },
+    "lombardy-osm-forcella-di-bura-zucco-di-pralongone": {
+      "name": "Forcella di Bura to Zucco di Pralongone",
+      "slug": "forcella-di-bura-to-zucco-di-pralongone",
+      "gloss": "path 570 from Forcella di Bura up through the woods and open slopes of the Bergamo pre-Alps to Zucco di Pralongone, past Corna Bianca, and back the same way"
+    },
+    "lombardy-osm-dossena-costa-villa-monte-vaccareggio": {
+      "name": "Dossena (Costa Villa) to Monte Vaccareggio",
+      "slug": "dossena-costa-villa-to-monte-vaccareggio",
+      "gloss": "path 599A from Dossena (Costa Villa) up through the woods and open slopes of the Bergamo pre-Alps to Monte Vaccareggio, and back the same way"
+    },
+    "lombardy-osm-fuipiano-tre-faggi": {
+      "name": "Fuipiano to Tre Faggi",
+      "slug": "fuipiano-to-tre-faggi",
+      "gloss": "path 579A from Fuipiano up through the woods and open slopes of the Bergamo pre-Alps to Tre Faggi, and back the same way"
+    },
+    "lombardy-osm-valcava-convento-del-pertus": {
+      "name": "Valcava to Convento del Pertus",
+      "slug": "valcava-to-convento-del-pertus",
+      "gloss": "path 801C from Valcava down through the woods and open slopes of the Bergamo pre-Alps to Convento del Pertus, and back the same way"
+    },
+    "lombardy-osm-pontasio-passabocche": {
+      "name": "Pontasio to Passabocche",
+      "slug": "pontasio-to-passabocche",
+      "gloss": "path 210 from Pontasio up through the woods and open slopes of the mountains above Lake Iseo to Passabocche, and back the same way"
+    },
+    "lombardy-osm-ponte-lavina-bocca-del-grassello": {
+      "name": "Ponte Lavina to Bocca del Grassello",
+      "slug": "ponte-lavina-to-bocca-del-grassello",
+      "gloss": "path 569B from Ponte Lavina up through the woods and open slopes of the Bergamo pre-Alps to Bocca del Grassello, past Piazzoli, and back the same way"
+    },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "name": "Brumano–Fuipiano road to Bocchetta di Palio",
+      "slug": "brumano-fuipiano-road-to-bocchetta-di-palio",
+      "gloss": "path 578 from the Brumano–Fuipiano road up through the woods and open slopes of the Lecco pre-Alps to Bocchetta di Palio, and back the same way"
+    },
+    "lombardy-osm-passabocche-pozzette-agolo": {
+      "name": "Passabocche to Pozzette Agolo",
+      "slug": "passabocche-to-pozzette-agolo",
+      "gloss": "path 208 from Passabocche up through the woods and open slopes of the mountains above Lake Iseo to Pozzette Agolo, and back the same way"
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "name": "Brumano to Passo del Palio",
+      "slug": "brumano-to-passo-del-palio",
+      "gloss": "path 577 from Brumano up through the woods and open slopes of the Lecco pre-Alps to Passo del Palio, and back the same way"
+    },
+    "lombardy-osm-locatello-tre-faggi": {
+      "name": "Locatello to Tre Faggi",
+      "slug": "locatello-to-tre-faggi",
+      "gloss": "path 580 from Locatello up through the woods and open slopes of the Bergamo pre-Alps to Tre Faggi, and back the same way"
+    },
+    "lombardy-osm-colle-di-caf-foppalupo": {
+      "name": "Colle di Caf to Foppalupo",
+      "slug": "colle-di-caf-to-foppalupo",
+      "gloss": "path 612A from Colle di Caf down through the woods and open slopes of the Bergamo pre-Alps to Foppalupo, and back the same way"
+    },
+    "lombardy-osm-chiesetta-di-val-piana-pozza-dei-sette-termini": {
+      "name": "Chiesetta di Val Piana to Pozza dei Sette Termini",
+      "slug": "chiesetta-di-val-piana-to-pozza-dei-sette-termini",
+      "gloss": "path 544B from Chiesetta di Val Piana up through the woods and open slopes of the Bergamo pre-Alps to Pozza dei Sette Termini, and back the same way"
+    },
+    "lombardy-osm-piani-d-erna-capanna-alpinisti-monzesi": {
+      "name": "Piani d’Erna to Capanna Alpinisti Monzesi",
+      "slug": "piani-d-erna-to-capanna-alpinisti-monzesi",
+      "gloss": "path 907 from Piani d’Erna down through the woods and open slopes of the Lecco pre-Alps to Capanna Alpinisti Monzesi, and back the same way"
+    },
+    "lombardy-osm-ca-bossi-alpe-piella": {
+      "name": "Ca’ Bossi loop",
+      "slug": "ca-bossi-loop",
+      "gloss": "a loop on path VML1 from Ca’ Bossi, past Monte Bisbino, through the woods and open slopes of the Como pre-Alps"
+    },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "name": "Monte Farno to Tribulina di Guazza",
+      "slug": "monte-farno-to-tribulina-di-guazza",
+      "gloss": "path 549A from Monte Farno across through the woods and open slopes of the Bergamo pre-Alps to Tribulina di Guazza, and back the same way"
+    },
+    "lombardy-osm-forcella-alta-carenno": {
+      "name": "Forcella Alta to Carenno",
+      "slug": "forcella-alta-to-carenno",
+      "gloss": "path 817 from Forcella Alta down through the woods and open slopes of the Bergamo pre-Alps to Carenno, and back the same way"
+    },
+    "lombardy-osm-palot-passabocche": {
+      "name": "Palot to Passabocche",
+      "slug": "palot-to-passabocche",
+      "gloss": "path 211 from Palot up through the woods and open slopes of the mountains above Lake Iseo to Passabocche, and back the same way"
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "name": "Songavazzo to Bossico (San Fermo)",
+      "slug": "songavazzo-to-bossico-san-fermo",
+      "gloss": "path 556 from Songavazzo up through the woods and open slopes of the Bergamo pre-Alps to Bossico (San Fermo), and back the same way"
+    },
+    "lombardy-osm-rifugio-murelli-rifugio-prabello": {
+      "name": "Rifugio Murelli to Rifugio Prabello",
+      "slug": "rifugio-murelli-to-rifugio-prabello",
+      "gloss": "path 939 from Rifugio Murelli across through the woods and open slopes of the Como pre-Alps to Rifugio Prabello, and back the same way"
+    },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "name": "Ballabio to Rifugio Rocca Locatelli",
+      "slug": "ballabio-to-rifugio-rocca-locatelli",
+      "gloss": "path 71 from Ballabio up through the woods and open slopes of the Lecco pre-Alps to Rifugio Rocca Locatelli, past Corgnola and Costa Adorna, and back the same way"
+    },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "name": "Gaernài (Val Vertova) to Passo di Bliben",
+      "slug": "gaernai-val-vertova-to-passo-di-bliben",
+      "gloss": "path 529A from Gaernài (Val Vertova) up through the woods and open slopes of the Bergamo pre-Alps to Passo di Bliben, and back the same way"
+    },
+    "lombardy-osm-chignolo-oneta-passo-della-crocetta": {
+      "name": "Chignolo (Oneta) to Passo della Crocetta",
+      "slug": "chignolo-oneta-to-passo-della-crocetta",
+      "gloss": "path 526B from Chignolo (Oneta) up through the woods and open slopes of the Bergamo pre-Alps to Passo della Crocetta, and back the same way"
+    },
+    "lombardy-osm-valsecca-capanna-alpinisti-monzesi": {
+      "name": "Valsecca to Capanna Alpinisti Monzesi",
+      "slug": "valsecca-to-capanna-alpinisti-monzesi",
+      "gloss": "path 575 from Valsecca up through the woods and open slopes of the Bergamo pre-Alps to Capanna Alpinisti Monzesi, and back the same way"
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "name": "Cirano (Gandino) to Campo d’Avene",
+      "slug": "cirano-gandino-to-campo-d-avene",
+      "gloss": "path 548 from Cirano (Gandino) up through the woods and open slopes of the Bergamo pre-Alps to Campo d’Avene, and back the same way"
+    },
+    "lombardy-osm-colle-san-fermo-bossico": {
+      "name": "Colle San Fermo to Bossico",
+      "slug": "colle-san-fermo-to-bossico",
+      "gloss": "path 553 from Colle San Fermo up through the woods and open slopes of the Bergamo pre-Alps to Bossico, and back the same way"
+    },
+    "lombardy-osm-erve-monte-magnodeno": {
+      "name": "Erve to Monte Magnodeno",
+      "slug": "erve-to-monte-magnodeno",
+      "gloss": "path 835 from Erve up through the woods and open slopes of the Lecco pre-Alps to Monte Magnodeno, and back the same way"
+    },
+    "lombardy-osm-la-costa-lavaggio": {
+      "name": "La Costa to Lavaggio",
+      "slug": "la-costa-to-lavaggio",
+      "gloss": "path 599H from La Costa up through the woods and open slopes of the Bergamo pre-Alps to Lavaggio, and back the same way"
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "name": "Campolerone (Vigolo) to Gombo Alto",
+      "slug": "campolerone-vigolo-to-gombo-alto",
+      "gloss": "path 757 from Campolerone (Vigolo) up through the woods and open slopes of the mountains above Lake Iseo to Gombo Alto, and back the same way"
+    },
+    "lombardy-osm-peghera-piavigin": {
+      "name": "Peghera to Piavigin",
+      "slug": "peghera-to-piavigin",
+      "gloss": "path 570A from Peghera up through the woods and open slopes of the Bergamo pre-Alps to Piavigin, past Forcellina, and back the same way"
+    },
+    "lombardy-osm-zone-malga-aguina": {
+      "name": "Zone to Malga Aguina",
+      "slug": "zone-to-malga-aguina",
+      "gloss": "path 228 from Zone up through the woods and open slopes of the mountains above Lake Iseo to Malga Aguina, and back the same way"
+    },
+    "lombardy-osm-carenno-pertus": {
+      "name": "Carenno to Pertüs",
+      "slug": "carenno-to-pertus",
+      "gloss": "path 811 from Carenno up through the woods and open slopes of the Bergamo pre-Alps to Pertüs, and back the same way"
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "name": "Englar to Croce di Marone",
+      "slug": "englar-to-croce-di-marone",
+      "gloss": "path 226 from Englar up through the woods and open slopes of the mountains above Lake Iseo to Croce di Marone, and back the same way"
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "name": "Valsecca to Pertüs",
+      "slug": "valsecca-to-pertus",
+      "gloss": "path 574 from Valsecca up through the woods and open slopes of the Bergamo pre-Alps to Pertüs, and back the same way"
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "name": "Cadelfoglia to Bocchetta di Piazzacava",
+      "slug": "cadelfoglia-to-bocchetta-di-piazzacava",
+      "gloss": "path 592E from Cadelfoglia up through the woods and open slopes of the Bergamo pre-Alps to Bocchetta di Piazzacava, and back the same way"
+    },
+    "lombardy-osm-gorno-rifugio-baita-grem": {
+      "name": "Gorno to Rifugio Baita Grem",
+      "slug": "gorno-to-rifugio-baita-grem",
+      "gloss": "path 249 from Gorno up through the woods and open slopes of the Bergamo pre-Alps to Rifugio Baita Grem, and back the same way"
+    },
+    "lombardy-osm-feniletto-brembilla-rifugio-lupi-di-brembilla": {
+      "name": "Feniletto (Brembilla) to Rifugio Lupi di Brembilla",
+      "slug": "feniletto-brembilla-to-rifugio-lupi-di-brembilla",
+      "gloss": "path 596B from Feniletto (Brembilla) up through the woods and open slopes of the Bergamo pre-Alps to Rifugio Lupi di Brembilla, and back the same way"
+    },
+    "lombardy-osm-vertova-dasla": {
+      "name": "Vertova to Dasla",
+      "slug": "vertova-to-dasla",
+      "gloss": "path 528 from Vertova up through the woods and open slopes of the Bergamo pre-Alps to Dasla, and back the same way"
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "name": "Poscante to Canto Alto",
+      "slug": "poscante-to-canto-alto",
+      "gloss": "path 504 from Poscante up through the woods and open slopes of the Bergamo pre-Alps to Canto Alto, and back the same way"
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "name": "Orino to Forte di Orino",
+      "slug": "orino-to-forte-di-orino",
+      "gloss": "path 302 from Orino up through the woods and open slopes of the Varese pre-Alps to Forte di Orino, and back the same way"
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "name": "Pianca (San Giovanni Bianco) to Cantiglio",
+      "slug": "pianca-san-giovanni-bianco-to-cantiglio",
+      "gloss": "path 131 from Pianca (San Giovanni Bianco) up through the woods and open slopes of the Bergamo pre-Alps to Cantiglio, and back the same way"
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "name": "Recursone (Vigolo) to Punta del Bert",
+      "slug": "recursone-vigolo-to-punta-del-bert",
+      "gloss": "path 724 from Recursone (Vigolo) up through the woods and open slopes of the mountains above Lake Iseo to Punta del Bert, and back the same way"
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "name": "Villa to Miniere del Paglio",
+      "slug": "villa-to-miniere-del-paglio",
+      "gloss": "path 599L from Villa up through the woods and open slopes of the Bergamo pre-Alps to Miniere del Paglio, and back the same way"
+    },
+    "lombardy-osm-frerola-algua-pizzo-rabbioso": {
+      "name": "Frerola (Algua) to Pizzo Rabbioso",
+      "slug": "frerola-algua-to-pizzo-rabbioso",
+      "gloss": "path 593 from Frerola (Algua) up through the woods and open slopes of the Bergamo pre-Alps to Pizzo Rabbioso, and back the same way"
+    },
+    "lombardy-osm-dossena-loop": {
+      "name": "Dossena loop",
+      "slug": "dossena-loop",
+      "gloss": "a loop on path 599P from Dossena, through the woods and open slopes of the Bergamo pre-Alps"
     }
   }
 }

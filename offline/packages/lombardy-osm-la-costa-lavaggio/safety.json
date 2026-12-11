@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-la-costa-lavaggio",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.93,
+    "ascentM": 127,
+    "highestPointM": 1195,
+    "expectedDuration": "55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 8
+  },
+  "trailhead": {
+    "lat": 45.883424,
+    "lng": 9.697636,
+    "label": "La Costa, where path 599H starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Costa to Lavaggio": "Dalla Costa a Lavaggio",
+    "La Costa, where path 599H starts": "La Costa, dove parte il sentiero 599H",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
+  }
+}

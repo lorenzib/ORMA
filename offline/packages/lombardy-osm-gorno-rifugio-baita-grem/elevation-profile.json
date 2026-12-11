@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-gorno-rifugio-baita-grem",
+  "distanceKm": 7.3,
+  "ascentM": 405,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 725
+    },
+    {
+      "km": 0.6,
+      "elev": 868
+    },
+    {
+      "km": 1.1,
+      "elev": 932
+    },
+    {
+      "km": 1.7,
+      "elev": 1009
+    },
+    {
+      "km": 2.2,
+      "elev": 1075
+    },
+    {
+      "km": 2.8,
+      "elev": 1092
+    },
+    {
+      "km": 3.4,
+      "elev": 1124
+    },
+    {
+      "km": 3.9,
+      "elev": 1144
+    },
+    {
+      "km": 4.5,
+      "elev": 1096
+    },
+    {
+      "km": 5,
+      "elev": 1074
+    },
+    {
+      "km": 5.6,
+      "elev": 1032
+    },
+    {
+      "km": 6.1,
+      "elev": 936
+    },
+    {
+      "km": 6.8,
+      "elev": 869
+    },
+    {
+      "km": 7.2,
+      "elev": 747
+    },
+    {
+      "km": 7.3,
+      "elev": 725
+    }
+  ]
+}

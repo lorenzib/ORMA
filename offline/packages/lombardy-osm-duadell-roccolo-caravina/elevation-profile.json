@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-duadell-roccolo-caravina",
+  "distanceKm": 13.5,
+  "ascentM": 569,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1076
+    },
+    {
+      "km": 1,
+      "elev": 1146
+    },
+    {
+      "km": 2.1,
+      "elev": 1219
+    },
+    {
+      "km": 3.1,
+      "elev": 1310
+    },
+    {
+      "km": 4.1,
+      "elev": 1399
+    },
+    {
+      "km": 5.1,
+      "elev": 1445
+    },
+    {
+      "km": 6.1,
+      "elev": 1511
+    },
+    {
+      "km": 6.7,
+      "elev": 1579
+    },
+    {
+      "km": 7,
+      "elev": 1556
+    },
+    {
+      "km": 8,
+      "elev": 1494
+    },
+    {
+      "km": 9.1,
+      "elev": 1432
+    },
+    {
+      "km": 10.1,
+      "elev": 1315
+    },
+    {
+      "km": 11.1,
+      "elev": 1271
+    },
+    {
+      "km": 12.1,
+      "elev": 1152
+    },
+    {
+      "km": 13.1,
+      "elev": 1083
+    },
+    {
+      "km": 13.4,
+      "elev": 1071
+    },
+    {
+      "km": 13.5,
+      "elev": 1076
+    }
+  ]
+}

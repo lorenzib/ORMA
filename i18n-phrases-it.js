@@ -1334,6 +1334,7 @@ window.ORMA_PHRASES_IT = {
   "Apuan Alps – Massa and Carrara": "Alpi Apuane – Massa e Carrara",
   "Apuan Alps – Garfagnana": "Alpi Apuane – Garfagnana",
   "Apuan Alps": "Alpi Apuane",
+  "Varese pre-Alps": "Prealpi varesine",
   "Beigua – Sassello and Urbe": "Beigua – Sassello e Urbe",
   "Beigua – Valle Stura and Orba": "Beigua – Valle Stura e Orba",
   "Locarno – Lake Maggiore": "Locarno – Lago Maggiore",

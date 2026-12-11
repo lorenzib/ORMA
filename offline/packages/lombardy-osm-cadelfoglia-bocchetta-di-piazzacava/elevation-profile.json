@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava",
+  "distanceKm": 9.6,
+  "ascentM": 728,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 444
+    },
+    {
+      "km": 0.7,
+      "elev": 555
+    },
+    {
+      "km": 1.5,
+      "elev": 723
+    },
+    {
+      "km": 2.2,
+      "elev": 862
+    },
+    {
+      "km": 2.9,
+      "elev": 968
+    },
+    {
+      "km": 3.6,
+      "elev": 1079
+    },
+    {
+      "km": 4.4,
+      "elev": 1146
+    },
+    {
+      "km": 5,
+      "elev": 1142
+    },
+    {
+      "km": 5.2,
+      "elev": 1148
+    },
+    {
+      "km": 5.7,
+      "elev": 1107
+    },
+    {
+      "km": 6.4,
+      "elev": 986
+    },
+    {
+      "km": 7.1,
+      "elev": 923
+    },
+    {
+      "km": 7.9,
+      "elev": 751
+    },
+    {
+      "km": 8.6,
+      "elev": 629
+    },
+    {
+      "km": 9.3,
+      "elev": 469
+    },
+    {
+      "km": 9.6,
+      "elev": 444
+    }
+  ]
+}

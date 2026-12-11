@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-englar-croce-di-marone",
+  "distanceKm": 11.4,
+  "ascentM": 549,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 0.9,
+      "elev": 709
+    },
+    {
+      "km": 1.7,
+      "elev": 816
+    },
+    {
+      "km": 2.6,
+      "elev": 884
+    },
+    {
+      "km": 3.5,
+      "elev": 962
+    },
+    {
+      "km": 4.3,
+      "elev": 1069
+    },
+    {
+      "km": 5.2,
+      "elev": 1150
+    },
+    {
+      "km": 5.7,
+      "elev": 1165
+    },
+    {
+      "km": 5.9,
+      "elev": 1158
+    },
+    {
+      "km": 6.8,
+      "elev": 1100
+    },
+    {
+      "km": 7.6,
+      "elev": 1002
+    },
+    {
+      "km": 8.5,
+      "elev": 907
+    },
+    {
+      "km": 9.4,
+      "elev": 842
+    },
+    {
+      "km": 10.2,
+      "elev": 740
+    },
+    {
+      "km": 11.1,
+      "elev": 660
+    },
+    {
+      "km": 11.4,
+      "elev": 637
+    }
+  ]
+}

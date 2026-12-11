@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.61,
+    "ascentM": 728,
+    "highestPointM": 1148,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 45.82867,
+    "lng": 9.589024,
+    "label": "Cadelfoglia, where path 592E starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cadelfoglia to Bocchetta di Piazzacava": "Da Cadelfoglia alla Bocchetta di Piazzacava",
+    "Cadelfoglia, where path 592E starts": "Cadelfoglia, dove parte il sentiero 592E",
+    "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

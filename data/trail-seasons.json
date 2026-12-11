@@ -5913,6 +5913,597 @@
         "highPoint": 213
       }
     },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "highPoint": 1276,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1276
+      }
+    },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "highPoint": 1380,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1380
+      }
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "highPoint": 1354,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1354
+      }
+    },
+    "lombardy-osm-ca-bossi-alpe-piella": {
+      "highPoint": 1303,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1303
+      }
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "highPoint": 1148,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1148
+      }
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
+      }
+    },
+    "lombardy-osm-carenno-pertus": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "lombardy-osm-chiesetta-di-val-piana-pozza-dei-sette-termini": {
+      "highPoint": 1315,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1315
+      }
+    },
+    "lombardy-osm-chignolo-oneta-passo-della-crocetta": {
+      "highPoint": 1262,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1262
+      }
+    },
+    "lombardy-osm-chignolo-oneta-passo-di-pradaccio": {
+      "highPoint": 1485,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1485
+      }
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "highPoint": 1264,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1264
+      }
+    },
+    "lombardy-osm-colle-di-caf-foppalupo": {
+      "highPoint": 1314,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1314
+      }
+    },
+    "lombardy-osm-colle-san-fermo-bossico": {
+      "highPoint": 1243,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1243
+      }
+    },
+    "lombardy-osm-cornalba-loop": {
+      "highPoint": 1570,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1570
+      }
+    },
+    "lombardy-osm-costa-serina-monte-suchello": {
+      "highPoint": 1489,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1489
+      }
+    },
+    "lombardy-osm-dossena-costa-villa-monte-vaccareggio": {
+      "highPoint": 1442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1442
+      }
+    },
+    "lombardy-osm-dossena-loop": {
+      "highPoint": 1072,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1072
+      }
+    },
+    "lombardy-osm-duadell-roccolo-caravina": {
+      "highPoint": 1579,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1579
+      }
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "highPoint": 1165,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1165
+      }
+    },
+    "lombardy-osm-erve-monte-magnodeno": {
+      "highPoint": 1193,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1193
+      }
+    },
+    "lombardy-osm-feniletto-brembilla-rifugio-lupi-di-brembilla": {
+      "highPoint": 1133,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1133
+      }
+    },
+    "lombardy-osm-forcella-alta-carenno": {
+      "highPoint": 1292,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1292
+      }
+    },
+    "lombardy-osm-forcella-di-bura-zucco-di-pralongone": {
+      "highPoint": 1461,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1461
+      }
+    },
+    "lombardy-osm-frerola-algua-pizzo-rabbioso": {
+      "highPoint": 1070,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1070
+      }
+    },
+    "lombardy-osm-fuipiano-tre-faggi": {
+      "highPoint": 1415,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1415
+      }
+    },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "highPoint": 1276,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1276
+      }
+    },
+    "lombardy-osm-gorno-rifugio-baita-grem": {
+      "highPoint": 1144,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1144
+      }
+    },
+    "lombardy-osm-la-costa-lavaggio": {
+      "highPoint": 1195,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1195
+      }
+    },
+    "lombardy-osm-locatello-tre-faggi": {
+      "highPoint": 1349,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1349
+      }
+    },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "highPoint": 1297,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1297
+      }
+    },
+    "lombardy-osm-morterone-monte-resegone": {
+      "highPoint": 1820,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1820
+      }
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "highPoint": 1100,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1100
+      }
+    },
+    "lombardy-osm-palot-passabocche": {
+      "highPoint": 1290,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1290
+      }
+    },
+    "lombardy-osm-passabocche-pozzette-agolo": {
+      "highPoint": 1355,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1355
+      }
+    },
+    "lombardy-osm-peghera-piavigin": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
+      }
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "highPoint": 1082,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1082
+      }
+    },
+    "lombardy-osm-piani-d-erna-capanna-alpinisti-monzesi": {
+      "highPoint": 1313,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1313
+      }
+    },
+    "lombardy-osm-pontasio-passabocche": {
+      "highPoint": 1389,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1389
+      }
+    },
+    "lombardy-osm-ponte-lavina-bocca-del-grassello": {
+      "highPoint": 1388,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1388
+      }
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "highPoint": 1103,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1103
+      }
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "highPoint": 1076,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1076
+      }
+    },
+    "lombardy-osm-rifugio-murelli-rifugio-prabello": {
+      "highPoint": 1281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1281
+      }
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "highPoint": 1278,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1278
+      }
+    },
+    "lombardy-osm-valcava-convento-del-pertus": {
+      "highPoint": 1399,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1399
+      }
+    },
+    "lombardy-osm-valsecca-capanna-alpinisti-monzesi": {
+      "highPoint": 1265,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1265
+      }
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "highPoint": 1160,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1160
+      }
+    },
+    "lombardy-osm-vertova-dasla": {
+      "highPoint": 1117,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1117
+      }
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "highPoint": 1077,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1077
+      }
+    },
+    "lombardy-osm-zone-malga-aguina": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {

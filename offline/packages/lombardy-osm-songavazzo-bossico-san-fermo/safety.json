@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-songavazzo-bossico-san-fermo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.93,
+    "ascentM": 680,
+    "highestPointM": 1278,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.882028,
+    "lng": 9.992137,
+    "label": "Songavazzo, where path 556 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Songavazzo to Bossico (San Fermo)": "Da Songavazzo a Bossico (San Fermo)",
+    "Songavazzo, where path 556 starts": "Songavazzo, dove parte il sentiero 556",
+    "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

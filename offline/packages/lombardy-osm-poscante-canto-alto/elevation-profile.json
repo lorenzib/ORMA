@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-poscante-canto-alto",
+  "distanceKm": 8.6,
+  "ascentM": 725,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 410
+    },
+    {
+      "km": 0.7,
+      "elev": 504
+    },
+    {
+      "km": 1.3,
+      "elev": 649
+    },
+    {
+      "km": 2,
+      "elev": 801
+    },
+    {
+      "km": 2.6,
+      "elev": 849
+    },
+    {
+      "km": 3.3,
+      "elev": 972
+    },
+    {
+      "km": 3.8,
+      "elev": 996
+    },
+    {
+      "km": 4.4,
+      "elev": 1103
+    },
+    {
+      "km": 4.5,
+      "elev": 1078
+    },
+    {
+      "km": 5.1,
+      "elev": 998
+    },
+    {
+      "km": 5.8,
+      "elev": 876
+    },
+    {
+      "km": 6.5,
+      "elev": 805
+    },
+    {
+      "km": 7.1,
+      "elev": 684
+    },
+    {
+      "km": 7.8,
+      "elev": 556
+    },
+    {
+      "km": 8.4,
+      "elev": 425
+    },
+    {
+      "km": 8.6,
+      "elev": 410
+    }
+  ]
+}

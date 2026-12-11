@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-villa-miniere-del-paglio",
+  "distanceKm": 6.2,
+  "ascentM": 104,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1006
+    },
+    {
+      "km": 0.5,
+      "elev": 1045
+    },
+    {
+      "km": 1,
+      "elev": 1042
+    },
+    {
+      "km": 1.4,
+      "elev": 1043
+    },
+    {
+      "km": 1.9,
+      "elev": 1063
+    },
+    {
+      "km": 2.3,
+      "elev": 1071
+    },
+    {
+      "km": 2.8,
+      "elev": 1057
+    },
+    {
+      "km": 3.2,
+      "elev": 1064
+    },
+    {
+      "km": 3.7,
+      "elev": 1073
+    },
+    {
+      "km": 4.1,
+      "elev": 1077
+    },
+    {
+      "km": 4.6,
+      "elev": 1054
+    },
+    {
+      "km": 5.1,
+      "elev": 1047
+    },
+    {
+      "km": 5.5,
+      "elev": 1052
+    },
+    {
+      "km": 6,
+      "elev": 1020
+    },
+    {
+      "km": 6.2,
+      "elev": 1006
+    }
+  ]
+}

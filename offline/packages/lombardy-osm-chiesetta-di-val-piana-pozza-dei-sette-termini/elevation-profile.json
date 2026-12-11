@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-chiesetta-di-val-piana-pozza-dei-sette-termini",
+  "distanceKm": 4.8,
+  "ascentM": 248,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1063
+    },
+    {
+      "km": 0.4,
+      "elev": 1110
+    },
+    {
+      "km": 0.7,
+      "elev": 1167
+    },
+    {
+      "km": 1.1,
+      "elev": 1217
+    },
+    {
+      "km": 1.5,
+      "elev": 1258
+    },
+    {
+      "km": 1.8,
+      "elev": 1292
+    },
+    {
+      "km": 2.2,
+      "elev": 1312
+    },
+    {
+      "km": 2.3,
+      "elev": 1315
+    },
+    {
+      "km": 2.6,
+      "elev": 1313
+    },
+    {
+      "km": 2.9,
+      "elev": 1296
+    },
+    {
+      "km": 3.3,
+      "elev": 1260
+    },
+    {
+      "km": 3.7,
+      "elev": 1221
+    },
+    {
+      "km": 4,
+      "elev": 1174
+    },
+    {
+      "km": 4.4,
+      "elev": 1116
+    },
+    {
+      "km": 4.8,
+      "elev": 1063
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-forcella-di-bura-zucco-di-pralongone",
+  "distanceKm": 8.1,
+  "ascentM": 562,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 889
+    },
+    {
+      "km": 0.6,
+      "elev": 1008
+    },
+    {
+      "km": 1.2,
+      "elev": 1114
+    },
+    {
+      "km": 1.9,
+      "elev": 1223
+    },
+    {
+      "km": 2.5,
+      "elev": 1293
+    },
+    {
+      "km": 3.1,
+      "elev": 1309
+    },
+    {
+      "km": 3.7,
+      "elev": 1430
+    },
+    {
+      "km": 4,
+      "elev": 1461
+    },
+    {
+      "km": 4.2,
+      "elev": 1452
+    },
+    {
+      "km": 4.8,
+      "elev": 1368
+    },
+    {
+      "km": 5.4,
+      "elev": 1289
+    },
+    {
+      "km": 6.1,
+      "elev": 1263
+    },
+    {
+      "km": 6.7,
+      "elev": 1167
+    },
+    {
+      "km": 7.3,
+      "elev": 1039
+    },
+    {
+      "km": 7.9,
+      "elev": 923
+    },
+    {
+      "km": 8.1,
+      "elev": 889
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-morterone-monte-resegone",
+  "distanceKm": 6.6,
+  "ascentM": 736,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1082
+    },
+    {
+      "km": 0.5,
+      "elev": 1225
+    },
+    {
+      "km": 1,
+      "elev": 1348
+    },
+    {
+      "km": 1.5,
+      "elev": 1399
+    },
+    {
+      "km": 2,
+      "elev": 1514
+    },
+    {
+      "km": 2.5,
+      "elev": 1648
+    },
+    {
+      "km": 3,
+      "elev": 1799
+    },
+    {
+      "km": 3.4,
+      "elev": 1820
+    },
+    {
+      "km": 3.5,
+      "elev": 1813
+    },
+    {
+      "km": 4,
+      "elev": 1683
+    },
+    {
+      "km": 4.5,
+      "elev": 1554
+    },
+    {
+      "km": 5,
+      "elev": 1445
+    },
+    {
+      "km": 5.5,
+      "elev": 1381
+    },
+    {
+      "km": 6,
+      "elev": 1268
+    },
+    {
+      "km": 6.5,
+      "elev": 1111
+    },
+    {
+      "km": 6.6,
+      "elev": 1082
+    }
+  ]
+}

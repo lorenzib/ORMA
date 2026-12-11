@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-frerola-algua-pizzo-rabbioso",
+  "distanceKm": 7.6,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 718
+    },
+    {
+      "km": 0.6,
+      "elev": 694
+    },
+    {
+      "km": 1.2,
+      "elev": 754
+    },
+    {
+      "km": 1.7,
+      "elev": 883
+    },
+    {
+      "km": 2.3,
+      "elev": 916
+    },
+    {
+      "km": 2.9,
+      "elev": 1011
+    },
+    {
+      "km": 3.4,
+      "elev": 1070
+    },
+    {
+      "km": 3.5,
+      "elev": 1069
+    },
+    {
+      "km": 3.9,
+      "elev": 1069
+    },
+    {
+      "km": 4.5,
+      "elev": 1036
+    },
+    {
+      "km": 5.1,
+      "elev": 948
+    },
+    {
+      "km": 5.7,
+      "elev": 897
+    },
+    {
+      "km": 6.2,
+      "elev": 776
+    },
+    {
+      "km": 6.8,
+      "elev": 717
+    },
+    {
+      "km": 7,
+      "elev": 692
+    },
+    {
+      "km": 7.4,
+      "elev": 711
+    },
+    {
+      "km": 7.6,
+      "elev": 718
+    }
+  ]
+}

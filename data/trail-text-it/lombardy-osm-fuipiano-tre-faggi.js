@@ -1,0 +1,15 @@
+// lombardy-osm-fuipiano-tre-faggi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 579A from Fuipiano up through the woods and open slopes of the Bergamo pre-Alps to Tre Faggi, and back the same way": "il sentiero 579A da Fuipiano sale tra i boschi e i pendii aperti delle Prealpi bergamasche ai Tre Faggi, e ritorno per la stessa via",
+  "Path 579A from Fuipiano to Tre Faggi, through the woods and open slopes of the Bergamo pre-Alps: 4.3 km there and back with 266 m of climb, about 1 h 55.": "Il sentiero 579A da Fuipiano ai Tre Faggi, tra i boschi e i pendii aperti delle Prealpi bergamasche: 4,3 km andata e ritorno con 266 m di dislivello, circa 1 h 55.",
+  "Start at Fuipiano: 2.1 km and about 240 m up to Tre Faggi, then the same way back, about 1 h 55 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.": "Parti da Fuipiano: 2,1 km e circa 240 m di salita fino ai Tre Faggi, poi ritorno per la stessa via, circa 1 h 55 in tutto, misurate da ORMA. Meglio dalla tarda primavera all’autunno: d’inverno in cima è probabile la neve.",
+  "About 0.4 km of path 579A is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,4 km del sentiero 579A sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
+  "Path and forest track": "Sentiero e strada forestale",
+  "Fuipiano, where path 579A starts": "Fuipiano, dove parte il sentiero 579A",
+  "Route map of Fuipiano to Tre Faggi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fuipiano ai Tre Faggi: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Start at Fuipiano. Path 579A starts here: follow its red and white waymarks.": "Parti da Fuipiano. Il sentiero 579A parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 579A to Tre Faggi. Come back the same way.": "Segui i segnavia del sentiero 579A fino ai Tre Faggi. Torna per la stessa via.",
+  "Path 579A waymarks from Fuipiano; Tre Faggi; back the same way.": "Segnavia del sentiero 579A da Fuipiano; Tre Faggi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

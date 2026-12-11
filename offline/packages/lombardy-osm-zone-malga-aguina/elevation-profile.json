@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-zone-malga-aguina",
+  "distanceKm": 7.7,
+  "ascentM": 523,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 704
+    },
+    {
+      "km": 0.6,
+      "elev": 797
+    },
+    {
+      "km": 1.2,
+      "elev": 882
+    },
+    {
+      "km": 1.8,
+      "elev": 967
+    },
+    {
+      "km": 2.4,
+      "elev": 1041
+    },
+    {
+      "km": 2.9,
+      "elev": 1140
+    },
+    {
+      "km": 3.5,
+      "elev": 1162
+    },
+    {
+      "km": 3.9,
+      "elev": 1177
+    },
+    {
+      "km": 4,
+      "elev": 1174
+    },
+    {
+      "km": 4.6,
+      "elev": 1139
+    },
+    {
+      "km": 5.2,
+      "elev": 1039
+    },
+    {
+      "km": 5.8,
+      "elev": 988
+    },
+    {
+      "km": 6.4,
+      "elev": 921
+    },
+    {
+      "km": 6.9,
+      "elev": 810
+    },
+    {
+      "km": 7.6,
+      "elev": 730
+    },
+    {
+      "km": 7.7,
+      "elev": 704
+    }
+  ]
+}

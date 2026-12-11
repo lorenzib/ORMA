@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-campolerone-vigolo-gombo-alto",
+  "distanceKm": 8,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 625
+    },
+    {
+      "km": 0.6,
+      "elev": 716
+    },
+    {
+      "km": 1.2,
+      "elev": 809
+    },
+    {
+      "km": 1.8,
+      "elev": 884
+    },
+    {
+      "km": 2.3,
+      "elev": 979
+    },
+    {
+      "km": 3,
+      "elev": 1062
+    },
+    {
+      "km": 3.5,
+      "elev": 1114
+    },
+    {
+      "km": 4,
+      "elev": 1177
+    },
+    {
+      "km": 4.2,
+      "elev": 1151
+    },
+    {
+      "km": 4.8,
+      "elev": 1066
+    },
+    {
+      "km": 5.4,
+      "elev": 1016
+    },
+    {
+      "km": 6,
+      "elev": 916
+    },
+    {
+      "km": 6.6,
+      "elev": 845
+    },
+    {
+      "km": 7.3,
+      "elev": 730
+    },
+    {
+      "km": 7.8,
+      "elev": 653
+    },
+    {
+      "km": 8,
+      "elev": 625
+    }
+  ]
+}
