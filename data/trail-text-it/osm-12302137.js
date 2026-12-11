@@ -13,7 +13,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Off the meadows": "Fuori dai prati",
   "Keep close": "Tienilo vicino",
   "Little shade": "Poca ombra",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "1.5 m at most on all public land, with a muzzle carried.": "Al massimo 1,5 m su tutto il suolo pubblico, con la museruola al seguito.",
   "Farmed meadows are out of bounds from March to October.": "I prati coltivati sono vietati da marzo a ottobre.",
   "Quiet lanes open to cars, and working farms at the Wanzler Hof and Eggerhöfe.": "Stradine tranquille aperte alle auto e masi in attività al Wanzler Hof e agli Eggerhöfe.",

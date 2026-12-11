@@ -18,7 +18,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lead or muzzle": "Guinzaglio o museruola",
   "Keep close": "Tienilo vicino",
   "Some shade": "Un po’ d’ombra",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Segonzano’s rule in streets and public places; both in crowds.": "Regola di Segonzano su strade e luoghi pubblici; entrambi nella folla.",
   "About 1 km back on a quiet tarred lane open to cars.": "Circa 1 km di ritorno su una stradina asfaltata tranquilla, aperta alle auto.",
   "About half the walk.": "Circa metà della passeggiata.",

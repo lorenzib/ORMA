@@ -25,7 +25,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Meadows": "Prati",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Some shade": "Un po’ d’ombra",
   "1.5 m at most, muzzle carried: St. Lorenzen’s rule.": "Al massimo 1,5 m, museruola al seguito: regola di San Lorenzo di Sebato.",
   "Off farmed meadows in the growing season.": "Fuori dai prati coltivati nella stagione vegetativa.",

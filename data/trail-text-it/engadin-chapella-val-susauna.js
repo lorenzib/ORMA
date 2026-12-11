@@ -18,7 +18,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows with calves": "Mucche con vitelli",
   "Quiet road": "Strada tranquilla",
   "Farm vehicles": "Mezzi agricoli",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Little shade": "Poca ombra",
   "The whole walk.": "Per tutta la passeggiata.",
   "Short lead, go round the herd; let go if the cows come at you.": "Guinzaglio corto, aggira la mandria; lascia il guinzaglio se le mucche ti vengono contro.",

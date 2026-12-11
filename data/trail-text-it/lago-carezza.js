@@ -16,7 +16,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Protected lake": "Lago protetto",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Mostly shady": "Per lo più all’ombra",
   "1.5 m at most, with a muzzle carried: Welschnofen’s rule.": "Al massimo 1,5 m, con la museruola al seguito: regola di Nova Levante.",
   "Nobody may go past the fence, dogs included.": "Nessuno può superare la recinzione, cani compresi.",

@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Off limits": "Vietato ai cani",
   "Keep close": "Tienilo vicino",
   "Some shade": "Un po’ d’ombra",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "1.5 m at most, with a muzzle carried.": "Al massimo 1,5 m, con la museruola al seguito.",
   "In Tione, no dogs in churches or cemeteries.": "A Tione, niente cani in chiese e cimiteri.",
   "Cycle path shared with bikes; occasional cars on the forest road.": "Ciclabile condivisa con le bici; qualche auto sulla strada forestale.",

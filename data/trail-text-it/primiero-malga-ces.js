@@ -22,7 +22,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Serves food and drink.": "Offre da mangiare e da bere.",
   "On a lead": "Al guinzaglio",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Shady": "Ombreggiato",
   "Always in the nature park above the village; 1.5 m at most in the village.": "Sempre nel parco naturale sopra il paese; al massimo 1,5 m in paese.",
   "Village streets and road crossings; forestry vehicles on the forest road.": "Strade del paese e attraversamenti; mezzi forestali sulla strada forestale.",

@@ -23,7 +23,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Keep close": "Tienilo vicino",
   "Shady": "Ombreggiato",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "1.5 m at most, with a muzzle carried: Val di Zoldo rule.": "Al massimo 1,5 m, con la museruola al seguito: regola della Val di Zoldo.",
   "Quiet village lanes in Astragal and Villa: short lead.": "Stradine tranquille ad Astragal e Villa: guinzaglio corto.",
   "About two thirds of the walk.": "Circa due terzi della passeggiata.",

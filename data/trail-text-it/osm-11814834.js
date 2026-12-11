@@ -14,7 +14,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Playgrounds": "Parchi giochi",
   "Keep close": "Tienilo vicino",
   "Farms": "Masi",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Some shade": "Un po’ d’ombra",
   "1.5 m at most, with a muzzle carried: national rule.": "Al massimo 1,5 m, con la museruola al seguito: regola nazionale.",
   "Kastelruth bans dogs from public playgrounds; pick up after your dog.": "Castelrotto vieta i cani nei parchi giochi pubblici; raccogli i bisogni del cane.",

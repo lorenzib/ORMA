@@ -23,7 +23,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Steady all the way: take it slowly on warm days.": "Costante fino in cima: vai piano nelle giornate calde.",
   "Open in summer only, usually June to September: check before you go.": "Aperto solo d’estate, di solito da giugno a settembre: verifica prima di partire.",
   "Cows grazing": "Mucche al pascolo",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Some shade": "Un po’ d’ombra",
   "Near the path and the huts in summer: short lead, away from calves.": "Vicino al sentiero e alle malghe d’estate: guinzaglio corto, lontano dai vitelli.",
   "At the Casera di Pioda: give your dog water there.": "Alla Casera di Pioda: lì fai bere il cane.",

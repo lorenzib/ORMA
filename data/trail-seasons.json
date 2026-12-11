@@ -580,6 +580,18 @@
         "highPoint": 2257
       }
     },
+    "aosta-ampaillan-sainte-colombe": {
+      "highPoint": 924,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 924
+      }
+    },
     "aosta-ayez-genevrey": {
       "highPoint": 1579,
       "snow": {
@@ -634,6 +646,18 @@
           "url": "https://mappe.regione.vda.it/pub/GeoSentieri/sentieri/Elenco.asp?CODICESENTIERO=07_S63&TIPO=S&LINGUA=it",
           "accessedAt": "2026-12-05"
         }
+      }
+    },
+    "aosta-brusson-fontaines-de-goillaz": {
+      "highPoint": 1533,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1533
       }
     },
     "aosta-buillet-colle-della-croce": {
@@ -732,6 +756,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 1731
+      }
+    },
+    "aosta-fontarin-anticima-del-monte-meabe": {
+      "highPoint": 2529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2529
       }
     },
     "aosta-fossaz-cerlogne": {
@@ -838,6 +878,21 @@
         "highPoint": 1761
       }
     },
+    "aosta-la-ville-dortoir-alpe-baravex": {
+      "highPoint": 1933,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1933
+      }
+    },
     "aosta-le-cornu-boussolaz": {
       "highPoint": 2156,
       "snow": {
@@ -914,6 +969,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2175
+      }
+    },
+    "aosta-liarey-morgex": {
+      "highPoint": 1083,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1083
+      }
+    },
+    "aosta-lyveroulaz-chaillod": {
+      "highPoint": 1227,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1227
       }
     },
     "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
@@ -1068,6 +1147,22 @@
         "highPoint": 1753
       }
     },
+    "aosta-plan-prorion-becca-d-aver": {
+      "highPoint": 2423,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2423
+      }
+    },
     "aosta-plante-verconey-dessus": {
       "highPoint": 1968,
       "snow": {
@@ -1081,6 +1176,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1968
+      }
+    },
+    "aosta-pont-pailler-lechey-desot": {
+      "highPoint": 1782,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1782
       }
     },
     "aosta-praz-becca-d-aver": {
@@ -1129,6 +1238,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2008
+      }
+    },
+    "aosta-saint-oyen-chiesa-di-san-leonardo": {
+      "highPoint": 1523,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1523
       }
     },
     "aosta-saint-oyen-plan-puitz": {
@@ -1228,6 +1349,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2174
+      }
+    },
+    "aosta-verrogne-vetan-dessous": {
+      "highPoint": 1705,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1705
       }
     },
     "aosta-villaggi-di-alpenzu-piccolo-e-alpenzu-grande": {
@@ -6480,6 +6615,178 @@
         "highPoint": 213
       }
     },
+    "lombardy-alpe-boggioni-rifugio-alp-de-volt": {
+      "highPoint": 1565,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1565
+      }
+    },
+    "lombardy-avigeer-porsciil": {
+      "highPoint": 999,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 999
+      }
+    },
+    "lombardy-bondo-petello-cantul": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
+      }
+    },
+    "lombardy-brunate-santuario-di-santa-rita": {
+      "highPoint": 970,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 970
+      }
+    },
+    "lombardy-caricatore-crusal": {
+      "highPoint": 914,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 914
+      }
+    },
+    "lombardy-comia-bocchetta-d-orimento": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "lombardy-el-dryz-del-lyn-chiesa-di-san-benedetto-in-val-perlana": {
+      "highPoint": 861,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 861
+      }
+    },
+    "lombardy-erbanno-prat-de-sura": {
+      "highPoint": 768,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 768
+      }
+    },
+    "lombardy-gotrosio-trosc": {
+      "highPoint": 1702,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1702
+      }
+    },
+    "lombardy-mornico-alpe-set": {
+      "highPoint": 1207,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1207
+      }
+    },
+    "lombardy-negrigniana-colle-del-giogo": {
+      "highPoint": 836,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 836
+      }
+    },
+    "lombardy-piani-d-erna-palazzetto": {
+      "highPoint": 1315,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1315
+      }
+    },
+    "lombardy-sopravilla-chiesa-di-san-maurizio": {
+      "highPoint": 875,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 875
+      }
+    },
+    "lombardy-ua-cima-franscia": {
+      "highPoint": 1690,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1690
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {
@@ -10317,6 +10624,18 @@
         "highPoint": 1358
       }
     },
+    "piedmont-albertazzi-alpe-fontane": {
+      "highPoint": 1568,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1568
+      }
+    },
     "piedmont-alpe-colletto-rifugio-camparient": {
       "highPoint": 1473,
       "snow": {
@@ -10357,6 +10676,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2226
+      }
+    },
+    "piedmont-alpe-verzasco-bocchetta-di-muino": {
+      "highPoint": 1941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1941
       }
     },
     "piedmont-arboerio-alpe-piano": {
@@ -10438,6 +10772,18 @@
         "highPoint": 1024
       }
     },
+    "piedmont-belvedere-santuario-di-santa-libera": {
+      "highPoint": 941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 941
+      }
+    },
     "piedmont-besse-barma-d-aut": {
       "highPoint": 1516,
       "snow": {
@@ -10460,6 +10806,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1178
+      }
+    },
+    "piedmont-bonnet-monte-castlus": {
+      "highPoint": 1385,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1385
       }
     },
     "piedmont-borgata-baut-ciarussa": {
@@ -10529,6 +10887,18 @@
         "highPoint": 1384
       }
     },
+    "piedmont-braida-sant-anna": {
+      "highPoint": 872,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 872
+      }
+    },
     "piedmont-bugliaga-alpe-balma": {
       "highPoint": 1559,
       "snow": {
@@ -10539,6 +10909,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1559
+      }
+    },
+    "piedmont-ca-giordano-gesu-misericordioso": {
+      "highPoint": 775,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 775
+      }
+    },
+    "piedmont-calma-casa-alpina-sergio-pagliero": {
+      "highPoint": 972,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 972
       }
     },
     "piedmont-carello-santuario-della-madonna-della-bassa": {
@@ -10707,6 +11101,18 @@
         "highPoint": 1033
       }
     },
+    "piedmont-croso-del-pe-alpe-selletto": {
+      "highPoint": 1470,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1470
+      }
+    },
     "piedmont-curdumpero-colle-san-giacomo": {
       "highPoint": 1446,
       "snow": {
@@ -10717,6 +11123,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1446
+      }
+    },
+    "piedmont-eremo-colle-della-maddalena": {
+      "highPoint": 690,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 690
       }
     },
     "piedmont-exilles-serre-la-garde": {
@@ -10731,6 +11149,42 @@
         "highPoint": 1220
       }
     },
+    "piedmont-fondo-li-gabbi-le-fornaci": {
+      "highPoint": 1314,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1314
+      }
+    },
+    "piedmont-frabosa-sottana-biglietteria-delle-grotte-del-caudano": {
+      "highPoint": 780,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 780
+      }
+    },
+    "piedmont-gabi-monte-casto": {
+      "highPoint": 1130,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1130
+      }
+    },
     "piedmont-garessio-2000-gias-del-roccassone": {
       "highPoint": 1536,
       "snow": {
@@ -10741,6 +11195,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1536
+      }
+    },
+    "piedmont-garessio-2000-monte-berlino": {
+      "highPoint": 1659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1659
       }
     },
     "piedmont-genzana-colletto-della-battagliola": {
@@ -10833,6 +11301,22 @@
         "highPoint": 2181
       }
     },
+    "piedmont-grangia-pratolungo-gias-della-margherina": {
+      "highPoint": 2190,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2190
+      }
+    },
     "piedmont-i-buscaje-passo-ceresole": {
       "highPoint": 1603,
       "snow": {
@@ -10916,6 +11400,20 @@
         "highPoint": 1714
       }
     },
+    "piedmont-limonetto-colle-arpiola": {
+      "highPoint": 1760,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1760
+      }
+    },
     "piedmont-localita-resga-alpe-colmetto": {
       "highPoint": 1976,
       "snow": {
@@ -10943,6 +11441,30 @@
         "highPoint": 1536
       }
     },
+    "piedmont-malga-piantacotta-pra-robert": {
+      "highPoint": 1391,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1391
+      }
+    },
+    "piedmont-meira-cru-san-bernardo-delle-sottole": {
+      "highPoint": 1154,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1154
+      }
+    },
     "piedmont-meschie-colletto-artoundu": {
       "highPoint": 1582,
       "snow": {
@@ -10953,6 +11475,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1582
+      }
+    },
+    "piedmont-miasino-cappella-del-vago": {
+      "highPoint": 687,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 687
       }
     },
     "piedmont-michiardi-colle-rivalsa": {
@@ -10967,6 +11501,18 @@
         "highPoint": 1325
       }
     },
+    "piedmont-millaures-san-luigi": {
+      "highPoint": 1448,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1448
+      }
+    },
     "piedmont-moglia-sella-del-riale-d-acqua": {
       "highPoint": 1223,
       "snow": {
@@ -10977,6 +11523,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1223
+      }
+    },
+    "piedmont-mollieres-solomiac": {
+      "highPoint": 1413,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1413
       }
     },
     "piedmont-montata-il-palazzo": {
@@ -11001,6 +11559,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1248
+      }
+    },
+    "piedmont-nocco-alpe-martin": {
+      "highPoint": 706,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 706
       }
     },
     "piedmont-parou-colletto-pourachet": {
@@ -11031,6 +11601,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1779
+      }
+    },
+    "piedmont-perini-colle-pra-lorenzo": {
+      "highPoint": 1382,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1382
       }
     },
     "piedmont-pessinea-tornetti": {
@@ -11071,6 +11653,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1367
+      }
+    },
+    "piedmont-piancone-alpe-boscosa": {
+      "highPoint": 1064,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1064
       }
     },
     "piedmont-piano-dei-morti-grangia-d-etiache": {
@@ -11153,6 +11747,18 @@
         "highPoint": 1575
       }
     },
+    "piedmont-prese-damon-colle-del-besso": {
+      "highPoint": 1446,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1446
+      }
+    },
     "piedmont-rimasco-alpe-le-teste": {
       "highPoint": 1458,
       "snow": {
@@ -11189,6 +11795,18 @@
         "highPoint": 1350
       }
     },
+    "piedmont-roccapietra-rifugio-primatesta": {
+      "highPoint": 987,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 987
+      }
+    },
     "piedmont-rochemolles-grange-garnier": {
       "highPoint": 1718,
       "snow": {
@@ -11203,6 +11821,18 @@
         "highPoint": 1718
       }
     },
+    "piedmont-ronchi-di-fuori-alpe-albera": {
+      "highPoint": 1076,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1076
+      }
+    },
     "piedmont-rosazza-alpe-brengola": {
       "highPoint": 1612,
       "snow": {
@@ -11215,6 +11845,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1612
+      }
+    },
+    "piedmont-rua-meire-del-pian": {
+      "highPoint": 1543,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1543
       }
     },
     "piedmont-ruspesso-monte-faie": {
@@ -11253,6 +11895,18 @@
         "highPoint": 659
       }
     },
+    "piedmont-san-mauro-torinese-superga": {
+      "highPoint": 659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 659
+      }
+    },
     "piedmont-san-michele-tuffald-alpe-matli": {
       "highPoint": 1995,
       "snow": {
@@ -11278,6 +11932,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1501
+      }
+    },
+    "piedmont-scandosio-alpe-fontana": {
+      "highPoint": 1568,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1568
       }
     },
     "piedmont-serre-shafaou-cappella-di-san-clemente": {
@@ -11310,6 +11976,42 @@
         "highPoint": 1829
       }
     },
+    "piedmont-stramba-trabbia": {
+      "highPoint": 887,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 887
+      }
+    },
+    "piedmont-tetti-spa-col-del-bal": {
+      "highPoint": 1250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1250
+      }
+    },
+    "piedmont-tetto-frere-parrocchiale-sant-antonio-abate": {
+      "highPoint": 678,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 678
+      }
+    },
     "piedmont-tetto-rivoira-tetto-fustin": {
       "highPoint": 1177,
       "snow": {
@@ -11320,6 +12022,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1177
+      }
+    },
+    "piedmont-tetto-san-giovanni-pilone-arnostia": {
+      "highPoint": 882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 882
+      }
+    },
+    "piedmont-tetto-toni-dla-sopa-cappella-del-montasso": {
+      "highPoint": 1035,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1035
       }
     },
     "piedmont-thures-cima-del-bosco": {
@@ -11449,6 +12175,32 @@
         ],
         "likelihood": "likely",
         "highPoint": 1894
+      }
+    },
+    "piedmont-viu-colle-cialmetta": {
+      "highPoint": 1304,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1304
+      }
+    },
+    "piedmont-vocogno-cappella-della-piana": {
+      "highPoint": 1699,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1699
       }
     },
     "piedmont-vru-san-grato": {

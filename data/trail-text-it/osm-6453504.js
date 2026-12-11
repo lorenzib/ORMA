@@ -16,7 +16,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Off the meadows": "Fuori dai prati",
   "Farm animals": "Animali della fattoria",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Shady": "Ombreggiato",
   "1.5 m at most, with a muzzle carried: Algund rule.": "Al massimo 1,5 m, con la museruola al seguito: regola di Lagundo.",
   "No dogs on farmed meadows in the growing season.": "Niente cani sui prati coltivati nella stagione vegetativa.",

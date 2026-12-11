@@ -16,7 +16,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Keep close": "Tienilo vicino",
   "Working farms": "Masi in attività",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Shady": "Ombreggiato",
   "1.5 m at most, with a muzzle carried; also in the nature park stretch.": "Al massimo 1,5 m, con la museruola al seguito; anche nel tratto nel parco naturale.",
   "About 3.8 km on the narrow Sonnenberg road, open to cars.": "Circa 3,8 km sulla stretta strada del Sonnenberg, aperta alle auto.",

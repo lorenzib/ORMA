@@ -17,7 +17,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cliff edge": "Bordo della falesia",
   "Vineyard lanes": "Stradine tra i vigneti",
   "Shady": "Ombreggiato",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Giovo’s rule: 2 m at most on public ground; large dogs muzzled.": "Regola di Giovo: al massimo 2 m sul suolo pubblico; museruola per i cani grandi.",
   "The viewpoint and the ridge are at a cliff edge: short lead.": "Il punto panoramico e la cresta sono sul bordo di una parete: guinzaglio corto.",
   "About 1 km on quiet tarred lanes.": "Circa 1 km su stradine asfaltate tranquille.",

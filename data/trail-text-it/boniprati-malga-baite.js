@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Electric fences": "Recinti elettrici",
   "Quiet road": "Strada tranquilla",
   "Forte Belvedere": "Forte Belvedere",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "On paths for walking: Pieve di Bono-Prezzo and Valdaone rules.": "Sui sentieri per passeggiate: regole di Pieve di Bono-Prezzo e Valdaone.",
   "Cattle at Malga Baite: keep your dog clear of the wires.": "Bovini a Malga Baite: tieni il cane lontano dai fili.",
   "About 1.5 km of paved road: keep close for the odd car.": "Circa 1,5 km di strada asfaltata: tienilo vicino per qualche auto.",

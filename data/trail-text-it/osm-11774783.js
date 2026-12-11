@@ -21,7 +21,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "On a lead": "Al guinzaglio",
   "Playground": "Parco giochi",
   "Keep close": "Tienilo vicino",
-  "Fountain": "Fontana",
+  "Fountain": "Fountain",
   "Shady": "Ombreggiato",
   "Klausen’s rule on roads, plus the national rule: 1.5 m at most, muzzle carried.": "Regola di Chiusa sulle strade, più quella nazionale: al massimo 1,5 m, museruola al seguito.",
   "Just off the path: Klausen keeps dogs out of playgrounds.": "Poco fuori dal sentiero: Chiusa vieta i cani nei parchi giochi.",

@@ -58,7 +58,8 @@ const through = (f, it) => (f.shade >= 55 ? (it ? 'nel bosco' : 'through the woo
 function build(f, ctx) {
   const N = names(f);
   const P = pathLabel(f), Pi = pathLabel(f, true);
-  const via = (f.via || []).map(v => v.name), viaIt = (f.via || []).map(v => v.it || v.name);
+  const vs = (f.via || []).filter(v => !/^(Chiesa|Cappella|Fontana|Fonte|Ponte|Pilone|Croce|Baita|Rifugio|Alpe)$/i.test(v.name));
+  const via = vs.map(v => v.name), viaIt = vs.map(v => v.it || v.name);
   const S = f.start.name, Si = f.start.it || S, D = f.dest ? f.dest.name : S, Di = f.dest ? (f.dest.it || D) : Si;
   const time = hm(f.timeMin), km = fmtKm(f.km), kmi = fmtKm(f.km, true), km1 = fmtKm(f.km1), km1i = fmtKm(f.km1, true);
   const commune = f.communes[0];
@@ -138,7 +139,7 @@ function build(f, ctx) {
     ? `${cap(P)}: ${km} km round from ${S}, between about ${fmtM(f.emin)} m and ${fmtM(f.emax)} m${f.sc ? `, grade ${f.sc}` : ''}, with ${fmtM(f.up)} m of climb, about ${time}, measured by ORMA (EU-DEM 25 m, DIN 33466).`
     : `${cap(P)} one way: ${km1} km from ${S} (about ${fmtM(f.e0)} m) to ${D} (about ${fmtM(f.e1)} m)${f.sc ? `, grade ${f.sc}` : ''}. There and back on the same path: ${km} km with ${fmtM(f.up)} m of climb in all, about ${time}, measured by ORMA (EU-DEM 25 m, DIN 33466).`;
   const routeNumbers = f.loop
-    ? (f.ref ? `Follow the red and white signs for ${P} from ${S} round the loop, as the waymarks number it.` : `Follow the red and white waymarks from ${S} round the loop.`)
+    ? `${f.ref ? `Follow the red and white signs for ${P}` : 'Follow the red and white waymarks of the loop'} from ${S}${via.length ? `, past ${list(via.slice(0, 3))},` : ' all the way round'} and back to ${S}${f.ref ? ', as the waymarks number it' : ' on the same waymarked path'}.`
     : (f.ref ? `Follow the red and white signs for ${P} from ${S} to ${D}, as the waymarks number it, and come back the same way.` : `Follow the red and white waymarks from ${S} to ${D} and come back the same way.`);
   const comment = [`Communes: ${communesEn} (${dog.communeNote}).`, dog.areaNote, `Roads: ${f.mainm ? `${f.mainm * (f.loop ? 1 : 2)} m on tertiary or bigger roads (under 300 m)` : 'none tertiary or bigger'}; lanes ${f.lanePct}%; ${f.t2m ? `${fmtKm(f.t2m / 1000 * (f.loop ? 1 : 2))} km OSM mountain_hiking (T2: caution line)` : 'no T2'}${f.t3m ? `; ${f.t3m} m T3 pitch (caution line)` : ''}.`,
     `The line is OSM hiking route ${f.ref || ''} (relation ${f.rel}${f.op ? `, operator ${f.op}` : ''}${f.src ? `, source ${f.src}` : ''}${f.rei ? `, RPE code ${f.rei}` : ''}${f.sc ? `, cai_scale ${f.sc}` : ''}), ${km1} km ${f.loop ? 'round' : 'one way'}, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: ${fmtM(f.emin)}–${fmtM(f.emax)} m; DIN 33466).`,
