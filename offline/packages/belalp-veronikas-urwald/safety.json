@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.358502,
     "lng": 7.983817,
-    "label": "Blatten bei Naters"
+    "label": "The village of Blatten bei Naters"
   },
   "waypoints": [],
   "cautions": [
@@ -42,6 +42,7 @@
   ],
   "textIt": {
     "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten": "Nella foresta vergine di Veronika fino al belvedere di Burgen a Blatten",
+    "The village of Blatten bei Naters": "Il paese di Blatten bei Naters",
     "The forest is shady and damp and the roots are slippery when wet: wear good shoes.": "Il bosco è ombroso e umido e le radici sono scivolose col bagnato: porta buone scarpe.",
     "The Chastelwald is a natural forest reserve: stay on the paths, as the board asks, and keep your dog with you.": "Il Chastelwald è una riserva forestale: resta sui sentieri, come chiede l’ente turistico, e tieni il cane con te."
   }

@@ -99721,7 +99721,7 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (a photo of the Chastelwald forest or the Burgen viewpoint above Blatten): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official loop of 2.6 km from Blatten bei Naters, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 2.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        route: "Official loop of 2.6 km from The village of Blatten bei Naters, as Blatten-Belalp Tourismus on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 2.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
         routeNumbers: "From Blatten through the Chastelwald to the Burgen viewpoint and back on the other side of the forest, as Blatten-Belalp Tourismus describes it.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Official: 2.6 km, 208 m up and down, 1:10 h (Blatten-Belalp Tourismus on Outdooractive)."
@@ -99753,7 +99753,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       sideTrips: [{"km":1.2,"note":"Out to the Burgen viewpoint and back to the fork, as the board describes it."}],
-      startPoint: { lat: 46.358502, lng: 7.983817, label: "Blatten bei Naters" },
+      startPoint: { lat: 46.358502, lng: 7.983817, label: "The village of Blatten bei Naters" },
       desc: "A short loop from Blatten through a wild old-growth forest with fallen trees and small bogs to the Burgen viewpoint. 2.6 km, about 1 h 10."
     }
   };

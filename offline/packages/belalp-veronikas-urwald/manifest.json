@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "belalp-veronikas-urwald",
   "name": "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:28:51.027Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T12:51:29.639Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 351428,
+  "packageBytes": 351518,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.35453,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten safety information",
       "url": "safety.json",
-      "bytes": 1892,
-      "sha256": "2a19c3731e795bda23fd8b13b9ba90531df62447f59ee3edc53bdac7de1dd393"
+      "bytes": 1982,
+      "sha256": "ae80975c05226290cd81a1c9448cae736b745e30bd72465c0f7eebed60fa6ce5"
     }
   ]
 }

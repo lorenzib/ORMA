@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:28:57.015Z",
+  "generatedAt": "2026-12-11T12:51:34.233Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -936,7 +936,7 @@
     },
     "switzerland": {
       "trailCount": 69,
-      "trails": "data/regions/switzerland-trails.js?v=4903dc2fdc0c",
+      "trails": "data/regions/switzerland-trails.js?v=166f94d018ad",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -1006,7 +1006,7 @@
         "belalp-veros-hexenweg-blindtal": "data/trail-details/belalp-veros-hexenweg-blindtal.js?v=d9df2de5b7b0",
         "belalp-mund-kapelle-gstein": "data/trail-details/belalp-mund-kapelle-gstein.js?v=550199d241f1",
         "belalp-mund-finnen": "data/trail-details/belalp-mund-finnen.js?v=7811d6be1dcb",
-        "belalp-veronikas-urwald": "data/trail-details/belalp-veronikas-urwald.js?v=a64a6644a246"
+        "belalp-veronikas-urwald": "data/trail-details/belalp-veronikas-urwald.js?v=84c6664e700d"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",

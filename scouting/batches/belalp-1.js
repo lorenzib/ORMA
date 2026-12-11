@@ -345,7 +345,7 @@ const walks = [
     elevation: 208,
     hours: "1.17",
     comment: "A loop as the board draws it: 2.6 km, 208 m up and 206 m down, 1:10 h, Leicht. Drawn 2.56 km on 18 OSM ways, clean loop; a 105 m spur at km 1.2 out to the Burgen viewpoint (declared as a side trip, named by the board). Through the Chastelwald natural forest reserve (about 60 ha left to grow wild): the board asks walkers to stay on the paths. Commune: Naters (Blatten). Roads: none for through traffic; lanes 22% (Rischinustrasse, Reka holiday-village access). Board months May to October. Map picture.",
-    startLabel: "Blatten bei Naters",
+    startLabel: "The village of Blatten bei Naters",
     guidance: {
       mode: 'landmarks',
       start: "Start in Blatten bei Naters (PostBus from Brig; car park at the Belalp cable car).",
@@ -384,7 +384,7 @@ const walks = [
       terrainDesc: "Un breve anello nel bosco in una riserva forestale intatta al margine di Blatten, su sentieri ombrosi con radici bagnate, fino a un belvedere roccioso sul paese.",
       waterDesc: "Ristoranti a Blatten. Porta acqua e una ciotola.",
       dogNotes: "Naters lascia al suo consiglio comunale fissare le zone in cui i cani vanno al guinzaglio, e la mappa non è pubblicata online, quindi tieni il cane al guinzaglio per tutto il giro. La legge vallesana chiede il guinzaglio anche nei paesi, alle fermate degli autobus e vicino al bestiame.",
-      startLabel: "Blatten bei Naters",
+      startLabel: "Il paese di Blatten bei Naters",
       start: "Parti da Blatten bei Naters (AutoPostale da Briga; parcheggio alla funivia del Belalp).",
       sequence: "Da Blatten sali nel Chastelwald, una foresta lasciata crescere libera proprio al margine del paese, con alberi caduti, piccole torbiere e tanta vita del bosco. Vai fino al belvedere di Burgen sopra Blatten, torna al bivio e rientra a Blatten per il sentiero sull’altro lato del bosco.",
       switches: "Da Blatten su nel Chastelwald; fino al belvedere di Burgen e ritorno al bivio; giù dall’altro lato del bosco fino a Blatten.",

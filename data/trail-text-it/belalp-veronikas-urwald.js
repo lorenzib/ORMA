@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The forest is shady and damp and the roots are slippery when wet: wear good shoes": "Il bosco è ombroso e umido e le radici sono scivolose col bagnato: porta buone scarpe",
   "The Chastelwald is a natural forest reserve: stay on the paths, as the board asks, and keep your dog with you": "Il Chastelwald è una riserva forestale: resta sui sentieri, come chiede l’ente turistico, e tieni il cane con te",
   "Forest paths": "Sentieri nel bosco",
-  "Blatten bei Naters": "Blatten bei Naters",
+  "The village of Blatten bei Naters": "Il paese di Blatten bei Naters",
   "Route map of Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten: its line and its climb, drawn by ORMA": "Mappa del percorso Nella foresta vergine di Veronika fino al belvedere di Burgen a Blatten: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the Chastelwald is dark and damp.": "Per lo più all’ombra: il Chastelwald è buio e umido.",
   "Start in Blatten bei Naters (PostBus from Brig; car park at the Belalp cable car).": "Parti da Blatten bei Naters (AutoPostale da Briga; parcheggio alla funivia del Belalp).",
