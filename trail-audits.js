@@ -110990,6 +110990,486 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'entlebuch-soerenberg-rossweid': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Sörenberg-Rossweid-Sörenberg”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.1 km, 324 m up and down, 2:05 h, Leicht (T1). Drawn 6.07 km on 40 OSM ways, clean loop, guide on the line 100%. From the village of Sörenberg up through forest and the moors of the Habkern–Sörenberg moorland of national importance to the Rossweid, then down past Vorder Steinetli and the Alp Schwand to the village: a nature walk. Commune: Flühli (no commune dog rule published). Roads: none tertiary or bigger; lanes 25% (village streets at both ends and the Schwand alp road). OSM: T2 (mountain_hiking) 1.8 km, km 0.24 to 2.12, with 60 m of steps. Protected areas (geo.admin.ch, geo.lu.ch): Rossweid raised bog of national importance (km 1.62 to 2.00), the Ochsenweid/Schwand and Schwarzenegg/Steinetli fens, the Habkern/Sörenberg Emerald site, and zones of the cantonal moor ordinance SRL 712c (zone 1 at km 1.17 to 2.03); no hunting reserve or wildlife rest zone. Forest lead 1 April to 31 July over 3.5 km. The page offers the Rossweid gondola to shorten the walk (optional) and says the loop can be walked either way. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sörenberg – Rossweid (Flühli)",
+      distance: 6.1,
+      elevation: 324,
+      hours: '2.08',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village centre of Sörenberg, by the school (PostBus from Schüpfheim to Sörenberg Post or Sörenberg Schulhaus; paid parking at the Rossweid gondola valley station).",
+        "sequence": "From the centre of Sörenberg walk past the Hinter Schönisei signpost and climb on forest paths and through the moors to the Rossweid, where the Mooraculum moor playground and the Berggasthaus Rossweid stand by the gondola top station. Go down the other side past Vorder Steinetli and the Alp Schwand with its ski hut, then on through the meadows to Sörenberg Platz and back into the village.",
+        "switches": "From Sörenberg past Hinter Schönisei up through forest and moor to the Rossweid; down by Vorder Steinetli and the Alp Schwand; through Sörenberg Platz back to the village.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Sörenberg-Rossweid-Sörenberg",
+            "url": "https://www.outdooractive.com/de/r/807956198",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the moor path below the Rossweid above Sörenberg): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from The village centre of Sörenberg, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village centre of Sörenberg up past Hinter Schönisei to the Rossweid, then down by Vorder Steinetli and the Alp Schwand back to Sörenberg, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.1 km, 324 m up and down, 2:05 h (UNESCO Biosphäre Entlebuch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Sörenberg-Rossweid-Sörenberg”",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Canton Lucerne, Verordnung über das Halten von Hunden (HuV, SRL 849), § 3 para. 1: dogs on a lead in nature reserves all year; https://srl.lu.ch/app/de/texts_of_law/849; canton page https://lawa.lu.ch/jagd/Lebensraum_und_Wildtierschutz/Leinenpflicht",
+          "Canton Lucerne, Verordnung zum Schutz der Moore (SRL 712c), zone plans on geo.lu.ch (Moorschutzverordnung: Zonierung): the Rossweid raised bog and the fens below it lie in its protection zones, read here as nature reserves under HuV § 3 (the moor ordinance itself has no dog clause); https://srl.lu.ch/app/de/texts_of_law/712c",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the climb to the Rossweid is a mountain path (graded T2), with 60 m of steps: wear proper shoes and keep your dog close","Cattle graze the alps above Sörenberg in summer: keep your dog on a lead near the herds","The moor paths are wet and muddy after rain: keep your dog on the path and out of the bog pools"],
+      terrainType: "Forest and moor paths, alp tracks and lanes",
+      shadeDescription: "Shade in the forest on the way up; open alp meadows on the way down.",
+      terrainDescription: "Forest paths and a steeper mountain path through the moors on the way up, then alp tracks and lanes on the way down; wet and muddy in places after rain.",
+      waterDescription: "Fountains and cafés in Sörenberg; the Berggasthaus Rossweid at the top and the Skihütte Schwand on the way down. Bring water and a bowl.",
+      dogNotes: "Lucerne law asks for a lead in the forest and within 50 m of the forest edge from 1 April to 31 July, over more than half of this walk, and all year through the protected moors below and around the Rossweid.",
+      tips: "Start in Sörenberg: a 6.1 km loop with 324 m of climb, about 2 h 05. The Rossweid gondola can shorten it, and the loop can be walked either way.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Sörenberg-Rossweid-Sörenberg", url: "https://www.outdooractive.com/de/r/807956198" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.822154, lng: 8.031648, label: "The village centre of Sörenberg" },
+      desc: "A loop from Sörenberg up through forest and protected moorland to the Rossweid and back down over the alps. 6.1 km, about 2 h 05."
+    },
+    'entlebuch-chaes-chessi-weg-tannigsboden': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Chäs-Chessi-Weg Tannigsboden”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, Mittel: 3.1 km, 341 m up and 2 m down, 1:10 h, with no way back given, so it is built there and back on the same path (6.2 km, 343 m up and down, 2:25 h by DIN 33466 on EU-DEM). Drawn 6.02 km on 7 OSM ways, a clean out-and-back, guide on the line 100%. A themed path with 16 boards on alp life and cheese-making, up through flowering alp meadows and fens to the Tannigsboden alp and its kiosk: a nature walk, signed as route 7. Commune: Flühli, with about 0.17 km each way in Oberried am Brienzersee (Bern). Roads: none; lanes 1% (the bridge). OSM: no T2. Protected areas (geo.admin.ch, geo.lu.ch): the federal Tannhorn hunting reserve over almost the whole line and the federal Augstmatthorn reserve for about 0.17 km each way (dogs on a lead all year, VEJ art. 5); Habkern/Sörenberg moorland of national importance, Laubersmad–Salwidili Ramsar site, Schöniseischwand/Spierweid and Schönisei/Harzisboden fens, Emerald site; cantonal moor ordinance zones 2, 3 and 9, no zone 1 and no Rauhfusshühner zone. The start is reached on a toll road from Kemmeriboden-Bad (paid parking, zone 1) or on foot from the Kemmeriboden bus stop in about 30 minutes. Board months May to September. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mürebachbrücke – Tannigsboden (Flühli)",
+      distance: 6.2,
+      elevation: 343,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The UNESCO Biosphäre Entlebuch publishes this path one way on Outdooractive (3.1 km, 341 m up and 2 m down, 1 h 10) and gives no way back. ORMA walks it there and back on the same path: 6.2 km with 343 m up and 343 m down. The time, about 2 h 25, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Mürebach bridge, reached on a toll road from Kemmeriboden-Bad (pay for zone 1); from the Kemmeriboden bus stop it is about 30 minutes on foot.",
+        "sequence": "From the Mürebach bridge follow the path signed with the number 7. After a short, steep start it climbs gently through alp meadows full of flowers, past Schöniseischwand and the Pfosteregg, with boards on alp life and cheese-making along the way, to the Tannigsboden alp and its kiosk. Come back down the same way to the bridge.",
+        "switches": "From the Mürebach bridge on path 7 past Schöniseischwand and the Pfosteregg up to the Tannigsboden; back down the same way.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Chäs-Chessi-Weg Tannigsboden",
+            "url": "https://www.outdooractive.com/de/r/60977394",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Chäs-Chessi path in the alp meadows below the Tannigsboden): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from The Mürebach bridge car park, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Mürebach bridge car park along path 7 past Schöniseischwand and the Pfosteregg up to the Tannigsboden alp and back the same way, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.1 km, 341 m up and 2 m down, 1 h 10 (UNESCO Biosphäre Entlebuch on Outdooractive). There and back on the same path: 6.2 km with 343 m up and 343 m down, between 1,135 m at the Mürebach bridge and 1,476 m at the Tannigsboden; about 2 h 25 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Chäs-Chessi-Weg Tannigsboden”",
+          "Swiss ordinance on federal hunting reserves (VEJ, SR 922.31), art. 5 para. 1 lit. c: dogs on a lead; annex 1 no. 5 Tannhorn (LU); https://www.fedlex.admin.ch/eli/cc/1991/2304_2304_2304/de; Tannhorn and Augstmatthorn perimeters from geo.admin.ch (ch.bafu.bundesinventare-jagdbanngebiete), 11 December 2026",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows graze the Tannigsboden alp in summer, and the board warns of mother-cow herds in the area: keep your dog close and calm near the herd","The first stretch from the bridge is short but steep: take it slowly with your dog"],
+      terrainType: "Alp track and meadow path",
+      shadeDescription: "Mostly open alp meadows, with a little forest near the start.",
+      terrainDescription: "An alp track and path that climbs steadily through open meadows and fens below the Brienzer Rothorn range, steep for a short stretch at the start.",
+      waterDescription: "The kiosk at the Tannigsboden alp sells local food and drink; there is no fountain on the way. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk: it lies in the federal Tannhorn hunting reserve, where dogs must be on a lead all year.",
+      tips: "Start at the Mürebach bridge: 6.2 km there and back with 343 m of climb, about 2 h 25. The toll road to the bridge starts at Kemmeriboden-Bad.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Chäs-Chessi-Weg Tannigsboden", url: "https://www.outdooractive.com/de/r/60977394" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.789774, lng: 7.95718, label: "The Mürebach bridge car park" },
+      desc: "A steady climb through flowering alp meadows to the Tannigsboden alp, with boards on cheese-making on the way, and back. 6.2 km, about 2 h 25."
+    },
+    'entlebuch-bramboden-napf': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Bramboden-Napf”, drawn there and back on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, Mittel (T2): 7 km, 383 m up and 31 m down, 2:15 h; the page only suggests other paths down from the Napf (to Romoos, Schüpfheim, Luthern Bad, Menzberg, Trub), so it is built there and back on the same path (14 km, 414 m up and down, 4:50 h by DIN 33466 on EU-DEM). Drawn 13.97 km on 53 OSM ways, a clean out-and-back, guide on the line 100%. Along the forested ridges of the Napf hills past the Hofarni, the Hängeleflue, Trimle and the Stächelegg to the Napf summit: a nature walk. Communes: Romoos, Escholzmatt-Marbach (about 0.4 km each way), Hergiswil bei Willisau at the summit (a few metres). Roads: none tertiary or bigger; lanes 15% (the asphalt lane west of Bramboden, 1.2 km each way, farm traffic only). OSM: no T2 (the page grades it T2). Protected areas (geo.admin.ch, geo.lu.ch): BLN Napfbergland over the whole line; the recommended (S20) wildlife rest zones Freimoos/Brüggschwändili (about 0.95 km each way) and Finsteregg/Änzischwand/Rathusen (about 0.85 km each way), for which the canton’s dataset says dogs on a lead all year (zone time 1 December to 31 March); the Hängeleflue and Rotschwand–Napf–Hengst forest reserves and the Napf dry meadow only touched. Forest lead 1 April to 31 July over 6.5 km of the 14. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bramboden – Napf (Romoos)",
+      distance: 14,
+      elevation: 414,
+      hours: '4.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The UNESCO Biosphäre Entlebuch publishes this path one way on Outdooractive (7 km, 383 m up and 31 m down, 2 h 15) and only suggests other paths down from the Napf. ORMA walks it there and back on the same path: 14 km with 414 m up and 414 m down. The time, about 4 h 50, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church square of Bramboden (PostBus line 234 from Hasle to Bramboden Kirchplatz; free parking in Bramboden).",
+        "sequence": "From the church of Bramboden follow a small lane west and soon gravel tracks past farms to the cantonal border, where the path turns north. Short climbs alternate with long level stretches along the ridges past the Hofarni, the Hängeleflue and Trimle to the Stächelegg, with a deep view into the Änziloch, then one last climb leads to the Napf summit and its mountain inn. Come back the same way to Bramboden.",
+        "switches": "From Bramboden west past the Hofarni to the cantonal border; north along the ridges by the Hängeleflue and Trimle to the Stächelegg; up to the Napf; back the same way.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Bramboden-Napf",
+            "url": "https://www.outdooractive.com/de/r/28888453",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path between Bramboden and the Napf): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7 km from The church square of Bramboden, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 53 OSM ways along the published line out and back, 14 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church square of Bramboden along the ridges past the Hofarni, the Hängeleflue, Trimle and the Stächelegg up to the Napf and back the same way, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7 km, 383 m up and 31 m down, 2 h 15 (UNESCO Biosphäre Entlebuch on Outdooractive). There and back on the same path: 14 km with 414 m up and 414 m down, between 1,053 m at Bramboden and 1,405 m on the Napf; about 4 h 50 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Bramboden-Napf”",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Canton Lucerne, recommended wildlife rest zones (S20, from the cantonal forest development plan, not binding): geo.lu.ch layer Wildruhezonen, field ZUSATZINFO “Hunde sind ganzjährig an der Leine zu führen”; https://lawa.lu.ch/jagd/Lebensraum_und_Wildtierschutz/Wildruhezonen",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A long walk with many short climbs and no water on the ridges: carry enough for your dog","The ridges drop steeply into deep ravines such as the Änziloch: keep your dog close at the viewpoints","The first 1.2 km out of Bramboden is a quiet asphalt lane with farm traffic: keep your dog close"],
+      terrainType: "Ridge tracks and forest paths",
+      shadeDescription: "Mostly open ridges, with forest in places along the way.",
+      terrainDescription: "Gravel tracks and forest paths along narrow, partly wooded ridges between deep ravines, with short climbs and long level stretches; a small asphalt lane at the start.",
+      waterDescription: "Restaurants at the start in Bramboden, at the Stächelegg on the way and the Berghotel Napf at the top; no water on the ridges. Bring water and a bowl.",
+      dogNotes: "Lucerne law asks for a lead in the forest and within 50 m of the forest edge from 1 April to 31 July. The canton also asks for a lead all year through the two wildlife rest zones on the ridges, Freimoos and Finsteregg.",
+      tips: "Start in Bramboden: 14 km there and back with 414 m of climb, about 4 h 50. Clear autumn days give the widest view from the Napf.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Bramboden-Napf", url: "https://www.outdooractive.com/de/r/28888453" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.979258, lng: 7.985108, label: "The church square of Bramboden" },
+      desc: "A long ridge walk from Bramboden through the forested Napf hills to the Napf summit, with views into deep ravines, and back. 14 km, about 4 h 50."
+    },
+    'entlebuch-hirsegg-bodenhuetten': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Hirsegg - Bodenhütte - Hirsegg”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 7.2 km, 402 m up and down, 2:35 h, Mittel (T2). Drawn 7.22 km on 22 OSM ways, guide on the line 100%; a lollipop: the first 1 km from Hirsegg to the Weidboden signpost is walked again on the way back, as the board’s own line goes (walkedTwice). Through pastures, open forest and alps at the foot of the Schrattenflue to the Bodenhütten: a nature walk. Commune: Flühli. Roads: none; OSM has only tracks and paths (the page counts 39% asphalt: tracks with an asphalt surface). OSM: T2 (mountain_hiking) 2 km, km 2.20 to 3.39 and 5.49 to 6.29. Protected areas (geo.lu.ch, geo.admin.ch): the cantonal Schrattenflue ordinance (SRL 713c), Naturschutzzone at km 0.77 to 3.21, 3.70 to 3.83 and 5.53 to 6.43 and Landschaftsschutzzone between (lead all year in nature reserves, HuV SRL 849 § 3); the Flühli wildlife rest zone Strick/Gummen/Bärsilichopf (binding, S10) at km 1.54 to 3.44: lead all year and no entry from 1 December to 31 March (Flühli BZR art. 45); BLN Schratteflue, Habkern/Sörenberg moorland and Emerald site. Forest lead 1 April to 31 July over 5.7 km. Board months May to October, so the rest-zone closure falls outside the season. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hirsegg – Bodenhütten (Sörenberg)",
+      distance: 7.2,
+      elevation: 402,
+      hours: '2.58',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem of about 1 km from Hirsegg to the Weidboden signpost, walked both ways, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hirsegg bus stop on the road between Flühli and Sörenberg (PostBus from Schüpfheim; paid parking at Hirsegg).",
+        "sequence": "From Hirsegg climb on a pleasant path to the Weidboden signpost and on towards the Schlüechtli, through pastures, open forest and alps at the foot of the Schrattenflue. Continue past Unter Gummen and Dürrütili, gently up and then level, to the Bodenhütten alp in the open, with views towards the Brienzer Rothorn. Come back through shady forest and meadows to the Weidboden signpost and down the same path to Hirsegg.",
+        "switches": "From Hirsegg up to the Weidboden signpost; on to the Schlüechtli, Unter Gummen and Dürrütili; across to the Bodenhütten; back through the forest to Weidboden and down to Hirsegg.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Hirsegg - Bodenhütte - Hirsegg",
+            "url": "https://www.outdooractive.com/de/r/807997037",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path below the Schrattenflue between Hirsegg and the Bodenhütten): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from The Hirsegg bus stop, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Hirsegg bus stop up past the Weidboden signpost to the Schlüechtli, on by Unter Gummen and Dürrütili to the Bodenhütten and back through the forest to Hirsegg, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.2 km, 402 m up and down, 2:35 h (UNESCO Biosphäre Entlebuch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Hirsegg - Bodenhütte - Hirsegg”",
+          "Canton Lucerne, Verordnung über das Halten von Hunden (HuV, SRL 849), § 3 para. 1: dogs on a lead in nature reserves all year; https://srl.lu.ch/app/de/texts_of_law/849; canton page https://lawa.lu.ch/jagd/Lebensraum_und_Wildtierschutz/Leinenpflicht",
+          "Canton Lucerne, Verordnung zum Schutze der Schrattenflue (SRL 713c): Naturschutzzone along the line (geo.lu.ch, Schutzverordnungen: Zonierung), where HuV § 3 asks for a lead all year; https://srl.lu.ch/app/de/texts_of_law/713c",
+          "Gemeinde Flühli, Bau- und Zonenreglement art. 45 (Wildruhezonen): dogs on a lead all year (para. 3); Strick/Gummen/Bärsilichopf no entry from 1 December to 31 March (para. 5); other zones paths and marked routes only from 1 December to 31 March (para. 6); https://fluehli.ch/files/Files/Dokumente/Abteilungen/Bauamt/BZR_genehmigte_Version_GV_20.08.2012__30.11.2015__28.11.2016__23.05.2022_RR_05.07.2013__24.09.2013__23.02.2016__02.05.2017__30.05.2023.pdf; zones from geo.lu.ch (Wildruhezonen)",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2 km is a mountain path (graded T2), narrow and rocky in places: wear proper shoes and keep your dog close","Cattle graze the alps below the Schrattenflue in summer: keep your dog on a lead near the herds"],
+      terrainType: "Alp tracks and mountain paths",
+      shadeDescription: "Partly shaded: open forest on the way up and on the way back, open alps in between.",
+      terrainDescription: "Alp tracks, some with an asphalt surface, and mountain paths through pastures, open forest and alps below the limestone cliffs of the Schrattenflue.",
+      waterDescription: "There is no restaurant or fountain on the way: bring enough water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk: most of it crosses the Schrattenflue nature reserve and a wildlife rest zone, where Lucerne and Flühli rules ask for a lead all year, and the forest needs one from 1 April to 31 July. The rest zone is closed to everyone from 1 December to 31 March.",
+      tips: "Start at Hirsegg: a 7.2 km loop with 402 m of climb, about 2 h 35. The PostBus stops at the start.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Hirsegg - Bodenhütte - Hirsegg", url: "https://www.outdooractive.com/de/r/807997037" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.04, note: "Hirsegg up to the Weidboden signpost on the way out, as the board’s own line goes." },
+        { from: 6.15, to: 7.22, note: "The same path back down from the Weidboden signpost to Hirsegg, as the board’s own line goes." }
+      ],
+      startPoint: { lat: 46.838609, lng: 8.012348, label: "The Hirsegg bus stop" },
+      desc: "A loop from Hirsegg through pastures and open forest at the foot of the Schrattenflue to the Bodenhütten alp, with views to the Brienzer Rothorn. 7.2 km, about 2 h 35."
+    },
+    'entlebuch-eremitenweg-gfellen-bruedere': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 3.7 km, 93 m up and 92 m down, 1:15 h, Leicht (T1). Drawn 3.66 km on 25 OSM ways, clean loop, guide on the line 100%; the board’s line goes about 100 m out and back to the waterfall below the Brüedere alp (sideTrip; the page names it, “Abstecher zum Wasserfall”). Along the Grosse Entle through forest to the Stillaub bridge, up to the Brüedere hermits’ alp (15th century) and its chapel of 1725, and back over the Eibach: a nature walk, marked with cairns and three boards. Commune: Entlebuch (no commune dog rule published). Roads: 50 m of the Glaubenberg road (tertiary) at the start, under 300 m; lanes 11% (the service road above Gfellen at the end). OSM: no T2. Protected areas (geo.admin.ch, geo.lu.ch): Glaubenberg moorland of national importance (km 1.08 to 2.65) and Entlental floodplain of national importance (km 0.18 to 1.39); no wildlife rest zone, reserve or moor-ordinance zone 1. Forest lead 1 April to 31 July over 2.6 km. The Entlebuch hunters’ shooting contest is held at Gfellen on the third weekend of August: the board says the path stays open, with gunfire noise. Board months March to November. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gfellen – Brüedere (Entlebuch)",
+      distance: 3.7,
+      elevation: 93,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Restaurant Gfellen (PostBus from Entlebuch to Gfellen; paid parking at the restaurant and hotel).",
+        "sequence": "From Gfellen follow the road towards the Glaubenberg for the first 200 m, then turn into the forest and stroll about 800 m along the Grosse Entle to the Stillaub bridge. Climb for a quarter of an hour to the Brüedere alp, a hermits’ settlement with the oldest alp chapel in the canton; on the way a short side path leads to a waterfall. From the alp cross the Eibach and pass the holiday houses above the Restaurant Gfellen back to the start.",
+        "switches": "From Gfellen 200 m along the Glaubenberg road; along the Grosse Entle to the Stillaub bridge; up to the Brüedere alp, with a short side path to the waterfall; over the Eibach back to Gfellen.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere",
+            "url": "https://www.outdooractive.com/de/r/29557347",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest path along the Grosse Entle or the Brüedere alp chapel near Gfellen): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.7 km from The Restaurant Gfellen, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it; the stored line is drawn on 25 OSM ways along the published line, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Restaurant Gfellen along the Grosse Entle to the Stillaub bridge, up to the Brüedere alp and back over the Eibach to Gfellen, following the cairns as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.7 km, 93 m up and down, 1:15 h (UNESCO Biosphäre Entlebuch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere”",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first stretch out of Gfellen follows the Glaubenberg road: keep your dog on a short lead there","The Grosse Entle can run fast after rain: keep your dog out of the river","On the third weekend of August the hunters’ shooting contest is held at Gfellen: the path stays open, but the gunfire may upset a nervous dog"],
+      terrainType: "Forest tracks and river paths",
+      shadeDescription: "More than half in the forest along the river; the alp is open.",
+      terrainDescription: "An easy, almost level loop on forest tracks and paths beside the Grosse Entle, a short climb to the alp and a quiet road at the start and end; good with a pram.",
+      waterDescription: "The Grosse Entle and the Eibach run beside the path; a wooden fountain with spring water stands behind the house at the Brüedere alp, and the Restaurant Gfellen is at the start. Bring a bowl.",
+      dogNotes: "Lucerne law asks for a lead in the forest and within 50 m of the forest edge from 1 April to 31 July, which covers most of this walk.",
+      tips: "Start at Gfellen: a 3.7 km loop with 93 m of climb, about 1 h 15. Good with a pram, with a picnic and barbecue place just before the waterfall.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Eremitenweg - Rundweg zwischen Gfellen und Alp Brüedere", url: "https://www.outdooractive.com/de/r/29557347" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.85,"note":"About 100 m out and back on a small track to the waterfall below the Brüedere alp, as the page suggests (“Abstecher zum Wasserfall”) and the board’s own line goes."}],
+      startPoint: { lat: 46.956052, lng: 8.127359, label: "The Restaurant Gfellen" },
+      desc: "A short, easy loop from Gfellen along a forest river to an old hermits’ alp with a tiny chapel, with a side path to a waterfall. 3.7 km, about 1 h 15."
+    },
+    'entlebuch-heiligkreuz-farneren-first': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Rundwanderung Heiligkreuz-Farnere-First”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 7.8 km, 456 m up and down, 2:45 h, Mittel (T2). Drawn 7.68 km on 31 OSM ways, clean loop, guide on the line 100%; the board’s line goes about 60 m out and back to the Farneren summit (1,572 m, summit book: sideTrip). From the pilgrimage village of Heiligkreuz along the protection-forest trail to the Stollenhüttli, up through the forest to the Farneren, along the open ridge to the Berghaus First and back down past the Wurzilla fairy-tale trail: a nature walk. Communes: Hasle, Schüpfheim (no commune dog rule published). Roads: none tertiary or bigger; lanes 8% (the first 400 m and the last 200 m in Heiligkreuz). OSM: T2 (mountain_hiking) 440 m, km 1.84 to 2.28, in the zigzag climb through the forest. Protected areas (geo.lu.ch, geo.admin.ch): the recommended (S20) wildlife rest zone Farneren/Reisteggwald at km 0.87 to 3.67, for which the canton’s dataset says dogs on a lead all year (zone time 1 December to 30 April; most of the line there is on its marked routes); the binding Schwarzmatt/Rinderberg zone (Hasle BZR art. 34) only touched at km 4.04; Klein Entlen moorland of national importance; Heiligkreuz forest reserve touched. Forest lead 1 April to 31 July over 6.1 km. Board months April to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Heiligkreuz – Farneren – First (Hasle)",
+      distance: 7.8,
+      elevation: 456,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Heiligkreuz (PostBus from Schüpfheim or Entlebuch to Heiligkreuz Kirche; free parking in Heiligkreuz).",
+        "sequence": "From Heiligkreuz follow the asphalt road for about 500 m to the Hundsbode wood, where the protection-forest trail begins, and follow it to the Stollenhüttli, with a barbecue place, a wooden fountain and a view over Schüpfheim. Climb in zigzags through the forest to the Farneren summit, then walk almost 2 km across open ground with wide views to the Berghaus First. From the First the path goes back down past the Wurzilla fairy-tale trail to Heiligkreuz.",
+        "switches": "From Heiligkreuz by the Hundsbode wood to the Stollenhüttli; up through the forest to the Farneren; along the open ridge to the Berghaus First; down past the Wurzilla trail to Heiligkreuz.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Rundwanderung Heiligkreuz-Farnere-First",
+            "url": "https://www.outdooractive.com/de/r/24954411",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path between the Farneren and the Berghaus First above Heiligkreuz): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.8 km from The church of Heiligkreuz, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Heiligkreuz along the protection-forest trail to the Stollenhüttli, up to the Farneren, along the ridge to the Berghaus First and down past the Wurzilla trail back to Heiligkreuz, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.8 km, 456 m up and down, 2:45 h (UNESCO Biosphäre Entlebuch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Rundwanderung Heiligkreuz-Farnere-First”",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Canton Lucerne, recommended wildlife rest zones (S20, from the cantonal forest development plan, not binding): geo.lu.ch layer Wildruhezonen, field ZUSATZINFO “Hunde sind ganzjährig an der Leine zu führen”; https://lawa.lu.ch/jagd/Lebensraum_und_Wildtierschutz/Wildruhezonen",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The zigzag climb through the forest to the Farneren is a mountain path (graded T2) for about 450 m, steep and slippery when wet: wear proper shoes and keep your dog close","Cattle may graze the open ridge to the First in summer: keep your dog on a lead near the herds"],
+      terrainType: "Forest paths, ridge path and alp tracks",
+      shadeDescription: "Shaded in the forest on the climb; the ridge to the First is open.",
+      terrainDescription: "Forest tracks and paths, a steep zigzag climb through the forest to the Farneren, then an open ridge path and alp tracks back down; a short asphalt road at the start.",
+      waterDescription: "Fountains in Heiligkreuz, at the Stollenhüttli and on the ridge beyond the Farneren; the Berghaus First serves food and drink. Bring a bowl.",
+      dogNotes: "Lucerne law asks for a lead in the forest and within 50 m of the forest edge from 1 April to 31 July, which covers most of this walk. The canton also asks for a lead all year in the Farneren wildlife rest zone on the climb.",
+      tips: "Start at Heiligkreuz: a 7.8 km loop with 456 m of climb, about 2 h 45. The sun terrace of the Berghaus First looks out to the Schimbrig.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Rundwanderung Heiligkreuz-Farnere-First", url: "https://www.outdooractive.com/de/r/24954411" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.56,"note":"About 60 m out and back to the Farneren summit and its summit book, as the page says (“Nach einem Eintrag im Gipfelbuch”) and the board’s own line goes."}],
+      startPoint: { lat: 46.94946, lng: 8.048788, label: "The church of Heiligkreuz" },
+      desc: "A loop from Heiligkreuz through forest to the Farneren summit and along an open ridge to the Berghaus First, with wide views over the Entlebuch. 7.8 km, about 2 h 45."
+    },
+    'entlebuch-fluehli-chessiloch': {
+      // Hand audit: 11 December 2026, verified on arrival (UNESCO Biosphäre Entlebuch on Outdooractive, queue row 43, screened 11 December 2026; Lucerne forest lead (SRL 725a § 27), nature-reserve lead (SRL 849 § 3), the Tannhorn hunting reserve and the Flühli wildlife rest zones).
+      // the UNESCO Biosphäre Entlebuch on Outdooractive: “Flühli - Wasserfall Chessiloch”, drawn on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 8.6 km, 259 m up and down, 2:35 h, Mittel (T2). Drawn 8.50 km on OSM ways, guide on the line 100%; the board’s line goes out from the Chragen signpost to the Chessiloch waterfall and comes back the same way (about 1.4 km each way, sideTrip at km 4.67), as the page’s directions say (“auf gleichem Weg wieder zur Feuerstelle”). From Flühli on the Kneipp trail to the Schwandalpweiher, along the Seebenbach above the Rotbach gorge to the waterfall and the Chessimätteli suspension bridge, and back by Hüttlenen on the Emmenuferweg: a nature walk. Commune: Flühli (no commune dog rule published). Roads: 80 m of the Dorfstrasse (secondary) in Flühli at the start and end, under 300 m, and a crossing of the main valley road at Hüttlenen; lanes 43% (village streets in Flühli, the Schwandalp lanes and 2.4 km of the quiet Kragen lane), under half. OSM: no T2 on the line; 50 m of steps at the waterfall. The page’s side path down to the Schwefelquelle (sulphur spring, with a handrail) and the visit inside the Kneipp facility are optional and not on the board’s line; its tip to get off the bus at Hüttlenen only shortens the start (part of the route, not a variant). Protected areas (geo.lu.ch, geo.admin.ch): the Flühli wildlife rest zone Chragenberg/Rüchi/Guggenen (binding, S10), about 0.8 km at the gorge: lead all year, paths only from 1 December to 31 March (Flühli BZR art. 45); Glaubenberg moorland, Flühli floodplain of national importance, Chragen dry meadow. Forest lead 1 April to 31 July over 5.8 km. Board months April to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Flühli – Chessiloch",
+      distance: 8.6,
+      elevation: 259,
+      hours: '2.58',
+      routeShape: 'loop',
+      routeShapeNote: "One loop with an out-and-back of about 1.4 km each way from Chragen to the Chessiloch waterfall, walked on the same path both ways, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the post office in Flühli (PostBus from Schüpfheim to Flühli Post; free parking at the old gymnastics ground by the water playground).",
+        "sequence": "From Flühli follow the blue Kneipp trail signs past Schlund up to the Schwandalpweiher, a clear pond with a Kneipp bath. Go on towards the Chessiloch: at the old glassworks of Chragen a wide gravel track enters the forest beside the Seebenbach, past viewpoints over the Rotbach gorge and a picnic place, then a rougher path climbs to the roaring Chessiloch waterfall and the Chessimätteli suspension bridge. Come back the same way to the picnic place and Chragen, then walk down by Hüttlenen, cross the main road with care and follow the Emmenuferweg along the Waldemme back to Flühli.",
+        "switches": "From Flühli on the Kneipp trail to the Schwandalpweiher; by Chragen along the Seebenbach to the Chessiloch waterfall and the Chessimätteli bridge; back the same way to Chragen; down by Hüttlenen and along the Waldemme to Flühli.",
+        "sources": [
+          {
+            "label": "UNESCO Biosphäre Entlebuch, Flühli - Wasserfall Chessiloch",
+            "url": "https://www.outdooractive.com/de/r/29369426",
+            "authority": "UNESCO Biosphäre Entlebuch",
+            "tag": "biosphere reserve",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Chessiloch waterfall or the gorge path above Flühli): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.6 km from The post office in Flühli, as the UNESCO Biosphäre Entlebuch on Outdooractive publishes it; the stored line is drawn on 57 OSM ways along the published line, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the post office in Flühli on the Kneipp trail to the Schwandalpweiher, by Chragen to the Chessiloch waterfall and back, then down by Hüttlenen along the Waldemme to Flühli, as the UNESCO Biosphäre Entlebuch describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.6 km, 259 m up and down, 2:35 h (UNESCO Biosphäre Entlebuch on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "UNESCO Biosphäre Entlebuch, “Flühli - Wasserfall Chessiloch”",
+          "Canton Lucerne, Kantonale Jagdverordnung (KJSV, SRL 725a), § 27 para. 1: dogs on a lead from 1 April to 31 July in forest and within 50 m of the forest edge; https://srl.lu.ch/app/de/texts_of_law/725a; mapped on geo.lu.ch (Hundeleinenpflicht im Wald)",
+          "Gemeinde Flühli, Bau- und Zonenreglement art. 45 (Wildruhezonen): dogs on a lead all year (para. 3); Strick/Gummen/Bärsilichopf no entry from 1 December to 31 March (para. 5); other zones paths and marked routes only from 1 December to 31 March (para. 6); https://fluehli.ch/files/Files/Dokumente/Abteilungen/Bauamt/BZR_genehmigte_Version_GV_20.08.2012__30.11.2015__28.11.2016__23.05.2022_RR_05.07.2013__24.09.2013__23.02.2016__02.05.2017__30.05.2023.pdf; zones from geo.lu.ch (Wildruhezonen)",
+          "Commune regulations checked on 11 December 2026: Flühli, Escholzmatt-Marbach, Schüpfheim, Hasle, Romoos and Entlebuch publish no police or dog regulation with a lead rule in their online law collections (fluehli.ch, escholzmatt-marbach.ch, schuepfheim.ch, hasle-lu.ch, romoos.ch, entlebuch.ch)",
+          "geo.admin.ch (Swiss federal geoportal) and geo.lu.ch (canton Lucerne), 11 December 2026: federal hunting reserves, wildlife rest zones, moors and moorlands, floodplains, dry meadows, forest reserves, BLN, Ramsar and Emerald sites and the Lucerne protection ordinances checked along each line; the findings are in each walk’s audit comment",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path up the gorge to the Chessiloch is rough and rocky, with steps by the waterfall: keep your dog on a short lead there","The Chessimätteli suspension bridge sways over a deep gorge: lead your dog across calmly, and carry a nervous small dog","At Hüttlenen the walk crosses the main road through the valley: lead on and cross with care","The Kneipp pools at the Schwandalpweiher are a bathing facility: keep your dog out of them"],
+      terrainType: "Forest paths, gorge path and quiet lanes",
+      shadeDescription: "Shaded in the gorge forest; open on the lanes round Flühli.",
+      terrainDescription: "Village streets and quiet country lanes, a wide gravel forest track, a rough, rocky path with steps up the gorge to the waterfall, and a riverside path back to Flühli.",
+      waterDescription: "Drinking fountains in Flühli at the start and end; the Schwandalpweiher, the Seebenbach and the Waldemme on the way, and the Restaurant Fürstei near the end. Bring a bowl.",
+      dogNotes: "Lucerne law asks for a lead in the forest and within 50 m of the forest edge from 1 April to 31 July, which covers most of this walk, and Flühli asks for a lead all year in the wildlife rest zone round the Chessiloch gorge.",
+      tips: "Start in Flühli: an 8.6 km loop with 259 m of climb, about 2 h 35. The waterfall is at its fullest after rain or snowmelt in spring.",
+      sourceLinks: [
+        { label: "UNESCO Biosphäre Entlebuch, Flühli - Wasserfall Chessiloch", url: "https://www.outdooractive.com/de/r/29369426" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.67,"note":"From the Chragen signpost along the Seebenbach to the Chessiloch waterfall and the Chessimätteli bridge and back the same way, about 1.4 km each way, as the page says (“auf gleichem Weg wieder zur Feuerstelle”, “kehrt man wieder zurück zum Rastplatz”) and the board’s own line goes."}],
+      startPoint: { lat: 46.883943, lng: 8.015568, label: "The post office in Flühli" },
+      desc: "A loop from Flühli past the Schwandalp Kneipp pond and through a wooded gorge to the Chessiloch waterfall and a long suspension bridge, back along the Waldemme. 8.6 km, about 2 h 35."
     }
   };
 

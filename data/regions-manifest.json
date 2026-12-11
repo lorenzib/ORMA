@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T15:01:34.691Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1113,8 +1113,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=94b0c6353504",
+      "trailCount": 70,
+      "trails": "data/regions/switzerland-trails.js?v=e793711a1408",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -1178,7 +1178,14 @@
         "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=b462126fb0fb",
         "anniviers-st-luc-chandolin-sentier-historique": "data/trail-details/anniviers-st-luc-chandolin-sentier-historique.js?v=d2f9300d7f75",
         "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=d592bb3a9644",
-        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95"
+        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95",
+        "entlebuch-soerenberg-rossweid": "data/trail-details/entlebuch-soerenberg-rossweid.js?v=4545dd0251cc",
+        "entlebuch-chaes-chessi-weg-tannigsboden": "data/trail-details/entlebuch-chaes-chessi-weg-tannigsboden.js?v=7848847fe8c4",
+        "entlebuch-bramboden-napf": "data/trail-details/entlebuch-bramboden-napf.js?v=564615aacea1",
+        "entlebuch-hirsegg-bodenhuetten": "data/trail-details/entlebuch-hirsegg-bodenhuetten.js?v=6cc269daecb8",
+        "entlebuch-eremitenweg-gfellen-bruedere": "data/trail-details/entlebuch-eremitenweg-gfellen-bruedere.js?v=0e3ebd9aff68",
+        "entlebuch-heiligkreuz-farneren-first": "data/trail-details/entlebuch-heiligkreuz-farneren-first.js?v=997d5d3c0176",
+        "entlebuch-fluehli-chessiloch": "data/trail-details/entlebuch-fluehli-chessiloch.js?v=b1ebf4f4c597"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -2229,7 +2236,14 @@
     "heidiland-sargans-mels-wine-route": "switzerland",
     "anniviers-st-luc-chandolin-sentier-historique": "switzerland",
     "anniviers-chandolin-lac-noir-illsee": "switzerland",
-    "anniviers-grimentz-giro-di-roua": "switzerland"
+    "anniviers-grimentz-giro-di-roua": "switzerland",
+    "entlebuch-soerenberg-rossweid": "switzerland",
+    "entlebuch-chaes-chessi-weg-tannigsboden": "switzerland",
+    "entlebuch-bramboden-napf": "switzerland",
+    "entlebuch-hirsegg-bodenhuetten": "switzerland",
+    "entlebuch-eremitenweg-gfellen-bruedere": "switzerland",
+    "entlebuch-heiligkreuz-farneren-first": "switzerland",
+    "entlebuch-fluehli-chessiloch": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -3274,6 +3288,13 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "entlebuch-soerenberg-rossweid": "soerenberg-rossweid",
+    "entlebuch-chaes-chessi-weg-tannigsboden": "chaes-chessi-weg-tannigsboden",
+    "entlebuch-bramboden-napf": "bramboden-napf",
+    "entlebuch-hirsegg-bodenhuetten": "hirsegg-bodenhuetten",
+    "entlebuch-eremitenweg-gfellen-bruedere": "eremitenweg-gfellen-bruedere",
+    "entlebuch-heiligkreuz-farneren-first": "heiligkreuz-farneren-first",
+    "entlebuch-fluehli-chessiloch": "fluehli-chessiloch",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4340,13 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "soerenberg-rossweid": "entlebuch-soerenberg-rossweid",
+    "chaes-chessi-weg-tannigsboden": "entlebuch-chaes-chessi-weg-tannigsboden",
+    "bramboden-napf": "entlebuch-bramboden-napf",
+    "hirsegg-bodenhuetten": "entlebuch-hirsegg-bodenhuetten",
+    "eremitenweg-gfellen-bruedere": "entlebuch-eremitenweg-gfellen-bruedere",
+    "heiligkreuz-farneren-first": "entlebuch-heiligkreuz-farneren-first",
+    "fluehli-chessiloch": "entlebuch-fluehli-chessiloch",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

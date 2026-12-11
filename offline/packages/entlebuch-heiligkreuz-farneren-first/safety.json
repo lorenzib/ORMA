@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-heiligkreuz-farneren-first",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 456,
+    "highestPointM": 1555,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.94946,
+    "lng": 8.048788,
+    "label": "The church of Heiligkreuz"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The zigzag climb through the forest to the Farneren is a mountain path (graded T2) for about 450 m, steep and slippery when wet: wear proper shoes and keep your dog close.",
+    "Cattle may graze the open ridge to the First in summer: keep your dog on a lead near the herds.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Heiligkreuz over the Farneren to the First and back": "Da Heiligkreuz sulla Farneren fino alla First e ritorno",
+    "The church of Heiligkreuz": "La chiesa di Heiligkreuz",
+    "The zigzag climb through the forest to the Farneren is a mountain path (graded T2) for about 450 m, steep and slippery when wet: wear proper shoes and keep your dog close.": "La salita a zigzag nel bosco verso la Farneren è un sentiero di montagna (grado T2) per circa 450 m, ripido e scivoloso se bagnato: indossa scarpe adatte e tieni il cane vicino.",
+    "Cattle may graze the open ridge to the First in summer: keep your dog on a lead near the herds.": "D’estate sulla cresta aperta verso la First possono pascolare le mucche: vicino alle mandrie tieni il cane al guinzaglio."
+  }
+}
