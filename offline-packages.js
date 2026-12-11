@@ -726,7 +726,7 @@
     'pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate': "From Villavallelonga up park path R1 to the Rifugio Fonte Astuni and the Vallone Fossate",
     'pnalm-s4-il-campo-monna-della-rapanella': "From Il Campo above Lecce nei Marsi up park path S4 to the Monna della Rapanella pass",
     'pnalm-v2-gioia-dei-marsi-torre-di-sperone': "From Gioia dei Marsi up park path V2 to the medieval Torre di Sperone",
-    'pnalm-v4-aschi-alto-forca-di-san-sebastiano': "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4",
+    'pnalm-v4-aschi-alto-forca-di-san-sebastiano': "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano",
     'pnalm-y8-masseria-parenti-serra-del-campitello': "From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello",
     'pomarolo-savignano': "The Pomarolo–Savignano loop",
     'ponte-conseria-passo-cinque-croci': "Passo Cinque Croci from Ponte Conseria",

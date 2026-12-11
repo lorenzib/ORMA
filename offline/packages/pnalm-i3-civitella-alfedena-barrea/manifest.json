@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pnalm-i3-civitella-alfedena-barrea",
   "name": "From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:05:45.637Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T16:56:11.624Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 515015,
@@ -217,7 +217,7 @@
       "label": "From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89605,
-      "sha256": "4351e1246a1ebb140e0161b24599a16502beeadd8e1269f64dbfa5897707c20d"
+      "sha256": "ab5d5d6eaea9172bfa0743f756dce48cc30fe189f06e954ef43a76626291809b"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea safety information",
       "url": "safety.json",
       "bytes": 3006,
-      "sha256": "f0646b6d4d2b316aa634ebdb9cc9fb26c313b22fe9ddcecd95961b90074191e1"
+      "sha256": "fdf38ad7cd1199fcddfe54d0c9b9ac317e051d2bf6bc59350fe98fbd0c6fd5c0"
     }
   ]
 }

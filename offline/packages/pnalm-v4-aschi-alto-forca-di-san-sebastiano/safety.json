@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-11T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -38,12 +38,12 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-11",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4": "Da Aschi Alto oltre il Giovenco alla Forca di San Sebastiano, sentiero V4",
+    "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano": "Da Aschi Alto oltre il Giovenco alla Forca di San Sebastiano, sentiero V4",
     "The church of the Santissimo Salvatore in Aschi Alto, where park path V4 starts": "La chiesa del Santissimo Salvatore ad Aschi Alto, dove parte il sentiero V4 del Parco",
     "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
     "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",

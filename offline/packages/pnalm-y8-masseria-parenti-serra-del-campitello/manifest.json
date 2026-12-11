@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pnalm-y8-masseria-parenti-serra-del-campitello",
   "name": "From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:06:02.267Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T17:01:25.791Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 659232,
@@ -217,7 +217,7 @@
       "label": "From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77104,
-      "sha256": "b6d21faa3263c9a12bb40adfd42bfd33446bb2260e5291769ca63416356bdd8a"
+      "sha256": "e25ca25e0e81916c38cd8d7f18fb9d8bddd6337a542b2e9cf9da3e2dcc28c5d2"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello safety information",
       "url": "safety.json",
       "bytes": 2913,
-      "sha256": "e14a2b3161fa146432039d424c123be42b26e72c6720f8ae6095646fbd9f6eb5"
+      "sha256": "3396acdf3d6373ec7a0de7a429a549146b53aaf2061377ecb08d2fedf1b145b0"
     }
   ]
 }

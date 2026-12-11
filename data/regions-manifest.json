@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T13:06:10.010Z",
+  "generatedAt": "2026-12-11T17:01:33.748Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1069,7 +1069,7 @@
     },
     "apennines": {
       "trailCount": 12,
-      "trails": "data/regions/apennines-trails.js?v=dbd744f7bb29",
+      "trails": "data/regions/apennines-trails.js?v=767c697ff6cb",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -1078,7 +1078,7 @@
         "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
         "pnalm-i3-civitella-alfedena-barrea": "data/trail-details/pnalm-i3-civitella-alfedena-barrea.js?v=7183b23c7c55",
         "pnalm-i4-civitella-alfedena-sorgente-iannanghera": "data/trail-details/pnalm-i4-civitella-alfedena-sorgente-iannanghera.js?v=63b013c8be80",
-        "pnalm-v4-aschi-alto-forca-di-san-sebastiano": "data/trail-details/pnalm-v4-aschi-alto-forca-di-san-sebastiano.js?v=56f7f5271f04",
+        "pnalm-v4-aschi-alto-forca-di-san-sebastiano": "data/trail-details/pnalm-v4-aschi-alto-forca-di-san-sebastiano.js?v=2e48a10e1745",
         "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": "data/trail-details/pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate.js?v=acf12d4451ac",
         "pnalm-v2-gioia-dei-marsi-torre-di-sperone": "data/trail-details/pnalm-v2-gioia-dei-marsi-torre-di-sperone.js?v=9cda6ace0768",
         "pnalm-k1-barrea-alfedena": "data/trail-details/pnalm-k1-barrea-alfedena.js?v=61210bbabae7",

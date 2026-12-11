@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pnalm-k1-barrea-alfedena",
   "name": "From Barrea to Alfedena on park path K1",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:05:59.515Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T16:58:48.645Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 390992,
@@ -217,7 +217,7 @@
       "label": "From Barrea to Alfedena on park path K1 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 41221,
-      "sha256": "d1b1a21064e2f1bda317771c1fdeade0780227474bb6fafe8ab2094f98c02062"
+      "sha256": "e4c51f672dccddc74309f60116e1b500f61b6de61bc191b827bb7bc29537dd10"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Barrea to Alfedena on park path K1 safety information",
       "url": "safety.json",
       "bytes": 2740,
-      "sha256": "99b4ec7e537d9652dda4c88a18ae7af14c34d111529db79e92f56430e2a79516"
+      "sha256": "8bb75352c03e815261508cdde0f0e1ad48cbf7c28047d8c8234a1cb3488ea55f"
     }
   ]
 }

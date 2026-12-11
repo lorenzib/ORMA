@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pnalm-i4-civitella-alfedena-sorgente-iannanghera",
   "name": "From Civitella Alfedena to the Sorgente Iannanghera on park path I4",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:05:48.222Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T16:56:29.264Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 312234,
@@ -217,7 +217,7 @@
       "label": "From Civitella Alfedena to the Sorgente Iannanghera on park path I4 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40565,
-      "sha256": "13ad96c9efea7f76c657d2e75d8c86b865700f9709eb74fad9fec3cb9f04fd2e"
+      "sha256": "bf8f9c9917c559ebd87a1644bad4a199f7c0a4b0ca883bd56c1bf0694f42cc9d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Civitella Alfedena to the Sorgente Iannanghera on park path I4 safety information",
       "url": "safety.json",
       "bytes": 2450,
-      "sha256": "7f982e57c9a20a8e669673952fc2ec58cc803261b361eb7634e9e1cfc26ee7bc"
+      "sha256": "317312fab65dd78c9639ccc539c6c56e8a407e23eed1ed4aff1e0c4970042a15"
     }
   ]
 }

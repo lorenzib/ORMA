@@ -137,7 +137,7 @@ const walks = [
   {
     id: 'pnalm-v4-aschi-alto-forca-di-san-sebastiano',
     code: 'V4', rel: 9786859, iti: 4268,
-    name: 'From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4',
+    name: 'From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano',
     slug: 'aschi-alto-forca-di-san-sebastiano-sentiero-v4',
     gloss: 'park path V4 of the Abruzzo, Lazio and Molise National Park, from the hamlet of Aschi Alto down across the Giovenco river and up tracks and paths over open hillsides to the pass of the Forca di San Sebastiano, and back the same way',
     pageName: 'V4 Aschi – Forca di San Sebastiano',

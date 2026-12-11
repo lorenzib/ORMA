@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "pnalm-v2-gioia-dei-marsi-torre-di-sperone",
   "name": "From Gioia dei Marsi up park path V2 to the medieval Torre di Sperone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:05:56.981Z",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T16:58:24.668Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 401011,
@@ -217,7 +217,7 @@
       "label": "From Gioia dei Marsi up park path V2 to the medieval Torre di Sperone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 74638,
-      "sha256": "a044b06887f09a99e1e59a2faa2e02dc38ee03f5ace6eb60b08fae8d1bfeeb79"
+      "sha256": "9ba2d98232dd77e7e191acd9cc00985f44663486788d65daf2ec2990e76f96db"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "From Gioia dei Marsi up park path V2 to the medieval Torre di Sperone safety information",
       "url": "safety.json",
       "bytes": 3067,
-      "sha256": "72cfa53c878986c0ef84ad4616c1db75b50007366e24e537f1061d19d7023988"
+      "sha256": "a6bc5b3b75a7fe0b836979fce8f7da9999fb5560bac4f84172f5065b1662ecf0"
     }
   ]
 }

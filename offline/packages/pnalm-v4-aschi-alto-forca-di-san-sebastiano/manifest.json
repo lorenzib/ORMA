@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
-  "name": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:05:51.090Z",
+  "name": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano",
+  "version": "2026.12.11-beta.2",
+  "generatedAt": "2026-12-11T16:57:04.920Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 895625,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4 OSM offline map",
+      "label": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano OSM offline map",
       "url": "map.svg",
       "bytes": 578004,
-      "sha256": "a6051dbf13625268208afdbd17865a26f51a7faf227876bfa32732bee8012897"
+      "sha256": "9584902cce60e2b0a936f7f58b14cf244d3b81133ddd5480d05bf68b08c1dc51"
     },
     {
       "role": "route",
       "required": true,
-      "label": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4 route",
+      "label": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano route",
       "url": "route.geojson",
       "bytes": 33675,
-      "sha256": "290231d2549140755f68d8fdef01f3f9c38567bbb1aef15b02094ada11800add"
+      "sha256": "bed3be7261a0037df8d1e237cd8062cbaa75e576afa179518cf822472ff8ed66"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4 routable footpath corridor",
+      "label": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 158608,
-      "sha256": "757bf1a244838966c55fea79e05fab8d3cdf1e6d0961a5ec20c31c8119158561"
+      "sha256": "b2627a666f1909a59330ba40f82c9ee8fb651fe71723df54ced4ba6f7c831098"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4 stored route elevation profile",
+      "label": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 959,
       "sha256": "4ae6a8f32a517de6271fe9dfe3c42128d3b469707ae8471106944febcbbb7cbf"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "From Aschi Alto across the Giovenco to the Forca di San Sebastiano on park path V4 safety information",
+      "label": "From Aschi Alto on park path V4 across the Giovenco to the Forca di San Sebastiano safety information",
       "url": "safety.json",
       "bytes": 3146,
-      "sha256": "f81d80b7e965b6f135cb06765ed5bf89ba3f498d5242d1062a13ac7290a48ed1"
+      "sha256": "12b7976a8c869386287ffdfaf725d9038f25c7a6079d41bb0b8105f38550879a"
     }
   ]
 }
