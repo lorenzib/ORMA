@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T13:33:10.104Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1113,8 +1113,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 63,
-      "trails": "data/regions/switzerland-trails.js?v=94b0c6353504",
+      "trailCount": 66,
+      "trails": "data/regions/switzerland-trails.js?v=5079afc9bf44",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -1178,7 +1178,10 @@
         "heidiland-sargans-mels-wine-route": "data/trail-details/heidiland-sargans-mels-wine-route.js?v=b462126fb0fb",
         "anniviers-st-luc-chandolin-sentier-historique": "data/trail-details/anniviers-st-luc-chandolin-sentier-historique.js?v=d2f9300d7f75",
         "anniviers-chandolin-lac-noir-illsee": "data/trail-details/anniviers-chandolin-lac-noir-illsee.js?v=d592bb3a9644",
-        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95"
+        "anniviers-grimentz-giro-di-roua": "data/trail-details/anniviers-grimentz-giro-di-roua.js?v=eb7d8c544f95",
+        "lotschental-planetenweg-visp-stalden": "data/trail-details/lotschental-planetenweg-visp-stalden.js?v=c8a83afcfcd1",
+        "lotschental-haengebruecke-haltsuon-unterbaech": "data/trail-details/lotschental-haengebruecke-haltsuon-unterbaech.js?v=462894a6a726",
+        "lotschental-alte-suon-buerchen-brandalp": "data/trail-details/lotschental-alte-suon-buerchen-brandalp.js?v=d7ed0f670338"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -2229,7 +2232,10 @@
     "heidiland-sargans-mels-wine-route": "switzerland",
     "anniviers-st-luc-chandolin-sentier-historique": "switzerland",
     "anniviers-chandolin-lac-noir-illsee": "switzerland",
-    "anniviers-grimentz-giro-di-roua": "switzerland"
+    "anniviers-grimentz-giro-di-roua": "switzerland",
+    "lotschental-planetenweg-visp-stalden": "switzerland",
+    "lotschental-haengebruecke-haltsuon-unterbaech": "switzerland",
+    "lotschental-alte-suon-buerchen-brandalp": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -3274,6 +3280,9 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "lotschental-planetenweg-visp-stalden": "planetenweg-visp-stalden",
+    "lotschental-haengebruecke-haltsuon-unterbaech": "haengebruecke-haltsuon-unterbaech",
+    "lotschental-alte-suon-buerchen-brandalp": "alte-suon-buerchen-brandalp",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4328,9 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "planetenweg-visp-stalden": "lotschental-planetenweg-visp-stalden",
+    "haengebruecke-haltsuon-unterbaech": "lotschental-haengebruecke-haltsuon-unterbaech",
+    "alte-suon-buerchen-brandalp": "lotschental-alte-suon-buerchen-brandalp",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

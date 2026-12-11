@@ -597,6 +597,10 @@
     ['Saint-Luc', 46.2205, 7.5975, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Chandolin', 46.2522, 7.5973, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Grimentz', 46.1805, 7.5763, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Visp', 46.2913, 7.8812, 'Visp – Stalden', 'switzerland', 'valais'],
+    ['Stalden', 46.2326, 7.8704, 'Visp – Stalden', 'switzerland', 'valais'],
+    ['Unterbäch', 46.2853, 7.7999, 'Unterbäch – Bürchen', 'switzerland', 'valais'],
+    ['Bürchen', 46.2806, 7.8163, 'Unterbäch – Bürchen', 'switzerland', 'valais'],
     // Bern (Bernese Oberland): village centres, so each walk lands in its own valley.
     ['Interlaken', 46.6863, 7.8632, 'Lake Thun – Interlaken', 'switzerland', 'bern'],
     ['Leissigen', 46.6550, 7.7749, 'Lake Thun – Interlaken', 'switzerland', 'bern'],

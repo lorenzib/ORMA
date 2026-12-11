@@ -6480,6 +6480,61 @@
         "highPoint": 213
       }
     },
+    "lotschental-alte-suon-buerchen-brandalp": {
+      "highPoint": 1753,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Lötschental Marketing AG, Suonenwanderung Bürchen – Brandalp (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23062268",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "lotschental-haengebruecke-haltsuon-unterbaech": {
+      "highPoint": 1296,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Lötschental Marketing AG, Rundwanderung Hängebrücke-Haltsuon (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23027194",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "lotschental-planetenweg-visp-stalden": {
+      "highPoint": 813,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Lötschental Marketing AG, Planetenweg Visp (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23067292",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "luesen-panoramaweg": {
       "highPoint": 1258,
       "snow": {
