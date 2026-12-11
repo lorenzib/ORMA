@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plan-de-la-glaea-gouffre-des-busserailles",
+  "distanceKm": 3.1,
+  "ascentM": 170,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1559
+    },
+    {
+      "km": 0.2,
+      "elev": 1590
+    },
+    {
+      "km": 0.5,
+      "elev": 1629
+    },
+    {
+      "km": 0.7,
+      "elev": 1648
+    },
+    {
+      "km": 0.9,
+      "elev": 1664
+    },
+    {
+      "km": 1.2,
+      "elev": 1686
+    },
+    {
+      "km": 1.4,
+      "elev": 1717
+    },
+    {
+      "km": 1.5,
+      "elev": 1753
+    },
+    {
+      "km": 1.6,
+      "elev": 1732
+    },
+    {
+      "km": 1.8,
+      "elev": 1701
+    },
+    {
+      "km": 2.1,
+      "elev": 1658
+    },
+    {
+      "km": 2.3,
+      "elev": 1660
+    },
+    {
+      "km": 2.5,
+      "elev": 1642
+    },
+    {
+      "km": 2.8,
+      "elev": 1601
+    },
+    {
+      "km": 3,
+      "elev": 1568
+    },
+    {
+      "km": 3.1,
+      "elev": 1559
+    }
+  ]
+}

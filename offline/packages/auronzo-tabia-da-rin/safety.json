@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-tabia-da-rin",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 206,
+    "highestPointM": 1127,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 46.556556,
+    "lng": 12.38851,
+    "label": "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.540422,
+      "lng": 12.376351,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5409761,
+      "lng": 12.3756447,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5435039,
+      "lng": 12.3751075,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it.",
+    "About 1.2 km past the haybarns is a narrow T2 path: wear proper shoes and keep your dog close.",
+    "The Tabià da Rin are private haybarns on mown meadows: keep your dog on the path.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 21a to the Tabià da Rin": "21a - Tabià da Rin (Auronzo)",
+    "The ford of the Rio da Rin at Pre Ciaurin in the Val da Rin, the published start": "Il guado del Rio da Rin a Pre Ciaurin in Val da Rin, la partenza indicata",
+    "The walk starts by fording the Rio da Rin: after rain or snowmelt the water can be high and fast, so cross carefully and keep a small dog close or carry it.": "La camminata inizia con il guado del Rio da Rin: dopo la pioggia o il disgelo l’acqua può essere alta e veloce, quindi attraversa con attenzione e tieni vicino o porta in braccio un cane piccolo.",
+    "About 1.2 km past the haybarns is a narrow T2 path: wear proper shoes and keep your dog close.": "Circa 1,2 km oltre i fienili è uno stretto sentiero T2: indossa scarpe adatte e tieni il cane vicino.",
+    "The Tabià da Rin are private haybarns on mown meadows: keep your dog on the path.": "I Tabià da Rin sono fienili privati su prati da sfalcio: tieni il cane sul sentiero."
+  }
+}

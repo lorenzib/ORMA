@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comano-terme-sat-o333-passo-del-gotro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.7,
+    "ascentM": 714,
+    "highestPointM": 1857,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 46.115778,
+    "lng": 10.808534,
+    "label": "Parcheggio Ghedina at Rifugio Ghedina"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1359704,
+      "lng": 10.8095655,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Comano Terme asks for dogs on a lead in places open to the public.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo del Gotro from Rifugio Ghedina": "Passo del Gotro da Rifugio Ghedina",
+    "Parcheggio Ghedina at Rifugio Ghedina": "Parcheggio Ghedina al Rifugio Ghedina",
+    "Comano Terme asks for dogs on a lead in places open to the public.": "Comano Terme chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

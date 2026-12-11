@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-della-cappelletta-monte-gottero",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.73,
+    "ascentM": 788,
+    "highestPointM": 1578,
+    "expectedDuration": "6 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 44.400008,
+    "lng": 9.662955,
+    "label": "Passo della Cappelletta, where path 116 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km of path 116 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo della Cappelletta to Monte Gottero": "Da Passo della Cappelletta al Monte Gottero",
+    "Passo della Cappelletta, where path 116 starts": "Passo della Cappelletta, dove parte il sentiero 116",
+    "About 2.5 km of path 116 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,5 km del sentiero 116 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

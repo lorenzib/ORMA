@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chialamberto-cappella-di-san-filippo-neri",
+  "distanceKm": 4.7,
+  "ascentM": 565,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 857
+    },
+    {
+      "km": 0.1,
+      "elev": 845
+    },
+    {
+      "km": 0.4,
+      "elev": 879
+    },
+    {
+      "km": 0.7,
+      "elev": 1018
+    },
+    {
+      "km": 1.1,
+      "elev": 1121
+    },
+    {
+      "km": 1.4,
+      "elev": 1223
+    },
+    {
+      "km": 1.8,
+      "elev": 1320
+    },
+    {
+      "km": 2.1,
+      "elev": 1374
+    },
+    {
+      "km": 2.3,
+      "elev": 1400
+    },
+    {
+      "km": 2.4,
+      "elev": 1379
+    },
+    {
+      "km": 2.8,
+      "elev": 1342
+    },
+    {
+      "km": 3.2,
+      "elev": 1254
+    },
+    {
+      "km": 3.5,
+      "elev": 1155
+    },
+    {
+      "km": 3.9,
+      "elev": 1048
+    },
+    {
+      "km": 4.2,
+      "elev": 925
+    },
+    {
+      "km": 4.6,
+      "elev": 848
+    },
+    {
+      "km": 4.7,
+      "elev": 857
+    }
+  ]
+}

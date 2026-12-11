@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hall-wattens-walderalm-krokus",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 619,
+    "highestPointM": 1505,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 47.322528,
+    "lng": 11.587036,
+    "label": "The walkers’ car park in St. Michael, Gnadenwald"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb through the forest is steep, in many hairpins: take your time with your dog on hot days.",
+    "Cattle graze the Walderalm in summer: keep your dog on a short lead there and give the herd room.",
+    "The forest road from the Hinterhornalm is used by alm and forestry vehicles: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Walderalm from St. Michael in Gnadenwald": "Su alla Walderalm da St. Michael a Gnadenwald",
+    "The walkers’ car park in St. Michael, Gnadenwald": "Il parcheggio escursionisti di St. Michael, Gnadenwald",
+    "The climb through the forest is steep, in many hairpins: take your time with your dog on hot days.": "La salita nel bosco è ripida, con molti tornanti: prenditela con calma con il cane nelle giornate calde.",
+    "Cattle graze the Walderalm in summer: keep your dog on a short lead there and give the herd room.": "D’estate le mucche pascolano alla Walderalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "The forest road from the Hinterhornalm is used by alm and forestry vehicles: keep your dog close.": "La strada forestale dalla Hinterhornalm è usata da mezzi della malga e forestali: tieni il cane vicino."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-quatre-freres-decouverte",
+  "distanceKm": 1.6,
+  "ascentM": 44,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 366
+    },
+    {
+      "km": 0.1,
+      "elev": 370
+    },
+    {
+      "km": 0.2,
+      "elev": 371
+    },
+    {
+      "km": 0.4,
+      "elev": 371
+    },
+    {
+      "km": 0.5,
+      "elev": 373
+    },
+    {
+      "km": 0.6,
+      "elev": 367
+    },
+    {
+      "km": 0.7,
+      "elev": 365
+    },
+    {
+      "km": 0.9,
+      "elev": 368
+    },
+    {
+      "km": 1,
+      "elev": 362
+    },
+    {
+      "km": 1.1,
+      "elev": 361
+    },
+    {
+      "km": 1.2,
+      "elev": 368
+    },
+    {
+      "km": 1.3,
+      "elev": 381
+    },
+    {
+      "km": 1.5,
+      "elev": 366
+    },
+    {
+      "km": 1.6,
+      "elev": 366
+    }
+  ]
+}

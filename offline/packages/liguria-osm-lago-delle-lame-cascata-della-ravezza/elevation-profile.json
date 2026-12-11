@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-lago-delle-lame-cascata-della-ravezza",
+  "distanceKm": 4.1,
+  "ascentM": 229,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1055
+    },
+    {
+      "km": 0.3,
+      "elev": 1047
+    },
+    {
+      "km": 0.6,
+      "elev": 982
+    },
+    {
+      "km": 0.8,
+      "elev": 950
+    },
+    {
+      "km": 0.9,
+      "elev": 956
+    },
+    {
+      "km": 1.3,
+      "elev": 981
+    },
+    {
+      "km": 1.6,
+      "elev": 1030
+    },
+    {
+      "km": 1.9,
+      "elev": 1063
+    },
+    {
+      "km": 2,
+      "elev": 1073
+    },
+    {
+      "km": 2.2,
+      "elev": 1062
+    },
+    {
+      "km": 2.5,
+      "elev": 1030
+    },
+    {
+      "km": 2.8,
+      "elev": 986
+    },
+    {
+      "km": 3.1,
+      "elev": 960
+    },
+    {
+      "km": 3.4,
+      "elev": 971
+    },
+    {
+      "km": 3.7,
+      "elev": 1042
+    },
+    {
+      "km": 4.1,
+      "elev": 1053
+    }
+  ]
+}

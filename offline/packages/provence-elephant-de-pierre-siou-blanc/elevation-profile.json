@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-elephant-de-pierre-siou-blanc",
+  "distanceKm": 5,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 688
+    },
+    {
+      "km": 0.4,
+      "elev": 675
+    },
+    {
+      "km": 0.8,
+      "elev": 673
+    },
+    {
+      "km": 1.1,
+      "elev": 657
+    },
+    {
+      "km": 1.5,
+      "elev": 673
+    },
+    {
+      "km": 1.9,
+      "elev": 680
+    },
+    {
+      "km": 2.3,
+      "elev": 660
+    },
+    {
+      "km": 2.6,
+      "elev": 630
+    },
+    {
+      "km": 3,
+      "elev": 622
+    },
+    {
+      "km": 3.3,
+      "elev": 634
+    },
+    {
+      "km": 3.6,
+      "elev": 618
+    },
+    {
+      "km": 3.7,
+      "elev": 619
+    },
+    {
+      "km": 4.1,
+      "elev": 650
+    },
+    {
+      "km": 4.5,
+      "elev": 671
+    },
+    {
+      "km": 4.8,
+      "elev": 692
+    },
+    {
+      "km": 5,
+      "elev": 688
+    }
+  ]
+}
