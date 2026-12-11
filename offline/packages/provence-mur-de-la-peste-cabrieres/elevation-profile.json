@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mur-de-la-peste-cabrieres",
+  "distanceKm": 6.1,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 164
+    },
+    {
+      "km": 0.5,
+      "elev": 180
+    },
+    {
+      "km": 0.9,
+      "elev": 204
+    },
+    {
+      "km": 1.4,
+      "elev": 240
+    },
+    {
+      "km": 1.9,
+      "elev": 225
+    },
+    {
+      "km": 2.3,
+      "elev": 215
+    },
+    {
+      "km": 2.8,
+      "elev": 239
+    },
+    {
+      "km": 3.3,
+      "elev": 282
+    },
+    {
+      "km": 3.6,
+      "elev": 313
+    },
+    {
+      "km": 3.7,
+      "elev": 310
+    },
+    {
+      "km": 4.2,
+      "elev": 270
+    },
+    {
+      "km": 4.7,
+      "elev": 227
+    },
+    {
+      "km": 5.1,
+      "elev": 216
+    },
+    {
+      "km": 5.6,
+      "elev": 180
+    },
+    {
+      "km": 6,
+      "elev": 168
+    },
+    {
+      "km": 6.1,
+      "elev": 164
+    }
+  ]
+}

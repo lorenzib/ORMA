@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sella-giudicarie-sat-o223b-ponte-pianone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.9,
+    "ascentM": 154,
+    "highestPointM": 1390,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.039928,
+    "lng": 10.63197,
+    "label": "The car park at Malga Acquaforta"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0430889,
+      "lng": 10.6286661,
+      "label": "Fonte Ferrugginosa",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0455006,
+      "lng": 10.6240948,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Sella Giudicarie asks for dogs on a lead in places open to the public.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.",
+    "Cows may graze around Malga Acquaforte in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ponte Pianone from Malga Acquaforta": "Ponte Pianone da Malga Acquaforta",
+    "The car park at Malga Acquaforta": "Il parcheggio della Malga Acquaforta",
+    "Sella Giudicarie asks for dogs on a lead in places open to the public.": "Sella Giudicarie chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park.": "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco.",
+    "Cows may graze around Malga Acquaforte in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Acquaforte: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

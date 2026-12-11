@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-caffarena-cappella-di-san-rocco",
+  "distanceKm": 4.3,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 953
+    },
+    {
+      "km": 0.3,
+      "elev": 987
+    },
+    {
+      "km": 0.7,
+      "elev": 1024
+    },
+    {
+      "km": 1,
+      "elev": 1081
+    },
+    {
+      "km": 1.3,
+      "elev": 1107
+    },
+    {
+      "km": 1.7,
+      "elev": 1132
+    },
+    {
+      "km": 2,
+      "elev": 1141
+    },
+    {
+      "km": 2.2,
+      "elev": 1176
+    },
+    {
+      "km": 2.3,
+      "elev": 1147
+    },
+    {
+      "km": 2.6,
+      "elev": 1132
+    },
+    {
+      "km": 3,
+      "elev": 1109
+    },
+    {
+      "km": 3.3,
+      "elev": 1084
+    },
+    {
+      "km": 3.6,
+      "elev": 1042
+    },
+    {
+      "km": 3.9,
+      "elev": 995
+    },
+    {
+      "km": 4.3,
+      "elev": 958
+    }
+  ]
+}

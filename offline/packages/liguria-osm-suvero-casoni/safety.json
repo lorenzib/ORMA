@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-suvero-casoni",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.17,
+    "ascentM": 434,
+    "highestPointM": 957,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 44.263661,
+    "lng": 9.77475,
+    "label": "Suvero, where path 154 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 280 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Suvero to Casoni": "Da Suvero a Casoni",
+    "Suvero, where path 154 starts": "Suvero, dove parte il sentiero 154",
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 280 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 280 m): lì tieni il cane al guinzaglio corto."
+  }
+}
