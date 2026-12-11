@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804506000",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 757,
+    "highestPointM": 1840,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.433531,
+    "lng": 7.57072,
+    "label": "Frazione Campidaglio, at the end of the road, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The whole walk is a mountain path (T2), steep in places, with a short, easy ridge from the cross to the summit: keep your dog close there.",
+    "The upper half is open and sunny on a south-facing ridge: avoid hot summer afternoons and carry water for your dog.",
+    "Cows may graze the Nivolaj and Colmetto alps in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Punta Arbella from Campidaglio": "La Punta Arbella da Campidaglio",
+    "Frazione Campidaglio, at the end of the road, the published start": "Frazione Campidaglio, alla fine della strada, la partenza ufficiale",
+    "The whole walk is a mountain path (T2), steep in places, with a short, easy ridge from the cross to the summit: keep your dog close there.": "Tutta la gita è su sentiero di montagna (T2), ripido a tratti, con una breve cresta facile dalla croce alla vetta: lì tieni il cane vicino.",
+    "The upper half is open and sunny on a south-facing ridge: avoid hot summer afternoons and carry water for your dog.": "La metà alta è aperta e assolata su una dorsale esposta a sud: evita i pomeriggi caldi d’estate e porta acqua per il cane.",
+    "Cows may graze the Nivolaj and Colmetto alps in summer: keep your dog on a short lead near them.": "D’estate le mucche possono pascolare agli alpeggi di Nivolaj e Colmetto: tieni il cane al guinzaglio corto vicino a loro."
+  }
+}

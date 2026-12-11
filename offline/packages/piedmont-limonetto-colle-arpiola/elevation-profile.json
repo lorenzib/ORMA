@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-limonetto-colle-arpiola",
+  "distanceKm": 10.3,
+  "ascentM": 659,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1335
+    },
+    {
+      "km": 0.8,
+      "elev": 1448
+    },
+    {
+      "km": 1.6,
+      "elev": 1581
+    },
+    {
+      "km": 2.3,
+      "elev": 1709
+    },
+    {
+      "km": 3.1,
+      "elev": 1678
+    },
+    {
+      "km": 3.9,
+      "elev": 1700
+    },
+    {
+      "km": 4.7,
+      "elev": 1721
+    },
+    {
+      "km": 5.4,
+      "elev": 1708
+    },
+    {
+      "km": 5.9,
+      "elev": 1760
+    },
+    {
+      "km": 6.1,
+      "elev": 1720
+    },
+    {
+      "km": 6.9,
+      "elev": 1652
+    },
+    {
+      "km": 7.7,
+      "elev": 1743
+    },
+    {
+      "km": 8.5,
+      "elev": 1613
+    },
+    {
+      "km": 9.2,
+      "elev": 1498
+    },
+    {
+      "km": 10,
+      "elev": 1360
+    },
+    {
+      "km": 10.3,
+      "elev": 1335
+    }
+  ]
+}

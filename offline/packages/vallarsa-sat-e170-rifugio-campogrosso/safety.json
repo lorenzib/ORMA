@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallarsa-sat-e170-rifugio-campogrosso",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 724,
+    "highestPointM": 1603,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 45.760364,
+    "lng": 11.172935,
+    "label": "The car park at Passo Pian delle Fugazze"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "The walk crosses or briefly follows a main road (about 262 m in all): keep your dog on a short lead there.",
+    "Cows may graze around Malga Morbi in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Campogrosso from Passo Pian delle Fugazze": "Rifugio Campogrosso da Passo Pian delle Fugazze",
+    "The car park at Passo Pian delle Fugazze": "Il parcheggio del Passo Pian delle Fugazze",
+    "About 5.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "The walk crosses or briefly follows a main road (about 262 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 262 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Malga Morbi in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Morbi: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

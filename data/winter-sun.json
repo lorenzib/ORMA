@@ -1241,16 +1241,6 @@
       "noSunShare": 0,
       "points": 12
     },
-    "feltre-cai-resistenza": {
-      "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "feltre-castelli-perduti": {
-      "hours": 7.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "hours": 3.2,
       "noSunShare": 0.15,
@@ -5026,30 +5016,10 @@
       "noSunShare": 0,
       "points": 16
     },
-    "veneto-percorso-7-santantonio-zauna-tisati": {
-      "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "veneto-sentiero-dei-roccoli": {
       "hours": 7.7,
       "noSunShare": 0,
       "points": 13
-    },
-    "veneto-sentiero-del-sentinello": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 18
-    },
-    "veneto-sentiero-della-lora": {
-      "hours": 3,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "veneto-sentiero-di-malga-ronchetta": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
     },
     "veneto-sentiero-forte-enna": {
       "hours": 6.3,

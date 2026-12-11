@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-waldweg-bodmen",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 154,
+    "highestPointM": 1805,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 46.108818,
+    "lng": 7.929224,
+    "label": "The Panoramabrücke at the south end of Saas-Fee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Waldhaus Bodmen keeps small animals in an open zoo: keep your dog on a short lead there.",
+    "The Panoramabrücke is a suspension bridge high over the gorge: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through the Bodmen larch forest from Saas-Fee to Saas-Almagell": "Nel bosco di larici di Bodmen da Saas-Fee a Saas-Almagell",
+    "The Panoramabrücke at the south end of Saas-Fee": "Il Panoramabrücke all’estremità sud di Saas-Fee",
+    "The Waldhaus Bodmen keeps small animals in an open zoo: keep your dog on a short lead there.": "Il Waldhaus Bodmen tiene piccoli animali in uno zoo all’aperto: tieni il cane al guinzaglio corto.",
+    "The Panoramabrücke is a suspension bridge high over the gorge: keep your dog close on it.": "Il Panoramabrücke è un ponte sospeso alto sopra la gola: tieni il cane vicino."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-avigeer-porsciil",
+  "distanceKm": 3.3,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 787
+    },
+    {
+      "km": 0.3,
+      "elev": 816
+    },
+    {
+      "km": 0.5,
+      "elev": 834
+    },
+    {
+      "km": 0.8,
+      "elev": 893
+    },
+    {
+      "km": 1,
+      "elev": 937
+    },
+    {
+      "km": 1.3,
+      "elev": 992
+    },
+    {
+      "km": 1.5,
+      "elev": 985
+    },
+    {
+      "km": 1.7,
+      "elev": 999
+    },
+    {
+      "km": 2,
+      "elev": 981
+    },
+    {
+      "km": 2.2,
+      "elev": 962
+    },
+    {
+      "km": 2.5,
+      "elev": 912
+    },
+    {
+      "km": 2.8,
+      "elev": 849
+    },
+    {
+      "km": 3,
+      "elev": 831
+    },
+    {
+      "km": 3.3,
+      "elev": 793
+    }
+  ]
+}
