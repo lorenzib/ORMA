@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-giogo-di-giustenice",
+  "distanceKm": 12.4,
+  "ascentM": 565,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 751
+    },
+    {
+      "km": 1,
+      "elev": 808
+    },
+    {
+      "km": 1.9,
+      "elev": 897
+    },
+    {
+      "km": 2.9,
+      "elev": 977
+    },
+    {
+      "km": 3.8,
+      "elev": 1052
+    },
+    {
+      "km": 4.7,
+      "elev": 1114
+    },
+    {
+      "km": 5.5,
+      "elev": 1176
+    },
+    {
+      "km": 6.1,
+      "elev": 1314
+    },
+    {
+      "km": 6.5,
+      "elev": 1306
+    },
+    {
+      "km": 7.4,
+      "elev": 1138
+    },
+    {
+      "km": 8.4,
+      "elev": 1065
+    },
+    {
+      "km": 9.3,
+      "elev": 1004
+    },
+    {
+      "km": 10.2,
+      "elev": 926
+    },
+    {
+      "km": 11.2,
+      "elev": 829
+    },
+    {
+      "km": 12.1,
+      "elev": 761
+    },
+    {
+      "km": 12.4,
+      "elev": 751
+    }
+  ]
+}

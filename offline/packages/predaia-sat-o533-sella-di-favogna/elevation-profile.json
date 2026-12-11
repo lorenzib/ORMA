@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "predaia-sat-o533-sella-di-favogna",
+  "distanceKm": 12.5,
+  "ascentM": 549,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1294
+    },
+    {
+      "km": 0.9,
+      "elev": 1353
+    },
+    {
+      "km": 1.9,
+      "elev": 1374
+    },
+    {
+      "km": 2.8,
+      "elev": 1380
+    },
+    {
+      "km": 3.8,
+      "elev": 1358
+    },
+    {
+      "km": 4.7,
+      "elev": 1359
+    },
+    {
+      "km": 5.7,
+      "elev": 1486
+    },
+    {
+      "km": 6.2,
+      "elev": 1583
+    },
+    {
+      "km": 6.5,
+      "elev": 1543
+    },
+    {
+      "km": 7.4,
+      "elev": 1400
+    },
+    {
+      "km": 8.4,
+      "elev": 1341
+    },
+    {
+      "km": 9.4,
+      "elev": 1360
+    },
+    {
+      "km": 10.3,
+      "elev": 1367
+    },
+    {
+      "km": 11.2,
+      "elev": 1354
+    },
+    {
+      "km": 12.2,
+      "elev": 1325
+    },
+    {
+      "km": 12.5,
+      "elev": 1294
+    }
+  ]
+}

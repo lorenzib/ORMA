@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetti-pra-del-soglio-tetto-luchinet",
+  "distanceKm": 2.4,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1137
+    },
+    {
+      "km": 0.2,
+      "elev": 1139
+    },
+    {
+      "km": 0.4,
+      "elev": 1119
+    },
+    {
+      "km": 0.6,
+      "elev": 1109
+    },
+    {
+      "km": 0.7,
+      "elev": 1100
+    },
+    {
+      "km": 0.9,
+      "elev": 1088
+    },
+    {
+      "km": 1.1,
+      "elev": 1076
+    },
+    {
+      "km": 1.2,
+      "elev": 1064
+    },
+    {
+      "km": 1.3,
+      "elev": 1074
+    },
+    {
+      "km": 1.4,
+      "elev": 1087
+    },
+    {
+      "km": 1.6,
+      "elev": 1100
+    },
+    {
+      "km": 1.8,
+      "elev": 1109
+    },
+    {
+      "km": 2,
+      "elev": 1119
+    },
+    {
+      "km": 2.1,
+      "elev": 1134
+    },
+    {
+      "km": 2.2,
+      "elev": 1149
+    },
+    {
+      "km": 2.4,
+      "elev": 1138
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-brusson-fontaines-de-goillaz",
+  "distanceKm": 2.4,
+  "ascentM": 165,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1369
+    },
+    {
+      "km": 0.2,
+      "elev": 1387
+    },
+    {
+      "km": 0.4,
+      "elev": 1420
+    },
+    {
+      "km": 0.6,
+      "elev": 1447
+    },
+    {
+      "km": 0.7,
+      "elev": 1473
+    },
+    {
+      "km": 0.9,
+      "elev": 1505
+    },
+    {
+      "km": 1.1,
+      "elev": 1533
+    },
+    {
+      "km": 1.2,
+      "elev": 1531
+    },
+    {
+      "km": 1.4,
+      "elev": 1514
+    },
+    {
+      "km": 1.6,
+      "elev": 1485
+    },
+    {
+      "km": 1.8,
+      "elev": 1452
+    },
+    {
+      "km": 2,
+      "elev": 1427
+    },
+    {
+      "km": 2.1,
+      "elev": 1394
+    },
+    {
+      "km": 2.3,
+      "elev": 1374
+    },
+    {
+      "km": 2.4,
+      "elev": 1369
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tete-de-cade",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 231,
+    "highestPointM": 523,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 2
+  },
+  "trailhead": {
+    "lat": 43.235448,
+    "lng": 5.814189,
+    "label": "The car park of the Maison de la Nature des Quatre Frères (Le Beausset), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "Hunting is practised on the site, except around the Maison de la Nature: in the hunting season wear a bright vest, as the Département advises, and keep your dog close.",
+    "The plateau is karst, with caves and shafts underground: keep to the waymarked path, as the Département asks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tête de Cade loop from the Maison de la Nature des Quatre Frères": "Anello della Tête de Cade dalla Maison de la Nature des Quatre Frères",
+    "The car park of the Maison de la Nature des Quatre Frères (Le Beausset), the published start": "Il parcheggio della Maison de la Nature des Quatre Frères (Le Beausset), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "Hunting is practised on the site, except around the Maison de la Nature: in the hunting season wear a bright vest, as the Département advises, and keep your dog close.": "Sul sito si pratica la caccia, tranne intorno alla Maison de la Nature: nella stagione di caccia indossa un gilet ad alta visibilità, come consiglia il Département, e tieni il cane vicino.",
+    "The plateau is karst, with caves and shafts underground: keep to the waymarked path, as the Département asks.": "L’altopiano è carsico, con grotte e pozzi nel sottosuolo: resta sul sentiero segnato, come chiede il Département."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-donzelli-rifugio-lupi-di-brembilla",
+  "distanceKm": 3.1,
+  "ascentM": 291,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 838
+    },
+    {
+      "km": 0.2,
+      "elev": 904
+    },
+    {
+      "km": 0.5,
+      "elev": 956
+    },
+    {
+      "km": 0.7,
+      "elev": 972
+    },
+    {
+      "km": 0.9,
+      "elev": 1033
+    },
+    {
+      "km": 1.2,
+      "elev": 1069
+    },
+    {
+      "km": 1.4,
+      "elev": 1114
+    },
+    {
+      "km": 1.5,
+      "elev": 1133
+    },
+    {
+      "km": 1.6,
+      "elev": 1119
+    },
+    {
+      "km": 1.8,
+      "elev": 1082
+    },
+    {
+      "km": 2.1,
+      "elev": 1048
+    },
+    {
+      "km": 2.3,
+      "elev": 997
+    },
+    {
+      "km": 2.5,
+      "elev": 963
+    },
+    {
+      "km": 2.8,
+      "elev": 918
+    },
+    {
+      "km": 3,
+      "elev": 849
+    },
+    {
+      "km": 3.1,
+      "elev": 838
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-bric-schenasso",
+  "distanceKm": 11.4,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 712
+    },
+    {
+      "km": 0.9,
+      "elev": 704
+    },
+    {
+      "km": 1.7,
+      "elev": 787
+    },
+    {
+      "km": 2.6,
+      "elev": 923
+    },
+    {
+      "km": 3.5,
+      "elev": 972
+    },
+    {
+      "km": 4.4,
+      "elev": 1117
+    },
+    {
+      "km": 4.6,
+      "elev": 1161
+    },
+    {
+      "km": 5.2,
+      "elev": 1105
+    },
+    {
+      "km": 5.9,
+      "elev": 1088
+    },
+    {
+      "km": 6.8,
+      "elev": 1160
+    },
+    {
+      "km": 7.7,
+      "elev": 979
+    },
+    {
+      "km": 8.5,
+      "elev": 934
+    },
+    {
+      "km": 9.4,
+      "elev": 830
+    },
+    {
+      "km": 10.3,
+      "elev": 723
+    },
+    {
+      "km": 10.9,
+      "elev": 691
+    },
+    {
+      "km": 11.2,
+      "elev": 698
+    },
+    {
+      "km": 11.4,
+      "elev": 712
+    }
+  ]
+}

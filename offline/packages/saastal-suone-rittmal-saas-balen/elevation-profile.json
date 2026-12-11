@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-suone-rittmal-saas-balen",
+  "distanceKm": 7.5,
+  "ascentM": 521,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1489
+    },
+    {
+      "km": 0.6,
+      "elev": 1511
+    },
+    {
+      "km": 1.1,
+      "elev": 1562
+    },
+    {
+      "km": 1.7,
+      "elev": 1703
+    },
+    {
+      "km": 2.3,
+      "elev": 1788
+    },
+    {
+      "km": 2.8,
+      "elev": 1852
+    },
+    {
+      "km": 3.4,
+      "elev": 1940
+    },
+    {
+      "km": 4,
+      "elev": 1988
+    },
+    {
+      "km": 4.1,
+      "elev": 2012
+    },
+    {
+      "km": 4.5,
+      "elev": 1933
+    },
+    {
+      "km": 5,
+      "elev": 1831
+    },
+    {
+      "km": 5.6,
+      "elev": 1754
+    },
+    {
+      "km": 6.2,
+      "elev": 1675
+    },
+    {
+      "km": 6.7,
+      "elev": 1540
+    },
+    {
+      "km": 7.3,
+      "elev": 1489
+    },
+    {
+      "km": 7.5,
+      "elev": 1489
+    }
+  ]
+}

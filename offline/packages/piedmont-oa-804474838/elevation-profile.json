@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804474838",
+  "distanceKm": 6.6,
+  "ascentM": 161,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 877
+    },
+    {
+      "km": 0.5,
+      "elev": 864
+    },
+    {
+      "km": 1,
+      "elev": 858
+    },
+    {
+      "km": 1.5,
+      "elev": 788
+    },
+    {
+      "km": 2,
+      "elev": 829
+    },
+    {
+      "km": 2.5,
+      "elev": 854
+    },
+    {
+      "km": 3,
+      "elev": 847
+    },
+    {
+      "km": 3.5,
+      "elev": 863
+    },
+    {
+      "km": 4,
+      "elev": 867
+    },
+    {
+      "km": 4.5,
+      "elev": 839
+    },
+    {
+      "km": 5,
+      "elev": 879
+    },
+    {
+      "km": 5.5,
+      "elev": 868
+    },
+    {
+      "km": 5.9,
+      "elev": 915
+    },
+    {
+      "km": 6,
+      "elev": 885
+    },
+    {
+      "km": 6.5,
+      "elev": 880
+    },
+    {
+      "km": 6.6,
+      "elev": 877
+    }
+  ]
+}

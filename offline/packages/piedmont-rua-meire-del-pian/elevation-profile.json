@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rua-meire-del-pian",
+  "distanceKm": 7.3,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1523
+    },
+    {
+      "km": 0.6,
+      "elev": 1476
+    },
+    {
+      "km": 1.1,
+      "elev": 1445
+    },
+    {
+      "km": 1.7,
+      "elev": 1452
+    },
+    {
+      "km": 2.2,
+      "elev": 1453
+    },
+    {
+      "km": 2.8,
+      "elev": 1462
+    },
+    {
+      "km": 3.3,
+      "elev": 1503
+    },
+    {
+      "km": 3.8,
+      "elev": 1509
+    },
+    {
+      "km": 4.4,
+      "elev": 1447
+    },
+    {
+      "km": 4.9,
+      "elev": 1446
+    },
+    {
+      "km": 5.2,
+      "elev": 1430
+    },
+    {
+      "km": 5.5,
+      "elev": 1450
+    },
+    {
+      "km": 6,
+      "elev": 1439
+    },
+    {
+      "km": 6.6,
+      "elev": 1455
+    },
+    {
+      "km": 7.1,
+      "elev": 1543
+    },
+    {
+      "km": 7.3,
+      "elev": 1523
+    }
+  ]
+}

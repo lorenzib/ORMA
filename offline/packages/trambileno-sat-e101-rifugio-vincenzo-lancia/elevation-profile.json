@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trambileno-sat-e101-rifugio-vincenzo-lancia",
+  "distanceKm": 12.6,
+  "ascentM": 757,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1076
+    },
+    {
+      "km": 1,
+      "elev": 1275
+    },
+    {
+      "km": 1.9,
+      "elev": 1354
+    },
+    {
+      "km": 2.9,
+      "elev": 1365
+    },
+    {
+      "km": 3.8,
+      "elev": 1447
+    },
+    {
+      "km": 4.8,
+      "elev": 1616
+    },
+    {
+      "km": 5.7,
+      "elev": 1764
+    },
+    {
+      "km": 6.2,
+      "elev": 1826
+    },
+    {
+      "km": 6.5,
+      "elev": 1770
+    },
+    {
+      "km": 7.5,
+      "elev": 1656
+    },
+    {
+      "km": 8.4,
+      "elev": 1493
+    },
+    {
+      "km": 9.4,
+      "elev": 1389
+    },
+    {
+      "km": 10.4,
+      "elev": 1351
+    },
+    {
+      "km": 11.3,
+      "elev": 1301
+    },
+    {
+      "km": 12.3,
+      "elev": 1137
+    },
+    {
+      "km": 12.6,
+      "elev": 1076
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-rondanina-fascia",
+  "distanceKm": 7.9,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1002
+    },
+    {
+      "km": 0.6,
+      "elev": 968
+    },
+    {
+      "km": 1.2,
+      "elev": 916
+    },
+    {
+      "km": 1.8,
+      "elev": 890
+    },
+    {
+      "km": 2,
+      "elev": 886
+    },
+    {
+      "km": 2.4,
+      "elev": 912
+    },
+    {
+      "km": 3,
+      "elev": 964
+    },
+    {
+      "km": 3.6,
+      "elev": 1055
+    },
+    {
+      "km": 3.9,
+      "elev": 1108
+    },
+    {
+      "km": 4.1,
+      "elev": 1069
+    },
+    {
+      "km": 4.7,
+      "elev": 993
+    },
+    {
+      "km": 5.3,
+      "elev": 922
+    },
+    {
+      "km": 5.9,
+      "elev": 886
+    },
+    {
+      "km": 6.5,
+      "elev": 909
+    },
+    {
+      "km": 7.1,
+      "elev": 965
+    },
+    {
+      "km": 7.7,
+      "elev": 989
+    },
+    {
+      "km": 7.9,
+      "elev": 1002
+    }
+  ]
+}

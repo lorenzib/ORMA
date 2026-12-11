@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fondo-li-gabbi-le-fornaci",
+  "distanceKm": 3.6,
+  "ascentM": 65,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1248
+    },
+    {
+      "km": 0.3,
+      "elev": 1259
+    },
+    {
+      "km": 0.6,
+      "elev": 1265
+    },
+    {
+      "km": 0.8,
+      "elev": 1280
+    },
+    {
+      "km": 1.1,
+      "elev": 1287
+    },
+    {
+      "km": 1.4,
+      "elev": 1296
+    },
+    {
+      "km": 1.7,
+      "elev": 1303
+    },
+    {
+      "km": 1.8,
+      "elev": 1314
+    },
+    {
+      "km": 1.9,
+      "elev": 1306
+    },
+    {
+      "km": 2.2,
+      "elev": 1301
+    },
+    {
+      "km": 2.5,
+      "elev": 1291
+    },
+    {
+      "km": 2.7,
+      "elev": 1289
+    },
+    {
+      "km": 3,
+      "elev": 1267
+    },
+    {
+      "km": 3.3,
+      "elev": 1266
+    },
+    {
+      "km": 3.5,
+      "elev": 1251
+    },
+    {
+      "km": 3.6,
+      "elev": 1248
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-piancone-alpe-boscosa",
+  "distanceKm": 11.1,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 627
+    },
+    {
+      "km": 0.9,
+      "elev": 675
+    },
+    {
+      "km": 1.7,
+      "elev": 797
+    },
+    {
+      "km": 2.5,
+      "elev": 886
+    },
+    {
+      "km": 3.4,
+      "elev": 952
+    },
+    {
+      "km": 4.2,
+      "elev": 917
+    },
+    {
+      "km": 5.1,
+      "elev": 1047
+    },
+    {
+      "km": 5.4,
+      "elev": 1064
+    },
+    {
+      "km": 5.8,
+      "elev": 1061
+    },
+    {
+      "km": 6.6,
+      "elev": 975
+    },
+    {
+      "km": 7.5,
+      "elev": 946
+    },
+    {
+      "km": 8.3,
+      "elev": 962
+    },
+    {
+      "km": 9.2,
+      "elev": 825
+    },
+    {
+      "km": 10,
+      "elev": 719
+    },
+    {
+      "km": 10.9,
+      "elev": 630
+    },
+    {
+      "km": 11.1,
+      "elev": 627
+    }
+  ]
+}

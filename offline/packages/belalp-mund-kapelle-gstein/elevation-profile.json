@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-mund-kapelle-gstein",
+  "distanceKm": 5.5,
+  "ascentM": 404,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1205
+    },
+    {
+      "km": 0.2,
+      "elev": 1206
+    },
+    {
+      "km": 0.4,
+      "elev": 1152
+    },
+    {
+      "km": 0.9,
+      "elev": 1086
+    },
+    {
+      "km": 1.3,
+      "elev": 1096
+    },
+    {
+      "km": 1.7,
+      "elev": 1121
+    },
+    {
+      "km": 2.1,
+      "elev": 1025
+    },
+    {
+      "km": 2.5,
+      "elev": 878
+    },
+    {
+      "km": 2.9,
+      "elev": 809
+    },
+    {
+      "km": 3.3,
+      "elev": 886
+    },
+    {
+      "km": 3.7,
+      "elev": 960
+    },
+    {
+      "km": 4.1,
+      "elev": 1008
+    },
+    {
+      "km": 4.6,
+      "elev": 1071
+    },
+    {
+      "km": 5,
+      "elev": 1118
+    },
+    {
+      "km": 5.4,
+      "elev": 1176
+    },
+    {
+      "km": 5.5,
+      "elev": 1205
+    }
+  ]
+}

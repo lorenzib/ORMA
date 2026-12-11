@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-bric-agnellino",
+  "distanceKm": 13.8,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 726
+    },
+    {
+      "km": 1.1,
+      "elev": 810
+    },
+    {
+      "km": 2.1,
+      "elev": 1011
+    },
+    {
+      "km": 3.1,
+      "elev": 1075
+    },
+    {
+      "km": 4.2,
+      "elev": 1077
+    },
+    {
+      "km": 5.2,
+      "elev": 1125
+    },
+    {
+      "km": 6.3,
+      "elev": 1200
+    },
+    {
+      "km": 6.8,
+      "elev": 1308
+    },
+    {
+      "km": 7.1,
+      "elev": 1276
+    },
+    {
+      "km": 8.2,
+      "elev": 1129
+    },
+    {
+      "km": 9.2,
+      "elev": 1088
+    },
+    {
+      "km": 10.4,
+      "elev": 1077
+    },
+    {
+      "km": 11.3,
+      "elev": 1038
+    },
+    {
+      "km": 12.4,
+      "elev": 856
+    },
+    {
+      "km": 13.5,
+      "elev": 739
+    },
+    {
+      "km": 13.8,
+      "elev": 726
+    }
+  ]
+}
