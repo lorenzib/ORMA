@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-aiguilles-de-valbelle-montrieux",
+  "distanceKm": 13.6,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 232
+    },
+    {
+      "km": 1,
+      "elev": 301
+    },
+    {
+      "km": 2.1,
+      "elev": 402
+    },
+    {
+      "km": 3.1,
+      "elev": 586
+    },
+    {
+      "km": 3.6,
+      "elev": 652
+    },
+    {
+      "km": 4.1,
+      "elev": 566
+    },
+    {
+      "km": 5.2,
+      "elev": 551
+    },
+    {
+      "km": 6.2,
+      "elev": 528
+    },
+    {
+      "km": 7.2,
+      "elev": 439
+    },
+    {
+      "km": 8.3,
+      "elev": 394
+    },
+    {
+      "km": 9.3,
+      "elev": 411
+    },
+    {
+      "km": 10.3,
+      "elev": 435
+    },
+    {
+      "km": 11.4,
+      "elev": 395
+    },
+    {
+      "km": 12.4,
+      "elev": 311
+    },
+    {
+      "km": 13.4,
+      "elev": 264
+    },
+    {
+      "km": 13.6,
+      "elev": 232
+    }
+  ]
+}

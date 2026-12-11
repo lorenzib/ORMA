@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-montemale-di-cuneo-passo-della-piatta",
+  "distanceKm": 10.3,
+  "ascentM": 637,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 912
+    },
+    {
+      "km": 0.8,
+      "elev": 917
+    },
+    {
+      "km": 1.6,
+      "elev": 1016
+    },
+    {
+      "km": 2.4,
+      "elev": 1138
+    },
+    {
+      "km": 3.2,
+      "elev": 1086
+    },
+    {
+      "km": 4,
+      "elev": 1129
+    },
+    {
+      "km": 4.6,
+      "elev": 1248
+    },
+    {
+      "km": 4.7,
+      "elev": 1245
+    },
+    {
+      "km": 5.4,
+      "elev": 1213
+    },
+    {
+      "km": 6.2,
+      "elev": 1157
+    },
+    {
+      "km": 6.9,
+      "elev": 1091
+    },
+    {
+      "km": 7.7,
+      "elev": 1145
+    },
+    {
+      "km": 8.6,
+      "elev": 1031
+    },
+    {
+      "km": 9.3,
+      "elev": 944
+    },
+    {
+      "km": 10.1,
+      "elev": 906
+    },
+    {
+      "km": 10.3,
+      "elev": 912
+    }
+  ]
+}

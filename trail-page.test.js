@@ -406,8 +406,8 @@ describe('trail page map controls', () => {
     const html = require('./test-support/trail-page-source')();
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261210-1');
-    expect(html).toContain('trail-app.bundle.js?v=20261210-1');
+    expect(html).toContain('i18n.js?v=20261210-2');
+    expect(html).toContain('trail-app.bundle.js?v=20261210-4');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
@@ -527,9 +527,17 @@ describe('trail page map controls', () => {
     expect(Array.from(story.children).map(node => node.id || node.className)).toEqual([
       'td2SafetyCard', 'td2AboutCard', 'td2WhenCard', 'tpPeople', 'td2-logistics'
     ]);
+    // Photos and reviews are one card (owner, 10 Dec), photos first.
     expect(Array.from(document.getElementById('tpPeople').children).map(node => node.id).filter(Boolean)).toEqual([
-      'td2PhotosCard', 'td2ReviewsCard'
+      'td2ReviewsCard'
     ]);
+    const card = document.getElementById('td2ReviewsCard');
+    expect(card.querySelector('#td2PhotosCard')).not.toBeNull();
+    expect(card.querySelector('#addPhotoBtn')).not.toBeNull();
+    // Rating, review and photo are for members; a guest gets one log-in line.
+    expect(card.querySelector('.tp-rate').hasAttribute('data-member-only')).toBe(true);
+    expect(card.querySelector('.td2-rev-actions').hasAttribute('data-member-only')).toBe(true);
+    expect(card.querySelector('#tpGuestReview')).not.toBeNull();
     // Reviews are rated in ORMA paws, five to tap.
     expect(document.getElementById('tpRatePaws')).not.toBeNull();
     expect(fs.readFileSync(path.join(__dirname, 'trail-reports.js'), 'utf8')).not.toMatch(/out of 5 stars|★/);

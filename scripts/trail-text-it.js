@@ -36,7 +36,7 @@ const FIELDS = [
   'licensedPhotos[].alt', 'liftAccess.notes', 'shadeDescription',
   'routeNumberGuidance.start', 'routeNumberGuidance.sequence', 'routeNumberGuidance.switches',
   'routeNumberGuidance.status', 'routeNumberGuidance.steps[].text', 'decisionPoints[].instruction',
-  'about.summary', 'about.rows[].title', 'about.rows[].text', 'startDetails.place', 'startDetails.lines[].label',
+  'about.summary', 'about.rows[].title', 'about.rows[].text', 'about.dog[].title', 'about.dog[].text', 'about.when[].title', 'about.when[].text', 'startDetails.place', 'startDetails.lines[].label',
   'startDetails.lines[].text', 'signs.text', 'walkSteps[].text',
 ];
 
@@ -82,7 +82,7 @@ function waterLabels(trail){
 }
 
 // The hero picture's caption: ORMA's own line for a licensed photo, an
-// upload or an illustration. A Wikimedia-style credit ("Title, author,
+// upload, an illustration or a route map. A Wikimedia-style credit ("Title, author,
 // licence") is the source's own and stays as it is.
 const CAPTIONED = ['licensed-source', 'moderator-upload', 'orma-illustration', 'orma-route-map'];
 function photoCaption(trail){

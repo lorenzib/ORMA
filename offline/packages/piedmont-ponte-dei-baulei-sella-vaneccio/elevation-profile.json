@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-dei-baulei-sella-vaneccio",
+  "distanceKm": 4.7,
+  "ascentM": 552,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 733
+    },
+    {
+      "km": 0.4,
+      "elev": 776
+    },
+    {
+      "km": 0.7,
+      "elev": 900
+    },
+    {
+      "km": 1.1,
+      "elev": 956
+    },
+    {
+      "km": 1.4,
+      "elev": 1087
+    },
+    {
+      "km": 1.8,
+      "elev": 1220
+    },
+    {
+      "km": 2.1,
+      "elev": 1282
+    },
+    {
+      "km": 2.5,
+      "elev": 1285
+    },
+    {
+      "km": 2.8,
+      "elev": 1221
+    },
+    {
+      "km": 3.1,
+      "elev": 1129
+    },
+    {
+      "km": 3.5,
+      "elev": 1022
+    },
+    {
+      "km": 3.9,
+      "elev": 925
+    },
+    {
+      "km": 4.2,
+      "elev": 819
+    },
+    {
+      "km": 4.6,
+      "elev": 736
+    },
+    {
+      "km": 4.7,
+      "elev": 733
+    }
+  ]
+}

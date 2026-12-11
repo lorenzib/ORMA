@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rosazza-alpe-brengola",
+  "distanceKm": 5.1,
+  "ascentM": 675,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 936
+    },
+    {
+      "km": 0.4,
+      "elev": 1014
+    },
+    {
+      "km": 0.8,
+      "elev": 1122
+    },
+    {
+      "km": 1.2,
+      "elev": 1279
+    },
+    {
+      "km": 1.5,
+      "elev": 1410
+    },
+    {
+      "km": 1.9,
+      "elev": 1471
+    },
+    {
+      "km": 2.3,
+      "elev": 1565
+    },
+    {
+      "km": 2.6,
+      "elev": 1612
+    },
+    {
+      "km": 3,
+      "elev": 1509
+    },
+    {
+      "km": 3.4,
+      "elev": 1417
+    },
+    {
+      "km": 3.8,
+      "elev": 1321
+    },
+    {
+      "km": 4.2,
+      "elev": 1152
+    },
+    {
+      "km": 4.6,
+      "elev": 1025
+    },
+    {
+      "km": 4.9,
+      "elev": 961
+    },
+    {
+      "km": 5.1,
+      "elev": 936
+    }
+  ]
+}
