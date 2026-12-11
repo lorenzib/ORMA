@@ -99351,6 +99351,426 @@
       ],
       startPoint: { lat: 47.231474, lng: 10.928076, label: "The Sattele car park above Ochsengarten" },
       desc: "A summer round above Ochsengarten along the Kaiser-Franz-Josef-Weg to Marlstein, up to the Grünwasl cross and across the pastures and small lakes of the Feldringer Böden to the Feldringalm. 6.6 km, about 3 h 15."
+    },
+    'sibillini-n4-amandola-garulla-fragili-equilibri': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N4 Sentiero Natura “Fragili Equilibri” (Amandola)”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Amandola. Park: Parco Nazionale dei Monti Sibillini; N4 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 6.22 km, 3 h, anticlockwise; dogs on a lead (D.D. 324/2013); outside zone A. Roads: about 125 m of minor road (100 m unclassified, 25 m on the SP115 at the start); ground: path 2.5 km, track 3.3 km. The line is OSM relation 11623097 (operator the park), 5.9 km, chained with no gaps, drawn anticlockwise from Garulla Superiore as the park signs it; 6% shorter than the park’s figure. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 216 m, 782–983 m). The Grande Anello dei Sibillini passes Garulla (park stage 5, Garulla – Rubbiano); OSM maps a drinking-water point at the start. No overlap with any ORMA walk. Shade 73% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Garulla Superiore (Amandola, Monti Sibillini National Park)",
+      distance: 6.2,
+      elevation: 216,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park lays it out: Sentiero Natura N4, 6.2 km, about 3 h, anticlockwise from Garulla Superiore.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Garulla Superiore, a hamlet above Amandola on the SP115, by the park’s information board for Sentiero Natura N4; there is a drinking fountain at the start.",
+        "sequence": "Follow the park’s N4 signs anticlockwise, as the park lays it out: tracks and paths through coppice woods and along the hill slopes, past the scattered hamlets of the Ascoli hills, looping back to Garulla Superiore.",
+        "switches": "The N4 board at Garulla Superiore; the tracks and paths through the coppice woods; the hamlets on the hill slopes; back to Garulla Superiore.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N4 (relation 11623097), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.2 km from Garulla Superiore on the SP115 above Amandola, where Sentiero Natura N4 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 12 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the park’s N4 board in Garulla Superiore and follow the Sentiero Natura N4 signs anticlockwise through the woods and past the hamlets, back to Garulla Superiore.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 6.2 km, about 3 h, grade T. Climb measured by ORMA on the line: 216 m up and down, between about 780 m and 985 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N4 “Fragili Equilibri”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N4 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)"],
+      terrainType: "Woodland tracks and paths",
+      shadeDescription: "Mostly shaded in coppice woods.",
+      terrainDescription: "An easy loop the park made to show how people in the Sibillini lived off the land: tracks and paths through coppice woods and past the scattered hamlets of the hills above Amandola.",
+      waterDescription: "A drinking fountain at the start in Garulla Superiore; bring water for your dog for the loop.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N4 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start at the park’s board in Garulla Superiore and walk the loop anticlockwise: 6.2 km, about 3 h by the park’s time. Mostly in the woods: a good walk for warm days.",
+      sourceLinks: [
+        { label: "Sentiero Natura N4 “Fragili Equilibri” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N4 “Fragili Equilibri” (Amandola)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N4 (relation 11623097), the park loop’s line", url: "https://www.openstreetmap.org/relation/11623097" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.986113, lng: 13.296596, label: "Garulla Superiore on the SP115 above Amandola, where Sentiero Natura N4 starts" },
+      desc: "The park’s Sentiero Natura N4 from Garulla Superiore above Amandola, a loop through coppice woods past the hamlets of the hills: 6.2 km with 216 m of climb, about 3 h."
+    },
+    'sibillini-n5-montefortino-colori-del-vento': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N5 Sentiero Natura “I Colori del Vento” (Montefortino)”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Montefortino. Park: Parco Nazionale dei Monti Sibillini; N5 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 8.37 km, 3 h, clockwise; dogs on a lead (D.D. 324/2013); outside zone A. Roads: about 175 m of minor asphalt road; 1 km on an unpaved country road (no through traffic shown in OSM); the loop starts about 30 m off the SP148 Isola San Biagio. Ground: track 6.7 km, unpaved road 1 km. The line is OSM relation 11626792, 7.9 km, chained with no gaps, drawn clockwise as the park signs it; 6% shorter than the park’s figure. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 264 m, 804–1,069 m). No overlap with any ORMA walk. Shade 13% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Isola San Biagio – Colle Regnone (Montefortino, Monti Sibillini National Park)",
+      distance: 8.4,
+      elevation: 264,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park lays it out: Sentiero Natura N5, 8.4 km, about 3 h, clockwise.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the SP148 near the hamlet of Isola San Biagio, in the commune of Montefortino, where the park’s signs for Sentiero Natura N5 leave the road.",
+        "sequence": "Follow the park’s N5 signs clockwise, as the park lays it out: tracks and a quiet dirt road around the hillsides near Colle Regnone and Isola San Biagio, through holm oak and beech woods and open slopes, back to the start.",
+        "switches": "The N5 signs by the SP148; the tracks and the dirt road on the hillsides; the woods of holm oak and beech; back to the start.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N5 (relation 11626792), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N5/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.4 km from The SP148 near Isola San Biagio (Montefortino), where Sentiero Natura N5 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 14 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start where the N5 signs leave the SP148 near Isola San Biagio and follow the Sentiero Natura N5 signs clockwise along the hillsides, back to the same spot on the SP148.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 8.4 km, about 3 h, grade T. Climb measured by ORMA on the line: 264 m up and down, between about 805 m and 1,070 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N5 “I Colori del Vento”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N5 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 13,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)","Mostly open: on hot days start early and bring water for your dog"],
+      terrainType: "Tracks and a dirt road",
+      shadeDescription: "Mostly open, with stretches in the woods.",
+      terrainDescription: "An easy loop the park named for its colours: the evergreen of the holm oaks, the bright beech leaves in spring, and the red smoke trees and orange maples in autumn, on tracks around the hillsides below the Sibillini.",
+      waterDescription: "OSM maps no water on the loop. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N5 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start by the SP148 near Isola San Biagio and walk the loop clockwise: 8.4 km, about 3 h by the park’s time. Best in autumn for the colours.",
+      sourceLinks: [
+        { label: "Sentiero Natura N5 “I Colori del Vento” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N5/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N5 “I Colori del Vento” (Montefortino)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N5/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N5 (relation 11626792), the park loop’s line", url: "https://www.openstreetmap.org/relation/11626792" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.913979, lng: 13.312528, label: "The SP148 near Isola San Biagio (Montefortino), where Sentiero Natura N5 starts" },
+      desc: "The park’s Sentiero Natura N5 near Isola San Biagio (Montefortino), a loop on tracks through holm oak and beech woods: 8.4 km with 264 m of climb, about 3 h."
+    },
+    'sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N11 Sentiero Natura “Presenze Nascoste” (Castelsantangelo sul Nera)”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Castelsantangelo sul Nera. Park: Parco Nazionale dei Monti Sibillini; N11 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 2.7 km, 1 h 30, clockwise; dogs on a lead (D.D. 324/2013); outside zone A. Roads: about 425 m on Via Valle di Corveto, the hamlet lane of Nocelleto (16% of the loop, under the hamlet-lanes limit); ground: path 2.25 km. The line is OSM relation 11626735, 2.75 km, chained with no gaps, drawn clockwise from Nocelleto as the park signs it. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 131 m, 755–900 m). OSM maps a drinking-water point and a camper area at Nocelleto. No overlap with any ORMA walk. Shade 83% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nocelleto (Castelsantangelo sul Nera, Monti Sibillini National Park)",
+      distance: 2.7,
+      elevation: 131,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park lays it out: Sentiero Natura N11, 2.7 km, about 1 h 30, clockwise from Nocelleto.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Nocelleto, a hamlet of Castelsantangelo sul Nera in the upper Nera valley, on Via Valle di Corveto, where the park’s signs for Sentiero Natura N11 begin; there is a drinking fountain by the camper area.",
+        "sequence": "Follow the park’s N11 signs clockwise: a short stretch on the hamlet lane, then paths through the woods above the valley, past the church of Santa Maria Castellare, and back to Nocelleto.",
+        "switches": "The N11 signs on Via Valle di Corveto; the paths through the woods; the church of Santa Maria Castellare; back to Nocelleto.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N11 (relation 11626735), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N11/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.7 km from Via Valle di Corveto in Nocelleto (Castelsantangelo sul Nera), where Sentiero Natura N11 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 6 OSM ways along the published line, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start on Via Valle di Corveto in Nocelleto and follow the Sentiero Natura N11 signs clockwise up into the woods and past Santa Maria Castellare, back to Nocelleto.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 2.7 km, about 1 h 30, grade T. Climb measured by ORMA on the line: 131 m up and down, between about 755 m and 900 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N11 “Presenze Nascoste”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N11 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)","A short stretch on the hamlet lane: keep your dog close"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A short, easy loop the park made about the animals of the woods: paths through the trees above the upper Nera valley, where with a bit of luck you may see a shape moving fast or hear the beat of wings.",
+      waterDescription: "A drinking fountain in Nocelleto at the start; bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N11 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start on Via Valle di Corveto in Nocelleto and walk the loop clockwise: 2.7 km, about 1 h 30 by the park’s time. A short, shady loop.",
+      sourceLinks: [
+        { label: "Sentiero Natura N11 “Presenze Nascoste” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N11/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N11 “Presenze Nascoste” (Castelsantangelo sul Nera)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N11/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N11 (relation 11626735), the park loop’s line", url: "https://www.openstreetmap.org/relation/11626735" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.88681, lng: 13.152323, label: "Via Valle di Corveto in Nocelleto (Castelsantangelo sul Nera), where Sentiero Natura N11 starts" },
+      desc: "The park’s Sentiero Natura N11 from Nocelleto (Castelsantangelo sul Nera), a short loop through the woods above the Nera valley: 2.7 km with 131 m of climb, about 1 h 30."
+    },
+    'sibillini-n14-bolognola-fra-i-camosci': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N14 Sentiero Natura “Passeggiando fra i Camosci” (Bolognola)”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bolognola. Park: Parco Nazionale dei Monti Sibillini; N14 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 3.15 km, 2 h, either direction; dogs on a lead (D.D. 324/2013); outside zone A. The path runs beside the park’s chamois enclosure (area faunistica del camoscio), outside it. Roads: about 300 m of village lanes and streets in Bolognola at the start and end (Via Luigi Maurizi; 25 m on the SP); ground: path 2.8 km, track 350 m. The line is OSM relation 11622900, 3.4 km, chained with no gaps, drawn from the village centre; 9% longer than the park’s figure. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 268 m, 1,059–1,316 m). OSM maps a drinking-water point by the church of San Michele Arcangelo at the start. No overlap with any ORMA walk. Shade 75% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bolognola (Monti Sibillini National Park)",
+      distance: 3.2,
+      elevation: 268,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park lays it out: Sentiero Natura N14, 3.2 km, about 2 h, walkable in either direction from Bolognola.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Bolognola, by the church of San Michele Arcangelo, where there is a drinking fountain; the park’s signs for Sentiero Natura N14 start in the village.",
+        "sequence": "Follow the park’s N14 signs up out of the village into the woods on the steep slope above Bolognola, along the park’s chamois enclosure on the crags, where chamois can often be seen, and back down to the village.",
+        "switches": "The church of San Michele Arcangelo; the N14 signs up out of the village; the woods above Bolognola; the chamois enclosure on the crags; back down to the village.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N14 (relation 11622900), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N14/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.2 km from The church of San Michele Arcangelo in Bolognola, where Sentiero Natura N14 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 9 OSM ways along the published line, 3.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the church of San Michele Arcangelo in Bolognola and follow the Sentiero Natura N14 signs up through the woods along the chamois enclosure, then back down to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 3.2 km, about 2 h, grade T. Climb measured by ORMA on the line: 268 m up and down, between about 1,060 m and 1,315 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N14 “Passeggiando fra i Camosci”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N14 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)","Chamois live in the enclosure beside the path: keep your dog on a short lead and quiet, and do not stop to let it bark at them","A short climb of about 250 m on a steep slope above the village"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A short loop up through the woods on the steep slope above Bolognola, beside the park’s chamois enclosure: the Apennine chamois came back to the Sibillini in spring 2006 and can often be watched on the crags here.",
+      waterDescription: "A drinking fountain by the church in Bolognola at the start; bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N14 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start by the church in Bolognola: 3.2 km and about 270 m up and down, about 2 h by the park’s time. Bring binoculars for the chamois, and keep your dog quiet near the enclosure.",
+      sourceLinks: [
+        { label: "Sentiero Natura N14 “Passeggiando fra i Camosci” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N14/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N14 “Passeggiando fra i Camosci” (Bolognola)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N14/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N14 (relation 11622900), the park loop’s line", url: "https://www.openstreetmap.org/relation/11622900" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.993419, lng: 13.227754, label: "The church of San Michele Arcangelo in Bolognola, where Sentiero Natura N14 starts" },
+      desc: "The park’s Sentiero Natura N14 from Bolognola, a loop through the woods beside the chamois enclosure: 3.2 km with 268 m of climb, about 2 h."
+    },
+    'sibillini-n15-san-ginesio-san-liberato-faggio': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N15 Sentiero Natura “Il Faggio: il Signore dei Boschi” (San Ginesio)”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: San Ginesio. Park: Parco Nazionale dei Monti Sibillini; N15 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 1.7 km, 1 h, clockwise; dogs on a lead (D.D. 324/2013); outside zone A. Roads: none walked; the loop starts at the SP 4/7 Soffiano – San Liberato by the hamlet. Ground: path 1.65 km. The line is OSM relation 11622887 (operator the park), 1.6 km, chained with no gaps, drawn clockwise as the park signs it; its two ends are 240 m apart along the road edge (OSM does not draw the last stretch), so the loop is drawn as OSM maps it. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 78 m, 778–912 m). No overlap with any ORMA walk. Shade: OSM maps no woods here; the park describes the walk as framed by coppice woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Liberato (San Ginesio, Monti Sibillini National Park)",
+      distance: 1.7,
+      elevation: 78,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop, as the park lays it out: Sentiero Natura N15, 1.7 km, about 1 h, clockwise from San Liberato.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the hamlet of San Liberato, in the commune of San Ginesio, on the SP 4/7 from Soffiano, where the park’s signs for Sentiero Natura N15 begin.",
+        "sequence": "Follow the park’s N15 signs clockwise on a path through the coppice woods by San Liberato and back to the road by the hamlet.",
+        "switches": "The N15 signs by San Liberato; the path through the coppice woods; back to the road by the hamlet.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N15 (relation 11622887), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N15/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.7 km from San Liberato on the SP 4/7 (San Ginesio), where Sentiero Natura N15 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 3 OSM ways along the published line, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the hamlet of San Liberato on the SP 4/7 and follow the Sentiero Natura N15 signs clockwise through the coppice woods, back to the road by the hamlet.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 1.7 km, about 1 h, grade T. Climb measured by ORMA on the line: 78 m up and down, between about 780 m and 910 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N15 “Il Faggio: il Signore dei Boschi”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N15 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)","The loop starts and ends by the SP 4/7: keep your dog close at the road"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded in coppice woods.",
+      terrainDescription: "A very short, easy loop in the coppice woods by San Liberato, on the eastern edge of the Sibillini, about the woods people have shaped and renewed over the centuries.",
+      waterDescription: "OSM maps no water on the loop. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N15 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start by San Liberato on the SP 4/7: 1.7 km, about 1 h by the park’s time. A short stroll in the woods.",
+      sourceLinks: [
+        { label: "Sentiero Natura N15 “Il Faggio: il Signore dei Boschi” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N15/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N15 “Il Faggio: il Signore dei Boschi” (San Ginesio)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N15/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N15 (relation 11622887), the park loop’s line", url: "https://www.openstreetmap.org/relation/11622887" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.048248, lng: 13.245669, label: "San Liberato on the SP 4/7 (San Ginesio), where Sentiero Natura N15 starts" },
+      desc: "The park’s Sentiero Natura N15 at San Liberato (San Ginesio), a short loop through coppice woods: 1.7 km with 78 m of climb, about 1 h."
+    },
+    'sibillini-n16-cessapalombo-tribbio-antico-bosco': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Monti Sibillini National Park batch 1).
+      // the Parco Nazionale dei Monti Sibillini on its own website (one page per official route): “N16 Sentiero Natura “Un Antico Bosco che si Rinnova” (Cessapalombo)”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Cessapalombo. Park: Parco Nazionale dei Monti Sibillini; N16 is one of the park’s official Sentieri Natura (2023 leaflet), graded T, 2.935 km, 2 h, clockwise; the park says it starts from Palazzo Simonelli, home of the Ecomuseo delle Carbonaie; dogs on a lead (D.D. 324/2013); outside zone A. Roads: about 375 m of minor road by the hamlet of Tribbio (13% of the loop; a hamlet lane, under the hamlet-lanes limit); ground: track 2.65 km. The line is OSM relation 11626725, 3.0 km, a closed loop with no gaps, drawn clockwise from Tribbio as the park signs it. Climb measured by ORMA (EU-DEM 25 m, DIN 33466: 172 m, 543–709 m). OSM maps a car park at the start and a drinking-water point near the end. No overlap with any ORMA walk. Shade 54% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tribbio – Castello di Montalto (Cessapalombo, Monti Sibillini National Park)",
+      distance: 2.9,
+      elevation: 172,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park lays it out: Sentiero Natura N16, 2.9 km, about 2 h, clockwise from Tribbio.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Tribbio, in the commune of Cessapalombo, where there is a car park; the park says Sentiero Natura N16 starts from Palazzo Simonelli, home of the Ecomuseo delle Carbonaie (the charcoal-burners’ museum).",
+        "sequence": "Follow the park’s N16 signs clockwise on tracks through thick woods of downy oak, hornbeam and manna ash, between the hills and the mountain, by the Castello di Montalto, and back to Tribbio; the last stretch is on the hamlet lane.",
+        "switches": "The N16 signs at Tribbio; the tracks through the oak and hornbeam woods; the Castello di Montalto; the hamlet lane back to Tribbio.",
+        "sources": [
+          {
+            "label": "OpenStreetMap: Sentiero Natura N16 (relation 11626725), the park loop’s line",
+            "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N16/",
+            "authority": "Ente Parco Nazionale dei Monti Sibillini, which lays out, signs and keeps the Sentieri Natura",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line showing the walk, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.9 km from Tribbio (Cessapalombo), where Sentiero Natura N16 starts, as the Parco Nazionale dei Monti Sibillini on its own website (one page per official route) publishes it; the stored line is drawn on 3 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the car park in Tribbio and follow the Sentiero Natura N16 signs clockwise on the tracks through the oak woods past the Castello di Montalto, back to Tribbio.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The park’s figures: 2.9 km, about 2 h, grade T. Climb measured by ORMA on the line: 172 m up and down, between about 545 m and 710 m (EU-DEM 25 m)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale dei Monti Sibillini, Sentiero Natura N16 “Un Antico Bosco che si Rinnova”",
+          "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013): dogs always on a lead in the park and banned from zone A of the park plan except on the park’s own routes; Sentiero Natura N16 is one of the park’s official routes and lies wholly outside zone A (checked against the park’s zoning map)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515)","The end of the loop is on the hamlet lane: keep your dog close"],
+      terrainType: "Woodland tracks",
+      shadeDescription: "Half in the woods, half open.",
+      terrainDescription: "An easy loop in the low hills of the Sibillini, through thick woods of downy oak, hornbeam and manna ash once worked by the charcoal burners whose story the Ecomuseo delle Carbonaie in Palazzo Simonelli tells.",
+      waterDescription: "OSM maps a drinking-water point near the end of the loop. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Monti Sibillini National Park requires a lead everywhere in the park. Sentiero Natura N16 is one of the park’s own signed loops; stay on it, as the high ground of the park is zone A, closed to dogs off the park’s routes.",
+      tips: "Start at Tribbio (Cessapalombo) and walk the loop clockwise: 2.9 km, about 2 h by the park’s time. A low, easy loop for spring and autumn.",
+      sourceLinks: [
+        { label: "Sentiero Natura N16 “Un Antico Bosco che si Rinnova” (Parco Nazionale dei Monti Sibillini)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N16/" },
+        { label: "Parco Nazionale dei Monti Sibillini: Sentiero Natura N16 “Un Antico Bosco che si Rinnova” (Cessapalombo)", url: "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N16/" },
+        { label: "Parco Nazionale dei Monti Sibillini, “I Percorsi Ufficiali del Parco” (2023 leaflet, PDF)", url: "https://www.sibillini.net/comunicazione/download/parcorsiUfficiali2023.pdf" },
+        { label: "Parco Nazionale dei Monti Sibillini, “Norme sulla conduzione di cani” (D.D. 324 of 18 June 2013, PDF)", url: "https://www.sibillini.net/attivita/regolamenti/04_attivitaSportive/2013_disposizioneCani.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap: Sentiero Natura N16 (relation 11626725), the park loop’s line", url: "https://www.openstreetmap.org/relation/11626725" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.103639, lng: 13.222351, label: "Tribbio (Cessapalombo), where Sentiero Natura N16 starts" },
+      desc: "The park’s Sentiero Natura N16 from Tribbio (Cessapalombo), a loop through woods of downy oak and hornbeam: 2.9 km with 172 m of climb, about 2 h."
     }
   };
 

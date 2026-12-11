@@ -6817,6 +6817,54 @@
       "quote": "Media · Distanza 6,6 km · Durata 3:15 h · Salita 342 m · Discesa 342 m · Punto più alto 2.026 m · Punto più basso 1.684 m · “Attraverso pascoli alpini rigogliosi con piccoli laghi e torbiere prosegue oltre le campagne di Feldringer attraverso la pineta fino alla Feldringeralm”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T12:00:00.000Z"
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N4/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N4 Sentiero Natura “Fragili Equilibri” (Amandola)",
+      "quote": "N4 - Sentiero Natura · Fragili Equilibri · Sviluppo: 6220 mt. · Senso di percorrenza: antiorario · Tempo di percorrenza: 3h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Amandola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N5/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N5 Sentiero Natura “I Colori del Vento” (Montefortino)",
+      "quote": "N5 - Sentiero Natura · I Colori del Vento · Sviluppo: 8370 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 3h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Montefortino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N11/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N11 Sentiero Natura “Presenze Nascoste” (Castelsantangelo sul Nera)",
+      "quote": "N11 - Sentiero Natura · Presenze Nascoste · Sviluppo: 2700 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 1h 30’ · Difficoltà: T - Turistico · Sentiero Natura di Castelsantangelo Sul Nera",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N14/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N14 Sentiero Natura “Passeggiando fra i Camosci” (Bolognola)",
+      "quote": "N14 - Sentiero Natura · Passeggiando fra i Camosci · Sviluppo: 3150 mt. · Senso di percorrenza: due sensi · Tempo di percorrenza: 2h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Bolognola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N15/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N15 Sentiero Natura “Il Faggio: il Signore dei Boschi” (San Ginesio)",
+      "quote": "N15 - Sentiero Natura · Il Faggio: il Signore dei Boschi · Sviluppo: 1700 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 1h · Difficoltà: T - Turistico · Sentiero Natura di San Ginesio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "url": "https://www.sibillini.net/chiedi_sibilla/sentieri/sentieriNatura/N16/",
+      "publisher": "Parco Nazionale dei Monti Sibillini (Ente Parco)",
+      "name": "N16 Sentiero Natura “Un Antico Bosco che si Rinnova” (Cessapalombo)",
+      "quote": "N16 - Sentiero Natura · Un Antico Bosco che si Rinnova · Sviluppo: 2935 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 2h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Cessapalombo · “Il sentiero che si snoda da Palazzo Simonelli, sede dell’Ecomuseo delle Carbonaie”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T23:30:00.000Z"
     }
   }
 }
