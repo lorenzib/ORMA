@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T13:06:10.010Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1068,14 +1068,21 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 12,
+      "trails": "data/regions/apennines-trails.js?v=dbd744f7bb29",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "pnalm-i3-civitella-alfedena-barrea": "data/trail-details/pnalm-i3-civitella-alfedena-barrea.js?v=7183b23c7c55",
+        "pnalm-i4-civitella-alfedena-sorgente-iannanghera": "data/trail-details/pnalm-i4-civitella-alfedena-sorgente-iannanghera.js?v=63b013c8be80",
+        "pnalm-v4-aschi-alto-forca-di-san-sebastiano": "data/trail-details/pnalm-v4-aschi-alto-forca-di-san-sebastiano.js?v=56f7f5271f04",
+        "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": "data/trail-details/pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate.js?v=acf12d4451ac",
+        "pnalm-v2-gioia-dei-marsi-torre-di-sperone": "data/trail-details/pnalm-v2-gioia-dei-marsi-torre-di-sperone.js?v=9cda6ace0768",
+        "pnalm-k1-barrea-alfedena": "data/trail-details/pnalm-k1-barrea-alfedena.js?v=61210bbabae7",
+        "pnalm-y8-masseria-parenti-serra-del-campitello": "data/trail-details/pnalm-y8-masseria-parenti-serra-del-campitello.js?v=77828b32c7ea"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2147,6 +2154,13 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "pnalm-i3-civitella-alfedena-barrea": "apennines",
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": "apennines",
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": "apennines",
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": "apennines",
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": "apennines",
+    "pnalm-k1-barrea-alfedena": "apennines",
+    "pnalm-y8-masseria-parenti-serra-del-campitello": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3274,6 +3288,13 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "pnalm-i3-civitella-alfedena-barrea": "civitella-alfedena-barrea-sentiero-i3",
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": "civitella-alfedena-sorgente-iannanghera-sentiero-i4",
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": "aschi-alto-forca-di-san-sebastiano-sentiero-v4",
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": "villavallelonga-sentiero-r1-fonte-astuni-vallone-fossate",
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": "gioia-dei-marsi-sentiero-v2-torre-di-sperone",
+    "pnalm-k1-barrea-alfedena": "barrea-alfedena-sentiero-k1",
+    "pnalm-y8-masseria-parenti-serra-del-campitello": "scanno-masseria-parenti-sentiero-y8-serra-del-campitello",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4340,13 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "civitella-alfedena-barrea-sentiero-i3": "pnalm-i3-civitella-alfedena-barrea",
+    "civitella-alfedena-sorgente-iannanghera-sentiero-i4": "pnalm-i4-civitella-alfedena-sorgente-iannanghera",
+    "aschi-alto-forca-di-san-sebastiano-sentiero-v4": "pnalm-v4-aschi-alto-forca-di-san-sebastiano",
+    "villavallelonga-sentiero-r1-fonte-astuni-vallone-fossate": "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate",
+    "gioia-dei-marsi-sentiero-v2-torre-di-sperone": "pnalm-v2-gioia-dei-marsi-torre-di-sperone",
+    "barrea-alfedena-sentiero-k1": "pnalm-k1-barrea-alfedena",
+    "scanno-masseria-parenti-sentiero-y8-serra-del-campitello": "pnalm-y8-masseria-parenti-serra-del-campitello",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

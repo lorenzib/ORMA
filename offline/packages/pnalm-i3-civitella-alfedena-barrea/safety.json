@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-i3-civitella-alfedena-barrea",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 216,
+    "highestPointM": 1072,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 41.767272,
+    "lng": 13.943703,
+    "label": "The Belvedere di Santa Lucia in Civitella Alfedena, where park path I3 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "Little shade on the open slopes: on warm days start early and bring water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Civitella Alfedena to Barrea on park path I3, above the Lago di Barrea": "Da Civitella Alfedena a Barrea sopra il Lago di Barrea, sentiero I3",
+    "The Belvedere di Santa Lucia in Civitella Alfedena, where park path I3 starts": "Il Belvedere di Santa Lucia a Civitella Alfedena, dove parte il sentiero I3 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "Little shade on the open slopes: on warm days start early and bring water for your dog.": "Poca ombra sui pendii aperti: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

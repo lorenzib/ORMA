@@ -3736,14 +3736,49 @@
       "noSunShare": 0,
       "points": 20
     },
+    "pnalm-i3-civitella-alfedena-barrea": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-i4-civitella-alfedena-sorgente-iannanghera": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-k1-barrea-alfedena": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "pnalm-q7-ponte-del-nibbio-valle-lattara": {
       "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-r1-villavallelonga-fonte-astuni-vallone-fossate": {
+      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
     "pnalm-s4-il-campo-monna-della-rapanella": {
       "hours": 6.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-v2-gioia-dei-marsi-torre-di-sperone": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-v4-aschi-alto-forca-di-san-sebastiano": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pnalm-y8-masseria-parenti-serra-del-campitello": {
+      "hours": 4.6,
+      "noSunShare": 0.1,
       "points": 20
     },
     "pomarolo-savignano": {
