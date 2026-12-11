@@ -3190,6 +3190,30 @@
         "highPoint": 845
       }
     },
+    "emilia-017-selva-cascate-pertuso": {
+      "highPoint": 1114,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1114
+      }
+    },
+    "emilia-045-gambaro-monte-carevolo": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {
