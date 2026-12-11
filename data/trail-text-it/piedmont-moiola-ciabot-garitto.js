@@ -1,0 +1,15 @@
+// piedmont-moiola-ciabot-garitto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path P53B from Moiola up through the woods past Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin and Ciabot Tonion to Ciabot Garitto, and back the same way": "il sentiero P53B da Moiola nel bosco passando per Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin e Ciabot Tonion fino a Ciabot Garitto, e ritorno per la stessa via",
+  "Waymarked path P53B from Moiola up through the woods past Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin and Ciabot Tonion to Ciabot Garitto, and back the same way: 6.8 km there and back with 434 m of climb, about 3 h 10.": "Il sentiero P53B da Moiola nel bosco passando per Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin e Ciabot Tonion fino a Ciabot Garitto, e ritorno per la stessa via: 6,8 km andata e ritorno con 434 m di dislivello, circa 3 h 10.",
+  "Start at Moiola: 3.4 km and about 421 m up to Ciabot Garitto, then the same way back, about 3 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Moiola: 3,4 km e circa 421 m di salita fino a Ciabot Garitto, poi ritorno per la stessa via, circa 3 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Moiola, where waymarked path P53B starts": "Moiola, dove parte il sentiero P53B",
+  "Route map of Ciabot Garitto from Moiola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moiola a Ciabot Garitto: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Moiola, at about 710 m; there is a car park. The red and white signs for waymarked path P53B start here.": "Parti da Moiola, a circa 710 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero P53B.",
+  "Follow the signs for waymarked path P53B past Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin and Ciabot Tonion to Ciabot Garitto. Come back the same way.": "Segui i segnavia del sentiero P53B passando per Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin e Ciabot Tonion fino a Ciabot Garitto. Torna per la stessa via.",
+  "Waymarked path P53B signs at Moiola; Parrocchiale di San Giovanni Battista; Ciabot Ciamberlin; Ciabot Tonion; Ciabot Garitto; back the same way.": "Segnavia del sentiero P53B a Moiola; Parrocchiale di San Giovanni Battista; Ciabot Ciamberlin; Ciabot Tonion; Ciabot Garitto; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

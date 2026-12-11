@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-bernardo-alpe-del-frate",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 119,
+    "highestPointM": 902,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Easy",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.766286,
+    "lng": 8.298975,
+    "label": "San Bernardo, Cellio con Breia, where waymarked path 746C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe del Frate from San Bernardo": "Da San Bernardo all’Alpe del Frate",
+    "San Bernardo, Cellio con Breia, where waymarked path 746C starts": "San Bernardo, Cellio con Breia, dove parte il sentiero 746C",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

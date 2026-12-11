@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pianella-bocchetta-d-orimento",
+  "distanceKm": 4.7,
+  "ascentM": 338,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 937
+    },
+    {
+      "km": 0.4,
+      "elev": 957
+    },
+    {
+      "km": 0.7,
+      "elev": 1003
+    },
+    {
+      "km": 1.1,
+      "elev": 1099
+    },
+    {
+      "km": 1.4,
+      "elev": 1144
+    },
+    {
+      "km": 1.8,
+      "elev": 1207
+    },
+    {
+      "km": 2.2,
+      "elev": 1258
+    },
+    {
+      "km": 2.4,
+      "elev": 1275
+    },
+    {
+      "km": 2.5,
+      "elev": 1268
+    },
+    {
+      "km": 2.8,
+      "elev": 1219
+    },
+    {
+      "km": 3.2,
+      "elev": 1152
+    },
+    {
+      "km": 3.5,
+      "elev": 1112
+    },
+    {
+      "km": 3.9,
+      "elev": 1022
+    },
+    {
+      "km": 4.3,
+      "elev": 968
+    },
+    {
+      "km": 4.6,
+      "elev": 930
+    },
+    {
+      "km": 4.7,
+      "elev": 937
+    }
+  ]
+}

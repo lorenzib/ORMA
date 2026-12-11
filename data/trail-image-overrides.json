@@ -598,6 +598,21 @@
       }
     },
     {
+      "id": "aosta-champagnole-pont-dael",
+      "approvedReviewId": "orma-route-map-aosta-champagnole-pont-dael",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-champagnole-pont-dael-route-map.jpg",
+        "heroImage": "images/trails/aosta-champagnole-pont-dael-route-map.jpg",
+        "imageAlt": "Route map of Pont d’Ael from Champagnole: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "aosta-champoluc-cascata-mascognaz",
       "approvedReviewId": "commons-aosta-champoluc-cascata-mascognaz-on-route",
       "approvedAt": "2026-10-27T22:00:00.000Z",
@@ -612,6 +627,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:ValAyasChampolucAug212024_03.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "aosta-l-outre-pont-lyveroulaz",
+      "approvedReviewId": "orma-route-map-aosta-l-outre-pont-lyveroulaz",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/aosta-l-outre-pont-lyveroulaz-route-map.jpg",
+        "heroImage": "images/trails/aosta-l-outre-pont-lyveroulaz-route-map.jpg",
+        "imageAlt": "Route map of Lyveroulaz from L'Outre-Pont: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6088,6 +6118,486 @@
       }
     },
     {
+      "id": "lombardy-alpe-di-crinco-rifugio-prabello",
+      "approvedReviewId": "orma-route-map-lombardy-alpe-di-crinco-rifugio-prabello",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-route-map.jpg",
+        "heroImage": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Prabello from Alpe di Crinco: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-alpe-erba-alpe-logone",
+      "approvedReviewId": "orma-route-map-lombardy-alpe-erba-alpe-logone",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-alpe-erba-alpe-logone-route-map.jpg",
+        "heroImage": "images/trails/lombardy-alpe-erba-alpe-logone-route-map.jpg",
+        "imageAlt": "Route map of Alpe Logone from Alpe Erba: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
+      "approvedReviewId": "orma-route-map-lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-route-map.jpg",
+        "heroImage": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-route-map.jpg",
+        "imageAlt": "Route map of Alpe Ortighera - San Ulderico from Alpe Giumello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-baita-remondaccia-campecc",
+      "approvedReviewId": "orma-route-map-lombardy-baita-remondaccia-campecc",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-baita-remondaccia-campecc-route-map.jpg",
+        "heroImage": "images/trails/lombardy-baita-remondaccia-campecc-route-map.jpg",
+        "imageAlt": "Route map of Campecc from Baita Remondaccia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-carenno-pertus",
+      "approvedReviewId": "orma-route-map-lombardy-carenno-pertus",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-carenno-pertus-route-map.jpg",
+        "heroImage": "images/trails/lombardy-carenno-pertus-route-map.jpg",
+        "imageAlt": "Route map of Pertüs from Carenno: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-cascina-oro-rifugio-sec-marisa-consigliere",
+      "approvedReviewId": "orma-route-map-lombardy-cascina-oro-rifugio-sec-marisa-consigliere",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-cascina-oro-rifugio-sec-marisa-consigliere-route-map.jpg",
+        "heroImage": "images/trails/lombardy-cascina-oro-rifugio-sec-marisa-consigliere-route-map.jpg",
+        "imageAlt": "Route map of Rifugio SEC Marisa Consigliere from Cascina Oro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-casette-dossena",
+      "approvedReviewId": "orma-route-map-lombardy-casette-dossena",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-casette-dossena-route-map.jpg",
+        "heroImage": "images/trails/lombardy-casette-dossena-route-map.jpg",
+        "imageAlt": "Route map of Dossena from Casette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
+      "approvedReviewId": "orma-route-map-lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-route-map.jpg",
+        "heroImage": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-route-map.jpg",
+        "imageAlt": "Route map of Chiesa in Valmalenco from Castello di Caspoggio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima",
+      "approvedReviewId": "orma-route-map-lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima-route-map.jpg",
+        "heroImage": "images/trails/lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima-route-map.jpg",
+        "imageAlt": "Route map of Sentiero della Cultura Casearia - tra le valli Imagna e Brembilla: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-crocetta-percorso-dell-acqua",
+      "approvedReviewId": "orma-route-map-lombardy-crocetta-percorso-dell-acqua",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-crocetta-percorso-dell-acqua-route-map.jpg",
+        "heroImage": "images/trails/lombardy-crocetta-percorso-dell-acqua-route-map.jpg",
+        "imageAlt": "Route map of Percorso dell'acqua: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-fael-rifugio-sec-marisa-consigliere",
+      "approvedReviewId": "orma-route-map-lombardy-fael-rifugio-sec-marisa-consigliere",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-route-map.jpg",
+        "heroImage": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-route-map.jpg",
+        "imageAlt": "Route map of Rifugio SEC Marisa Consigliere from Fael: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-federia-chiesa-dell-addolorata-in-val-federia",
+      "approvedReviewId": "orma-route-map-lombardy-federia-chiesa-dell-addolorata-in-val-federia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-federia-chiesa-dell-addolorata-in-val-federia-route-map.jpg",
+        "heroImage": "images/trails/lombardy-federia-chiesa-dell-addolorata-in-val-federia-route-map.jpg",
+        "imageAlt": "Route map of Chiesa dell'Addolorata in Val Federia from Federia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-fraciscio-marcadello",
+      "approvedReviewId": "orma-route-map-lombardy-fraciscio-marcadello",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-fraciscio-marcadello-route-map.jpg",
+        "heroImage": "images/trails/lombardy-fraciscio-marcadello-route-map.jpg",
+        "imageAlt": "Route map of Marcadello from Fraciscio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-fraine-chiesa-di-san-michele",
+      "approvedReviewId": "orma-route-map-lombardy-fraine-chiesa-di-san-michele",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-fraine-chiesa-di-san-michele-route-map.jpg",
+        "heroImage": "images/trails/lombardy-fraine-chiesa-di-san-michele-route-map.jpg",
+        "imageAlt": "Route map of Chiesa di San Michele from Fraine: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-gaggio-di-monastero-foppa",
+      "approvedReviewId": "orma-route-map-lombardy-gaggio-di-monastero-foppa",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-gaggio-di-monastero-foppa-route-map.jpg",
+        "heroImage": "images/trails/lombardy-gaggio-di-monastero-foppa-route-map.jpg",
+        "imageAlt": "Route map of Foppa from Gaggio di Monastero: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-la-plagna-cima-di-grom",
+      "approvedReviewId": "orma-route-map-lombardy-la-plagna-cima-di-grom",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-la-plagna-cima-di-grom-route-map.jpg",
+        "heroImage": "images/trails/lombardy-la-plagna-cima-di-grom-route-map.jpg",
+        "imageAlt": "Route map of Cima di Grom from La Plagna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-monno-sambucc",
+      "approvedReviewId": "orma-route-map-lombardy-monno-sambucc",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-monno-sambucc-route-map.jpg",
+        "heroImage": "images/trails/lombardy-monno-sambucc-route-map.jpg",
+        "imageAlt": "Route map of Sambùcc: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-navertino-chalet-lova",
+      "approvedReviewId": "orma-route-map-lombardy-navertino-chalet-lova",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-navertino-chalet-lova-route-map.jpg",
+        "heroImage": "images/trails/lombardy-navertino-chalet-lova-route-map.jpg",
+        "imageAlt": "Route map of Chalet Lova from Navertino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-nespello-rifugio-g-a-m-al-monte-suchello",
+      "approvedReviewId": "orma-route-map-lombardy-nespello-rifugio-g-a-m-al-monte-suchello",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-nespello-rifugio-g-a-m-al-monte-suchello-route-map.jpg",
+        "heroImage": "images/trails/lombardy-nespello-rifugio-g-a-m-al-monte-suchello-route-map.jpg",
+        "imageAlt": "Route map of Rifugio G.A.M. al monte Suchello from Nespello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-ogne-bosco-blu-pozze-val-sorda",
+      "approvedReviewId": "orma-route-map-lombardy-ogne-bosco-blu-pozze-val-sorda",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-ogne-bosco-blu-pozze-val-sorda-route-map.jpg",
+        "heroImage": "images/trails/lombardy-ogne-bosco-blu-pozze-val-sorda-route-map.jpg",
+        "imageAlt": "Route map of Pozze Val Sorda from Ogne Bosco Blu: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-passabocche-monte-agolo",
+      "approvedReviewId": "orma-route-map-lombardy-passabocche-monte-agolo",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-passabocche-monte-agolo-route-map.jpg",
+        "heroImage": "images/trails/lombardy-passabocche-monte-agolo-route-map.jpg",
+        "imageAlt": "Route map of Monte Agolo from Passabocche: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-pianella-bocchetta-d-orimento",
+      "approvedReviewId": "orma-route-map-lombardy-pianella-bocchetta-d-orimento",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-pianella-bocchetta-d-orimento-route-map.jpg",
+        "heroImage": "images/trails/lombardy-pianella-bocchetta-d-orimento-route-map.jpg",
+        "imageAlt": "Route map of Bocchetta d'Orimento from Pianella: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-piani-d-erna-capanna-alpinisti-monzesi",
+      "approvedReviewId": "orma-route-map-lombardy-piani-d-erna-capanna-alpinisti-monzesi",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-route-map.jpg",
+        "heroImage": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-route-map.jpg",
+        "imageAlt": "Route map of Capanna Alpinisti Monzesi from Piani d'Erna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-piano-delle-alpi-rifugio-prabello",
+      "approvedReviewId": "orma-route-map-lombardy-piano-delle-alpi-rifugio-prabello",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-piano-delle-alpi-rifugio-prabello-route-map.jpg",
+        "heroImage": "images/trails/lombardy-piano-delle-alpi-rifugio-prabello-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Prabello from Piano delle Alpi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-pigra-alpe-di-colonno",
+      "approvedReviewId": "orma-route-map-lombardy-pigra-alpe-di-colonno",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-pigra-alpe-di-colonno-route-map.jpg",
+        "heroImage": "images/trails/lombardy-pigra-alpe-di-colonno-route-map.jpg",
+        "imageAlt": "Route map of Alpe di Colonno from Pigra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-plagna-vivazzo",
+      "approvedReviewId": "orma-route-map-lombardy-plagna-vivazzo",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-plagna-vivazzo-route-map.jpg",
+        "heroImage": "images/trails/lombardy-plagna-vivazzo-route-map.jpg",
+        "imageAlt": "Route map of Vivazzo from Plagna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-ponna-superiore-bolla-del-tellero",
+      "approvedReviewId": "orma-route-map-lombardy-ponna-superiore-bolla-del-tellero",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-route-map.jpg",
+        "heroImage": "images/trails/lombardy-ponna-superiore-bolla-del-tellero-route-map.jpg",
+        "imageAlt": "Route map of Bolla del Tellero from Ponna Superiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-ponte-giurino-ca-canzo-valpiana",
+      "approvedReviewId": "orma-route-map-lombardy-ponte-giurino-ca-canzo-valpiana",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-ponte-giurino-ca-canzo-valpiana-route-map.jpg",
+        "heroImage": "images/trails/lombardy-ponte-giurino-ca-canzo-valpiana-route-map.jpg",
+        "imageAlt": "Route map of Cà Canzo - Valpiana from Ponte Giurino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-quaj-domand",
+      "approvedReviewId": "orma-route-map-lombardy-quaj-domand",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-quaj-domand-route-map.jpg",
+        "heroImage": "images/trails/lombardy-quaj-domand-route-map.jpg",
+        "imageAlt": "Route map of Domànd from Quaj: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-rigosa-la-passata",
+      "approvedReviewId": "orma-route-map-lombardy-rigosa-la-passata",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-rigosa-la-passata-route-map.jpg",
+        "heroImage": "images/trails/lombardy-rigosa-la-passata-route-map.jpg",
+        "imageAlt": "Route map of La Passata from Rigosa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-san-michele-chiesa-di-san-rocco",
+      "approvedReviewId": "orma-route-map-lombardy-san-michele-chiesa-di-san-rocco",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-san-michele-chiesa-di-san-rocco-route-map.jpg",
+        "heroImage": "images/trails/lombardy-san-michele-chiesa-di-san-rocco-route-map.jpg",
+        "imageAlt": "Route map of Chiesa di San Rocco from San Michele: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-sant-apollonia-chiesa-di-santa-lucia",
+      "approvedReviewId": "orma-route-map-lombardy-sant-apollonia-chiesa-di-santa-lucia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-sant-apollonia-chiesa-di-santa-lucia-route-map.jpg",
+        "heroImage": "images/trails/lombardy-sant-apollonia-chiesa-di-santa-lucia-route-map.jpg",
+        "imageAlt": "Route map of Chiesa di Santa Lucia from Sant'Apollonia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "luesen-panoramaweg",
       "approvedReviewId": "mapillary-luesen-panoramaweg-on-route",
       "approvedAt": "2026-11-18T23:00:00.000Z",
@@ -10039,6 +10549,321 @@
       }
     },
     {
+      "id": "piedmont-alpe-farfossa-colle-di-cortano",
+      "approvedReviewId": "orma-route-map-piedmont-alpe-farfossa-colle-di-cortano",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-route-map.jpg",
+        "heroImage": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-route-map.jpg",
+        "imageAlt": "Route map of Colle di Cortano from Alpe Farfossa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-bagni-santuario-di-graglia",
+      "approvedReviewId": "orma-route-map-piedmont-bagni-santuario-di-graglia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-bagni-santuario-di-graglia-route-map.jpg",
+        "heroImage": "images/trails/piedmont-bagni-santuario-di-graglia-route-map.jpg",
+        "imageAlt": "Route map of Santuario di Graglia from Bagni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-borgata-brughiera-zerbola",
+      "approvedReviewId": "orma-route-map-piedmont-borgata-brughiera-zerbola",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-borgata-brughiera-zerbola-route-map.jpg",
+        "heroImage": "images/trails/piedmont-borgata-brughiera-zerbola-route-map.jpg",
+        "imageAlt": "Route map of Zerbola from Borgata Brughiera: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-cabella-ligure-piuzzo",
+      "approvedReviewId": "orma-route-map-piedmont-cabella-ligure-piuzzo",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-cabella-ligure-piuzzo-route-map.jpg",
+        "heroImage": "images/trails/piedmont-cabella-ligure-piuzzo-route-map.jpg",
+        "imageAlt": "Route map of Piuzzo from Cabella Ligure: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-cadvilli-boco-superiore",
+      "approvedReviewId": "orma-route-map-piedmont-cadvilli-boco-superiore",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-cadvilli-boco-superiore-route-map.jpg",
+        "heroImage": "images/trails/piedmont-cadvilli-boco-superiore-route-map.jpg",
+        "imageAlt": "Route map of Boco Superiore from Cadvilli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-calco-superiore-colle-dell-arbolone",
+      "approvedReviewId": "orma-route-map-piedmont-calco-superiore-colle-dell-arbolone",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-route-map.jpg",
+        "heroImage": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-route-map.jpg",
+        "imageAlt": "Route map of Colle dell'Arbolone from Calco Superiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-calea-alto-chiesa-del-gesu",
+      "approvedReviewId": "orma-route-map-piedmont-calea-alto-chiesa-del-gesu",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-calea-alto-chiesa-del-gesu-route-map.jpg",
+        "heroImage": "images/trails/piedmont-calea-alto-chiesa-del-gesu-route-map.jpg",
+        "imageAlt": "Route map of Chiesa del Gesù from Calea Alto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-canfinello-la-loccia",
+      "approvedReviewId": "orma-route-map-piedmont-canfinello-la-loccia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-canfinello-la-loccia-route-map.jpg",
+        "heroImage": "images/trails/piedmont-canfinello-la-loccia-route-map.jpg",
+        "imageAlt": "Route map of La Loccia from Canfinello: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-case-gentina-case-galletto",
+      "approvedReviewId": "orma-route-map-piedmont-case-gentina-case-galletto",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-case-gentina-case-galletto-route-map.jpg",
+        "heroImage": "images/trails/piedmont-case-gentina-case-galletto-route-map.jpg",
+        "imageAlt": "Route map of Case Galletto from Case Gentina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-mazza-ferro-alpe-bondale",
+      "approvedReviewId": "orma-route-map-piedmont-mazza-ferro-alpe-bondale",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-mazza-ferro-alpe-bondale-route-map.jpg",
+        "heroImage": "images/trails/piedmont-mazza-ferro-alpe-bondale-route-map.jpg",
+        "imageAlt": "Route map of Alpe Bondale from Mazza Ferro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-michiardi-monte-di-santa-cristina",
+      "approvedReviewId": "orma-route-map-piedmont-michiardi-monte-di-santa-cristina",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-michiardi-monte-di-santa-cristina-route-map.jpg",
+        "heroImage": "images/trails/piedmont-michiardi-monte-di-santa-cristina-route-map.jpg",
+        "imageAlt": "Route map of Monte di Santa Cristina from Michiardi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-moiola-ciabot-garitto",
+      "approvedReviewId": "orma-route-map-piedmont-moiola-ciabot-garitto",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-moiola-ciabot-garitto-route-map.jpg",
+        "heroImage": "images/trails/piedmont-moiola-ciabot-garitto-route-map.jpg",
+        "imageAlt": "Route map of Ciabot Garitto from Moiola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-mulino-pianelli-riabella",
+      "approvedReviewId": "orma-route-map-piedmont-mulino-pianelli-riabella",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-mulino-pianelli-riabella-route-map.jpg",
+        "heroImage": "images/trails/piedmont-mulino-pianelli-riabella-route-map.jpg",
+        "imageAlt": "Route map of Riabella from Mulino Pianelli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-piano-audi-case-picat",
+      "approvedReviewId": "orma-route-map-piedmont-piano-audi-case-picat",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-piano-audi-case-picat-route-map.jpg",
+        "heroImage": "images/trails/piedmont-piano-audi-case-picat-route-map.jpg",
+        "imageAlt": "Route map of Case Picat from Piano Audi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-progno-oratorio-sante-lucia-e-apollonia",
+      "approvedReviewId": "orma-route-map-piedmont-progno-oratorio-sante-lucia-e-apollonia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-progno-oratorio-sante-lucia-e-apollonia-route-map.jpg",
+        "heroImage": "images/trails/piedmont-progno-oratorio-sante-lucia-e-apollonia-route-map.jpg",
+        "imageAlt": "Route map of Oratorio Sante Lucia e Apollonia from Progno: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-rio-della-prussa-colle-del-timone",
+      "approvedReviewId": "orma-route-map-piedmont-rio-della-prussa-colle-del-timone",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-rio-della-prussa-colle-del-timone-route-map.jpg",
+        "heroImage": "images/trails/piedmont-rio-della-prussa-colle-del-timone-route-map.jpg",
+        "imageAlt": "Route map of Colle del Timone from Rio della Prussa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-roata-vercellone-bersani",
+      "approvedReviewId": "orma-route-map-piedmont-roata-vercellone-bersani",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-roata-vercellone-bersani-route-map.jpg",
+        "heroImage": "images/trails/piedmont-roata-vercellone-bersani-route-map.jpg",
+        "imageAlt": "Route map of Bersani from Roata Vercellone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-roccaforte-pietrabianca",
+      "approvedReviewId": "orma-route-map-piedmont-roccaforte-pietrabianca",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-roccaforte-pietrabianca-route-map.jpg",
+        "heroImage": "images/trails/piedmont-roccaforte-pietrabianca-route-map.jpg",
+        "imageAlt": "Route map of Pietrabianca from Roccaforte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-san-bernardo-alpe-del-frate",
+      "approvedReviewId": "orma-route-map-piedmont-san-bernardo-alpe-del-frate",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-san-bernardo-alpe-del-frate-route-map.jpg",
+        "heroImage": "images/trails/piedmont-san-bernardo-alpe-del-frate-route-map.jpg",
+        "imageAlt": "Route map of Alpe del Frate from San Bernardo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-san-bernardo-piana-della-sella",
+      "approvedReviewId": "orma-route-map-piedmont-san-bernardo-piana-della-sella",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-san-bernardo-piana-della-sella-route-map.jpg",
+        "heroImage": "images/trails/piedmont-san-bernardo-piana-della-sella-route-map.jpg",
+        "imageAlt": "Route map of Piana della Sella from San Bernardo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-san-damiano-macra-molineri-di-pagliero",
+      "approvedReviewId": "orma-route-map-piedmont-san-damiano-macra-molineri-di-pagliero",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-san-damiano-macra-molineri-di-pagliero-route-map.jpg",
+        "heroImage": "images/trails/piedmont-san-damiano-macra-molineri-di-pagliero-route-map.jpg",
+        "imageAlt": "Route map of Molineri di Pagliero from San Damiano Macra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "piedmont-san-mauro-superga",
       "approvedReviewId": "commons-piedmont-san-mauro-superga-on-route",
       "approvedAt": "2026-12-01T21:00:00.000Z",
@@ -10053,6 +10878,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_di_Superga_01.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-soi-di-dentro-alpe-ielbi",
+      "approvedReviewId": "orma-route-map-piedmont-soi-di-dentro-alpe-ielbi",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-soi-di-dentro-alpe-ielbi-route-map.jpg",
+        "heroImage": "images/trails/piedmont-soi-di-dentro-alpe-ielbi-route-map.jpg",
+        "imageAlt": "Route map of Alpe Ielbi from Soi di Dentro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-stramba-cascina-casto",
+      "approvedReviewId": "orma-route-map-piedmont-stramba-cascina-casto",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-stramba-cascina-casto-route-map.jpg",
+        "heroImage": "images/trails/piedmont-stramba-cascina-casto-route-map.jpg",
+        "imageAlt": "Route map of Cascina Casto from Stramba: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -10121,6 +10976,51 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cappella_dell'Annunziata_2.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "piedmont-valmaggiore-san-bernardo-di-breia",
+      "approvedReviewId": "orma-route-map-piedmont-valmaggiore-san-bernardo-di-breia",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-valmaggiore-san-bernardo-di-breia-route-map.jpg",
+        "heroImage": "images/trails/piedmont-valmaggiore-san-bernardo-di-breia-route-map.jpg",
+        "imageAlt": "Route map of San Bernardo di Breia from Valmaggiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-vana-sant-anna",
+      "approvedReviewId": "orma-route-map-piedmont-vana-sant-anna",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-vana-sant-anna-route-map.jpg",
+        "heroImage": "images/trails/piedmont-vana-sant-anna-route-map.jpg",
+        "imageAlt": "Route map of Sant'Anna from Vana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-vigliano-mino",
+      "approvedReviewId": "orma-route-map-piedmont-vigliano-mino",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-vigliano-mino-route-map.jpg",
+        "heroImage": "images/trails/piedmont-vigliano-mino-route-map.jpg",
+        "imageAlt": "Route map of Mino from Vigliano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

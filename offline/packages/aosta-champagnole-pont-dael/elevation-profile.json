@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-champagnole-pont-dael",
+  "distanceKm": 7.1,
+  "ascentM": 479,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 652
+    },
+    {
+      "km": 0.5,
+      "elev": 792
+    },
+    {
+      "km": 1.1,
+      "elev": 833
+    },
+    {
+      "km": 1.7,
+      "elev": 862
+    },
+    {
+      "km": 2.2,
+      "elev": 929
+    },
+    {
+      "km": 2.3,
+      "elev": 966
+    },
+    {
+      "km": 2.7,
+      "elev": 905
+    },
+    {
+      "km": 3.2,
+      "elev": 885
+    },
+    {
+      "km": 3.8,
+      "elev": 893
+    },
+    {
+      "km": 4.3,
+      "elev": 901
+    },
+    {
+      "km": 4.9,
+      "elev": 944
+    },
+    {
+      "km": 5.5,
+      "elev": 858
+    },
+    {
+      "km": 5.9,
+      "elev": 833
+    },
+    {
+      "km": 6.5,
+      "elev": 811
+    },
+    {
+      "km": 7,
+      "elev": 673
+    },
+    {
+      "km": 7.1,
+      "elev": 652
+    }
+  ]
+}

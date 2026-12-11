@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mazza-ferro-alpe-bondale",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 245,
+    "highestPointM": 949,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 45.769078,
+    "lng": 8.301581,
+    "label": "Mazza Ferro, Cellio con Breia, where waymarked path 739 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Bondale from Mazza Ferro": "Da Mazza Ferro all’Alpe Bondale",
+    "Mazza Ferro, Cellio con Breia, where waymarked path 739 starts": "Mazza Ferro, Cellio con Breia, dove parte il sentiero 739",
+    "About 5.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-brughiera-zerbola",
+  "distanceKm": 11,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 811
+    },
+    {
+      "km": 0.8,
+      "elev": 802
+    },
+    {
+      "km": 1.7,
+      "elev": 854
+    },
+    {
+      "km": 2.5,
+      "elev": 810
+    },
+    {
+      "km": 3.4,
+      "elev": 820
+    },
+    {
+      "km": 4.2,
+      "elev": 861
+    },
+    {
+      "km": 5.1,
+      "elev": 910
+    },
+    {
+      "km": 5.7,
+      "elev": 915
+    },
+    {
+      "km": 5.9,
+      "elev": 919
+    },
+    {
+      "km": 6.6,
+      "elev": 856
+    },
+    {
+      "km": 7.4,
+      "elev": 838
+    },
+    {
+      "km": 8.1,
+      "elev": 782
+    },
+    {
+      "km": 8.3,
+      "elev": 794
+    },
+    {
+      "km": 9.1,
+      "elev": 842
+    },
+    {
+      "km": 9.9,
+      "elev": 813
+    },
+    {
+      "km": 10.8,
+      "elev": 824
+    },
+    {
+      "km": 11,
+      "elev": 811
+    }
+  ]
+}

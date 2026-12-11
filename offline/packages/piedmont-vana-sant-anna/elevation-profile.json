@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vana-sant-anna",
+  "distanceKm": 2.6,
+  "ascentM": 112,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 703
+    },
+    {
+      "km": 0.2,
+      "elev": 710
+    },
+    {
+      "km": 0.4,
+      "elev": 735
+    },
+    {
+      "km": 0.6,
+      "elev": 765
+    },
+    {
+      "km": 0.8,
+      "elev": 781
+    },
+    {
+      "km": 1,
+      "elev": 773
+    },
+    {
+      "km": 1.2,
+      "elev": 761
+    },
+    {
+      "km": 1.4,
+      "elev": 767
+    },
+    {
+      "km": 1.6,
+      "elev": 773
+    },
+    {
+      "km": 1.8,
+      "elev": 784
+    },
+    {
+      "km": 2,
+      "elev": 768
+    },
+    {
+      "km": 2.2,
+      "elev": 733
+    },
+    {
+      "km": 2.4,
+      "elev": 710
+    },
+    {
+      "km": 2.6,
+      "elev": 700
+    }
+  ]
+}

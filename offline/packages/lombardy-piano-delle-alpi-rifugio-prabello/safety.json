@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piano-delle-alpi-rifugio-prabello",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 305,
+    "highestPointM": 1216,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 45.920217,
+    "lng": 9.071274,
+    "label": "Piano delle Alpi, Cerano d'Intelvi, where waymarked path 941 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "The path crosses or follows a road for about 180 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Prabello from Piano delle Alpi": "Dal Piano delle Alpi al Rifugio Prabello",
+    "Piano delle Alpi, Cerano d'Intelvi, where waymarked path 941 starts": "Piano delle Alpi, Cerano d'Intelvi, dove parte il sentiero 941",
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "The path crosses or follows a road for about 180 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

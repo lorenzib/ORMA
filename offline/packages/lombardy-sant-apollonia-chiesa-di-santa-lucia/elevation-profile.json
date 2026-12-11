@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sant-apollonia-chiesa-di-santa-lucia",
+  "distanceKm": 3.7,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1594
+    },
+    {
+      "km": 0.3,
+      "elev": 1597
+    },
+    {
+      "km": 0.6,
+      "elev": 1598
+    },
+    {
+      "km": 0.9,
+      "elev": 1573
+    },
+    {
+      "km": 1.1,
+      "elev": 1543
+    },
+    {
+      "km": 1.4,
+      "elev": 1564
+    },
+    {
+      "km": 1.7,
+      "elev": 1628
+    },
+    {
+      "km": 1.9,
+      "elev": 1593
+    },
+    {
+      "km": 2.2,
+      "elev": 1575
+    },
+    {
+      "km": 2.5,
+      "elev": 1555
+    },
+    {
+      "km": 2.6,
+      "elev": 1543
+    },
+    {
+      "km": 2.8,
+      "elev": 1565
+    },
+    {
+      "km": 3.1,
+      "elev": 1595
+    },
+    {
+      "km": 3.4,
+      "elev": 1601
+    },
+    {
+      "km": 3.6,
+      "elev": 1601
+    },
+    {
+      "km": 3.7,
+      "elev": 1594
+    }
+  ]
+}

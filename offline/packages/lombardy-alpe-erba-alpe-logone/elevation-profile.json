@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-erba-alpe-logone",
+  "distanceKm": 5,
+  "ascentM": 181,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1181
+    },
+    {
+      "km": 0.4,
+      "elev": 1203
+    },
+    {
+      "km": 0.8,
+      "elev": 1218
+    },
+    {
+      "km": 1.2,
+      "elev": 1185
+    },
+    {
+      "km": 1.5,
+      "elev": 1153
+    },
+    {
+      "km": 1.7,
+      "elev": 1131
+    },
+    {
+      "km": 1.9,
+      "elev": 1170
+    },
+    {
+      "km": 2.3,
+      "elev": 1180
+    },
+    {
+      "km": 2.6,
+      "elev": 1182
+    },
+    {
+      "km": 3,
+      "elev": 1161
+    },
+    {
+      "km": 3.3,
+      "elev": 1141
+    },
+    {
+      "km": 3.7,
+      "elev": 1173
+    },
+    {
+      "km": 4.1,
+      "elev": 1200
+    },
+    {
+      "km": 4.2,
+      "elev": 1230
+    },
+    {
+      "km": 4.5,
+      "elev": 1224
+    },
+    {
+      "km": 4.8,
+      "elev": 1195
+    },
+    {
+      "km": 5,
+      "elev": 1181
+    }
+  ]
+}

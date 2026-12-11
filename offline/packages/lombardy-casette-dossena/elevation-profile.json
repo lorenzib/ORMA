@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-casette-dossena",
+  "distanceKm": 3.2,
+  "ascentM": 79,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.2,
+      "elev": 998
+    },
+    {
+      "km": 0.5,
+      "elev": 1032
+    },
+    {
+      "km": 0.7,
+      "elev": 1053
+    },
+    {
+      "km": 1,
+      "elev": 1056
+    },
+    {
+      "km": 1.1,
+      "elev": 1058
+    },
+    {
+      "km": 1.2,
+      "elev": 1053
+    },
+    {
+      "km": 1.5,
+      "elev": 1038
+    },
+    {
+      "km": 1.7,
+      "elev": 1036
+    },
+    {
+      "km": 1.9,
+      "elev": 1052
+    },
+    {
+      "km": 2.1,
+      "elev": 1058
+    },
+    {
+      "km": 2.4,
+      "elev": 1053
+    },
+    {
+      "km": 2.6,
+      "elev": 1037
+    },
+    {
+      "km": 2.9,
+      "elev": 1004
+    },
+    {
+      "km": 3.1,
+      "elev": 993
+    },
+    {
+      "km": 3.2,
+      "elev": 991
+    }
+  ]
+}

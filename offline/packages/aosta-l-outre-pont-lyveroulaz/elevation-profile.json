@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-l-outre-pont-lyveroulaz",
+  "distanceKm": 3.5,
+  "ascentM": 286,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 675
+    },
+    {
+      "km": 0.3,
+      "elev": 724
+    },
+    {
+      "km": 0.5,
+      "elev": 797
+    },
+    {
+      "km": 0.8,
+      "elev": 855
+    },
+    {
+      "km": 1.1,
+      "elev": 889
+    },
+    {
+      "km": 1.3,
+      "elev": 914
+    },
+    {
+      "km": 1.6,
+      "elev": 930
+    },
+    {
+      "km": 1.7,
+      "elev": 971
+    },
+    {
+      "km": 1.8,
+      "elev": 950
+    },
+    {
+      "km": 2.1,
+      "elev": 926
+    },
+    {
+      "km": 2.3,
+      "elev": 895
+    },
+    {
+      "km": 2.6,
+      "elev": 867
+    },
+    {
+      "km": 2.9,
+      "elev": 821
+    },
+    {
+      "km": 3.1,
+      "elev": 748
+    },
+    {
+      "km": 3.4,
+      "elev": 691
+    },
+    {
+      "km": 3.5,
+      "elev": 675
+    }
+  ]
+}
