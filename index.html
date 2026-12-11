@@ -28,7 +28,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
    Firebase resolves. The homepage controller clears the class once real
    auth answers. */
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=20261210-2">
+<link rel="stylesheet" href="styles.css?v=20261211-1">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
   <link rel="stylesheet" href="homepage-editorial.css?v=20261210-1">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
@@ -212,8 +212,6 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
     </nav>
     <div class="li-top-spacer"></div>
     <div class="li-top-actions">
-      <!-- Record a walk: the one coloured button of the top bar (owner, 5 Dec). -->
-      <a class="topnav-record" href="walk.html" aria-label="Record a walk" data-i18n-aria-label="footer.record"><svg class="topbar-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg><span class="topnav-record-label" data-i18n="footer.record">Record a walk</span></a>
       <!-- What's-new bell (design TopNav notifications) -->
       <div class="li-menuwrap" id="liBellWrap">
         <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="What's new" data-i18n-aria-label="page.index.whatsNew">
@@ -613,7 +611,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261210-2"></script>
+<script src="mobile-nav.js?v=20261211-1"></script>
 <script src="accessibility-runtime.js?v=20260815-4" defer></script>
 <script src="i18n.js?v=20261210-2"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
