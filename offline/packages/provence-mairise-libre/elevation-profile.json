@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mairise-libre",
+  "distanceKm": 7,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 466
+    },
+    {
+      "km": 0.5,
+      "elev": 568
+    },
+    {
+      "km": 1.1,
+      "elev": 633
+    },
+    {
+      "km": 1.6,
+      "elev": 728
+    },
+    {
+      "km": 2.1,
+      "elev": 804
+    },
+    {
+      "km": 2.7,
+      "elev": 864
+    },
+    {
+      "km": 3.2,
+      "elev": 973
+    },
+    {
+      "km": 3.7,
+      "elev": 924
+    },
+    {
+      "km": 4.3,
+      "elev": 795
+    },
+    {
+      "km": 4.8,
+      "elev": 680
+    },
+    {
+      "km": 5.3,
+      "elev": 610
+    },
+    {
+      "km": 5.9,
+      "elev": 508
+    },
+    {
+      "km": 6.4,
+      "elev": 483
+    },
+    {
+      "km": 6.7,
+      "elev": 444
+    },
+    {
+      "km": 6.9,
+      "elev": 458
+    },
+    {
+      "km": 7,
+      "elev": 466
+    }
+  ]
+}

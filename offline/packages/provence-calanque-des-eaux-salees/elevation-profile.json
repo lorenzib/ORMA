@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-calanque-des-eaux-salees",
+  "distanceKm": 4.1,
+  "ascentM": 139,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 41
+    },
+    {
+      "km": 0.3,
+      "elev": 76
+    },
+    {
+      "km": 0.6,
+      "elev": 90
+    },
+    {
+      "km": 1,
+      "elev": 74
+    },
+    {
+      "km": 1.3,
+      "elev": 81
+    },
+    {
+      "km": 1.5,
+      "elev": 54
+    },
+    {
+      "km": 1.9,
+      "elev": 46
+    },
+    {
+      "km": 2,
+      "elev": 38
+    },
+    {
+      "km": 2.2,
+      "elev": 47
+    },
+    {
+      "km": 2.5,
+      "elev": 56
+    },
+    {
+      "km": 2.8,
+      "elev": 79
+    },
+    {
+      "km": 3.1,
+      "elev": 71
+    },
+    {
+      "km": 3.4,
+      "elev": 88
+    },
+    {
+      "km": 3.7,
+      "elev": 80
+    },
+    {
+      "km": 4,
+      "elev": 55
+    },
+    {
+      "km": 4.1,
+      "elev": 41
+    }
+  ]
+}

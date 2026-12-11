@@ -4963,6 +4963,96 @@
       "name": "Sentier du Grand Duc loop from Mandelieu-la-Napoule",
       "slug": "sentier-du-grand-duc-loop-from-mandelieu-la-napoule",
       "gloss": "a loop from the Grand Duc car park on the Tanneron road above Mandelieu-la-Napoule along the Barbossi DFCI track and down the Sentier du Grand Duc among cork oaks, back up on forest tracks and the Sentier des Chênes-Lièges"
+    },
+    "provence-grand-palier-lieuche": {
+      "name": "Baisse du Grand Palier loop from Lieuche",
+      "slug": "baisse-du-grand-palier-loop-from-lieuche",
+      "gloss": "a loop from Lieuche up the old way towards Thiéry to the Baisse du Grand Palier, along a corniche path above the Vallon de l’Arsilane and back down a track past the hamlet of Clot de Marre"
+    },
+    "provence-chapelle-saint-jean-villars": {
+      "name": "Chapelle Saint-Jean loop from Villars-sur-Var",
+      "slug": "chapelle-saint-jean-loop-from-villars-sur-var",
+      "gloss": "a loop from Villars-sur-Var up a sunny slope above the Var to the Chapelle Saint-Jean on its rocky plateau, back down the north side and the last part the way you came"
+    },
+    "provence-mairise-libre": {
+      "name": "Mairise ruins loop from Libre",
+      "slug": "mairise-ruins-loop-from-libre",
+      "gloss": "a loop from the hamlet of Libre above the Roya up through olive groves and pine forest to the ruins of Mairise, down the Vallon de Mure and back along a paved path past the hamlets of Cotté, Aubé and Bourgogni"
+    },
+    "provence-pie-martin-tourrettes": {
+      "name": "Plateau de Pié Martin loop from Tourrettes-sur-Loup",
+      "slug": "plateau-de-pie-martin-loop-from-tourrettes-sur-loup",
+      "gloss": "a loop from Tourrettes-sur-Loup up the lanes of Saint-Martin and a forest path through holm oaks towards the Courmettes, then down across the open Plateau de Pié Martin and back by the same lanes"
+    },
+    "provence-tournairet-granges-de-la-brasque": {
+      "name": "Tournairet loop from the Granges de la Brasque",
+      "slug": "tournairet-loop-from-the-granges-de-la-brasque",
+      "gloss": "a loop from the Granges de la Brasque up the GR5 through the forest to the Collet des Trous below Mont Tournairet, round the Tête de Cabanal on the Tinée side and back on the flat forest road past the Brasque spring"
+    },
+    "provence-col-d-anelle-saint-etienne-de-tinee": {
+      "name": "Bois d’Anelle and Col d’Anelle loop from Saint-Étienne-de-Tinée",
+      "slug": "bois-d-anelle-and-col-d-anelle-loop-from-saint-etienne-de-tinee",
+      "gloss": "a loop from Saint-Étienne-de-Tinée up the GR5 through the farmland of Ublan to the Plateau d’Anelle, through the Bois d’Anelle to the Col d’Anelle and back down the GR5"
+    },
+    "provence-mont-chauve-aspremont": {
+      "name": "Mont Chauve d’Aspremont loop from Aspremont",
+      "slug": "mont-chauve-d-aspremont-loop-from-aspremont",
+      "gloss": "a loop from Aspremont up the GR5 above the village and along old terraces to the foot of the Mont Chauve d’Aspremont, up a military road to the summit fort and back down a path via the Baisse de Guigo"
+    },
+    "provence-sentier-de-la-brague-valbonne": {
+      "name": "Brague valley to the Piste de la Calanque from Le Bruguet",
+      "slug": "brague-valley-to-the-piste-de-la-calanque-from-le-bruguet",
+      "gloss": "a there-and-back from Le Bruguet near Valbonne along the wooded Sentier de la Brague, past the Cascade du Bruguet, and on forest tracks to the Piste de la Calanque"
+    },
+    "provence-promenade-des-colles-biot": {
+      "name": "Promenade des Colles loop from the Chemin de Vallauris",
+      "slug": "promenade-des-colles-loop-from-the-chemin-de-vallauris",
+      "gloss": "a short woodland loop in the Brague park at Biot, on a path and the Piste du Chalet and back along the Chemin de Sophia Fournier"
+    },
+    "provence-pointe-grenier-la-madrague": {
+      "name": "Pointe Grenier from La Madrague",
+      "slug": "pointe-grenier-from-la-madrague",
+      "gloss": "a short there-and-back on the coast path from La Madrague at Saint-Cyr-sur-Mer to the Pointe Grenier"
+    },
+    "provence-notre-dame-de-consolation-jouques": {
+      "name": "Notre-Dame-de-Consolation chapel and the Chemin des Bourgades from Jouques",
+      "slug": "notre-dame-de-consolation-chapel-and-the-chemin-des-bourgades-from-jouques",
+      "gloss": "a there-and-back from the Église Saint-Pierre in Jouques on shady tracks to the chapel of Notre-Dame de Consolation and on along the Chemin des Bourgades to the end of the waymarked route"
+    },
+    "provence-oratoire-de-malivert": {
+      "name": "Oratoire de Malivert from the Parking du Puits d’Auzon",
+      "slug": "oratoire-de-malivert-from-the-parking-du-puits-d-auzon",
+      "gloss": "a there-and-back from the Parking du Puits d’Auzon near Vauvenargues along tracks and paths to the wayside shrine of the Oratoire de Malivert"
+    },
+    "provence-garagai-de-cagoloup": {
+      "name": "Garagaï de Cagoloup from the Col des Portes",
+      "slug": "garagai-de-cagoloup-from-the-col-des-portes",
+      "gloss": "a there-and-back from the Col des Portes on the D10 up a mountain path to the Garagaï de Cagoloup"
+    },
+    "provence-boucle-des-bergers-allauch": {
+      "name": "Pueg Auri on the Boucle des Bergers from the Chemin des Pradeaux",
+      "slug": "pueg-auri-on-the-boucle-des-bergers-from-the-chemin-des-pradeaux",
+      "gloss": "a short there-and-back from the Chemin des Pradeaux above Allauch on tracks past the top of Pueg Auri to the end of the waymarked Boucle des Bergers"
+    },
+    "provence-chateau-de-ners-allauch": {
+      "name": "Boucle du Château de Ners loop above Allauch",
+      "slug": "boucle-du-chateau-de-ners-loop-above-allauch",
+      "gloss": "a shaded loop on paths and tracks in the hills above Allauch, following the blue waymarks of the Boucle du Château de Ners and part of the Chemin des Pradeaux"
+    },
+    "provence-calanque-des-eaux-salees": {
+      "name": "Calanque des Eaux Salées from Carry-le-Rouet",
+      "slug": "calanque-des-eaux-salees-from-carry-le-rouet",
+      "gloss": "a shaded there-and-back from near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet on a track and a path towards the Calanque des Eaux Salées"
+    },
+    "provence-sentier-botanique-roseliere-sausset": {
+      "name": "Sentier botanique de la Roselière loop at Sausset-les-Pins",
+      "slug": "sentier-botanique-de-la-roseliere-loop-at-sausset-les-pins",
+      "gloss": "a short loop on tracks round the Sentier botanique de la Roselière at Sausset-les-Pins"
+    },
+    "provence-crepon-rocaledes-saint-mitre": {
+      "name": "Du Crépon aux Rocalèdes loop from Saint-Mitre-les-Remparts",
+      "slug": "du-crepon-aux-rocaledes-loop-from-saint-mitre-les-remparts",
+      "gloss": "a loop on paths through the woods near Saint-Mitre-les-Remparts, back through the walled village past its old gates and down the Chemin du Crépon"
     }
   }
 }

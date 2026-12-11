@@ -115452,6 +115452,1205 @@
       ],
       startPoint: { lat: 43.555093, lng: 6.918602, label: "The Grand Duc car park on the D92 Tanneron road (Mandelieu-la-Napoule), the published start" },
       desc: "A loop from the Tanneron road above Mandelieu-la-Napoule down the Sentier du Grand Duc among cork oaks, with views over the Bay of Cannes and the Îles de Lérins: 6 km, 2 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-grand-palier-lieuche': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit du Grand Palier”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Circuit du Grand Palier» (Moyen Pays, Moyen Var, route 24): a loop from Lieuche over the Baisse du Grand Palier and through the hamlet of l’Arsilane; the page gives +360 m and 3 hours but no distance, so the km are measured on the waymarked route (drawn 9.32 km; ORMA’s 30 m terrain model gives 456 m up). Communes: Lieuche, Thiéry (Alpes-Maritimes). The line is the Département’s waymarked route 24 in OpenStreetMap (relation 11059103). Protected areas: none on the line. Roads: no tertiary or bigger on the line (30 m beside the D128 by the village); 350 m unclassified (Rue de l’Égalité and an unnamed lane) and 90 m of village streets in Lieuche: 440 m of 9.31 km (5%); the rest is path (5.95 km) and track (2.92 km, the Piste de Clos de Mares). OSM: no mountain_hiking (T2) on the line (4.96 km tagged hiking). No flocks or pastoral zone in the page text. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Lieuche or Thiéry.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lieuche – Baisse du Grand Palier – Vallon de l’Arsilane – l’Arsilane – Clot de Marre (Lieuche, Thiéry)",
+      distance: 9.3,
+      elevation: 360,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lieuche up to the Baisse du Grand Palier, along the corniche above the Vallon de l’Arsilane and back down past Clot de Marre, as the Département publishes it (9.3 km measured on the waymarked route, 360 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the village square of Lieuche (880 m, signpost 103), the page’s start.",
+        "sequence": "From the village square of Lieuche (signpost 103), head for the Baisse du Grand Palier on the old way that linked Thiéry with Touët-sur-Var; a Roman bridge over the Vallon de Chaudanne dates from that time. Climb through broken Cretaceous limestone, then a pine forest, to the Baisse du Grand Palier (1,007 m, signpost 92), about an hour from the start; poplars stand round the ruins below the col. Turn left onto the corniche path above the wild Vallon de l’Arsilane and cross north-east under the Crête des Charbonnières (signpost 93). Rolling marls announce the hamlet of l’Arsilane (signpost 107). Take the direction of Lieuche (signpost 105) and go down a track, below the ruins of the Saint-Féréol chapel and through the hamlet of Clot de Marre (signpost 104), then back easily to the village (2.5 km).",
+        "switches": "From the square (103) on the old Thiéry way past the Roman bridge; up through limestone and pines to the Baisse du Grand Palier (92); left along the corniche path above the Vallon de l’Arsilane, north-east under the Crête des Charbonnières (93); through the marls to l’Arsilane (107); towards Lieuche (105) down the track, below the Saint-Féréol ruins, through Clot de Marre (104) and back to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit du Grand Palier (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the corniche path above the wild Vallon de l’Arsilane, or Lieuche on its sunny shelf with the gorges du Cians behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from The village square of Lieuche (Lieuche), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 11 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village square of Lieuche, follow the Département’s yellow-waymarked route 24 from signpost 103 up to the Baisse du Grand Palier (92), then left past signposts 93 and 107 and down via 105 and 104 back to the village, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 360 m of climb, 3 hours, level Moyenne (Département des Alpes-Maritimes, Randoxygène page «Circuit du Grand Palier»); distance 9.3 km measured on the waymarked route. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11059103)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit du Grand Palier” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Circuit du Grand Palier»: route, figures and signposts",
+          "OpenStreetMap relation 11059103 «Circuit du Grand Palier», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The corniche path above the Vallon de l’Arsilane runs along a wild, steep-sided valley: keep your dog close on that stretch"],
+      terrainType: "Old paths, pine forest and a farm track",
+      shadeDescription: "About a quarter in shade: the pine forest on the climb to the Baisse du Grand Palier; the corniche, the marls and the track down are open.",
+      terrainDescription: "The walk shows three sides of Lieuche: a cool, shady north-facing forest, a Mediterranean slope of downy oaks and Scots pines, and a farmland descent between cultivation terraces and small valleys of grey marl. Lieuche sits on a sunny shelf in a wooded mountain cirque, looking across to the gorges du Cians, the red earth of the Cluots and the village of Rigaud.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The way down goes through the hamlet of Clot de Marre and back into Lieuche: keep your dog close and on a lead there.",
+      tips: "Start on the village square of Lieuche (880 m): about 9.3 km measured with 360 m of climb, 3 h as the Département lists. The Département advises April to November. In the church on the square is a 1499 Annunciation by Louis Bréa. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit du Grand Palier", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier" },
+        { label: "Randoxygène: Circuit du Grand Palier", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.99575, lng: 7.025562, label: "The village square of Lieuche (Lieuche), the published start" },
+      desc: "A loop from Lieuche on the old way to Thiéry, up through pines to the Baisse du Grand Palier and back along a corniche above the wild Vallon de l’Arsilane and down past Clot de Marre: 9.3 km as measured on the waymarked route, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-chapelle-saint-jean-villars': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Chapelle Saint-Jean”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Chapelle Saint-Jean» (Moyen Pays, Moyen Var, route 23): a lollipop from Villars-sur-Var to the Chapelle Saint-Jean, the stem from the village to signpost 59 walked both ways; the page gives +380 m and 2 hours 30 but no distance, so the km are measured on the waymarked route (drawn 5.00 km; ORMA’s terrain model gives 372 m up). Commune: Villars-sur-Var (Alpes-Maritimes). The line is the Département’s waymarked route 23 in OpenStreetMap (relation 11063487). Protected areas: none on the line. Roads: no tertiary or bigger on the line (20 m beside the D26 at the start); 100 m of village street (Rue du Docteur Magnon in OSM), 140 m footway and 60 m steps; the rest is path (4.70 km). OSM: no mountain_hiking (T2) on the line. The chapel is the destination but the walk is a hill walk on paths. The page’s path up to the 10 m cross is a short side trip, not part of the line. No flocks or pastoral zone in the page text (the shepherds it mentions are Roman-era). Dog rule: none found; the Département has no general lead rule and no municipal order was found for Villars-sur-Var.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villars-sur-Var – Chapelle Sainte-Brigitte – Chapelle Saint-Jean (Villars-sur-Var)",
+      distance: 5,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Villars-sur-Var up to the Chapelle Saint-Jean and back down the north side, with the stretch between the village and signpost 59 walked both ways, as the Département publishes it (5 km measured on the waymarked route, 380 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the square in Villars-sur-Var (415 m, signpost 58), the page’s start.",
+        "sequence": "From the car park on the square (signpost 58), walk up the Rue du Dr Magnan to the top of the village. Pass the Chapelle Sainte-Brigitte (early 16th century), then climb the fairly rough track to the water tower. At signpost 59 the wide Chemin de Saint-Jean climbs gently across a sunny, open slope (signposts 60 and 61). A last effort brings you to a small col (756 m), and in a few moments to the chapel with its Romanesque porch. A path climbs from there to the 10 m cross you can see from the valley. To come back, from the small col take the north side along a little meadow, then a path in quick zigzags down to the Chemin de Sarzit à Villars-sur-Var (signpost 62); follow it right (south-east) down to signpost 59, and return to Villars-sur-Var the way you came up.",
+        "switches": "From the square (58) up the Rue du Dr Magnan; past the Chapelle Sainte-Brigitte and up the rough track to the water tower; at 59 onto the Chemin de Saint-Jean, gently up past 60 and 61; to the small col (756 m) and the chapel; back from the col down the north side by the meadow and the zigzag path to the Chemin de Sarzit (62); right, south-east, down to 59; back to the village the way you came.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Chapelle Saint-Jean (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chapelle Saint-Jean with its Romanesque porch on the rocky hilltop above the Var valley): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5 km from The car park on the square in Villars-sur-Var (Villars-sur-Var), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 26 OSM ways along the published line, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the square in Villars-sur-Var, follow the Département’s yellow-waymarked route 23 from signpost 58 up past 59, 60 and 61 to the chapel, then down the north side to signpost 62 and back via 59 to the village, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 380 m of climb, 2 hours 30, level Facile (Département des Alpes-Maritimes, Randoxygène page «Chapelle Saint-Jean»); distance 5 km measured on the waymarked route. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11063487)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Chapelle Saint-Jean” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Chapelle Saint-Jean»: route, figures and signposts",
+          "OpenStreetMap relation 11063487 «Chapelle Saint-Jean», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The track from the top of the village to the water tower is steep and rough: take it slowly with your dog"],
+      terrainType: "Village streets, a rough track and wide paths",
+      shadeDescription: "About a third in shade; the Chemin de Saint-Jean crosses a sunny, open south-facing slope.",
+      terrainDescription: "From the village a rough track and then the wide Chemin de Saint-Jean climb a sunny, panoramic slope to the Colline Saint-Jean, a rocky plateau above the Var where a small Roman settlement once stood. The chapel, still a yearly pilgrimage site, sits just past a small col; the way back drops down the north side past a little meadow.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts and ends in the streets of Villars-sur-Var: keep your dog on a lead through the village.",
+      tips: "Start at the car park on the square in Villars-sur-Var (415 m): about 5 km measured with 380 m of climb, 2 h 30 as the Département lists. The Département advises it all year; in summer go early, as the slope faces south. The page notes that the Chemins de Fer de Provence train from Nice serves Villars-sur-Var station, below the village on the D26. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Chapelle Saint-Jean", url: "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean" },
+        { label: "Randoxygène: Chapelle Saint-Jean", url: "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.63,"note":"The Département’s line goes a short way out to the chapel and back here."}],
+      walkedTwice: [
+        { from: 0, to: 0.55, note: "From the start on the way out, as the Département’s line goes." },
+        { from: 4.48, to: 5, note: "The same stretch back to the start at the end." }
+      ],
+      startPoint: { lat: 43.936624, lng: 7.097556, label: "The car park on the square in Villars-sur-Var (Villars-sur-Var), the published start" },
+      desc: "A short loop from Villars-sur-Var up a sunny slope above the Var to the Chapelle Saint-Jean on its rocky plateau and back down the north side: 5 km as measured on the waymarked route, 2 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-mairise-libre': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit de Libre”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Circuit de Libre» (Moyen Pays, Roya, route 55): a loop from the hamlet of Libre up to the ruins of Mairise and back through the hamlets of Cotté, Aubé and Bourgogni; the page gives +500 m and 3 hours but no distance, so the km are measured on the waymarked route (drawn 7.02 km; ORMA’s terrain model gives 544 m up). Commune: Breil-sur-Roya (Alpes-Maritimes). The line is the Département’s waymarked route 55 in OpenStreetMap (relation 11086038). Protected areas: the Mercantour national park’s outer zone (aire d’adhésion, whole line; no dog rule). Roads: no tertiary or bigger; 490 m unclassified (including the page’s 500 m back up the road to Libre) and 120 m service road: 610 m of 7.01 km (9%); the rest is path (6.32 km) and 80 m footway. OSM: no mountain_hiking (T2) on the line. The page leaves the steep path to Mont Tron and Roche Fourquin at signpost 419; that path is not part of the walk. It warns of a slightly uncertain stretch in the marls below la Colette (follow the waymarks). The walk passes farming hamlets but is mostly forest and hillside path. No flocks or pastoral zone in the page text. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Breil-sur-Roya.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Libre – Vallon Audin – Mairise – la Colette – Cotté – Aubé – Bourgogni (Breil-sur-Roya)",
+      distance: 7,
+      elevation: 500,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Libre up to the ruins of Mairise, down the Vallon de Mure and back through the hamlets of Cotté, Aubé and Bourgogni, as the Département publishes it (7 km measured on the waymarked route, 500 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the square of Libre by the church (480 m), the page’s start.",
+        "sequence": "From the square of Libre, take the path that climbs between low houses and vegetable gardens (signpost 417); after a plateau of vines and an olive grove, it slants up through a pine forest above the farmland of Giastèvé. You reach a ridge above the Vallon Audin (signpost 418); keep climbing, and soon (signpost 419) leave the steep, winding path that goes up to Mont Tron and Roche Fourquin. Follow the path to the left (north), which crosses several small valleys and spurs above the plateau of Libre (signpost 420), to the ruins of Mairise below the summit of the same name. Then start down the Vallon de Mure, fairly quickly at first, towards the small shelf of la Colette (signpost 421), with a view over the wide Breil basin from a bend. Next comes a slightly uncertain stretch in the marls (follow the waymarks) before a good path to the olive grove and hamlet of Cotté (signpost 422). Go down to the right on a wide paved path past the hamlets of Aubé (signpost 423) and Bourgogni (signpost 415), then return to the square of Libre by walking up the road to the left for 500 m.",
+        "switches": "From the square up between houses and gardens (417); past vines and olives, up through pines above Giastèvé to the ridge over the Vallon Audin (418); at 419 leave the Mont Tron path, left (north) across small valleys and spurs (420) to the Mairise ruins; down the Vallon de Mure to la Colette (421); through the marls on the waymarks to Cotté (422); right down the paved path past Aubé (423) and Bourgogni (415); left up the road for 500 m to Libre.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit de Libre (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the olive terraces and coloured houses of Libre above the Roya, or the view from the path towards the sea between Menton and Ventimiglia): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The square of Libre by the church (Breil-sur-Roya), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 13 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the square of Libre, follow the Département’s yellow-waymarked route 55 up past signposts 417, 418 and 419, left past 420 to the Mairise ruins, then down via 421, 422, 423 and 415 and back up the road to Libre, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 500 m of climb, 3 hours, level Moyenne (Département des Alpes-Maritimes, Randoxygène page «Circuit de Libre»); distance 7 km measured on the waymarked route. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11086038)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit de Libre” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Circuit de Libre»: route, figures and signposts",
+          "OpenStreetMap relation 11086038 «Circuit de Libre», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Below la Colette the path is faint for a while in the marls: follow the waymarks closely and keep your dog with you","The last 500 m climb back up the narrow road to Libre: keep your dog on a short lead and watch for cars"],
+      terrainType: "Old farm paths, pine forest and a paved mule path",
+      shadeDescription: "About a third in shade: the pine forest on the climb; the olive groves, the marls and the paved path down are open and sunny.",
+      terrainDescription: "Old farm paths climb from Libre, a hamlet on a wooded plateau of olive trees above the Roya, through vines, olive groves and pine forest to the ruins of Mairise, in the outer zone of the Mercantour national park. On the way you look both to the often snowy summits of the upper Roya and to the sea between Menton and Ventimiglia; the return passes the Moorish-looking houses of the hamlets of Cotté, Aubé and Bourgogni.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The path starts between houses and gardens and the way back runs through the lived-in hamlets of Cotté, Aubé and Bourgogni: keep your dog on a lead there.",
+      tips: "Start on the square of Libre by the church (480 m): about 7 km measured with 500 m of climb, 3 h as the Département lists. The Département advises it all year; in summer go early. Libre is reached by a narrow, very winding road from Piène Basse. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit de Libre", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre" },
+        { label: "Randoxygène: Circuit de Libre", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.905959, lng: 7.531087, label: "The square of Libre by the church (Breil-sur-Roya), the published start" },
+      desc: "A loop from the hamlet of Libre above the Roya, up through olive groves and pines to the ruins of Mairise and back past the hamlets of Cotté, Aubé and Bourgogni, with views to the Alps and the sea: 7 km as measured on the waymarked route, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-pie-martin-tourrettes': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit de Pié Martin”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Circuit de Pié Martin» (Pays Côtier, Pays Vençois, route 25): a lollipop from the centre of Tourrettes-sur-Loup, the lanes of the Saint-Martin quarter walked both ways; the published 7.5 km, +450 m and 3 hours cover the whole walk (drawn 7.82 km). Commune: Tourrettes-sur-Loup (Alpes-Maritimes). The line is the Département’s waymarked route 25 in OpenStreetMap (relation 11111028). Protected areas: none on the line. Roads: no tertiary or bigger on the line (10 m beside the D2210 at the start); 3.11 km of residential lanes (Rue and Route de Saint-Jean, Route des Queinières, Chemin de Saint-Martin, Chemin du Villars) of 7.81 km (40%, under the half-walk limit); the rest is path (3.50 km) and track (1.20 km). OSM: no mountain_hiking (T2) on the line (4.47 km tagged hiking). The page says part of the walk crosses the private Domaine des Courmettes, which has flocks of ewes (close the gates; closed on Thursdays in the hunting season, October to mid-January): patou line. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Tourrettes-sur-Loup.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tourrettes-sur-Loup – Saint-Martin – Courmettes – Plateau de Pié Martin – Le Villars (Tourrettes-sur-Loup)",
+      distance: 7.5,
+      elevation: 450,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Tourrettes-sur-Loup up through the holm oaks towards the Courmettes and down across the Plateau de Pié Martin, with the Saint-Martin lanes walked both ways, as the Département publishes it (7.5 km, 450 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the central square of Tourrettes-sur-Loup (signpost 160), the page’s start.",
+        "sequence": "From the central square of the village (signpost 160), walk up the small road through the residential quarter of Saint-Martin (signposts 161, 180 and 181) for about 2 km, heading north-west. Carry on along a path (signpost 183) into the forest, past the last flower fields, before it climbs in zigzags through holm oaks and a few pines that survived the fires. At a junction of routes (signpost 184), turn right onto the Chemin des Courmettes, then straight away right again (north) onto a wide, shady path that climbs to a level track (signpost 185). Follow that track to the right (east) for about 300 m to find the start of a new track on the right (signpost 186). Then head down due south across the wide, open Plateau de Pié Martin before dropping through a band of rock: a clever path in stacked zigzags (signpost 182) reaches the first houses and the steep asphalt Chemin du Villars (signpost 181). Finish along the Saint-Martin road, which brings you quickly back to the centre of Tourrettes (1.5 km).",
+        "switches": "From the square (160) north-west up the Saint-Martin lanes (161, 180, 181) for about 2 km; onto the forest path (183), zigzags up through holm oaks; at 184 right on the Chemin des Courmettes, at once right again (north) up the shady path to the level track (185); right (east) about 300 m to the new track on the right (186); south down across the Plateau de Pié Martin and through the rock band on the zigzag path (182); down the steep Chemin du Villars (181); back along the Saint-Martin road to the centre.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit de Pié Martin (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the open Plateau de Pié Martin above Tourrettes-sur-Loup with the sea in the distance, or the violet terraces round the village in winter): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from The central square of Tourrettes-sur-Loup (Tourrettes-sur-Loup), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 22 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the central square of Tourrettes-sur-Loup, follow the Département’s yellow-waymarked route 25 up the lanes past signposts 161, 180 and 181, then up the path via 183, 184 and 185, back down from 186 via 182 to 181 and the village, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 450 m of climb, 3 hours, level Randonnée moyenne (Département des Alpes-Maritimes, Randoxygène page «Circuit de Pié Martin»); distance 7.5 km published. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11111028)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit de Pié Martin” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Circuit de Pié Martin»: route, figures and signposts",
+          "OpenStreetMap relation 11111028 «Circuit de Pié Martin», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","About 3.1 km follows residential lanes, including the steep asphalt Chemin du Villars: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Residential lanes, forest paths and tracks",
+      shadeDescription: "Under a third in shade: the forest path and the shady path up to the level track; the lanes and the Plateau de Pié Martin are open.",
+      terrainDescription: "Lanes climb from the village past villas and the last flower farms, where violets are still grown for bouquets, into a wide coppice of holm oaks on the Courmettes mountain, often swept by fire. Higher up, tracks lead to the wide, open Plateau de Pié Martin, and a zigzag path drops through a band of rock to the first houses.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Part of the walk crosses the private Domaine des Courmettes, where ewes graze: keep your dog on a lead there, close the gates behind you and pass quietly, as the page asks.",
+      tips: "Start on the central square of Tourrettes-sur-Loup: 7.5 km with 450 m of climb, 3 h as the Département lists. Park at the large free car park 500 m east of the village; a free shuttle runs to the centre. The private Domaine des Courmettes, which the walk crosses, is closed on Thursdays in the hunting season, from October to mid-January. From January to March the terraces round the village turn mauve with violets. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit de Pié Martin", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin" },
+        { label: "Randoxygène: Circuit de Pié Martin", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.716843, lng: 7.058137, label: "The central square of Tourrettes-sur-Loup (Tourrettes-sur-Loup), the published start" },
+      desc: "A loop from Tourrettes-sur-Loup up past flower farms and through holm oaks towards the Courmettes, then down across the open Plateau de Pié Martin: 7.5 km, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-tournairet-granges-de-la-brasque': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit du Tournairet”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Circuit du Tournairet» (Haut Pays, Haute Vésubie, route 44): a loop from the Granges de la Brasque over the Collet des Trous and round the Tête de Cabanal; the page gives +520 m and 4 hours but no distance, so the km are measured on the waymarked route (drawn 9.54 km; ORMA’s terrain model gives 492 m up, high point 2,045 m). The page adds a short out-and-back from signpost 319a to the summit of Mont Tournairet (2,086 m); the summit is not on the stored line, so it is given as a side trip. Communes: Lantosque, Utelle, Clans, La Tour (Alpes-Maritimes). The line is the Département’s waymarked route 44 in OpenStreetMap (relation 11111414). Protected areas: none on the line. Roads: no tertiary or bigger; 2.48 km of the M 332 (unclassified), the flat road back via the Plan d’Utelle, of 9.53 km (26%); the rest is path (5.78 km) and track (1.27 km). OSM mountain_hiking (T2) 0.71 km, on the GR5 shortcut just after the start: caution line. Access: the page advises a 4x4 for the forest track from Roquebillière; the other access, from La Tour, is a narrow, winding asphalt road. No flocks or pastoral zone in the page text. Dog rule: none found; the Département has no general lead rule and no municipal order was found for these communes.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Granges de la Brasque – Collet des Trous – Tête de Cabanal – Col d’Andrion – Plan d’Utelle (Lantosque, Utelle, Clans, La Tour)",
+      distance: 9.5,
+      elevation: 520,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Granges de la Brasque up to the Collet des Trous, round the Tête de Cabanal and back along the flat forest road, as the Département publishes it (9.5 km measured on the waymarked route, 520 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the holiday camps at the Granges de la Brasque (1,685 m, signpost 148), near the chapel of Notre-Dame-des-Victoires, the page’s start.",
+        "sequence": "From the holiday camps (signpost 148), follow the GR5 uphill; it uses part of an old military track and cuts several of its big bends. Pass below the Col du Fort (signpost 320), then branch off slightly uphill to the west to reach the Collet des Trous (1,982 m, signpost 319). A few bends bring you to signpost 319a, right by a shelter; from here the page suggests a short out-and-back to the panoramic summit of Mont Tournairet (2,086 m), which is not on the stored line. Then go down about 100 m on the Tinée side (signpost 102) and follow a wide path across the slope that goes a long way round the Tête de Cabanal (1,632 m, signpost 103), before climbing a little to join a track near the Col d’Andrion (1,680 m, signpost 151). Return to the Granges de la Brasque along the flat road via the Plan d’Utelle and the Brasque spring (signpost 147).",
+        "switches": "From the holiday camps (148) up the GR5, cutting the bends of the old military track; below the Col du Fort (320), slightly up west to the Collet des Trous (319); a few bends to 319a by the shelter (side trip to the summit if you like); down about 100 m on the Tinée side (102); across the slope round the Tête de Cabanal (103); a short climb to the track near the Col d’Andrion (151); flat road back via the Plan d’Utelle and the Brasque spring (147).",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit du Tournairet (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-tournairet",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest path below the Collet des Trous, or the view from Mont Tournairet towards the Mercantour peaks): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.5 km from The holiday camps at the Granges de la Brasque (Lantosque), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 17 OSM ways along the published line, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the holiday camps at the Granges de la Brasque, follow the white-and-red GR5 up past signposts 148 and 320 to the Collet des Trous (319), then the Département’s yellow-waymarked route 44 down via 319a, 102, 103 and 151 and back along the road past 147, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 520 m of climb, 4 hours, level Randonnée moyenne (Département des Alpes-Maritimes, Randoxygène page «Circuit du Tournairet»); distance 9.5 km measured on the waymarked route. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11111414)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit du Tournairet” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Circuit du Tournairet»: route, figures and signposts",
+          "OpenStreetMap relation 11111414 «Circuit du Tournairet», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 0.7 km, on the GR5 just after the start, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly","The last 2.5 km follow the M 332, the flat forest road back via the Plan d’Utelle: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Forest paths, an old military track and a forest road",
+      shadeDescription: "Almost all in the forest: spruce, larch and fir woods nearly the whole way.",
+      terrainDescription: "The Tournairet range carries some of the largest working forests in the Alpes-Maritimes, with spruce, larch and fir; the GR5 climbs through them on an old military track to the Collet des Trous. From the summit of Mont Tournairet, a short detour, you see Venanson, Saint-Martin-Vésubie and the Mercantour peaks; the way back crosses the Tinée-side slope and returns on a flat road to the wooded plateau of the Granges de la Brasque.",
+      waterDescription: "The road back passes the Brasque spring (signpost 147), but the page does not say whether it runs all year or is drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The flat road back is open to cars: keep your dog close on the last 2.5 km.",
+      tips: "Start at the holiday camps at the Granges de la Brasque (1,685 m): about 9.5 km measured with 520 m of climb, 4 h as the Département lists. The Département advises June to October. The page advises a 4x4 for the forest track up from Roquebillière; the other way in is a narrow, winding asphalt road from La Tour. The short out-and-back to the summit of Mont Tournairet (2,086 m) from signpost 319a is not in the stored line.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit du Tournairet", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-tournairet" },
+        { label: "Randoxygène: Circuit du Tournairet", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-tournairet" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.009181, lng: 7.250765, label: "The holiday camps at the Granges de la Brasque (Lantosque), the published start" },
+      desc: "A forest loop from the Granges de la Brasque up the GR5 to the Collet des Trous below Mont Tournairet, round the Tête de Cabanal and back on a flat forest road: 9.5 km as measured on the waymarked route, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-col-d-anelle-saint-etienne-de-tinee': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit du Bois d’Anelle”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Circuit du bois d’Anelle» (Haut Pays, Haute Tinée 1, route 18): a lollipop from the Collège Jean Franco in Saint-Étienne-de-Tinée, the GR5 between the village and the lower Plateau d’Anelle (signpost 81) walked both ways; the page gives +630 m and 4 hours but no distance, so the km are measured on the waymarked route (drawn 11.34 km; ORMA’s terrain model gives 674 m up and 5:00 h). Communes: Saint-Étienne-de-Tinée, Saint-Dalmas-le-Selvage (Alpes-Maritimes). The line is the Département’s waymarked route 18 in OpenStreetMap (relation 11129940). Protected areas: none on the line. Roads: essentially none (20 m of the Route d’Ublan); path 5.67 km and track 5.64 km (the Ublan farm track and the Chemin du Col d’Anelle). OSM: no mountain_hiking (T2) on the line (1.56 km tagged hiking). The page describes a dry sheep-grazing zone below the Bois d’Anelle: patou line. It also says the path crosses the steep slopes of la Buisse. The Abri d’Anelle (OSM wilderness hut) is by the line near the col. Dog rule: none found; the Département has no general lead rule and no municipal order was found for these communes.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Étienne-de-Tinée – Ublan – Plateau d’Anelle – Bois d’Anelle – Col d’Anelle (Saint-Étienne-de-Tinée, Saint-Dalmas-le-Selvage)",
+      distance: 11.3,
+      elevation: 630,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Saint-Étienne-de-Tinée up to the Plateau d’Anelle, round through the Bois d’Anelle to the Col d’Anelle and back, with the GR5 from the village to signpost 81 walked both ways, as the Département publishes it (11.3 km measured on the waymarked route, 630 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m, signpost 77), the page’s start.",
+        "sequence": "From the Collège Jean Franco (signpost 77), take the white-and-red GR5 (signpost 78), which climbs through the farmland of Ublan between two box hedges. Cross the Ublan dirt track, which serves the scattered houses, several times, and slant up (past a wayside shrine and a channel) to the Ublan Ouest quarter (signpost 80). On the newer path built in 2007 to avoid the farm track, reach the lower part of the Plateau d’Anelle (signpost 81). Leave the GR5 here and turn right, first on the track, then on a path lined with low stone walls. It brings you into the northern part of the Bois d’Anelle (firs and spruces), crossing the steep slopes of la Buisse towards the great larch wood of Saint-Dalmas-le-Selvage. Further on, a forest track leads to the Col d’Anelle (1,739 m, signposts 70 and 71), from where you return straight to Saint-Étienne-de-Tinée on the GR5 (signposts 81, 80, 78 and 77).",
+        "switches": "From the Collège Jean Franco (77) up the GR5 (78) through Ublan; across the farm track several times to Ublan Ouest (80); on the 2007 path to the lower Plateau d’Anelle (81); right off the GR5, track then walled path into the Bois d’Anelle; across the steep slopes of la Buisse; forest track to the Col d’Anelle (70, 71); back down the GR5 via 81, 80 and 78 to 77.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit du Bois d’Anelle (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the larch-wood hay barns (butières) on the Plateau d’Anelle, or Mont Ténibre seen from the north side of the Cime d’Anelle): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.3 km from The Collège Jean Franco in Saint-Étienne-de-Tinée (Saint-Étienne-de-Tinée), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 35 OSM ways along the published line, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Collège Jean Franco in Saint-Étienne-de-Tinée, go up the white-and-red GR5 past signposts 77, 78 and 80 to 81, then right on the Département’s yellow-waymarked route 18 through the Bois d’Anelle to the Col d’Anelle (70, 71) and back down the GR5, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 630 m of climb, 4 hours, level Randonnée moyenne (Département des Alpes-Maritimes, Randoxygène page «Circuit du bois d’Anelle»); distance 11.3 km measured on the waymarked route. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 11129940)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit du Bois d’Anelle” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Circuit du bois d’Anelle»: route, figures and signposts",
+          "OpenStreetMap relation 11129940 «Circuit du Bois d'Anelle», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 24,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The path through the Bois d’Anelle crosses the steep slopes of la Buisse: keep your dog close on that stretch"],
+      terrainType: "Mountain paths, farm and forest tracks",
+      shadeDescription: "About a quarter in shade: the fir, spruce and larch woods of the Bois d’Anelle; the farmland of Ublan and the grazing slopes are open and sunny.",
+      terrainDescription: "The GR5 climbs through the sunny, still-farmed fields, orchards and gardens of Ublan to the Plateau d’Anelle, an old summer-pasture area with many larch-wood hay barns, the “butières”. Above a dry sheep-grazing zone, the path enters the cool woods of the Bois d’Anelle, with views to the frontier ridge and Mont Ténibre (3,031 m), the highest point of the upper Tinée.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The lower part crosses the lived-in farmland of Ublan, with houses, gardens and orchards along the GR5: keep your dog on a lead there.",
+      tips: "Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m): about 11.3 km measured with 630 m of climb, 4 h as the Département lists (allow longer at a gentle pace). The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit du Bois d’Anelle", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle" },
+        { label: "Randoxygène: Circuit du Bois d’Anelle", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.257303, lng: 6.921666, label: "The Collège Jean Franco in Saint-Étienne-de-Tinée (Saint-Étienne-de-Tinée), the published start" },
+      desc: "A loop from Saint-Étienne-de-Tinée up through the farmland of Ublan to the barns of the Plateau d’Anelle, through the Bois d’Anelle to the Col d’Anelle and back down the GR5: 11.3 km as measured on the waymarked route, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-mont-chauve-aspremont': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Tour du Mont Chauve”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Randoxygène page «Tour du mont Chauve» (Pays Côtier, Pays Niçois, route 16): a lollipop from the Aspremont car park to the summit of the Mont Chauve d’Aspremont, the Chemin de la Vallière and the Chemin du Campoun walked both ways; the published 8.4 km, +460 m and 3 hours cover the whole walk (drawn 8.38 km). The page’s level field is garbled, so no level is given. Communes: Aspremont, Tourrette-Levens (Alpes-Maritimes). The line is the Département’s waymarked route 16 in OpenStreetMap (relation 13491024). Protected areas: none on the line. Roads: 120 m of the Route de Nice (tertiary; the walk follows the footpath beside it and crosses it), under the 300 m limit (180 m beside the M14); 2.76 km of the Route du Mont Chauve, the small asphalt military road to the summit fort, plus 350 m unclassified and 140 m residential on the Chemin du Campoun and 110 m service on the Chemin de la Bergerie: 3.36 km of 8.37 km (40%, under the half-walk limit); the rest is path (3.72 km), track (1.06 km) and 110 m of steps. OSM: no mountain_hiking (T2) on the line (1.17 km tagged hiking). The summit is a fort among telecom masts; the walk is a hill walk with a view over Nice. No flocks or pastoral zone in the page text. Dog rule: none found; the Département has no general lead rule and no municipal order was found for Aspremont or Tourrette-Levens.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Aspremont – Chemin du Campoun – Mont Chauve d’Aspremont – Baisse de Guigo (Aspremont, Tourrette-Levens)",
+      distance: 8.4,
+      elevation: 460,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Aspremont up the GR5 and a military road to the summit of the Mont Chauve d’Aspremont and back down via the Baisse de Guigo, with the Chemin de la Vallière and the Chemin du Campoun walked both ways, as the Département publishes it (8.4 km, 460 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Aspremont car park (500 m), the page’s start.",
+        "sequence": "From the Aspremont car park, take the footpath below, the Chemin de la Vallière, which runs beside the Route de Nice (Gairaut, signpost 830); soon cross the road and go up the wide Chemin du Campoun opposite (signpost 831) to a fork of paths. Take the GR5 to the right, which climbs in a few stony zigzags above the village of Aspremont (signpost 832). You reach a viewpoint over the whole Var valley; the going gets easy, and a long level traverse on old terraces (south) leads to the foot of the summit bastion of the Mont Chauve d’Aspremont (signpost 833). Go up to the left on the Morgues fire track, which soon cuts across a small asphalt military road (signpost 834); through clumps of holm oaks, the road then climbs in eight panoramic bends to the summit fort among the antennas and dishes. Go back down the road to a barrier (signpost 835) and find on the left the return path towards the village via the Baisse de Guigo (747 m, signpost 837). Finish along the Bergerie track, then the Chemin du Campoun and the Chemin de la Vallière you took on the way out (signposts 838 and 839).",
+        "switches": "From the car park along the Chemin de la Vallière beside the Route de Nice (830); across the road and up the Chemin du Campoun (831) to the fork; right on the GR5, stony zigzags above the village (832); level traverse south on old terraces to the foot of the summit (833); left up the Morgues fire track to the military road (834); eight bends up to the summit fort; back down the road to the barrier (835), left on the return path via the Baisse de Guigo (837); Bergerie track, Chemin du Campoun and Chemin de la Vallière back to the car park (838, 839).",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Tour du Mont Chauve (route description, Randoxygène page)",
+            "url": "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Mont Chauve d’Aspremont over Nice and the Baie des Anges, or the GR5 traverse on old terraces above the Var valley): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.4 km from The Aspremont car park (Aspremont), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 40 OSM ways along the published line, 8.4 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aspremont car park, follow the Département’s yellow-waymarked route 16 past signposts 830 and 831, then the white-and-red GR5 up past 832 and 833, the military road via 834 to the summit, and back down via 835, 837, 838 and 839, as the page describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 460 m of climb, 3 hours (Département des Alpes-Maritimes, Randoxygène page «Tour du mont Chauve»; the page gives no readable level); distance 8.4 km published. The stored line follows the Département’s waymarked route in OpenStreetMap (relation 13491024)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Tour du Mont Chauve” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène page «Tour du mont Chauve»: route, figures and signposts",
+          "OpenStreetMap relation 13491024 «Tour du Mont Chauve», operator Département des Alpes-Maritimes: the waymarked line",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and there is almost no shade: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 2.8 km follows the small asphalt military road up to the summit fort, and the start crosses the Route de Nice: keep your dog on a short lead on the roads and watch for cars"],
+      terrainType: "Stony paths, old terraces and a small asphalt road",
+      shadeDescription: "Almost no shade: open terraces, scrub and a few clumps of holm oaks.",
+      terrainDescription: "The GR5 climbs in stony zigzags above Aspremont, a village grouped on its sunny knoll, to a viewpoint over the Var valley, then traverses old terraces to the foot of the Mont Chauve d’Aspremont (853 m). A small military road winds up through holm oaks to the summit fort among telecom masts, with an unusual view over Nice: the port, the Baie des Anges, the airport and the hills from the Estérel to the Estéron.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The start and finish follow the Chemin de la Vallière beside the Route de Nice and cross it: keep your dog on a lead there.",
+      tips: "Start at the Aspremont car park (500 m): 8.4 km with 460 m of climb, 3 h as the Département lists. With almost no shade, this is a walk for the cooler months or an early start. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Randoxygène: Tour du Mont Chauve", url: "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve" },
+        { label: "Randoxygène: Tour du Mont Chauve", url: "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.21,"note":"The Département’s line goes up to the summit of Mont Chauve and back here, about 1.1 km out and back."}],
+      walkedTwice: [
+        { from: 0, to: 0.66, note: "From the start on the way out, as the Département’s line goes." },
+        { from: 7.92, to: 8.54, note: "The same stretch back to the start at the end." }
+      ],
+      startPoint: { lat: 43.78478, lng: 7.244356, label: "The Aspremont car park (Aspremont), the published start" },
+      desc: "A loop from Aspremont up the GR5 and along old terraces to the Mont Chauve d’Aspremont, with a wide view over Nice and the sea from the summit fort: 8.4 km, 3 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-sentier-de-la-brague-valbonne': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Découverte de la Brague”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 2352718 «Découverte de la Brague», operator Ville de Valbonne Sophia Antipolis (yellow bar on white, local network), linear, built as the same-path there-and-back; no figures are published, so the 7.8 km, 142 m and 2:15 h are measured by ORMA on the doubled line (drawn 7.65 km), between 139 m and 211 m. Commune: Valbonne (Alpes-Maritimes), in the Parc naturel départemental de la Brague. Protected areas: none on the line. Roads: no tertiary or bigger; 590 m of the Piste de la Calanque (service, about 190 m of it tarmac each way, round the turn) and 20 m of the Chemin du Moulin (residential): 610 m of 7.64 km (8%); the rest is path (3.56 km), track (3.29 km) and 180 m of steps. OSM: no mountain_hiking (T2) on the line (3.5 km hiking, 0.7 km strolling). Shade 81%. Dog rule: the Parc naturel départemental de la Brague’s rules, art. 6, lead all year.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Bruguet – Cascade du Bruguet – Sentier de la Brague – Piste du Moulin de l’Ange – Piste de la Calanque (Valbonne)",
+      distance: 7.8,
+      elevation: 142,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked Découverte de la Brague route walked out and back from Le Bruguet to its end on the Piste de la Calanque, as measured on the waymarked route (7.8 km, 142 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start near the Le Bruguet bus stop in Valbonne, at the start of the waymarked route.",
+        "sequence": "From the start near the Le Bruguet bus stop, follow the yellow waymarks along a path and the Montée des Crêtes path, then onto the Sentier de la Brague. In the first kilometre the path passes close to the Cascade du Bruguet, a waterfall. Follow the Sentier de la Brague, a path and then a wide track, for about 1.5 km, then carry on along the gravel Piste du Moulin de l’Ange for about 900 m and the dirt Piste de la Calanque for about 900 m more. After a short stretch of the Sentier de la Brague path you reach the Piste de la Calanque again, here a service lane partly on tarmac, where the waymarked route ends, about 3.9 km from the start. Turn round and come back the same way to Le Bruguet.",
+        "switches": "Path and Montée des Crêtes to the Sentier de la Brague; past the Cascade du Bruguet; along the Sentier de la Brague, then the Piste du Moulin de l’Ange and the Piste de la Calanque; short path to the end of the route on the Piste de la Calanque (about 3.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Ville de Valbonne Sophia Antipolis, Découverte de la Brague (waymarked route, OpenStreetMap relation 2352718)",
+            "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+            "authority": "Ville de Valbonne Sophia Antipolis",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Sentier de la Brague under the trees by the river, or the Cascade du Bruguet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.8 km from Near the Le Bruguet bus stop (Valbonne), the start of the waymarked route, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 47 OSM ways along the published line, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Le Bruguet bus stop, follow the yellow waymarks of the Découverte de la Brague route to the Sentier de la Brague, then along the Piste du Moulin de l’Ange and the Piste de la Calanque to the end of the route, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 7.8 km there and back, 142 m of climb, 2:15 h, between 139 m and 211 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 2352718, operator Ville de Valbonne Sophia Antipolis)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ville de Valbonne Sophia Antipolis, waymarked route “Découverte de la Brague” (OpenStreetMap relation 2352718)",
+          "Département des Alpes-Maritimes, rules of the Parc naturel départemental de la Brague (order of 17 December 2019), art. 6: « Les chiens doivent porter un collier et être tenus en laisse toute l'année »",
+          "OpenStreetMap relation 2352718 «Découverte de la Brague», operator Ville de Valbonne Sophia Antipolis: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Ville de Valbonne Sophia Antipolis, page on its waymarked walks: https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths and forest tracks",
+      shadeDescription: "Mostly shaded (about four-fifths of the walk) along the wooded Sentier de la Brague and the forest tracks.",
+      terrainDescription: "Paths with some steps lead from Le Bruguet to the Sentier de la Brague, which passes close to the Cascade du Bruguet. The way then follows wide gravel and dirt forest tracks, the Piste du Moulin de l’Ange and the Piste de la Calanque, inside the Parc naturel départemental de la Brague.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel départemental de la Brague’s rules require dogs to wear a collar and be on a lead all year (“tenus en laisse toute l'année”). Near the turn the route follows a short tarmac stretch of the Piste de la Calanque: keep the lead short there.",
+      tips: "Start near the Le Bruguet bus stop in Valbonne: 7.8 km with 142 m of climb, 2:15 h as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "Découverte de la Brague (Ville de Valbonne Sophia Antipolis)", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "OpenStreetMap: Découverte de la Brague", url: "https://www.openstreetmap.org/relation/2352718" },
+        { label: "Ville de Valbonne: sentiers de petites randonnées", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "Rules of the Parc naturel départemental de la Brague (PDF)", url: "https://departement06.fr/sites/default/files/media/downloads/dpt06-parcs-departementaux_reglement-brague.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.628641, lng: 7.035777, label: "Near the Le Bruguet bus stop (Valbonne), the start of the waymarked route" },
+      desc: "A there-and-back from Le Bruguet along the wooded Sentier de la Brague, past the Cascade du Bruguet, and on forest tracks to the Piste de la Calanque: 7.8 km, 2:15 h as measured on the waymarked route."
+    },
+    'provence-promenade-des-colles-biot': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Promenade des Colles”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 2547666 «Promenade des Colles», operator Ville de Biot (yellow bar on white, local network, roundtrip=yes), a loop; no figures are published, so the 3.6 km, 63 m and 1:00 h are measured by ORMA on the line (drawn 3.64 km), between 59 m and 107 m. The relation’s description tag points to a Biot tourist-office page on walks in the Parc de la Brague (not read). Commune: Biot (Alpes-Maritimes), in the Parc naturel départemental de la Brague. Protected areas: none on the line. Roads: no tertiary or bigger on the line, but the line runs within 6 m of the D504 (tertiary) for about 40 m; 210 m of the Chemin de Vallauris (residential, tarmac) at the end: 6% of 3.64 km; the rest is path (0.90 km) and track (2.53 km). OSM: no mountain_hiking (T2) on the line (0.69 km hiking). Shade 93%. High point 107 m, but the loop is park woodland, not farmland. Dog rule: the Parc naturel départemental de la Brague’s rules, art. 6, lead all year.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin de Vallauris – Piste du Chalet – Chemin de Sophia Fournier (Biot)",
+      distance: 3.6,
+      elevation: 63,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop through the woods of the Brague park, as measured on the waymarked route (3.6 km, 63 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the waymarked loop leaves the Chemin de Vallauris in Biot, about 200 m from the Maison Coeur bus stop.",
+        "sequence": "From the start, follow the yellow waymarks along a dirt path through the woods for about 700 m to the Piste du Chalet. Follow this forest track for about 800 m, then an unnamed track for about 400 m and a short path of about 150 m. At about 2.1 km you join the Chemin de Sophia Fournier, a dirt track: follow it for about 1.3 km. The last 200 m follow the Chemin de Vallauris, a residential lane, back to the start.",
+        "switches": "Dirt path through the woods (0.7 km); Piste du Chalet (0.8 km); track and short path; Chemin de Sophia Fournier from about 2.1 km (1.3 km); last 200 m on the Chemin de Vallauris back to the start.",
+        "sources": [
+          {
+            "label": "Ville de Biot, Promenade des Colles (waymarked route, OpenStreetMap relation 2547666)",
+            "url": "https://www.openstreetmap.org/relation/2547666",
+            "authority": "Ville de Biot",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shaded forest track of the Piste du Chalet or the Chemin de Sophia Fournier in the Brague park): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from The Chemin de Vallauris in Biot, near the Maison Coeur bus stop, the start of the waymarked loop, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 9 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chemin de Vallauris, follow the yellow waymarks of the Promenade des Colles along the woodland path to the Piste du Chalet, then along the Chemin de Sophia Fournier and back on the Chemin de Vallauris.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 3.6 km loop, 63 m of climb, 1:00 h, between 59 m and 107 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 2547666, operator Ville de Biot)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ville de Biot, waymarked route “Promenade des Colles” (OpenStreetMap relation 2547666)",
+          "Département des Alpes-Maritimes, rules of the Parc naturel départemental de la Brague (order of 17 December 2019), art. 6: « Les chiens doivent porter un collier et être tenus en laisse toute l'année »",
+          "OpenStreetMap relation 2547666 «Promenade des Colles», operator Ville de Biot: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Near the start the route runs within a few metres of the D504 for about 40 m, and the last 200 m follow the Chemin de Vallauris, a residential lane: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Woodland paths and forest tracks",
+      shadeDescription: "Almost all in shade (more than nine-tenths of the walk) under the woods of the Brague park.",
+      terrainDescription: "A dirt path and then wide unpaved forest tracks, the Piste du Chalet and the Chemin de Sophia Fournier, wind through the woods of the Parc naturel départemental de la Brague above Biot. The climbs are short and gentle; only the last stretch is on a tarmac lane.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parc naturel départemental de la Brague’s rules require dogs to wear a collar and be on a lead all year (“tenus en laisse toute l'année”). The loop starts and ends on a residential lane close to the D504: clip the lead on before you reach the road.",
+      tips: "Start on the Chemin de Vallauris in Biot, about 200 m from the Maison Coeur bus stop: 3.6 km with 63 m of climb, 1:00 h as measured on the waymarked route. A short, shady loop for hot days.",
+      sourceLinks: [
+        { label: "Promenade des Colles (Ville de Biot)", url: "https://www.openstreetmap.org/relation/2547666" },
+        { label: "OpenStreetMap: Promenade des Colles", url: "https://www.openstreetmap.org/relation/2547666" },
+        { label: "Rules of the Parc naturel départemental de la Brague (PDF)", url: "https://departement06.fr/sites/default/files/media/downloads/dpt06-parcs-departementaux_reglement-brague.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.615785, lng: 7.083494, label: "The Chemin de Vallauris in Biot, near the Maison Coeur bus stop, the start of the waymarked loop" },
+      desc: "A short, shady loop through the woods of the Brague park at Biot, on a path, the Piste du Chalet and the Chemin de Sophia Fournier: 3.6 km, 1:00 h as measured on the waymarked route."
+    },
+    'provence-pointe-grenier-la-madrague': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier patrimonial de la Pointe Grenier”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 9336882 «Sentier patrimonial de la Pointe Grenier» (alt_name Sentier du littoral), operator Ville de Saint-Cyr-sur-Mer (yellow bar, local network), from La Madrague to the Pointe Grenier, linear, built as the same-path there-and-back; no figures are published, so the 1.9 km, 43 m and 0:30 h are measured by ORMA on the doubled line (drawn 1.81 km), between sea level and 31 m. Commune: Saint-Cyr-sur-Mer (Var). Protected areas: 70 m in the outer zone (aire d’adhésion) of the Parc national des Calanques, no dog rule. Roads: none; path (1.74 km) and 70 m of steps, partly on the Sentier du littoral de Saint-Cyr à Bandol. OSM: no mountain_hiking (T2). No cliff path in the ways or landmarks. Shade 38%. A coastal path, nature. Dog rule: none found; no municipal order was found for Saint-Cyr-sur-Mer.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Madrague – Sentier du littoral – Pointe Grenier (Saint-Cyr-sur-Mer)",
+      distance: 1.9,
+      elevation: 43,
+      hours: '0.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked Sentier patrimonial de la Pointe Grenier walked out and back from La Madrague to the Pointe Grenier, as measured on the waymarked route (1.9 km, 43 m of climb, 0:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Madrague in Saint-Cyr-sur-Mer, about 250 m from the Parking Hameau de la Madrague, where the waymarked route begins.",
+        "sequence": "From La Madrague, follow the yellow waymarks along a short gravel path and then, for about 130 m, the Sentier du littoral de Saint-Cyr à Bandol. Leave it on a dirt path and follow it for about 500 m to the Pointe Grenier, the end of the waymarked route, about 0.9 km from the start. Come back the same way.",
+        "switches": "Gravel path; Sentier du littoral de Saint-Cyr à Bandol (about 130 m); dirt path to the Pointe Grenier (about 0.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Ville de Saint-Cyr-sur-Mer, Sentier patrimonial de la Pointe Grenier (waymarked route, OpenStreetMap relation 9336882)",
+            "url": "https://www.openstreetmap.org/relation/9336882",
+            "authority": "Ville de Saint-Cyr-sur-Mer",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the coast path on the Pointe Grenier with the sea and the bay of La Madrague): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.9 km from La Madrague (Saint-Cyr-sur-Mer), about 250 m from the Parking Hameau de la Madrague, the start of the waymarked route, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 15 OSM ways along the published line, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From La Madrague, follow the yellow waymarks along the Sentier du littoral de Saint-Cyr à Bandol and then a dirt path out to the Pointe Grenier, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 1.9 km there and back, 43 m of climb, 0:30 h, between sea level and 31 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9336882, operator Ville de Saint-Cyr-sur-Mer)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ville de Saint-Cyr-sur-Mer, waymarked route “Sentier patrimonial de la Pointe Grenier” (OpenStreetMap relation 9336882)",
+          "OpenStreetMap relation 9336882 «Sentier patrimonial de la Pointe Grenier», operator Ville de Saint-Cyr-sur-Mer: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Coast path",
+      shadeDescription: "Some shade (about two-fifths of the walk); much of the path is open to the sun by the sea.",
+      terrainDescription: "A short gravel and dirt path, with a few steps, leaves La Madrague along the coast, briefly on the Sentier du littoral towards Bandol, and runs out to the Pointe Grenier, a headland just above the sea.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The path is short and close to the sea and the beach at La Madrague: keep your dog close where other walkers pass on the narrow coast path.",
+      tips: "Start at La Madrague, about 250 m from the Parking Hameau de la Madrague: 1.9 km with 43 m of climb, 0:30 h as measured on the waymarked route. Best outside the summer heat.",
+      sourceLinks: [
+        { label: "Sentier patrimonial de la Pointe Grenier (Ville de Saint-Cyr-sur-Mer)", url: "https://www.openstreetmap.org/relation/9336882" },
+        { label: "OpenStreetMap: Sentier patrimonial de la Pointe Grenier", url: "https://www.openstreetmap.org/relation/9336882" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.164776, lng: 5.692601, label: "La Madrague (Saint-Cyr-sur-Mer), about 250 m from the Parking Hameau de la Madrague, the start of the waymarked route" },
+      desc: "A short there-and-back on the coast path from La Madrague at Saint-Cyr-sur-Mer out to the Pointe Grenier: 1.9 km, 0:30 h as measured on the waymarked route."
+    },
+    'provence-notre-dame-de-consolation-jouques': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Chapelle Notre-Dame-de-Consolation”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 9517881 «Chapelle Notre-Dame-de-Consolation», operator Fédération française de la randonnée pédestre (PR, yellow bar on white, local network, roundtrip=no), from Jouques to the chapel; its description says it starts and ends on the GR9 (white and red waymarks) and gives 9 km (distance tag, taken as the there-and-back; the measured line is 10.0 km). No published page; the 10.0 km, 208 m and 3:00 h are measured by ORMA on the doubled line (drawn 9.98 km), between 268 m and 361 m. The line goes on past the chapel (km 2.6) for about 2.4 km to its end on the Chemin des Bourgades (about 5.0 km), where the walk turns round. Commune: Jouques (Bouches-du-Rhône). Protected areas: none on the line. Roads: no tertiary or bigger; 2.12 km of the Chemin des Bourgades (unclassified, about 1.06 km each way at the far end) and 560 m of the Chemin de Derrière l’Église (residential, tarmac, at the start): 2.68 km of 9.96 km (27%); the rest is track (6.58 km) and path (0.70 km). OSM: no mountain_hiking (T2). Shade 88%. Dog rule: none found; no municipal order was found for Jouques, and the Département des Bouches-du-Rhône’s estates guide has none.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Église Saint-Pierre – Notre-Dame de Consolation – Chemin des Bourgades (Jouques)",
+      distance: 10,
+      elevation: 208,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked Chapelle Notre-Dame-de-Consolation route walked out and back from Jouques past the chapel to its end on the Chemin des Bourgades, as measured on the waymarked route (10 km, 208 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the Église Saint-Pierre in Jouques, next to the Jouques - Église bus stop.",
+        "sequence": "From the Église Saint-Pierre, follow the Chemin de Derrière l’Église, a tarmac lane, for about 280 m, then a path for about 350 m. Carry on along a track for about 2 km to the chapel of Notre-Dame de Consolation, at about 2.6 km. Follow the Chemin Notre Dame de Consolation, a track, for about 1.3 km more, then the Chemin des Bourgades, a minor road, for about 1 km to the end of the waymarked route, about 5 km from the start. Come back the same way to Jouques.",
+        "switches": "Chemin de Derrière l’Église (280 m); path (350 m); track to Notre-Dame de Consolation (about 2.6 km); Chemin Notre Dame de Consolation track (1.3 km); Chemin des Bourgades to the end of the route (about 5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Chapelle Notre-Dame-de-Consolation (waymarked route, OpenStreetMap relation 9517881)",
+            "url": "https://www.openstreetmap.org/relation/9517881",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the chapel of Notre-Dame de Consolation with the track through the woods above Jouques): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The Église Saint-Pierre in Jouques (Jouques), the start of the waymarked route, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 21 OSM ways along the published line, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Église Saint-Pierre in Jouques, follow the PR waymarks (yellow bar), with the GR9’s white and red waymarks at the start as the route’s description says, along tracks to the chapel of Notre-Dame de Consolation, then on along the Chemin des Bourgades to the end of the route, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10 km there and back, 208 m of climb, 3:00 h, between 268 m and 361 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9517881, operator Fédération française de la randonnée pédestre)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Chapelle Notre-Dame-de-Consolation” (OpenStreetMap relation 9517881)",
+          "OpenStreetMap relation 9517881 «Chapelle Notre-Dame-de-Consolation», operator Fédération française de la randonnée pédestre: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The last kilometre out, and the first back, follows the Chemin des Bourgades, a minor road, and the walk starts on a tarmac lane in the village: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Tracks, a short path and a minor road",
+      shadeDescription: "Mostly shaded (nearly nine-tenths of the walk) along the tracks to the chapel and beyond.",
+      terrainDescription: "A lane and a short path leave the village of Jouques behind its church, then wide tracks climb gently to the chapel of Notre-Dame de Consolation. The route goes on along the Chemin Notre Dame de Consolation, a track, and ends on the Chemin des Bourgades, a minor road.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts in the village streets of Jouques and ends on a minor road: keep your dog on a lead at both ends.",
+      tips: "Start by the Église Saint-Pierre in Jouques: 10 km with 208 m of climb, 3:00 h as measured on the waymarked route. For a shorter walk you can turn round at the chapel. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Chapelle Notre-Dame-de-Consolation (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9517881" },
+        { label: "OpenStreetMap: Chapelle Notre-Dame-de-Consolation", url: "https://www.openstreetmap.org/relation/9517881" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.637665, lng: 5.635036, label: "The Église Saint-Pierre in Jouques (Jouques), the start of the waymarked route" },
+      desc: "A there-and-back from Jouques on shady tracks to the chapel of Notre-Dame de Consolation and on to the end of the waymarked route on the Chemin des Bourgades: 10 km, 3:00 h as measured on the waymarked route."
+    },
+    'provence-oratoire-de-malivert': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Oratoire de Malivert”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: a linear PR (blue bar) kept by the Fédération française de la randonnée pédestre, from the D10 car park to the Oratoire de Malivert (relation 9591726; its description calls it the way up to the Pic des Mouches on the GR9). Built as a same-path there-and-back: 4.48 km, 180 m of climb, 1:30 h measured by ORMA on the drawn line (4.45 km), between 593 m and 773 m. Commune: Vauvenargues (Bouches-du-Rhône). Protected areas: none on the line. Roads: none; track 3.64 km and path 0.80 km (ways in order: track 1.22 km, path 0.40 km, track 0.60 km round the turn, then the same back). OSM: no mountain_hiking (T2) on the line. Shade 70%. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Vauvenargues and no Département rule for this place.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Puits d’Auzon – Oratoire de Malivert (Vauvenargues)",
+      distance: 4.5,
+      elevation: 180,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked route from the D10 car park to the Oratoire de Malivert walked out and back on the same path, as measured on the waymarked route (4.5 km, 180 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking du Puits d’Auzon on the D10 near Vauvenargues, where the blue waymarks of the route begin.",
+        "sequence": "From the Parking du Puits d’Auzon, follow the blue waymarks along a track for about 1.2 km. A path then takes over for about 400 m, before a short stretch of track. After about 2.2 km you reach the wayside shrine of the Oratoire de Malivert, the end of the waymarked route. Turn round there and come back the same way, on the path and then the long track, to the car park.",
+        "switches": "Track with blue waymarks from the Parking du Puits d’Auzon (1.2 km); path (400 m); short track to the Oratoire de Malivert (about 2.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Oratoire de Malivert (waymarked route, OpenStreetMap relation 9591726)",
+            "url": "https://www.openstreetmap.org/relation/9591726",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the small stone shrine of the Oratoire de Malivert with the track and the hills of Vauvenargues around it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The Parking du Puits d’Auzon on the D10 (Vauvenargues), the route’s start, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 5 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking du Puits d’Auzon, follow the blue waymarks of the PR along the track, then up a path to the Oratoire de Malivert, and back the same way to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.5 km there and back, 180 m of climb, 1:30 h, between 593 m and 773 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9591726, operator Fédération française de la randonnée pédestre)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Oratoire de Malivert” (OpenStreetMap relation 9591726)",
+          "OpenStreetMap relation 9591726 «Oratoire de Malivert», operator Fédération française de la randonnée pédestre: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and a short path",
+      shadeDescription: "Mostly shaded (about 70% of the walk is under trees).",
+      terrainDescription: "A short, easy outing on wide tracks with a stretch of path in the middle, climbing gently from the D10 to a wayside shrine. Most of the way is under trees, and there is no road after the car park.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "There is no road after the car park, so this is an easy, quiet walk for a dog that is happy on tracks; keep it close near the car park on the D10.",
+      tips: "Start at the Parking du Puits d’Auzon on the D10: 4.5 km with 180 m of climb, 1:30 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Oratoire de Malivert (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9591726" },
+        { label: "OpenStreetMap: Oratoire de Malivert", url: "https://www.openstreetmap.org/relation/9591726" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.550404, lng: 5.672636, label: "The Parking du Puits d’Auzon on the D10 (Vauvenargues), the route’s start" },
+      desc: "A short there-and-back from the D10 near Vauvenargues on shaded tracks and a path to the wayside shrine of the Oratoire de Malivert: 4.5 km, 1:30 h as measured on the waymarked route."
+    },
+    'provence-garagai-de-cagoloup': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Col des Portes - Garagaï de Cagoloup”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: a linear PR (red bar) kept by the Fédération française de la randonnée pédestre, from the Col des Portes to the Garagaï de Cagoloup (relation 9610590). Built as a same-path there-and-back: 4.09 km, 347 m of climb, 2:15 h measured by ORMA on the drawn line (4.05 km), between 625 m and 972 m. Commune: Vauvenargues (Bouches-du-Rhône). Protected areas: none on the line. Roads: none on the line (path 4.05 km); the start touches the D10 (10 m within 6 m). OSM mountain_hiking (T2) on the whole line, 4.05 km both ways: caution line. Shade 37%. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Vauvenargues and no Département rule for this place.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col des Portes – Garagaï de Cagoloup (Vauvenargues)",
+      distance: 4.1,
+      elevation: 347,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked route from the Col des Portes to the Garagaï de Cagoloup walked out and back on the same path, as measured on the waymarked route (4.1 km, 347 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Col des Portes on the D10 above Vauvenargues, where the red waymarks of the route begin.",
+        "sequence": "From the Col des Portes, leave the D10 and follow the red waymarks up a mountain path. The path is the whole route: after about 2 km and some 350 m of climbing it reaches the Garagaï de Cagoloup, the end of the waymarked route. Turn round there and come back down the same path to the col.",
+        "switches": "Red waymarks from the Col des Portes up the mountain path; about 2 km to the Garagaï de Cagoloup; back down the same path.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Col des Portes - Garagaï de Cagoloup (waymarked route, OpenStreetMap relation 9610590)",
+            "url": "https://www.openstreetmap.org/relation/9610590",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the red-waymarked path climbing from the Col des Portes, with the view back over the col): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.1 km from The Col des Portes on the D10 (Vauvenargues), the route’s start, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 3 OSM ways along the published line, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col des Portes on the D10, follow the red waymarks of the PR up the mountain path to the Garagaï de Cagoloup, then back down the same way to the col.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.1 km there and back, 347 m of climb, 2:15 h, between 625 m and 972 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9610590, operator Fédération française de la randonnée pédestre)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Col des Portes - Garagaï de Cagoloup” (OpenStreetMap relation 9610590)",
+          "OpenStreetMap relation 9610590 «Col des Portes - Garagaï de Cagoloup», operator Fédération française de la randonnée pédestre: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","The whole path, about 4.1 km there and back, is mapped as a mountain path (T2): keep your dog close and take the rougher, steeper stretches slowly","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Mountain path",
+      shadeDescription: "Little shade: about a third of the path is under trees, the rest is open.",
+      terrainDescription: "A single mountain path climbs steadily from the Col des Portes, some 350 m in about 2 km, to the Garagaï de Cagoloup. It is mostly open, with patches of trees, and there is no road once you leave the col.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The start is on the D10 at the col: keep your dog on a lead until you are on the path. The climb is steady and partly rough, so it suits a fit dog.",
+      tips: "Start at the Col des Portes on the D10: 4.1 km with 347 m of climb, 2:15 h as measured on the waymarked route. Best on cool days outside summer. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Col des Portes - Garagaï de Cagoloup (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9610590" },
+        { label: "OpenStreetMap: Col des Portes - Garagaï de Cagoloup", url: "https://www.openstreetmap.org/relation/9610590" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.548299, lng: 5.665029, label: "The Col des Portes on the D10 (Vauvenargues), the route’s start" },
+      desc: "A steady climb on a red-waymarked mountain path from the Col des Portes to the Garagaï de Cagoloup and back: 4.1 km, 2:15 h as measured on the waymarked route."
+    },
+    'provence-boucle-des-bergers-allauch': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Boucle des Bergers”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route kept by the Département des Bouches-du-Rhône (blue bar, relation 9820164). Although named a “boucle”, the OSM line is linear; built as a same-path there-and-back: 3.15 km, 63 m of climb, 1:00 h measured by ORMA on the drawn line (3.12 km), between 323 m and 391 m. Commune: Allauch (Bouches-du-Rhône). Protected areas: none on the line. Roads: no tertiary or bigger; 40 m of service road; track 2.87 km (including the Chemin des Pradeaux, 0.52 km each way) and path 0.21 km. Pueg Auri (peak) at 0.73 km. OSM: no mountain_hiking (T2) on the line. Shade 58%. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Allauch and the Département’s estates guide has no dog rule here.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin des Pradeaux – Pueg Auri (Allauch)",
+      distance: 3.2,
+      elevation: 63,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked Boucle des Bergers, drawn in OSM as a single line, walked out and back on the same tracks, as measured on the waymarked route (3.2 km, 63 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Chemin des Pradeaux, about 250 m from the Parking du Parc above Allauch, where the blue waymarks of the Boucle des Bergers begin.",
+        "sequence": "Follow the blue waymarks along the Chemin des Pradeaux, a track, for about 500 m, then another track. After about 0.7 km a short path goes past the top of Pueg Auri. Gravel tracks and tracks then lead on to the end of the waymarked route at about 1.6 km. Turn round there and come back the same way, past Pueg Auri and down the Chemin des Pradeaux to the start.",
+        "switches": "Blue waymarks along the Chemin des Pradeaux (500 m); track; short path past Pueg Auri (0.7 km); gravel tracks to the end of the route (about 1.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, Boucle des Bergers (waymarked route, OpenStreetMap relation 9820164)",
+            "url": "https://www.openstreetmap.org/relation/9820164",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track over the low top of Pueg Auri with the hills above Allauch): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.2 km from The Chemin des Pradeaux near the Parking du Parc (Allauch), the route’s start, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chemin des Pradeaux near the Parking du Parc, follow the blue waymarks of the Boucle des Bergers along the track, up past Pueg Auri to the end of the route, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 3.2 km there and back, 63 m of climb, 1:00 h, between 323 m and 391 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9820164, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “Boucle des Bergers” (OpenStreetMap relation 9820164)",
+          "OpenStreetMap relation 9820164 «Boucle des Bergers», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks and a short path",
+      shadeDescription: "Over half in shade (about 58% of the walk is under trees).",
+      terrainDescription: "Wide, nearly level tracks in the hills above Allauch, with a short path over the low top of Pueg Auri. The climb is small, so it suits an easy hour with a young or older dog.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is almost all on wide tracks with very little climbing, good for an easy outing; keep your dog close near the start, where the Chemin des Pradeaux leaves the car parks.",
+      tips: "Start on the Chemin des Pradeaux near the Parking du Parc: 3.2 km with 63 m of climb, 1:00 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Boucle des Bergers (Département des Bouches-du-Rhône)", url: "https://www.openstreetmap.org/relation/9820164" },
+        { label: "OpenStreetMap: Boucle des Bergers", url: "https://www.openstreetmap.org/relation/9820164" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.368595, lng: 5.538399, label: "The Chemin des Pradeaux near the Parking du Parc (Allauch), the route’s start" },
+      desc: "A short, easy there-and-back on tracks in the hills above Allauch, past the top of Pueg Auri on the blue-waymarked Boucle des Bergers: 3.2 km, 1 h as measured on the waymarked route."
+    },
+    'provence-chateau-de-ners-allauch': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Boucle du Château de Ners”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route kept by the Département des Bouches-du-Rhône (blue bar, relation 9820253): a loop, 5.49 km, 137 m of climb, 1:45 h measured by ORMA on the drawn line (5.49 km), between 303 m and 427 m. Commune: Allauch (Bouches-du-Rhône). Protected areas: none on the line. Roads: none; track 2.99 km (including 0.52 km of the Chemin des Pradeaux) and path 2.49 km. OSM mountain_hiking (T2) 1.23 km (0.52 km from 0.21 km and 0.71 km from 2.73 km): caution line. No named landmark within 60 m of the line and no named place near the start: directions follow the waymarks, the ground types and the Chemin des Pradeaux. Shade 93%. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Allauch and the Département’s estates guide has no dog rule here.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Boucle du Château de Ners – Chemin des Pradeaux (Allauch)",
+      distance: 5.5,
+      elevation: 137,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop on the waymarked Boucle du Château de Ners, as measured on the waymarked route (5.5 km, 137 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the blue waymarks of the Boucle du Château de Ners begin, in the hills above Allauch.",
+        "sequence": "Follow the blue waymarks along a track for about 200 m, then up a rougher mountain path for about 500 m. An easier path carries on for about 1.3 km, then a gravel track and a short track. At about 2.7 km a second rough stretch of mountain path, about 700 m long, leads to a gravel track. At about 3.9 km you join the Chemin des Pradeaux, a track, for about 500 m; then leave it on tracks, the last 600 m on gravel, back to the start.",
+        "switches": "Blue waymarks: track (200 m); rough path (500 m); path (1.3 km); gravel track and track; rough path from about 2.7 km (700 m); gravel track; Chemin des Pradeaux from about 3.9 km (500 m); tracks back to the start.",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, Boucle du Château de Ners (waymarked route, OpenStreetMap relation 9820253)",
+            "url": "https://www.openstreetmap.org/relation/9820253",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shaded path of the Boucle du Château de Ners under the pines above Allauch): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.5 km from The start of the waymarked Boucle du Château de Ners (Allauch), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 13 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start of the Boucle du Château de Ners, follow its blue waymarks along tracks and up paths round the loop, then along the Chemin des Pradeaux and back on tracks to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.5 km loop, 137 m of climb, 1:45 h, between 303 m and 427 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9820253, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “Boucle du Château de Ners” (OpenStreetMap relation 9820253)",
+          "OpenStreetMap relation 9820253 «Boucle du Château de Ners», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","About 1.2 km, in two stretches, is mapped as a mountain path (T2): keep your dog close and take the rougher bits slowly","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths and tracks",
+      shadeDescription: "Almost all in shade (about 93% of the walk is under trees).",
+      terrainDescription: "A loop in the wooded hills above Allauch, about half on paths and half on tracks, with two short rougher stretches of mountain path. There are no roads on the way, and the trees give shade almost all round.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The loop is almost all under trees and away from roads, a good choice on warm days if you go early; the two rough stretches are short.",
+      tips: "Follow the blue waymarks from the start of the loop: 5.5 km with 137 m of climb, 1:45 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Boucle du Château de Ners (Département des Bouches-du-Rhône)", url: "https://www.openstreetmap.org/relation/9820253" },
+        { label: "OpenStreetMap: Boucle du Château de Ners", url: "https://www.openstreetmap.org/relation/9820253" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.367958, lng: 5.52859, label: "The start of the waymarked Boucle du Château de Ners (Allauch)" },
+      desc: "A shaded loop on paths and tracks in the hills above Allauch, with two short rough stretches: 5.5 km, 1:45 h as measured on the waymarked route."
+    },
+    'provence-calanque-des-eaux-salees': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “La calanque des Eaux Salées”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route kept by the Département des Bouches-du-Rhône (blue bar, relation 9853478; tagged roundtrip, distance 4 km, website: the Provence tourism PDF). The OSM line is a single line walked out and back on the same way: 4.15 km, 139 m of climb, 1:30 h measured by ORMA on the drawn line (4.11 km), between 25 m and 90 m. Communes: Carry-le-Rouet and Ensuès-la-Redonne (Bouches-du-Rhône). Protected areas: none on the line. Roads: none; track 2.49 km and path 1.62 km. OSM: no mountain_hiking (T2) on the line. No cliff path in the ways or landmarks, so no sea-cliff line. Coastal pine-wood walk, shade 98%. No named landmark along the line; start about 150 m from the Chapelle Notre-Dame-du-Rouet. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Carry-le-Rouet or Ensuès-la-Redonne and the Département’s estates guide has no dog rule here.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chapelle Notre-Dame-du-Rouet – Calanque des Eaux Salées (Carry-le-Rouet, Ensuès-la-Redonne)",
+      distance: 4.2,
+      elevation: 139,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked route towards the Calanque des Eaux Salées walked out and back on the same track and path, as measured on the waymarked route (4.2 km, 139 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start about 150 m from the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet, where the blue waymarks of the route begin; the bus stops Blanche - Clavet, Grand Pin and Le Rouet are about 400 m away.",
+        "sequence": "From near the Chapelle Notre-Dame-du-Rouet, follow the blue waymarks along a track for about 1.2 km. A gravel path then leads on for about 400 m to the end of the waymarked route, towards the Calanque des Eaux Salées. Turn round there and come back the same way, on the path and then the track, to the start.",
+        "switches": "Blue waymarks along a track from near the Chapelle Notre-Dame-du-Rouet (1.2 km); gravel path to the end of the route towards the Calanque des Eaux Salées (about 2.1 km); back the same way.",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, La calanque des Eaux Salées (waymarked route, OpenStreetMap relation 9853478)",
+            "url": "https://www.myprovence.fr/sites/default/files/poi/5593278/pdf_2021-07-30T124932000000itineraire-de-randonnee-sur-le-grand-sentier-la-cote-bleue-carry-calanques-des-eaux-salees.pdf",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path under the pines with the sea of the Côte Bleue near the Calanque des Eaux Salées): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.2 km from Near the Chapelle Notre-Dame-du-Rouet (Carry-le-Rouet), the route’s start, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 7 OSM ways along the published line, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From near the Chapelle Notre-Dame-du-Rouet, follow the blue waymarks along the track, then along a gravel path towards the Calanque des Eaux Salées, and back the same way to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.2 km there and back, 139 m of climb, 1:30 h, between 25 m and 90 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9853478, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “La calanque des Eaux Salées” (OpenStreetMap relation 9853478)",
+          "OpenStreetMap relation 9853478 «La calanque des Eaux Salées», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Provence tourism (myprovence.fr): route sheet «Carry – Calanque des Eaux Salées» on the Grand Sentier de la Côte Bleue (PDF), linked from the OSM relation",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Coastal track and path",
+      shadeDescription: "Almost all in shade (about 98% of the walk is under trees).",
+      terrainDescription: "A low coastal walk on a track and a gravel path, almost all under trees, from Carry-le-Rouet towards the Calanque des Eaux Salées. The climbs are short, between about 25 m and 90 m above the sea, and there are no roads on the way.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The track and path are wide and shaded with no roads, so this is an easy walk for most dogs; keep your dog close at the start near the chapel and the houses of Le Rouet.",
+      tips: "Start near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet: 4.2 km with 139 m of climb, 1:30 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "La calanque des Eaux Salées (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/sites/default/files/poi/5593278/pdf_2021-07-30T124932000000itineraire-de-randonnee-sur-le-grand-sentier-la-cote-bleue-carry-calanques-des-eaux-salees.pdf" },
+        { label: "OpenStreetMap: La calanque des Eaux Salées", url: "https://www.openstreetmap.org/relation/9853478" },
+        { label: "MyProvence: Carry – Calanque des Eaux Salées (PDF)", url: "https://www.myprovence.fr/sites/default/files/poi/5593278/pdf_2021-07-30T124932000000itineraire-de-randonnee-sur-le-grand-sentier-la-cote-bleue-carry-calanques-des-eaux-salees.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.333563, lng: 5.180582, label: "Near the Chapelle Notre-Dame-du-Rouet (Carry-le-Rouet), the route’s start" },
+      desc: "A shaded there-and-back on a track and a path from Carry-le-Rouet towards the Calanque des Eaux Salées on the Côte Bleue: 4.2 km, 1:30 h as measured on the waymarked route."
+    },
+    'provence-sentier-botanique-roseliere-sausset': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier botanique Roselière”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route kept by the Département des Bouches-du-Rhône (relation 9859075; tagged roundtrip, distance 2.3 km, website: Provence tourism page). A loop: 2.09 km, 45 m of climb, 0:45 h measured by ORMA on the drawn line (2.09 km), between 10 m and 48 m. Commune: Sausset-les-Pins (Bouches-du-Rhône). Protected areas: none on the line. Roads: none; track 2.10 km (the Sentier Botanique for 0.20 km at the start and 0.97 km at the end). OSM: no mountain_hiking (T2) on the line. A botanical nature trail round a reed bed (roselière), in scope as a wetland nature trail; no cliff path in the ways or landmarks, so no sea-cliff line. Shade 70%. No waymark colour in OSM. No named landmark along the line; nearest named places are bus stops 360–470 m away. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Sausset-les-Pins and the Département’s estates guide has no dog rule here.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sentier botanique de la Roselière (Sausset-les-Pins)",
+      distance: 2.1,
+      elevation: 45,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop on the waymarked Sentier botanique de la Roselière, as measured on the waymarked route (2.1 km, 45 m of climb, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins; the Rolland Garros bus stops are about 400 m away.",
+        "sequence": "Follow the Sentier Botanique, a fine gravel track, for about 200 m, then carry on along an unnamed track for about 900 m round the far side of the loop. At about 1.1 km you are back on the Sentier Botanique, which brings you round, in about 1 km, to the start.",
+        "switches": "Sentier Botanique (200 m); track round the far side (900 m); Sentier Botanique from about 1.1 km back to the start.",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, Sentier botanique Roselière (waymarked route, OpenStreetMap relation 9859075)",
+            "url": "https://www.myprovence.fr/circuits/randonnees/sausset-les-pins/149391-sentier-botanique-la-roseliere",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the botanical trail beside the reed bed at Sausset-les-Pins): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.1 km from The start of the Sentier botanique de la Roselière (Sausset-les-Pins), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 8 OSM ways along the published line, 2.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start of the Sentier botanique de la Roselière, follow the Sentier Botanique track, then along the track round the loop and back on the Sentier Botanique to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 2.1 km loop, 45 m of climb, 0:45 h, between 10 m and 48 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9859075, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “Sentier botanique Roselière” (OpenStreetMap relation 9859075)",
+          "OpenStreetMap relation 9859075 «Sentier botanique Roselière», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Provence tourism (myprovence.fr): page «Sentier botanique la Roselière» (Sausset-les-Pins), linked from the OSM relation",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Nature-trail tracks",
+      shadeDescription: "Mostly shaded (about 70% of the walk is under trees).",
+      terrainDescription: "A short, almost level botanical trail on wide tracks round a reed bed at Sausset-les-Pins. It is all off road and mostly under trees.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "A short, level loop that suits a young or older dog; keep it close by the reed bed, where wildlife shelters.",
+      tips: "Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins: 2.1 km with 45 m of climb, 0:45 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Sentier botanique Roselière (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/circuits/randonnees/sausset-les-pins/149391-sentier-botanique-la-roseliere" },
+        { label: "OpenStreetMap: Sentier botanique Roselière", url: "https://www.openstreetmap.org/relation/9859075" },
+        { label: "MyProvence: Sentier botanique la Roselière", url: "https://www.myprovence.fr/circuits/randonnees/sausset-les-pins/149391-sentier-botanique-la-roseliere" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.335958, lng: 5.090667, label: "The start of the Sentier botanique de la Roselière (Sausset-les-Pins)" },
+      desc: "A short, nearly level loop on the botanical trail round the reed bed at Sausset-les-Pins: 2.1 km, 45 min as measured on the waymarked route."
+    },
+    'provence-crepon-rocaledes-saint-mitre': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Provence batch 5, Randoxygène and waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Du Crépon aux Rocalèdes”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route kept by the Département des Bouches-du-Rhône (blue bar, relation 9902510; tagged roundtrip, distance 7.0 km, website: the Provence tourism route PDF; its description mentions the forest, a canal lined with reeds and hillside views). A loop: 6.06 km, 124 m of climb, 1:45 h measured by ORMA on the drawn line (6.06 km), between 20 m and 102 m. Commune: Saint-Mitre-les-Remparts (Bouches-du-Rhône). Protected areas: none on the line. Roads: tertiary 220 m (Rue Bellefont 170 m, Rue Irénée Sabatier 50 m); residential 1.46 km (Boulevard Louis Aragon, Boulevard Clovis Hugues, Rue du Clos, Rue Irénée Sabatier, Boulevard du Moulin, Chemin du Crépon and short bits), all between km 3.9 and 5.6 through the village; 1.68 km of 6.05 km (28%) on streets; the rest path 3.97 km and track 0.40 km. OSM: no mountain_hiking (T2) on the line. Village gates Porte Sud and Porte Nord passed at 4.7–4.9 km. Shade 21%. No named place near the start. No flocks or pastoral zone in the facts. Dog rule: none found; no municipal order for Saint-Mitre-les-Remparts and the Département’s estates guide has no dog rule here.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Mitre-les-Remparts – Porte Sud – Porte Nord – Chemin du Crépon (Saint-Mitre-les-Remparts)",
+      distance: 6.1,
+      elevation: 124,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop on the waymarked Du Crépon aux Rocalèdes route, as measured on the waymarked route (6.1 km, 124 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the blue waymarks of the Du Crépon aux Rocalèdes route begin, outside the village of Saint-Mitre-les-Remparts.",
+        "sequence": "Follow the blue waymarks along a path for about 1.1 km, then a short track. A long path of about 2.2 km follows, then a short track and a path. At about 3.9 km you reach the village streets: along the Boulevard Louis Aragon, the Boulevard Clovis Hugues and the Rue du Clos, then the Rue Bellefont past the Porte Sud and the Porte Nord of the walled village of Saint-Mitre-les-Remparts (about 4.7–4.9 km). Carry on along the Rue Irénée Sabatier, the Boulevard du Moulin and the Chemin du Crépon, then the last 500 m on a path back to the start.",
+        "switches": "Blue waymarks: path (1.1 km); short track; path (2.2 km); track and path; village streets from about 3.9 km (Boulevard Louis Aragon, Boulevard Clovis Hugues, Rue du Clos); Rue Bellefont past the Porte Sud and Porte Nord (4.7–4.9 km); Rue Irénée Sabatier, Boulevard du Moulin, Chemin du Crépon; path back to the start (500 m).",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, Du Crépon aux Rocalèdes (waymarked route, OpenStreetMap relation 9902510)",
+            "url": "https://www.myprovence.fr/document/itineraires-de-randonnees/topo-rando-saint-mitre-crepon.pdf",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the woods near Saint-Mitre-les-Remparts, or the reed-lined canal the route description mentions): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from The start of the waymarked Du Crépon aux Rocalèdes route (Saint-Mitre-les-Remparts), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 26 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start of the route, follow the blue waymarks along paths through the woods to the village, then through Saint-Mitre-les-Remparts past the Porte Sud and Porte Nord, down the Chemin du Crépon and back along a path to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 6.1 km loop, 124 m of climb, 1:45 h, between 20 m and 102 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9902510, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “Du Crépon aux Rocalèdes” (OpenStreetMap relation 9902510)",
+          "OpenStreetMap relation 9902510 «Du Crépon aux Rocalèdes», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Provence tourism (myprovence.fr): route sheet «Saint-Mitre – Crépon» (PDF), linked from the OSM relation",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","About 1.7 km goes through the village streets of Saint-Mitre-les-Remparts, including about 170 m of the busier Rue Bellefont: keep your dog on a short lead there and watch for cars","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Paths, short tracks and village streets",
+      shadeDescription: "Little shade (about a fifth of the walk is under trees).",
+      terrainDescription: "The first 3.9 km are on paths and short tracks; the route’s own description speaks of the calm of the forest, a canal lined with reeds and views along the hillside. The return crosses the walled village of Saint-Mitre-les-Remparts through its old gates, then follows the Chemin du Crépon and a last path to the start.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Most of the walk is on paths, but about 1.7 km crosses the village of Saint-Mitre-les-Remparts: keep your dog on a lead from the Boulevard Louis Aragon to the end of the Chemin du Crépon.",
+      tips: "Start where the blue waymarks begin outside Saint-Mitre-les-Remparts: 6.1 km with 124 m of climb, 1:45 h as measured on the waymarked route. Best outside summer, as the path is mostly open. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      sourceLinks: [
+        { label: "Du Crépon aux Rocalèdes (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/document/itineraires-de-randonnees/topo-rando-saint-mitre-crepon.pdf" },
+        { label: "OpenStreetMap: Du Crépon aux Rocalèdes", url: "https://www.openstreetmap.org/relation/9902510" },
+        { label: "MyProvence: Saint-Mitre-les-Remparts, Du Crépon aux Rocalèdes (PDF)", url: "https://www.myprovence.fr/document/itineraires-de-randonnees/topo-rando-saint-mitre-crepon.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.462085, lng: 5.009674, label: "The start of the waymarked Du Crépon aux Rocalèdes route (Saint-Mitre-les-Remparts)" },
+      desc: "A loop on paths near Saint-Mitre-les-Remparts, back through the walled village past its old gates and down the Chemin du Crépon: 6.1 km, 1:45 h as measured on the waymarked route."
     }
   };
 

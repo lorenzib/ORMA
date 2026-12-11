@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pie-martin-tourrettes",
+  "distanceKm": 7.8,
+  "ascentM": 450,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 416
+    },
+    {
+      "km": 0.6,
+      "elev": 439
+    },
+    {
+      "km": 1.2,
+      "elev": 502
+    },
+    {
+      "km": 1.8,
+      "elev": 533
+    },
+    {
+      "km": 2.4,
+      "elev": 578
+    },
+    {
+      "km": 3,
+      "elev": 699
+    },
+    {
+      "km": 3.5,
+      "elev": 757
+    },
+    {
+      "km": 4.1,
+      "elev": 823
+    },
+    {
+      "km": 4.3,
+      "elev": 830
+    },
+    {
+      "km": 4.7,
+      "elev": 796
+    },
+    {
+      "km": 5.2,
+      "elev": 738
+    },
+    {
+      "km": 5.8,
+      "elev": 660
+    },
+    {
+      "km": 6.5,
+      "elev": 524
+    },
+    {
+      "km": 7,
+      "elev": 459
+    },
+    {
+      "km": 7.6,
+      "elev": 414
+    },
+    {
+      "km": 7.8,
+      "elev": 416
+    }
+  ]
+}

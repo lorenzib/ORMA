@@ -12157,6 +12157,18 @@
         "highPoint": 1204
       }
     },
+    "provence-boucle-des-bergers-allauch": {
+      "highPoint": 390,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 390
+      }
+    },
     "provence-cabredor-les-arcs": {
       "highPoint": 170,
       "snow": {
@@ -12167,6 +12179,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 170
+      }
+    },
+    "provence-calanque-des-eaux-salees": {
+      "highPoint": 90,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 90
       }
     },
     "provence-cales-lamanon": {
@@ -12229,6 +12253,18 @@
         "highPoint": 444
       }
     },
+    "provence-chapelle-saint-jean-villars": {
+      "highPoint": 757,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 757
+      }
+    },
     "provence-chapelle-saint-probace-tourves": {
       "highPoint": 507,
       "snow": {
@@ -12239,6 +12275,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "provence-chateau-de-ners-allauch": {
+      "highPoint": 427,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 427
       }
     },
     "provence-chateau-de-tourris": {
@@ -12339,6 +12387,20 @@
         "highPoint": 391
       }
     },
+    "provence-col-d-anelle-saint-etienne-de-tinee": {
+      "highPoint": 1794,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1794
+      }
+    },
     "provence-col-de-coursegoules": {
       "highPoint": 1417,
       "snow": {
@@ -12373,6 +12435,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1152
+      }
+    },
+    "provence-crepon-rocaledes-saint-mitre": {
+      "highPoint": 103,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 103
       }
     },
     "provence-dalle-a-empreintes-viens": {
@@ -12483,6 +12557,18 @@
         "highPoint": 552
       }
     },
+    "provence-garagai-de-cagoloup": {
+      "highPoint": 968,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 968
+      }
+    },
     "provence-gorges-du-caramy-tourves": {
       "highPoint": 506,
       "snow": {
@@ -12505,6 +12591,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 775
+      }
+    },
+    "provence-grand-palier-lieuche": {
+      "highPoint": 1140,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1140
       }
     },
     "provence-grande-pinede-saint-etienne-du-gres": {
@@ -12615,6 +12713,18 @@
         "highPoint": 332
       }
     },
+    "provence-mairise-libre": {
+      "highPoint": 973,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 973
+      }
+    },
     "provence-massif-du-defends-eyguieres": {
       "highPoint": 300,
       "snow": {
@@ -12637,6 +12747,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 707
+      }
+    },
+    "provence-mont-chauve-aspremont": {
+      "highPoint": 829,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 829
       }
     },
     "provence-mont-d-auvare-croix-sur-roudoule": {
@@ -12749,6 +12871,18 @@
         "highPoint": 313
       }
     },
+    "provence-notre-dame-de-consolation-jouques": {
+      "highPoint": 361,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 361
+      }
+    },
     "provence-notre-dame-du-chateau": {
       "highPoint": 126,
       "snow": {
@@ -12773,6 +12907,18 @@
         "highPoint": 513
       }
     },
+    "provence-oratoire-de-malivert": {
+      "highPoint": 773,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 773
+      }
+    },
     "provence-pelenc-moissac": {
       "highPoint": 581,
       "snow": {
@@ -12783,6 +12929,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 581
+      }
+    },
+    "provence-pie-martin-tourrettes": {
+      "highPoint": 830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 830
       }
     },
     "provence-plateau-de-briasq-escragnolles": {
@@ -12807,6 +12965,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1265
+      }
+    },
+    "provence-pointe-grenier-la-madrague": {
+      "highPoint": 32,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 32
       }
     },
     "provence-pointe-siricocca-sainte-agnes": {
@@ -12843,6 +13013,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 102
+      }
+    },
+    "provence-promenade-des-colles-biot": {
+      "highPoint": 108,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 108
       }
     },
     "provence-quatre-freres-decouverte": {
@@ -12891,6 +13073,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 688
+      }
+    },
+    "provence-sentier-botanique-roseliere-sausset": {
+      "highPoint": 51,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 51
+      }
+    },
+    "provence-sentier-de-la-brague-valbonne": {
+      "highPoint": 213,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 213
       }
     },
     "provence-sentier-des-aiguiers": {
@@ -13038,6 +13244,22 @@
         ],
         "likelihood": "occasional",
         "highPoint": 755
+      }
+    },
+    "provence-tournairet-granges-de-la-brasque": {
+      "highPoint": 2048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2048
       }
     },
     "provence-val-de-siagne-le-tignet": {

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tournairet-granges-de-la-brasque",
+  "distanceKm": 9.5,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1699
+    },
+    {
+      "km": 0.7,
+      "elev": 1832
+    },
+    {
+      "km": 1.5,
+      "elev": 1970
+    },
+    {
+      "km": 2.2,
+      "elev": 2019
+    },
+    {
+      "km": 2.4,
+      "elev": 2048
+    },
+    {
+      "km": 2.9,
+      "elev": 1983
+    },
+    {
+      "km": 3.6,
+      "elev": 1856
+    },
+    {
+      "km": 4.4,
+      "elev": 1731
+    },
+    {
+      "km": 5.1,
+      "elev": 1647
+    },
+    {
+      "km": 5.3,
+      "elev": 1646
+    },
+    {
+      "km": 5.7,
+      "elev": 1711
+    },
+    {
+      "km": 6.5,
+      "elev": 1732
+    },
+    {
+      "km": 7.1,
+      "elev": 1702
+    },
+    {
+      "km": 7.9,
+      "elev": 1675
+    },
+    {
+      "km": 8.6,
+      "elev": 1684
+    },
+    {
+      "km": 9.3,
+      "elev": 1691
+    },
+    {
+      "km": 9.5,
+      "elev": 1699
+    }
+  ]
+}

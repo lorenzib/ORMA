@@ -8689,6 +8689,150 @@
       "quote": "Départ : Au départ de Mandelieu-la-Napoule, RD 92 - parking du grand Duc (290 m) · Distance : 6 km · Dénivelée : +220 m · Durée : 2 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T12:00:00.000Z"
+    },
+    "provence-grand-palier-lieuche": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Grand Palier",
+      "quote": "Départ : Au départ de Lieuche (880 m) · Dénivelée : +360 m · Durée : 3 heures · Niveau : Moyenne · Période conseillée : Avril à novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-chapelle-saint-jean-villars": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Chapelle Saint-Jean",
+      "quote": "Départ : Au départ de Villars-sur-Var (415 m) · Dénivelée : +380 m · Durée : 2 heures 30 · Niveau : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-mairise-libre": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit de Libre",
+      "quote": "Départ : Au départ de Breil-sur-Roya, hameau de Libre (480 m) · Dénivelée : +500 m · Durée : 3 heures · Niveau : Moyenne · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-pie-martin-tourrettes": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit de Pié Martin",
+      "quote": "Distance : 7,5 km · Dénivelée : +450 m · Durée : 3 heures · Niveau : Randonnée moyenne",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-tournairet-granges-de-la-brasque": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-tournairet",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Tournairet",
+      "quote": "Dénivelée : +520 m · Durée : 4 heures · Niveau : Randonnée moyenne · Période conseillée : Juin à Octobre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-col-d-anelle-saint-etienne-de-tinee": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Bois d’Anelle",
+      "quote": "Dénivelée : +630 m · Durée : 4 heures · Niveau : Randonnée moyenne · Période conseillée : Mai à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-mont-chauve-aspremont": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour du Mont Chauve",
+      "quote": "Distance : 8,4 km · Dénivelée : +460 m · Durée : 3 heures",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-sentier-de-la-brague-valbonne": {
+      "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+      "publisher": "Ville de Valbonne Sophia Antipolis",
+      "name": "Découverte de la Brague",
+      "quote": "Itinéraire balisé «Découverte de la Brague» · Ville de Valbonne Sophia Antipolis · OpenStreetMap relation 2352718",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-promenade-des-colles-biot": {
+      "url": "https://www.openstreetmap.org/relation/2547666",
+      "publisher": "Ville de Biot",
+      "name": "Promenade des Colles",
+      "quote": "Itinéraire balisé «Promenade des Colles» · Ville de Biot · OpenStreetMap relation 2547666",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-pointe-grenier-la-madrague": {
+      "url": "https://www.openstreetmap.org/relation/9336882",
+      "publisher": "Ville de Saint-Cyr-sur-Mer",
+      "name": "Sentier patrimonial de la Pointe Grenier",
+      "quote": "Itinéraire balisé «Sentier patrimonial de la Pointe Grenier» · Ville de Saint-Cyr-sur-Mer · OpenStreetMap relation 9336882",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-notre-dame-de-consolation-jouques": {
+      "url": "https://www.openstreetmap.org/relation/9517881",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Chapelle Notre-Dame-de-Consolation",
+      "quote": "Itinéraire balisé «Chapelle Notre-Dame-de-Consolation» · Fédération française de la randonnée pédestre · OpenStreetMap relation 9517881",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-oratoire-de-malivert": {
+      "url": "https://www.openstreetmap.org/relation/9591726",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Oratoire de Malivert",
+      "quote": "Itinéraire balisé «Oratoire de Malivert» · Fédération française de la randonnée pédestre · OpenStreetMap relation 9591726",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-garagai-de-cagoloup": {
+      "url": "https://www.openstreetmap.org/relation/9610590",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Col des Portes - Garagaï de Cagoloup",
+      "quote": "Itinéraire balisé «Col des Portes - Garagaï de Cagoloup» · Fédération française de la randonnée pédestre · OpenStreetMap relation 9610590",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-boucle-des-bergers-allauch": {
+      "url": "https://www.openstreetmap.org/relation/9820164",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "Boucle des Bergers",
+      "quote": "Itinéraire balisé «Boucle des Bergers» · Département des Bouches-du-Rhône · OpenStreetMap relation 9820164",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-chateau-de-ners-allauch": {
+      "url": "https://www.openstreetmap.org/relation/9820253",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "Boucle du Château de Ners",
+      "quote": "Itinéraire balisé «Boucle du Château de Ners» · Département des Bouches-du-Rhône · OpenStreetMap relation 9820253",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-calanque-des-eaux-salees": {
+      "url": "https://www.myprovence.fr/sites/default/files/poi/5593278/pdf_2021-07-30T124932000000itineraire-de-randonnee-sur-le-grand-sentier-la-cote-bleue-carry-calanques-des-eaux-salees.pdf",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "La calanque des Eaux Salées",
+      "quote": "Itinéraire balisé «La calanque des Eaux Salées» · Département des Bouches-du-Rhône · OpenStreetMap relation 9853478",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-sentier-botanique-roseliere-sausset": {
+      "url": "https://www.myprovence.fr/circuits/randonnees/sausset-les-pins/149391-sentier-botanique-la-roseliere",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "Sentier botanique Roselière",
+      "quote": "Itinéraire balisé «Sentier botanique Roselière» · Département des Bouches-du-Rhône · OpenStreetMap relation 9859075",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "provence-crepon-rocaledes-saint-mitre": {
+      "url": "https://www.myprovence.fr/document/itineraires-de-randonnees/topo-rando-saint-mitre-crepon.pdf",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "Du Crépon aux Rocalèdes",
+      "quote": "Itinéraire balisé «Du Crépon aux Rocalèdes» · Département des Bouches-du-Rhône · OpenStreetMap relation 9902510",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

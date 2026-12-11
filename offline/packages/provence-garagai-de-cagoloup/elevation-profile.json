@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-garagai-de-cagoloup",
+  "distanceKm": 4.1,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 625
+    },
+    {
+      "km": 0.3,
+      "elev": 660
+    },
+    {
+      "km": 0.6,
+      "elev": 730
+    },
+    {
+      "km": 0.9,
+      "elev": 792
+    },
+    {
+      "km": 1.2,
+      "elev": 866
+    },
+    {
+      "km": 1.5,
+      "elev": 897
+    },
+    {
+      "km": 1.9,
+      "elev": 949
+    },
+    {
+      "km": 2,
+      "elev": 968
+    },
+    {
+      "km": 2.2,
+      "elev": 949
+    },
+    {
+      "km": 2.5,
+      "elev": 897
+    },
+    {
+      "km": 2.8,
+      "elev": 871
+    },
+    {
+      "km": 3.1,
+      "elev": 797
+    },
+    {
+      "km": 3.4,
+      "elev": 732
+    },
+    {
+      "km": 3.7,
+      "elev": 661
+    },
+    {
+      "km": 4,
+      "elev": 625
+    },
+    {
+      "km": 4.1,
+      "elev": 625
+    }
+  ]
+}

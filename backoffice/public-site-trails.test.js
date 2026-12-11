@@ -700,8 +700,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 1110 and 1108 with more walks in Provence & Côte d’Azur, from
     // the Département des Alpes-Maritimes’ Randoxygène network in the hills
     // behind the Riviera and the upper valleys.
-    expect(catalogue).toHaveLength(1110);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1108);
+    // Then 1128 and 1126 with more walks in Provence & Côte d’Azur:
+    // Randoxygène walks in the Alpes-Maritimes and waymarked routes in the
+    // hills and on the coast of the Bouches-du-Rhône, the Var and the Pays
+    // de Grasse.
+    expect(catalogue).toHaveLength(1128);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1126);
   });
 
   test('requires the artwork the public trail page needs',()=>{

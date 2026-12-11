@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tournairet-granges-de-la-brasque",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 520,
+    "highestPointM": 2048,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.009181,
+    "lng": 7.250765,
+    "label": "The holiday camps at the Granges de la Brasque (Lantosque), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "About 0.7 km, on the GR5 just after the start, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly.",
+    "The last 2.5 km follow the M 332, the flat forest road back via the Plan d’Utelle: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tournairet loop from the Granges de la Brasque": "Anello del Tournairet dalle Granges de la Brasque",
+    "The holiday camps at the Granges de la Brasque (Lantosque), the published start": "Le colonie estive alle Granges de la Brasque (Lantosque), la partenza pubblicata",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "About 0.7 km, on the GR5 just after the start, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly.": "Circa 0,7 km, sul GR5 subito dopo la partenza, sono segnati come sentiero di montagna (T2): tieni il cane vicino e affronta con calma i tratti più ripidi.",
+    "The last 2.5 km follow the M 332, the flat forest road back via the Plan d’Utelle: keep your dog on a short lead there and watch for cars.": "Gli ultimi 2,5 km seguono la M 332, la strada forestale in piano del ritorno per il Plan d’Utelle: lì tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}

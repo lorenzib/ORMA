@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-promenade-des-colles-biot",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 63,
+    "highestPointM": 108,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 43.615785,
+    "lng": 7.083494,
+    "label": "The Chemin de Vallauris in Biot, near the Maison Coeur bus stop, the start of the waymarked loop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "Near the start the route runs within a few metres of the D504 for about 40 m, and the last 200 m follow the Chemin de Vallauris, a residential lane: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Promenade des Colles loop from the Chemin de Vallauris": "Anello della Promenade des Colles dal Chemin de Vallauris",
+    "The Chemin de Vallauris in Biot, near the Maison Coeur bus stop, the start of the waymarked loop": "Il Chemin de Vallauris a Biot, vicino alla fermata del bus Maison Coeur, l’inizio dell’anello segnato",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "Near the start the route runs within a few metres of the D504 for about 40 m, and the last 200 m follow the Chemin de Vallauris, a residential lane: keep your dog on a short lead there and watch for cars.": "Vicino alla partenza il percorso passa a pochi metri dalla D504 per circa 40 m, e gli ultimi 200 m seguono il Chemin de Vallauris, una stradina residenziale: lì tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}
