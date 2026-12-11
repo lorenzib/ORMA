@@ -8969,6 +8969,38 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "casentino-255-fiumari-san-paolo-in-alpe": {
+      "url": "https://www.openstreetmap.org/relation/4036918",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi, Club Alpino Italiano (section of Ravenna) and the Comune di Santa Sofia, on OpenStreetMap",
+      "name": "255 Fiumari – San Paolo in Alpe",
+      "quote": "OSM route 255 · from Fiumari to San Paolo in Alpe · operator CAI Ravenna · distance 2.6 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "casentino-243-campigna-rifugio-villaneta": {
+      "url": "https://www.openstreetmap.org/relation/4036916",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi, Club Alpino Italiano (section of Ravenna) and the Comune di Santa Sofia, on OpenStreetMap",
+      "name": "243 Campigna – Percorso 245",
+      "quote": "OSM route 243 · from Campigna to Percorso 245 · operator CAI Ravenna · distance 3.5 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "casentino-289-tre-faggi-poggio-palaio": {
+      "url": "https://www.openstreetmap.org/relation/4036923",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi, Club Alpino Italiano (section of Ravenna) and the Comune di Santa Sofia, on OpenStreetMap",
+      "name": "289 Tre Faggi – Sentiero 253",
+      "quote": "OSM route 289 · from Tre Faggi to Sentiero 253 · operator Parco delle Foreste Casentinesi · distance 4.4 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "casentino-271-gorgomaggio-poggio-montironi": {
+      "url": "https://www.openstreetmap.org/relation/4040668",
+      "publisher": "Parco Nazionale delle Foreste Casentinesi, Club Alpino Italiano (section of Ravenna) and the Comune di Santa Sofia, on OpenStreetMap",
+      "name": "271 Spescia – Poggio Montironi",
+      "quote": "OSM route 271 · from Spescia to Sentiero 301 (Poggio Montironi) · operator Comune di Santa Sofia · distance 6.4 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
     }
   }
 }

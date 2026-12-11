@@ -2650,6 +2650,66 @@
       }
     },
     {
+      "id": "casentino-243-campigna-rifugio-villaneta",
+      "approvedReviewId": "orma-route-map-casentino-243-campigna-rifugio-villaneta",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-243-campigna-rifugio-villaneta-route-map.jpg",
+        "heroImage": "images/trails/casentino-243-campigna-rifugio-villaneta-route-map.jpg",
+        "imageAlt": "Route map of From Campigna along CAI path 243 past the Villaneta and Ballatoio huts to Le Cullacce: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-255-fiumari-san-paolo-in-alpe",
+      "approvedReviewId": "orma-route-map-casentino-255-fiumari-san-paolo-in-alpe",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-255-fiumari-san-paolo-in-alpe-route-map.jpg",
+        "heroImage": "images/trails/casentino-255-fiumari-san-paolo-in-alpe-route-map.jpg",
+        "imageAlt": "Route map of From Fiumari up CAI path 255 to the abandoned village of San Paolo in Alpe: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-271-gorgomaggio-poggio-montironi",
+      "approvedReviewId": "orma-route-map-casentino-271-gorgomaggio-poggio-montironi",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-271-gorgomaggio-poggio-montironi-route-map.jpg",
+        "heroImage": "images/trails/casentino-271-gorgomaggio-poggio-montironi-route-map.jpg",
+        "imageAlt": "Route map of From Gorgomaggio near Spescia up path 271 through the woods to the Poggio Montironi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "casentino-289-tre-faggi-poggio-palaio",
+      "approvedReviewId": "orma-route-map-casentino-289-tre-faggi-poggio-palaio",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/casentino-289-tre-faggi-poggio-palaio-route-map.jpg",
+        "heroImage": "images/trails/casentino-289-tre-faggi-poggio-palaio-route-map.jpg",
+        "imageAlt": "Route map of From the Passo dei Tre Faggi up park path 289 past Secchiete to the Poggio Palaio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
       "approvedReviewId": "orma-route-map-castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
       "approvedAt": "2026-12-10T21:00:00.000Z",

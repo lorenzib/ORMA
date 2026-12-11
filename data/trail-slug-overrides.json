@@ -5138,6 +5138,26 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "casentino-255-fiumari-san-paolo-in-alpe": {
+      "name": "From Fiumari up CAI path 255 to the abandoned village of San Paolo in Alpe",
+      "slug": "fiumari-sentiero-255-san-paolo-in-alpe",
+      "gloss": "CAI path 255 in the Foreste Casentinesi National Park, from the car park at Fiumari in the upper Bidente valley up a mountain path past Campodonatino to the abandoned mountain village of San Paolo in Alpe and its church, and back the same way"
+    },
+    "casentino-243-campigna-rifugio-villaneta": {
+      "name": "From Campigna along CAI path 243 past the Villaneta and Ballatoio huts to Le Cullacce",
+      "slug": "campigna-sentiero-243-villaneta-ballatoio",
+      "gloss": "CAI path 243 in the Foreste Casentinesi National Park, from Campigna and its forest museum through the old fir and beech forest past the Villaneta and Ballatoio huts and the Fonte del Raggio to Le Cullacce, and back the same way"
+    },
+    "casentino-289-tre-faggi-poggio-palaio": {
+      "name": "From the Passo dei Tre Faggi up park path 289 past Secchiete to the Poggio Palaio",
+      "slug": "passo-dei-tre-faggi-sentiero-289-poggio-palaio",
+      "gloss": "park path 289 of the Foreste Casentinesi National Park, from the Passo dei Tre Faggi on the road between Corniolo and Campigna up tracks and a mountain path past the old farmsteads of Il Poderone and Secchiete to the Poggio Palaio, and back the same way"
+    },
+    "casentino-271-gorgomaggio-poggio-montironi": {
+      "name": "From Gorgomaggio near Spescia up path 271 through the woods to the Poggio Montironi",
+      "slug": "santa-sofia-spescia-sentiero-271-poggio-montironi",
+      "gloss": "path 271 in the Foreste Casentinesi National Park, from Gorgomaggio near the hamlet of Spescia above Santa Sofia up woodland tracks and a mountain path past a chapel and Alpicella to a viewpoint at the Poggio Montironi on the ridge, and back the same way"
     }
   }
 }

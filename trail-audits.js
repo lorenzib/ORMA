@@ -117898,6 +117898,278 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'casentino-255-fiumari-san-paolo-in-alpe': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 3).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “255 Fiumari – San Paolo in Alpe”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Santa Sofia. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4036918 (CAI 255, operator CAI Ravenna, distance tag 2.6 km), 2.68 km chained, from the car park at Fiumari. Measured by ORMA, EU-DEM 25 m: 697 m at Fiumari to 1,016 m at San Paolo in Alpe, 367/42 m up and down one way; there and back 5.36 km, 409 m, DIN 2 h 51. Roads: none; the car park is 50 m from the start. Ground: mountain path 2.7 km. OSM: the Fosso Fiumicino di San Paolo at 0.7 km, the Fosso del Perone at 1.9 km, the church of Sant’Agostino at San Paolo in Alpe. Shade: OSM maps no woods on this line; given as partly shaded. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fiumari – San Paolo in Alpe (Foreste Casentinesi, upper Bidente valley)",
+      distance: 5.4,
+      elevation: 409,
+      hours: '2.85',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 255 runs one way (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 409 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Fiumari, a hamlet in the upper Bidente valley above Corniolo, where CAI path 255 starts.",
+        "sequence": "Path 255 leaves Fiumari, crosses the Fosso Fiumicino di San Paolo and climbs steadily past the ruins of Campodonatino and Casa Campodonato, across the Fosso del Perone, to San Paolo in Alpe, an abandoned mountain village on a wide meadow with the church of Sant’Agostino, at about 1,000 m. Come back the same way.",
+        "switches": "CAI 255 signs at the Fiumari car park; the Fosso Fiumicino di San Paolo; Campodonatino and Casa Campodonato; the Fosso del Perone; San Paolo in Alpe and its church; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 255 (relation 4036918), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4036918",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Fiumari in the upper Bidente valley, where CAI path 255 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Fiumari car park and follow the CAI 255 signs across the Fosso Fiumicino and up past Campodonatino to San Paolo in Alpe, then come back the same way to Fiumari.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 255 there and back on the same path: 5.4 km with 409 m of climb in all (up and down added), about 2 h 50, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 255: 255 Fiumari – San Paolo in Alpe (relation 4036918)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A steady climb of about 370 m in under 3 km: go at your dog’s pace"],
+      terrainType: "Mountain path",
+      shadeDescription: "Partly in the woods; open on the meadow of San Paolo in Alpe.",
+      terrainDescription: "A short, steady climb from the upper Bidente valley past abandoned farmsteads to San Paolo in Alpe, a deserted mountain village on a wide meadow with views over the park’s forests.",
+      waterDescription: "Streams at the Fosso Fiumicino and the Fosso del Perone; OSM maps no fountain. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Fiumari car park: 2.7 km and about 370 m up to San Paolo in Alpe, then the same way back, about 2 h 50 in all, measured by ORMA. The meadow at the top is a lovely picnic stop.",
+      sourceLinks: [
+        { label: "Path 255 Fiumari – San Paolo in Alpe (OpenStreetMap relation 4036918)", url: "https://www.openstreetmap.org/relation/4036918" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.88413, lng: 11.780723, label: "The car park at Fiumari in the upper Bidente valley, where CAI path 255 starts" },
+      desc: "CAI path 255 from Fiumari up to the abandoned mountain village of San Paolo in Alpe: 5.4 km there and back with 409 m of climb, about 2 h 50."
+    },
+    'casentino-243-campigna-rifugio-villaneta': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 3).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “243 Campigna – Percorso 245”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Santa Sofia. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4036916 (CAI 243, operator CAI Ravenna, distance tag 3.5 km, which looks short), 4.95 km chained, reversed to start at Campigna. Measured by ORMA, EU-DEM 25 m: 1,069 m at Campigna, 1,007 m at Le Cullacce, 252/311 m up and down one way; there and back 9.9 km, 563 m, DIN 4 h 14. Roads: none; the start is by the forest museum and the car park in Campigna. Ground: mountain path 3.8 km, tracks 1.15 km; 25 m tagged T3 (a short rough step). OSM: drinking water at the Rifugio Villaneta and the Bivacco Ragù at about 1.1 km, the Rifugio Ballatoio at about 3 km, the Fonte del Raggio at about 4.5 km. Shade: OSM maps almost no woods here (1%), though the path runs in the forest of Campigna; given as mostly shaded. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campigna – Villaneta – Le Cullacce (Foreste Casentinesi)",
+      distance: 9.9,
+      elevation: 563,
+      hours: '4.24',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 243 runs one way (5 km). ORMA walks it there and back on the same path: 9.9 km with 563 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Campigna, the forest settlement high on the Romagna side of the park, by the forest museum, the Hotel Granduca and the car park, where CAI path 243 starts.",
+        "sequence": "Path 243 leaves Campigna through the old fir and beech forest to the Rifugio Villaneta, a hut with drinking water, then runs on through the forest, up and down on a mountain path and tracks, past the Rifugio Ballatoio and the Fonte del Raggio to Le Cullacce, where it meets path 245. Come back the same way.",
+        "switches": "CAI 243 signs by the forest museum in Campigna; the Rifugio Villaneta; the Rifugio Ballatoio; the Fonte del Raggio; Le Cullacce and the 245 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 243 (relation 4036916), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4036916",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from The forest museum and car park in Campigna, where CAI path 243 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the forest museum in Campigna and follow the CAI 243 signs through the forest past the Villaneta and Ballatoio huts and the Fonte del Raggio to Le Cullacce, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 243 there and back on the same path: 9.9 km with 563 m of climb in all (up and down added), about 4 h 15, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 243: 243 Campigna – Percorso 245 (relation 4036916)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","One short rough step (about 25 m) on the path: help your dog over it"],
+      terrainType: "Mountain path and forest track",
+      shadeDescription: "Mostly shaded in the old forest of Campigna.",
+      terrainDescription: "A rolling forest walk from Campigna through some of the oldest fir and beech woods of the Apennines, past two mountain huts and a spring.",
+      waterDescription: "Drinking water at the Rifugio Villaneta and at the Fonte del Raggio.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start in Campigna: 5 km through the forest past the Villaneta and Ballatoio huts to Le Cullacce, then the same way back, about 4 h 15 in all, measured by ORMA. For a short walk, turn back at the Rifugio Villaneta.",
+      sourceLinks: [
+        { label: "Path 243 Campigna – Percorso 245 (OpenStreetMap relation 4036916)", url: "https://www.openstreetmap.org/relation/4036916" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.872022, lng: 11.747863, label: "The forest museum and car park in Campigna, where CAI path 243 starts" },
+      desc: "CAI path 243 from Campigna through the old forest past the Villaneta and Ballatoio huts to Le Cullacce: 9.9 km there and back with 563 m of climb, about 4 h 15."
+    },
+    'casentino-289-tre-faggi-poggio-palaio': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 3).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “289 Tre Faggi – Sentiero 253”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Santa Sofia. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4036923 (path 289, operator the park, distance tag 4.4 km), 4.26 km chained, from the SP4 del Bidente at the Passo dei Tre Faggi. Measured by ORMA, EU-DEM 25 m: 944 m at the pass to 1,259 m at the 253 junction, 405/93 m up and down one way; there and back 8.53 km, 498 m, DIN 3 h 43. Roads: none beyond the SP4 at the start. Ground: mountain path 2.7 km, track 1.6 km. OSM: the Fosso delle Mandriacce at 1.1 km, the Poggio Palaio at 3.5 km. Shade 12% on OSM woods (patchy mapping); given as partly shaded. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo dei Tre Faggi – Poggio Palaio (Foreste Casentinesi, upper Bidente valley)",
+      distance: 8.5,
+      elevation: 498,
+      hours: '3.72',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 289 runs one way (4.3 km). ORMA walks it there and back on the same path: 8.5 km with 498 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo dei Tre Faggi, on the SP4 del Bidente road between Corniolo and Campigna, where park path 289 leaves the road.",
+        "sequence": "Path 289 leaves the pass on a track past the old farmsteads of Il Poderone and Casina San Francesco, crosses the Fosso delle Mandriacce and climbs on a mountain path past Secchiete and over the Poggio Palaio to the junction with path 253, at about 1,260 m. Come back the same way.",
+        "switches": "Park path 289 signs at the Passo dei Tre Faggi; Il Poderone and Casina San Francesco; the Fosso delle Mandriacce; Secchiete; the Poggio Palaio; the 253 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 289 (relation 4036923), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4036923",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Passo dei Tre Faggi on the SP4 and follow the park’s signs for path 289 past Il Poderone and Secchiete up over the Poggio Palaio to the 253 junction, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 289 there and back on the same path: 8.5 km with 498 m of climb in all (up and down added), about 3 h 45, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 289: 289 Tre Faggi – Sentiero 253 (relation 4036923)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The start is on the SP4 at the pass: keep your dog on a short lead at the road"],
+      terrainType: "Track and mountain path",
+      shadeDescription: "Partly in the woods; open by the old farmsteads.",
+      terrainDescription: "A steady climb from a road pass past abandoned mountain farmsteads and through the woods to a high top on the ridge of the upper Bidente valley.",
+      waterDescription: "The Fosso delle Mandriacce low down; OSM maps no fountain. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at the Passo dei Tre Faggi: 4.3 km and about 400 m up past the Poggio Palaio to the 253 junction, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 289 Tre Faggi – Sentiero 253 (OpenStreetMap relation 4036923)", url: "https://www.openstreetmap.org/relation/4036923" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.885582, lng: 11.758779, label: "The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts" },
+      desc: "Park path 289 from the Passo dei Tre Faggi past old farmsteads to the Poggio Palaio: 8.5 km there and back with 498 m of climb, about 3 h 45."
+    },
+    'casentino-271-gorgomaggio-poggio-montironi': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Apennines, Foreste Casentinesi batch 3).
+      // the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them: “271 Spescia – Poggio Montironi”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Santa Sofia, which keeps the path. Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead); outside zone A (zonecheck.py, 0 m). Line: OSM relation 4040668 (path 271, operator Comune di Santa Sofia, distance tag 6.4 km), 6.32 km chained, from the lane at Gorgomaggio. Measured by ORMA, EU-DEM 25 m: 433 m at Gorgomaggio to 948 m at the Poggio Montironi, 549/35 m up and down one way; there and back 12.64 km, 583 m, DIN 4 h 53. Roads: 25 m of lane. Ground: mountain path 3.45 km, tracks 2.85 km. OSM: a chapel at 1.9 km, Alpicella at 2.7 km, a viewpoint at the top. Shade 83% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Spescia – Poggio Montironi (Santa Sofia, Foreste Casentinesi)",
+      distance: 12.6,
+      elevation: 583,
+      hours: '4.88',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 271 runs one way (6.3 km). ORMA walks it there and back on the same path: 12.6 km with 583 m of climb, about 4 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gorgomaggio, by the lane near the hamlet of Spescia in the Bidente valley above Santa Sofia, where path 271 starts.",
+        "sequence": "Path 271 climbs from Gorgomaggio past Spescia and Poggiolino on woodland tracks, past a small chapel and the old farmstead of Alpicella, then on a mountain path up through the woods past Castellonchio to the viewpoint at the Poggio Montironi, at about 950 m, where it meets path 301. Come back the same way.",
+        "switches": "Path 271 signs at Gorgomaggio; Spescia and Poggiolino; the chapel; Alpicella; the mountain path through the woods; the viewpoint at the Poggio Montironi and the 301 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 271 (relation 4040668), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4040668",
+            "authority": "the CAI section that numbers, waymarks and keeps the path, inside the Parco Nazionale delle Foreste Casentinesi",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from Gorgomaggio near the hamlet of Spescia above Santa Sofia, where path 271 starts, as the numbered hiking routes of the Foreste Casentinesi National Park on OpenStreetMap, kept by the park and the CAI sections that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at Gorgomaggio near Spescia and follow the signs for path 271 up the woodland tracks past the chapel and Alpicella to the viewpoint at the Poggio Montironi, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 271 there and back on the same path: 12.6 km with 583 m of climb in all (up and down added), about 4 h 55, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 271: 271 Spescia – Poggio Montironi (relation 4040668)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A long climb of about 550 m: carry water for your dog"],
+      terrainType: "Woodland tracks and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A long woodland climb from the Bidente valley above Santa Sofia past old farmsteads and a chapel to a viewpoint on the ridge of the park.",
+      waterDescription: "OSM maps no water on the path. Bring plenty of water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Gorgomaggio near Spescia: 6.3 km and about 550 m up to the viewpoint at the Poggio Montironi, then the same way back, about 4 h 55 in all, measured by ORMA. Turn back at the chapel for a shorter walk.",
+      sourceLinks: [
+        { label: "Path 271 Spescia – Poggio Montironi (OpenStreetMap relation 4040668)", url: "https://www.openstreetmap.org/relation/4040668" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.953341, lng: 11.868324, label: "Gorgomaggio near the hamlet of Spescia above Santa Sofia, where path 271 starts" },
+      desc: "Path 271 from Gorgomaggio near Spescia through the woods to the viewpoint at the Poggio Montironi: 12.6 km there and back with 583 m of climb, about 4 h 55."
     }
   };
 

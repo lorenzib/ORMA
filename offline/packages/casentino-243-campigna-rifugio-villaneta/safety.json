@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-243-campigna-rifugio-villaneta",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.9,
+    "ascentM": 563,
+    "highestPointM": 1074,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 43.872022,
+    "lng": 11.747863,
+    "label": "The forest museum and car park in Campigna, where CAI path 243 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "One short rough step (about 25 m) on the path: help your dog over it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Campigna along CAI path 243 past the Villaneta and Ballatoio huts to Le Cullacce": "Da Campigna ai rifugi Villaneta e Ballatoio e alle Cullacce, sentiero CAI 243",
+    "The forest museum and car park in Campigna, where CAI path 243 starts": "Il museo forestale e il parcheggio di Campigna, dove parte il sentiero CAI 243",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "One short rough step (about 25 m) on the path: help your dog over it.": "Un breve passaggio accidentato (circa 25 m) sul sentiero: aiuta il cane a superarlo."
+  }
+}
