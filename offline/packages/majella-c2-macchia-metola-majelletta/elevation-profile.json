@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "majella-c2-macchia-metola-majelletta",
+  "distanceKm": 12.5,
+  "ascentM": 778,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 812
+    },
+    {
+      "km": 1,
+      "elev": 916
+    },
+    {
+      "km": 1.9,
+      "elev": 1044
+    },
+    {
+      "km": 2.9,
+      "elev": 1131
+    },
+    {
+      "km": 3.8,
+      "elev": 1259
+    },
+    {
+      "km": 4.8,
+      "elev": 1416
+    },
+    {
+      "km": 5.7,
+      "elev": 1558
+    },
+    {
+      "km": 6,
+      "elev": 1597
+    },
+    {
+      "km": 6.5,
+      "elev": 1594
+    },
+    {
+      "km": 7.4,
+      "elev": 1475
+    },
+    {
+      "km": 8.4,
+      "elev": 1282
+    },
+    {
+      "km": 9.4,
+      "elev": 1210
+    },
+    {
+      "km": 10.3,
+      "elev": 1046
+    },
+    {
+      "km": 11.4,
+      "elev": 931
+    },
+    {
+      "km": 12.2,
+      "elev": 839
+    },
+    {
+      "km": 12.5,
+      "elev": 812
+    }
+  ]
+}

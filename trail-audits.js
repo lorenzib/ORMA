@@ -110990,6 +110990,219 @@
       ],
       startPoint: { lat: 45.661907, lng: 8.150769, label: "Barbato, Valdilana, where waymarked path L05A starts" },
       desc: "Waymarked path L05A from Barbato up through the woods past Oratorio di Santa Lucia, Piane di Barbato and Cascina Festa to Bellavista, and back the same way: 3.6 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'majella-a3-bolognano-musellaro': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “A3 da Bolognano a Musellaro”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Commune: Bolognano (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path A3 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 2.6 km, 90 m up, 40 min one way. Roads: the walk starts at the end of Via Neviera in Bolognano (the park’s own directions) and ends where the park path meets the road at the first houses of Musellaro, by a small chapel; the park says the last stretch is a short asphalt road. Ground: mule track, grassy track and farm track (2.6 km one way). The line is OSM hiking route A3 (relation 9800383), 2.6 km one way, chained with no gaps and drawn from Bolognano; the park’s KML track has the same two ends (within 35 m). Figures measured by ORMA (EU-DEM 25 m: 317 m in Bolognano to 393 m in Musellaro; DIN 33466). No overlap with any ORMA walk. Shade 15% on OSM woods. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bolognano – Musellaro (Majella National Park, Orta valley)",
+      distance: 5.2,
+      elevation: 90,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path A3 runs one way, from Bolognano to Musellaro (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 90 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Bolognano, a village above the Orta valley at the foot of the Majella: at the end of Via Neviera, by a small car park, the path starts on the left of a large white building.",
+        "sequence": "The old mule track runs beside the aqueduct and past the ruins of old stone houses, climbs gently, drops to a spring and climbs again through patches of mixed woods. It passes below the Colle Bianco on a grassy track lined with broom, then becomes a farm track between hedges of downy oak, hornbeam and service trees with olive groves and vineyards beyond, and a short road leads to the first houses of Musellaro, by a little chapel with a stone plaque for the “Strada del Parco”. Come back the same way.",
+        "switches": "The path by the white building at the end of Via Neviera; the aqueduct and the old stone houses; the spring; the grassy track below the Colle Bianco; the farm track among olive groves and vineyards; the chapel at Musellaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A3 (relation 9800383), the park path’s line",
+            "url": "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The end of Via Neviera in Bolognano, where Majella park path A3 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path A3 from Bolognano to Musellaro, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path A3 one way: 2.6 km from Bolognano (about 320 m) to Musellaro (about 395 m), grade E. There and back on the same path: 5.2 km with 90 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path A3 da Bolognano a Musellaro",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path A3 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Low and open among fields and olive groves: hot in summer, so walk it early or in spring and autumn","The last stretch into Musellaro is a short road: keep your dog close"],
+      terrainType: "Old mule track and farm track",
+      shadeDescription: "Mostly open among fields, olive groves and vineyards, with short shaded stretches in mixed woods.",
+      terrainDescription: "A short, easy walk between two villages in the low hills of the Orta valley, at the foot of the Majella: an old mule track past ruined stone houses and a spring, patches of mixed woods where turtle doves call in spring, and a grassy track through broom, olive groves and the vineyards Bolognano is known for.",
+      waterDescription: "The park lists Bolognano as the water point; the path passes a spring on the way. Bring water for your dog in summer.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path A3 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the end of Via Neviera in Bolognano: 2.6 km and about 90 m up to Musellaro, then the same way back, about 1 h 30 in all, measured by ORMA. A gentle walk for spring and autumn; broom flowers along the way in May.",
+      sourceLinks: [
+        { label: "Park path A3 da Bolognano a Musellaro (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm" },
+        { label: "Parco Nazionale della Majella: path A3 da Bolognano a Musellaro", url: "https://www.parcomajella.it/A3-da-Bolognano-a-Musellaro.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route A3 (relation 9800383), the park path’s line", url: "https://www.openstreetmap.org/relation/9800383" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.216151, lng: 13.960282, label: "The end of Via Neviera in Bolognano, where Majella park path A3 starts" },
+      desc: "Majella park path A3 from Bolognano on an old mule track through mixed woods, olive groves and vineyards to Musellaro: 5.2 km there and back with 90 m of climb, about 1 h 30."
+    },
+    'majella-c2-macchia-metola-majelletta': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “C2 da Macchia Metola a località Maielletta”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Roccamorice and Pretoro (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path C2 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 6.2 km, 760 m up, 2 h 30 one way. Roads: the walk starts at the end of the road to Macchia Metola (the park’s own directions: the turning off the road from Roccamorice to Passo Lanciano) and ends at the Hotel Panorama on the Majelletta. The park says the last stretch runs beside one of the ski runs of the Passo Lanciano – Majelletta ski area. The line is OSM hiking route C2 (relation 9802078), 6.3 km one way, chained with no gaps; the park’s KML track has the same two ends (within 15 m). Figures measured by ORMA (EU-DEM 25 m: 818 m at Macchia Metola to 1,596 m at the Majelletta; DIN 33466): 778 m of climb there and back, under the 810 m cap. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roccamorice (Macchia Metola) – Colle Remacinelle – Majelletta (Majella National Park)",
+      distance: 12.5,
+      elevation: 778,
+      hours: '5.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path C2 runs one way, from Macchia Metola to the Majelletta (6.3 km). ORMA walks it there and back on the same path: 12.5 km with 778 m of climb, about 5 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Macchia Metola, above Roccamorice: on the road from Roccamorice up to Passo Lanciano, turn left for Macchia Metola and park at the end of the road, where the park’s signs for path C2 begin.",
+        "sequence": "An old pastoral track climbs across bare, open grassland, the old sheep pastures of the northern Majella, lined with great cairns of stones cleared from the fields over the centuries and dotted with dry-stone shepherds’ huts. Higher up it crosses wide slopes of ferns and enters the beech woods, past the Fonte Tettone, a spring. Out of the woods near the Colle Remacinelle, it goes on over high meadows beside one of the ski runs of the Majelletta to the Hotel Panorama at about 1,600 m. Come back the same way.",
+        "switches": "C2 signs at the end of the road at Macchia Metola; the old pastoral track past the cairns and stone huts; the fern slopes; the beech woods and the Fonte Tettone; the Colle Remacinelle; the meadows beside the ski run to the Hotel Panorama; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route C2 (relation 9802078), the park path’s line",
+            "url": "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path C2 from Macchia Metola to the Hotel Panorama on the Majelletta, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path C2 one way: 6.3 km from Macchia Metola (about 820 m) to the Hotel Panorama on the Majelletta (about 1,600 m), grade E. There and back on the same path: 12.5 km with 778 m of climb in all, about 5 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path C2 da Macchia Metola a località Maielletta",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path C2 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","A long climb of almost 800 m: open and exposed to sun and wind above the woods, so turn back in mist or storms","The last stretch runs beside a ski run: in the snow season the slopes belong to skiers, so walk it from late spring to autumn"],
+      terrainType: "Old pastoral track and mountain path",
+      shadeDescription: "Open on the pastures at the start and the meadows at the top; shaded in the beech woods in the middle.",
+      terrainDescription: "A long climb up the northern slopes of the Majella through one of the richest areas of dry-stone shepherds’ huts in the park: old sheep pastures with great clearance cairns, fern slopes and beech woods, then high meadows with views over the hills down to the Adriatic, to the Majelletta.",
+      waterDescription: "The park names the Fonte Tettone, a spring in the woods, as the water point on the way. Bring water for your dog for the open climb.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path C2 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the end of the road at Macchia Metola above Roccamorice: 6.3 km and almost 800 m up to the Majelletta, then the same way back, about 5 h 45 in all, measured by ORMA. A big day: start early and bring plenty of water.",
+      sourceLinks: [
+        { label: "Park path C2 da Macchia Metola a località Maielletta (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm" },
+        { label: "Parco Nazionale della Majella: path C2 da Macchia Metola a località Maielletta", url: "https://www.parcomajella.it/c2-da-macchia-metola-a-localita-maielletta.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route C2 (relation 9802078), the park path’s line", url: "https://www.openstreetmap.org/relation/9802078" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.204324, lng: 14.05248, label: "The end of the road at Macchia Metola above Roccamorice, where Majella park path C2 starts" },
+      desc: "Majella park path C2 from Macchia Metola past the dry-stone shepherds’ huts and through the beech woods to the Majelletta: 12.5 km there and back with 778 m of climb, about 5 h 45."
+    },
+    'majella-o2-rifugio-il-majo-bosco-di-sant-antonio': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Apennines, Majella National Park batch 1).
+      // the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track): “O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the park gives the one-way length, climb and time only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Cansano and Pescocostanzo (the park rule, a lead on every path, is stricter than any commune rule). Park: Parco Nazionale della Majella; path O2 is on the park’s “Sentieri a 6 zampe” list (wholly outside zone A, dogs on a lead) and its page shows it open (Sentieri Aperti); the park gives E, 3.3 km, 240 m up, 1 h one way, and calls it suitable for everyone. Roads: the walk starts at the Rifugio Il Majo above Cansano and ends at the Valico di Sant’Antonio, where it meets the SP55 (the park: a track beside the SP55 across the meadow before the pass); the walk does not follow the road. The line is OSM hiking route O2 (relation 9814777), 3.3 km one way, chained with no gaps and drawn from the Rifugio Il Majo; the park’s KML track has the same two ends (within 25 m). Figures measured by ORMA (EU-DEM 25 m: 1,129 m at the Rifugio Il Majo to 1,325 m at the pass; DIN 33466). No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cansano (Rifugio Il Majo) – Masseria Colabrese – Valico di Sant’Antonio (Majella National Park)",
+      distance: 6.6,
+      elevation: 218,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path O2 runs one way, from the Rifugio Il Majo to the Valico di Sant’Antonio (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 218 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Il Majo, a mountain hut in the woods above Cansano, in the south of the Majella National Park; there is a drinking trough by the hut. The park’s signs for path O2 start there.",
+        "sequence": "A wide, well-marked forest track heads south along a small stream in the shade of a great beech wood; in a few places the ground is washed out or churned by wild boar, so watch your step. After about half an hour the track gives way to a trail across a long, narrow meadow beside the SP55, with the slopes of Monte Rotella on the right and the Bosco di Sant’Antonio on the left. Past the Masseria Colabrese, where path T4 turns off, the trail reaches the Valico di Sant’Antonio at about 1,330 m. Come back the same way.",
+        "switches": "O2 signs at the Rifugio Il Majo; the forest track along the stream through the beech wood; the long meadow beside the SP55; the Masseria Colabrese and the T4 turning; the Valico di Sant’Antonio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route O2 (relation 9814777), the park path’s line",
+            "url": "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm",
+            "authority": "Ente Parco Nazionale della Majella, which numbers, signs and keeps the path",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m and no Mapillary image within 20 m of the line (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The Rifugio Il Majo above Cansano, where Majella park path O2 starts, as the Parco Nazionale della Majella on its own website (one page per park path, with the park’s KML track) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the park’s signs for path O2 from the Rifugio Il Majo to the Valico di Sant’Antonio, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path O2 one way: 3.3 km from the Rifugio Il Majo (about 1,130 m) to the Valico di Sant’Antonio (about 1,325 m), grade E. There and back on the same path: 6.6 km with 218 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale della Majella, path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio",
+          "Parco Nazionale della Majella, “Sentieri a 6 zampe”: dogs are banned in zone A of the park; the rest of the path network is open to dogs, always on a lead (“sempre tenuti al guinzaglio”), and path O2 is listed among the itineraries wholly outside zone A; the park’s page for the path shows it open (not on the “Sentieri Chiusi” list, checked 10 Dec 2026)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead on every path) is the stricter one",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, Marsican bears, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife","Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth","Near the pass the trail runs beside the SP55: keep your dog on a short lead there"],
+      terrainType: "Forest track and meadow trail",
+      shadeDescription: "Shaded in the beech wood for the first half; open across the meadow to the pass.",
+      terrainDescription: "An easy walk the park recommends for everyone: a wide forest track along a stream through a great beech wood above Cansano, where wolves and Marsican bears roam, then a long meadow between Monte Rotella and the Bosco di Sant’Antonio to the Valico di Sant’Antonio.",
+      waterDescription: "The park names two water points: the drinking trough by the Rifugio Il Majo at the start and the Masseria Colabrese near the pass; the track also follows a small stream through the woods.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Majella National Park opens its paths outside zone A to dogs on a lead only, and lists path O2 among them. Stay on the path: the high ground of the Majella is zone A, closed to dogs.",
+      tips: "Start at the Rifugio Il Majo above Cansano: 3.3 km and about 200 m up to the Valico di Sant’Antonio, then the same way back, about 2 h 15 in all, measured by ORMA. Shady, with water at both ends: good from summer to late autumn.",
+      sourceLinks: [
+        { label: "Park path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio (Parco Nazionale della Majella)", url: "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm" },
+        { label: "Parco Nazionale della Majella: path O2 da Rifugio Il Majo (Cansano) a Bosco di S. Antonio", url: "https://www.parcomajella.it/O2-da-Rifugio-Il-Majo-Cansano-a-Bosco-di-S-Antonio.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri a 6 zampe”: the itineraries outside zone A, open to dogs on a lead", url: "https://www.parcomajella.it/Sentieri-a-6-zampe.htm" },
+        { label: "Parco Nazionale della Majella, “Sentieri Chiusi”: the paths closed by ordinance", url: "https://www.parcomajella.it/Sentieri-Chiusi.htm" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route O2 (relation 9814777), the park path’s line", url: "https://www.openstreetmap.org/relation/9814777" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.970988, lng: 14.01586, label: "The Rifugio Il Majo above Cansano, where Majella park path O2 starts" },
+      desc: "Majella park path O2 from the Rifugio Il Majo through a great beech wood and across a long meadow to the Valico di Sant’Antonio: 6.6 km there and back with 218 m of climb, about 2 h 15."
     }
   };
 

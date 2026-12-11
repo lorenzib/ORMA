@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:10:56.551Z",
+  "generatedAt": "2026-12-11T13:39:31.728Z",
   "regions": {
     "dolomites": {
       "trailCount": 503,
@@ -1068,14 +1068,17 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 8,
+      "trails": "data/regions/apennines-trails.js?v=6b358ab705ba",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "majella-a3-bolognano-musellaro": "data/trail-details/majella-a3-bolognano-musellaro.js?v=330a0b10606a",
+        "majella-c2-macchia-metola-majelletta": "data/trail-details/majella-c2-macchia-metola-majelletta.js?v=4faaff548505",
+        "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": "data/trail-details/majella-o2-rifugio-il-majo-bosco-di-sant-antonio.js?v=e199c110ebbc"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2147,6 +2150,9 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "majella-a3-bolognano-musellaro": "apennines",
+    "majella-c2-macchia-metola-majelletta": "apennines",
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3274,6 +3280,9 @@
     "piedmont-avale-agro-dentro": "agro-dentro-from-avale",
     "piedmont-case-roccreus-colle-matteo": "colle-matteo-from-case-roccreus",
     "piedmont-barbato-bellavista": "bellavista-from-barbato",
+    "majella-a3-bolognano-musellaro": "bolognano-musellaro-sentiero-a3",
+    "majella-c2-macchia-metola-majelletta": "roccamorice-macchia-metola-sentiero-c2-majelletta",
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": "cansano-rifugio-il-majo-sentiero-o2-bosco-di-sant-antonio",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4319,6 +4328,9 @@
     "agro-dentro-from-avale": "piedmont-avale-agro-dentro",
     "colle-matteo-from-case-roccreus": "piedmont-case-roccreus-colle-matteo",
     "bellavista-from-barbato": "piedmont-barbato-bellavista",
+    "bolognano-musellaro-sentiero-a3": "majella-a3-bolognano-musellaro",
+    "roccamorice-macchia-metola-sentiero-c2-majelletta": "majella-c2-macchia-metola-majelletta",
+    "cansano-rifugio-il-majo-sentiero-o2-bosco-di-sant-antonio": "majella-o2-rifugio-il-majo-bosco-di-sant-antonio",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
