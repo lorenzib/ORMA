@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pnalm-a9-pescasseroli-valle-di-prato-rosso",
   "name": "From Pescasseroli up park path A9 into the Valle di Prato Rosso",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:13:55.085Z",
+  "version": "2026.12.10-beta.2",
+  "generatedAt": "2026-12-10T21:15:43.350Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 737344,
+  "packageBytes": 734549,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.80651,
@@ -29,7 +29,7 @@
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 1757,
-    "edgeCount": 1831,
+    "edgeCount": 1830,
     "trailNodeCount": 148,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "From Pescasseroli up park path A9 into the Valle di Prato Rosso OSM offline map",
       "url": "map.svg",
-      "bytes": 504550,
-      "sha256": "3b3ac2a78202a0fcf57d301dd2c26113f7a7a367aa3d520f83afbeb3e61ac6ae"
+      "bytes": 501774,
+      "sha256": "c5a3402fab3ec54dafba9db39d4eddf98064fef0666f8ba193d3418e75646c5b"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "From Pescasseroli up park path A9 into the Valle di Prato Rosso routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 88007,
-      "sha256": "ea9b72111dbb83bd714a2450931bb158f0735b619ec9d7b8cf383d7a04c09e49"
+      "bytes": 87988,
+      "sha256": "485b1c9074c04fd27adacd8582b78076cb1ff3ca846d3cbe1f1580df32a54c5a"
     },
     {
       "role": "elevation-profile",

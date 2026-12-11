@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pnalm-d3-pescasseroli-macchiarvana",
   "name": "From Pescasseroli up park path D3 to the plateau of Macchiarvana",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:14:30.643Z",
+  "version": "2026.12.10-beta.2",
+  "generatedAt": "2026-12-10T21:15:44.999Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 870019,
+  "packageBytes": 856458,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.75703,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2715,
-    "edgeCount": 2730,
-    "trailNodeCount": 179,
+    "nodeCount": 2699,
+    "edgeCount": 2713,
+    "trailNodeCount": 177,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "From Pescasseroli up park path D3 to the plateau of Macchiarvana OSM offline map",
       "url": "map.svg",
-      "bytes": 587947,
-      "sha256": "bb5999469892e22b8effbb2c7b0a4218cb3eb7318ba878c6c5cfdfef836c3eff"
+      "bytes": 575211,
+      "sha256": "80b9b28ed6f6986176706d7066579f3efddff7e5e66f0fba350f14f93eacf2ab"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "From Pescasseroli up park path D3 to the plateau of Macchiarvana routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 132811,
-      "sha256": "814dc92faba14441a68ffc9008141989f6a4cf3b8bea0558d6e64b2e1aee8eec"
+      "bytes": 131986,
+      "sha256": "3a9160480181c6303e90b755df0d62d4f816c525bcb6dba42b7e5a235c1773e1"
     },
     {
       "role": "elevation-profile",
