@@ -1996,6 +1996,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oetztal-sattele-runde-ochsengarten": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-schoenwieshuette-obergurgl": {
       "hours": 2.8,
       "noSunShare": 0,
@@ -2005,6 +2010,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "oetztal-zwoelferkoepfl-issbruecke": {
+      "hours": 2.2,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "orobie-baita-camplano-colle-zambla": {
       "hours": 6.1,
@@ -3346,6 +3356,36 @@
       "noSunShare": 0,
       "points": 20
     },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 13
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "hours": 5.4,
+      "noSunShare": 0.07,
+      "points": 14
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "sierre-miege-bisse-neuf-venthone": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -4310,16 +4350,6 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "oetztal-sattele-runde-ochsengarten": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "oetztal-zwoelferkoepfl-issbruecke": {
-      "hours": 2.2,
-      "noSunShare": 0.11,
-      "points": 19
     }
   }
 }
