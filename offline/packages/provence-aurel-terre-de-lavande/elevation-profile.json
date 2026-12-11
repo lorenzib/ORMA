@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-aurel-terre-de-lavande",
+  "distanceKm": 13.5,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 798
+    },
+    {
+      "km": 1,
+      "elev": 773
+    },
+    {
+      "km": 2.1,
+      "elev": 684
+    },
+    {
+      "km": 3.1,
+      "elev": 705
+    },
+    {
+      "km": 4.1,
+      "elev": 751
+    },
+    {
+      "km": 5.1,
+      "elev": 727
+    },
+    {
+      "km": 6.2,
+      "elev": 746
+    },
+    {
+      "km": 7.2,
+      "elev": 713
+    },
+    {
+      "km": 8.2,
+      "elev": 713
+    },
+    {
+      "km": 9.3,
+      "elev": 813
+    },
+    {
+      "km": 10.1,
+      "elev": 821
+    },
+    {
+      "km": 11.2,
+      "elev": 810
+    },
+    {
+      "km": 12.2,
+      "elev": 814
+    },
+    {
+      "km": 12.7,
+      "elev": 836
+    },
+    {
+      "km": 13.2,
+      "elev": 798
+    },
+    {
+      "km": 13.5,
+      "elev": 798
+    }
+  ]
+}
