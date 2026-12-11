@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-obro-dejelo-rifugio-del-lys",
+  "distanceKm": 6.7,
+  "ascentM": 539,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1815
+    },
+    {
+      "km": 0.5,
+      "elev": 1933
+    },
+    {
+      "km": 1,
+      "elev": 1993
+    },
+    {
+      "km": 1.5,
+      "elev": 2063
+    },
+    {
+      "km": 2,
+      "elev": 2047
+    },
+    {
+      "km": 2.6,
+      "elev": 2123
+    },
+    {
+      "km": 3.1,
+      "elev": 2316
+    },
+    {
+      "km": 3.3,
+      "elev": 2358
+    },
+    {
+      "km": 3.5,
+      "elev": 2329
+    },
+    {
+      "km": 4,
+      "elev": 2215
+    },
+    {
+      "km": 4.5,
+      "elev": 2058
+    },
+    {
+      "km": 5,
+      "elev": 2012
+    },
+    {
+      "km": 5.5,
+      "elev": 2012
+    },
+    {
+      "km": 6.1,
+      "elev": 1970
+    },
+    {
+      "km": 6.5,
+      "elev": 1834
+    },
+    {
+      "km": 6.7,
+      "elev": 1815
+    }
+  ]
+}

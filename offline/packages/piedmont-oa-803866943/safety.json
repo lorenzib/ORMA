@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-803866943",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 306,
+    "highestPointM": 830,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 44.918411,
+    "lng": 7.315335,
+    "label": "The church of San Defendente, Via Costagrande, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the path is a mountain path (T2), steady and steep in places: watch your dog’s footing on the way down.",
+    "The first and last few hundred metres are on a quiet lane open to local traffic: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Muretto from San Defendente": "Il Monte Muretto da San Defendente",
+    "The church of San Defendente, Via Costagrande, the published start": "La chiesa di San Defendente, via Costagrande, la partenza ufficiale",
+    "Most of the path is a mountain path (T2), steady and steep in places: watch your dog’s footing on the way down.": "Gran parte del percorso è sentiero di montagna (T2), costante e ripido a tratti: attenzione all’appoggio del cane in discesa.",
+    "The first and last few hundred metres are on a quiet lane open to local traffic: keep your dog close.": "Le prime e le ultime centinaia di metri sono su una strada tranquilla aperta al traffico locale: tieni il cane vicino."
+  }
+}

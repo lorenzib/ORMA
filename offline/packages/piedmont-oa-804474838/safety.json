@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804474838",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 161,
+    "highestPointM": 915,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 44.836078,
+    "lng": 7.245359,
+    "label": "Località Colletta, Prarostino (Bosco didattico della Lia), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.2 km is on a quiet lane through Costabella, open to local traffic: keep your dog close there.",
+    "Past the open-air museum, keep your dog away from the old tools and machines on display.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Piani to the Sonagliette, Prarostino": "Dai Piani alle Sonagliette e ritorno, Prarostino",
+    "Località Colletta, Prarostino (Bosco didattico della Lia), the published start": "Località Colletta, Prarostino (Bosco didattico della Lia), la partenza ufficiale",
+    "About 1.2 km is on a quiet lane through Costabella, open to local traffic: keep your dog close there.": "Circa 1,2 km sono su una strada tranquilla attraverso Costabella, aperta al traffico locale: lì tieni il cane vicino.",
+    "Past the open-air museum, keep your dog away from the old tools and machines on display.": "Al museo a cielo aperto tieni il cane lontano dagli attrezzi e dai macchinari esposti."
+  }
+}

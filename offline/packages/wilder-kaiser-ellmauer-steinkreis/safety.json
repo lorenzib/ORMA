@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-ellmauer-steinkreis",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 120,
+    "highestPointM": 1235,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 47.541137,
+    "lng": 12.31917,
+    "label": "The walkers’ car park at the Wochenbrunner Alm, above Ellmau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The way back is a root path (graded T2) that goes up and down along the slope and is slippery when wet: wear proper shoes and keep your dog close.",
+    "There is a game enclosure and grazing at the Wochenbrunner Alm: keep your dog on a short lead round the alm.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Ellmau stone circle from the Wochenbrunner Alm": "Al cerchio di pietre di Ellmau dalla Wochenbrunner Alm",
+    "The walkers’ car park at the Wochenbrunner Alm, above Ellmau": "Il parcheggio escursionisti della Wochenbrunner Alm, sopra Ellmau",
+    "The way back is a root path (graded T2) that goes up and down along the slope and is slippery when wet: wear proper shoes and keep your dog close.": "Il ritorno è un sentiero di radici (T2) che sale e scende lungo il pendio ed è scivoloso col bagnato: porta scarpe adatte e tieni il cane vicino.",
+    "There is a game enclosure and grazing at the Wochenbrunner Alm: keep your dog on a short lead round the alm.": "Alla Wochenbrunner Alm ci sono un recinto di selvaggina e animali al pascolo: tieni il cane al guinzaglio corto attorno alla malga."
+  }
+}

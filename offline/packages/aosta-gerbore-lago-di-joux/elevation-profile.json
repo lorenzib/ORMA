@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-gerbore-lago-di-joux",
+  "distanceKm": 9.9,
+  "ascentM": 369,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1639
+    },
+    {
+      "km": 0.8,
+      "elev": 1707
+    },
+    {
+      "km": 1.5,
+      "elev": 1774
+    },
+    {
+      "km": 2.3,
+      "elev": 1806
+    },
+    {
+      "km": 3,
+      "elev": 1870
+    },
+    {
+      "km": 3.8,
+      "elev": 1906
+    },
+    {
+      "km": 4.5,
+      "elev": 1914
+    },
+    {
+      "km": 5.2,
+      "elev": 1924
+    },
+    {
+      "km": 5.3,
+      "elev": 1938
+    },
+    {
+      "km": 5.9,
+      "elev": 1888
+    },
+    {
+      "km": 6.7,
+      "elev": 1871
+    },
+    {
+      "km": 7.4,
+      "elev": 1827
+    },
+    {
+      "km": 8.2,
+      "elev": 1779
+    },
+    {
+      "km": 8.9,
+      "elev": 1740
+    },
+    {
+      "km": 9.7,
+      "elev": 1663
+    },
+    {
+      "km": 9.9,
+      "elev": 1639
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lavarone-sat-e298-sella-del-cavallo",
+  "distanceKm": 2.9,
+  "ascentM": 327,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1151
+    },
+    {
+      "km": 0.2,
+      "elev": 1135
+    },
+    {
+      "km": 0.5,
+      "elev": 1110
+    },
+    {
+      "km": 0.7,
+      "elev": 1014
+    },
+    {
+      "km": 0.9,
+      "elev": 943
+    },
+    {
+      "km": 1.1,
+      "elev": 856
+    },
+    {
+      "km": 1.3,
+      "elev": 820
+    },
+    {
+      "km": 1.6,
+      "elev": 820
+    },
+    {
+      "km": 1.8,
+      "elev": 856
+    },
+    {
+      "km": 2,
+      "elev": 943
+    },
+    {
+      "km": 2.2,
+      "elev": 1014
+    },
+    {
+      "km": 2.5,
+      "elev": 1077
+    },
+    {
+      "km": 2.7,
+      "elev": 1128
+    },
+    {
+      "km": 2.9,
+      "elev": 1134
+    }
+  ]
+}

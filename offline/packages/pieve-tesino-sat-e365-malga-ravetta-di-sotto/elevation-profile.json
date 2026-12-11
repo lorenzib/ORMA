@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e365-malga-ravetta-di-sotto",
+  "distanceKm": 12.1,
+  "ascentM": 661,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1329
+    },
+    {
+      "km": 0.9,
+      "elev": 1421
+    },
+    {
+      "km": 1.8,
+      "elev": 1461
+    },
+    {
+      "km": 2.8,
+      "elev": 1508
+    },
+    {
+      "km": 3.7,
+      "elev": 1488
+    },
+    {
+      "km": 4.6,
+      "elev": 1586
+    },
+    {
+      "km": 5.5,
+      "elev": 1726
+    },
+    {
+      "km": 6,
+      "elev": 1837
+    },
+    {
+      "km": 6.3,
+      "elev": 1788
+    },
+    {
+      "km": 7.2,
+      "elev": 1646
+    },
+    {
+      "km": 8.1,
+      "elev": 1514
+    },
+    {
+      "km": 9,
+      "elev": 1544
+    },
+    {
+      "km": 9.9,
+      "elev": 1487
+    },
+    {
+      "km": 10.8,
+      "elev": 1417
+    },
+    {
+      "km": 11.8,
+      "elev": 1353
+    },
+    {
+      "km": 12.1,
+      "elev": 1329
+    }
+  ]
+}
