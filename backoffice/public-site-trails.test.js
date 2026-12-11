@@ -679,8 +679,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 882 and 880 with the first walks in the Monti Sibillini National
     // Park, six of the park’s own Sentieri Natura loops: Garulla,
     // Montefortino, Nocelleto, Bolognola, San Liberato and Tribbio.
-    expect(catalogue).toHaveLength(882);
-    expect(currentSiteTrails(catalogue)).toHaveLength(880);
+    // Then 888 and 886 with the first walks in the Parma and Reggio
+    // Apennines, six paths of the Emilia-Romagna path register: Lagdei to
+    // the Sella del Braiola, the Lago Santo, Schia to Monte Nocellara,
+    // Capriglio to Monte di Botta, Ramiseto to Monte Segalari and the Lago
+    // Calamone.
+    expect(catalogue).toHaveLength(888);
+    expect(currentSiteTrails(catalogue)).toHaveLength(886);
   });
 
   test('requires the artwork the public trail page needs',()=>{

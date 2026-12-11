@@ -6865,6 +6865,54 @@
       "quote": "N16 - Sentiero Natura · Un Antico Bosco che si Rinnova · Sviluppo: 2935 mt. · Senso di percorrenza: orario · Tempo di percorrenza: 2h 00’ · Difficoltà: T - Turistico · Sentiero Natura di Cessapalombo · “Il sentiero che si snoda da Palazzo Simonelli, sede dell’Ecomuseo delle Carbonaie”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T23:30:00.000Z"
+    },
+    "emilia-727-lagdei-sella-del-braiola": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7270.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "727 Rifugio Lagdei – Sella del Braiola",
+      "quote": "REER CAIPRMHPRO7270 · Rifugio Lagdei - Sella del Braiola · Partenza: Rifugio Lagdei · Arrivo: Capanna del Braiola · Difficoltà: E · Lunghezza: 2440 m · Dislivello salita/discesa: 30/496 m · Tempo andata 01:15, ritorno 00:50 · Gestore: CAI Parma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
+    },
+    "emilia-723b-cancelli-lago-santo": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO723B.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "723B Cancelli Demaniali – Lago Santo (Sentiero delle Carbonaie)",
+      "quote": "REER CAIPRMHPRO723B · 723B · Partenza: Cancelli Demaniali · Arrivo: Lago Santo · Difficoltà: E · Lunghezza: 2867 m · Dislivello salita/discesa: 66/341 m · Tempo andata 01:45, ritorno 01:30 · Gestore: CAI Parma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
+    },
+    "emilia-730-schia-monte-nocellara": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/PARDCTHPRO7300.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "730 Schia – Monte Nocellara",
+      "quote": "REER PARDCTHPRO7300 · Schia - Monte Nocellara · Partenza: Schia · Arrivo: Monte Nocellara · Difficoltà: E · Lunghezza: 6029 m · Dislivello salita/discesa: 279/290 m · Tempo andata 02:00, ritorno 02:15 · Gestore: Parchi del Ducato - Regione Emilia Romagna",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
+    },
+    "emilia-736-capriglio-monte-di-botta": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIPRMHPRO7360.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "736 Capriglio – Monte di Botta",
+      "quote": "REER CAIPRMHPRO7360 · Capriglio - Percorso 736A · Partenza: Capriglio · Arrivo: Monte Di Botta · Difficoltà: E · Lunghezza: 3748 m · Dislivello salita/discesa: 255/195 m · Tempo andata 01:30, ritorno 01:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
+    },
+    "emilia-677a-ramiseto-monte-segalari": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC677A.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "677A Ramiseto – Monte Segalari (Bandita)",
+      "quote": "REER CAIRGGHREC677A · Ramiseto - Bandita · Partenza: Bora · Arrivo: Monte Segalari · Difficoltà: E · Lunghezza: 2599 m · Dislivello salita/discesa: 350/12 m · Tempo andata 01:15, ritorno 00:50 · Gestore: CAI Reggio Emilia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
+    },
+    "emilia-667a-borra-scura-lago-calamone": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIRGGHREC667A.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "667A Lago Calamone – Borra Scura",
+      "quote": "REER CAIRGGHREC667A · Lago Calamone - Borra Scura · Partenza: Lago Calamone · Arrivo: Borra Scura · Difficoltà: E · Lunghezza: 2618 m · Dislivello salita/discesa: 100/245 m · Tempo andata 01:00, ritorno 01:00 · Gestore: CAI Reggio Emilia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T00:30:00.000Z"
     }
   }
 }

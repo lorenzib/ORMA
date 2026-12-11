@@ -2604,6 +2604,96 @@
       }
     },
     {
+      "id": "emilia-667a-borra-scura-lago-calamone",
+      "approvedReviewId": "orma-route-map-emilia-667a-borra-scura-lago-calamone",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-667a-borra-scura-lago-calamone-route-map.jpg",
+        "heroImage": "images/trails/emilia-667a-borra-scura-lago-calamone-route-map.jpg",
+        "imageAlt": "Route map of From Borra Scura up CAI path 667A through the beech woods to the Lago Calamone below Monte Ventasso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-677a-ramiseto-monte-segalari",
+      "approvedReviewId": "orma-route-map-emilia-677a-ramiseto-monte-segalari",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-677a-ramiseto-monte-segalari-route-map.jpg",
+        "heroImage": "images/trails/emilia-677a-ramiseto-monte-segalari-route-map.jpg",
+        "imageAlt": "Route map of From Ramiseto up CAI path 677A to Monte Segalari and the Bandita: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-723b-cancelli-lago-santo",
+      "approvedReviewId": "orma-route-map-emilia-723b-cancelli-lago-santo",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-723b-cancelli-lago-santo-route-map.jpg",
+        "heroImage": "images/trails/emilia-723b-cancelli-lago-santo-route-map.jpg",
+        "imageAlt": "Route map of From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-727-lagdei-sella-del-braiola",
+      "approvedReviewId": "orma-route-map-emilia-727-lagdei-sella-del-braiola",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-727-lagdei-sella-del-braiola-route-map.jpg",
+        "heroImage": "images/trails/emilia-727-lagdei-sella-del-braiola-route-map.jpg",
+        "imageAlt": "Route map of From the Rifugio Lagdei up CAI path 727 to the Capanna and Sella del Braiola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-730-schia-monte-nocellara",
+      "approvedReviewId": "orma-route-map-emilia-730-schia-monte-nocellara",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-730-schia-monte-nocellara-route-map.jpg",
+        "heroImage": "images/trails/emilia-730-schia-monte-nocellara-route-map.jpg",
+        "imageAlt": "Route map of From Schia along path 730 over the Monte Caio slopes to Monte Nocellara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-736-capriglio-monte-di-botta",
+      "approvedReviewId": "orma-route-map-emilia-736-capriglio-monte-di-botta",
+      "approvedAt": "2026-12-11T00:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-736-capriglio-monte-di-botta-route-map.jpg",
+        "heroImage": "images/trails/emilia-736-capriglio-monte-di-botta-route-map.jpg",
+        "imageAlt": "Route map of From Capriglio over Monte Lasarino on path 736 to the Croce del Cardinale and Monte di Botta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

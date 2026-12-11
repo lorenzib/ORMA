@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-667a-borra-scura-lago-calamone",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 345,
+    "highestPointM": 1480,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 44.382107,
+    "lng": 10.257227,
+    "label": "Borra Scura on the road up to the Lago Calamone (Ventasso), where CAI path 667A meets the road"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The Lago Calamone has a road and a hut and is busy on summer weekends: keep your dog close at the lake.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Borra Scura up CAI path 667A through the beech woods to the Lago Calamone below Monte Ventasso": "Da Borra Scura al Lago Calamone nelle faggete del Ventasso, sentiero CAI 667A",
+    "Borra Scura on the road up to the Lago Calamone (Ventasso), where CAI path 667A meets the road": "Borra Scura sulla strada per il Lago Calamone (Ventasso), dove il sentiero CAI 667A incontra la strada",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "The Lago Calamone has a road and a hut and is busy on summer weekends: keep your dog close at the lake.": "Al Lago Calamone arrivano una strada e un rifugio e nei fine settimana d’estate c’è gente: tieni il cane vicino al lago."
+  }
+}

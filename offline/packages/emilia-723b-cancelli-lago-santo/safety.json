@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-723b-cancelli-lago-santo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 407,
+    "highestPointM": 1541,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 44.415132,
+    "lng": 10.019147,
+    "label": "The Cancelli car park on the road to Lagdei, where CAI path 723B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms.",
+    "The shore of the Lago Santo is busy on summer weekends and the Rifugio Mariotti stands by the lake: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Cancelli above Lagdei up CAI path 723B, the Sentiero delle Carbonaie, to the Lago Santo Parmense": "Dai Cancelli al Lago Santo Parmense sul Sentiero delle Carbonaie, sentiero CAI 723B",
+    "The Cancelli car park on the road to Lagdei, where CAI path 723B starts": "Il parcheggio dei Cancelli sulla strada per Lagdei, dove parte il sentiero CAI 723B",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Parts of the path are a rougher mountain path (T2 in OSM): steady footing needed, and turn back in mist, snow or storms.": "Alcuni tratti sono un sentiero di montagna più accidentato (T2 in OSM): serve passo sicuro; torna indietro con nebbia, neve o temporali.",
+    "The shore of the Lago Santo is busy on summer weekends and the Rifugio Mariotti stands by the lake: keep your dog close.": "La riva del Lago Santo è affollata nei fine settimana d’estate e accanto al lago c’è il Rifugio Mariotti: tieni il cane vicino."
+  }
+}

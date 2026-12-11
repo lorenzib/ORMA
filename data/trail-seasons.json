@@ -2379,6 +2379,80 @@
         "highPoint": 845
       }
     },
+    "emilia-667a-borra-scura-lago-calamone": {
+      "highPoint": 1480,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1480
+      }
+    },
+    "emilia-677a-ramiseto-monte-segalari": {
+      "highPoint": 1135,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1135
+      }
+    },
+    "emilia-723b-cancelli-lago-santo": {
+      "highPoint": 1541,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1541
+      }
+    },
+    "emilia-727-lagdei-sella-del-braiola": {
+      "highPoint": 1700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1700
+      }
+    },
+    "emilia-730-schia-monte-nocellara": {
+      "highPoint": 1378,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1378
+      }
+    },
+    "emilia-736-capriglio-monte-di-botta": {
+      "highPoint": 1253,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1253
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {
