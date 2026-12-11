@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vru-san-grato",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 200,
+    "highestPointM": 1158,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 45.344204,
+    "lng": 7.395883,
+    "label": "Vrù, Cantoira, where CAI path 330A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Grato from Vrù": "Da Vrù a San Grato",
+    "Vrù, Cantoira, where CAI path 330A starts": "Vrù, Cantoira, dove parte il sentiero CAI 330A",
+    "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

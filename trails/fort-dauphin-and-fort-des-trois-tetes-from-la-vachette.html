@@ -61,9 +61,9 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="styles.css?v=20261210-1">
 <link rel="stylesheet" href="trail-mobile.css?v=20261201-1">
-<link rel="stylesheet" href="trail-layout.css?v=20261210-1">
+<link rel="stylesheet" href="trail-layout.css?v=20261210-2">
 <link rel="stylesheet" href="pre-hike-readiness.css?v=20261208-2">
-<link rel="stylesheet" href="trail-page.css?v=20261210-1">
+<link rel="stylesheet" href="trail-page.css?v=20261210-4">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -370,7 +370,8 @@
         <!-- IMPORTANT FOR YOUR DOG: first in the story, so a phone still
              reads it straight after the score. -->
         <div class="td2-card td2-section td2-safety-card" id="td2SafetyCard">
-          <div class="td2-kick"><span data-i18n="page.trail.importantForDog">Important for your dog</span><span id="td2SafetyDog"></span></div>
+          <p id="td2OverviewSummary" class="td2-overview-summary" hidden></p>
+          <div class="td2-kick"><span id="td2SafetyKickDog" data-i18n="page.trail.importantForDog">Important for your dog</span><span id="td2SafetyKickAlong" data-i18n="page.trail.alongTheWay" hidden>For your dog, along the way</span><span id="td2SafetyDog"></span></div>
           <div id="dogSafetyRows" class="dog-safety-rows"></div>
           <div id="trailGuideLinks" class="trail-guide-links" hidden></div>
         </div>
@@ -384,6 +385,7 @@
             <div class="orma-prefill" data-orma-prefill>
 <style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>
   <p>An easy walk on a wide forest track from La Vachette through the Bois de l’Infernet to Briançon’s Fort Dauphin and Fort des Trois Têtes, and back the same way. Shady even in summer.</p>
+  <h3>Important for your dog</h3>
   <ul class="sp-about-rows"><li><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M8.5 10.5C5.5 11.5 2.8 9.2 3.2 6.4 3.6 3.6 6.8 2.4 9 4.2c2 1.6 1.6 4.6-.5 6.3ZM8.5 10.5C10.5 14.5 14.5 12.5 16 16M17.5 18.2c2.3.2 3.3 2.4 1.9 3.4-1.2.8-2.6 0-2.4-1.2M15.400000000000002 17.3a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>On a lead</b> The whole walk: the tourist office asks for a lead at all times.</span></li><li><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3ZM16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="#2E4034"/><path d="M20.5 15.2l5 9h-10Z" fill="#8A5A16" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/><path d="M20.5 18.6v2.6M20.5 22.6v.1" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg><span><b>Shooting range</b> By the Fort des Trois Têtes: stay on the track and keep close.</span></li><li><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3ZM16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3Z" fill="#E8C9A0" transform="translate(1.8 1.8)"/><path d="M12 5.2C16 5.2 18.2 7.6 18.2 11.2 18.2 15.8 15.6 19.2 12 19.2 8.4 19.2 5.8 15.8 5.8 11.2 5.8 7.6 8 5.2 12 5.2ZM8 6.3C5.2 4.8 2.8 7 3.3 10.8 3.6 13.4 4.9 15 6.2 14.3M16 6.3C18.8 4.8 21.2 7 20.7 10.8 20.4 13.4 19.1 15 17.8 14.3M12 15.6v.9M9.9 16.6c.7.9 1.6.8 2.1-.1.5.9 1.4 1 2.1.1" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.85 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M13.65 11a0.75 0.75 0 1 0 1.5 0a0.75 0.75 0 1 0 -1.5 0M10.8 13.4h2.4a.45.45 0 0 1 .33.76l-1.2 1.25a.45.45 0 0 1-.66 0l-1.2-1.25a.45.45 0 0 1 .33-.76Z" fill="#2E4034"/><path d="M20.5 15.2l5 9h-10Z" fill="#8A5A16" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/><path d="M20.5 18.6v2.6M20.5 22.6v.1" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg><span><b>Bikes and the N94</b> Mountain bikes on the track, and the busy N94 by the car park.</span></li><li><svg class="orma-icon orma-icon--print" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 3L6.5 10.5h2.7L5 17h14l-4.2-6.5h2.7Z" fill="#A8D5B0" transform="translate(1.8 1.8)"/><path d="M12 3L6.5 10.5h2.7L5 17h14l-4.2-6.5h2.7ZM12 17v4" stroke="#2E4034" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Shady</b> Most of the walk.</span></li></ul>
 <style>.sp-walk{list-style:none;counter-reset:spstep;margin:8px 0;padding:0;display:grid;gap:10px;}.sp-walk>li{counter-increment:spstep;position:relative;padding-left:36px;}.sp-walk>li::before{content:counter(spstep);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#E4EADF;color:#2E4034;font:800 13px/24px 'Inter',sans-serif;text-align:center;}.sp-walk>li.sp-walk-look{counter-increment:none;}.sp-walk>li.sp-walk-look::before{content:none;}.sp-step-k{margin:0 0 6px;font-weight:800;}.sp-start-line{margin:0 0 4px;color:#56665A;}.sp-start-line b{margin-right:6px;font-size:13px;}.sp-look{display:flex;flex-wrap:wrap;align-items:center;gap:10px;}.sp-look-k{font-size:13px;font-weight:700;color:#56665A;}.sp-sign{display:inline-block;font-weight:800;font-size:15px;}.sp-sign--waymark{padding:6px 12px;border-radius:10px;background:#EAF3F6;}.sp-sign--board{padding:6px 12px;padding-right:26px;border-radius:3px 0 0 3px;background:#F6CF6B;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);}.sp-signs-gap{margin:0;padding:10px 12px;border:1px solid #DEDDD0;border-left:4px solid #8A5A16;border-radius:12px;background:#fff;}</style>
     <h2>Your walk, step by step</h2>
@@ -416,22 +418,19 @@
 
         <div class="tp-people" id="tpPeople">
         <h2 class="tp-h" data-i18n="page.trail.menu.people">Photos and reviews</h2>
-        <!-- PHOTOS -->
-        <div class="td2-card td2-section td2-community-card" id="td2PhotosCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.trail.addedPhotos">Added photos</span><span id="td2PhotoCount"></span></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button></div>
-          <div class="trail-photo-strip">
-            <button id="trailPhotosPrev" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--prev" aria-label="Previous photos" hidden data-i18n-aria-label="page.trail.previousPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-            <div id="trailPhotosList" class="trail-photos-list"><div class="empty-state empty-state--compact"><p class="empty-state__title" data-i18n="page.trail.noTrailPhotosYet">No trail photos yet</p><p class="empty-state__copy" data-i18n="page.trail.addARecentUsefulView">Add a recent, useful view so others can recognise the route and conditions.</p></div></div>
-            <button id="trailPhotosNext" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--next" aria-label="Next photos" hidden data-i18n-aria-label="page.trail.nextPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-          </div>
-        </div>
-
-        <!-- REVIEWS -->
+        <!-- PHOTOS AND REVIEWS: one card (owner, 10 Dec). Guests see a log-in
+             line instead of the rating paws and the two buttons. -->
         <div class="td2-card td2-section td2-community-card" id="td2ReviewsCard">
-          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions"><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
-          <div class="tp-rate">
+          <div class="td2-rev-head"><span class="td2-kick"><span data-i18n="page.reviews.reviews">Reviews</span><span id="td2ReviewCount"></span></span><span class="td2-rev-actions" data-member-only hidden><span class="td2-rev-avg" id="td2ReviewAvg" hidden></span><button id="addPhotoBtn" type="button" class="add-photo-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> <span data-i18n="page.trail.addPhoto">Add a photo</span></button><button id="addReviewBtn" type="button" class="add-review-btn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> <span data-i18n="page.reviews.writeAReview">Write a review</span></button></span></div>
+          <p class="tp-guest-review" id="tpGuestReview" hidden><span data-i18n="page.trail.reviewGuestLine">Log in to rate this walk, write a review or add a photo.</span> <button type="button" class="tp-guest-review__btn" id="tpGuestReviewBtn" data-i18n="nav.login">Log in</button></p>
+          <div class="tp-rate" data-member-only hidden>
             <span class="tp-rate-q" data-i18n="page.trail.rateQuestion">How was this walk with your dog?</span>
             <span class="tp-rate-row"><span class="tp-rate-paws" id="tpRatePaws" role="group" aria-label="Your rating" data-i18n-aria-label="page.reviews.yourRating"></span><span class="tp-rate-word" id="tpRateWord" aria-live="polite"></span></span>
+          </div>
+          <div class="trail-photo-strip td2-photos-in-reviews" id="td2PhotosCard">
+            <button id="trailPhotosPrev" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--prev" aria-label="Previous photos" hidden data-i18n-aria-label="page.trail.previousPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <div id="trailPhotosList" class="trail-photos-list"></div>
+            <button id="trailPhotosNext" type="button" class="trail-photo-strip__nav trail-photo-strip__nav--next" aria-label="Next photos" hidden data-i18n-aria-label="page.trail.nextPhotos"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
           </div>
           <div id="trailReviewsList" class="trail-reviews-list"><div class="empty-state empty-state--compact"><p class="empty-state__title" data-i18n="page.trail.noReviewsYet">No reviews yet</p><p class="empty-state__copy" data-i18n="page.trail.shareHowTheRouteFelt">Share how the route felt for your dog and what another owner should know.</p></div></div>
         </div>
@@ -553,9 +552,9 @@
 </footer>
 
 <script src="device-handoff.js?v=20261208-2"></script>
-<script src="mobile-nav.js?v=20261210-1"></script>
-<script src="i18n.js?v=20261210-1"></script>
-<script src="trail-layout.js?v=20261210-1"></script>
+<script src="mobile-nav.js?v=20261210-2"></script>
+<script src="i18n.js?v=20261210-2"></script>
+<script src="trail-layout.js?v=20261210-3"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
   // the Firebase app/auth/Firestore graph during navigation keeps mobile
@@ -645,6 +644,6 @@
 </script>
 <script src="orma-icons.js?v=20261204-1" defer></script>
 <script src="trail-card-visual.js?v=20260902-1" defer></script>
-<script src="trail-app.bundle.js?v=20261210-1" defer></script>
+<script src="trail-app.bundle.js?v=20261210-4" defer></script>
 </body>
 </html>

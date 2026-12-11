@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-le-fayet-comps",
+  "distanceKm": 11.7,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 898
+    },
+    {
+      "km": 0.9,
+      "elev": 971
+    },
+    {
+      "km": 1.8,
+      "elev": 994
+    },
+    {
+      "km": 2.7,
+      "elev": 1016
+    },
+    {
+      "km": 3.6,
+      "elev": 1067
+    },
+    {
+      "km": 4.5,
+      "elev": 1157
+    },
+    {
+      "km": 4.6,
+      "elev": 1162
+    },
+    {
+      "km": 5.3,
+      "elev": 1132
+    },
+    {
+      "km": 6.2,
+      "elev": 1059
+    },
+    {
+      "km": 7.1,
+      "elev": 1024
+    },
+    {
+      "km": 7.8,
+      "elev": 996
+    },
+    {
+      "km": 8.7,
+      "elev": 972
+    },
+    {
+      "km": 9.6,
+      "elev": 934
+    },
+    {
+      "km": 10.5,
+      "elev": 904
+    },
+    {
+      "km": 11.4,
+      "elev": 891
+    },
+    {
+      "km": 11.7,
+      "elev": 898
+    }
+  ]
+}

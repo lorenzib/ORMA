@@ -33,12 +33,26 @@
   function cautionWords(text){
     const i18n = typeof window !== 'undefined' && window.DoloPawsI18n;
     if(!(i18n && typeof i18n.trailText === 'function') || typeof text !== 'string') return text;
-    return text.split('; ').map(part => {
+    const lookup = part => {
       const shown = i18n.trailText(part);
       if(shown !== part) return shown.replace(/[.;]+$/, '');
       const stopped = i18n.trailText(`${part}.`);
-      return stopped !== `${part}.` ? stopped.replace(/[.;]+$/, '') : part;
-    }).join('; ');
+      return stopped !== `${part}.` ? stopped.replace(/[.;]+$/, '') : null;
+    };
+    // The engine joins the cautions with "; ", and a caution may hold a "; "
+    // of its own ("About 590 m each way on asphalt lanes; the Streda Cuca
+    // carries the bus…"): the longest run of parts that is one sentence wins.
+    const parts = text.split('; ');
+    const out = [];
+    for(let i = 0; i < parts.length;){
+      let taken = false;
+      for(let j = parts.length; j > i; j--){
+        const shown = lookup(parts.slice(i, j).join('; '));
+        if(shown !== null){ out.push(shown); i = j; taken = true; break; }
+      }
+      if(!taken){ out.push(parts[i]); i++; }
+    }
+    return out.join('; ');
   }
 
   // `extra` carries what the engine does not know, such as the dog's name, so
