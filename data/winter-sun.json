@@ -2071,6 +2071,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-borgo-fornari-case-novella-superiore": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-gallaneto-passo-prato-leone": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pornassio-forte-bellarasco": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "liguria-osm-valgiuncata-monte-stronzo": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
       "noSunShare": 0.05,

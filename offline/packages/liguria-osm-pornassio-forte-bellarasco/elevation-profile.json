@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-pornassio-forte-bellarasco",
+  "distanceKm": 3.3,
+  "ascentM": 288,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 628
+    },
+    {
+      "km": 0.3,
+      "elev": 672
+    },
+    {
+      "km": 0.5,
+      "elev": 721
+    },
+    {
+      "km": 0.8,
+      "elev": 760
+    },
+    {
+      "km": 1,
+      "elev": 803
+    },
+    {
+      "km": 1.3,
+      "elev": 849
+    },
+    {
+      "km": 1.5,
+      "elev": 886
+    },
+    {
+      "km": 1.7,
+      "elev": 911
+    },
+    {
+      "km": 1.8,
+      "elev": 891
+    },
+    {
+      "km": 2,
+      "elev": 856
+    },
+    {
+      "km": 2.3,
+      "elev": 809
+    },
+    {
+      "km": 2.5,
+      "elev": 766
+    },
+    {
+      "km": 2.8,
+      "elev": 726
+    },
+    {
+      "km": 3,
+      "elev": 671
+    },
+    {
+      "km": 3.3,
+      "elev": 634
+    }
+  ]
+}

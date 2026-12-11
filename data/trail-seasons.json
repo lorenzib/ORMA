@@ -6907,6 +6907,54 @@
         "highPoint": 765
       }
     },
+    "liguria-osm-borgo-fornari-case-novella-superiore": {
+      "highPoint": 612,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 612
+      }
+    },
+    "liguria-osm-gallaneto-passo-prato-leone": {
+      "highPoint": 774,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 774
+      }
+    },
+    "liguria-osm-pornassio-forte-bellarasco": {
+      "highPoint": 911,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 911
+      }
+    },
+    "liguria-osm-valgiuncata-monte-stronzo": {
+      "highPoint": 992,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 992
+      }
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "highPoint": 489,
       "snow": {

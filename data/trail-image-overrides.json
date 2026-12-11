@@ -7368,6 +7368,66 @@
       }
     },
     {
+      "id": "liguria-osm-borgo-fornari-case-novella-superiore",
+      "approvedReviewId": "orma-route-map-liguria-osm-borgo-fornari-case-novella-superiore",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-borgo-fornari-case-novella-superiore-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-borgo-fornari-case-novella-superiore-route-map.jpg",
+        "imageAlt": "Route map of Borgo Fornari to Case Novella Superiore: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-gallaneto-passo-prato-leone",
+      "approvedReviewId": "orma-route-map-liguria-osm-gallaneto-passo-prato-leone",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-gallaneto-passo-prato-leone-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-gallaneto-passo-prato-leone-route-map.jpg",
+        "imageAlt": "Route map of Gallaneto to Passo Prato Leone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-pornassio-forte-bellarasco",
+      "approvedReviewId": "orma-route-map-liguria-osm-pornassio-forte-bellarasco",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-pornassio-forte-bellarasco-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-pornassio-forte-bellarasco-route-map.jpg",
+        "imageAlt": "Route map of Pornassio to Forte Bellarasco: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-valgiuncata-monte-stronzo",
+      "approvedReviewId": "orma-route-map-liguria-osm-valgiuncata-monte-stronzo",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-valgiuncata-monte-stronzo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-valgiuncata-monte-stronzo-route-map.jpg",
+        "imageAlt": "Route map of Valgiuncata to Monte Stronzo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-portofino-vetta-paraggi-loop",
       "approvedReviewId": "mapillary-liguria-portofino-vetta-paraggi-loop-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",
