@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-garessio-2000-monte-berlino",
+  "distanceKm": 4.8,
+  "ascentM": 312,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1380
+    },
+    {
+      "km": 0.4,
+      "elev": 1357
+    },
+    {
+      "km": 0.8,
+      "elev": 1395
+    },
+    {
+      "km": 1.2,
+      "elev": 1478
+    },
+    {
+      "km": 1.5,
+      "elev": 1522
+    },
+    {
+      "km": 1.8,
+      "elev": 1551
+    },
+    {
+      "km": 2.2,
+      "elev": 1628
+    },
+    {
+      "km": 2.4,
+      "elev": 1659
+    },
+    {
+      "km": 2.5,
+      "elev": 1639
+    },
+    {
+      "km": 2.9,
+      "elev": 1577
+    },
+    {
+      "km": 3.2,
+      "elev": 1518
+    },
+    {
+      "km": 3.6,
+      "elev": 1478
+    },
+    {
+      "km": 4,
+      "elev": 1419
+    },
+    {
+      "km": 4.3,
+      "elev": 1356
+    },
+    {
+      "km": 4.4,
+      "elev": 1355
+    },
+    {
+      "km": 4.7,
+      "elev": 1377
+    },
+    {
+      "km": 4.8,
+      "elev": 1380
+    }
+  ]
+}

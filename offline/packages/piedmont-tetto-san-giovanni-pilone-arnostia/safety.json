@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-san-giovanni-pilone-arnostia",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 240,
+    "highestPointM": 882,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 44.310169,
+    "lng": 7.501721,
+    "label": "Tetto San Giovanni, Roccavione, where waymarked path L32A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 41% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pilone Arnostia from Tetto San Giovanni": "Dal Tetto San Giovanni al Pilone Arnostia",
+    "Tetto San Giovanni, Roccavione, where waymarked path L32A starts": "Tetto San Giovanni, Roccavione, dove parte il sentiero L32A",
+    "About 41% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 41% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

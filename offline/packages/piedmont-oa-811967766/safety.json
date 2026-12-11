@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-811967766",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 176,
+    "highestPointM": 1404,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 45.102797,
+    "lng": 7.165405,
+    "label": "Località Cortavetto, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Much of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation.",
+    "Frogs breed in the Paradiso delle Rane pond: keep your dog out of the water there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio GEAT Val Gravio from Cortavetto by Travers a Mont": "Il Rifugio GEAT Val Gravio da Cortavetto per Travers a Mont",
+    "Località Cortavetto, the published start": "Località Cortavetto, la partenza ufficiale",
+    "Much of the walk is in the Orsiera-Rocciavrè natural park: dogs only on a lead, by the park regulation.": "Buona parte della gita è nel Parco naturale Orsiera-Rocciavrè: cani solo al guinzaglio, per regolamento del parco.",
+    "Frogs breed in the Paradiso delle Rane pond: keep your dog out of the water there.": "Nel laghetto del Paradiso delle Rane si riproducono le rane: tieni il cane fuori dall’acqua."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-gros-cerveau-sanary",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.1,
+    "ascentM": 543,
+    "highestPointM": 427,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 9
+  },
+  "trailhead": {
+    "lat": 43.146764,
+    "lng": 5.774717,
+    "label": "The roadside parking by the Conservatoire du Jardin des Oliviers near the Jardin Exotique (Sanary-sur-Mer), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "About 1.8 km of the walk is a mountain path (T2): wear walking shoes and watch your footing.",
+    "You cross the Route du Gros Cerveau and later walk about 550 m along it on the ridge: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gros Cerveau loop from the Jardin Exotique": "Anello del Gros Cerveau dal Jardin Exotique",
+    "The roadside parking by the Conservatoire du Jardin des Oliviers near the Jardin Exotique (Sanary-sur-Mer), the published start": "Il parcheggio lungo la strada accanto al Conservatoire du Jardin des Oliviers vicino al Jardin Exotique (Sanary-sur-Mer), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "About 1.8 km of the walk is a mountain path (T2): wear walking shoes and watch your footing.": "Circa 1,8 km del percorso sono un sentiero di montagna (T2): porta scarpe da escursionismo e fai attenzione a dove metti i piedi.",
+    "You cross the Route du Gros Cerveau and later walk about 550 m along it on the ridge: keep your dog on a short lead there.": "Attraversi la Route du Gros Cerveau e più avanti la percorri per circa 550 m sul crinale: lì tieni il cane al guinzaglio corto."
+  }
+}

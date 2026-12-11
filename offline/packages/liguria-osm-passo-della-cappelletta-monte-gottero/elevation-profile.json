@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-della-cappelletta-monte-gottero",
+  "distanceKm": 14.7,
+  "ascentM": 788,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1078
+    },
+    {
+      "km": 1.1,
+      "elev": 1112
+    },
+    {
+      "km": 2.2,
+      "elev": 1178
+    },
+    {
+      "km": 3.4,
+      "elev": 1206
+    },
+    {
+      "km": 4.5,
+      "elev": 1213
+    },
+    {
+      "km": 5.6,
+      "elev": 1362
+    },
+    {
+      "km": 6.7,
+      "elev": 1543
+    },
+    {
+      "km": 7.3,
+      "elev": 1578
+    },
+    {
+      "km": 7.6,
+      "elev": 1564
+    },
+    {
+      "km": 8.7,
+      "elev": 1452
+    },
+    {
+      "km": 9.9,
+      "elev": 1254
+    },
+    {
+      "km": 11,
+      "elev": 1195
+    },
+    {
+      "km": 12.1,
+      "elev": 1171
+    },
+    {
+      "km": 13.2,
+      "elev": 1127
+    },
+    {
+      "km": 14.4,
+      "elev": 1083
+    },
+    {
+      "km": 14.7,
+      "elev": 1078
+    }
+  ]
+}
