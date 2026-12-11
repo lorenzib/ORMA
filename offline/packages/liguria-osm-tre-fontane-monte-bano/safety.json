@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-tre-fontane-monte-bano",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.85,
+    "ascentM": 653,
+    "highestPointM": 992,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 44.498168,
+    "lng": 9.025376,
+    "label": "Tre Fontane, where path 314 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km of path 314 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tre Fontane to Monte Bano": "Da Tre Fontane al Monte Bano",
+    "Tre Fontane, where path 314 starts": "Tre Fontane, dove parte il sentiero 314",
+    "About 2.5 km of path 314 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,5 km del sentiero 314 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

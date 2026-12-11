@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "garniga-terme-sat-o692-sella-del-monte-parolet",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 603,
+    "highestPointM": 1571,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 46.013511,
+    "lng": 11.083528,
+    "label": "The car park at Garniga Vecchia"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0136545,
+      "lng": 11.0842539,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Garniga Terme asks for dogs on a lead or muzzled along streets and in public places.",
+    "About 4.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 400 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella del Monte Parolet from Garniga Vecchia": "Sella del Monte Parolet da Garniga Vecchia",
+    "The car park at Garniga Vecchia": "Il parcheggio di Garniga Vecchia",
+    "Garniga Terme asks for dogs on a lead or muzzled along streets and in public places.": "Garniga Terme chiede i cani al guinzaglio o con la museruola lungo le vie e nei luoghi pubblici.",
+    "About 4.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 400 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 400 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bedollo-sat-e443b-malga-stramaiolo-bassa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 215,
+    "highestPointM": 1689,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 46.13686,
+    "lng": 11.322304,
+    "label": "The car park at Passo del Redebus"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1387713,
+      "lng": 11.3203983,
+      "label": "Sorgente Acqua Fredda",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1416854,
+      "lng": 11.3196296,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1505884,
+      "lng": 11.3238517,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1546988,
+      "lng": 11.3343543,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 2.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Rudere ex malga Regnana - ASUC di Faida and Malga Regnana in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Stramaiolo Bassa from Passo del Redebus": "Malga Stramaiolo Bassa da Passo del Redebus",
+    "The car park at Passo del Redebus": "Il parcheggio del Passo del Redebus",
+    "About 2.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 2.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Rudere ex malga Regnana - ASUC di Faida and Malga Regnana in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Rudere ex malga Regnana - ASUC di Faida e alla Malga Regnana: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

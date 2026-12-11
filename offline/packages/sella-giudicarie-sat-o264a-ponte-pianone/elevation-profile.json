@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sella-giudicarie-sat-o264a-ponte-pianone",
+  "distanceKm": 2.9,
+  "ascentM": 589,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1255
+    },
+    {
+      "km": 0.2,
+      "elev": 1306
+    },
+    {
+      "km": 0.4,
+      "elev": 1454
+    },
+    {
+      "km": 0.7,
+      "elev": 1540
+    },
+    {
+      "km": 0.9,
+      "elev": 1678
+    },
+    {
+      "km": 1.1,
+      "elev": 1795
+    },
+    {
+      "km": 1.3,
+      "elev": 1800
+    },
+    {
+      "km": 1.4,
+      "elev": 1847
+    },
+    {
+      "km": 1.5,
+      "elev": 1816
+    },
+    {
+      "km": 1.7,
+      "elev": 1795
+    },
+    {
+      "km": 2,
+      "elev": 1678
+    },
+    {
+      "km": 2.2,
+      "elev": 1605
+    },
+    {
+      "km": 2.4,
+      "elev": 1454
+    },
+    {
+      "km": 2.6,
+      "elev": 1388
+    },
+    {
+      "km": 2.8,
+      "elev": 1238
+    },
+    {
+      "km": 2.9,
+      "elev": 1255
+    }
+  ]
+}

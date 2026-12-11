@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ua-cima-franscia",
+  "distanceKm": 2.5,
+  "ascentM": 244,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1499
+    },
+    {
+      "km": 0.2,
+      "elev": 1538
+    },
+    {
+      "km": 0.4,
+      "elev": 1562
+    },
+    {
+      "km": 0.6,
+      "elev": 1627
+    },
+    {
+      "km": 0.8,
+      "elev": 1658
+    },
+    {
+      "km": 1,
+      "elev": 1684
+    },
+    {
+      "km": 1.1,
+      "elev": 1660
+    },
+    {
+      "km": 1.3,
+      "elev": 1656
+    },
+    {
+      "km": 1.5,
+      "elev": 1684
+    },
+    {
+      "km": 1.6,
+      "elev": 1690
+    },
+    {
+      "km": 1.7,
+      "elev": 1658
+    },
+    {
+      "km": 1.9,
+      "elev": 1623
+    },
+    {
+      "km": 2.1,
+      "elev": 1565
+    },
+    {
+      "km": 2.3,
+      "elev": 1544
+    },
+    {
+      "km": 2.5,
+      "elev": 1502
+    }
+  ]
+}

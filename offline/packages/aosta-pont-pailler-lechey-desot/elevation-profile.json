@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-pont-pailler-lechey-desot",
+  "distanceKm": 3.1,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1505
+    },
+    {
+      "km": 0.3,
+      "elev": 1543
+    },
+    {
+      "km": 0.5,
+      "elev": 1584
+    },
+    {
+      "km": 0.8,
+      "elev": 1643
+    },
+    {
+      "km": 0.9,
+      "elev": 1676
+    },
+    {
+      "km": 1.2,
+      "elev": 1730
+    },
+    {
+      "km": 1.4,
+      "elev": 1777
+    },
+    {
+      "km": 1.5,
+      "elev": 1782
+    },
+    {
+      "km": 1.6,
+      "elev": 1777
+    },
+    {
+      "km": 1.9,
+      "elev": 1743
+    },
+    {
+      "km": 2.1,
+      "elev": 1699
+    },
+    {
+      "km": 2.3,
+      "elev": 1643
+    },
+    {
+      "km": 2.5,
+      "elev": 1598
+    },
+    {
+      "km": 2.8,
+      "elev": 1537
+    },
+    {
+      "km": 3,
+      "elev": 1514
+    },
+    {
+      "km": 3.1,
+      "elev": 1505
+    }
+  ]
+}
