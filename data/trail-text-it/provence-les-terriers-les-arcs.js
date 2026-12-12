@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km of the walk is mapped as a mountain path (T2): wear proper shoes and take the rough stretches slowly with your dog": "Circa 1,2 km del percorso sono segnati come sentiero di montagna (T2): metti scarpe adatte e affronta con calma insieme al cane i tratti più accidentati",
   "On the 4 km down from the Aire de Réganelle there are many junctions: follow the yellow waymarks carefully, as the Département warns": "Nei 4 km di discesa dall’Aire de Réganelle ci sono molti incroci: segui con attenzione i segnavia gialli, come avverte il Département",
   "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
-  "Forest tracks and paths": "Piste forestali e sentieri",
+  "Forest tracks and paths": "Carrarecce e sentieri nel bosco",
   "The Tournavelle car park between the Argens and Aille bridges (Les Arcs), the published start": "Il parcheggio della Tournavelle tra i ponti sull’Argens e sull’Aille (Les Arcs), la partenza ufficiale",
   "Route map of Les Terriers loop from the Tournavelle car park: its line and its climb, drawn by ORMA": "Mappa del percorso Anello dei Terriers dal parcheggio della Tournavelle: il tracciato e la salita, disegnati da ORMA",
   "Mostly in the shade (about 70%): the poplars along the Argens and the forest of Les Arcs cover most of the walk; the summit of the Terriers is open.": "Quasi tutto all’ombra (circa il 70%): i pioppi lungo l’Argens e il bosco di Les Arcs coprono gran parte del percorso; la cima dei Terriers è aperta.",

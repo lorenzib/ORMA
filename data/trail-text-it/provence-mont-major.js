@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare",
   "The last 300 m below the summit plateau are steep, and the Département says to avoid this walk in rain, fog or wind: check the weather before you go": "Gli ultimi 300 m sotto l’altopiano della cima sono ripidi, e il Département sconsiglia questo percorso con pioggia, nebbia o vento: controlla il meteo prima di partire",
   "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
-  "Forest tracks and paths": "Piste forestali e sentieri",
+  "Forest tracks and paths": "Carrarecce e sentieri nel bosco",
   "The small car park on the Chemin de Valavès (Rians), the published start": "Il piccolo parcheggio sul Chemin de Valavès (Rians), la partenza ufficiale",
   "Route map of Mont Major from Rians: its line and its climb, drawn by ORMA": "Mappa del percorso Mont Major da Rians: il tracciato e la salita, disegnati da ORMA",
   "Mostly in the shade (about 63%): the path along the GR 99A is fairly shady; the clearing and the summit plateau are open.": "Per lo più all’ombra (circa 63%): il sentiero lungo il GR 99A è abbastanza ombreggiato; la radura e l’altopiano in cima sono aperti.",

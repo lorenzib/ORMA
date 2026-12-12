@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path 628 from Rondanina to Fascia, through the woods and open slopes of the Antola park: 7.9 km there and back with 330 m of climb, about 2 h 50.": "Il sentiero 628 da Rondanina a Fascia, tra i boschi e i pendii aperti del Parco dell’Antola: 7,9 km andata e ritorno con 330 m di dislivello, circa 2 h 50.",
   "Start at Rondanina: 4.0 km and about 220 m up to Fascia, then the same way back, about 2 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.": "Parti da Rondanina: 4,0 km e circa 220 m di salita fino a Fascia, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurate da ORMA. Di solito percorribile anche d’inverno, salvo dopo una nevicata; d’estate parti presto.",
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "Rondanina, where path 628 starts": "Rondanina, dove parte il sentiero 628",
   "Route map of Rondanina to Fascia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rondanina a Fascia: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
