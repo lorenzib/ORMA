@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:52:19.544Z",
+  "generatedAt": "2026-12-12T21:22:19.587Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1171,7 +1171,7 @@
     },
     "apennines": {
       "trailCount": 9,
-      "trails": "data/regions/apennines-trails.js?v=2a1478c14a33",
+      "trails": "data/regions/apennines-trails.js?v=40ae46d9c0ef",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -1179,8 +1179,8 @@
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
         "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
         "romagna-153-lago-pontini-monte-comero": "data/trail-details/romagna-153-lago-pontini-monte-comero.js?v=9747d138b06b",
-        "romagna-179a-riti-villa-di-sant-alessio": "data/trail-details/romagna-179a-riti-villa-di-sant-alessio.js?v=90fec0698823",
-        "romagna-119a-falera-balze": "data/trail-details/romagna-119a-falera-balze.js?v=9dd95ef49585",
+        "romagna-179a-riti-villa-di-sant-alessio": "data/trail-details/romagna-179a-riti-villa-di-sant-alessio.js?v=cc323376c8c6",
+        "romagna-119a-falera-balze": "data/trail-details/romagna-119a-falera-balze.js?v=d0208d828a7e",
         "romagna-565-scarzana-gigante-del-tramazzo": "data/trail-details/romagna-565-scarzana-gigante-del-tramazzo.js?v=8c67e425b120"
       },
       "water": "data/regions/apennines-water.geojson",

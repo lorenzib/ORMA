@@ -186,8 +186,8 @@ for (const w of walks) {
   w.loop = false;
   w.page = REL(w.rel);
   w.guidance = { mode: 'landmarks', start: w.start, sequence: w.sequence, switches: w.switches };
-  w.shapeNote = `${w.op.startsWith('CAI') ? 'CAI path' : w.op.startsWith('Comune') ? 'Path' : 'Park path'} ${w.code} runs one way (${w.km1} km). ORMA walks it there and back on the same path: ${w.distance} km with ${w.elevation} m of climb, about ${w.time.replace(':', ' h ')}, the length, climb and time measured by ORMA.`;
-  w.elevationText = `${w.op.startsWith('CAI') ? 'CAI path' : w.op.startsWith('Comune') ? 'Path' : 'Park path'} ${w.code} there and back on the same path: ${w.distance} km with ${w.elevation} m of climb in all (up and down added), about ${w.time.replace(':', ' h ')}, measured by ORMA on the line (EU-DEM 25 m, DIN 33466).`;
+  w.shapeNote = `${w.op.startsWith('CAI') ? 'CAI path' : 'Path'} ${w.code} runs one way (${w.km1} km). ORMA walks it there and back on the same path: ${w.distance} km with ${w.elevation} m of climb, about ${w.time.replace(':', ' h ')}, the length, climb and time measured by ORMA.`;
+  w.elevationText = `${w.op.startsWith('CAI') ? 'CAI path' : 'Path'} ${w.code} there and back on the same path: ${w.distance} km with ${w.elevation} m of climb in all (up and down added), about ${w.time.replace(':', ' h ')}, measured by ORMA on the line (EU-DEM 25 m, DIN 33466).`;
   w.photo = null; w.photoWanted = NOPHOTO;
   w.hazards = w.hz.map(h => HZ[h] || h);
   w.dogNotes = w.park ? DOGS : LEAD;

@@ -117976,7 +117976,7 @@
       elevation: 342,
       hours: '2.456',
       routeShape: 'out-and-back',
-      routeShapeNote: "Park path 179A runs one way (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 342 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 179A runs one way (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 342 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start on the road below Riti di Sotto in the hills above Bagno di Romagna, where path 179A leaves the road.",
@@ -118001,7 +118001,7 @@
         route: "Official one-way walk of 2.6 km from The road below Riti di Sotto above Bagno di Romagna, where path 179A starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Start on the road below Riti di Sotto and follow the signs for path 179A up the forest tracks past Riti di Sopra and La Strada to its top end near Villa di Sant’Alessio, then come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Park path 179A there and back on the same path: 5.1 km with 342 m of climb in all (up and down added), about 2 h 30, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 179A there and back on the same path: 5.1 km with 342 m of climb in all (up and down added), about 2 h 30, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -118042,7 +118042,7 @@
       elevation: 377,
       hours: '2.989',
       routeShape: 'out-and-back',
-      routeShapeNote: "Park path 119A runs one way (3.7 km). ORMA walks it there and back on the same path: 7.4 km with 377 m of climb, about 3 h 00, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 119A runs one way (3.7 km). ORMA walks it there and back on the same path: 7.4 km with 377 m of climb, about 3 h 00, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start in Falera, a hamlet under Monte Fumaiolo in the upper Savio valley, by the little square of the old convent and its fountain, where path 119A starts.",
@@ -118067,7 +118067,7 @@
         route: "Official one-way walk of 3.7 km from The hamlet of Falera by the old convent square, where path 119A starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Start by the convent square in Falera and follow the signs for path 119A down the forest tracks past Cava to the junction with path 119, then come back the same way, uphill to Falera.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Park path 119A there and back on the same path: 7.4 km with 377 m of climb in all (up and down added), about 3 h 00, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 119A there and back on the same path: 7.4 km with 377 m of climb in all (up and down added), about 3 h 00, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
