@@ -8969,6 +8969,22 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "bellwald-egga-fieschertal-st-anna": {
+      "url": "https://www.outdooractive.com/de/r/805212912",
+      "publisher": "Bellwald Tourismus (the Bellwald tourist board, on Outdooractive)",
+      "name": "Rundwanderung von Bellwald über das Fieschertal zurück nach Bellwald",
+      "quote": "Strecke 9,3 km · Dauer 3:15 h · Aufstieg 409 hm · Abstieg 410 hm · Höchster Punkt 1.589 m · Tiefster Punkt 1.179 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "goms-kneippweg-blitzingen": {
+      "url": "https://www.outdooractive.com/de/r/19116837",
+      "publisher": "Goms Tourismus (the Goms valley tourist board, on Outdooractive)",
+      "name": "Kneippweg Blitzingen",
+      "quote": "Leicht · Strecke 2,8 km · Dauer 1:30 h · Aufstieg 180 hm · Abstieg 175 hm · Höchster Punkt 1.470 m · Tiefster Punkt 1.288 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
     }
   }
 }

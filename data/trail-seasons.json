@@ -1668,6 +1668,18 @@
         "highPoint": 1689
       }
     },
+    "bellwald-egga-fieschertal-st-anna": {
+      "highPoint": 1590,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1590
+      }
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "highPoint": 748,
       "recommended": {
@@ -5127,6 +5139,23 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/805502035",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "goms-kneippweg-blitzingen": {
+      "highPoint": 1526,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Goms Tourismus, Kneippweg Blitzingen (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/19116837",
+          "accessedAt": "2026-12-11"
         }
       }
     },

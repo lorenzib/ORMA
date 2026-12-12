@@ -667,6 +667,13 @@
       ],
       "highPoint": 1689
     },
+    "bellwald-egga-fieschertal-st-anna": {
+      "regions": [
+        "CH-4214",
+        "CH-4241"
+      ],
+      "highPoint": 1590
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "regions": [
         "AT-02-09"
@@ -1973,6 +1980,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 790
+    },
+    "goms-kneippweg-blitzingen": {
+      "regions": [
+        "CH-4241"
+      ],
+      "highPoint": 1526
     },
     "hall-wattens-baumkirchner-tal": {
       "regions": [

@@ -526,6 +526,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bellwald-egga-fieschertal-st-anna": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -1494,6 +1499,11 @@
     "giudicarie-tione-bolbeno-madonna-del-lares": {
       "hours": 2.7,
       "noSunShare": 0.07,
+      "points": 14
+    },
+    "goms-kneippweg-blitzingen": {
+      "hours": 5.3,
+      "noSunShare": 0,
       "points": 14
     },
     "hall-wattens-baumkirchner-tal": {

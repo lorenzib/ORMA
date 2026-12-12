@@ -1748,6 +1748,21 @@
       }
     },
     {
+      "id": "bellwald-egga-fieschertal-st-anna",
+      "approvedReviewId": "orma-route-map-bellwald-egga-fieschertal-st-anna",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bellwald-egga-fieschertal-st-anna-route-map.jpg",
+        "heroImage": "images/trails/bellwald-egga-fieschertal-st-anna-route-map.jpg",
+        "imageAlt": "Route map of From Bellwald down to the Fieschertal and back up by St. Anna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "berg-drautal-17-kraeuter-rundweg",
       "approvedReviewId": "commons-berg-drautal-17-kraeuter-rundweg-on-route",
       "approvedAt": "2026-12-07T12:00:00.000Z",
@@ -5218,6 +5233,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=838669567007655",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "goms-kneippweg-blitzingen",
+      "approvedReviewId": "orma-route-map-goms-kneippweg-blitzingen",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/goms-kneippweg-blitzingen-route-map.jpg",
+        "heroImage": "images/trails/goms-kneippweg-blitzingen-route-map.jpg",
+        "imageAlt": "Route map of The Kneipp path above Blitzingen by Wiler and Ammere: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

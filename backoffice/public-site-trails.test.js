@@ -710,8 +710,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1147 and 1145 with a loop from Bellwald into the Fieschertal and
+    // the Kneipp path at Blitzingen in the Goms (both with the map picture
+    // until a photo comes).
+    expect(catalogue).toHaveLength(1147);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1145);
   });
 
   test('requires the artwork the public trail page needs',()=>{

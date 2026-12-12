@@ -117898,6 +117898,140 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'bellwald-egga-fieschertal-st-anna': {
+      // Hand audit: 11 December 2026, verified on arrival (Bellwald Tourismus, Crans-Montana Tourisme & Congrès and Goms Tourismus on Outdooractive, queue rows 74, 78 and 81, screened 11 December 2026; Valais dog law art. 30 and the Bellwald, Fieschertal and Goms commune rules).
+      // Bellwald Tourismus on Outdooractive: “Rundwanderung von Bellwald über das Fieschertal zurück nach Bellwald”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 9.3 km, 409 m up and 410 m down, 3:15 h; no grade published, the page says the path is well made but steep in places and needs sure footing. Drawn 9.30 km on 37 OSM ways, clean loop, guide on the line 96%, line on the guide 96%. From Bellwald by the hamlets of Ried and Egga over meadows, down into the Fieschertal by Wichel and Gibelegga and back up by the St. Anna chapel: a mountain walk, 77% on paths. Communes: Bellwald (lead on all commune land outside areas it marks, art. 24 para. 3 of its safety regulation), Fieschertal (no commune lead rule; Valais art. 30). The board’s own safety notes ask walkers to keep dogs on a lead and to pass herds and livestock-guarding dogs calmly. Roads: none tertiary or bigger; lanes 19% (the Geerestrasse, an access-only lane, and village lanes in Bellwald). OSM: paths T1 or untagged, no T2. geo.admin: no federal reserve, rest zone or inventory object. No month grid on the page: season from the snow estimate. Map picture.
+      // The stored line follows the board’s own line, 96% and 97%.
+      area: "Bellwald – Egga – Fieschertal",
+      distance: 9.3,
+      elevation: 409,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as Bellwald Tourismus draws it: out by Ried and Egga, down into the Fieschertal and back up by St. Anna to Bellwald.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Bellwald by the top station of the cable car from Fürgangen (MGB train to Fürgangen-Bellwald, then the cable car; or by road from Fiesch through Fürgangen, with car parks in the village).",
+        "sequence": "From Bellwald follow the signed paths through the village and on to the hamlet of Ried, then over the meadows to Egga. From Egga the path drops, steeply in places, into the Fieschertal by Wirbel and Wichel. Climb back by Gibelegga and the St. Anna chapel to Bellwald.",
+        "switches": "From Bellwald to Ried and over the meadows to Egga; down into the Fieschertal by Wirbel and Wichel; back up by Gibelegga and the St. Anna chapel to Bellwald.",
+        "sources": [
+          {
+            "label": "Bellwald Tourismus, Rundwanderung von Bellwald über das Fieschertal zurück nach Bellwald",
+            "url": "https://www.outdooractive.com/de/r/805212912",
+            "authority": "Bellwald Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path between Egga and the Fieschertal, or of the St. Anna chapel above Bellwald): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from Bellwald, by the cable-car top station, as Bellwald Tourismus on Outdooractive publishes it; the stored line is drawn on 37 OSM ways along the published line, 9.3 km, with 96% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Bellwald along the signed paths by Ried and Egga down into the Fieschertal, then back up by Wichel, Gibelegga and St. Anna to Bellwald, as Bellwald Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.3 km, 409 m up and 410 m down, 3:15 h, between 1,179 m in the Fieschertal and 1,589 m in Bellwald (Bellwald Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bellwald Tourismus, “Rundwanderung von Bellwald über das Fieschertal zurück nach Bellwald”",
+          "Gemeinde Bellwald, Reglement über die öffentliche Sicherheit (Urversammlung 12 March 2015; listed on the commune site with the date 1 June 2016), art. 24 para. 3: an offence to keep a dog off the lead outside the areas the commune or the canton sets aside; https://gemeinde.bellwald.ch/fileadmin/Mediendatenbank_BellwaldGemeinde/Dokumente/Reglemente/reglementueberdieoeffentlichesicherheit.pdf",
+          "Gemeinde Fieschertal, Polizeireglement (10 March 2021), art. 11 letters d and e: dog waste picked up, and the lead orders of Valais art. 30 followed; no commune lead rule of its own; https://www.fieschertal.ch/dienste/reglemente?action=get_file&id=56&resource_link_id=311 (scanned PDF, read by OCR on 11 December 2026)",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal) identify, 11 December 2026: no federal hunting reserve, wildlife rest zone, raised or fen bog, moorland, floodplain, amphibian site, dry meadow, bird reserve, park or BLN landscape on these lines (control point in the Aletsch BLN answered)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path is steep in places on the way down into the Fieschertal and on the climb back, as the board warns: sure footing needed, and keep your dog close","Cattle and sheep graze the meadows in summer and livestock-guarding dogs may be with the herds: lead on, keep well away from the herd and stay calm","The climb of about 400 m back to Bellwald comes at the end: carry water for your dog"],
+      terrainType: "Mountain paths and village lanes",
+      shadeDescription: "Mostly open over the meadows; about a third in larch woods on the slopes of the Fieschertal.",
+      terrainDescription: "Mostly narrow mountain paths over meadows and through larch woods, steep in places on the descent into the Fieschertal and the climb back, with village lanes in Bellwald and a quiet access lane.",
+      waterDescription: "Fountains in Bellwald in the first 400 m; small streams cross the path in the Fieschertal. Bring water and a bowl for the climb back.",
+      dogNotes: "Bellwald asks for a lead on all its land outside the areas it marks for dogs, and the board asks walkers to keep dogs on a lead: keep your dog on a lead for the whole walk. In the Fieschertal, Valais law asks for a lead near livestock, at bus stops and beside busy roads.",
+      tips: "Start in Bellwald: a 9.3 km loop with 409 m of climb, about 3 h 15. Wear boots with a good grip for the steep stretches.",
+      sourceLinks: [
+        { label: "Bellwald Tourismus, Rundwanderung von Bellwald über das Fieschertal zurück nach Bellwald", url: "https://www.outdooractive.com/de/r/805212912" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.423156, lng: 8.160656, label: "Bellwald, by the cable-car top station" },
+      desc: "A mountain loop from Bellwald over meadows by Ried and Egga, down into the Fieschertal and back up by the St. Anna chapel. 9.3 km, about 3 h 15."
+    },
+    'goms-kneippweg-blitzingen': {
+      // Hand audit: 11 December 2026, verified on arrival (Bellwald Tourismus, Crans-Montana Tourisme & Congrès and Goms Tourismus on Outdooractive, queue rows 74, 78 and 81, screened 11 December 2026; Valais dog law art. 30 and the Bellwald, Fieschertal and Goms commune rules).
+      // Goms Tourismus on Outdooractive: “Kneippweg Blitzingen”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published as a round of 2.8 km, 180 m up and 175 m down, 1:30 h, Leicht; the board’s line runs from the car park at the Chaschtebiel turning to the village square of Blitzingen, 230 m apart, so it is built as the board draws it, not there and back. Drawn 3.01 km on 19 OSM ways, clean line, guide on the line 100%, line on the guide 98% (7% over the published km, within 10%). Up the Wilerstrasse, through a 25 m underpass in the avalanche dam (a quiet lane), then on the Kneipp path over meadows and streams by the hamlets of Wiler and Ammere to the high point, and down the hiking path to the village: a nature walk with Kneipp stations. Commune: Goms (Blitzingen; lead in the village, under control outside, Polizeireglement 2022 art. 28). Roads: none tertiary or bigger (the Furkastrasse is only at the car park); lanes 28%. OSM: no T2. geo.admin: no federal reserve, rest zone or inventory object. Board months June to October; the path is set up each year on 6 June. Map picture.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Blitzingen – Wiler – Ammere",
+      distance: 2.8,
+      elevation: 180,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A round from the car park at the Chaschtebiel turning back to the village square of Blitzingen, as Goms Tourismus draws it; the line ends about 230 m from the car park, a few minutes along the village lanes.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the public car park in Blitzingen at the turning from the Furkastrasse towards Chaschtebiel (MGB train to Blitzingen station, a few minutes away).",
+        "sequence": "From the car park follow the lane uphill and through the short underpass in the avalanche dam. Then follow the Kneipp path signs over the meadows past the hamlets of Wiler and Ammere, with barefoot stations in the cold mountain streams, up to the highest point. From there follow the hiking path back down to the village square of Blitzingen.",
+        "switches": "From the car park up the lane and through the underpass in the avalanche dam; along the Kneipp path past Wiler and Ammere to the high point; down the hiking path to the village square.",
+        "sources": [
+          {
+            "label": "Goms Tourismus, Kneippweg Blitzingen",
+            "url": "https://www.outdooractive.com/de/r/19116837",
+            "authority": "Goms Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Kneipp path in the meadows above Blitzingen, or of one of its stream stations): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Blitzingen, car park at the Chaschtebiel turning, as Goms Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the Chaschtebiel turning in Blitzingen up the lane through the avalanche dam, along the Kneipp path past Wiler and Ammere to the high point and down to the village square, as Goms Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.8 km, 180 m up and 175 m down, 1:30 h with time for the Kneipp stations, between 1,288 m and 1,470 m (Goms Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Goms Tourismus, “Kneippweg Blitzingen”",
+          "Gemeinde Goms (Blitzingen), Polizeireglement (6 July 2022), art. 28 para. 2: besides the lead rule of Valais art. 30, dogs on a lead within the village and under control outside; para. 3: the council may name places closed to dogs (none found published); https://www.gemeinde-goms.ch/files/Online-Schalter/reglemente/20220706_Polizeireglement.pdf",
+          "Valais law on animal protection and dogs (AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere; communes may decide otherwise",
+          "geo.admin.ch (Swiss federal geoportal) identify, 11 December 2026: no federal hunting reserve, wildlife rest zone, raised or fen bog, moorland, floodplain, amphibian site, dry meadow, bird reserve, park or BLN landscape on these lines (control point in the Aletsch BLN answered)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretch is a quiet lane through a short underpass in the avalanche dam: lead on there","The Kneipp basins and barefoot stations are for people: keep your dog out of them","Cattle may graze the meadows in summer: Valais law asks for a lead near livestock"],
+      terrainType: "Tracks, meadow paths and quiet lanes",
+      shadeDescription: "Mostly open over the meadows, with some shade in the woods along the streams.",
+      terrainDescription: "Gravel tracks and meadow paths on the slope above the village, with streams to wade, a short climb of about 180 m, and quiet lanes at the start and in Blitzingen.",
+      waterDescription: "A spring by the path at Wiler, about 600 m in; mountain streams at the Kneipp stations; fountains on the village square of Blitzingen at the end. Bring a bowl.",
+      dogNotes: "Goms asks for a lead in the village of Blitzingen and its hamlets, and for your dog to be under control elsewhere; Valais law adds a lead near livestock and at the station.",
+      tips: "Start in Blitzingen: a 2.8 km round with 180 m of climb, about 1 h 30 with the Kneipp stations. Shorts or trousers you can roll up help at the streams. Open from 6 June.",
+      sourceLinks: [
+        { label: "Goms Tourismus, Kneippweg Blitzingen", url: "https://www.outdooractive.com/de/r/19116837" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.441789, lng: 8.201865, label: "Blitzingen, car park at the Chaschtebiel turning" },
+      desc: "A short round above Blitzingen on a natural Kneipp path, over meadows and through cold mountain streams by old hamlets, back down to the village. 2.8 km, about 1 h 30."
     }
   };
 

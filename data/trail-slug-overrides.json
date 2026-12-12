@@ -5138,6 +5138,16 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "bellwald-egga-fieschertal-st-anna": {
+      "name": "From Bellwald down to the Fieschertal and back up by St. Anna",
+      "slug": "bellwald-egga-fieschertal-st-anna",
+      "gloss": "a loop from the sunny village of Bellwald by the hamlets of Ried and Egga, down into the Fieschertal and back up by the St. Anna chapel, with wide views over the Goms"
+    },
+    "goms-kneippweg-blitzingen": {
+      "name": "The Kneipp path above Blitzingen by Wiler and Ammere",
+      "slug": "kneippweg-blitzingen",
+      "gloss": "a short round above the Goms village of Blitzingen on one of the longest natural Kneipp paths in Switzerland, over meadows and cold mountain streams by the hamlets of Wiler and Ammere"
     }
   }
 }
