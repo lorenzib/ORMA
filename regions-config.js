@@ -377,6 +377,10 @@
     ['Scheffau am Wilden Kaiser', 47.5294, 12.2468, 'Wilder Kaiser – Scheffau', 'tyrol', 'kufstein'],
     ['Söll', 47.5043, 12.1919, 'Wilder Kaiser – Söll', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
+    ['Niederau (Wildschönau)', 47.4499, 12.0791, 'Wildschönau – Niederau', 'tyrol', 'kufstein'],
+    ['Oberau (Wildschönau)', 47.4440, 12.0485, 'Wildschönau – Oberau', 'tyrol', 'kufstein'],
+    ['Hinterthierbach (Wildschönau)', 47.4230, 11.9702, 'Wildschönau – Thierbach', 'tyrol', 'kufstein'],
+    ['Kitzbühel', 47.4451, 12.3887, 'Kitzbühel', 'tyrol', 'kitzbuehel'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
     // Ötztal (queue row 14, owner "Yes, queue Ötztal", 8 Dec 2026): village
     // centres from the OSM place nodes.

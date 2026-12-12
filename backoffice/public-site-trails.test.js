@@ -710,8 +710,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1150 and 1148 with four walks in the Wildschönau and the
+    // Lebenberg round from Kitzbühel (all with the map picture until a
+    // photo comes).
+    expect(catalogue).toHaveLength(1150);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1148);
   });
 
   test('requires the artwork the public trail page needs',()=>{

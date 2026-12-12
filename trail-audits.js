@@ -117898,6 +117898,360 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'wildschoenau-franziskusweg-niederau-oberau': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildschönau Tourismus on Outdooractive, queue rows 49 (Wildschönau) and 76 (Kitzbühel), screened 11 December 2026; Austrian dog standard of 27 October 2026; Wildschönau dog information sheet and Kitzbühel lead order of 13 July 2026).
+      // Wildschönau Tourismus on Outdooractive: “Sulle tracce del Krautinger”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way, with no return: 1.8 km, 76 m up and 0 m down, 0:30 h, Von A nach B; built there and back on the same path (3.6 km, 76 m up and 76 m down; EU-DEM gives 63 m). Drawn 3.58 km on OSM ways, guide 100% / line 100%, a clean out-and-back. A themed path with nine bronze stations by Hubert Flörl across the meadows between the two church villages: a nature walk on a path (owner call of 5 December 2026 on themed trails), not a village street walk. Commune: Wildschönau at all 9 points checked (no lead order outside the villages; Tyrol default). Roads: no tertiary or bigger road; lanes 13% (Maurerweg and farm accesses). OSM: no T2. The board says the path is open all year and lit at night, and its winter page says it is cleared in winter: board months January to December. Shade 16%. Time measured by ORMA (DIN 33466), since the board times the path one way only. The same path is the board’s winter walk 804413237 (held as a duplicate). No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wildschönau – Niederau – Oberau",
+      distance: 3.6,
+      elevation: 76,
+      hours: '1.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the board publishes the Franziskusweg one way, from Niederau to Oberau.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Niederau at the east end of the Franziskusweg, the signed footpath towards Oberau; the Wildschönau village bus stops in Niederau and Oberau.",
+        "sequence": "Follow the Franziskusweg west across the meadows towards Oberau. Nine bronze stations by the sculptor Hubert Flörl show the verses of the Canticle of the Sun of St Francis. The path passes the mountain-farm museum z’Bach and ends at the Steinerhof in Oberau, where the Thaler family make the Krautinger turnip schnapps (tastings by appointment). Walk back the same way to Niederau.",
+        "switches": "The Franziskusweg west past the bronze stations and the museum z’Bach to the Steinerhof in Oberau; back the same way.",
+        "sources": [
+          {
+            "label": "Wildschönau, Sulle tracce del Krautinger (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802753813",
+            "authority": "Wildschönau Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Franziskusweg between Niederau and Oberau, with one of the bronze stations or the meadows of the Wildschönau): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Niederau, at the start of the Franziskusweg towards Oberau, as Wildschönau Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Niederau, the signed Franziskusweg west across the meadows past the museum z’Bach to the Steinerhof in Oberau, then back the same way, as Wildschönau Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.8 km, 76 m up, 0:30 h, between 833 m and 909 m (Wildschönau Tourismus on Outdooractive). There and back on the same path: 3.6 km, 76 m up and 76 m down; about 1 h 05 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildschönau Tourismus on Outdooractive, “Sulle tracce del Krautinger” (its tour page, with figures and line)",
+          "Gemeinde Wildschönau, “Information Hund” (wildschoenau.gv.at, Bürgerservice, https://www.wildschoenau.gv.at/fileadmin/daten-gde/gemeindeamt/buergerservice/Infos/Hundeinfo.pdf, read 11 December 2026): „In der Gemeinde Wildschönau gibt es derzeit außerhalb des bebauten Gebietes keine Leinen- bzw. Maulkorbpflicht“; the commune’s notice board lists no dog order, so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 16,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Short stretches use farm lanes and the Maurerweg with local traffic: keep your dog on a short lead there","Cows may graze the meadows beside the path in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Meadow footpath and farm lanes",
+      shadeDescription: "Mostly open: the path runs across meadows, with only a few trees.",
+      terrainDescription: "A gentle, almost level path across the meadows of the Wildschönau valley between two church villages, with bronze art stations along the way; it is lit at night and cleared in winter.",
+      waterDescription: "No fountain is named on the path; there are inns in Niederau and Oberau. Bring water and a bowl.",
+      dogNotes: "Wildschönau has no commune lead order outside the villages, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Niederau: about 3.6 km there and back with 76 m of climb, about 1 h 05. Open all year; the path is lit at night and cleared in winter.",
+      sourceLinks: [
+        { label: "Wildschönau on Outdooractive, Sulle tracce del Krautinger", url: "https://www.outdooractive.com/de/r/802753813" },
+        { label: "Wildschönau on Outdooractive, Winterwandern am Franziskusweg (the same path in winter)", url: "https://www.outdooractive.com/de/r/804413237" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.449868, lng: 12.079216, label: "Niederau, at the start of the Franziskusweg towards Oberau" },
+      desc: "An easy walk on the Franziskusweg across the meadows from Niederau to Oberau, past nine bronze stations of the Canticle of the Sun, and back the same way. 3.6 km, about 1 h."
+    },
+    'wildschoenau-hoesljoch-holzalm-runde': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildschönau Tourismus on Outdooractive, queue rows 49 (Wildschönau) and 76 (Kitzbühel), screened 11 December 2026; Austrian dog standard of 27 October 2026; Wildschönau dog information sheet and Kitzbühel lead order of 13 July 2026).
+      // Wildschönau Tourismus on Outdooractive: “Hösljoch / giro Holzalm”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.9 km, 407 m up and 401 m down, 2:36 h. Drawn 6.86 km on OSM ways, guide 100% / line 100%, clean loop (the first and last 0.3 km from the Klinglerhof car park are the same track: declared walkedTwice). The board’s line starts at the Klinglerhof in Hinterthierbach, the second of the two starts the page names; the other, at the church in Thierbach village, is about 1.4 km east of the line and is an optional walk-in, not offered (owner rule of 3 December 2026 on optional extensions beyond the walk; see NOTES, owner doubt). The page’s tip (walk only to the Klingler chapel, or only to the Holzalm and back) is a shorter part of the route, not a variant (owner, 3 December 2026). Communes: Wildschönau, and Brixlegg round the Brixlegger Holzalm (neither has a lead order outside the villages; Tyrol default). Roads: none (0% lanes). OSM sac_scale: about 740 m T2 (the Kupfersteig below the Gratlspitz): caution line. Shade 48%. No board months: season from the high point (1,521 m on the page; EU-DEM 1,531 m). No lift. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wildschönau – Thierbach – Hösljoch",
+      distance: 6.9,
+      elevation: 407,
+      hours: '2.6',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from the Klinglerhof, as the board draws it; the first few hundred metres from the car park are walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Klinglerhof in Hinterthierbach, at the end of the Thierbach road (car park; the snack bar is no longer open). The page also names the church in Thierbach as a start: from there it is about 1.4 km further each way.",
+        "sequence": "Walk up over the alm meadows to the Hösljoch (1,390 m), the pass into the Alpbachtal, with its little wooden chapel. Go on along the Kupfersteig, a narrow path at the foot of the Gratlspitz, straight to the Kaiserbründl spring, where a board tells the story of the copper and silver mines worked here until 1861. The path carries on to the Brixlegger Holzalm inn. From there go back down past another chapel and beside the stream to the Klinglerhof.",
+        "switches": "Up over the alm meadows to the Hösljoch chapel; the Kupfersteig to the Kaiserbründl; on to the Brixlegger Holzalm; down past a chapel and beside the stream to the Klinglerhof.",
+        "sources": [
+          {
+            "label": "Wildschönau, Hösljoch / giro Holzalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802753738",
+            "authority": "Wildschönau Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Hösljoch chapel or the Kupfersteig below the Gratlspitz, at the head of the Wildschönau): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.9 km from The Klinglerhof car park in Hinterthierbach, at the head of the Wildschönau, as Wildschönau Tourismus on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Klinglerhof in Hinterthierbach, up over the alm meadows to the Hösljoch, along the Kupfersteig to the Kaiserbründl and the Brixlegger Holzalm, then back down beside the stream to the start, as Wildschönau Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.9 km, 407 m up and 401 m down, 2:36 h, between 1,114 m and 1,521 m (Wildschönau Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 6.9 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildschönau Tourismus on Outdooractive, “Hösljoch / giro Holzalm” (its tour page, with figures and line)",
+          "Gemeinde Wildschönau, “Information Hund” (wildschoenau.gv.at, Bürgerservice, https://www.wildschoenau.gv.at/fileadmin/daten-gde/gemeindeamt/buergerservice/Infos/Hundeinfo.pdf, read 11 December 2026): „In der Gemeinde Wildschönau gibt es derzeit außerhalb des bebauten Gebietes keine Leinen- bzw. Maulkorbpflicht“; the commune’s notice board lists no dog order, so the Tyrol default applies",
+          "Marktgemeinde Brixlegg (the stretch round the Brixlegger Holzalm): no commune lead order (oesterreich.gv.at “Leben in der Gemeinde Brixlegg” has no Maulkorb- bzw. Leinenzwang section, list read 1 December 2026), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 740 m of the walk is the Kupfersteig, a narrow mountain path below the Gratlspitz (graded T2): wear proper shoes and keep your dog close","Cattle graze the alm meadows round the Hösljoch and the Holzalm in summer: keep your dog on a short lead and give the herd room"],
+      terrainType: "Alm meadows, a narrow mountain path and tracks",
+      shadeDescription: "Half shaded: the alm meadows and the pass are open, parts of the Kupfersteig and the way down run through the wood.",
+      terrainDescription: "A quiet loop at the very head of the Wildschönau: up over the alm meadows to a pass with a wooden chapel, along a narrow old miners’ path at the foot of the Gratlspitz past a spring, to a staffed alm inn and back down beside a stream.",
+      waterDescription: "The Kaiserbründl is a spring on the way and the stream runs beside the last stretch; the Brixlegger Holzalm serves food and drink in season. Bring water and a bowl.",
+      dogNotes: "Wildschönau has no commune lead order outside the villages, so the Tyrol default applies (and Brixlegg has none round the Holzalm): in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Klinglerhof in Hinterthierbach: about 6.9 km with 407 m of climb, about 2 h 35. The Kupfersteig is narrow: proper shoes.",
+      sourceLinks: [
+        { label: "Wildschönau on Outdooractive, Hösljoch / giro Holzalm", url: "https://www.outdooractive.com/de/r/802753738" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.31, note: "From the Klinglerhof car park to where the loop begins, as the board’s own line goes." },
+        { from: 6.59, to: 6.86, note: "The same stretch back to the car park at the end of the loop." }
+      ],
+      startPoint: { lat: 47.422974, lng: 11.970074, label: "The Klinglerhof car park in Hinterthierbach, at the head of the Wildschönau" },
+      desc: "A loop at the head of the Wildschönau from Hinterthierbach over the alm meadows to the Hösljoch chapel, along the old Kupfersteig to the Brixlegger Holzalm and back beside the stream. 6.9 km, about 2 h 35."
+    },
+    'wildschoenau-eisstein-sonnberg-runde': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildschönau Tourismus on Outdooractive, queue rows 49 (Wildschönau) and 76 (Kitzbühel), screened 11 December 2026; Austrian dog standard of 27 October 2026; Wildschönau dog information sheet and Kitzbühel lead order of 13 July 2026).
+      // Wildschönau Tourismus on Outdooractive: “Escursione a Eisstein”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 9.7 km, 292 m up and down, 2:53 h. Drawn 9.92 km on OSM ways (2% over), guide 100% / line 99.6%. The board’s own line is a lollipop: its first 1.2 km from the museum z’Bach up the Hauserweg is walked again at the end, so it is declared (walkedTwice). The page’s notice that path 14 to the Eisstein was closed for forestry work “voraussichtlich bis 27. Mai 2024” is long past and the page shows no closed status (DE and IT read 11 December 2026): owner doubt noted in NOTES. Communes: Wildschönau, and Wörgl on the north side of the Sonnberg (Wörgl’s lead order names only the Möslalmweg, the Filzweg and running routes in the valley, none on this walk; Tyrol default). Roads: no tertiary or bigger road; lanes 45% (the Hauserweg and the farm lanes of Sonnberg, Leitschwendt and Stocker), under the half-the-walk limit; paved 5%. OSM: no T2. Shade 44%. No board months (the page says it is best in spring and summer): season from the high point (1,113 m). The Sonnberg winter round 802753712 lies 98% on this line and is held as a duplicate. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wildschönau – Niederau – Sonnberg",
+      distance: 9.9,
+      elevation: 292,
+      hours: '2.9',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop, as the board draws it: up the Hauserweg from the museum z’Bach and once round the Sonnberg, with the Hauserweg walked both ways.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the mountain-farm museum z’Bach between Niederau and Oberau; the Wildschönau village bus runs along the valley road.",
+        "sequence": "Walk past the museum z’Bach and up the Hauserweg towards Zauberwinkel. On the level ground at the top take the right-hand path at the junction into the wood. Benches along the way look out over the Inn valley. The last climb is the stepped path called the “Himmelsleiter” up to the Eisstein. Go on past the “Harfenbaum” to an open meadow with a hut, where spring water and drinks are sold from an honesty box. The round then goes on to the east and south sides of the Sonnberg, past the old mountain farms of Leitschwendt and Adelsberg, and back down the Hauserweg to the start.",
+        "switches": "Up the Hauserweg towards Zauberwinkel; right into the wood on the level ground; the Himmelsleiter to the Eisstein; past the Harfenbaum to the meadow hut; round the east and south sides past Leitschwendt and Adelsberg; back down the Hauserweg.",
+        "sources": [
+          {
+            "label": "Wildschönau, Escursione a Eisstein (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802753778",
+            "authority": "Wildschönau Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Eisstein or the forest path on the north side of the Niederauer Sonnberg): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.7 km from The museum z’Bach between Niederau and Oberau, as Wildschönau Tourismus on Outdooractive publishes it; the stored line is drawn on 34 OSM ways along the published line, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the museum z’Bach, up the Hauserweg towards Zauberwinkel, right into the wood on the north side of the Sonnberg and up the Himmelsleiter to the Eisstein, then round past Leitschwendt and Adelsberg and back down to the start, as Wildschönau Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.7 km, 292 m up and down, 2:53 h, between 871 m and 1,113 m (Wildschönau Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 9.9 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildschönau Tourismus on Outdooractive, “Escursione a Eisstein” (its tour page, with figures and line)",
+          "Gemeinde Wildschönau, “Information Hund” (wildschoenau.gv.at, Bürgerservice, https://www.wildschoenau.gv.at/fileadmin/daten-gde/gemeindeamt/buergerservice/Infos/Hundeinfo.pdf, read 11 December 2026): „In der Gemeinde Wildschönau gibt es derzeit außerhalb des bebauten Gebietes keine Leinen- bzw. Maulkorbpflicht“; the commune’s notice board lists no dog order, so the Tyrol default applies",
+          "Stadtgemeinde Wörgl (the north side of the Sonnberg): its lead order (oesterreich.gv.at “Leben in der Stadt Wörgl”, Maulkorb- bzw. Leinenzwang) names only the Möslalmweg, the Filzweg and the Wörgl running routes; none is on this walk (the Möslalmweg is more than 1 km north of the line), so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Hauserweg and the farm lanes round the Sonnberg carry local traffic to the farms: keep your dog on a short lead there","The “Himmelsleiter” is a steep stepped climb up to the Eisstein: take it slowly and keep your dog close","Cows may graze the meadows round the farms on the east side: keep your dog on a short lead and give the herd room"],
+      terrainType: "Farm lanes, forest paths and meadow tracks",
+      shadeDescription: "Partly shaded: the north side of the Sonnberg runs through the wood, the east and south sides cross open meadows past the farms.",
+      terrainDescription: "A round of the Sonnberg above Niederau and Oberau: up a farm lane, through the shady wood on the north side with views down the Inn valley, a steep stepped climb to the Eisstein rock, then across sunny meadows past old mountain farms with views of the front Wildschönau.",
+      waterDescription: "The meadow hut past the Eisstein has a spring with Wildschönau spring water and drinks from an honesty box; the Winklwirt in Oberau is a short detour. Bring water and a bowl.",
+      dogNotes: "Wildschönau has no commune lead order outside the villages, so the Tyrol default applies (Wörgl’s order, on the north side, does not name these paths): in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the museum z’Bach: about 9.9 km with 292 m of climb, about 2 h 55. Good in spring and summer, when the north side gives shade.",
+      sourceLinks: [
+        { label: "Wildschönau on Outdooractive, Escursione a Eisstein", url: "https://www.outdooractive.com/de/r/802753778" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.18, note: "From the museum z’Bach up the Hauserweg to where the round begins, as the board’s own line goes." },
+        { from: 8.74, to: 9.92, note: "The same stretch back down the Hauserweg at the end of the round." }
+      ],
+      startPoint: { lat: 47.448279, lng: 12.066249, label: "The museum z’Bach between Niederau and Oberau" },
+      desc: "A round of the Niederauer Sonnberg: through the shady wood on its north side and up the Himmelsleiter to the Eisstein rock, then back across sunny meadows past old mountain farms. 9.9 km, about 2 h 55."
+    },
+    'wildschoenau-kragenjoch-runde': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildschönau Tourismus on Outdooractive, queue rows 49 (Wildschönau) and 76 (Kitzbühel), screened 11 December 2026; Austrian dog standard of 27 October 2026; Wildschönau dog information sheet and Kitzbühel lead order of 13 July 2026).
+      // Wildschönau Tourismus on Outdooractive: “Giro Kragenjoch”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 6.8 km, 504 m up and down, 2:45 h. Drawn 6.97 km on 22 OSM ways (2.5% over), guide 100% / line 99.7%. The board’s own line goes from the alm pastures to the cross and bench above the Kragenjoch (1,387 m, OSM man_made=cross) and back, about 640 m each way (km 2.42–3.73, turn at km 3.07), as the page describes (“Oben, am Boden, angekommen lädt das Gipfelkreuz mit Bank zu einer wohlverdienten Pause ein … Der Rückweg führt durch einen ursprünglichen Wald”); and at km 5.11 it goes about 50 m to a bench and back. Both are in the board’s line (guide within 1 m), so they are declared (sideTrips, walkedTwice), not drawing artefacts. Commune: Wildschönau at all 9 points (no lead order outside the villages; Tyrol default); the cross stands on the Kundl boundary. Roads: no tertiary or bigger road; lanes 20% (Minzweg and Bembergweg). OSM: no T2; the page calls the last climb to the chapel and the last of the descent steep. Shade 21%. No board months: season from the high point (1,385 m). No lift. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wildschönau – Oberau – Kragenjoch",
+      distance: 7,
+      elevation: 504,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "One loop from Oberau, as the board draws it, with a short out-and-back from the alm pastures to the cross at the top.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village centre of Oberau; the Wildschönau village bus stops there.",
+        "sequence": "From the centre of Oberau walk along the Minzweg towards the Boarstadl. Carry on up an easy forest road to the Achentalalm, an alm inn. Then comes the last steep climb to the St George chapel (Georgkapelle). From here cross the wide alm pastures, rich in mountain flowers and herbs, to the cross with a bench at the top, with views from the highest Wildschönau peaks to the Brixental, the Wilder Kaiser and the fortress of Kufstein; go back the short way to the junction. The way down goes through old woodland with views into the valley, quite steep at the end, on paths 25 and 24 back to Oberau.",
+        "switches": "Minzweg towards the Boarstadl; forest road to the Achentalalm; steep climb to the Georgkapelle; over the alm pastures to the cross and back to the junction; down through the wood on paths 25 and 24 to Oberau.",
+        "sources": [
+          {
+            "label": "Wildschönau, Giro Kragenjoch (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802753791",
+            "authority": "Wildschönau Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the alm pastures and the cross above the Kragenjoch, or the Georgkapelle): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.8 km from The centre of Oberau in the Wildschönau, as Wildschönau Tourismus on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Oberau, along the Minzweg and up the forest road to the Achentalalm and the Georgkapelle, out to the cross above the Kragenjoch and back down through the wood on paths 25 and 24 to Oberau, as Wildschönau Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.8 km, 504 m up and down, 2:45 h, between 938 m and 1,385 m (Wildschönau Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 7 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildschönau Tourismus on Outdooractive, “Giro Kragenjoch” (its tour page, with figures and line)",
+          "Gemeinde Wildschönau, “Information Hund” (wildschoenau.gv.at, Bürgerservice, https://www.wildschoenau.gv.at/fileadmin/daten-gde/gemeindeamt/buergerservice/Infos/Hundeinfo.pdf, read 11 December 2026): „In der Gemeinde Wildschönau gibt es derzeit außerhalb des bebauten Gebietes keine Leinen- bzw. Maulkorbpflicht“; the commune’s notice board lists no dog order, so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb to the Georgkapelle and the end of the way down are steep: take them slowly and keep your dog close","Cows graze the alm pastures round the Achentalalm and the top in summer: keep your dog on a short lead and give the herd room","The first stretch uses village and farm lanes with local traffic: keep your dog on a short lead there"],
+      terrainType: "Village lanes, forest road and alm pastures",
+      shadeDescription: "Mostly open: the forest road and the alm pastures are in the sun; only the way down goes through the wood.",
+      terrainDescription: "A short mountain round from Oberau up to an alm inn and a chapel, then over flower-rich alm pastures to a cross with a wide view, and back down through old woodland.",
+      waterDescription: "The Achentalalm serves food and drink in season. Bring water and a bowl, as the pastures are sunny.",
+      dogNotes: "Wildschönau has no commune lead order outside the villages, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in the centre of Oberau: about 7 km with 504 m of climb, about 2 h 45. Steep at the chapel and at the end of the descent.",
+      sourceLinks: [
+        { label: "Wildschönau on Outdooractive, Giro Kragenjoch", url: "https://www.outdooractive.com/de/r/802753791" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.07,"note":"The board’s own line goes out to the cross with a bench at the top (1,387 m) and back, the place the page names for a rest."},{"km":5.11,"note":"The board’s own line goes a few dozen metres to a bench with a view and back."}],
+      walkedTwice: [
+        { from: 2.42, to: 3.07, note: "Out over the alm pastures to the cross with a bench at the top, as the board’s own line goes." },
+        { from: 3.07, to: 3.73, note: "The same stretch back from the cross to the junction above the Georgkapelle." }
+      ],
+      startPoint: { lat: 47.444041, lng: 12.04853, label: "The centre of Oberau in the Wildschönau" },
+      desc: "A round from Oberau up past the Achentalalm and the Georgkapelle to the alm pastures and the cross above the Kragenjoch, with views to the Wilder Kaiser, and back down through the wood. 7 km, about 2 h 45."
+    },
+    'kitzbuehel-lebenberg-runde': {
+      // Hand audit: 11 December 2026, verified on arrival (Kitzbühel Tourismus on Outdooractive, queue rows 49 (Wildschönau) and 76 (Kitzbühel), screened 11 December 2026; Austrian dog standard of 27 October 2026; Wildschönau dog information sheet and Kitzbühel lead order of 13 July 2026).
+      // Kitzbühel Tourismus on Outdooractive: “Giro di Lebenberg”, drawn on 105 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 13.3 km, 558 m up and down, 4:30 h. Drawn 13.36 km on OSM ways, guide 99.1% / line 98.7%. At km 10.48 the board’s own line goes about 60 m up the Achrainweg track and back (guide within 4 m): declared (sideTrips). Communes: Kitzbühel, and Reith bei Kitzbühel round Schloss Münichau (Reith has no lead order). Kitzbühel’s order of 13 July 2026 puts a 2 m lead on the Schwarzsee area (hatched) and on the Bichlachweg and the Achrainweg (marked red), all on this walk; its plan was read on 11 December 2026: lead throughout. Roads: no tertiary or bigger road (crossings only); lanes 39% (old-town streets at the start and end, about 0.8 km, the Gieringweg, Lebenbergweg and Achrainweg lanes), paved 19%, under the half-the-walk limit. Mostly paths, forest and meadow round lakes and ponds: a nature walk that starts and ends in the town (owner doubt in NOTES). OSM sac_scale: about 130 m T2: caution line. Shade 43% (forest polygons from Overpass). The Hahnenkamm gondola valley station is passed on foot as a landmark (liftMentions). No board months: season from the high point (921 m). No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Kitzbühel – Schwarzsee – Lebenberg",
+      distance: 13.4,
+      elevation: 558,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop round the valley floor from Kitzbühel and back, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the walkers’ information point (Wander-Infoplatz) in Kitzbühel; the nearest bus stop is “Kitzbühel Volksschule” and the nearest station Kitzbühel Hahnenkamm. Car park P2 Klosterfeld is close by.",
+        "sequence": "From the information point the round passes the Hahnenkamm gondola and heads towards the Streif race course, past the Ganslernalm to the old powder tower (Pulverturm). The path goes down through a wood to the Schwarzsee, one of the warmest moor lakes in the Alps. From there it runs along the Lutzenbergwald nature reserve to Schloss Münichau. Next come the Gieringer Weiher and the Vogelsberger Weiher, then a short stretch of wood up the Steuerberg, with a view all round. The path goes down into the Hausertal and over the Achrain farms up to the Lebenbergkopf. It carries on along the Lebenbergweg past Schloss Lebenberg back towards Kitzbühel, with a wide view of the town, its church towers and the mountains south of it, and ends with an easy stroll back into the old town.",
+        "switches": "Past the Hahnenkamm gondola towards the Streif; the Ganslernalm and the Pulverturm; down to the Schwarzsee; along the Lutzenbergwald to Schloss Münichau; the Gieringer and Vogelsberger ponds; up the Steuerberg; down into the Hausertal and over the Achrain farms to the Lebenbergkopf; the Lebenbergweg back to the old town.",
+        "sources": [
+          {
+            "label": "Kitzbühel, Giro di Lebenberg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/803916802",
+            "authority": "Kitzbühel Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path along the Schwarzsee or the view from the Lebenberg over Kitzbühel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.3 km from The walkers’ information point in Kitzbühel, by the old town, as Kitzbühel Tourismus on Outdooractive publishes it; the stored line is drawn on 105 OSM ways along the published line, 13.4 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the walkers’ information point in Kitzbühel, past the Hahnenkamm gondola and the Pulverturm down to the Schwarzsee, on to Schloss Münichau and the ponds, up the Steuerberg, then over the Achrain farms and the Lebenbergkopf back to the old town, as Kitzbühel Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13.3 km, 558 m up and down, 4:30 h, between 752 m and 921 m (Kitzbühel Tourismus on Outdooractive). The line ORMA drew from the board’s line measures 13.4 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Kitzbühel Tourismus on Outdooractive, “Giro di Lebenberg” (its tour page, with figures and line)",
+          "Stadtgemeinde Kitzbühel, Verordnung über die Pflichten der Hundehalter (Gemeinderat 13 July 2026, Verordnungsblatt no. 9 of 16 July 2026, https://www.kitzbuehel.at/Buergerservice/Informatives/Verordnungen): a lead of at most 2 m in the areas hatched yellow and on the public roads and paths marked red on its plan; the plan, read 11 December 2026, hatches the Schwarzsee area and marks among others the Bichlachweg and the Achrainweg, which this walk uses, so ORMA says lead throughout",
+          "Gemeinde Reith bei Kitzbühel (the stretch past Schloss Münichau and the Gieringer Weiher): no commune lead order (oesterreich.gv.at “Leben in der Gemeinde Reith bei Kitzbühel”, Maulkorb- bzw. Leinenzwang: „Diesbezüglich gibt es in dieser Gemeinde keine Vorgaben“, read 11 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (105 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start and the end are in the streets of Kitzbühel and the round crosses lanes and roads: keep your dog on a short lead there","About 130 m is a steeper mountain path (graded T2): wear proper shoes and keep your dog close","The Schwarzsee and the ponds are busy with bathers in summer: keep your dog on a short lead along the shore"],
+      terrainType: "Town streets, field lanes, forest paths and lakeshore paths",
+      shadeDescription: "Partly shaded: the wood stretches by the powder tower, the Lutzenbergwald and the Steuerberg give shade, the meadows and lanes are open.",
+      terrainDescription: "A long, gentle round of the green valley floor round Kitzbühel: from the old town past the Hahnenkamm to a warm moor lake, along a nature reserve wood to a castle and two ponds, up a small wooded hill with a view all round and back over farms and the Lebenberg.",
+      waterDescription: "The Schwarzsee and the Gieringer and Vogelsberger ponds are on the way; there are inns at the Schwarzsee and in the town. Bring water and a bowl.",
+      dogNotes: "Kitzbühel’s commune order (2026) asks for a lead of at most 2 m round the Schwarzsee and on the Bichlachweg and the Achrainweg, which this walk follows, and on other paths on its plan: keep your dog on a short lead for the whole walk. In town Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the walkers’ information point in Kitzbühel: about 13.4 km with 558 m of climb, about 4 h 30. Keep your dog on a lead for the whole round.",
+      sourceLinks: [
+        { label: "Kitzbühel on Outdooractive, Giro di Lebenberg", url: "https://www.outdooractive.com/de/r/803916802" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":10.48,"note":"The board’s own line goes a few dozen metres up the Achrainweg track and back."}],
+      startPoint: { lat: 47.445111, lng: 12.388677, label: "The walkers’ information point in Kitzbühel, by the old town" },
+      desc: "A long round of the valley floor from Kitzbühel past the Hahnenkamm to the Schwarzsee, Schloss Münichau and two ponds, up the Steuerberg and back over the Lebenberg. 13.4 km, about 4 h 30."
     }
   };
 

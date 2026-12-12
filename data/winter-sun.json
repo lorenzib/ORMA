@@ -1761,6 +1761,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "kitzbuehel-lebenberg-runde": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "hours": 4.1,
       "noSunShare": 0.1,
@@ -5165,6 +5170,26 @@
       "hours": 0.5,
       "noSunShare": 0.64,
       "points": 11
+    },
+    "wildschoenau-eisstein-sonnberg-runde": {
+      "hours": 4.2,
+      "noSunShare": 0.25,
+      "points": 20
+    },
+    "wildschoenau-franziskusweg-niederau-oberau": {
+      "hours": 2,
+      "noSunShare": 0.25,
+      "points": 16
+    },
+    "wildschoenau-hoesljoch-holzalm-runde": {
+      "hours": 1,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "wildschoenau-kragenjoch-runde": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "winter-carezza-baita-haeusler-sam": {
       "hours": 3.1,

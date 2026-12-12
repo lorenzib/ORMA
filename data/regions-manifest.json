@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T19:44:28.595Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1056,8 +1056,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 84,
-      "trails": "data/regions/tyrol-trails.js?v=9bf5c49514e1",
+      "trailCount": 89,
+      "trails": "data/regions/tyrol-trails.js?v=8920c0da20d2",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -1142,7 +1142,12 @@
         "hall-wattens-walderalm-krokus": "data/trail-details/hall-wattens-walderalm-krokus.js?v=bd74ed60a107",
         "hall-wattens-besinnungsweg-absam-gnadenwald": "data/trail-details/hall-wattens-besinnungsweg-absam-gnadenwald.js?v=2a97ef88c7ba",
         "hall-wattens-gnadenwald-baumpfad": "data/trail-details/hall-wattens-gnadenwald-baumpfad.js?v=88ee16e51018",
-        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3"
+        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3",
+        "wildschoenau-franziskusweg-niederau-oberau": "data/trail-details/wildschoenau-franziskusweg-niederau-oberau.js?v=38e7704170f7",
+        "wildschoenau-hoesljoch-holzalm-runde": "data/trail-details/wildschoenau-hoesljoch-holzalm-runde.js?v=4c5dea16f021",
+        "wildschoenau-eisstein-sonnberg-runde": "data/trail-details/wildschoenau-eisstein-sonnberg-runde.js?v=e7193457cba1",
+        "wildschoenau-kragenjoch-runde": "data/trail-details/wildschoenau-kragenjoch-runde.js?v=7ed67d005c29",
+        "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -2336,6 +2341,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "tyrol",
     "hall-wattens-gnadenwald-baumpfad": "tyrol",
     "hall-wattens-piepmatzweg-wattens": "tyrol",
+    "wildschoenau-franziskusweg-niederau-oberau": "tyrol",
+    "wildschoenau-hoesljoch-holzalm-runde": "tyrol",
+    "wildschoenau-eisstein-sonnberg-runde": "tyrol",
+    "wildschoenau-kragenjoch-runde": "tyrol",
+    "kitzbuehel-lebenberg-runde": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -3580,6 +3590,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "wildschoenau-franziskusweg-niederau-oberau": "franziskusweg-niederau-oberau",
+    "wildschoenau-hoesljoch-holzalm-runde": "hoesljoch-holzalm-runde",
+    "wildschoenau-eisstein-sonnberg-runde": "eisstein-sonnberg-runde",
+    "wildschoenau-kragenjoch-runde": "kragenjoch-runde",
+    "kitzbuehel-lebenberg-runde": "lebenberg-runde-kitzbuehel",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4742,11 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "franziskusweg-niederau-oberau": "wildschoenau-franziskusweg-niederau-oberau",
+    "hoesljoch-holzalm-runde": "wildschoenau-hoesljoch-holzalm-runde",
+    "eisstein-sonnberg-runde": "wildschoenau-eisstein-sonnberg-runde",
+    "kragenjoch-runde": "wildschoenau-kragenjoch-runde",
+    "lebenberg-runde-kitzbuehel": "kitzbuehel-lebenberg-runde",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

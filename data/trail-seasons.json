@@ -5991,6 +5991,18 @@
         }
       }
     },
+    "kitzbuehel-lebenberg-runde": {
+      "highPoint": 923,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 923
+      }
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "highPoint": 1052,
       "recommended": {
@@ -17900,6 +17912,66 @@
           "url": "https://www.outdooractive.com/de/r/29214265",
           "accessedAt": "2026-12-10"
         }
+      }
+    },
+    "wildschoenau-eisstein-sonnberg-runde": {
+      "highPoint": 1120,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1120
+      }
+    },
+    "wildschoenau-franziskusweg-niederau-oberau": {
+      "highPoint": 905,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Wildschönau Tourismus, Dem Krautinger auf der Spur (Outdooractive): „Der Weg ist ganzjährig begehbar und in der Nacht beleuchtet“; its winter page Winterwandern am Franziskusweg (804413237): „wird im Winter geräumt“",
+          "url": "https://www.outdooractive.com/de/r/802753813",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "wildschoenau-hoesljoch-holzalm-runde": {
+      "highPoint": 1544,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1544
+      }
+    },
+    "wildschoenau-kragenjoch-runde": {
+      "highPoint": 1382,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1382
       }
     },
     "winter-carezza-baita-haeusler-sam": {

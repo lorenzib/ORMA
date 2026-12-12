@@ -6242,6 +6242,21 @@
       }
     },
     {
+      "id": "kitzbuehel-lebenberg-runde",
+      "approvedReviewId": "orma-route-map-kitzbuehel-lebenberg-runde",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kitzbuehel-lebenberg-runde-route-map.jpg",
+        "heroImage": "images/trails/kitzbuehel-lebenberg-runde-route-map.jpg",
+        "imageAlt": "Route map of The Lebenberg round from Kitzbühel by the Schwarzsee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "kronplatz-attraverso-il-sentiero-panoramico-a-brunico",
       "approvedReviewId": "mapillary-kronplatz-attraverso-il-sentiero-panoramico-a-brunico-on-route",
       "approvedAt": "2026-10-28T18:00:00.000Z",
@@ -18632,6 +18647,66 @@
         "imageIcon": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
         "heroImage": "images/trails/wilder-kaiser-sonnbichl-runde-route-map.jpg",
         "imageAlt": "Route map of The Sonnbichl round from the Franzlhof above Söll: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschoenau-eisstein-sonnberg-runde",
+      "approvedReviewId": "orma-route-map-wildschoenau-eisstein-sonnberg-runde",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschoenau-eisstein-sonnberg-runde-route-map.jpg",
+        "heroImage": "images/trails/wildschoenau-eisstein-sonnberg-runde-route-map.jpg",
+        "imageAlt": "Route map of Round the Niederauer Sonnberg to the Eisstein: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschoenau-franziskusweg-niederau-oberau",
+      "approvedReviewId": "orma-route-map-wildschoenau-franziskusweg-niederau-oberau",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschoenau-franziskusweg-niederau-oberau-route-map.jpg",
+        "heroImage": "images/trails/wildschoenau-franziskusweg-niederau-oberau-route-map.jpg",
+        "imageAlt": "Route map of The Franziskusweg from Niederau to Oberau and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschoenau-hoesljoch-holzalm-runde",
+      "approvedReviewId": "orma-route-map-wildschoenau-hoesljoch-holzalm-runde",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschoenau-hoesljoch-holzalm-runde-route-map.jpg",
+        "heroImage": "images/trails/wildschoenau-hoesljoch-holzalm-runde-route-map.jpg",
+        "imageAlt": "Route map of Round the Hösljoch and the Brixlegger Holzalm from Hinterthierbach: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschoenau-kragenjoch-runde",
+      "approvedReviewId": "orma-route-map-wildschoenau-kragenjoch-runde",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschoenau-kragenjoch-runde-route-map.jpg",
+        "heroImage": "images/trails/wildschoenau-kragenjoch-runde-route-map.jpg",
+        "imageAlt": "Route map of Round the Kragenjoch from Oberau: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

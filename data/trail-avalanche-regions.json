@@ -2165,6 +2165,13 @@
       ],
       "highPoint": 911
     },
+    "kitzbuehel-lebenberg-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-02"
+      ],
+      "highPoint": 923
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "regions": [
         "IT-32-BZ-12",
@@ -6385,6 +6392,34 @@
         "AT-07-17-02"
       ],
       "highPoint": 737
+    },
+    "wildschoenau-eisstein-sonnberg-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1120
+    },
+    "wildschoenau-franziskusweg-niederau-oberau": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 905
+    },
+    "wildschoenau-hoesljoch-holzalm-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1544
+    },
+    "wildschoenau-kragenjoch-runde": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1382
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [

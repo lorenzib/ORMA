@@ -5138,6 +5138,31 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "wildschoenau-franziskusweg-niederau-oberau": {
+      "name": "The Franziskusweg from Niederau to Oberau and back",
+      "slug": "franziskusweg-niederau-oberau",
+      "gloss": "an easy there-and-back on the Franziskusweg between the church villages of Niederau and Oberau in the Wildschönau, past nine bronze stations of the Canticle of the Sun and the mountain-farm museum z’Bach to the Steinerhof, home of the Krautinger turnip schnapps"
+    },
+    "wildschoenau-hoesljoch-holzalm-runde": {
+      "name": "Round the Hösljoch and the Brixlegger Holzalm from Hinterthierbach",
+      "slug": "hoesljoch-holzalm-runde",
+      "gloss": "a loop at the head of the Wildschönau from the Klinglerhof in Hinterthierbach up over the alm meadows to the wooden chapel on the Hösljoch, the pass to the Alpbachtal, along the narrow Kupfersteig below the Gratlspitz to the Kaiserbründl and its mining board, on to the Brixlegger Holzalm inn and back down past another chapel and beside the stream"
+    },
+    "wildschoenau-eisstein-sonnberg-runde": {
+      "name": "Round the Niederauer Sonnberg to the Eisstein",
+      "slug": "eisstein-sonnberg-runde",
+      "gloss": "a loop from the museum z’Bach between Niederau and Oberau up the Hauserweg towards Zauberwinkel, into the wood on the shady north side of the Sonnberg with benches looking down the Inn valley, up the stepped “Himmelsleiter” to the Eisstein rock and on past the “Harfenbaum” to a meadow hut with a spring, then round the east and south sides of the Sonnberg past the old mountain farms of Leitschwendt and Adelsberg"
+    },
+    "wildschoenau-kragenjoch-runde": {
+      "name": "Round the Kragenjoch from Oberau",
+      "slug": "kragenjoch-runde",
+      "gloss": "a loop from the centre of Oberau along the Minzweg towards the Boarstadl, up a forest road to the Achentalalm, steeply up to the St George chapel and over the wide alm pastures to the cross and bench above the Kragenjoch, and back down through old woodland on paths 25 and 24"
+    },
+    "kitzbuehel-lebenberg-runde": {
+      "name": "The Lebenberg round from Kitzbühel by the Schwarzsee",
+      "slug": "lebenberg-runde-kitzbuehel",
+      "gloss": "a long loop round the valley floor of Kitzbühel from the walkers’ information point, past the Hahnenkamm gondola and the finish of the Streif to the Ganslernalm and the old powder tower, down through the wood to the Schwarzsee moor lake, along the Lutzenbergwald to Schloss Münichau, past the Gieringer and Vogelsberger ponds, up the Steuerberg, through the Hausertal and over the Achrain farms and the Lebenbergkopf back to the town"
     }
   }
 }

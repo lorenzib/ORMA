@@ -8969,6 +8969,46 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "wildschoenau-franziskusweg-niederau-oberau": {
+      "url": "https://www.outdooractive.com/de/r/802753813",
+      "publisher": "Wildschönau Tourismus (on Outdooractive)",
+      "name": "Sulle tracce del Krautinger",
+      "quote": "Distanza 1,8 km · Durata 0:30 h · Salita 76 m · Discesa 0 m · Punto più alto 909 m · Punto più basso 833 m · Da punto a punto · “Passeggiata facile tra i paesi parrocchiali Niederau e Oberau.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "wildschoenau-hoesljoch-holzalm-runde": {
+      "url": "https://www.outdooractive.com/de/r/802753738",
+      "publisher": "Wildschönau Tourismus (on Outdooractive)",
+      "name": "Hösljoch / giro Holzalm",
+      "quote": "Distanza 6,9 km · Durata 2:36 h · Salita 407 m · Discesa 401 m · Punto più alto 1.521 m · Punto più basso 1.114 m · Percorso ad anello · “Un bel giro alla fine della Wildschönau”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "wildschoenau-eisstein-sonnberg-runde": {
+      "url": "https://www.outdooractive.com/de/r/802753778",
+      "publisher": "Wildschönau Tourismus (on Outdooractive)",
+      "name": "Escursione a Eisstein",
+      "quote": "Distanza 9,7 km · Durata 2:53 h · Salita 292 m · Discesa 292 m · Punto più alto 1.113 m · Punto più basso 871 m · Percorso ad anello · “Intorno al Niederauer Sonnberg”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "wildschoenau-kragenjoch-runde": {
+      "url": "https://www.outdooractive.com/de/r/802753791",
+      "publisher": "Wildschönau Tourismus (on Outdooractive)",
+      "name": "Giro Kragenjoch",
+      "quote": "Distanza 6,8 km · Durata 2:45 h · Salita 504 m · Discesa 504 m · Punto più alto 1.385 m · Punto più basso 938 m · Percorso ad anello · “Facilmente raggiungibile e uno dei migliori percorsi nella Wildschönau”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "kitzbuehel-lebenberg-runde": {
+      "url": "https://www.outdooractive.com/de/r/803916802",
+      "publisher": "Kitzbühel Tourismus (on Outdooractive)",
+      "name": "Giro di Lebenberg",
+      "quote": "Distanza 13,3 km · Durata 4:30 h · Salita 558 m · Discesa 558 m · Punto più alto 921 m · Punto più basso 752 m · Percorso ad anello · “La piacevole escursione nella valle di Kitzbühel”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
     }
   }
 }
