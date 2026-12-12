@@ -8969,6 +8969,22 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "liguria-osm-campo-ligure-monte-pracaban": {
+      "url": "https://www.openstreetmap.org/relation/7365605",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "215: Campo Ligure – Monte Pracaban",
+      "quote": "215 · Campo Ligure – Monte Pracaban · difficoltà E · codice GGEA21508PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T14:00:00.000Z"
+    },
+    "liguria-osm-montoggio-monte-bano": {
+      "url": "https://www.openstreetmap.org/relation/7362483",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "313: Montoggio – Monte Bano",
+      "quote": "313 · Montoggio – Monte Bano · difficoltà E · 3.103 km · salita 587 m · tempo 2:00 · codice GGEA31378PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T14:00:00.000Z"
     }
   }
 }

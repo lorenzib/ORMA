@@ -2071,6 +2071,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-campo-ligure-monte-pracaban": {
+      "hours": 6.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-montoggio-monte-bano": {
+      "hours": 3.1,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
       "noSunShare": 0.05,

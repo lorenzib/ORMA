@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T18:47:53.379Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1029,8 +1029,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 17,
-      "trails": "data/regions/liguria-trails.js?v=d57f0466b1cd",
+      "trailCount": 19,
+      "trails": "data/regions/liguria-trails.js?v=7a06a35a04a8",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -1048,7 +1048,9 @@
         "liguria-beactive-sestri-punta-manara": "data/trail-details/liguria-beactive-sestri-punta-manara.js?v=6c3560381a53",
         "liguria-beactive-montenero-riomaggiore": "data/trail-details/liguria-beactive-montenero-riomaggiore.js?v=569ae0eec3ea",
         "liguria-beactive-biassa-monesteroli": "data/trail-details/liguria-beactive-biassa-monesteroli.js?v=45ceffbd82d9",
-        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=d98c1f062795"
+        "liguria-finale-balcone-sul-mare": "data/trail-details/liguria-finale-balcone-sul-mare.js?v=d98c1f062795",
+        "liguria-osm-campo-ligure-monte-pracaban": "data/trail-details/liguria-osm-campo-ligure-monte-pracaban.js?v=9d78eccf63f3",
+        "liguria-osm-montoggio-monte-bano": "data/trail-details/liguria-osm-montoggio-monte-bano.js?v=427bd6d37eb0"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -2252,6 +2254,8 @@
     "liguria-beactive-montenero-riomaggiore": "liguria",
     "liguria-beactive-biassa-monesteroli": "liguria",
     "liguria-finale-balcone-sul-mare": "liguria",
+    "liguria-osm-campo-ligure-monte-pracaban": "liguria",
+    "liguria-osm-montoggio-monte-bano": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -3580,6 +3584,8 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "liguria-osm-campo-ligure-monte-pracaban": "campo-ligure-to-monte-pracaban",
+    "liguria-osm-montoggio-monte-bano": "montoggio-to-monte-bano",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4733,8 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "campo-ligure-to-monte-pracaban": "liguria-osm-campo-ligure-monte-pracaban",
+    "montoggio-to-monte-bano": "liguria-osm-montoggio-monte-bano",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

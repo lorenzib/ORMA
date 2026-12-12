@@ -447,6 +447,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "liguria-finale-balcone-sul-mare": "Il Balcone sul Mare sopra Varigotti",
   "liguria-genova-righi-trensasco": "Dal Righi a Trensasco, andata e ritorno",
   "liguria-masone-forte-geremia": "Anello della Cascata del Serpente e del Forte Geremia da Masone",
+  "liguria-osm-campo-ligure-monte-pracaban": "Da Campo Ligure al Monte Pracaban",
+  "liguria-osm-montoggio-monte-bano": "Da Montoggio al Monte Bano",
   "liguria-portofino-vetta-paraggi-loop": "Anello da Portofino Vetta per Paraggi e Portofino",
   "limone-cascata-di-sopino": "La cascata di Sopino dal lungolago di Limone sul Garda",
   "limone-sentiero-del-sole": "Il Sentiero del Sole e la ciclopedonale sul Garda a Limone",

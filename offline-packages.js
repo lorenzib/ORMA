@@ -448,6 +448,8 @@
     'liguria-finale-balcone-sul-mare': "Balcone sul Mare above Varigotti",
     'liguria-genova-righi-trensasco': "Righi to Trensasco",
     'liguria-masone-forte-geremia': "Cascata del Serpente and Forte Geremia loop from Masone",
+    'liguria-osm-campo-ligure-monte-pracaban': "Campo Ligure to Monte Pracaban",
+    'liguria-osm-montoggio-monte-bano': "Montoggio to Monte Bano",
     'liguria-portofino-vetta-paraggi-loop': "Portofino Vetta, Paraggi and Portofino loop",
     'limone-cascata-di-sopino': "The Sopino waterfall from the lakefront of Limone sul Garda",
     'limone-sentiero-del-sole': "The Sentiero del Sole and the cycle path above Lake Garda at Limone",

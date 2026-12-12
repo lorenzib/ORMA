@@ -6907,6 +6907,30 @@
         "highPoint": 765
       }
     },
+    "liguria-osm-campo-ligure-monte-pracaban": {
+      "highPoint": 928,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 928
+      }
+    },
+    "liguria-osm-montoggio-monte-bano": {
+      "highPoint": 974,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 974
+      }
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "highPoint": 489,
       "snow": {

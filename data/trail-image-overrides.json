@@ -7368,6 +7368,36 @@
       }
     },
     {
+      "id": "liguria-osm-campo-ligure-monte-pracaban",
+      "approvedReviewId": "orma-route-map-liguria-osm-campo-ligure-monte-pracaban",
+      "approvedAt": "2026-12-12T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-campo-ligure-monte-pracaban-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-campo-ligure-monte-pracaban-route-map.jpg",
+        "imageAlt": "Route map of Campo Ligure to Monte Pracaban: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-montoggio-monte-bano",
+      "approvedReviewId": "orma-route-map-liguria-osm-montoggio-monte-bano",
+      "approvedAt": "2026-12-12T14:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-montoggio-monte-bano-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-montoggio-monte-bano-route-map.jpg",
+        "imageAlt": "Route map of Montoggio to Monte Bano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-portofino-vetta-paraggi-loop",
       "approvedReviewId": "mapillary-liguria-portofino-vetta-paraggi-loop-on-route",
       "approvedAt": "2026-12-01T20:00:00.000Z",

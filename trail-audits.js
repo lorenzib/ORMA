@@ -117898,6 +117898,141 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'liguria-osm-campo-ligure-monte-pracaban': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 5).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “215: Campo Ligure – Monte Pracaban”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Campo Ligure, Rossiglione (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.1 km of quiet lanes (20%); the rest path and track. OSM sac_scale: 0.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 215 (relation 7365605, register code GGEA21508PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 5.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 350 to 930 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campo Ligure – Monte Pracaban (Campo Ligure, Rossiglione)",
+      distance: 10.72,
+      elevation: 604,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 215 runs one way, from Campo Ligure to Monte Pracaban (5.4 km). ORMA walks it there and back on the same path: 10.7 km with 604 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Campo Ligure. Path 215 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 215 to Monte Pracaban. Come back the same way.",
+        "switches": "Path 215 waymarks from Campo Ligure; Monte Pracaban; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 215 (relation 7365605), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7365605",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Campo Ligure, where path 215 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 215 from Campo Ligure to Monte Pracaban, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 215 one way: 5.4 km from Campo Ligure (about 350 m) to Monte Pracaban (about 930 m), grade E. There and back on the same path: 10.7 km with 604 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 215 (relation 7365605), 215: Campo Ligure – Monte Pracaban",
+          "Comune di Campo Ligure: Regolamento per la tutela e il benessere degli animali, Unione dei Comuni Stura, Orba e Leira (Campo Ligure, Masone, Rossiglione, Mele, Tiglieto), delib. Consiglio dell'Unione n. 3 del 08/05/2013, Art. 15 Conduzione dei cani ed altri animali in luoghi aperti al pubblico, c.1: “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non.”",
+          "Comune di Rossiglione: Regolamento per la tutela e il benessere degli animali, Unione dei Comuni Stura, Orba e Leira, delib. Consiglio dell'Unione n. 3 del 08/05/2013, in force 01/06/2013, Art. 15 Conduzione dei cani ed altri animali in luoghi aperti al pubblico, c.1: “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non.”",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.9 km of path 215 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 215, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Campo Ligure (about 350 m) to Monte Pracaban (about 930 m), between 350 m and 930 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Campo Ligure’s Unione dei Comuni Stura, Orba e Leira regulation requires a lead in public places, paths included.",
+      tips: "Start at Campo Ligure: 5.4 km and about 590 m up to Monte Pracaban, then the same way back, about 4 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 215: 215: Campo Ligure – Monte Pracaban (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7365605" },
+        { label: "Comune di Campo Ligure: Unione dei Comuni Stura, Orba e Leira regulation", url: "https://www.halleyweb.com/c010051/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/34" },
+        { label: "OpenStreetMap hiking route 215 (relation 7365605), the waymarked line", url: "https://www.openstreetmap.org/relation/7365605" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.538505, lng: 8.699084, label: "Campo Ligure, where path 215 starts" },
+      desc: "Path 215 from Campo Ligure to Monte Pracaban, through the woods and open slopes of the hills: 10.7 km there and back with 604 m of climb, about 4 h 35."
+    },
+    'liguria-osm-montoggio-monte-bano': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 5).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “313: Montoggio – Monte Bano”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Montoggio (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (19%); the rest path and track. OSM sac_scale: 2.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 313 (relation 7362483, register code GGEA31378PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 2.9 km one way, chained with no gaps and drawn from the other end, so it starts at Montoggio; figures measured by ORMA (EU-DEM 25 m: 440 to 990 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Montoggio – Monte Bano (Montoggio)",
+      distance: 5.76,
+      elevation: 546,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 313 runs one way, from Montoggio to Monte Bano (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 546 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Montoggio. Path 313 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 313 past Valico Monte Bano to Monte Bano. Come back the same way.",
+        "switches": "Path 313 waymarks from Montoggio; Valico Monte Bano; Monte Bano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 313 (relation 7362483), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7362483",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Montoggio, where path 313 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 313 from Montoggio to Monte Bano, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 313 one way: 2.9 km from Montoggio (about 440 m) to Monte Bano (about 990 m), grade E. There and back on the same path: 5.8 km with 546 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.103 km, 587 m of climb, 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 313 (relation 7362483), 313: Montoggio – Monte Bano",
+          "Comune di Montoggio: Regolamento di Polizia Urbana, art. 12: “in luogo pubblico o aperto al pubblico o di pubblico uso [...] è fatto obbligo a detentori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of path 313 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 313, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Montoggio (about 440 m) to Monte Bano (about 990 m), between 440 m and 990 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Montoggio’s Regolamento di Polizia Urbana requires a lead in all public places, paths included (art. 12), and a muzzle for medium and large dogs.",
+      tips: "Start at Montoggio: 2.9 km and about 550 m up to Monte Bano, then the same way back, about 3 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 313: 313: Montoggio – Monte Bano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7362483" },
+        { label: "Comune di Montoggio: Regolamento di Polizia Urbana", url: "https://comune.montoggio.ge.it/documento_pubblico/regolamento-polizia-urbana/" },
+        { label: "OpenStreetMap hiking route 313 (relation 7362483), the waymarked line", url: "https://www.openstreetmap.org/relation/7362483" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.514087, lng: 9.044533, label: "Montoggio, where path 313 starts" },
+      desc: "Path 313 from Montoggio to Monte Bano, through the woods and open slopes of the Valle Scrivia: 5.8 km there and back with 546 m of climb, about 3 h 40."
     }
   };
 

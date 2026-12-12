@@ -5138,6 +5138,16 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "liguria-osm-campo-ligure-monte-pracaban": {
+      "name": "Campo Ligure to Monte Pracaban",
+      "slug": "campo-ligure-to-monte-pracaban",
+      "gloss": "path 215 from Campo Ligure up through the woods and open slopes of the hills to Monte Pracaban, and back the same way"
+    },
+    "liguria-osm-montoggio-monte-bano": {
+      "name": "Montoggio to Monte Bano",
+      "slug": "montoggio-to-monte-bano",
+      "gloss": "path 313 from Montoggio up through the woods and open slopes of the Valle Scrivia to Monte Bano, and back the same way"
     }
   }
 }
