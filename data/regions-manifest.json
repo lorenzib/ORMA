@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T21:18:57.718Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1170,14 +1170,19 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 10,
+      "trails": "data/regions/apennines-trails.js?v=7689684a4425",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": "data/trail-details/emilia-323-pian-d-ivo-sboccata-dei-bagnadori.js?v=9ecb9d579c0f",
+        "emilia-151-pianaccio-bocca-delle-tese": "data/trail-details/emilia-151-pianaccio-bocca-delle-tese.js?v=1a3fe8f83f37",
+        "emilia-123-segavecchia-sboccata-dei-bagnadori": "data/trail-details/emilia-123-segavecchia-sboccata-dei-bagnadori.js?v=a7f7dff82373",
+        "emilia-129a-vidiciatico-croce-dei-colli": "data/trail-details/emilia-129a-vidiciatico-croce-dei-colli.js?v=1c07e0690387",
+        "emilia-133-granaglione-monte-granaglione": "data/trail-details/emilia-133-granaglione-monte-granaglione.js?v=3dcbd714f112"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2351,6 +2356,11 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": "apennines",
+    "emilia-151-pianaccio-bocca-delle-tese": "apennines",
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": "apennines",
+    "emilia-129a-vidiciatico-croce-dei-colli": "apennines",
+    "emilia-133-granaglione-monte-granaglione": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3580,6 +3590,11 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": "corno-alle-scale-pian-d-ivo-sentiero-323-sboccata-dei-bagnadori",
+    "emilia-151-pianaccio-bocca-delle-tese": "lizzano-in-belvedere-pianaccio-sentiero-151-bocca-delle-tese",
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori",
+    "emilia-129a-vidiciatico-croce-dei-colli": "vidiciatico-sentiero-129a-croce-dei-colli",
+    "emilia-133-granaglione-monte-granaglione": "alto-reno-terme-granaglione-sentiero-133",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4742,11 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "corno-alle-scale-pian-d-ivo-sentiero-323-sboccata-dei-bagnadori": "emilia-323-pian-d-ivo-sboccata-dei-bagnadori",
+    "lizzano-in-belvedere-pianaccio-sentiero-151-bocca-delle-tese": "emilia-151-pianaccio-bocca-delle-tese",
+    "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori": "emilia-123-segavecchia-sboccata-dei-bagnadori",
+    "vidiciatico-sentiero-129a-croce-dei-colli": "emilia-129a-vidiciatico-croce-dei-colli",
+    "alto-reno-terme-granaglione-sentiero-133": "emilia-133-granaglione-monte-granaglione",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

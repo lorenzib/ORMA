@@ -1036,6 +1036,31 @@
       "noSunShare": 0,
       "points": 10
     },
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": {
+      "hours": 5.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "emilia-129a-vidiciatico-croce-dei-colli": {
+      "hours": 4.3,
+      "noSunShare": 0.11,
+      "points": 18
+    },
+    "emilia-133-granaglione-monte-granaglione": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-151-pianaccio-bocca-delle-tese": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": {
+      "hours": 2.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "engadin-around-lake-st-moritz": {
       "hours": 4,
       "noSunShare": 0,

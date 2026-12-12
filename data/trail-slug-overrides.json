@@ -5138,6 +5138,31 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": {
+      "name": "From Pian d’Ivo along CAI path 323 through the beech woods to the Sboccata dei Bagnadori hut",
+      "slug": "corno-alle-scale-pian-d-ivo-sentiero-323-sboccata-dei-bagnadori",
+      "gloss": "CAI path 323 in the Corno alle Scale regional park, from the park visitor centre at Pian d’Ivo near the Madonna dell’Acero along forest tracks through the beech woods under the Corno alle Scale to the Sboccata dei Bagnadori hut, and back the same way"
+    },
+    "emilia-151-pianaccio-bocca-delle-tese": {
+      "name": "From Pianaccio up CAI path 151 past Fiammineda through the beech woods to the Bocca delle Tese",
+      "slug": "lizzano-in-belvedere-pianaccio-sentiero-151-bocca-delle-tese",
+      "gloss": "CAI path 151 in the Corno alle Scale area, from the mountain village of Pianaccio, birthplace of Enzo Biagi, up woodland paths and tracks past Fiammineda to the Bocca delle Tese saddle, and back the same way"
+    },
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": {
+      "name": "From the Rifugio Segavecchia along CAI path 123 through the forest to the Sboccata dei Bagnadori",
+      "slug": "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori",
+      "gloss": "CAI path 123 in the Corno alle Scale area, from the Rifugio Segavecchia above Pianaccio along a forest track through the beech woods across several streams to the Sboccata dei Bagnadori hut, and back the same way"
+    },
+    "emilia-129a-vidiciatico-croce-dei-colli": {
+      "name": "From Vidiciatico past the Fontana d’Affrico up CAI path 129A to the Croce dei Colli",
+      "slug": "vidiciatico-sentiero-129a-croce-dei-colli",
+      "gloss": "CAI path 129A in the Corno alle Scale area, from the village of Vidiciatico past the Fontana d’Affrico up woodland paths and tracks through the beech woods to the Croce dei Colli, and back the same way"
+    },
+    "emilia-133-granaglione-monte-granaglione": {
+      "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
+      "slug": "alto-reno-terme-granaglione-sentiero-133",
+      "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
     }
   }
 }

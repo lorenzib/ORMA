@@ -3391,6 +3391,66 @@
         "highPoint": 845
       }
     },
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": {
+      "highPoint": 1323,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1323
+      }
+    },
+    "emilia-129a-vidiciatico-croce-dei-colli": {
+      "highPoint": 1225,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1225
+      }
+    },
+    "emilia-133-granaglione-monte-granaglione": {
+      "highPoint": 1122,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1122
+      }
+    },
+    "emilia-151-pianaccio-bocca-delle-tese": {
+      "highPoint": 1185,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1185
+      }
+    },
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": {
+      "highPoint": 1387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1387
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

@@ -499,6 +499,8 @@
     ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
     ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
     ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Porretta Terme', 44.1530, 10.9750, 'Alto Reno', 'apennines', 'bologna'],
+    ['Lizzano in Belvedere', 44.1620, 10.8930, 'Corno alle Scale', 'apennines', 'bologna'],
     ['Pievepelago', 44.2048, 10.6166, 'Appennino Modenese', 'apennines', 'modena'],
     ['Fiumalbo', 44.1800, 10.6477, 'Appennino Modenese', 'apennines', 'modena'],
     ['Lago Santo Modenese', 44.1372, 10.5843, 'Appennino Modenese', 'apennines', 'modena'],

@@ -3609,6 +3609,81 @@
       }
     },
     {
+      "id": "emilia-123-segavecchia-sboccata-dei-bagnadori",
+      "approvedReviewId": "orma-route-map-emilia-123-segavecchia-sboccata-dei-bagnadori",
+      "approvedAt": "2026-12-12T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-123-segavecchia-sboccata-dei-bagnadori-route-map.jpg",
+        "heroImage": "images/trails/emilia-123-segavecchia-sboccata-dei-bagnadori-route-map.jpg",
+        "imageAlt": "Route map of From the Rifugio Segavecchia along CAI path 123 through the forest to the Sboccata dei Bagnadori: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-129a-vidiciatico-croce-dei-colli",
+      "approvedReviewId": "orma-route-map-emilia-129a-vidiciatico-croce-dei-colli",
+      "approvedAt": "2026-12-12T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-129a-vidiciatico-croce-dei-colli-route-map.jpg",
+        "heroImage": "images/trails/emilia-129a-vidiciatico-croce-dei-colli-route-map.jpg",
+        "imageAlt": "Route map of From Vidiciatico past the Fontana d’Affrico up CAI path 129A to the Croce dei Colli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-133-granaglione-monte-granaglione",
+      "approvedReviewId": "orma-route-map-emilia-133-granaglione-monte-granaglione",
+      "approvedAt": "2026-12-12T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-133-granaglione-monte-granaglione-route-map.jpg",
+        "heroImage": "images/trails/emilia-133-granaglione-monte-granaglione-route-map.jpg",
+        "imageAlt": "Route map of From Granaglione up CAI path 133 past an old lime kiln to the beech woods: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-151-pianaccio-bocca-delle-tese",
+      "approvedReviewId": "orma-route-map-emilia-151-pianaccio-bocca-delle-tese",
+      "approvedAt": "2026-12-12T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-151-pianaccio-bocca-delle-tese-route-map.jpg",
+        "heroImage": "images/trails/emilia-151-pianaccio-bocca-delle-tese-route-map.jpg",
+        "imageAlt": "Route map of From Pianaccio up CAI path 151 past Fiammineda through the beech woods to the Bocca delle Tese: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-323-pian-d-ivo-sboccata-dei-bagnadori",
+      "approvedReviewId": "orma-route-map-emilia-323-pian-d-ivo-sboccata-dei-bagnadori",
+      "approvedAt": "2026-12-12T09:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-323-pian-d-ivo-sboccata-dei-bagnadori-route-map.jpg",
+        "heroImage": "images/trails/emilia-323-pian-d-ivo-sboccata-dei-bagnadori-route-map.jpg",
+        "imageAlt": "Route map of From Pian d’Ivo along CAI path 323 through the beech woods to the Sboccata dei Bagnadori hut: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

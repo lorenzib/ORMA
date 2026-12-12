@@ -117898,6 +117898,354 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'emilia-323-pian-d-ivo-sboccata-dei-bagnadori': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Corno alle Scale batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “323 Pian d’Ivo – Sboccata dei Bagnadori”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lizzano in Belvedere. Park: Parco regionale del Corno alle Scale; Natura 2000 site IT4050002 Corno alle Scale (about 4.9 km of the walk), whose site measures allow dogs on the paths on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIHBOE3230, grade T, kept by CAI Porretta Terme (updated 13 Feb 2026): 3,671 m one way, 128/217 m up and down, 1 h 45 each way. Roads: none; the start is the visitor centre car park at Pian d’Ivo. Ground: forest tracks 3.6 km. The line is the register’s GPX, reversed to start at Pian d’Ivo; OSM relation 2688202 has the same two ends. EU-DEM: 1,177 m at Pian d’Ivo, 1,285 m at the Sboccata dei Bagnadori. OSM: drinking water and the park visitor centre at Pian d’Ivo; the Rifugio Sboccata dei Bagnadori and water at the far end. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian d’Ivo – Sboccata dei Bagnadori (Corno alle Scale, Lizzano in Belvedere)",
+      distance: 7.3,
+      elevation: 345,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 323, 3.7 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pian d’Ivo, by the visitor centre of the Corno alle Scale regional park and its car park near the sanctuary of the Madonna dell’Acero, above Lizzano in Belvedere, where CAI path 323 starts.",
+        "sequence": "Path 323 follows wide forest tracks through the beech woods under the Corno alle Scale, past the Sentiero del Campanile turn, Cardinaccio and the Fosso della Voluta, gently up and down, to the Sboccata dei Bagnadori, a clearing with a hut and drinking water. Come back the same way.",
+        "switches": "CAI 323 signs at the Pian d’Ivo visitor centre; the Sentiero del Campanile turn; Cardinaccio and the Fosso della Voluta; the Fabuino fork; the Sboccata dei Bagnadori hut; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 323 (CAIHBOE3230)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE3230.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The park visitor centre at Pian d’Ivo near the Madonna dell’Acero, where CAI path 323 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the park visitor centre at Pian d’Ivo and follow the CAI 323 signs along the forest tracks through the beech woods past Cardinaccio to the Sboccata dei Bagnadori hut, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 7.3 km, 345 m of climb (up and down added), about 3 h 30 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 323, 323 Pian d’Ivo – Sboccata dei Bagnadori (CAIHBOE3230, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4050002 “Corno alle Scale”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “è consentito percorrere i sentieri con i cani purché tenuti al guinzaglio”, and dogs may not roam off the paths",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Other paths branch off towards the ridge: stay on the 323 tracks"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded all the way in the beech woods.",
+      terrainDescription: "An easy, gently rolling walk on wide forest tracks through the beech woods of the Corno alle Scale park, from the visitor centre to a mountain hut in a clearing.",
+      waterDescription: "Drinking water at the Pian d’Ivo visitor centre and at the Sboccata dei Bagnadori hut.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Corno alle Scale Natura 2000 site dogs may use the paths only on a lead, and must not roam off them.",
+      tips: "Start at the Pian d’Ivo visitor centre: 3.7 km on forest tracks to the Sboccata dei Bagnadori, then the same way back, about 3 h 30 by the register’s times. Water at both ends.",
+      sourceLinks: [
+        { label: "Path 323: 323 Pian d’Ivo – Sboccata dei Bagnadori (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE3230.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 323, 323 Pian d’Ivo – Sboccata dei Bagnadori (CAIHBOE3230, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE3230.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.151237, lng: 10.823808, label: "The park visitor centre at Pian d’Ivo near the Madonna dell’Acero, where CAI path 323 starts" },
+      desc: "CAI path 323 from Pian d’Ivo through the beech woods of the Corno alle Scale park to the Sboccata dei Bagnadori hut: 7.3 km there and back with 345 m of climb, about 3 h 30."
+    },
+    'emilia-151-pianaccio-bocca-delle-tese': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Corno alle Scale batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “151 Pianaccio – Fiammineda – Bocca delle Tese”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lizzano in Belvedere. Natura 2000 site IT4050002 Corno alle Scale (about 7.5 km of the walk), whose site measures allow dogs on the paths on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIHBOE1510, grade E, kept by CAI Porretta Terme (updated 23 Dec 2025): 2,759 m one way, 485/46 m up and down, 1 h 30 out and 1 h 15 back. Roads: about 125 m of village lane in Pianaccio. Ground: path 1.7 km, tracks 0.8 km. The line is the register’s GPX, drawn from Pianaccio; OSM relation 7623528 has the same two ends. EU-DEM: 728 m at Pianaccio to 1,180 m at the Bocca delle Tese. OSM: drinking water at about 0.9 km; the Enzo Biagi documentation centre and birthplace in Pianaccio. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Pianaccio – Bocca delle Tese (Lizzano in Belvedere, Corno alle Scale)",
+      distance: 5.5,
+      elevation: 531,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 151, 2.8 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Pianaccio, a mountain village above Lizzano in Belvedere, birthplace of the journalist Enzo Biagi, where CAI path 151 leaves the village lanes.",
+        "sequence": "Path 151 climbs out of Pianaccio past Serra and Sambuccione on tracks, past a drinking-water point, then up a woodland path across the Fosso di Fiammineda through the beech woods to the Bocca delle Tese, a saddle at about 1,180 m. Come back the same way.",
+        "switches": "CAI 151 signs in Pianaccio; Serra and Sambuccione; the drinking-water point; the Fosso di Fiammineda; the Bocca delle Tese; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 151 (CAIHBOE1510)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1510.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from The village of Pianaccio above Lizzano in Belvedere, where CAI path 151 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Start in Pianaccio and follow the CAI 151 signs up past Serra and the drinking-water point, across the Fosso di Fiammineda and through the beech woods to the Bocca delle Tese, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 5.5 km, 531 m of climb (up and down added), about 2 h 45 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 151, 151 Pianaccio – Fiammineda – Bocca delle Tese (CAIHBOE1510, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4050002 “Corno alle Scale”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “è consentito percorrere i sentieri con i cani purché tenuti al guinzaglio”, and dogs may not roam off the paths",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","A steep climb of about 450 m in under 3 km: go at your dog’s pace"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Shaded all the way in the beech woods.",
+      terrainDescription: "A short, steep woodland climb from an old stone village under the Corno alle Scale to a saddle in the beech forest.",
+      waterDescription: "Water in Pianaccio and a drinking-water point a little way up the path.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Corno alle Scale Natura 2000 site dogs may use the paths only on a lead, and must not roam off them.",
+      tips: "Start in Pianaccio: 2.8 km and about 450 m up to the Bocca delle Tese, then the same way back, about 2 h 45 by the register’s times. Steep but short and all in the shade.",
+      sourceLinks: [
+        { label: "Path 151: 151 Pianaccio – Fiammineda – Bocca delle Tese (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1510.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 151, 151 Pianaccio – Fiammineda – Bocca delle Tese (CAIHBOE1510, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1510.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.135916, lng: 10.875077, label: "The village of Pianaccio above Lizzano in Belvedere, where CAI path 151 starts" },
+      desc: "CAI path 151 from Pianaccio through the beech woods to the Bocca delle Tese: 5.5 km there and back with 531 m of climb, about 2 h 45."
+    },
+    'emilia-123-segavecchia-sboccata-dei-bagnadori': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Corno alle Scale batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “123 Rifugio Segavecchia – Sboccata dei Bagnadori”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lizzano in Belvedere. Natura 2000 site IT4050002 Corno alle Scale (about 8.1 km of the walk), whose site measures allow dogs on the paths on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIHBOE1230, grade T, kept by CAI Porretta Terme (updated 19 Dec 2025): 4,628 m one way, 418/62 m up and down, 2 h 15 out and 1 h 45 back. Roads: about 100 m of the Segavecchia road at the start. Ground: forest track 4.5 km. The line is the register’s GPX, drawn from the Rifugio Segavecchia; OSM relation 7625101 has the same two ends. EU-DEM: 943 m at Segavecchia to 1,285 m at the Sboccata dei Bagnadori. OSM: car park at the Rifugio Segavecchia; the Rifugio Sboccata dei Bagnadori and drinking water at the far end. Shade 100% on OSM woods. Shares its far end with the Pian d’Ivo walk on path 323 (same batch). No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Segavecchia – Sboccata dei Bagnadori (Lizzano in Belvedere, Corno alle Scale)",
+      distance: 9.3,
+      elevation: 480,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 123, 4.6 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Segavecchia, a mountain hut with a car park at the end of the road above Pianaccio, where CAI path 123 starts.",
+        "sequence": "Path 123 follows a forest track up through the beech woods, across the Fosso delle Largucce, the Canale del Fabuino and the Canale di Bonavera, past the turn for Pianaccio, to the Sboccata dei Bagnadori, a clearing with a hut and drinking water at about 1,280 m. Come back the same way.",
+        "switches": "CAI 123 signs at the Rifugio Segavecchia; the Fosso delle Largucce; the Canale del Fabuino; the Canale di Bonavera; the Pianaccio turn; the Sboccata dei Bagnadori hut; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 123 (CAIHBOE1230)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1230.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from The Rifugio Segavecchia and its car park above Pianaccio, where CAI path 123 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Rifugio Segavecchia and follow the CAI 123 signs along the forest track across the Fabuino and Bonavera streams to the Sboccata dei Bagnadori hut, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 9.3 km, 480 m of climb (up and down added), about 4 h 00 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 123, 123 Rifugio Segavecchia – Sboccata dei Bagnadori (CAIHBOE1230, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4050002 “Corno alle Scale”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “è consentito percorrere i sentieri con i cani purché tenuti al guinzaglio”, and dogs may not roam off the paths",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","Several streams cross the track: keep your dog close where the banks are steep"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded all the way in the beech woods.",
+      terrainDescription: "A steady climb on a good forest track through the beech woods under the Corno alle Scale, from one mountain hut to another, across several mountain streams.",
+      waterDescription: "Streams along the way and drinking water at the Sboccata dei Bagnadori hut.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Corno alle Scale Natura 2000 site dogs may use the paths only on a lead, and must not roam off them.",
+      tips: "Start at the Rifugio Segavecchia: 4.6 km and about 420 m up the forest track to the Sboccata dei Bagnadori, then the same way back, about 4 h by the register’s times.",
+      sourceLinks: [
+        { label: "Path 123: 123 Rifugio Segavecchia – Sboccata dei Bagnadori (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1230.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 123, 123 Rifugio Segavecchia – Sboccata dei Bagnadori (CAIHBOE1230, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1230.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.123826, lng: 10.856783, label: "The Rifugio Segavecchia and its car park above Pianaccio, where CAI path 123 starts" },
+      desc: "CAI path 123 from the Rifugio Segavecchia through the beech woods to the Sboccata dei Bagnadori hut: 9.3 km there and back with 480 m of climb, about 4 h."
+    },
+    'emilia-129a-vidiciatico-croce-dei-colli': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Corno alle Scale batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “129A Vidiciatico – Croce dei Colli”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Lizzano in Belvedere. Natura 2000 site IT4050002 Corno alle Scale (about 5.7 km of the walk), whose site measures allow dogs on the paths on a lead (BURERT 87/2024, Allegato 3). Register: REER CAIHBOE129A, grade E, kept by CAI Porretta Terme (updated 19 Dec 2025): 2,103 m one way, 359/5 m up and down, 1 h 10 out and 45 min back. Roads: none beyond Via Monte Grande at the start. Ground: path 1.8 km, track 0.3 km. The line is the register’s GPX, drawn from Vidiciatico; OSM relation 5335989 has the same two ends. EU-DEM: 893 m at Vidiciatico to 1,229 m at the Croce dei Colli. OSM: the Fontana d’Affrico near the start, the Rio Quadalto Bedollo at about 0.9 km. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vidiciatico – Croce dei Colli (Lizzano in Belvedere, Corno alle Scale)",
+      distance: 4.2,
+      elevation: 364,
+      hours: '1.9167',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 129A, 2.1 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Vidiciatico, a village of the Corno alle Scale area above Lizzano in Belvedere, on Via Monte Grande by the Fontana d’Affrico, where CAI path 129A starts.",
+        "sequence": "Path 129A leaves Vidiciatico past the Fontana d’Affrico and climbs steadily on woodland paths and a track through the beech woods, across the Rio Quadalto Bedollo, past Ca’ Lenzi, to the Croce dei Colli, at about 1,230 m, where it meets path 129. Come back the same way.",
+        "switches": "CAI 129A signs on Via Monte Grande in Vidiciatico; the Fontana d’Affrico; the Rio Quadalto Bedollo; Ca’ Lenzi; the Croce dei Colli and the 129 junction; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 129A (CAIHBOE129A)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE129A.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Via Monte Grande in Vidiciatico, by the Fontana d’Affrico, where CAI path 129A starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start on Via Monte Grande in Vidiciatico and follow the CAI 129A signs past the Fontana d’Affrico and up through the beech woods past Ca’ Lenzi to the Croce dei Colli, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 4.2 km, 364 m of climb (up and down added), about 1 h 55 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 129A, 129A Vidiciatico – Croce dei Colli (CAIHBOE129A, official GPX)",
+          "Regione Emilia-Romagna, Natura 2000 site IT4050002 “Corno alle Scale”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “è consentito percorrere i sentieri con i cani purché tenuti al guinzaglio”, and dogs may not roam off the paths",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","A steep climb of about 360 m in 2 km: go at your dog’s pace"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded all the way in the beech woods.",
+      terrainDescription: "A short, steep woodland climb from a mountain village of the upper Reno valley to a cross on the slopes of the Corno alle Scale.",
+      waterDescription: "The Fontana d’Affrico at the start and a stream on the way.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the Corno alle Scale Natura 2000 site dogs may use the paths only on a lead, and must not roam off them.",
+      tips: "Start in Vidiciatico: 2.1 km and about 360 m up to the Croce dei Colli, then the same way back, about 2 h by the register’s times. A good short hill walk.",
+      sourceLinks: [
+        { label: "Path 129A: 129A Vidiciatico – Croce dei Colli (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE129A.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 129A, 129A Vidiciatico – Croce dei Colli (CAIHBOE129A, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE129A.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.168133, lng: 10.86945, label: "Via Monte Grande in Vidiciatico, by the Fontana d’Affrico, where CAI path 129A starts" },
+      desc: "CAI path 129A from Vidiciatico past the Fontana d’Affrico through the beech woods to the Croce dei Colli: 4.2 km there and back with 364 m of climb, about 2 h."
+    },
+    'emilia-133-granaglione-monte-granaglione': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Corno alle Scale batch 1).
+      // the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER): “133 Granaglione – Percorso 103”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives one-way figures, so the walk is the path there and back: twice the length, the climb up and down added, the time out plus the time back.
+      // Commune: Alto Reno Terme. No park; no Natura 2000 site on the line. Register: REER CAIHBOE1330, grade E, kept by CAI Porretta Terme (updated 2 Feb 2026): 2,421 m one way, 405/42 m up and down, 1 h 10 out and 55 min back. Roads: 25 m at the start. Ground: path 1.3 km, tracks 0.95 km. The line is the register’s GPX, drawn from Granaglione; OSM relation 6336508 has the same two ends. EU-DEM: 790 m at Granaglione to 1,122 m at the 103 junction. OSM: drinking water at about 0.2 km, the 103A/133 fork at 0.5 km, ruins of a lime kiln at about 1.55 km, Verginina at 1.8 km. Shade 91% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Granaglione – Monte di Granaglione (Alto Reno Terme, upper Reno valley)",
+      distance: 4.8,
+      elevation: 447,
+      hours: '2.0833',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path: the register’s path 133, 2.4 km each way, walked out and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Granaglione, a hill village of the upper Reno valley above Porretta Terme, by the old inn, where CAI path 133 leaves the road.",
+        "sequence": "Path 133 leaves Granaglione past a drinking-water point and the fork with path 103A, then climbs on tracks and woodland paths past the ruins of an old lime kiln and Verginina to the junction with path 103, at about 1,120 m on the slopes of Monte di Granaglione. Come back the same way.",
+        "switches": "CAI 133 signs in Granaglione; the drinking-water point; the 103A/133 fork; the old lime kiln; Verginina; the 103 junction; back the same way.",
+        "sources": [
+          {
+            "label": "Regione Emilia-Romagna path register: GPX of path 133 (CAIHBOE1330)",
+            "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1330.gpx",
+            "authority": "Regione Emilia-Romagna, which keeps the regional path register, and the CAI section or park that keeps and waymarks each path",
+            "tag": "regional path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from The village of Granaglione in the upper Reno valley, where CAI path 133 starts, as the Regione Emilia-Romagna path register (Rete Escursionistica Emilia-Romagna, REER) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start in Granaglione and follow the CAI 133 signs past the 103A fork and the ruins of the old lime kiln up to the junction with path 103, then come back the same way to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The register’s figures, there and back: 4.8 km, 447 m of climb (up and down added), about 2 h 05 (time out plus time back), grade E."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione Emilia-Romagna path register (REER): path 133, 133 Granaglione – Percorso 103 (CAIHBOE1330, official GPX)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife","A steep climb of about 400 m in under 2.5 km: go at your dog’s pace"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A short, steep woodland climb from a hill village above Porretta Terme past the ruins of a lime kiln to the wooded slopes of Monte di Granaglione.",
+      waterDescription: "A drinking-water point just above Granaglione; OSM maps none higher up.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Granaglione: 2.4 km and about 400 m up to the 103 junction, then the same way back, about 2 h by the register’s times.",
+      sourceLinks: [
+        { label: "Path 133: 133 Granaglione – Percorso 103 (Regione Emilia-Romagna path register)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1330.gpx" },
+        { label: "Regione Emilia-Romagna path register (REER): path 133, 133 Granaglione – Percorso 103 (CAIHBOE1330, official GPX)", url: "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1330.gpx" },
+        { label: "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER): the regional path register (WFS service)", url: "https://servizigis.regione.emilia-romagna.it/wfs/rete_escursionistica?service=WFS&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
+      desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
     }
   };
 

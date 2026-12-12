@@ -8969,6 +8969,46 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "emilia-323-pian-d-ivo-sboccata-dei-bagnadori": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE3230.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "323 Pian d’Ivo – Sboccata dei Bagnadori",
+      "quote": "REER CAIHBOE3230 · 323 · Pian D'ivo - Sboccata dei Bagnadori · Difficoltà: T · Lunghezza: 3671 m · Dislivello salita/discesa: 128/217 m · Tempo andata 01:45, ritorno 01:45 · Gestore: CAI Porretta Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "emilia-151-pianaccio-bocca-delle-tese": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1510.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "151 Pianaccio – Fiammineda – Bocca delle Tese",
+      "quote": "REER CAIHBOE1510 · 151 · Pianaccio - Fiammineda - Bocca delle Tese · Difficoltà: E · Lunghezza: 2759 m · Dislivello salita/discesa: 485/46 m · Tempo andata 01:30, ritorno 01:15 · Gestore: CAI Porretta Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "emilia-123-segavecchia-sboccata-dei-bagnadori": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1230.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "123 Rifugio Segavecchia – Sboccata dei Bagnadori",
+      "quote": "REER CAIHBOE1230 · 123 · Rifugio Segavecchia - Sboccata dei Bagnadori · Difficoltà: T · Lunghezza: 4628 m · Dislivello salita/discesa: 418/62 m · Tempo andata 02:15, ritorno 01:45 · Gestore: CAI Porretta Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "emilia-129a-vidiciatico-croce-dei-colli": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE129A.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "129A Vidiciatico – Croce dei Colli",
+      "quote": "REER CAIHBOE129A · 129A · Vidiciatico Fontana d'Affrico - Croce dei Colli (Percorso 129) · Difficoltà: E · Lunghezza: 2103 m · Dislivello salita/discesa: 359/5 m · Tempo andata 01:10, ritorno 00:45 · Gestore: CAI Porretta Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "emilia-133-granaglione-monte-granaglione": {
+      "url": "https://mappegis.regione.emilia-romagna.it/archiviogis/sentieriweb/gpx/CAIHBOE1330.gpx",
+      "publisher": "Regione Emilia-Romagna, Rete Escursionistica Emilia-Romagna (REER), with the CAI sections and parks that keep each path",
+      "name": "133 Granaglione – Percorso 103",
+      "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T09:00:00.000Z"
     }
   }
 }

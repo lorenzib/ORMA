@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-323-pian-d-ivo-sboccata-dei-bagnadori",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 345,
+    "highestPointM": 1387,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 44.151237,
+    "lng": 10.823808,
+    "label": "The park visitor centre at Pian d’Ivo near the Madonna dell’Acero, where CAI path 323 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Other paths branch off towards the ridge: stay on the 323 tracks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Pian d’Ivo along CAI path 323 through the beech woods to the Sboccata dei Bagnadori hut": "Da Pian d’Ivo alla Sboccata dei Bagnadori nelle faggete, sentiero CAI 323",
+    "The park visitor centre at Pian d’Ivo near the Madonna dell’Acero, where CAI path 323 starts": "Il centro visita del parco a Pian d’Ivo presso la Madonna dell’Acero, dove parte il sentiero CAI 323",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Other paths branch off towards the ridge: stay on the 323 tracks.": "Altri sentieri si staccano verso il crinale: resta sulle piste del 323."
+  }
+}
