@@ -1,0 +1,13 @@
+[board-batch] Apennines batch 14 (Romagna Apennines: Monte Comero, Monte Fumaiolo and the Tramazzo valley): 4 walks; steps count, checks
+[board-batch] — count
+[board-batch] count: 1149 and 1147, as the test has it
+[board-batch] — checks
+[board-batch] pass check:generated
+[board-batch] pass check:seal-seasons
+[board-batch] pass walk bar romagna-153-lago-pontini-monte-comero
+[board-batch] pass walk bar romagna-179a-riti-villa-di-sant-alessio
+[board-batch] pass walk bar romagna-119a-falera-balze
+[board-batch] pass walk bar romagna-565-scarzana-gigante-del-tramazzo
+[board-batch] pass catalogue and walk bar tests
+[board-batch] done
+OK after 1
