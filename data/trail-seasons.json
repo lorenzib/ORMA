@@ -1920,6 +1920,24 @@
         "highPoint": 897
       }
     },
+    "bramberg-smaragdweg-habachtal": {
+      "highPoint": 1414,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildkogel-Arena, Bramberg: Smaragdweg (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/5580459",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "breggia-gole-castel-san-pietro-morbio": {
       "highPoint": 449,
       "snow": {
@@ -5991,6 +6009,22 @@
         }
       }
     },
+    "krimml-finkau-leitenkammerklamm-plattenkogel": {
+      "highPoint": 2030,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Ferienregion Nationalpark Hohe Tauern, Krimml: Wanderung auf den Plattenkogel (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/803749853",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "highPoint": 1052,
       "recommended": {
@@ -7649,6 +7683,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 858
+      }
+    },
+    "neukirchen-trattenbachtal-trattenbachalm": {
+      "highPoint": 1759,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildkogel-Arena, Neukirchen: Trattenbachtal (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/6067473",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "nosellari-lago-di-lavarone": {
@@ -13228,6 +13280,25 @@
         "highPoint": 1228
       }
     },
+    "rauris-bucheben-steinalm-feldereralm": {
+      "highPoint": 1673,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Tourismusverband Raurisertal, Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20 (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/1508121",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -18056,6 +18127,39 @@
       "yearRound": {
         "decided": "2026-12-04",
         "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: the Altfass valley track 9.7 km; it passes under the Gaisjoch gondola and touches the edge of the Gitschberg Jochtal ski area for about 200 m by the valley station, with no piste within 200 m. Summer months: the board’s summer walk on the same track (the live walk brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia)."
+      }
+    },
+    "winter-neukirchen-rechtegg-steineralm": {
+      "highPoint": 1617,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "source": {
+          "label": "Wildkogel-Arena, Neukirchen: Winterwanderung zur Steineralm (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/801809910",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "winter-neukirchen-siggen-hopffeldboden": {
+      "highPoint": 1119,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          12
+        ],
+        "source": {
+          "label": "Wildkogel-Arena, Neukirchen: Obersulzbach-Winterwanderweg (Outdooractive, recommended season)",
+          "url": "https://www.outdooractive.com/de/r/809676598",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "winter-pozza-canto-acqua": {

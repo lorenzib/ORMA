@@ -773,6 +773,12 @@
       ],
       "highPoint": 897
     },
+    "bramberg-smaragdweg-habachtal": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 1414
+    },
     "breggia-gole-castel-san-pietro-morbio": {
       "regions": [
         "CH-6132"
@@ -2165,6 +2171,12 @@
       ],
       "highPoint": 911
     },
+    "krimml-finkau-leitenkammerklamm-plattenkogel": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 2030
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "regions": [
         "IT-32-BZ-12",
@@ -2747,6 +2759,12 @@
         "AT-02-12-01"
       ],
       "highPoint": 858
+    },
+    "neukirchen-trattenbachtal-trattenbachalm": {
+      "regions": [
+        "AT-05-15"
+      ],
+      "highPoint": 1759
     },
     "nosellari-lago-di-lavarone": {
       "regions": [
@@ -4674,6 +4692,13 @@
       ],
       "highPoint": 1031
     },
+    "rauris-bucheben-steinalm-feldereralm": {
+      "regions": [
+        "AT-05-05",
+        "AT-05-09"
+      ],
+      "highPoint": 1673
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
         "IT-32-TN-01",
@@ -6413,6 +6438,18 @@
         "IT-32-BZ-09"
       ],
       "highPoint": 1837
+    },
+    "winter-neukirchen-rechtegg-steineralm": {
+      "regions": [
+        "AT-05-15"
+      ],
+      "highPoint": 1617
+    },
+    "winter-neukirchen-siggen-hopffeldboden": {
+      "regions": [
+        "AT-05-11"
+      ],
+      "highPoint": 1119
     },
     "winter-pozza-canto-acqua": {
       "regions": [

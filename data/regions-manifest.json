@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T19:05:39.008Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1056,8 +1056,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 84,
-      "trails": "data/regions/tyrol-trails.js?v=9bf5c49514e1",
+      "trailCount": 90,
+      "trails": "data/regions/tyrol-trails.js?v=b72b1dbdb702",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -1142,7 +1142,13 @@
         "hall-wattens-walderalm-krokus": "data/trail-details/hall-wattens-walderalm-krokus.js?v=bd74ed60a107",
         "hall-wattens-besinnungsweg-absam-gnadenwald": "data/trail-details/hall-wattens-besinnungsweg-absam-gnadenwald.js?v=2a97ef88c7ba",
         "hall-wattens-gnadenwald-baumpfad": "data/trail-details/hall-wattens-gnadenwald-baumpfad.js?v=88ee16e51018",
-        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3"
+        "hall-wattens-piepmatzweg-wattens": "data/trail-details/hall-wattens-piepmatzweg-wattens.js?v=e1c405961ec3",
+        "neukirchen-trattenbachtal-trattenbachalm": "data/trail-details/neukirchen-trattenbachtal-trattenbachalm.js?v=0a360032211c",
+        "bramberg-smaragdweg-habachtal": "data/trail-details/bramberg-smaragdweg-habachtal.js?v=9d9291e7dd5b",
+        "winter-neukirchen-siggen-hopffeldboden": "data/trail-details/winter-neukirchen-siggen-hopffeldboden.js?v=4e7e135c7b19",
+        "winter-neukirchen-rechtegg-steineralm": "data/trail-details/winter-neukirchen-rechtegg-steineralm.js?v=0e6353973dce",
+        "krimml-finkau-leitenkammerklamm-plattenkogel": "data/trail-details/krimml-finkau-leitenkammerklamm-plattenkogel.js?v=d28e60fa7261",
+        "rauris-bucheben-steinalm-feldereralm": "data/trail-details/rauris-bucheben-steinalm-feldereralm.js?v=4fa78bf37794"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -2336,6 +2342,12 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "tyrol",
     "hall-wattens-gnadenwald-baumpfad": "tyrol",
     "hall-wattens-piepmatzweg-wattens": "tyrol",
+    "neukirchen-trattenbachtal-trattenbachalm": "tyrol",
+    "bramberg-smaragdweg-habachtal": "tyrol",
+    "winter-neukirchen-siggen-hopffeldboden": "tyrol",
+    "winter-neukirchen-rechtegg-steineralm": "tyrol",
+    "krimml-finkau-leitenkammerklamm-plattenkogel": "tyrol",
+    "rauris-bucheben-steinalm-feldereralm": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -3580,6 +3592,12 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "neukirchen-trattenbachtal-trattenbachalm": "trattenbachtal-trattenbachalm-neukirchen",
+    "bramberg-smaragdweg-habachtal": "smaragdweg-habachtal-bramberg",
+    "winter-neukirchen-siggen-hopffeldboden": "obersulzbach-winterweg-siggen-hopffeldboden",
+    "winter-neukirchen-rechtegg-steineralm": "winterwanderung-rechtegg-steineralm",
+    "krimml-finkau-leitenkammerklamm-plattenkogel": "finkau-leitenkammerklamm-plattenkogel",
+    "rauris-bucheben-steinalm-feldereralm": "bucheben-steinalm-feldereralm-rauris",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4745,12 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "trattenbachtal-trattenbachalm-neukirchen": "neukirchen-trattenbachtal-trattenbachalm",
+    "smaragdweg-habachtal-bramberg": "bramberg-smaragdweg-habachtal",
+    "obersulzbach-winterweg-siggen-hopffeldboden": "winter-neukirchen-siggen-hopffeldboden",
+    "winterwanderung-rechtegg-steineralm": "winter-neukirchen-rechtegg-steineralm",
+    "finkau-leitenkammerklamm-plattenkogel": "krimml-finkau-leitenkammerklamm-plattenkogel",
+    "bucheben-steinalm-feldereralm-rauris": "rauris-bucheben-steinalm-feldereralm",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

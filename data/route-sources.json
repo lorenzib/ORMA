@@ -8969,6 +8969,54 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "neukirchen-trattenbachtal-trattenbachalm": {
+      "url": "https://www.outdooractive.com/de/r/6067473",
+      "publisher": "Wildkogel-Arena - Ferienregion Nationalpark Hohe Tauern (on Outdooractive)",
+      "name": "Neukirchen: Trattenbachtal",
+      "quote": "Leicht · Strecke 7 km · Dauer 2:00 h · Aufstieg 463 hm · Abstieg 62 hm · Höchster Punkt Trattenbachalm, 1.732 m · Tiefster Punkt Gasthof Rechtegg, 1.269 m · “Gehzeit: ca. 2:00 h (einfache Strecke)” · “Dieser Weg ist kinderwagentauglich.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "bramberg-smaragdweg-habachtal": {
+      "url": "https://www.outdooractive.com/de/r/5580459",
+      "publisher": "Wildkogel-Arena - Ferienregion Nationalpark Hohe Tauern (on Outdooractive)",
+      "name": "Bramberg: Smaragdweg",
+      "quote": "Leicht · Strecke 7,3 km · Dauer 2:30 h · Aufstieg 515 hm · Abstieg 13 hm · Höchster Punkt Moa Alm, 1.408 m · Tiefster Punkt Parkplatz Habachtal, 893 m · “Für die Rückfahrt gibt es die Möglichkeit das Wandertaxi zu nutzen.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "winter-neukirchen-siggen-hopffeldboden": {
+      "url": "https://www.outdooractive.com/de/r/809676598",
+      "publisher": "Wildkogel-Arena - Ferienregion Nationalpark Hohe Tauern (on Outdooractive)",
+      "name": "Neukirchen: Obersulzbach-Winterwanderweg",
+      "quote": "Leicht · Strecke 3 km · Dauer 0:55 h · Aufstieg 202 hm · Abstieg 0 hm · Höchster Punkt Hopffeldboden, 1.091 m · Tiefster Punkt Gasthof Siggen, 890 m · “Verschneiter Winterwanderweg bei wenig Schnee Schotterweg”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "winter-neukirchen-rechtegg-steineralm": {
+      "url": "https://www.outdooractive.com/de/r/801809910",
+      "publisher": "Wildkogel-Arena - Ferienregion Nationalpark Hohe Tauern (on Outdooractive)",
+      "name": "Neukirchen: Winterwanderung zur Steineralm",
+      "quote": "Leicht · Strecke 3,8 km · Dauer 1:20 h · Aufstieg 292 hm · Abstieg 0 hm · Höchster Punkt 1.603 m · Tiefster Punkt 1.311 m · “Öffnungszeiten Steineralm: 25.12. bis 06.01. täglich von 11:00 - 17:00 Uhr geöffnet, danach von Donnerstag bis Sonntag”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "krimml-finkau-leitenkammerklamm-plattenkogel": {
+      "url": "https://www.outdooractive.com/de/r/803749853",
+      "publisher": "Ferienregion Nationalpark Hohe Tauern (on Outdooractive; author Nationalparkverwaltung Salzburg)",
+      "name": "Krimml: Wanderung auf den Plattenkogel",
+      "quote": "Mittel · Strecke 13,5 km · Dauer 6:00 h · Aufstieg 731 hm · Abstieg 731 hm · Höchster Punkt 2.038 m · Tiefster Punkt 1.419 m · “Gasthof Finkau - Leitenkammerklamm - Trisslalm - Plattenkogel”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "rauris-bucheben-steinalm-feldereralm": {
+      "url": "https://www.outdooractive.com/de/r/1508121",
+      "publisher": "Tourismusverband Raurisertal (on Outdooractive)",
+      "name": "Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20",
+      "quote": "Mittel · T2 · Strecke 3,3 km · Dauer 1:55 h · Aufstieg 620 hm · Abstieg 1 hm · Höchster Punkt Feldereralm, 1.688 m · Tiefster Punkt Frohnwirt, 1.084 m · “Abstieg wie Aufstieg.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
     }
   }
 }

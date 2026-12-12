@@ -387,6 +387,18 @@
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
+    // Pinzgau batch 1 (11 Dec 2026): the first Land Salzburg places in the Pinzgau, Hohe Tauern National Park region.
+    // No Salzburg Pinzgau row exists yet (the only Salzburg-border row, Katschberghöhe, uses sub-key 'spittal', the
+    // Carinthian district of its pass village). These use the Salzburg district, Bezirk Zell am See. Commune centres
+    // from Nominatim (admin centre), Bucheben and the Finkau car park from their OSM nodes. Go under the Austrian Alps
+    // block of regions-config.js, after the Katschberghöhe row.
+    ['Neukirchen am Großvenediger', 47.2516, 12.2762, 'Oberpinzgau – Neukirchen', 'tyrol', 'zell-am-see'],
+    ['Wald im Pinzgau', 47.2461, 12.2282, 'Oberpinzgau – Wald', 'tyrol', 'zell-am-see'],
+    ['Bramberg am Wildkogel', 47.2728, 12.3474, 'Oberpinzgau – Bramberg', 'tyrol', 'zell-am-see'],
+    ['Krimml', 47.2219, 12.1755, 'Oberpinzgau – Krimml', 'tyrol', 'zell-am-see'],
+    ['Finkau (Wildgerlostal)', 47.2040, 12.1058, 'Wildgerlostal – Finkau', 'tyrol', 'zell-am-see'],
+    ['Rauris', 47.2286, 12.9941, 'Raurisertal – Rauris', 'tyrol', 'zell-am-see'],
+    ['Bucheben (Rauris)', 47.1598, 12.9725, 'Raurisertal – Bucheben', 'tyrol', 'zell-am-see'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the

@@ -601,6 +601,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "bramberg-smaragdweg-habachtal": {
+      "hours": 1.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "breggia-gole-castel-san-pietro-morbio": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -1761,6 +1766,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "krimml-finkau-leitenkammerklamm-plattenkogel": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "kronplatz-attraverso-il-sentiero-panoramico-a-brunico": {
       "hours": 4.1,
       "noSunShare": 0.1,
@@ -2285,6 +2295,11 @@
       "hours": 6.8,
       "noSunShare": 0,
       "points": 17
+    },
+    "neukirchen-trattenbachtal-trattenbachalm": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
     },
     "nosellari-lago-di-lavarone": {
       "hours": 7.2,
@@ -3971,6 +3986,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "rauris-bucheben-steinalm-feldereralm": {
+      "hours": 3.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -5183,6 +5203,16 @@
     },
     "winter-maranza-valle-altafossa": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-neukirchen-rechtegg-steineralm": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-neukirchen-siggen-hopffeldboden": {
+      "hours": 1.8,
       "noSunShare": 0,
       "points": 20
     },

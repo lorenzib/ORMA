@@ -117898,6 +117898,410 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'neukirchen-trattenbachtal-trattenbachalm': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Wildkogel-Arena on Outdooractive: “Neukirchen: Trattenbachtal”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way (7 km, 463 m up, 62 m down, 2:00 h “einfache Strecke”, Leicht, path numbers 3C, 702 and 717); the text calls it a round walk back “über den Wanderweg” but the board’s line and figures are one way, so it is walked there and back on the same path (owner, 12 and 16 Nov 2026: a suggested other way back does not hold a walk): 14 km and 525 m of climb, drawn 13.92 km (guide 100% / line 100%), time measured by ORMA (DIN 33466 on EU-DEM: 4:45). Communes (Nominatim at 6 points): Neukirchen am Großvenediger (no lead order) and Wald im Pinzgau in the upper valley (2016 order: lead or muzzle in the whole commune). Protected sites (SAGIS every 200 m): none. Roads: no tertiary or bigger road; lanes 840 m (6%, the Rossberg road from the car park, walked both ways); the rest is the Trattenbachweg alp road (motor vehicles private) and gravel tracks. OSM sac_scale: none (T1). Shade 44% on OSM woods. Board months May to October; top 1,732 m. Access: the Rossberg road from Neukirchen or Wald, no toll in OSM. Not on ORMA; no lift on the route. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neukirchen am Großvenediger – Rechtegg – Trattenbachtal – Wald im Pinzgau",
+      distance: 13.9,
+      elevation: 525,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this walk one way, from the Gasthof Rechtegg up to the Trattenbachalm (7 km, 2:00 h). ORMA walks it there and back on the same path: about 13.9 km with 525 m of climb. The time, about 4 h 45, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Alpengasthof Rechtegg on the Rossberg above Neukirchen am Großvenediger, at the fork where the Dürnbachtal and the Trattenbachtal part. Drive up the Rossberg road from Neukirchen or Wald; buses 670 from Mittersill reach Neukirchen, about 400 m lower.",
+        "sequence": "From the car park take the left branch into the Trattenbachtal and follow the broad alp road. Go straight on at the first junction and you reach the Sonntagalm. Carry on up the valley until a bridge crosses the stream on the left: over it the road leads to the Trattenbach Grundalm, and on up to the Trattenbachalm (1,732 m), the highest point. Come back the same way.",
+        "switches": "Left into the Trattenbachtal from the car park; straight on at the first junction to the Sonntagalm; up the valley; left over the bridge to the Trattenbach Grundalm; on up to the Trattenbachalm; back the same way.",
+        "sources": [
+          {
+            "label": "Wildkogel-Arena, Neukirchen: Trattenbachtal (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/6067473",
+            "authority": "Wildkogel-Arena (Tourismusverbände Neukirchen und Bramberg)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the alp road in the Trattenbachtal, the Sonntagalm or the Trattenbachalm meadows): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7 km from The car park by the Gasthof Rechtegg at the Dürnbachtal fork above Neukirchen am Großvenediger, as Wildkogel-Arena on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 13.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Gasthof Rechtegg, turn left into the Trattenbachtal on paths 3C, 702 and 717, up the broad alp road past the Sonntagalm and over the bridge to the Trattenbach Grundalm and the Trattenbachalm, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7 km, 463 m up and 62 m down, 2:00 h, Leicht, between 1,269 m and 1,732 m (Wildkogel-Arena on Outdooractive). There and back on the same path: about 13.9 km with 525 m of climb; about 4 h 45 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildkogel-Arena on Outdooractive, “Neukirchen: Trattenbachtal” (its tour page, with figures and line)",
+          "Marktgemeinde Neukirchen am Großvenediger: no lead or muzzle order (§ 17 S.LSG); its official notice board (neukirchen-salzburg.at, Amtstafel, read 11 December 2026) has only a 2020 dog-waste order, and the commune has no page on oesterreich.gv.at (Salzburg list)",
+          "Gemeinde Wald im Pinzgau, Verordnung über den Leinenzwang von Hunden (Gemeindevertretung 7 July 2016, AD/10898/2016, wald.salzburg.at, read 11 December 2026): in the whole commune, outside buildings and fenced grounds, dogs must wear a muzzle or be led on a lead that keeps them under control at all times",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "Land Salzburg protected sites (SAGIS, every 200 m, read 11 December 2026): none on the line",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first 400 m from the car park are on the Rossberg road and the Trattenbachweg is an alp road used by farm and hut traffic: keep your dog on a short lead where cars come","Cattle graze the alms of the Trattenbachtal in summer: keep your dog on a short lead, give the herd room and close gates behind you","The upper valley has no shop: the Sonntagalm and the Gasthof Rechtegg are the places to eat and drink"],
+      terrainType: "Alp road and gravel tracks",
+      shadeDescription: "About half in the woods on the lower valley road; the alm meadows higher up are open.",
+      terrainDescription: "A long, gentle walk up a quiet side valley of the Kitzbühel Alps on the north side of the Oberpinzgau: a broad alp road beside the Trattenbach stream, through spruce woods and over open pastures past three alms, to the Trattenbachalm with a view back south to the Hohe Tauern.",
+      waterDescription: "The Trattenbach stream runs beside the road for most of the way. The Sonntagalm and the Gasthof Rechtegg serve food and drink in season. Bring water and a bowl.",
+      dogNotes: "The walk starts in Neukirchen am Großvenediger, which has no lead order of its own; the upper Trattenbachtal is in Wald im Pinzgau, whose commune order (2016) requires every dog outside buildings to be on a lead or muzzled anywhere in the commune. Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the car park by the Gasthof Rechtegg: about 13.9 km there and back with 525 m of climb, about 4 h 45. The board lists it from May to October. Turn round at the Sonntagalm or the Grundalm for a shorter walk.",
+      sourceLinks: [
+        { label: "Wildkogel-Arena on Outdooractive, Neukirchen: Trattenbachtal", url: "https://www.outdooractive.com/de/r/6067473" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.257072, lng: 12.232814, label: "The car park by the Gasthof Rechtegg at the Dürnbachtal fork above Neukirchen am Großvenediger, the published start" },
+      desc: "From the Gasthof Rechtegg above Neukirchen up the quiet Trattenbachtal on a broad alp road past the Sonntagalm to the Trattenbachalm, and back the same way. About 13.9 km, 4 h 45."
+    },
+    'bramberg-smaragdweg-habachtal': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Wildkogel-Arena on Outdooractive: “Bramberg: Smaragdweg”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way from the Habachtal car park to the Moa Alm (7.3 km, 515 m up, 13 m down, 2:30 h, Leicht; path numbers 24A, 56 and 918); the optional ride back with the walkers’ taxi is not offered, so it is walked there and back on the same path (owner, 12 Nov and 1 Dec 2026): 14.6 km and 528 m of climb, drawn 14.56 km (guide 100% / line 99%), time measured by ORMA (DIN 33466 on EU-DEM: 5:03). Commune: Bramberg am Wildkogel throughout (Nominatim at 6 points; no lead order). Protected sites (SAGIS every 200 m): the outer Hohe Tauern National Park and its Natura 2000 sites from about km 2.1 to the Moa Alm, so the lead is the law there (S.NPG § 7 Abs. 2 Z 15); no special protection area. Roads: no tertiary or bigger road; lanes 260 m (2%) at the car park; the rest is the Smaragdweg path and the Habachtal alp tracks (motor vehicles agricultural). OSM sac_scale: none (T1). Shade 41% on OSM woods. Board months May to October; top 1,408 m. The car park is paid; no toll road. Not on ORMA; no lift. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Bramberg am Wildkogel – Habachtal – Moa Alm",
+      distance: 14.6,
+      elevation: 528,
+      hours: '5.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this walk one way, from the Habachtal car park up to the Moa Alm (7.3 km, 2:30 h), with an optional taxi back. ORMA walks it there and back on the same path: about 14.6 km with 528 m of climb. The time, about 5 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Habachtal car park (paid) in Habach, west of Bramberg am Wildkogel. Buses 670 from Mittersill stop in Bramberg.",
+        "sequence": "Just past the car park the Smaragdweg leaves the broad alp road on the left and climbs beside the rushing Habach, with information boards on minerals and the legends of the Venedigermandl at the “Grüner Boden”. After the Habach bridge it runs through the “Quellenreich”, full of bubbling springs, and a footbridge leads onto a viewing platform in the middle of the stream. Above the steep step the path crosses gentle grazed alm meadows below the Fazenwand to the Enzianhütte with its playground, and on to the Almgasthof Alpenrose, where you can borrow gear to look for emeralds in the stream below the old mine. The Moa Alm is the end. Come back the same way.",
+        "switches": "Left off the alp road onto the Smaragdweg just past the car park; up beside the Habach; over the Habach bridge into the Quellenreich; over the steep step onto the alm meadows; past the Enzianhütte and the Alpenrose; on to the Moa Alm; back the same way.",
+        "sources": [
+          {
+            "label": "Wildkogel-Arena, Bramberg: Smaragdweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/5580459",
+            "authority": "Wildkogel-Arena (Tourismusverbände Neukirchen und Bramberg)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Smaragdweg beside the Habach, the viewing platform in the stream or the alm meadows by the Moa Alm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.3 km from The Habachtal car park (paid) in the hamlet of Habach, Bramberg am Wildkogel, as Wildkogel-Arena on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 14.6 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Habachtal car park, turn left off the alp road onto the Smaragdweg (paths 24A, 56 and 918) and follow it up the Habachtal beside the stream past the Enzianhütte and the Alpenrose to the Moa Alm, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.3 km, 515 m up and 13 m down, 2:30 h, Leicht, between 893 m and 1,408 m (Wildkogel-Arena on Outdooractive). There and back on the same path: about 14.6 km with 528 m of climb; about 5 h 05 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildkogel-Arena on Outdooractive, “Bramberg: Smaragdweg” (its tour page, with figures and line)",
+          "Gemeinde Bramberg am Wildkogel: no lead or muzzle order; its list of ordinances (bramberg.salzburg.at, Verordnungen, read 11 December 2026) has noise, sewer-fee and forest-fire orders only, and the commune has no page on oesterreich.gv.at (Salzburg list)",
+          "Salzburger Nationalparkgesetz 2014 (S.NPG, LGBl. 3/2015) § 7 Abs. 2 Z 15: in the outer zone of the Hohe Tauern National Park a dog may be let off the lead only with a permit; the core zones count as at least lead-required (Austrian standard, Salzburg section). Line checked every 200 m on the SAGIS protected-sites service (service.salzburg.gv.at, Schutzgebiete_Inspire_Land_Salzburg, all layers, read 11 December 2026): national park and its Natura 2000 sites, no special protection area (Piffkar, Wildnisgebiet Sulzbachtäler)",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path runs right beside a fast mountain stream and onto a viewing platform in it: keep your dog on a short lead there","Above the steep step the path crosses grazed alm meadows: keep your dog on a short lead near cattle and give the herd room","The walkers’ taxi uses the alp road of the Habachtal, which the path crosses and follows in places: keep your dog close where it runs"],
+      terrainType: "Themed path, gravel paths and alp tracks",
+      shadeDescription: "About half in the woods along the stream; the alm meadows in the upper valley are open.",
+      terrainDescription: "A family themed trail up one of the Hohe Tauern valleys famous for its emeralds: beside a rushing stream through woods full of springs, past information stations on minerals, legends and geology, onto open alm meadows with marmots under steep rock walls and into the national park, with three inns along the way.",
+      waterDescription: "The Habach and many springs are beside the path, and the Enzianhütte, the Alpenrose and the Moa Alm serve food and drink in season. Bring a bowl.",
+      dogNotes: "Bramberg am Wildkogel has no lead order of its own, but from about 2 km in the walk is in the outer zone of the Hohe Tauern National Park, where the Salzburg national park law requires a lead (S.NPG § 7 Abs. 2 Z 15). Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the Habachtal car park (paid): about 14.6 km there and back with 528 m of climb, about 5 h. The board lists it from May to October. The Enzianhütte makes a shorter turning point.",
+      sourceLinks: [
+        { label: "Wildkogel-Arena on Outdooractive, Bramberg: Smaragdweg", url: "https://www.outdooractive.com/de/r/5580459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.247992, lng: 12.318288, label: "The Habachtal car park (paid) in the hamlet of Habach, Bramberg am Wildkogel, the published start" },
+      desc: "A themed walk from the Habachtal car park above Bramberg up the Smaragdweg beside the Habach, past springs, a stream platform and the emerald-panning stream at the Alpenrose, to the Moa Alm in the national park, and back the same way. About 14.6 km, 5 h."
+    },
+    'winter-neukirchen-siggen-hopffeldboden': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Wildkogel-Arena on Outdooractive: “Neukirchen: Obersulzbach-Winterwanderweg”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // A prepared winter path, published one way from the Gasthof Siggen to the Hopffeldboden (3 km, 202 m up, 0 m down, 0:55 h, Leicht; board months December to March) with no return, so walked there and back on the same path (owner, 12 Nov 2026): 6 km and 202 m of climb, drawn 2.98 km each way (guide 100% / line 100%), time measured by ORMA (DIN 33466 on EU-DEM: about 2:00). Commune: Neukirchen am Großvenediger throughout (no lead order). Protected sites (SAGIS every 200 m): the Oberpinzgauer Nationalpark-Vorfeld Landschaftsschutzgebiet on the whole line (no dog clause, read in RIS); not in the national park. Roads: no tertiary or bigger road; 70 m of lane at Siggen; the rest is a forestry track (vehicle=forestry) and footways beside the sled run. OSM sac_scale: none. Shade 75%. The author’s tips (sledging at the Hopffeldboden, the Blausee, the Siggen chapel) are suggestions, not variants. No snowshoe, lift or closed wording on the page. Kept as a winter walk with the board’s months; the line is on tracks throughout and would work without snow (year-round call left to the owner: no separate summer record of this path was read). Not on ORMA. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neukirchen am Großvenediger – Sulzau – Siggen – Hopffeldboden (Obersulzbachtal)",
+      distance: 5.9,
+      elevation: 202,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this winter walk one way, from the Gasthof Siggen up to the Hopffeldboden (3 km, 0:55 h), with no return. ORMA walks it there and back on the same path: about 6 km with 202 m of climb. The time, about 2 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Gasthof Siggen at the mouth of the Obersulzbachtal, in the Sulzau part of Neukirchen am Großvenediger; park at the inn. Buses 670 from Mittersill reach Neukirchen.",
+        "sequence": "From the Gasthof Siggen follow the prepared winter path towards the Blausee. At the fork keep left and walk gently uphill beside the sled run, through the quiet woods of the Obersulzbachtal, with views of the snowy mountains, up to the Hopffeldboden. Come back the same way.",
+        "switches": "The winter path from the Gasthof Siggen towards the Blausee; left at the fork; up beside the sled run to the Hopffeldboden; back the same way.",
+        "sources": [
+          {
+            "label": "Wildkogel-Arena, Neukirchen: Obersulzbach-Winterwanderweg (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/809676598",
+            "authority": "Wildkogel-Arena (Tourismusverbände Neukirchen und Bramberg)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the winter path through the snowy woods of the Obersulzbachtal or the Hopffeldboden): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from The Gasthof Siggen at the mouth of the Obersulzbachtal, Neukirchen am Großvenediger, as Wildkogel-Arena on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Gasthof Siggen, follow the prepared winter path towards the Blausee, keep left at the fork and walk up beside the sled run to the Hopffeldboden, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, 202 m up, 0:55 h, Leicht, between 890 m and 1,091 m (Wildkogel-Arena on Outdooractive). There and back on the same path: about 6 km with 202 m of climb; about 2 h measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildkogel-Arena on Outdooractive, “Neukirchen: Obersulzbach-Winterwanderweg” (its tour page, with figures and line)",
+          "Marktgemeinde Neukirchen am Großvenediger: no lead or muzzle order (§ 17 S.LSG); its official notice board (neukirchen-salzburg.at, Amtstafel, read 11 December 2026) has only a 2020 dog-waste order, and the commune has no page on oesterreich.gv.at (Salzburg list)",
+          "Oberpinzgauer Nationalpark-Vorfeld-Landschaftsschutzverordnung (LGBl. 81/2003; all nine sections and the annex read in RIS, 11 December 2026): no dog clause",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path runs beside a sled run: keep your dog on a short lead and off the run, as sledges come down fast","In winter the path can be icy in places: wear shoes with good grip and keep your dog close on the steeper bits"],
+      terrainType: "Prepared winter path on a forest track",
+      shadeDescription: "Mostly in the woods; in midwinter the narrow valley gets little sun.",
+      terrainDescription: "A short, quiet winter walk into the Obersulzbachtal, one of the great glacier valleys of the Großvenediger: up a prepared forest track beside the sled run through snowy spruce woods to the open Hopffeldboden, the gateway of the valley.",
+      waterDescription: "The Gasthof Siggen at the start serves food and drink. No fountain on the way that ORMA can confirm: bring water and a bowl.",
+      dogNotes: "Neukirchen am Großvenediger has no lead order of its own, so ORMA’s Salzburg standard applies. Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the Gasthof Siggen: about 6 km there and back with 202 m of climb, about 2 h. The board lists it from December to March; with little snow the path is a gravel track.",
+      sourceLinks: [
+        { label: "Wildkogel-Arena on Outdooractive, Neukirchen: Obersulzbach-Winterwanderweg", url: "https://www.outdooractive.com/de/r/809676598" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.230524, lng: 12.247177, label: "The Gasthof Siggen at the mouth of the Obersulzbachtal, Neukirchen am Großvenediger, the published start" },
+      desc: "A quiet winter walk from the Gasthof Siggen up the prepared path beside the sled run into the Obersulzbachtal to the Hopffeldboden, and back the same way. About 6 km, 2 h."
+    },
+    'winter-neukirchen-rechtegg-steineralm': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Wildkogel-Arena on Outdooractive: “Neukirchen: Winterwanderung zur Steineralm”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // A winter walk published one way from the fork above the Alpengasthof Rechtegg to the Steineralm (3.8 km, 292 m up, 0 m down, 1:20 h, Leicht; board months December to April) with no return given (“gestärkt für den Rückweg”), so walked there and back on the same path (owner, 12 Nov 2026): 7.6 km and 292 m of climb, drawn 3.83 km each way (guide 100% / line 100%), time measured by ORMA (DIN 33466 on EU-DEM: about 2:50). Commune: Neukirchen am Großvenediger throughout (no lead order). Protected sites (SAGIS every 200 m): none. Roads: none; the whole line is one forest road (OSM track, motor vehicles no, access permissive). OSM sac_scale: none. No ski run, sled run or cross-country track on or by the line in OSM. Shade 87%. No snowshoe, lift or closed wording on the page. Kept as a winter walk with the board’s months; the forest road would work without snow (year-round call left to the owner). Shares only 2–4% with the Trattenbachtal walk of this batch (the car park at the Rechtegg). Not on ORMA. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Neukirchen am Großvenediger – Rossberg – Rechtegg – Steineralm",
+      distance: 7.6,
+      elevation: 292,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this winter walk one way, from the Rechtegg up to the Steineralm (3.8 km, 1:20 h). ORMA walks it there and back on the same path: about 7.6 km with 292 m of climb. The time, about 2 h 50, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg, where there is parking; drive up the Rossberg road from Neukirchen am Großvenediger or Wald im Pinzgau.",
+        "sequence": "From the fork follow the snowy forest road, rising gently. Stop for a moment at the little Taubensteinkapelle, then carry on up the valley, with views of the woods and the mountains round about, to the Steineralm and its warm parlour. Come back the same way.",
+        "switches": "The forest road from the fork above the Rechtegg; past the Taubensteinkapelle; up the valley to the Steineralm; back the same way.",
+        "sources": [
+          {
+            "label": "Wildkogel-Arena, Neukirchen: Winterwanderung zur Steineralm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/801809910",
+            "authority": "Wildkogel-Arena (Tourismusverbände Neukirchen und Bramberg)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the snowy forest road to the Steineralm, the Taubensteinkapelle or the alm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from The car park at the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg, as Wildkogel-Arena on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the fork above the Alpengasthof Rechtegg, follow the forest road up past the Taubensteinkapelle and on into the valley to the Steineralm, then walk back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.8 km, 292 m up, 1:20 h, Leicht, between 1,311 m and 1,603 m (Wildkogel-Arena on Outdooractive). There and back on the same path: about 7.6 km with 292 m of climb; about 2 h 50 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildkogel-Arena on Outdooractive, “Neukirchen: Winterwanderung zur Steineralm” (its tour page, with figures and line)",
+          "Marktgemeinde Neukirchen am Großvenediger: no lead or muzzle order (§ 17 S.LSG); its official notice board (neukirchen-salzburg.at, Amtstafel, read 11 December 2026) has only a 2020 dog-waste order, and the commune has no page on oesterreich.gv.at (Salzburg list)",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "Land Salzburg protected sites (SAGIS, every 200 m, read 11 December 2026): none on the line",
+          "Wildkogel-Arena, Neukirchen: Winterwanderung zur Steineralm (Outdooractive 801809910, read 11 December 2026): the Steineralm’s winter opening days",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest road can be icy in places in winter: wear shoes with good grip","The Steineralm opens daily only from 25 December to 6 January, then Thursday to Sunday (11:00–17:00): bring water and a snack on other days"],
+      terrainType: "Snowy forest road",
+      shadeDescription: "Almost all in the woods.",
+      terrainDescription: "A gentle winter walk on the sunny Rossberg above Neukirchen: a snowy forest road through quiet woods, past a small wayside chapel, to an alm inn with a view of the Venediger group.",
+      waterDescription: "The Steineralm serves food and drink on its opening days, and the Alpengasthof Rechtegg is by the start. No fountain on the way that ORMA can confirm: bring water and a bowl.",
+      dogNotes: "Neukirchen am Großvenediger has no lead order of its own, so ORMA’s Salzburg standard applies. Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the fork above the Alpengasthof Rechtegg: about 7.6 km there and back with 292 m of climb, about 2 h 50. The board lists it from December to April; check the Steineralm’s opening days.",
+      sourceLinks: [
+        { label: "Wildkogel-Arena on Outdooractive, Neukirchen: Winterwanderung zur Steineralm", url: "https://www.outdooractive.com/de/r/801809910" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.259479, lng: 12.228315, label: "The car park at the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg, the published start" },
+      desc: "A winter walk from the Rechtegg on the Neukirchner Rossberg up a snowy forest road past the Taubensteinkapelle to the Steineralm, and back the same way. About 7.6 km, 2 h 50."
+    },
+    'krimml-finkau-leitenkammerklamm-plattenkogel': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Ferienregion Nationalpark Hohe Tauern on Outdooractive: “Krimml: Wanderung auf den Plattenkogel”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // The board’s own line goes out to the Plattenkogel and back (13.5 km, 731 m up and down, 6:00 h, Mittel; written by the Nationalparkverwaltung Salzburg): drawn 13.47 km (guide 100% / line 100%), read as an out-and-back, so no doubling and the board’s figures and time. Commune: Krimml throughout (Nominatim at 6 points; no lead order). Protected sites (SAGIS every 200 m): the outer Hohe Tauern National Park and its Natura 2000 sites from km 1.3 (lead is the law, S.NPG § 7 Abs. 2 Z 15), the Oberpinzgauer Nationalpark-Vorfeld Landschaftsschutzgebiet (no dog clause, read in RIS) and two natural monuments, the Leitenkammerklamm and the top of the Plattenkogel (natural-monument orders protect the feature; not among the „Hund*“ hits of Salzburg law); no special protection area. Roads: none; tracks and paths throughout. OSM sac_scale: about 1.85 km of T2 on the Leitenkammersteig (about 925 m each way), the rest T1: caution line. The top station of the Plattenkogel X-Press II chairlift (Zillertal Arena ski area) stands at the summit; the page does not mention it and the walk rides no lift (liftMentions). Access: the Finkau is reached by the Wildgerlostal road from Durlaßboden (paid car park; no toll in OSM), toll-free from Wald–Königsleiten or from Gerlos in Tyrol; the Gerlos Alpenstraße toll stretch (Krimml–Gerlosplatte) can be avoided. Board months June to September; top 2,028 m. Shade 38%. Not on ORMA. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Krimml – Finkau – Leitenkammerklamm – Trisslalm – Plattenkogel (Wildgerlostal)",
+      distance: 13.5,
+      elevation: 731,
+      hours: '6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board’s own line goes from the Gasthof Finkau up to the Plattenkogel and back on the same path, and its 13.5 km and 6:00 h already include the return.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Gasthof Finkau in the Wildgerlostal, at the paid Wildgerlostal car park. Drive from Wald im Pinzgau over Königsleiten, or from Gerlos in Tyrol, to the Durlaßboden turning and follow the Wildgerlostal road to the car park; by public transport, bus 4094 from Gerlos to the Durlaßboden reservoir and walk round its west side, or the Wildgerlostal walkers’ taxi from Krimml station.",
+        "sequence": "At the Gasthof Finkau take the path straight ahead to the bridge and cross it. Stay on this path to the next bridge and cross that too. Just after it the path turns right, signed Leitenkammerklamm and Trisslalm: a well-made path with viewing pulpits looks into the roaring gorge. Above the steep step the trough of the Wildgerlostal opens out at the Trisslalm (1,584 m). From there follow the Leitenkammersteig, path 542, up to the top of the Plattenkogel, with a view over Königsleiten and the start of the Salzach valley. Come back the same way.",
+        "switches": "Straight ahead from the Gasthof Finkau over the first bridge; on to the second bridge and over it; right towards the Leitenkammerklamm and the Trisslalm; up past the gorge to the Trisslalm; path 542, the Leitenkammersteig, to the Plattenkogel; back the same way.",
+        "sources": [
+          {
+            "label": "Ferienregion Nationalpark Hohe Tauern, Krimml: Wanderung auf den Plattenkogel (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/803749853",
+            "authority": "Ferienregion Nationalpark Hohe Tauern and the Nationalparkverwaltung Salzburg",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Leitenkammerklamm path and its viewing pulpits, the Trisslalm in the Wildgerlostal or the view from the Plattenkogel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.5 km from The Gasthof Finkau in the Wildgerlostal (paid Wildgerlostal car park), Krimml, as Ferienregion Nationalpark Hohe Tauern on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 13.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Gasthof Finkau, cross the two bridges and turn right up through the Leitenkammerklamm to the Trisslalm, then follow path 542, the Leitenkammersteig, up to the top of the Plattenkogel and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13.5 km, 731 m up and down, 6:00 h, Mittel, between 1,419 m and 2,038 m (Ferienregion Nationalpark Hohe Tauern on Outdooractive). The line ORMA drew from the board’s measures 13.5 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ferienregion Nationalpark Hohe Tauern on Outdooractive, “Krimml: Wanderung auf den Plattenkogel” (its tour page, with figures and line)",
+          "Gemeinde Krimml: no lead or muzzle order; its list of ordinances (krimml.gv.at, Verordnungen, read 11 December 2026) names dogs only in the dog tax, and the commune has no page on oesterreich.gv.at (Salzburg list)",
+          "Salzburger Nationalparkgesetz 2014 (S.NPG, LGBl. 3/2015) § 7 Abs. 2 Z 15: in the outer zone of the Hohe Tauern National Park a dog may be let off the lead only with a permit; the core zones count as at least lead-required (Austrian standard, Salzburg section). Line checked every 200 m on the SAGIS protected-sites service (service.salzburg.gv.at, Schutzgebiete_Inspire_Land_Salzburg, all layers, read 11 December 2026): national park and its Natura 2000 sites, no special protection area (Piffkar, Wildnisgebiet Sulzbachtäler)",
+          "Oberpinzgauer Nationalpark-Vorfeld-Landschaftsschutzverordnung (LGBl. 81/2003; all nine sections and the annex read in RIS, 11 December 2026): no dog clause",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.85 km of the Leitenkammersteig towards the Plattenkogel is a mountain path (T2, about 925 m each way): wear proper boots, keep your dog close and check the weather forecast, as the board asks","The path through the Leitenkammerklamm runs above a roaring gorge with viewing pulpits: keep your dog on a short lead there","Cattle graze around the Trisslalm in summer: keep your dog on a short lead and give the herd room","The top of the Plattenkogel is in a ski area, with a chairlift top station; in summer the lift is not part of the walk"],
+      terrainType: "Gorge path, mountain paths and alp tracks",
+      shadeDescription: "Mostly open: some shade in the woods by the gorge; the alm and the ridge above are open.",
+      terrainDescription: "A full-day national-park walk from a valley inn in the Wildgerlostal: along a well-made path past viewing pulpits into the thundering Leitenkammerklamm, where dippers and wagtails live, up into the wide glacial trough of the Wildgerlostal at the Trisslalm, and on a mountain path to the Plattenkogel, a summit with a wide view over the Gerlos pass and the start of the Salzach valley.",
+      waterDescription: "The stream runs beside the path through the gorge; the Gasthof Finkau at the start serves food and drink. Nothing to buy on the way up: bring water and a bowl for the climb to the summit.",
+      dogNotes: "Krimml has no lead order of its own, but from about 1.3 km in the walk is in the outer zone of the Hohe Tauern National Park, where the Salzburg national park law requires a lead (S.NPG § 7 Abs. 2 Z 15). Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the Gasthof Finkau in the Wildgerlostal: 13.5 km there and back with 731 m of climb, about 6 h. The board lists it from June to September. The Trisslalm makes a shorter turning point.",
+      sourceLinks: [
+        { label: "Ferienregion Nationalpark Hohe Tauern on Outdooractive, Krimml: Wanderung auf den Plattenkogel", url: "https://www.outdooractive.com/de/r/803749853" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.203031, lng: 12.105657, label: "The Gasthof Finkau in the Wildgerlostal (paid Wildgerlostal car park), Krimml, the published start" },
+      desc: "A national-park mountain walk from the Gasthof Finkau through the Leitenkammerklamm to the Trisslalm and up path 542 to the Plattenkogel, and back the same way. 13.5 km, about 6 h."
+    },
+    'rauris-bucheben-steinalm-feldereralm': {
+      // Hand audit: 11 December 2026, verified on arrival (Wildkogel-Arena, Wald-Königsleiten, Krimml, Raurisertal and Ferienregion Nationalpark Hohe Tauern on Outdooractive (queue rows 47, 48, 77, 85, 95), screened 11 December 2026; Salzburg section of the Austrian dog standard (5 December 2026); Wald im Pinzgau lead order (2016); Salzburger Nationalparkgesetz § 7).
+      // Tourismusverband Raurisertal on Outdooractive: “Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Published one way from the Steinalm/Feldereralm car park to the Feldereralm (3.3 km, 620 m up, 1 m down, 1:55 h, Mittel, T2) with “Abstieg wie Aufstieg”, so walked there and back on the same path (owner, 12 Nov 2026): 6.6 km and 621 m of climb, drawn 6.70 km (guide 100% / line 100%), time measured by ORMA (DIN 33466 on EU-DEM: about 4:00). The author’s tip about the old Bucheben road to Wörth is an onward option, not a variant. Commune: Rauris throughout (no lead order: oesterreich.gv.at). Protected sites (SAGIS every 200 m): the outer Hohe Tauern National Park and its Natura 2000 sites from about km 0.4 (lead is the law, S.NPG § 7 Abs. 2 Z 15); no special protection area. Roads: none; 170 m of the gravel Alte Buchebenstraße (service) at the car park, then path and alm track. OSM sac_scale: about 5 km of T2 (path 20 above the car park, about 2.5 km each way): caution line; published grade T2. Cattle near the path (board safety note). Shade 29%. Board months May to November; top 1,688 m. Free car park reached by public road from Bucheben; no toll (the Kolm-Saigurn toll road starts further up the valley). Not on ORMA; no lift. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rauris – Bucheben – Steinalm – Feldereralm (Raurisertal)",
+      distance: 6.7,
+      elevation: 621,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes this walk one way, from the car park up to the Feldereralm (3.3 km, 1:55 h), and says the way down is the way up. ORMA walks it there and back on the same path: about 6.7 km with 621 m of climb. The time, about 4 h, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Steinalm/Feldereralm car park (free) above Bucheben in the Raurisertal: after the Nigglgut riding stables in Bucheben turn right towards the Frohnwirt (no longer an inn), pass it and keep right on a short forest road to the car park. Post buses 640 stop at “Bucheben Ort”.",
+        "sequence": "At the car park path 20 starts up to the Steinalm. It climbs steeply through stretches of wood and over alm meadows to the Steinalm, then on to the Feldereralm (1,691 m) and its plateau, with a free view over Rauris and the Hochkönig massif. Come back the same way.",
+        "switches": "Path 20 from the car park up to the Steinalm; on over meadows and through woods to the Feldereralm; back down the same way.",
+        "sources": [
+          {
+            "label": "Raurisertal, Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/1508121",
+            "authority": "Tourismusverband Raurisertal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of path 20 over the alm meadows, the Steinalm or the view from the Feldereralm plateau): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The Steinalm/Feldereralm car park (free) above the Frohnwirt in Bucheben, Rauris, as Tourismusverband Raurisertal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Steinalm and Feldereralm car park above Bucheben, take path 20 up through the woods and alm meadows to the Steinalm and the Feldereralm, then come back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.3 km, 620 m up and 1 m down, 1:55 h, Mittel (T2), between 1,084 m and 1,688 m (Tourismusverband Raurisertal on Outdooractive). There and back on the same path: about 6.7 km with 621 m of climb; about 4 h measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Raurisertal on Outdooractive, “Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20” (its tour page, with figures and line)",
+          "Marktgemeinde Rauris: no lead or muzzle order (oesterreich.gv.at “Leben in der Gemeinde Rauris”, Maulkorb- bzw. Leinenzwang: „Diesbezüglich gibt es in dieser Gemeinde keine Vorgaben“, read 11 December 2026)",
+          "Salzburger Nationalparkgesetz 2014 (S.NPG, LGBl. 3/2015) § 7 Abs. 2 Z 15: in the outer zone of the Hohe Tauern National Park a dog may be let off the lead only with a permit; the core zones count as at least lead-required (Austrian standard, Salzburg section). Line checked every 200 m on the SAGIS protected-sites service (service.salzburg.gv.at, Schutzgebiete_Inspire_Land_Salzburg, all layers, read 11 December 2026): national park and its Natura 2000 sites, no special protection area (Piffkar, Wildnisgebiet Sulzbachtäler)",
+          "Salzburg’s dog rules (Salzburg section of ORMA’s Austrian standard, approved by the owner 5 December 2026: a lead for the whole walk and a muzzle carried): Salzburger Landessicherheitsgesetz § 17 (lead or muzzle only where the commune orders it); Jagdgesetz 1993 § 101 Abs. 2 (letting dogs roam free counts as disturbing game) and § 102 (a dog found hunting away from houses, roads and paths may be killed)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5 km of the walk is a steep mountain path (T2, path 20, about 2.5 km each way): wear proper boots and keep your dog close, especially on the way down","Cattle graze near the path, as the board warns: keep your dog on a short lead, give the herd room and close gates behind you"],
+      terrainType: "Steep mountain path and alm meadows",
+      shadeDescription: "Mostly open: a few stretches of wood on the climb; the alm meadows and the plateau are in full sun.",
+      terrainDescription: "A short but steep climb on the quiet east side of the Raurisertal, in the national park: a mountain path through woods and over flowery alm meadows past the Steinalm to the Feldereralm, a high alm plateau with a wide view down the valley to Rauris and across to the Hochkönig.",
+      waterDescription: "No inn and no fountain on the way that ORMA can confirm; Kathrin’s shop in Bucheben is the board’s place to stock up. Bring plenty of water and a bowl for the steep climb.",
+      dogNotes: "Rauris has no lead order of its own, but from just above the car park the walk is in the outer zone of the Hohe Tauern National Park, where the Salzburg national park law requires a lead (S.NPG § 7 Abs. 2 Z 15). Keep your dog on a lead for the whole walk and carry a muzzle (ORMA’s standard for Land Salzburg). In Salzburg hunting grounds a dog may not roam free (Jagdgesetz § 101), and a dog found hunting away from houses, roads and paths may be killed (Jagdgesetz § 102).",
+      tips: "Start at the Steinalm/Feldereralm car park above Bucheben: about 6.7 km there and back with 621 m of climb, about 4 h. The board lists it from May to November. The Steinalm makes a shorter turning point.",
+      sourceLinks: [
+        { label: "Tourismusverband Raurisertal on Outdooractive, Rauris: Bucheben-Steinalm-Steinbockalm-Feldereralm Nr. 20", url: "https://www.outdooractive.com/de/r/1508121" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.157016, lng: 12.967157, label: "The Steinalm/Feldereralm car park (free) above the Frohnwirt in Bucheben, Rauris, the published start" },
+      desc: "A steep national-park walk from Bucheben in the Raurisertal up path 20 past the Steinalm to the Feldereralm plateau, with a view over Rauris to the Hochkönig, and back the same way. About 6.7 km, 4 h."
     }
   };
 

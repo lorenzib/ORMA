@@ -2033,6 +2033,21 @@
       }
     },
     {
+      "id": "bramberg-smaragdweg-habachtal",
+      "approvedReviewId": "orma-route-map-bramberg-smaragdweg-habachtal",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bramberg-smaragdweg-habachtal-route-map.jpg",
+        "heroImage": "images/trails/bramberg-smaragdweg-habachtal-route-map.jpg",
+        "imageAlt": "Route map of The Smaragdweg up the Habachtal to the Moa Alm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "breggia-gole-castel-san-pietro-morbio",
       "approvedReviewId": "mapillary-breggia-gole-castel-san-pietro-morbio-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",
@@ -6242,6 +6257,21 @@
       }
     },
     {
+      "id": "krimml-finkau-leitenkammerklamm-plattenkogel",
+      "approvedReviewId": "orma-route-map-krimml-finkau-leitenkammerklamm-plattenkogel",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/krimml-finkau-leitenkammerklamm-plattenkogel-route-map.jpg",
+        "heroImage": "images/trails/krimml-finkau-leitenkammerklamm-plattenkogel-route-map.jpg",
+        "imageAlt": "Route map of From the Finkau through the Leitenkammerklamm to the Plattenkogel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "kronplatz-attraverso-il-sentiero-panoramico-a-brunico",
       "approvedReviewId": "mapillary-kronplatz-attraverso-il-sentiero-panoramico-a-brunico-on-route",
       "approvedAt": "2026-10-28T18:00:00.000Z",
@@ -8171,6 +8201,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-03-Eingang_Vorhof.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "neukirchen-trattenbachtal-trattenbachalm",
+      "approvedReviewId": "orma-route-map-neukirchen-trattenbachtal-trattenbachalm",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/neukirchen-trattenbachtal-trattenbachalm-route-map.jpg",
+        "heroImage": "images/trails/neukirchen-trattenbachtal-trattenbachalm-route-map.jpg",
+        "imageAlt": "Route map of Up the Trattenbachtal to the Trattenbachalm from the Gasthof Rechtegg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -14005,6 +14050,21 @@
       }
     },
     {
+      "id": "rauris-bucheben-steinalm-feldereralm",
+      "approvedReviewId": "orma-route-map-rauris-bucheben-steinalm-feldereralm",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/rauris-bucheben-steinalm-feldereralm-route-map.jpg",
+        "heroImage": "images/trails/rauris-bucheben-steinalm-feldereralm-route-map.jpg",
+        "imageAlt": "Route map of Path 20 from Bucheben to the Steinalm and the Feldereralm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "rendena-ciclabile-javre-dare-vigo-pelugo",
       "approvedReviewId": "commons-rendena-ciclabile-javre-dare-vigo-pelugo-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -18705,6 +18765,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=318210066322105",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-neukirchen-rechtegg-steineralm",
+      "approvedReviewId": "orma-route-map-winter-neukirchen-rechtegg-steineralm",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-neukirchen-rechtegg-steineralm-route-map.jpg",
+        "heroImage": "images/trails/winter-neukirchen-rechtegg-steineralm-route-map.jpg",
+        "imageAlt": "Route map of Winter walk from the Rechtegg to the Steineralm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "winter-neukirchen-siggen-hopffeldboden",
+      "approvedReviewId": "orma-route-map-winter-neukirchen-siggen-hopffeldboden",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-neukirchen-siggen-hopffeldboden-route-map.jpg",
+        "heroImage": "images/trails/winter-neukirchen-siggen-hopffeldboden-route-map.jpg",
+        "imageAlt": "Route map of The Obersulzbach winter path from the Gasthof Siggen to the Hopffeldboden: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

@@ -5138,6 +5138,36 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "neukirchen-trattenbachtal-trattenbachalm": {
+      "name": "Up the Trattenbachtal to the Trattenbachalm from the Gasthof Rechtegg",
+      "slug": "trattenbachtal-trattenbachalm-neukirchen",
+      "gloss": "a quiet side-valley walk from the Gasthof Rechtegg above Neukirchen along the broad alp road into the Trattenbachtal, past the Sonntagalm and over the stream to the Trattenbach Grundalm, on up to the Trattenbachalm under the Kitzbühel Alps, and back the same way"
+    },
+    "bramberg-smaragdweg-habachtal": {
+      "name": "The Smaragdweg up the Habachtal to the Moa Alm",
+      "slug": "smaragdweg-habachtal-bramberg",
+      "gloss": "a themed walk from the Habachtal car park above Bramberg up the emerald trail beside the rushing Habach, through the spring-fed “Quellenreich” and past a viewing platform in the stream, over grazed alm meadows by the Enzianhütte and the Alpenrose, where you can pan for emeralds, to the Moa Alm in the national park, and back the same way"
+    },
+    "winter-neukirchen-siggen-hopffeldboden": {
+      "name": "The Obersulzbach winter path from the Gasthof Siggen to the Hopffeldboden",
+      "slug": "obersulzbach-winterweg-siggen-hopffeldboden",
+      "gloss": "a gentle winter walk from the Gasthof Siggen at the mouth of the Obersulzbachtal along the prepared winter path towards the Blausee, then left beside the sled run through the quiet snowy woods up to the Hopffeldboden, and back the same way"
+    },
+    "winter-neukirchen-rechtegg-steineralm": {
+      "name": "Winter walk from the Rechtegg to the Steineralm",
+      "slug": "winterwanderung-rechtegg-steineralm",
+      "gloss": "a winter walk from the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg along a snowy forest road, past the little Taubensteinkapelle and up the valley to the Steineralm, with views of the Venediger peaks, and back the same way"
+    },
+    "krimml-finkau-leitenkammerklamm-plattenkogel": {
+      "name": "From the Finkau through the Leitenkammerklamm to the Plattenkogel",
+      "slug": "finkau-leitenkammerklamm-plattenkogel",
+      "gloss": "a national-park mountain walk from the Gasthof Finkau in the Wildgerlostal along a well-made path to the viewing pulpits over the roaring Leitenkammerklamm gorge, up the step to the Trisslalm in the trough of the Wildgerlostal, and on path 542 to the top of the Plattenkogel above Königsleiten and the Salzach valley, and back the same way"
+    },
+    "rauris-bucheben-steinalm-feldereralm": {
+      "name": "Path 20 from Bucheben to the Steinalm and the Feldereralm",
+      "slug": "bucheben-steinalm-feldereralm-rauris",
+      "gloss": "a steep alm walk from the Steinalm–Feldereralm car park above Bucheben in the Raurisertal up path 20 through woods and over alm meadows to the Steinalm and on to the Feldereralm plateau at 1,688 m, with a wide view over Rauris to the Hochkönig, and back the same way"
     }
   }
 }
