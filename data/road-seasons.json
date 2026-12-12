@@ -405,6 +405,11 @@
       "roads": [
         "siou-blanc-forest-road"
       ]
+    },
+    "camonica-val-grande-vezza": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
     }
   },
   "checked": [

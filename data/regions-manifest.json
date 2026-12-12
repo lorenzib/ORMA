@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T19:15:32.856Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
-      "trails": "data/regions/dolomites-trails.js?v=c298fa48986d",
+      "trails": "data/regions/dolomites-trails.js?v=aa0bf9913d67",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -700,8 +700,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 51,
-      "trails": "data/regions/lombardy-trails.js?v=08cc14664940",
+      "trailCount": 59,
+      "trails": "data/regions/lombardy-trails.js?v=7303bb2bdfa5",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=d1c25e423324",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=54bbab5636a2",
@@ -753,7 +753,15 @@
         "valtellina-alpe-federia": "data/trail-details/valtellina-alpe-federia.js?v=598dc4aa1ca7",
         "valtellina-troi-da-li-tea": "data/trail-details/valtellina-troi-da-li-tea.js?v=7eab7de21936",
         "valtellina-val-zebru-baite-campo": "data/trail-details/valtellina-val-zebru-baite-campo.js?v=f6a2881c73c2",
-        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=a128325a8d22"
+        "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=a128325a8d22",
+        "iseo-sarnico-croce-predore": "data/trail-details/iseo-sarnico-croce-predore.js?v=7184a98821c4",
+        "altogarda-alveo-lago-bondo": "data/trail-details/altogarda-alveo-lago-bondo.js?v=97c5eb1f2001",
+        "il-val-sanguigno-rifugio-gianpace": "data/trail-details/il-val-sanguigno-rifugio-gianpace.js?v=e9d142d76ad1",
+        "camonica-rifugio-baita-fontaneto": "data/trail-details/camonica-rifugio-baita-fontaneto.js?v=0505c3416aa0",
+        "camonica-val-grande-vezza": "data/trail-details/camonica-val-grande-vezza.js?v=2c770be910b8",
+        "camonica-sentiero-dei-cervi-dosso-turicla": "data/trail-details/camonica-sentiero-dei-cervi-dosso-turicla.js?v=5ac3e2422e47",
+        "altogarda-pini-silvestri-armo": "data/trail-details/altogarda-pini-silvestri-armo.js?v=1277c7c0a526",
+        "lecco-curone-sant-ambrogio-al-monte": "data/trail-details/lecco-curone-sant-ambrogio-al-monte.js?v=4bde24fd4f01"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -2007,6 +2015,14 @@
     "valtellina-troi-da-li-tea": "lombardy",
     "valtellina-val-zebru-baite-campo": "lombardy",
     "valtellina-val-di-rezzalo-san-bernardo": "lombardy",
+    "iseo-sarnico-croce-predore": "lombardy",
+    "altogarda-alveo-lago-bondo": "lombardy",
+    "il-val-sanguigno-rifugio-gianpace": "lombardy",
+    "camonica-rifugio-baita-fontaneto": "lombardy",
+    "camonica-val-grande-vezza": "lombardy",
+    "camonica-sentiero-dei-cervi-dosso-turicla": "lombardy",
+    "altogarda-pini-silvestri-armo": "lombardy",
+    "lecco-curone-sant-ambrogio-al-monte": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -3580,6 +3596,14 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "iseo-sarnico-croce-predore": "sarnico-croce-di-predore-path-701",
+    "altogarda-alveo-lago-bondo": "bondo-lake-bed-loop-pertica-vesio",
+    "il-val-sanguigno-rifugio-gianpace": "val-sanguigno-rifugio-gianpace",
+    "camonica-rifugio-baita-fontaneto": "campolaro-rifugio-baita-fontaneto",
+    "camonica-val-grande-vezza": "vezza-doglio-val-grande-caret",
+    "camonica-sentiero-dei-cervi-dosso-turicla": "sentiero-dei-cervi-mola-dosso-turicla",
+    "altogarda-pini-silvestri-armo": "armo-scots-pines-messane-meadows",
+    "lecco-curone-sant-ambrogio-al-monte": "valle-del-curone-loop-sant-ambrogio",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4751,14 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "sarnico-croce-di-predore-path-701": "iseo-sarnico-croce-predore",
+    "bondo-lake-bed-loop-pertica-vesio": "altogarda-alveo-lago-bondo",
+    "val-sanguigno-rifugio-gianpace": "il-val-sanguigno-rifugio-gianpace",
+    "campolaro-rifugio-baita-fontaneto": "camonica-rifugio-baita-fontaneto",
+    "vezza-doglio-val-grande-caret": "camonica-val-grande-vezza",
+    "sentiero-dei-cervi-mola-dosso-turicla": "camonica-sentiero-dei-cervi-dosso-turicla",
+    "armo-scots-pines-messane-meadows": "altogarda-pini-silvestri-armo",
+    "valle-del-curone-loop-sant-ambrogio": "lecco-curone-sant-ambrogio-al-monte",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

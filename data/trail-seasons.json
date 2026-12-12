@@ -485,6 +485,50 @@
         }
       }
     },
+    "altogarda-alveo-lago-bondo": {
+      "highPoint": 715,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Parco Alto Garda Bresciano on Outdooractive, Alveo Lago di Bondo - escursione a piedi: periodo consigliato da gennaio a dicembre",
+          "url": "https://www.outdooractive.com/it/r/806982617",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "altogarda-pini-silvestri-armo": {
+      "highPoint": 1145,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Parco Alto Garda Bresciano on Outdooractive, I pini silvestri di Armo: periodo consigliato da marzo a ottobre",
+          "url": "https://www.outdooractive.com/it/r/805952482",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
       "highPoint": 1081,
       "snow": {
@@ -2164,6 +2208,64 @@
         ],
         "likelihood": "possible",
         "highPoint": 1512
+      }
+    },
+    "camonica-rifugio-baita-fontaneto": {
+      "highPoint": 1485,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Turismo Valle Camonica on Outdooractive, Rifugio Baita Fontaneto: periodo consigliato da aprile a ottobre",
+          "url": "https://www.outdooractive.com/it/r/293447611",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "camonica-sentiero-dei-cervi-dosso-turicla": {
+      "highPoint": 1831,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Turismo Valle Camonica on Outdooractive, Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla: periodo consigliato da aprile a ottobre",
+          "url": "https://www.outdooractive.com/it/r/293391415",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "camonica-val-grande-vezza": {
+      "highPoint": 1735,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Turismo Valle Camonica on Outdooractive, Sentiero n.102 - Val Grande: periodo consigliato da marzo a ottobre",
+          "url": "https://www.outdooractive.com/it/r/293434249",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "campiglio-bissina-passo-campo": {
@@ -5692,6 +5794,18 @@
         }
       }
     },
+    "il-val-sanguigno-rifugio-gianpace": {
+      "highPoint": 1399,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1399
+      }
+    },
     "imagna-la-passata-brumano": {
       "highPoint": 1224,
       "snow": {
@@ -5800,6 +5914,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "iseo-sarnico-croce-predore": {
+      "highPoint": 952,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 952
       }
     },
     "isera-sat-o642-malga-somator": {
@@ -6551,6 +6677,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 454
+      }
+    },
+    "lecco-curone-sant-ambrogio-al-monte": {
+      "highPoint": 472,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "in-Lombardia, Parco del Curone: periodo Primavera / Estate / Autunno / Inverno",
+          "url": "https://www.in-lombardia.it/itinerari/parco-del-curone",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "lecco-valgreghentino-monte-di-brianza": {

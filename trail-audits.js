@@ -117898,6 +117898,552 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'iseo-sarnico-croce-predore': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // Visit Lake Iseo on Outdooractive: “Trekking da Sarnico alla Croce di Predore”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, which stops at the Croce di Predore: 11.6 km, 756 m up and down, about 5 h 30 measured by ORMA (DIN 33466 on the published figures). Communes: Sarnico and Viadanica (no dog rule beyond Sarnico’s rule for its town parks, not on the line) and a short stretch of Predore outside its built-up area (Art. 44: lead only inside it): national rule. No park, reserve or Natura 2000 site. Roads: about 1.1 km of lanes (Via Faletto, Via Sentiero della Forchella; 10%), a crossing of the SS469 in Sarnico; the rest forest track (the Tagliafuoco) and path. OSM marks about 1.8 km each way of path 701 mountain_hiking (T2): caution line. Board grade Media. High point 924 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sarnico – La Forcella – Colle Cambline – Croce di Predore (Sarnico, Viadanica and Predore, Lake Iseo)",
+      distance: 11.6,
+      elevation: 756,
+      hours: '5.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Visit Lake Iseo publishes this walk one way on Outdooractive, from Sarnico to the Croce di Predore (5.8 km, 700 m up and 56 m down, 2 h 30). ORMA draws it there and back on the same way: 11.6 km with 756 m up and 756 m down. The time, about 5 h 30, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Via Faletto by the post office in Sarnico, where there is plenty of parking, the start Visit Lake Iseo gives.",
+        "sequence": "Walk up Via Faletto. At its end keep right on the TPC signs; back on the asphalt road, keep left and take the path to La Forcella, a balcony over Lake Iseo. Cross the road and take path 701 uphill. After a few bends the path runs through the wood to a mule track, the Tagliafuoco, which leads to the Colle Cambline. Here turn right, still on path 701: it crosses an old bird-catching roccolo and goes on through the wood to an asphalt road. Go right across the meadow and in a few minutes you reach the top and the Croce di Predore, with a view over the lake, the Torbiere del Sebino and the mountains round about. Come back the same way.",
+        "switches": "Via Faletto and the TPC signs; the path to La Forcella; across the road onto path 701; the Tagliafuoco mule track to the Colle Cambline; right on 701 past the roccolo; right across the meadow to the Croce di Predore; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Lake Iseo, Trekking da Sarnico alla Croce di Predore (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/57910061",
+            "authority": "Visit Lake Iseo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of path 701 or the Tagliafuoco track in the wood, or the Croce di Predore with its view over Lake Iseo): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.8 km from Via Faletto by the post office in Sarnico, as Visit Lake Iseo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 11.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Sarnico, follow the TPC signs to La Forcella, then CAI path 701 by the Colle Cambline to the Croce di Predore, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.8 km, 700 m up and 56 m down, 2 h 30, between 202 m and 924 m (Visit Lake Iseo on Outdooractive). There and back on the same way: 11.6 km, 756 m up and 756 m down; about 5 h 30 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Lake Iseo on Outdooractive, “Trekking da Sarnico alla Croce di Predore” (its tour page, with figures and line)",
+          "Comuni di Sarnico and Viadanica: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Comune di Sarnico: the only dog rule is in the Regolamento per l’uso dei parchi pubblici comunali (DCC 3/2015, updated DCC 35/2018, Art. 4), for the town’s parks, which the walk does not enter",
+          "Comune di Predore, Regolamento di Polizia Comunale (DCC n. 10 of 29 March 2005), Art. 44: the lead is required on public streets and areas but not outside the built-up area, where the walk’s short Predore stretch lies",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Sarnico, Viadanica and Predore; no park, reserve or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km each way of path 701 is mountain path (T2 on OSM): keep your dog close on the steep, stony stretches on the way down","A long day: 11.6 km and 756 m up and down in all. Turn back at the Colle Cambline if your dog tires","The first stretch climbs on lanes in Sarnico and crosses a road at La Forcella: keep your dog on the lead there"],
+      terrainType: "Village lanes, forest track and mountain path",
+      shadeDescription: "Mostly in the wood above La Forcella; the lanes in Sarnico and the summit meadow are open.",
+      terrainDescription: "A long climb from the lakeside town of Sarnico to the cross on top of the hill between Lake Iseo and the Valle di Adrara: lanes up to La Forcella, a balcony over the lower lake, then path 701 through the woods, the wide Tagliafuoco mule track to the Colle Cambline, an old roccolo and a last meadow up to the Corno Buco and the Croce di Predore, with views over the lake, the Torbiere del Sebino and the mountains round about.",
+      waterDescription: "There is no fountain on the path: carry plenty of water and a bowl for your dog. The Baita Pompiano near the path is open only at weekends.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Start at the post office in Sarnico: 5.8 km one way with 700 m up, as Visit Lake Iseo lists, and the same way back, about 5 h 30 in all by ORMA’s estimate. Best in spring and autumn; in summer start early. La Forcella makes a shorter goal.",
+      sourceLinks: [
+        { label: "Visit Lake Iseo on Outdooractive, Trekking da Sarnico alla Croce di Predore", url: "https://www.outdooractive.com/it/r/57910061" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.670886, lng: 9.96263, label: "Via Faletto by the post office in Sarnico, the published start" },
+      desc: "A long climb from Sarnico by the TPC signs and path 701, through the woods past La Forcella and the Colle Cambline, to the Croce di Predore with its view over Lake Iseo, and back the same way. 11.6 km, about 5 h 30."
+    },
+    'altogarda-alveo-lago-bondo': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // the Comunità Montana Parco Alto Garda Bresciano on Outdooractive: “Alveo Lago di Bondo - escursione a piedi”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tremosine sul Garda (no dog rule found online: national rule). The whole loop is in the Parco Alto Garda Bresciano (its faunistic regulation has no rule for walkers’ dogs) and the ZPS IT2070402 Alto Garda Bresciano; about 250 m touch the SIC IT2070022 Corno della Marogna (park SIC rules art. 22: dogs on a lead), and about 2 km cross the Riserva naturale regionale Valle di Bondo (DCR III/1903 of 5 February 1985), whose plan publishes no dog rule online. Roads: about 2.35 km on the quiet asphalt Via Tremalzo and Via Dalvra (39%, unclassified; the board counts 45% asphalt), 20 m beside the Via Orsino; the rest farm track and path. OSM sac_scale hiking or none; board T1. Board months all year. Photo: no photo on the line (Commons, Mapillary only road dashcams); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pertica – Valle di Bondo – Val d’Egoi (Tremosine sul Garda, Parco Alto Garda Bresciano)",
+      distance: 6,
+      elevation: 71,
+      hours: '1.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park publishes it: out on the road along the valley and back by the farm tracks round the lake bed and over the moraine.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park and picnic area at Pertica, above Vesio di Tremosine on the road to Passo Nota, by the Bicigrill, the start the park gives; the bus stop in Vesio is about 10 minutes’ walk away.",
+        "sequence": "Walk downhill on the road towards Passo Nota until you pass an old lime kiln (calchera) on the right. Where the valley narrows, at the gradient sign, take a dirt track back on the left among the trees. Soon cross the stream bed, and at the next junction go left towards Vesio. Cross a small bridge at Val d’Egoi and take the dirt road on the left past a cowshed. At the next two crossroads keep right among the meadows and fields, then climb a short way to the top of the moraine that closes the valley, and follow it along its highest part, turning left as soon as the road becomes asphalt, back to the Pertica car park.",
+        "switches": "The road towards Passo Nota past the lime kiln; left onto the dirt track at the gradient sign; across the stream bed and left towards Vesio; the bridge at Val d’Egoi and the dirt road past the cowshed; right at the next two crossroads; up onto the moraine and left back to Pertica.",
+        "sources": [
+          {
+            "label": "Parco Alto Garda Bresciano, Alveo Lago di Bondo - escursione a piedi (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/806982617",
+            "authority": "Comunità Montana Parco Alto Garda Bresciano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a spring-to-autumn photo of the Bondo lake bed or the farm tracks round it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The car park at Pertica above Vesio di Tremosine, by the Bicigrill, as the Comunità Montana Parco Alto Garda Bresciano on Outdooractive publishes it; the stored line is drawn on 19 OSM ways along the published line, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The park gives no path numbers: from Pertica follow the road towards Passo Nota, then the farm tracks round the lake bed by Val d’Egoi and back over the moraine.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6 km, 71 m up and down, 1 h 35, between 631 m and 680 m (Parco Alto Garda Bresciano on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Comunità Montana Parco Alto Garda Bresciano on Outdooractive, “Alveo Lago di Bondo - escursione a piedi” (its tour page, with figures and line)",
+          "Comune di Tremosine sul Garda: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Parco Alto Garda Bresciano, Norme tecniche dei SIC (Monte Cas – Punta Corlor, Cima Comer, Valvestino, Corno della Marogna), Art. 22: dogs on a lead and closely watched; about 250 m of the loop in SIC IT2070022 Corno della Marogna",
+          "Parco Alto Garda Bresciano, Regolamento faunistico (Assemblea n. 11 of 1 July 2019), Art. 9: only the training of dogs and their use for hunting are banned in the Parco Naturale; no rule for walkers’ dogs",
+          "Riserva naturale regionale Valle di Bondo (DCR III/1903 of 5 February 1985), managed by the Comunità Montana Parco Alto Garda Bresciano: no reserve plan or dog rule published online (Regione Lombardia reserve-planning list and the managing body’s regulations checked 11 Dec 2026)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Tremosine for the whole line; Parco Alto Garda Bresciano and ZPS IT2070402 throughout, the Riserva Valle di Bondo for about 2 km, SIC IT2070022 for about 250 m",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km is on the quiet asphalt road towards Passo Nota, where cars occasionally pass, as the park warns: keep your dog on the lead there","Take care by the streams and on stony or limestone ground, slippery after rain","The loop crosses the Valle di Bondo nature reserve and the park’s Natura 2000 site: keep your dog on the tracks and on the lead near grazing animals"],
+      terrainType: "Quiet asphalt road, farm tracks and path",
+      shadeDescription: "Partly shaded by woods along the tracks; the road and the meadows of the lake bed are open.",
+      terrainDescription: "An easy, almost flat loop in the wide Valle di Bondo north of Vesio, in the Parco Alto Garda Bresciano: along the bed of a vanished glacial lake, which still fills for a while after heavy rain, between meadows, woods and fields, over limestone ground, alluvial flats, moraines and streams, past an old lime kiln and traces of the First World War, with views to the slopes of Monte Nota and the Corno della Marogna.",
+      waterDescription: "Streams cross the valley; the Bicigrill at Pertica serves food and drink at the start and end. Bring water and a bowl for your dog in summer.",
+      dogNotes: "Keep your dog on a lead through the valley: it lies in the Parco Alto Garda Bresciano and the Valle di Bondo nature reserve, and the park’s Natura 2000 rules ask for dogs on a lead where the loop touches the Corno della Marogna site. Tremosine publishes no rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Park at Pertica above Vesio: 6 km with 71 m of climb, 1 h 35 as the park lists. Good all year at about 650 m; in summer the morning is cooler. Bring binoculars: the views from Pertica and along the valley are wide.",
+      sourceLinks: [
+        { label: "Parco Alto Garda Bresciano on Outdooractive, Alveo Lago di Bondo - escursione a piedi", url: "https://www.outdooractive.com/it/r/806982617" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.794116, lng: 10.748082, label: "The car park at Pertica above Vesio di Tremosine, by the Bicigrill, the published start" },
+      desc: "An easy, almost flat loop from Pertica above Vesio di Tremosine round the bed of the vanished lake of Bondo, on a quiet road and farm tracks between meadows and woods. 6 km, about 1 h 35."
+    },
+    'il-val-sanguigno-rifugio-gianpace': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Val Sanguigno e il Rifugio Gianpace”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the portal’s one-way GPX, which stops at the hut: 5.8 km, 360 m up and down, about 2 h 40 measured by ORMA (DIN 33466 on the published figures; the page gives only the climb). Commune: Valgoglio (no dog rule found online: national rule). Parco delle Orobie Bergamasche and ZPS IT2060401 along most of the line: no visitor rule on dogs. Roads: about 0.4 km of service road and lane at the power station; the rest mule track and path. OSM marks about 2.6 km each way mountain_hiking (T2): caution line. Contributor VisitBergamo.net. Between about 975 m and 1,340 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Centrale di Aviasco – Val Sanguigno – Rifugio Gianpace (Valgoglio, Alta Val Seriana, Parco delle Orobie Bergamasche)",
+      distance: 5.8,
+      elevation: 360,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "in-Lombardia publishes this walk one way, from the Aviasco power station to the Rifugio Gianpace (2.9 km, 360 m up, 1 h 30). ORMA draws it there and back on the same way: 5.8 km with 360 m up and 360 m down. The time, about 2 h 40, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Aviasco hydroelectric power station (Centrale Enel di Valgoglio), reached by the road up from Gromo to Valgoglio, the start the portal gives.",
+        "sequence": "The path starts on the left of the power station, crossing a small concrete bridge over the rushing Goglio stream. Into the thick of the wood the path quickly steepens. Soon it meets the Sanguigno stream, which with a wide bend to the left keeps you company along the mule track with its falls, cascades and clear pools. Climb on through the steep stretches of mule track and the beech woods of the Val Sanguigno to the stone walls of the Rifugio Gianpace, where the published walk ends. Come back the same way.",
+        "switches": "The path on the left of the Aviasco power station over the Goglio bridge; up through the wood to the Sanguigno stream; the mule track and beech woods up the Val Sanguigno to the Rifugio Gianpace; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Lake Iseo, Val Sanguigno e il Rifugio Gianpace (Outdooractive tour)",
+            "url": "https://www.in-lombardia.it/itinerari/val-sanguigno-e-il-rifugio-gianpace",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer or autumn photo of the mule track and beech wood up the Val Sanguigno, or the Rifugio Gianpace): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The car park of the Aviasco power station (Centrale Enel) above Valgoglio, as in-Lombardia, the official tourism portal of Regione Lombardia publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The portal gives no path number: from the Aviasco power station follow the path into the Val Sanguigno up to the Rifugio Gianpace, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.9 km, 360 m up, 1 h 30 (in-Lombardia). Between about 975 m at the power station and 1,340 m at the hut. There and back on the same way: 5.8 km, 360 m up and 360 m down; about 2 h 40 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Lake Iseo on Outdooractive, “Val Sanguigno e il Rifugio Gianpace” (its tour page, with figures and line)",
+          "Comune di Valgoglio: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Valgoglio for the whole line; Parco delle Orobie Bergamasche and ZPS IT2060401 along most of it",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost the whole way, about 2.6 km each way, is mountain path (T2 on OSM) with steep stretches: keep your dog close on the way down","The path runs beside the Sanguigno stream and its pools: keep your dog away from the fast water and the falls","Wet roots and stones are slippery after rain"],
+      terrainType: "Mule track and mountain path",
+      shadeDescription: "Almost all in beech and mixed wood along the stream.",
+      terrainDescription: "A steep mountain path up the wild Val Sanguigno in the Alta Val Seriana, one of the richest corners of the Orobie park, famous for the deep red of its autumn colours: from the stone power station of Aviasco, the first in the world to use the waters of Lago Nero with a 1,000 m drop, over the Goglio stream and up the mule track beside the falls and clear pools of the Sanguigno, through beech woods, to the stone Rifugio Gianpace.",
+      waterDescription: "The Goglio and Sanguigno streams run beside the path, but they are fast: fill a bowl at a calm spot. The Rifugio Gianpace has no guaranteed service: bring water.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Drive up from Gromo to the Aviasco power station: 2.9 km one way with 360 m up, 1 h 30 as the portal lists, and the same way back, about 2 h 40 in all by ORMA’s estimate. Come in October for the red leaves that give the valley its name.",
+      sourceLinks: [
+        { label: "Visit Lake Iseo on Outdooractive, Val Sanguigno e il Rifugio Gianpace", url: "https://www.in-lombardia.it/itinerari/val-sanguigno-e-il-rifugio-gianpace" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.975058, lng: 9.898752, label: "The car park of the Aviasco power station (Centrale Enel) above Valgoglio, the published start" },
+      desc: "A steep mule track from the Aviasco power station above Valgoglio up the wild Val Sanguigno, beside the falls of its stream and through beech woods, to the Rifugio Gianpace, and back the same way. 5.8 km, about 2 h 40."
+    },
+    'camonica-rifugio-baita-fontaneto': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // Turismo Valle Camonica on Outdooractive: “Rifugio Baita Fontaneto”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, which stops at the hut (the page lists it as a walk to the Rifugio; its line ends 1 km from the start): 5.8 km, 122 m up and down, about 1 h 45 measured by ORMA (DIN 33466 on the published figures). Commune: Bienno (formerly Prestine; dog regulation 2013, art. 3: lead of at most 1.5 m in places of pedestrian transit, muzzle carried). The whole line is in the Parco regionale dell’Adamello, whose 2026 leaflet requires dogs on a lead in the park; no Natura 2000 site. Roads: about 0.45 km of lanes through Campolaro (16%); no tertiary road; the rest gravel track. OSM sac_scale none. Board months April to October. Between 1,386 m and 1,449 m. Photo: none within 30 m (Commons, Mapillary); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campolaro – Rifugio Baita Fontaneto (Bienno, formerly Prestine, Valle Camonica, Parco dell’Adamello)",
+      distance: 5.8,
+      elevation: 122,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Camonica publishes this walk one way on Outdooractive, from Campolaro to the Rifugio Baita Fontaneto (2.9 km, 60 m up and 62 m down, 55 min). ORMA draws it there and back on the same way: 5.8 km with 122 m up and 122 m down. The time, about 1 h 45, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Campolaro, on the SP345 road from Bienno to Passo del Crocedomini, the start Turismo Valle Camonica gives.",
+        "sequence": "Walk through the small hamlet and take CAI path 785, which crosses the Valle di Campolaro stream and runs on a gravel track, completely flat, through the wood to the Rifugio Baita Fontaneto, run by CAI Palazzolo, with its alpine botanical garden. Come back the same way.",
+        "switches": "Through the hamlet of Campolaro; CAI path 785 across the Valle di Campolaro stream; the flat gravel track to the Rifugio Baita Fontaneto; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Camonica, Rifugio Baita Fontaneto (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/293447611",
+            "authority": "Turismo Valle Camonica (Comunità Montana di Valle Camonica)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the gravel track of path 785 or the Rifugio Baita Fontaneto): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Campolaro on the SP345 Crocedomini road above Bienno, as Turismo Valle Camonica on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Campolaro, follow CAI paths 790 and 785 to the Rifugio Baita Fontaneto, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.9 km, 60 m up and 62 m down, 55 min, between 1,386 m and 1,449 m (Turismo Valle Camonica on Outdooractive). There and back on the same way: 5.8 km, 122 m up and 122 m down; about 1 h 45 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Camonica on Outdooractive, “Rifugio Baita Fontaneto” (its tour page, with figures and line)",
+          "Parco dell’Adamello (Comunità Montana di Valle Camonica), 2026 park leaflet: “Nel Parco Adamello è obbligatorio tenere i cani al guinzaglio” (dogs must be kept on a lead in the park)",
+          "Comune di Bienno (into which Prestine has merged), Regolamento comunale per la conduzione dei cani (DCC n. 8 of 25 March 2013), Art. 3: a lead of at most 1.5 m on pavements, streets, squares and other places of pedestrian transit, and a muzzle always carried; elsewhere a dog may be off the lead only under close control",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Prestine (now Bienno) for the whole line; Parco dell’Adamello throughout; no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start runs through the hamlet on lanes near the Crocedomini road: keep your dog on the lead there","Cows may graze near the hut in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Village lane and gravel track",
+      shadeDescription: "Mostly in the wood along the track; the hamlet and the hut’s clearing are open.",
+      terrainDescription: "An easy, flat walk at about 1,400 m in the Adamello park above Bienno: from the hamlet of Campolaro on the road to the Crocedomini pass, across the Valle di Campolaro stream and along a gravel track through the wood to the Rifugio Baita Fontaneto, a CAI hut with a small alpine botanical garden.",
+      waterDescription: "The track crosses the Valle di Campolaro stream; the Rifugio Baita Fontaneto serves food and drink when open. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Adamello park asks for one throughout the park, and Bienno’s dog regulation (2013, art. 3) asks for a lead of at most 1.5 m through the hamlet and a muzzle always carried.",
+      tips: "Drive up the SP345 from Bienno or Breno to Campolaro: 2.9 km one way, almost flat, 55 min as Turismo Valle Camonica lists, and the same way back, about 1 h 45 in all by ORMA’s estimate. Look in on the hut’s alpine garden in summer.",
+      sourceLinks: [
+        { label: "Turismo Valle Camonica on Outdooractive, Rifugio Baita Fontaneto", url: "https://www.outdooractive.com/it/r/293447611" },
+        { label: "Parco dell’Adamello, 2026 park leaflet (PDF): dogs on a lead in the park", url: "https://www.parcoadamello.it/images/WEB%20DEF_Depli%203%20ante%20BUS%20NAVETTA%20Parco%20Adamello%202026.pdf" },
+        { label: "Comune di Bienno, Amministrazione trasparente, regolamenti (dog regulation 2013)", url: "https://www.comune.bienno.bs.it/Pages/amministrazione_trasparente_v3_0/?code=AT.10.20.20.20" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.913169, lng: 10.370537, label: "Campolaro on the SP345 Crocedomini road above Bienno, the published start" },
+      desc: "A flat walk from Campolaro on the Crocedomini road, across the stream on path 785, through the wood to the Rifugio Baita Fontaneto and its alpine garden in the Adamello park, and back the same way. 5.8 km, about 1 h 45."
+    },
+    'camonica-val-grande-vezza': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // Turismo Valle Camonica on Outdooractive: “Sentiero n.102 - Val Grande”, drawn there and back on 79 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, which stops at the church of Caret: 12.6 km, 620 m up and down, about 4 h 55 measured by ORMA (DIN 33466 on the published figures). Commune: Vezza d’Oglio (its regulations list has no dog rule; national rule). The upper two thirds of the line are in the Parco Nazionale dello Stelvio and ZPS IT2040044: D.g.r. X/5928/2016 keeps dogs out of park zones A and B except in the valley-floor areas and, from 15 July to 15 September, on signed paths, on a lead; built with the park’s seasonal dog window (dogRules stelvio-zones-a-b), like the Rifugio Bozzi, Val Malza and Case di Viso walks (owner, 23 Nov 2026). Roads: about 2.3 km of asphalt (the village lanes and the lower Val Grande road, unclassified; 36%), then cobbled and gravel forest road (track); no tertiary road. OSM sac_scale none. Board grade Facile; board months March to October. Between 1,063 m and 1,735 m. Photo: none within 30 m (Commons, Mapillary); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vezza d’Oglio – Cappella dell’Acqua Calda – Caret, Val Grande (Vezza d’Oglio, Parco Nazionale dello Stelvio)",
+      distance: 12.6,
+      elevation: 620,
+      hours: '4.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Camonica publishes this walk one way on Outdooractive, from Vezza d’Oglio to the church of Caret (6.3 km, 620 m up, 2 h 30). ORMA draws it there and back on the same way: 12.6 km with 620 m up and 620 m down. The time, about 4 h 55, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the main square of Vezza d’Oglio, near the bridge over the Torrente Val Grande, the start Turismo Valle Camonica gives.",
+        "sequence": "Leave the village, cross the road to the hamlet of Tu and take the agro-silvo-pastoral road up the Val Grande on the right bank of the stream: asphalt at first, then cobbled and gravel. It climbs steadily through the wood to the Cappella dell’Acqua Calda, where the roads from Tu and Grano meet. Go on along the road, flatter and flatter, into the heart of the Val Grande to the little church of Caret, where the published walk ends. Come back the same way.",
+        "switches": "Out of Vezza d’Oglio across the road to Tu; the Val Grande road (CAI 102) on the right bank of the stream; the Cappella dell’Acqua Calda; on to the church of Caret; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Camonica, Sentiero n.102 - Val Grande (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/293434249",
+            "authority": "Turismo Valle Camonica (Comunità Montana di Valle Camonica)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the cobbled Val Grande road or the church of Caret): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from The main square of Vezza d’Oglio by the bridge over the Val Grande stream, as Turismo Valle Camonica on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 79 OSM ways along the published line out and back, 12.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Vezza d’Oglio, follow CAI path 102 up the Val Grande road past the Cappella dell’Acqua Calda to the church of Caret, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.3 km, 620 m up, 2 h 30, between 1,063 m and 1,735 m (Turismo Valle Camonica on Outdooractive). There and back on the same way: 12.6 km, 620 m up and 620 m down; about 4 h 55 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Camonica on Outdooractive, “Sentiero n.102 - Val Grande” (its tour page, with figures and line)",
+          "Regione Lombardia, D.g.r. X/5928 of 30 November 2016, Allegato 1, section 4.9 (ZPS IT2040044 Parco Nazionale dello Stelvio): dogs are not to be brought into park zones A and B, except in the valley-floor areas and, from 15 July to 15 September, on signed paths, always on a lead",
+          "Comune di Vezza d’Oglio: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Vezza d’Oglio for the whole line; Parco Nazionale dello Stelvio and ZPS IT2040044 on the upper two thirds",
+          "OpenStreetMap ways along the board’s line (79 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead","The forest road is open to farm and authorised vehicles: keep your dog close when one passes","A long day: 12.6 km and 620 m up and down in all. The Cappella dell’Acqua Calda makes a shorter goal"],
+      terrainType: "Village lanes, paved and cobbled forest road",
+      shadeDescription: "About a third in wood on the lower road; the upper valley round Caret is open.",
+      terrainDescription: "A steady climb up the Val Grande above Vezza d’Oglio into the Stelvio National Park: from the village square on the asphalt and then cobbled agro-silvo-pastoral road along the stream, through the wood to the Cappella dell’Acqua Calda and on, flatter and flatter, into the wide heart of the valley at the little church of Caret, below the head of the valley and the Passo di Pietra Rossa.",
+      waterDescription: "The Val Grande stream runs beside the road, but it is fast: fill a bowl at a calm spot. There are no huts on the way: bring water.",
+      dogNotes: "The upper Val Grande is in the Stelvio National Park, inside the Natura 2000 site IT2040044, whose rules let dogs into zones A and B only on signed paths from 15 July to 15 September, on a lead: bring your dog only in those weeks and keep it on a lead the whole way. Vezza d’Oglio publishes no dog rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Start in Vezza d’Oglio: 6.3 km one way with 620 m up, 2 h 30 as Turismo Valle Camonica lists, and the same way back, about 4 h 55 in all by ORMA’s estimate. Come with your dog only between 15 July and 15 September. From Caret you can go on to the Bivacco Saverio Occhi and the Passo di Pietra Rossa.",
+      sourceLinks: [
+        { label: "Turismo Valle Camonica on Outdooractive, Sentiero n.102 - Val Grande", url: "https://www.outdooractive.com/it/r/293434249" },
+        { label: "Regione Lombardia, D.g.r. 30 novembre 2016 n. X/5928, Allegato 1: misure di conservazione dei siti Natura 2000 nel Parco Nazionale dello Stelvio (ZPS IT2040044)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/dgr-5928-2016-adozione-misure-conservazione-9-siti-rete-natura-200-nel-parco-dello-stelvio.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.240391, lng: 10.397552, label: "The main square of Vezza d’Oglio by the bridge over the Val Grande stream, the published start" },
+      desc: "A steady climb from Vezza d’Oglio up the paved and cobbled road of the Val Grande into the Stelvio National Park, to the little church of Caret, and back the same way. 12.6 km, about 4 h 55; dogs only from 15 July to 15 September."
+    },
+    'camonica-sentiero-dei-cervi-dosso-turicla': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // Turismo Valle Camonica on Outdooractive: “Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, which stops at the Dosso Turicla: 3.6 km, 161 m up and down, about 1 h 20 measured by ORMA (DIN 33466 on the published figures). The page gives this way back (“si ritorna al punto di partenza”) and suggests another down path 171 and the road; a suggested other way back is fine (owner, 11 Dec 2026). Commune: Edolo (its regulations list has no dog rule; national rule). No park, reserve or Natura 2000 site; the page’s “area di protezione faunistica” is a hunting-free area, not a dog rule. Roads: none (forest track and path). OSM sac_scale hiking. Board months April to October. Between 1,695 m and 1,833 m. Photo: none within 30 m (Commons, Mapillary); built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mola – Dosso Turicla (Edolo, Valle Camonica)",
+      distance: 3.6,
+      elevation: 161,
+      hours: '1.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Camonica publishes this walk one way on Outdooractive, from Mola to the Dosso Turicla (1.8 km, 160 m up and 1 m down, 1 h), and gives the way back to the start. ORMA draws it there and back on the same way: 3.6 km with 161 m up and 161 m down. The time, about 1 h 20, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little church at Mola, above Edolo, reached from the SS39 by Via Primavera and the road up to Mola, the start Turismo Valle Camonica gives.",
+        "sequence": "Take the military mule track, CAI path 171, which winds through a larch wood on a very gentle slope to the Dosso Turicla, where First World War anti-aircraft machine-gun posts can still be found. Come back the same way.",
+        "switches": "CAI path 171 from the church of Mola through the larch wood; the Dosso Turicla and its gun posts; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Camonica, Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/293391415",
+            "authority": "Turismo Valle Camonica (Comunità Montana di Valle Camonica)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the mule track through the larch wood or the gun posts on the Dosso Turicla): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from The little church at Mola above Edolo, as Turismo Valle Camonica on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Mola, follow CAI path 171, the Sentiero dei Cervi, to the Dosso Turicla, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.8 km, 160 m up and 1 m down, 1 h, between 1,695 m and 1,833 m (Turismo Valle Camonica on Outdooractive). There and back on the same way: 3.6 km, 161 m up and 161 m down; about 1 h 20 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Camonica on Outdooractive, “Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla” (its tour page, with figures and line)",
+          "Comune di Edolo: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Edolo for the whole line; no park, reserve or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Deer are often seen here: keep your dog on the lead so it does not chase them","Keep out of the old wartime posts, which may not be safe"],
+      terrainType: "Military mule track and path",
+      shadeDescription: "Mostly in the larch wood; the top of the Dosso Turicla is more open.",
+      terrainDescription: "A short, gentle walk at about 1,700–1,830 m above Edolo: a First World War military mule track winding through a larch wood, where deer are often seen in a protected wildlife area, to the Dosso Turicla and the remains of its anti-aircraft machine-gun posts.",
+      waterDescription: "There is no fountain on the path: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: deer live in the larch wood, which is a protected wildlife area. Edolo publishes no dog rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Drive up from Edolo to the church of Mola: 1.8 km one way with 160 m up, 1 h as Turismo Valle Camonica lists, and the same way back, about 1 h 20 in all by ORMA’s estimate. Go early or late in the day to see the deer. The board also suggests going down path 171 to the road back to Mola.",
+      sourceLinks: [
+        { label: "Turismo Valle Camonica on Outdooractive, Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla", url: "https://www.outdooractive.com/it/r/293391415" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.19762, lng: 10.303848, label: "The little church at Mola above Edolo, the published start" },
+      desc: "A gentle military mule track from the church of Mola above Edolo through a larch wood, where deer are often seen, to the First World War gun posts of the Dosso Turicla, and back the same way. 3.6 km, about 1 h 20."
+    },
+    'altogarda-pini-silvestri-armo': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // the Comunità Montana Parco Alto Garda Bresciano on Outdooractive: “I pini silvestri di Armo”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Valvestino (no dog rule found online: national rule). The whole loop is in the Parco Alto Garda Bresciano, the ZPS IT2070402 Alto Garda Bresciano and the SIC IT2070021 Valvestino: the park’s SIC rules (art. 22) ask for dogs on a lead and closely watched. Roads: about 0.5 km of village lanes in Armo (7%); the rest forest track and path. OSM sac_scale hiking; board T1 (Outdooractive files it under “sentiero alpinistico”, but its grade is T1, Facile). Board months March to October. Between 772 m and 1,144 m. Photo: the only photo (Armo mill) is from April, out of season; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Armo – Valle dell’Armarolo – Ponte Franato – Messane (Valvestino, Parco Alto Garda Bresciano)",
+      distance: 7.7,
+      elevation: 379,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park publishes it: up the Armarolo valley to the Ponte Franato and the Messane meadows, and back down through the woods to Armo.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small car park at the entrance to the village of Armo, in the Valvestino, reached from Gargnano by the SP9, the start the park gives.",
+        "sequence": "From the centre of Armo take the lane into the Armarolo valley, straight into the pine wood. Pass a mill and a waterfall, cross the stream on stone and wooden bridges and go on to the Ponte Franato (903 m), a sturdy First World War bridge. Here turn towards Messane, past a “cuel” cut into the rock and the farmhouses of Vott, up to the meadows of Messane (1,100 m), with a fine view over the peaks of the Valvestino. Go on past the malga, then down through a beech wood and back to Armo among the Scots pines.",
+        "switches": "The lane from Armo into the Armarolo valley; past the mill and the waterfall to the Ponte Franato; towards Messane past the cuel and the farmhouses of Vott; the Messane meadows and the malga; down through the beech wood and the pines to Armo.",
+        "sources": [
+          {
+            "label": "Parco Alto Garda Bresciano, I pini silvestri di Armo (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/805952482",
+            "authority": "Comunità Montana Parco Alto Garda Bresciano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Scots-pine wood or the Messane meadows on the loop, between May and October): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from The small car park at the entrance to Armo, in the Valvestino, as the Comunità Montana Parco Alto Garda Bresciano on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The park gives no path numbers: from Armo follow the Armarolo valley to the Ponte Franato, turn up to the Messane meadows, and come back down through the beech and pine woods to Armo.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7.7 km, 379 m up and down, 3 h 15, between 772 m and 1,144 m (Parco Alto Garda Bresciano on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Comunità Montana Parco Alto Garda Bresciano on Outdooractive, “I pini silvestri di Armo” (its tour page, with figures and line)",
+          "Parco Alto Garda Bresciano, Norme tecniche dei SIC (Monte Cas – Punta Corlor, Cima Comer, Valvestino, Corno della Marogna), Art. 22: dogs on a lead and closely watched; the whole loop in SIC IT2070021 Valvestino",
+          "Parco Alto Garda Bresciano, Regolamento faunistico (Assemblea n. 11 of 1 July 2019), Art. 9: only the training of dogs and their use for hunting are banned in the Parco Naturale; no rule for walkers’ dogs",
+          "Comune di Valvestino: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Valvestino for the whole line; Parco Alto Garda Bresciano, ZPS IT2070402 and SIC IT2070021 throughout",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses the Armarolo stream several times on small bridges and needs a sure step in the woods, slippery after rain","Cows may graze at the Messane malga in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Forest track, path and village lane",
+      shadeDescription: "Mostly in pine and beech wood; the Messane meadows are open.",
+      terrainDescription: "A loop of nature and history in the Valvestino: from the old village of Armo up the Armarolo valley among monumental Scots pines, some still marked by the old resin harvest, past a mill, a waterfall and stone and wooden bridges to the First World War Ponte Franato, then up to the grassy plateau of Messane with its scattered farmhouses and wide views, and back down through beech woods and pines.",
+      waterDescription: "The Armarolo stream runs beside the first half of the loop; bring water and a bowl for your dog for the climb to Messane, especially in summer.",
+      dogNotes: "Keep your dog on a lead and close by: the whole loop is in the Valvestino Natura 2000 site, whose rules ask for dogs on a lead and closely watched. Valvestino publishes no rule of its own; the national rule adds a lead of at most 1.5 m and a muzzle carried.",
+      tips: "Park at the entrance to Armo: 7.7 km with 379 m of climb, 3 h 15 as the park lists. Most beautiful in spring and autumn; stop on the Messane meadows, as the park suggests. Armo is also reached by bus from Gargnano.",
+      sourceLinks: [
+        { label: "Parco Alto Garda Bresciano on Outdooractive, I pini silvestri di Armo", url: "https://www.outdooractive.com/it/r/805952482" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.770653, lng: 10.593967, label: "The small car park at the entrance to Armo, in the Valvestino, the published start" },
+      desc: "A loop from Armo in the Valvestino up the Armarolo valley among monumental Scots pines, past a mill and a wartime bridge, to the panoramic Messane meadows, and back down through beech woods. 7.7 km, about 3 h 15."
+    },
+    'lecco-curone-sant-ambrogio-al-monte': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks, holds-lombardy-1: Visit Lake Iseo, Parco Alto Garda Bresciano, Turismo Valle Camonica and in-Lombardia walks, built with their route map).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Parco del Curone (Passeggiando nel Parco del Curone)”, drawn on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: La Valletta Brianza (the former communes of Rovagnate and Perego on the geoportal), inside the park, whose rules prevail. Park: Parco regionale di Montevecchia e della Valle del Curone for the whole loop (Regolamento di fruizione 2022, art. 4.1: a non-extendable lead of at most 1.5 m and a muzzle carried; art. 4.2: dogs out of streams, springs and ponds); ZSC IT2030006 Valle Santa Croce e Valle del Curone, managed by the park, no separate dog measure. Roads: about 1 km of quiet lanes (Via Malnido, Via Curone; 14%, unclassified and service); no tertiary road. OSM sac_scale hiking or none. Shares no more than 10% with the live Montevecchia loop from Cernusco station (lecco-cernusco-montevecchia-curone). A hill walk in the Brianza (about 300–450 m) in the park’s wooded valley, like the live Montevecchia walks. Board months all year. Photo: Mapillary has only signposts; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Ambrogio al Monte – Cascina Ratta – Valle del Curone – Galbusera (La Valletta Brianza and Perego, Parco di Montevecchia e della Valle del Curone)",
+      distance: 7.1,
+      elevation: 245,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the portal describes it: over the hill and down to the Curone, along the stream on path 1, and back up through the vineyards by the Galbusera farms.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park near the church of Sant’Ambrogio al Monte above Rovagnate (La Valletta Brianza), the start the portal gives.",
+        "sequence": "Take the dirt path up through an avenue of cypresses to a viewpoint over the Valle del Curone, with the village of Montevecchia in the distance. After a few hundred level metres, a path lined with brambles climbs to the top of one of the “pyramids of Montevecchia”, with an old granite monolith lying on its summit. Go down the hill through a fresh wood and along rows of vines, down past the Cascina Ratta farm and the abandoned Fattoria il Busarengo, and through a long chestnut wood to the Curone stream. Follow its course on path 1, crossing small wooden bridges. At the ruin of the Cascina Ospedaletto keep to path 1 until a narrow asphalt road; turn left through the hamlet of Cascina Malnido, then climb to a dirt road on the left towards the Galbusera Bianca, a 14th-century hamlet in a WWF oasis, and on past the Cascina Galbusera Nera. Climb back through the vineyards to the cypress path and the car park.",
+        "switches": "The cypress avenue to the viewpoint over the Valle del Curone; up the path to the monolith on the Montevecchia “pyramid”; down through the wood and vineyards past the Cascina Ratta and the Busarengo; the chestnut wood to the Curone; path 1 along the stream to the Cascina Ospedaletto; left on the lane through Cascina Malnido; the dirt road to the Galbusera Bianca and Nera; up through the vineyards back to the start.",
+        "sources": [
+          {
+            "label": "Visit Lake Iseo, Parco del Curone (Passeggiando nel Parco del Curone) (Outdooractive tour)",
+            "url": "https://www.in-lombardia.it/itinerari/parco-del-curone",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (any photo of a path on the loop: the cypress avenue, the Curone path 1 or the vineyards): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The car park near the church of Sant’Ambrogio al Monte above Rovagnate (La Valletta Brianza), as in-Lombardia, the official tourism portal of Regione Lombardia publishes it; the stored line is drawn on 51 OSM ways along the published line, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Sant’Ambrogio al Monte, follow the park paths over the Montevecchia “pyramid” down to the Curone, path 1 along the stream, and the lanes and dirt roads by the Galbusera farms back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 7 km, 245 m of climb, 2 h 30 (in-Lombardia). The drawn line measures 7.1 km, between about 300 m and 450 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Lake Iseo on Outdooractive, “Parco del Curone (Passeggiando nel Parco del Curone)” (its tour page, with figures and line)",
+          "Parco regionale di Montevecchia e della Valle del Curone, Regolamento di fruizione (in force 3 March 2022), art. 4.1: dogs must always be on a non-extendable lead of at most 1.5 m, with a muzzle carried, throughout the park; art. 4.2 keeps them out of streams, springs and ponds. The whole walk is in the park and in ZSC IT2030006, which the park manages",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): La Valletta Brianza (Rovagnate and Perego); Parco di Montevecchia e della Valle del Curone and ZSC IT2030006 throughout",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Dogs may not go into streams, springs or ponds anywhere in the Montevecchia–Curone park, even on a lead: keep your dog out of the Curone","About 1 km is on quiet lanes and farm roads near Cascina Malnido and the Galbusera farms: keep your dog close"],
+      terrainType: "Park paths, dirt roads and quiet lanes",
+      shadeDescription: "About two fifths in chestnut and riverside woods along the Curone; the vineyards and the hilltop are open.",
+      terrainDescription: "A gentle loop in the Parco di Montevecchia e della Valle del Curone in the Lecco Brianza, where the factories suddenly give way to vineyards, orchards, olive groves, meadows and woods: a cypress avenue, a hilltop “pyramid” with an old granite monolith, chestnut woods and the little wooden bridges of path 1 along the Curone stream, and old farms such as the Galbusera Bianca, a restored 14th-century hamlet in a WWF oasis.",
+      waterDescription: "The Curone runs beside path 1, but dogs may not go into it under the park’s rules: bring water and a bowl. Several farms on the loop serve food.",
+      dogNotes: "Keep your dog on a non-extendable lead of at most 1.5 m and carry a muzzle: the Montevecchia–Curone park asks for both throughout, and keeps dogs out of streams, springs and ponds.",
+      tips: "Start at Sant’Ambrogio al Monte: 7 km with 245 m of climb, 2 h 30 as the portal lists. Good all year; the woods by the Curone are cool in summer. The Cascina Ratta and the Galbusera farms serve local food.",
+      sourceLinks: [
+        { label: "Visit Lake Iseo on Outdooractive, Parco del Curone (Passeggiando nel Parco del Curone)", url: "https://www.in-lombardia.it/itinerari/parco-del-curone" },
+        { label: "Parco di Montevecchia e della Valle del Curone: Regolamento di fruizione (PDF)", url: "https://www.parcocurone.it/files/gestione/regolamento_fruizione/testo%20Regolamento%20Fruzione%20post%20appr.%20modifiche%20CdP24.01.2022_definitivo.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.723846, lng: 9.375289, label: "The car park near the church of Sant’Ambrogio al Monte above Rovagnate (La Valletta Brianza), the published start" },
+      desc: "A gentle loop in the Montevecchia and Curone park from Sant’Ambrogio al Monte, over a hilltop “pyramid”, down through vineyards and chestnut woods to the Curone stream and back by the Galbusera farms. 7 km, about 2 h 30."
     }
   };
 

@@ -460,6 +460,21 @@
       }
     },
     {
+      "id": "altogarda-alveo-lago-bondo",
+      "approvedReviewId": "orma-route-map-altogarda-alveo-lago-bondo",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/altogarda-alveo-lago-bondo-route-map.jpg",
+        "heroImage": "images/trails/altogarda-alveo-lago-bondo-route-map.jpg",
+        "imageAlt": "Route map of Bondo lake-bed loop from Pertica above Vesio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "altogarda-nasce-formaggio-tombea",
       "approvedReviewId": "mapillary-altogarda-nasce-formaggio-tombea-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -474,6 +489,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1997632357041653",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "altogarda-pini-silvestri-armo",
+      "approvedReviewId": "orma-route-map-altogarda-pini-silvestri-armo",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/altogarda-pini-silvestri-armo-route-map.jpg",
+        "heroImage": "images/trails/altogarda-pini-silvestri-armo-route-map.jpg",
+        "imageAlt": "Route map of The Scots pines of Armo and the Messane meadows: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -2282,6 +2312,21 @@
       }
     },
     {
+      "id": "camonica-rifugio-baita-fontaneto",
+      "approvedReviewId": "orma-route-map-camonica-rifugio-baita-fontaneto",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/camonica-rifugio-baita-fontaneto-route-map.jpg",
+        "heroImage": "images/trails/camonica-rifugio-baita-fontaneto-route-map.jpg",
+        "imageAlt": "Route map of Campolaro to the Rifugio Baita Fontaneto (CAI 790–785): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "camonica-rifugio-bozzi",
       "approvedReviewId": "commons-camonica-rifugio-bozzi-on-route",
       "approvedAt": "2026-11-23T12:00:00.000Z",
@@ -2299,6 +2344,21 @@
       }
     },
     {
+      "id": "camonica-sentiero-dei-cervi-dosso-turicla",
+      "approvedReviewId": "orma-route-map-camonica-sentiero-dei-cervi-dosso-turicla",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/camonica-sentiero-dei-cervi-dosso-turicla-route-map.jpg",
+        "heroImage": "images/trails/camonica-sentiero-dei-cervi-dosso-turicla-route-map.jpg",
+        "imageAlt": "Route map of The Deer Path from Mola to the Dosso Turicla (CAI 171): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "camonica-val-brandet",
       "approvedReviewId": "commons-camonica-val-brandet-on-route",
       "approvedAt": "2026-11-19T12:00:00.000Z",
@@ -2313,6 +2373,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ponte_in_legno_-_Sant'Antonio_-_Corteno_Golgi_(Foto_Luca_Giarelli).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "camonica-val-grande-vezza",
+      "approvedReviewId": "orma-route-map-camonica-val-grande-vezza",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/camonica-val-grande-vezza-route-map.jpg",
+        "heroImage": "images/trails/camonica-val-grande-vezza-route-map.jpg",
+        "imageAlt": "Route map of Vezza d’Oglio up the Val Grande to Caret (CAI 102): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -5821,6 +5896,21 @@
       }
     },
     {
+      "id": "il-val-sanguigno-rifugio-gianpace",
+      "approvedReviewId": "orma-route-map-il-val-sanguigno-rifugio-gianpace",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/il-val-sanguigno-rifugio-gianpace-route-map.jpg",
+        "heroImage": "images/trails/il-val-sanguigno-rifugio-gianpace-route-map.jpg",
+        "imageAlt": "Route map of Val Sanguigno to the Rifugio Gianpace: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "imagna-la-passata-brumano",
       "approvedReviewId": "commons-imagna-la-passata-brumano-on-route",
       "approvedAt": "2026-12-07T21:00:00.000Z",
@@ -6020,6 +6110,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:High-angle_view_of_lake_Iseo_seen_from_B%C3%B6gn_di_Zorzino,_Riva_di_Solto,_Italy.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "iseo-sarnico-croce-predore",
+      "approvedReviewId": "orma-route-map-iseo-sarnico-croce-predore",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/iseo-sarnico-croce-predore-route-map.jpg",
+        "heroImage": "images/trails/iseo-sarnico-croce-predore-route-map.jpg",
+        "imageAlt": "Route map of Sarnico to the Croce di Predore by path 701: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6865,6 +6970,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_dalla_Cascina_Butto.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lecco-curone-sant-ambrogio-al-monte",
+      "approvedReviewId": "orma-route-map-lecco-curone-sant-ambrogio-al-monte",
+      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lecco-curone-sant-ambrogio-al-monte-route-map.jpg",
+        "heroImage": "images/trails/lecco-curone-sant-ambrogio-al-monte-route-map.jpg",
+        "imageAlt": "Route map of Valle del Curone loop from Sant’Ambrogio al Monte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

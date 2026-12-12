@@ -8969,6 +8969,70 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "iseo-sarnico-croce-predore": {
+      "url": "https://www.outdooractive.com/it/r/57910061",
+      "publisher": "Visit Lake Iseo (association of the Lake Iseo communes and the provinces of Brescia and Bergamo) (Outdooractive)",
+      "name": "Trekking da Sarnico alla Croce di Predore",
+      "quote": "Media · Distanza 5,8 km · Durata 2:30 h · Salita 700 m · Discesa 56 m · Punto più alto 924 m · “Seguire le indicazioni del sentiero n. 701 e TPC”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "altogarda-alveo-lago-bondo": {
+      "url": "https://www.outdooractive.com/it/r/806982617",
+      "publisher": "Comunità Montana Parco Alto Garda Bresciano (Outdooractive)",
+      "name": "Alveo Lago di Bondo - escursione a piedi",
+      "quote": "Media · T1 · Distanza 6 km · Durata 1:35 h · Salita 71 m · Discesa 71 m · Punto più alto 680 m · “Facile anello nella suggestiva Valle di Bondo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "il-val-sanguigno-rifugio-gianpace": {
+      "url": "https://www.in-lombardia.it/itinerari/val-sanguigno-e-il-rifugio-gianpace",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Val Sanguigno e il Rifugio Gianpace",
+      "quote": "Durata/Lunghezza 1h 30 min 2.90km · Dislivello Salita: 360m · Difficoltà Media · “affrontando pendenze impegnative, mulattiere e boschi di faggi”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "camonica-rifugio-baita-fontaneto": {
+      "url": "https://www.outdooractive.com/it/r/293447611",
+      "publisher": "Turismo Valle Camonica TCV (Comunità Montana di Valle Camonica) (Outdooractive)",
+      "name": "Rifugio Baita Fontaneto",
+      "quote": "Facile · Distanza 2,9 km · Durata 0:55 h · Salita 60 m · Discesa 62 m · Punto più alto 1.449 m · “su un percorso completamente pianeggiante si perviene al Rifugio Baita Fontaneto”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "camonica-val-grande-vezza": {
+      "url": "https://www.outdooractive.com/it/r/293434249",
+      "publisher": "Turismo Valle Camonica TCV (Comunità Montana di Valle Camonica) (Outdooractive)",
+      "name": "Sentiero n.102 - Val Grande",
+      "quote": "Facile · Distanza 6,3 km · Durata 2:30 h · Salita 620 m · Discesa 0 m · Punto più alto 1.735 m · “L’itinerario consente l’accesso al territorio del Parco Nazionale dello Stelvio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "camonica-sentiero-dei-cervi-dosso-turicla": {
+      "url": "https://www.outdooractive.com/it/r/293391415",
+      "publisher": "Turismo Valle Camonica TCV (Comunità Montana di Valle Camonica) (Outdooractive)",
+      "name": "Sentiero n.171 - Sentiero dei Cervi, Dosso Turicla",
+      "quote": "Facile · Distanza 1,8 km · Durata 1:00 h · Salita 160 m · Discesa 1 m · Punto più alto 1.833 m · “Da qui si ritorna al punto di partenza oppure si può scendere lungo il sentiero n° 171”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "altogarda-pini-silvestri-armo": {
+      "url": "https://www.outdooractive.com/it/r/805952482",
+      "publisher": "Comunità Montana Parco Alto Garda Bresciano (Outdooractive)",
+      "name": "I pini silvestri di Armo",
+      "quote": "Facile · T1 · Distanza 7,7 km · Durata 3:15 h · Salita 379 m · Discesa 379 m · Punto più alto 1.144 m · “Un anello suggestivo tra i pini silvestri di Armo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
+    },
+    "lecco-curone-sant-ambrogio-al-monte": {
+      "url": "https://www.in-lombardia.it/itinerari/parco-del-curone",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Parco del Curone (Passeggiando nel Parco del Curone)",
+      "quote": "Durata/Lunghezza 2,30 ore 7km · Dislivello Salita: 245m · Difficoltà Facile · Primavera / Estate / Autunno / Inverno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T20:00:00.000Z"
     }
   }
 }

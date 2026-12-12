@@ -5138,6 +5138,46 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "iseo-sarnico-croce-predore": {
+      "name": "Sarnico to the Croce di Predore by path 701",
+      "slug": "sarnico-croce-di-predore-path-701",
+      "gloss": "a long climb from Sarnico by the TPC signs and CAI path 701, past the Forcella balcony and the Colle Cambline, through the woods to the Corno Buco and the cross of Predore at 924 m, with a view over Lake Iseo, the Torbiere del Sebino and the Valle di Adrara, and back"
+    },
+    "altogarda-alveo-lago-bondo": {
+      "name": "Bondo lake-bed loop from Pertica above Vesio",
+      "slug": "bondo-lake-bed-loop-pertica-vesio",
+      "gloss": "an easy, almost flat loop round the bed of the vanished lake of Bondo above Vesio di Tremosine, on the road towards Passo Nota and back by farm tracks between meadows, fields and woods and over the moraine that closes the valley"
+    },
+    "il-val-sanguigno-rifugio-gianpace": {
+      "name": "Val Sanguigno to the Rifugio Gianpace",
+      "slug": "val-sanguigno-rifugio-gianpace",
+      "gloss": "a steep mule track from the Aviasco power station above Valgoglio up the wild Val Sanguigno, beside the falls and pools of the Sanguigno stream and through beech woods, to the stone Rifugio Gianpace in the Orobie park, and back"
+    },
+    "camonica-rifugio-baita-fontaneto": {
+      "name": "Campolaro to the Rifugio Baita Fontaneto (CAI 790–785)",
+      "slug": "campolaro-rifugio-baita-fontaneto",
+      "gloss": "a flat walk from the hamlet of Campolaro on the Crocedomini road, across the Valle di Campolaro stream on CAI path 785, to the Rifugio Baita Fontaneto and its alpine botanical garden in the Adamello park, and back"
+    },
+    "camonica-val-grande-vezza": {
+      "name": "Vezza d’Oglio up the Val Grande to Caret (CAI 102)",
+      "slug": "vezza-doglio-val-grande-caret",
+      "gloss": "a steady climb from the square of Vezza d’Oglio up the paved and cobbled forest road of the Val Grande, past the chapel of the Acqua Calda, into the heart of the valley at the little church of Caret in the Stelvio National Park, and back"
+    },
+    "camonica-sentiero-dei-cervi-dosso-turicla": {
+      "name": "The Deer Path from Mola to the Dosso Turicla (CAI 171)",
+      "slug": "sentiero-dei-cervi-mola-dosso-turicla",
+      "gloss": "a gentle military mule track from the little church of Mola above Edolo through a larch wood, where deer are often seen, to the Dosso Turicla and its First World War anti-aircraft gun posts, and back"
+    },
+    "altogarda-pini-silvestri-armo": {
+      "name": "The Scots pines of Armo and the Messane meadows",
+      "slug": "armo-scots-pines-messane-meadows",
+      "gloss": "a loop from the village of Armo in the Valvestino up the Armarolo valley among monumental Scots pines, past a mill, a waterfall and the First World War Ponte Franato, to the panoramic meadows of Messane, and back down through beech woods and pines"
+    },
+    "lecco-curone-sant-ambrogio-al-monte": {
+      "name": "Valle del Curone loop from Sant’Ambrogio al Monte",
+      "slug": "valle-del-curone-loop-sant-ambrogio",
+      "gloss": "a loop from the church of Sant’Ambrogio al Monte above Rovagnate up a cypress avenue to a view over the Valle del Curone, over one of the “pyramids” of Montevecchia, down through vineyards, olive groves and chestnut woods to the Curone stream, along path 1 and back by the Galbusera farms"
     }
   }
 }

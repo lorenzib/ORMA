@@ -169,11 +169,23 @@
       ],
       "highPoint": 1626
     },
+    "altogarda-alveo-lago-bondo": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 715
+    },
     "altogarda-nasce-formaggio-tombea": {
       "regions": [
         "IT-25-BS-02"
       ],
       "highPoint": 1339
+    },
+    "altogarda-pini-silvestri-armo": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 1145
     },
     "altogarda-santuario-montecastello": {
       "regions": [
@@ -866,6 +878,13 @@
       ],
       "highPoint": 1512
     },
+    "camonica-rifugio-baita-fontaneto": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-BS-02"
+      ],
+      "highPoint": 1485
+    },
     "camonica-rifugio-bozzi": {
       "regions": [
         "IT-25-BS-01",
@@ -873,12 +892,26 @@
       ],
       "highPoint": 2385
     },
+    "camonica-sentiero-dei-cervi-dosso-turicla": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-SO-04"
+      ],
+      "highPoint": 1831
+    },
     "camonica-val-brandet": {
       "regions": [
         "IT-25-BG-01",
         "IT-25-SO-04"
       ],
       "highPoint": 1306
+    },
+    "camonica-val-grande-vezza": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1735
     },
     "camonica-val-malza": {
       "regions": [
@@ -2060,6 +2093,12 @@
       ],
       "highPoint": 1311
     },
+    "il-val-sanguigno-rifugio-gianpace": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1399
+    },
     "imagna-la-passata-brumano": {
       "regions": [
         "IT-25-BG-02"
@@ -2132,6 +2171,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 476
+    },
+    "iseo-sarnico-croce-predore": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 952
     },
     "isera-sat-o642-malga-somator": {
       "regions": [

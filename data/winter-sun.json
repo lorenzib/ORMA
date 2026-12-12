@@ -141,10 +141,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "altogarda-alveo-lago-bondo": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "altogarda-nasce-formaggio-tombea": {
       "hours": 7.7,
       "noSunShare": 0,
       "points": 16
+    },
+    "altogarda-pini-silvestri-armo": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "altogarda-santuario-montecastello": {
       "hours": 5,
@@ -671,15 +681,30 @@
       "noSunShare": 0,
       "points": 20
     },
+    "camonica-rifugio-baita-fontaneto": {
+      "hours": 2.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "camonica-rifugio-bozzi": {
       "hours": 4.8,
       "noSunShare": 0,
       "points": 20
     },
+    "camonica-sentiero-dei-cervi-dosso-turicla": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 15
+    },
     "camonica-val-brandet": {
       "hours": 1.8,
       "noSunShare": 0.13,
       "points": 16
+    },
+    "camonica-val-grande-vezza": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "camonica-val-malza": {
       "hours": 3.8,
@@ -1646,6 +1671,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "il-val-sanguigno-rifugio-gianpace": {
+      "hours": 0.3,
+      "noSunShare": 0.9,
+      "points": 20
+    },
     "imagna-la-passata-brumano": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -1698,6 +1728,11 @@
     },
     "iseo-riva-di-solto": {
       "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "iseo-sarnico-croce-predore": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -1943,6 +1978,11 @@
     },
     "lecco-cernusco-montevecchia-curone": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lecco-curone-sant-ambrogio-al-monte": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
