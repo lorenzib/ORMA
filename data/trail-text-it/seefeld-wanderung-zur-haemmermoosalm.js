@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Salzbach car park (P5) in the Gaistal: about 4 km there and back with 180 m of climb, about 1 h 30. The hut has a fine view of the Wetterstein.": "Parti dal parcheggio Salzbach (P5) nella Gaistal: circa 4 km tra andata e ritorno con 180 m di dislivello, circa 1 h 30. Dalla malga si gode una bella vista sul Wetterstein.",
   "Cows may graze in the meadow at the Hämmermoosalm in summer: keep your dog on a short lead and give the herd room": "D’estate le mucche possono pascolare nel prato della Hämmermoosalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria",
   "The forest track is shared with mountain bikes: keep your dog close when one passes": "La strada forestale è percorsa anche dalle mountain bike: tieni il cane vicino quando ne passa una",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "The Salzbach hikers’ car park (P5) in the Gaistal, Leutasch (1,234 m)": "Il parcheggio escursionisti Salzbach (P5) nella Gaistal, Leutasch (1.234 m)",
   "A gravel track leading through a meadow of yellow flowers to wooden alpine huts at the edge of a spruce forest, below a long pale limestone ridge under a blue sky": "Una strada sterrata che attraversa un prato di fiori gialli fino a baite di legno al margine di un bosco di abeti, sotto una lunga cresta calcarea chiara e un cielo azzurro",
   "Mostly shaded: the track runs through spruce wood; the meadow at the hut is open.": "Quasi tutto all’ombra: la strada attraversa il bosco di abeti; il prato della malga è aperto.",

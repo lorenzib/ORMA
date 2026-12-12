@@ -5138,6 +5138,26 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "romagna-153-lago-pontini-monte-comero": {
+      "name": "From the Lago Pontini up CAI path 153 through the forest to the top of Monte Comero",
+      "slug": "bagno-di-romagna-lago-pontini-sentiero-153-monte-comero",
+      "gloss": "CAI path 153 in the Romagna Apennines, from the Lago Pontini above San Piero in Bagno up woodland paths and tracks past old farmsteads to the top of Monte Comero, and back the same way"
+    },
+    "romagna-179a-riti-villa-di-sant-alessio": {
+      "name": "From Riti di Sotto up path 179A on forest tracks towards Villa di Sant’Alessio",
+      "slug": "bagno-di-romagna-riti-sentiero-179a-villa-di-sant-alessio",
+      "gloss": "path 179A in the Romagna Apennines above Bagno di Romagna, from the road below Riti di Sotto up forest tracks past Riti di Sopra and La Strada towards Villa di Sant’Alessio, and back the same way"
+    },
+    "romagna-119a-falera-balze": {
+      "name": "From Falera down path 119A through the woods under Monte Fumaiolo to path 119",
+      "slug": "verghereto-falera-sentiero-119a",
+      "gloss": "path 119A in the Romagna Apennines under Monte Fumaiolo, from the hamlet of Falera by its old convent down forest tracks and a path through the woods past Cava to the junction with path 119, and back the same way"
+    },
+    "romagna-565-scarzana-gigante-del-tramazzo": {
+      "name": "From Scarzana in the Tramazzo valley up CAI path 565 past the Gigante del Tramazzo to the ridge",
+      "slug": "tredozio-scarzana-sentiero-565-gigante-del-tramazzo",
+      "gloss": "CAI path 565 in the Foreste Casentinesi National Park, from Scarzana on the Tramazzo valley road up a mountain path through the forest past Ca’ Giovannetti and the Gigante del Tramazzo, a giant old tree, to the ridge road at the junction with path 553, and back the same way"
     }
   }
 }

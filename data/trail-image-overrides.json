@@ -14090,6 +14090,66 @@
       }
     },
     {
+      "id": "romagna-119a-falera-balze",
+      "approvedReviewId": "orma-route-map-romagna-119a-falera-balze",
+      "approvedAt": "2026-12-12T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-119a-falera-balze-route-map.jpg",
+        "heroImage": "images/trails/romagna-119a-falera-balze-route-map.jpg",
+        "imageAlt": "Route map of From Falera down path 119A through the woods under Monte Fumaiolo to path 119: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "romagna-153-lago-pontini-monte-comero",
+      "approvedReviewId": "orma-route-map-romagna-153-lago-pontini-monte-comero",
+      "approvedAt": "2026-12-12T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-153-lago-pontini-monte-comero-route-map.jpg",
+        "heroImage": "images/trails/romagna-153-lago-pontini-monte-comero-route-map.jpg",
+        "imageAlt": "Route map of From the Lago Pontini up CAI path 153 through the forest to the top of Monte Comero: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "romagna-179a-riti-villa-di-sant-alessio",
+      "approvedReviewId": "orma-route-map-romagna-179a-riti-villa-di-sant-alessio",
+      "approvedAt": "2026-12-12T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-179a-riti-villa-di-sant-alessio-route-map.jpg",
+        "heroImage": "images/trails/romagna-179a-riti-villa-di-sant-alessio-route-map.jpg",
+        "imageAlt": "Route map of From Riti di Sotto up path 179A on forest tracks towards Villa di Sant’Alessio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "romagna-565-scarzana-gigante-del-tramazzo",
+      "approvedReviewId": "orma-route-map-romagna-565-scarzana-gigante-del-tramazzo",
+      "approvedAt": "2026-12-12T11:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-565-scarzana-gigante-del-tramazzo-route-map.jpg",
+        "heroImage": "images/trails/romagna-565-scarzana-gigante-del-tramazzo-route-map.jpg",
+        "imageAlt": "Route map of From Scarzana in the Tramazzo valley up CAI path 565 past the Gigante del Tramazzo to the ridge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "ronzo-chienis-sat-o623-malga-campo-di-arco",
       "approvedReviewId": "orma-route-map-ronzo-chienis-sat-o623-malga-campo-di-arco",
       "approvedAt": "2026-12-10T18:00:00.000Z",

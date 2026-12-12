@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T20:52:19.544Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -1170,14 +1170,18 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 5,
-      "trails": "data/regions/apennines-trails.js?v=463a5ef8e1c9",
+      "trailCount": 9,
+      "trails": "data/regions/apennines-trails.js?v=2a1478c14a33",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
         "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "data/trail-details/pnalm-d6-pescasseroli-bellaveduta-colli-alti.js?v=c2c86be3d109",
         "pnalm-s4-il-campo-monna-della-rapanella": "data/trail-details/pnalm-s4-il-campo-monna-della-rapanella.js?v=474ba6673668",
-        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea"
+        "pnalm-q7-ponte-del-nibbio-valle-lattara": "data/trail-details/pnalm-q7-ponte-del-nibbio-valle-lattara.js?v=30e1dcd543ea",
+        "romagna-153-lago-pontini-monte-comero": "data/trail-details/romagna-153-lago-pontini-monte-comero.js?v=9747d138b06b",
+        "romagna-179a-riti-villa-di-sant-alessio": "data/trail-details/romagna-179a-riti-villa-di-sant-alessio.js?v=90fec0698823",
+        "romagna-119a-falera-balze": "data/trail-details/romagna-119a-falera-balze.js?v=9dd95ef49585",
+        "romagna-565-scarzana-gigante-del-tramazzo": "data/trail-details/romagna-565-scarzana-gigante-del-tramazzo.js?v=8c67e425b120"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2351,6 +2355,10 @@
     "pnalm-d6-pescasseroli-bellaveduta-colli-alti": "apennines",
     "pnalm-s4-il-campo-monna-della-rapanella": "apennines",
     "pnalm-q7-ponte-del-nibbio-valle-lattara": "apennines",
+    "romagna-153-lago-pontini-monte-comero": "apennines",
+    "romagna-179a-riti-villa-di-sant-alessio": "apennines",
+    "romagna-119a-falera-balze": "apennines",
+    "romagna-565-scarzana-gigante-del-tramazzo": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -3580,6 +3588,10 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "romagna-153-lago-pontini-monte-comero": "bagno-di-romagna-lago-pontini-sentiero-153-monte-comero",
+    "romagna-179a-riti-villa-di-sant-alessio": "bagno-di-romagna-riti-sentiero-179a-villa-di-sant-alessio",
+    "romagna-119a-falera-balze": "verghereto-falera-sentiero-119a",
+    "romagna-565-scarzana-gigante-del-tramazzo": "tredozio-scarzana-sentiero-565-gigante-del-tramazzo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4739,10 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "bagno-di-romagna-lago-pontini-sentiero-153-monte-comero": "romagna-153-lago-pontini-monte-comero",
+    "bagno-di-romagna-riti-sentiero-179a-villa-di-sant-alessio": "romagna-179a-riti-villa-di-sant-alessio",
+    "verghereto-falera-sentiero-119a": "romagna-119a-falera-balze",
+    "tredozio-scarzana-sentiero-565-gigante-del-tramazzo": "romagna-565-scarzana-gigante-del-tramazzo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

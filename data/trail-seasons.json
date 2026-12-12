@@ -13319,6 +13319,54 @@
         "highPoint": 387
       }
     },
+    "romagna-119a-falera-balze": {
+      "highPoint": 1037,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1037
+      }
+    },
+    "romagna-153-lago-pontini-monte-comero": {
+      "highPoint": 1370,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1370
+      }
+    },
+    "romagna-179a-riti-villa-di-sant-alessio": {
+      "highPoint": 871,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 871
+      }
+    },
+    "romagna-565-scarzana-gigante-del-tramazzo": {
+      "highPoint": 947,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 947
+      }
+    },
     "ronzo-chienis-sat-o623-malga-campo-di-arco": {
       "highPoint": 1684,
       "snow": {

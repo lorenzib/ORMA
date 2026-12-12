@@ -117898,6 +117898,274 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'romagna-153-lago-pontini-monte-comero': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 1).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “153 Lago Pontini – Monte Comero”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // No park; no Natura 2000 site on the line (erareas.py). Line: OSM relation 9741060 (CAI 153, operator CAI Cesena / Fumaiolo Sentieri), 5.30 km chained, from the Lago Pontini. Measured by ORMA, EU-DEM 25 m: 755 m at the Lago Pontini to 1,358 m on Monte Comero, 609/0 m up and down one way; there and back 10.6 km, 609 m, DIN 4 h 38. Roads: none; the road is about 170 m from the start, by the Trattoria Il Caminetto. Ground: path 4.4 km, tracks 0.9 km. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago Pontini – Monte Comero (Bagno di Romagna, upper Savio valley)",
+      distance: 10.6,
+      elevation: 609,
+      hours: '4.627',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 153 runs one way (5.3 km). ORMA walks it there and back on the same path: 10.6 km with 609 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lago Pontini, a small lake with a trattoria on the slopes above San Piero in Bagno in the upper Savio valley, where CAI path 153 starts.",
+        "sequence": "Path 153 climbs steadily from the Lago Pontini on woodland paths and tracks past the old farmsteads of Rivoloni and Cà Poggio Piccioni, past La Croce and Ronco dell’Asino, to the top of Monte Comero, at about 1,360 m. Come back the same way.",
+        "switches": "CAI 153 signs at the Lago Pontini; Rivoloni; Cà Poggio Piccioni; La Croce; Ronco dell’Asino; the top of Monte Comero; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 153 (relation 9741060), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/9741060",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.3 km from The Lago Pontini above San Piero in Bagno, where CAI path 153 starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at the Lago Pontini and follow the CAI 153 signs up through the woods past Rivoloni, La Croce and Ronco dell’Asino to the top of Monte Comero, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 153 there and back on the same path: 10.6 km with 609 m of climb in all (up and down added), about 4 h 40, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 153: 153 Lago Pontini – Monte Comero (relation 9741060)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A long climb of about 600 m: carry water for your dog"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Shaded almost all the way in the woods.",
+      terrainDescription: "A long, steady woodland climb from a small lake above San Piero in Bagno to Monte Comero, the highest top of the hills between the Savio and the Bidente.",
+      waterDescription: "The Lago Pontini at the start; OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at the Lago Pontini: 5.3 km and about 600 m up to Monte Comero, then the same way back, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 153 Lago Pontini – Monte Comero (OpenStreetMap relation 9741060)", url: "https://www.openstreetmap.org/relation/9741060" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.844033, lng: 12.004468, label: "The Lago Pontini above San Piero in Bagno, where CAI path 153 starts" },
+      desc: "CAI path 153 from the Lago Pontini through the forest to the top of Monte Comero: 10.6 km there and back with 609 m of climb, about 4 h 40."
+    },
+    'romagna-179a-riti-villa-di-sant-alessio': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 1).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “179A Percorso 179 – SP137”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // No park; no Natura 2000 site on the line (erareas.py). Line: OSM relation 10686020 (path 179A, operator Fumaiolo Sentieri, distance tag 2.3 km), 2.55 km chained, from the road below Riti di Sotto. Measured by ORMA, EU-DEM 25 m: 597 m at the start to 871 m at the top, 304/37 m up and down one way; there and back 5.1 km, 342 m, DIN 2 h 27. Roads: none beyond the road at the start. Ground: tracks 2.35 km, path 0.2 km. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Riti – Villa di Sant’Alessio (Bagno di Romagna, upper Savio valley)",
+      distance: 5.1,
+      elevation: 342,
+      hours: '2.456',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 179A runs one way (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 342 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the road below Riti di Sotto in the hills above Bagno di Romagna, where path 179A leaves the road.",
+        "sequence": "Path 179A climbs on forest tracks past Riti di Sotto and Riti di Sopra, past La Strada and the Val di Scalpello, steadily up through the woods towards Villa di Sant’Alessio, to its top end at about 870 m. Come back the same way.",
+        "switches": "Path 179A signs on the road below Riti di Sotto; Riti di Sotto and Riti di Sopra; La Strada; the Val di Scalpello; the top end near Villa di Sant’Alessio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 179A (relation 10686020), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/10686020",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The road below Riti di Sotto above Bagno di Romagna, where path 179A starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start on the road below Riti di Sotto and follow the signs for path 179A up the forest tracks past Riti di Sopra and La Strada to its top end near Villa di Sant’Alessio, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 179A there and back on the same path: 5.1 km with 342 m of climb in all (up and down added), about 2 h 30, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 179A: 179A Percorso 179 – SP137 (relation 10686020)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The start is by the road: keep your dog close there"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded all the way in the woods.",
+      terrainDescription: "A short, steady climb on forest tracks through the woods above Bagno di Romagna past old hamlets.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start below Riti di Sotto: 2.6 km and about 300 m up the forest tracks, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 179A Percorso 179 – SP137 (OpenStreetMap relation 10686020)", url: "https://www.openstreetmap.org/relation/10686020" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.806165, lng: 11.978615, label: "The road below Riti di Sotto above Bagno di Romagna, where path 179A starts" },
+      desc: "Path 179A from Riti di Sotto up forest tracks towards Villa di Sant’Alessio: 5.1 km there and back with 342 m of climb, about 2 h 30."
+    },
+    'romagna-119a-falera-balze': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 1).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “119A Falera – Percorso 119”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Natura 2000 site IT4080015 Castel di Colorio, Alto Tevere (about 1.9 km of the walk): no dog clause in its site measures; no park. Line: OSM relation 10269569 (path 119A, operator Fumaiolo Sentieri, distance tag 3.8 km), 3.68 km chained, from Falera. Measured by ORMA, EU-DEM 25 m: 1,025 m at Falera, 713 m at the 119 junction, 37/340 m up and down one way (down first); there and back 7.4 km, 377 m, DIN 2 h 59. Roads: none beyond the lane at the start. Ground: tracks 2.4 km, path 1.2 km. OSM: drinking water and a bench at Falera. Shade 89% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Falera – Percorso 119 (Verghereto, upper Savio valley under Monte Fumaiolo)",
+      distance: 7.4,
+      elevation: 377,
+      hours: '2.989',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Park path 119A runs one way (3.7 km). ORMA walks it there and back on the same path: 7.4 km with 377 m of climb, about 3 h 00, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Falera, a hamlet under Monte Fumaiolo in the upper Savio valley, by the little square of the old convent and its fountain, where path 119A starts.",
+        "sequence": "Path 119A leaves Falera and drops on forest tracks and a path through the woods, past Cava and the slopes towards Balze, down to the junction with path 119, at about 710 m. Come back the same way, climbing back up to Falera.",
+        "switches": "Path 119A signs by the convent square in Falera; the forest tracks down through the woods; Cava; the 119 junction; back the same way, uphill.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 119A (relation 10269569), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/10269569",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The hamlet of Falera by the old convent square, where path 119A starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the convent square in Falera and follow the signs for path 119A down the forest tracks past Cava to the junction with path 119, then come back the same way, uphill to Falera.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Park path 119A there and back on the same path: 7.4 km with 377 m of climb in all (up and down added), about 3 h 00, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 119A: 119A Falera – Percorso 119 (relation 10269569)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The way out is downhill and the way back climbs about 340 m: keep some energy for the return"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A woodland walk from a quiet hamlet under Monte Fumaiolo, near the springs of the Tiber, down into the valley and back up.",
+      waterDescription: "A fountain at Falera at the start; OSM maps none on the path.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start in Falera: 3.7 km down through the woods to the 119 junction, then back up the same way, about 3 h in all, measured by ORMA. The climb comes at the end.",
+      sourceLinks: [
+        { label: "Path 119A Falera – Percorso 119 (OpenStreetMap relation 10269569)", url: "https://www.openstreetmap.org/relation/10269569" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.773545, lng: 12.081061, label: "The hamlet of Falera by the old convent square, where path 119A starts" },
+      desc: "Path 119A from Falera under Monte Fumaiolo down through the woods to path 119 and back: 7.4 km with 377 m of climb, about 3 h."
+    },
+    'romagna-565-scarzana-gigante-del-tramazzo': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 1).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “565 SP 86 – Ca’ Giovannetti – Ca’ Valdanda – Percorso 553”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead), outside zone A (zonecheck.py); Natura 2000 site IT4080002 Acquacheta, whose measures require dogs on a lead (“Obbligo di conduzione dei cani al guinzaglio”, BURERT 87/2024, Allegato 3). Line: OSM relation 4030049 (CAI 565, operator CAI Faenza), 4.39 km chained, reversed to start at Scarzana on the Tramazzo road; the register (REER CAIFNZHRAR5650) gives 4,455 m and 112/479 m. Measured by ORMA, EU-DEM 25 m: 582 m at Scarzana to 940 m at the ridge, 391/33 m up and down from Scarzana; there and back 8.78 km, 424 m, DIN 3 h 28. Roads: none beyond the Tramazzo road at the start. Ground: mountain path 4.3 km. OSM: the Gigante del Tramazzo tree at about 2.3 km from Scarzana. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scarzana – Gigante del Tramazzo (Tredozio, Foreste Casentinesi)",
+      distance: 8.8,
+      elevation: 424,
+      hours: '3.462',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 565 runs one way (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 424 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Scarzana, a hamlet on the road up the Tramazzo valley above Tredozio, on the Romagna side of the Foreste Casentinesi park, where CAI path 565 leaves the road.",
+        "sequence": "Path 565 climbs from Scarzana on a mountain path through the forest past Ca’ Giovannetti and the Gigante del Tramazzo, a huge old tree, past Casa Valdanda and Pian Dragoni, to the ridge road (SP86) at the junction with path 553, at about 940 m. Come back the same way.",
+        "switches": "CAI 565 signs at Scarzana on the Tramazzo road; Ca’ Giovannetti; the Gigante del Tramazzo; Casa Valdanda; Pian Dragoni; the SP86 and the 553 junction; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 565 (relation 4030049), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/4030049",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from Scarzana on the Tramazzo valley road above Tredozio, where CAI path 565 starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at Scarzana on the Tramazzo road and follow the CAI 565 signs up through the forest past Ca’ Giovannetti and the Gigante del Tramazzo to the ridge and the 553 junction, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 565 there and back on the same path: 8.8 km with 424 m of climb in all (up and down added), about 3 h 30, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 565: 565 SP 86 – Ca’ Giovannetti – Ca’ Valdanda – Percorso 553 (relation 4030049)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Regione Emilia-Romagna, Natura 2000 site IT4080002 “Acquacheta”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “Obbligo di conduzione dei cani al guinzaglio”",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A steady climb of about 390 m: go at your dog’s pace"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded all the way in the forest.",
+      terrainDescription: "A steady forest climb from the quiet Tramazzo valley past one of the park’s giant trees to the ridge between the Tramazzo and the Acquacheta.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Scarzana: 4.4 km and about 390 m up past the Gigante del Tramazzo to the ridge, then the same way back, about 3 h 30 in all, measured by ORMA. The giant tree is a good halfway goal.",
+      sourceLinks: [
+        { label: "Path 565 SP 86 – Ca’ Giovannetti – Ca’ Valdanda – Percorso 553 (OpenStreetMap relation 4030049)", url: "https://www.openstreetmap.org/relation/4030049" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.03808, lng: 11.706663, label: "Scarzana on the Tramazzo valley road above Tredozio, where CAI path 565 starts" },
+      desc: "CAI path 565 from Scarzana in the Tramazzo valley past the Gigante del Tramazzo to the ridge: 8.8 km there and back with 424 m of climb, about 3 h 30."
     }
   };
 

@@ -8969,6 +8969,38 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "romagna-153-lago-pontini-monte-comero": {
+      "url": "https://www.openstreetmap.org/relation/9741060",
+      "publisher": "Club Alpino Italiano (sections of Cesena and Faenza) and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "153 Lago Pontini – Monte Comero",
+      "quote": "OSM route 153 · from Lago Pontini to Monte Comero · operator CAI Cesena / Fumaiolo Sentieri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T11:00:00.000Z"
+    },
+    "romagna-179a-riti-villa-di-sant-alessio": {
+      "url": "https://www.openstreetmap.org/relation/10686020",
+      "publisher": "Club Alpino Italiano (sections of Cesena and Faenza) and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "179A Percorso 179 – SP137",
+      "quote": "OSM route 179A · from Percorso 179 to SP137 · operator Fumaiolo Sentieri · distance 2.3 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T11:00:00.000Z"
+    },
+    "romagna-119a-falera-balze": {
+      "url": "https://www.openstreetmap.org/relation/10269569",
+      "publisher": "Club Alpino Italiano (sections of Cesena and Faenza) and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "119A Falera – Percorso 119",
+      "quote": "OSM route 119A · from Percorso 119 to Falera · operator Fumaiolo Sentieri · distance 3.8 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T11:00:00.000Z"
+    },
+    "romagna-565-scarzana-gigante-del-tramazzo": {
+      "url": "https://www.openstreetmap.org/relation/4030049",
+      "publisher": "Club Alpino Italiano (sections of Cesena and Faenza) and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "565 SP 86 – Ca’ Giovannetti – Ca’ Valdanda – Percorso 553",
+      "quote": "REER CAIFNZHRAR5650 · SP 86 - Percorso 553 · SP 86 - Ca' Giovannetti - Ca' Valdanda - Percorso 553 · Difficoltà: E · Lunghezza: 4455 m · Dislivello salita/discesa: 112/479 m · Gestore: CAI Faenza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T11:00:00.000Z"
     }
   }
 }

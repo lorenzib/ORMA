@@ -710,8 +710,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1149 and 1147 with four walks in the Romagna Apennines: the Lago
+    // Pontini to Monte Comero, Riti above Bagno di Romagna, Falera under
+    // Monte Fumaiolo, and Scarzana past the Gigante del Tramazzo.
+    expect(catalogue).toHaveLength(1149);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1147);
   });
 
   test('requires the artwork the public trail page needs',()=>{
