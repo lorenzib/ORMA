@@ -156,6 +156,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "ampezzo-cai-238-rifugio-tita-piaz": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -511,6 +516,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "aviano-cai-971-casera-montelonga": {
+      "hours": 5.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "barcis-cai-974a-san-daniele-del-monte": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
@@ -583,6 +598,11 @@
     },
     "boniprati-malga-baite": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "bordano-cai-838-monte-san-simeone": {
+      "hours": 5.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -856,14 +876,34 @@
       "noSunShare": 0,
       "points": 20
     },
+    "chiusaforte-cai-623-casera-larice": {
+      "hours": 3.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "cimirlo-chegul": {
       "hours": 4.1,
       "noSunShare": 0.15,
       "points": 20
     },
+    "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 8
+    },
     "cinque-torri-assisted": {
       "hours": 3.8,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "claut-cai-901-ricovero-casera-feron": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
+    "claut-cai-960a-rifugio-pradut": {
+      "hours": 1.3,
+      "noSunShare": 0.4,
       "points": 20
     },
     "colle-passeggiata-intorno-al-colle": {
@@ -951,6 +991,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "dogna-cai-651-rifugio-grego": {
+      "hours": 1.7,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "dolomitiunesco-lavaze-malga-costa": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -964,6 +1009,16 @@
     "dolomitiunesco-val-san-nicolo": {
       "hours": 0.4,
       "noSunShare": 0.5,
+      "points": 20
+    },
+    "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
@@ -2141,6 +2196,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "malborghetto-valbruna-cai-608-malga-stechizza": {
+      "hours": 0.9,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "malcesine-faigo-san-michele": {
       "hours": 5,
       "noSunShare": 0,
@@ -3256,8 +3316,33 @@
       "noSunShare": 0,
       "points": 20
     },
+    "paluzza-cai-463-malga-promosio": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "paularo-cai-449-sella-meledis": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "paularo-cai-449a-casera-meledis-alta-1085-m": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "paularo-cai-451-sella-cordin": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "paularo-cai-454a-casera-lodin": {
+      "hours": 3.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -3971,6 +4056,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "pulfero-cai-723-chiesa-di-santandrea": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -3980,6 +4070,16 @@
       "hours": 4.9,
       "noSunShare": 0,
       "points": 9
+    },
+    "resia-cai-4-belvedere-roberto-buttolo": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "resia-cai-741-monte-guarda": {
+      "hours": 0.4,
+      "noSunShare": 0.89,
+      "points": 18
     },
     "riva-bastione-santa-maria-maddalena": {
       "hours": 4,
@@ -4001,6 +4101,16 @@
       "noSunShare": 0,
       "points": 8
     },
+    "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "san-martin-vi-goma": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -4011,10 +4121,20 @@
       "noSunShare": 0,
       "points": 14
     },
+    "sappada-cai-319-rifugio-monte-siera": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 17
+    },
     "sassom-monte-corno-battisti": {
       "hours": 4.9,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "savogna-cai-751-malga-gosgnach": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 10
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
       "hours": 5.4,
@@ -4321,6 +4441,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "tolmezzo-cai-459-tolmezzo": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "ton-castel-thun": {
       "hours": 4.4,
       "noSunShare": 0,
@@ -4496,6 +4621,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "treppo-ligosullo-cai-447-castel-valdajer": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tret-cascata-punto-panoramico": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -4503,6 +4633,11 @@
     },
     "tret-lago-di-tret-anello": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trieste-cai-18-valico-di-monte-spaccato": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -5220,6 +5355,11 @@
       "hours": 3.7,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "zuglio-cai-157a-chiesa-filiale-di-san-rocco": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 9
     }
   }
 }

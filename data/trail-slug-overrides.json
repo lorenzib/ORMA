@@ -5138,6 +5138,146 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "trieste-cai-18-valico-di-monte-spaccato": {
+      "name": "Valico di Monte Spaccato from Sella di Banne",
+      "slug": "valico-di-monte-spaccato-sella-di-banne",
+      "gloss": "CAI path 18 from Sella di Banne in the Carso, along through woods and open meadows, past Grotta sul Monte Calvo (Ingresso 2), to Valico di Monte Spaccato, and back the same way"
+    },
+    "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce": {
+      "name": "Grotta di Coisce from Medeazza / Medjevas",
+      "slug": "grotta-di-coisce-medeazza-medjevas",
+      "gloss": "CAI path 3A from Medeazza / Medjevas in the Carso, up through the woods, past Ravne and Travisai, to Grotta di Coisce, and back the same way"
+    },
+    "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
+      "name": "Castello di Duino / Devinski Grad from San Giovanni di Duino / Štivan",
+      "slug": "castello-di-duino-devinski-grad-san-giovanni-di-duino-stivan",
+      "gloss": "CAI path 1A from San Giovanni di Duino / Štivan in the Carso, along over open ground, past Pozzo dei Colombi di Duino and Grotta del Dio Mithra / Mitrejeva jama, to Castello di Duino / Devinski Grad, and back the same way"
+    },
+    "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
+      "name": "Na Ožeji from Pesek",
+      "slug": "na-ozeji-pesek",
+      "gloss": "CAI path 28 from Pesek in the Carso, up through woods and clearings, past Peski and Tumulo del Monte Cocusso / Velika Groblja, to Na Ožeji, and back the same way"
+    },
+    "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole": {
+      "name": "Vedetta di Crogole from Rifugio Premuda",
+      "slug": "vedetta-di-crogole-rifugio-premuda",
+      "gloss": "CAI path 46 from Rifugio Premuda in the Carso, up through woods and open meadows, past Stara torkla / Vecchio frantoio, to Vedetta di Crogole, and back the same way"
+    },
+    "claut-cai-960a-rifugio-pradut": {
+      "name": "Rifugio Pradut from Lesis",
+      "slug": "rifugio-pradut-lesis",
+      "gloss": "CAI path 960A from Lesis in the Prealpi Carniche, up through the woods, past Bosco Lesis, to Rifugio Pradut, and back the same way"
+    },
+    "aviano-cai-971-casera-montelonga": {
+      "name": "Casera Montelonga from Pian delle More",
+      "slug": "casera-montelonga-pian-delle-more",
+      "gloss": "CAI path 971 from Pian delle More in the Prealpi Carniche, up through the woods, past Bus della Giacchettina and 8125 | CL05, to Casera Montelonga, and back the same way"
+    },
+    "claut-cai-901-ricovero-casera-feron": {
+      "name": "Ricovero Casera Feron from Ponte Feron",
+      "slug": "ricovero-casera-feron-ponte-feron",
+      "gloss": "CAI path 901 from Ponte Feron in the Prealpi Carniche, up through woods and clearings to Ricovero Casera Feron, and back the same way"
+    },
+    "barcis-cai-974a-san-daniele-del-monte": {
+      "name": "San Daniele del Monte from Roppe",
+      "slug": "san-daniele-del-monte-roppe",
+      "gloss": "CAI path 974A from Roppe in the Prealpi Carniche, up through the woods, past Casa dal Pichel, to San Daniele del Monte, and back the same way"
+    },
+    "savogna-cai-751-malga-gosgnach": {
+      "name": "Malga Gosgnach from Montemaggiore",
+      "slug": "malga-gosgnach-montemaggiore",
+      "gloss": "CAI path 751 from Montemaggiore in the Prealpi Giulie, up over open ground to Malga Gosgnach, and back the same way"
+    },
+    "pulfero-cai-723-chiesa-di-santandrea": {
+      "name": "Chiesa di Sant’Andrea from Stupizza",
+      "slug": "chiesa-di-santandrea-stupizza",
+      "gloss": "CAI path 723 from Stupizza in the Prealpi Giulie, up through woods and clearings to Chiesa di Sant’Andrea, and back the same way"
+    },
+    "ampezzo-cai-238-rifugio-tita-piaz": {
+      "name": "Sentiero degli Alpini loop from Rifugio Tita Piaz",
+      "slug": "rifugio-tita-piaz-rifugio-tita-piaz",
+      "gloss": "CAI path 238, a loop from Rifugio Tita Piaz through the woods, past Ricovero Casera Nauleni and Ricovero Casera Colmaier, and back to the start"
+    },
+    "sappada-cai-319-rifugio-monte-siera": {
+      "name": "Rifugio Monte Siera from Cima Sappada",
+      "slug": "rifugio-monte-siera-cima-sappada",
+      "gloss": "CAI path 319 from Cima Sappada in the Dolomiti Friulane, up through woods and clearings to Rifugio Monte Siera, and back the same way"
+    },
+    "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": {
+      "name": "1° Belvedere del Campanile di Val Montanaia from Parcheggio Rifugio Pordenone",
+      "slug": "1-belvedere-del-campanile-di-val-montanaia-parcheggio-rifugio-pordenon",
+      "gloss": "CAI path 352 from Parcheggio Rifugio Pordenone in the Dolomiti Friulane, up through the woods to 1° Belvedere del Campanile di Val Montanaia, and back the same way"
+    },
+    "treppo-ligosullo-cai-447-castel-valdajer": {
+      "name": "Castel Valdajer from Casera Ramaz",
+      "slug": "castel-valdajer-casera-ramaz",
+      "gloss": "CAI path 447 from Casera Ramaz in the Alpi Carniche, up through the woods to Castel Valdajer, and back the same way"
+    },
+    "paluzza-cai-463-malga-promosio": {
+      "name": "Malga Promosio from Cleulis di Laipacco",
+      "slug": "malga-promosio-cleulis-di-laipacco",
+      "gloss": "CAI path 463 from Cleulis di Laipacco in the Alpi Carniche, up through the woods to Malga Promosio, and back the same way"
+    },
+    "paularo-cai-454a-casera-lodin": {
+      "name": "Casera Lodin from Casera Ramaz",
+      "slug": "casera-lodin-casera-ramaz",
+      "gloss": "CAI path 454A from Casera Ramaz in the Alpi Carniche, up through the woods to Casera Lodin, and back the same way"
+    },
+    "paularo-cai-449-sella-meledis": {
+      "name": "Sella Meledis from Casera Valbertad Bassa",
+      "slug": "sella-meledis-casera-valbertad-bassa",
+      "gloss": "CAI path 449 from Casera Valbertad Bassa in the Alpi Carniche, up through woods and clearings to Sella Meledis, and back the same way"
+    },
+    "paularo-cai-451-sella-cordin": {
+      "name": "Sella Cordin from Casera Lanza",
+      "slug": "sella-cordin-casera-lanza",
+      "gloss": "CAI path 451 from Casera Lanza in the Alpi Carniche, up through the woods, past Casera Cordin Grande, to Sella Cordin, and back the same way"
+    },
+    "bordano-cai-838-monte-san-simeone": {
+      "name": "Monte San Simeone from Interneppo",
+      "slug": "monte-san-simeone-interneppo",
+      "gloss": "CAI path 838 from Interneppo in the Prealpi Carniche, up through the woods, past Belvedere Tucjar and Batteria permanente del Monte Festa, to Monte San Simeone, and back the same way"
+    },
+    "tolmezzo-cai-459-tolmezzo": {
+      "name": "Anello dello Strabut from Tolmezzo",
+      "slug": "tolmezzo-tolmezzo",
+      "gloss": "CAI path 459, a loop from Tolmezzo through the woods, past Pale dal Pup and La Foromate, and back to the start"
+    },
+    "zuglio-cai-157a-chiesa-filiale-di-san-rocco": {
+      "name": "Chiesa filiale di San Rocco from San Pietro in Carnia",
+      "slug": "chiesa-filiale-di-san-rocco-san-pietro-in-carnia",
+      "gloss": "CAI path 157A from San Pietro in Carnia in the Alpi Carniche, up through woods and clearings, past Poç, to Chiesa filiale di San Rocco, and back the same way"
+    },
+    "resia-cai-4-belvedere-roberto-buttolo": {
+      "name": "Belvedere Roberto Buttolo from Pendici del Piccolo Lanaro",
+      "slug": "belvedere-roberto-buttolo-pendici-del-piccolo-lanaro",
+      "gloss": "CAI path 4 from Pendici del Piccolo Lanaro in the Carso, along through the woods, past Tuurse, to Belvedere Roberto Buttolo, and back the same way"
+    },
+    "paularo-cai-449a-casera-meledis-alta-1085-m": {
+      "name": "Casera Meledis Alta: 1085 M from .",
+      "slug": "casera-meledis-alta-1085-m-",
+      "gloss": "CAI path 449A from . in the Alpi Carniche, up through woods and open meadows to Casera Meledis Alta: 1085 M, and back the same way"
+    },
+    "malborghetto-valbruna-cai-608-malga-stechizza": {
+      "name": "Malga Stechizza from Valbruna",
+      "slug": "malga-stechizza-valbruna",
+      "gloss": "CAI path 608 from Valbruna in the Alpi Giulie, up through woods and clearings to Malga Stechizza, and back the same way"
+    },
+    "resia-cai-741-monte-guarda": {
+      "name": "Monte Guarda from Casera Coot",
+      "slug": "monte-guarda-casera-coot",
+      "gloss": "CAI path 741 from Casera Coot in the Prealpi Giulie, up through woods and clearings to Monte Guarda, and back the same way"
+    },
+    "dogna-cai-651-rifugio-grego": {
+      "name": "Rifugio Grego from Area dei Plans - Fortificazioni della I guerra mondiale",
+      "slug": "rifugio-grego-area-dei-plans-fortificazioni-della-i-guerra-mondiale",
+      "gloss": "CAI path 651 from Area dei Plans - Fortificazioni della I guerra mondiale in the Alpi Giulie, up through the woods to Rifugio Grego, and back the same way"
+    },
+    "chiusaforte-cai-623-casera-larice": {
+      "name": "Casera Larice from Rifugio Divisione Julia",
+      "slug": "casera-larice-rifugio-divisione-julia",
+      "gloss": "CAI path 623 from Rifugio Divisione Julia in the Alpi Giulie, up through woods and clearings to Casera Larice, and back the same way"
     }
   }
 }

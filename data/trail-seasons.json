@@ -521,6 +521,21 @@
         "highPoint": 1585
       }
     },
+    "ampezzo-cai-238-rifugio-tita-piaz": {
+      "highPoint": 1806,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1806
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -1605,6 +1620,30 @@
         }
       }
     },
+    "aviano-cai-971-casera-montelonga": {
+      "highPoint": 1434,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1434
+      }
+    },
+    "barcis-cai-974a-san-daniele-del-monte": {
+      "highPoint": 1048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1048
+      }
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "highPoint": 1225,
       "recommended": {
@@ -1842,6 +1881,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1453
+      }
+    },
+    "bordano-cai-838-monte-san-simeone": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
       }
     },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
@@ -2855,6 +2906,18 @@
         }
       }
     },
+    "chiusaforte-cai-623-casera-larice": {
+      "highPoint": 1491,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1491
+      }
+    },
     "cimirlo-chegul": {
       "highPoint": 1346,
       "snow": {
@@ -2865,6 +2928,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1346
+      }
+    },
+    "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": {
+      "highPoint": 1454,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1454
       }
     },
     "cinque-torri-assisted": {
@@ -2893,6 +2968,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 940
+      }
+    },
+    "claut-cai-901-ricovero-casera-feron": {
+      "highPoint": 1016,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1016
+      }
+    },
+    "claut-cai-960a-rifugio-pradut": {
+      "highPoint": 1410,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1410
       }
     },
     "comano-terme-sat-o333-passo-del-gotro": {
@@ -3149,6 +3248,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1745
+      }
+    },
+    "dogna-cai-651-rifugio-grego": {
+      "highPoint": 1481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1481
+      }
+    },
+    "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
+      "highPoint": 71,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 71
+      }
+    },
+    "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce": {
+      "highPoint": 266,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 266
       }
     },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
@@ -7091,6 +7226,18 @@
         "highPoint": 397
       }
     },
+    "malborghetto-valbruna-cai-608-malga-stechizza": {
+      "highPoint": 1397,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1397
+      }
+    },
     "malcesine-faigo-san-michele": {
       "highPoint": 583,
       "recommended": {
@@ -10822,6 +10969,18 @@
         "highPoint": 1993
       }
     },
+    "paluzza-cai-463-malga-promosio": {
+      "highPoint": 1525,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1525
+      }
+    },
     "passo-sommo-forte-sommo-alto": {
       "highPoint": 1581,
       "snow": {
@@ -10832,6 +10991,56 @@
         ],
         "likelihood": "possible",
         "highPoint": 1581
+      }
+    },
+    "paularo-cai-449-sella-meledis": {
+      "highPoint": 1572,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1572
+      }
+    },
+    "paularo-cai-449a-casera-meledis-alta-1085-m": {
+      "highPoint": 1557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1557
+      }
+    },
+    "paularo-cai-451-sella-cordin": {
+      "highPoint": 1741,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1741
+      }
+    },
+    "paularo-cai-454a-casera-lodin": {
+      "highPoint": 1446,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1446
       }
     },
     "pecol-cai-556-rifugio-coldai": {
@@ -13228,6 +13437,18 @@
         "highPoint": 1228
       }
     },
+    "pulfero-cai-723-chiesa-di-santandrea": {
+      "highPoint": 796,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 796
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -13269,6 +13490,32 @@
           "url": "https://www.outdooractive.com/it/r/59358310",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "resia-cai-4-belvedere-roberto-buttolo": {
+      "highPoint": 896,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 896
+      }
+    },
+    "resia-cai-741-monte-guarda": {
+      "highPoint": 1626,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1626
       }
     },
     "riva-bastione-santa-maria-maddalena": {
@@ -13369,6 +13616,30 @@
         "highPoint": 1578
       }
     },
+    "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
+      "highPoint": 671,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 671
+      }
+    },
+    "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole": {
+      "highPoint": 233,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 233
+      }
+    },
     "san-martin-vi-goma": {
       "highPoint": 2058,
       "recommended": {
@@ -13399,6 +13670,20 @@
         "highPoint": 1352
       }
     },
+    "sappada-cai-319-rifugio-monte-siera": {
+      "highPoint": 1600,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1600
+      }
+    },
     "sassom-monte-corno-battisti": {
       "highPoint": 1744,
       "snow": {
@@ -13411,6 +13696,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1744
+      }
+    },
+    "savogna-cai-751-malga-gosgnach": {
+      "highPoint": 1187,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1187
       }
     },
     "savoie-areches-beaufort-croix-du-berger-et-lac-des-fees": {
@@ -14550,6 +14847,18 @@
         "highPoint": 798
       }
     },
+    "tolmezzo-cai-459-tolmezzo": {
+      "highPoint": 995,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 995
+      }
+    },
     "ton-castel-thun": {
       "highPoint": 643,
       "snow": {
@@ -15386,6 +15695,18 @@
         "highPoint": 1078
       }
     },
+    "treppo-ligosullo-cai-447-castel-valdajer": {
+      "highPoint": 1443,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1443
+      }
+    },
     "tret-cascata-punto-panoramico": {
       "highPoint": 1167,
       "snow": {
@@ -15410,6 +15731,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1704
+      }
+    },
+    "trieste-cai-18-valico-di-monte-spaccato": {
+      "highPoint": 422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 422
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
@@ -18962,6 +19295,18 @@
           "url": "https://www.outdooractive.com/it/r/293393873",
           "accessedAt": "2026-11-23"
         }
+      }
+    },
+    "zuglio-cai-157a-chiesa-filiale-di-san-rocco": {
+      "highPoint": 821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 821
       }
     }
   }

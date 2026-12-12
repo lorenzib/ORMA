@@ -8969,6 +8969,230 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "trieste-cai-18-valico-di-monte-spaccato": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-018/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Sella di Banne – Valico di Monte Spaccato",
+      "quote": "Sentieri CAI FVG · 18 · PASSEGGIATA “DE RIN” · Dislivello 82 m · Lunghezza 3,4 km · Tempo 1h 10′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-003a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Medeazza / Medjevas – Grotta di Coisce",
+      "quote": "Sentieri CAI FVG · 3A · WALK of PEACE · Dislivello 166 m · Lunghezza 3 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-001a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "San Giovanni di Duino / Štivan – Castello di Duino / Devinski Grad",
+      "quote": "Sentieri CAI FVG · 1A · SENTIERO DEL “MITREO” · Dislivello 51 m · Lunghezza 2,8 km · Tempo 1 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-028/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Pesek – Na Ožeji",
+      "quote": "Sentieri CAI FVG · 28 · Pese – Monte Cocusso – Bivio sentiero n. 003 · Dislivello 209 m · Lunghezza 2,3 km · Tempo 50′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-046/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Rifugio Premuda – Vedetta di Crogole",
+      "quote": "Sentieri CAI FVG · 46 · Rif. Premuda – Bagnoli della Rosandra – Crogole – Vedetta di Crogole · Dislivello 160 m · Lunghezza 2,5 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "claut-cai-960a-rifugio-pradut": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-960a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Lesis – Rifugio Pradut",
+      "quote": "Sentieri CAI FVG · 960A · Lesis – Rifugio Pradut · Dislivello 790 m · Lunghezza 4,2 km · Tempo 2h 10′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "aviano-cai-971-casera-montelonga": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-971/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Pian delle More – Casera Montelonga",
+      "quote": "Sentieri CAI FVG · 971 · Pian delle More – Bivio sentiero n.985 – Casera Montelonga · Dislivello 300 m · Lunghezza 6,5 km · Tempo 2h 30’",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "claut-cai-901-ricovero-casera-feron": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-901/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Ponte Feron – Ricovero Casera Feron",
+      "quote": "Sentieri CAI FVG · 901 · Ponte Val Feron – Forcella Feron – Ricovero Casera Feron · Dislivello 490 m · Lunghezza 5 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "barcis-cai-974a-san-daniele-del-monte": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-974a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Roppe – San Daniele del Monte",
+      "quote": "Sentieri CAI FVG · 974A · SENTIERO DI SAN DANIELE · Dislivello 610 m · Lunghezza 3 km · Tempo 1h 50′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "savogna-cai-751-malga-gosgnach": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-751/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Montemaggiore – Malga Gosgnach",
+      "quote": "Sentieri CAI FVG · 751 · SENTIERO NATURA MONTE MATAJUR · Dislivello 186 m · Lunghezza 1,1 km · Tempo 45′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "pulfero-cai-723-chiesa-di-santandrea": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-723/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Stupizza – Chiesa di Sant’Andrea",
+      "quote": "Sentieri CAI FVG · 723 · Stupizza – Erbezzo – Goregnavas – Chiesa di S. Andrea · Dislivello 699 m · Lunghezza 3,78 km · Tempo 2h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "ampezzo-cai-238-rifugio-tita-piaz": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-2-dolomiti-pesarine-monti-di-sauris/s2-238/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Rifugio Tita Piaz",
+      "quote": "Sentieri CAI FVG · 238 · SENTIERO DEGLI ALPINI · Dislivello 600 m · Lunghezza 6,5 km · Tempo 2h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "sappada-cai-319-rifugio-monte-siera": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-319/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Cima Sappada – Rifugio Monte Siera",
+      "quote": "Sentieri CAI FVG · 319 · SAPPADA · Dislivello 315 m · Lunghezza 1,7 km · Tempo 1 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-352/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Parcheggio Rifugio Pordenone – 1° Belvedere del Campanile di Val Montanaia",
+      "quote": "Sentieri CAI FVG · 352 · Parcheggio Rif. Pordenone – Belvedere Campanile di Val Montanaia · Dislivello + 245 m -3m · Lunghezza 1,1 km · Tempo 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "treppo-ligosullo-cai-447-castel-valdajer": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-447/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Casera Ramaz – Castel Valdajer",
+      "quote": "Sentieri CAI FVG · 447 · Castel Valdajer – Casera Ramaz · Dislivello 290 m · Lunghezza 7 km · Tempo 2h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "paluzza-cai-463-malga-promosio": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-463/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Cleulis di Laipacco – Malga Promosio",
+      "quote": "Sentieri CAI FVG · 463 · Cleulis – Pramosio · Dislivello 721 m · Lunghezza 4,3 km · Tempo 2h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "paularo-cai-454a-casera-lodin": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-454a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Casera Ramaz – Casera Lodin",
+      "quote": "Sentieri CAI FVG · 454A · Casera Ramaz – Casera Lodinut bassa – Casera Lodin bivio sentiero 454 · Dislivello 400 m · Lunghezza 3,8 km · Tempo 1h 30’",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "paularo-cai-449-sella-meledis": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Casera Valbertad Bassa – Sella Meledis",
+      "quote": "Sentieri CAI FVG · 449 · Casera Valberta Bassa – Passo Meledis · Dislivello 175 m · Lunghezza 4 km · Tempo 1h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "paularo-cai-451-sella-cordin": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-451/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Casera Lanza – Sella Cordin",
+      "quote": "Sentieri CAI FVG · 451 · Casera Lanza – Casera Cordin Grande – Sella Cordin · Dislivello 200 m · Lunghezza 4 km · Tempo 1h 40′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "bordano-cai-838-monte-san-simeone": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-8-prealpi-carniche/s8-838/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Interneppo – Monte San Simeone",
+      "quote": "Sentieri CAI FVG · 838 · Interneppo – Monte Festa · Dislivello 798 · Lunghezza 4 km · Tempo 2h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "tolmezzo-cai-459-tolmezzo": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-459/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Tolmezzo",
+      "quote": "Sentieri CAI FVG · 459 · ANELLO DELLO STRABUT · Dislivello 660 m · Lunghezza 8 km · Tempo 3h 40′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "zuglio-cai-157a-chiesa-filiale-di-san-rocco": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-1-alpi-carniche/s1-157a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "San Pietro in Carnia – Chiesa filiale di San Rocco",
+      "quote": "Sentieri CAI FVG · 157A · Fielis – San Pietro in Carnia · Dislivello 71 m · Lunghezza 1 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "resia-cai-4-belvedere-roberto-buttolo": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-004/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Pendici del Piccolo Lanaro – Belvedere Roberto Buttolo",
+      "quote": "Sentieri CAI FVG · 4 · Repen – Bivio sentiero n. 024 (nord del Piccolo Lanaro) · Dislivello 151 m · Lunghezza 2,4 km · Tempo ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "paularo-cai-449a-casera-meledis-alta-1085-m": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449a/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": ". – Casera Meledis Alta: 1085 M",
+      "quote": "Sentieri CAI FVG · 449A · SBRIZZA ADRIANO · Dislivello 469 m · Lunghezza 2 km · Tempo 1h 30′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "malborghetto-valbruna-cai-608-malga-stechizza": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-608/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Valbruna – Malga Stechizza",
+      "quote": "Sentieri CAI FVG · 608 · Valbruna – Forcella Nebria – Malga Strechizza · Dislivello 560 m · Lunghezza 5 km · Tempo 2",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "resia-cai-741-monte-guarda": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-741/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Casera Coot – Monte Guarda",
+      "quote": "Sentieri CAI FVG · 741 · VIA ALPINA · Dislivello Salita 480 m · Lunghezza 2,1 km · Tempo 1h 20′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "dogna-cai-651-rifugio-grego": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-651/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Area dei Plans - Fortificazioni della I guerra mondiale – Rifugio Grego",
+      "quote": "Sentieri CAI FVG · 651 · Strada val Dogna (Cappella Zacchi) – Rif. Grego · Dislivello 460 m · Lunghezza 5,5 km · Tempo 1h 50′",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
+    },
+    "chiusaforte-cai-623-casera-larice": {
+      "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-623/",
+      "publisher": "Club Alpino Italiano, Regione Friuli Venezia Giulia, Commissione Giulio Carnica Sentieri (cai-fvg.it)",
+      "name": "Rifugio Divisione Julia – Casera Larice",
+      "quote": "Sentieri CAI FVG · 623 · Rifugio Divisione Julia – Casera Barboz – Casera Larice · Dislivello 500 m · Lunghezza 3,5 km · Tempo 1 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T17:49:00.000Z"
     }
   }
 }

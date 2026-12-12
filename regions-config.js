@@ -316,6 +316,11 @@
     ['Claut / Valcellina', 46.2690, 12.5140, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Cimolais', 46.2884, 12.4382, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Erto e Casso', 46.2755, 12.3713, 'Dolomiti Friulane', 'friuli', 'pordenone'],
+    // Carso (Trieste karst): Duino cliffs, the Opicina plateau, Basovizza and Val Rosandra.
+    ['Duino-Aurisina', 45.7730, 13.6040, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Opicina / Banne', 45.6830, 13.8000, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Basovizza', 45.6400, 13.8610, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['San Dorligo / Val Rosandra', 45.6150, 13.8600, 'Carso – Trieste', 'friuli', 'trieste'],
     // Piancavallo stays in the Dolomites region: its curated loop is part of the
     // Dolomites lake-loops collection, and a collection holds one region.
     ['Barcis', 46.1908, 12.5605, 'Valcellina – Piancavallo', 'dolomites', 'pordenone'],

@@ -117898,6 +117898,1910 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'trieste-cai-18-valico-di-monte-spaccato': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Sella di Banne – Valico di Monte Spaccato”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Trieste. Dog rules: Trieste: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 18 “PASSEGGIATA “DE RIN””, 3,4 km, 82 m, 1h 10′, grade T; line 3454 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 121 m up and 74 m down one way, high point 422 m. Start access: car park within 200 m (OSM). Shade 38% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sella di Banne – Valico di Monte Spaccato (Trieste, Carso)",
+      distance: 6.9,
+      elevation: 196,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 18 one way, between Sella di Banne and Valico di Monte Spaccato (3,4 km, 82 m of climb, 1h 10′, climb counted one way). ORMA walks it there and back on the same path: 6.9 km with 196 m of climb, about 2 h 15, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Sella di Banne (about 365 m), where CAI path 18 begins.",
+        "sequence": "Follow the red and white signs for CAI path 18 towards Valico di Monte Spaccato. On the way the path passes Grotta sul Monte Calvo (Ingresso 2) after about 0.3 km. It reaches Valico di Monte Spaccato (about 420 m) after 3.5 km. Come back the same way.",
+        "switches": "CAI 18 signs from Sella di Banne; past Grotta sul Monte Calvo (Ingresso 2); on to Valico di Monte Spaccato; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 18 (relation 2638696), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-018/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from The car park at Sella di Banne, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 18 and Valico di Monte Spaccato from Sella di Banne, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3,4 km, 82 m of climb, 1h 10′, between Sella di Banne and Valico di Monte Spaccato (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 18). There and back on the same path: 6.9 km with 196 m of climb in all, about 2 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 18 “Sella di Banne – Valico di Monte Spaccato”",
+          "Comune di Trieste, Regolamento per la tutela ed il benessere degli animali (Delibera CC 93 of 15 November 2004, amended by DC 39 of 27 March 2006), Art. 24 c.1: “nelle aree pubbliche o aperte al pubblico è obbligatorio l'utilizzo del guinzaglio”; for medium and large dogs the lead is at most 2 m and not extendable; muzzle only for aggressive dogs. Art. 28 c.2 repeats it for parks and gardens. The commune's own wording, covering all public places.",
+          "Natura 2000: the line crosses IT3341002 Aree Carsiche della Venezia Giulia; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Trieste asks for dogs on a lead in places open to the public"],
+      terrainType: "Forest track",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Carso: from Sella di Banne (about 365 m) through woods and open meadows, past Grotta sul Monte Calvo (Ingresso 2), to Valico di Monte Spaccato (about 420 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Trieste requires one in places open to the public.",
+      tips: "Start at Sella di Banne: 3.5 km and about 121 m of climbing to Valico di Monte Spaccato, then the same way back, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 18 Sella di Banne – Valico di Monte Spaccato", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-018/" },
+        { label: "Comune di Trieste, Regolamento per la tutela ed il benessere degli animali (PDF), Art. 24", url: "https://www.comune.trieste.it/media/files/032006/attachment/regobenetuteanimali.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.653627, lng: 13.825313, label: "The car park at Sella di Banne" },
+      desc: "CAI path 18 from Sella di Banne through woods and open meadows, past Grotta sul Monte Calvo (Ingresso 2), to Valico di Monte Spaccato at about 420 m: 6.9 km there and back with 196 m of climb, about 2 h 15."
+    },
+    'duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Medeazza / Medjevas – Grotta di Coisce”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Duino Aurisina / Devin - Nabrežina. Dog rules: Duino Aurisina: no walk dog rule (none); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 3A “WALK of PEACE”, 3 km, 166 m, , grade T; line 3201 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 118 m up and 15 m down one way, high point 264 m. Start access: car park within 200 m (OSM). Shade 76% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Medeazza / Medjevas – Grotta di Coisce (Duino Aurisina / Devin - Nabrežina, Carso)",
+      distance: 6.4,
+      elevation: 133,
+      hours: '1.96',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 3A one way, between Medeazza / Medjevas and Grotta di Coisce (3 km, 166 m of climb, climb counted one way). ORMA walks it there and back on the same path: 6.4 km with 133 m of climb, about 2 h, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Medeazza / Medjevas (about 161 m), where CAI path 3A begins.",
+        "sequence": "Follow the red and white signs for CAI path 3A towards Grotta di Coisce. On the way the path passes Ravne after about 0.3 km, Travisai after about 1.2 km, Proti Piciganišču after about 1.8 km and Stagni del Monte Ter / Kali na Teru after about 2.2 km. It reaches Grotta di Coisce (about 257 m) after 3.2 km. Come back the same way.",
+        "switches": "CAI 3A signs from Medeazza / Medjevas; past Ravne; past Travisai; past Proti Piciganišču; past Stagni del Monte Ter / Kali na Teru; on to Grotta di Coisce; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 3A (relation 2688775), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-003a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from The car park at Medeazza / Medjevas, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 3A and Grotta di Coisce from Medeazza / Medjevas, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, 166 m of climb, between Medeazza / Medjevas and Grotta di Coisce (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 3A). There and back on the same path: 6.4 km with 133 m of climb in all, about 2 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 3A “Medeazza / Medjevas – Grotta di Coisce”",
+          "Comune di Duino Aurisina / Devin-Nabrežina: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Natura 2000: the line crosses IT3341002 Aree Carsiche della Venezia Giulia; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Carso: from Medeazza / Medjevas (about 161 m) through the woods, past Ravne and Travisai, to Grotta di Coisce (about 257 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Medeazza / Medjevas: 3.2 km and about 118 m of climbing to Grotta di Coisce, then the same way back, about 2 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 3A Medeazza / Medjevas – Grotta di Coisce", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-003a/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.79664, lng: 13.60711, label: "The car park at Medeazza / Medjevas" },
+      desc: "CAI path 3A from Medeazza / Medjevas through the woods, past Ravne and Travisai, to Grotta di Coisce at about 257 m: 6.4 km there and back with 133 m of climb, about 2 h."
+    },
+    'duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “San Giovanni di Duino / Štivan – Castello di Duino / Devinski Grad”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Duino Aurisina / Devin - Nabrežina. Dog rules: Duino Aurisina: no walk dog rule (none); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 834 m of quiet lanes in all; 1.3 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 1A “SENTIERO DEL “MITREO””, 2,8 km, 51 m, 1 h, grade E; line 2773 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 74 m up and 43 m down one way, high point 70 m. Start access: car park within 200 m (OSM). Shade 15% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Giovanni di Duino / Štivan – Castello di Duino / Devinski Grad (Duino Aurisina / Devin - Nabrežina, Carso)",
+      distance: 5.5,
+      elevation: 117,
+      hours: '1.70',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 1A one way, between San Giovanni di Duino / Štivan and Castello di Duino / Devinski Grad (2,8 km, 51 m of climb, 1 h, climb counted one way). ORMA walks it there and back on the same path: 5.5 km with 117 m of climb, about 1 h 40, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at San Giovanni di Duino / Štivan (about 10 m), where CAI path 1A begins.",
+        "sequence": "Follow the red and white signs for CAI path 1A towards Castello di Duino / Devinski Grad. On the way the path passes Pozzo dei Colombi di Duino after about 0.3 km and Grotta del Dio Mithra / Mitrejeva jama after about 1.0 km. It reaches Castello di Duino / Devinski Grad (about 41 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 1A signs from San Giovanni di Duino / Štivan; past Pozzo dei Colombi di Duino; past Grotta del Dio Mithra / Mitrejeva jama; on to Castello di Duino / Devinski Grad; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 1A (relation 2689731), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-001a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from The car park at San Giovanni di Duino / Štivan, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 1A and Castello di Duino / Devinski Grad from San Giovanni di Duino / Štivan, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2,8 km, 51 m of climb, 1 h, between San Giovanni di Duino / Štivan and Castello di Duino / Devinski Grad (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 1A). There and back on the same path: 5.5 km with 117 m of climb in all, about 1 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 1A “San Giovanni di Duino / Štivan – Castello di Duino / Devinski Grad”",
+          "Comune di Duino Aurisina / Devin-Nabrežina: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Natura 2000: the line crosses IT3341002 Aree Carsiche della Venezia Giulia; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 834 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Carso: from San Giovanni di Duino / Štivan (about 10 m) over open ground, past Pozzo dei Colombi di Duino and Grotta del Dio Mithra / Mitrejeva jama, to Castello di Duino / Devinski Grad (about 41 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 2.7 km and a spring at about 0.0 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at San Giovanni di Duino / Štivan: 2.8 km and about 74 m of climbing to Castello di Duino / Devinski Grad, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 1A San Giovanni di Duino / Štivan – Castello di Duino / Devinski Grad", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-001a/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.788663, lng: 13.590933, label: "The car park at San Giovanni di Duino / Štivan" },
+      desc: "CAI path 1A from San Giovanni di Duino / Štivan over open ground, past Pozzo dei Colombi di Duino and Grotta del Dio Mithra / Mitrejeva jama, to Castello di Duino / Devinski Grad at about 41 m: 5.5 km there and back with 117 m of climb, about 1 h 40."
+    },
+    'san-dorligo-della-valle-dolina-cai-28-na-ozeji': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Pesek – Na Ožeji”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: San Dorligo della Valle / Dolina. Dog rules: San Dorligo della Valle: no walk dog rule (none); Riserva naturale regionale della Val Rosandra: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Riserva naturale regionale della Val Rosandra. Roads: 0 m of tertiary or bigger road in all, 40 m of quiet lanes in all; 0.6 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 28 “Pese – Monte Cocusso – Bivio sentiero n. 003”, 2,3 km, 209 m, 50′, grade E; line 2249 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 185 m up and 0 m down one way, high point 670 m. Start access: car park within 200 m (OSM). Shade 58% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pesek – Na Ožeji (San Dorligo della Valle / Dolina, Carso)",
+      distance: 4.5,
+      elevation: 185,
+      hours: '1.62',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 28 one way, between Pesek and Na Ožeji (2,3 km, 209 m of climb, 50′, climb counted one way). ORMA walks it there and back on the same path: 4.5 km with 185 m of climb, about 1 h 35, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pesek (about 476 m), where CAI path 28 begins.",
+        "sequence": "Follow the red and white signs for CAI path 28 towards Na Ožeji. On the way the path passes Peski after about 0.6 km and Tumulo del Monte Cocusso / Velika Groblja after about 1.7 km. It reaches Na Ožeji (about 662 m) after 2.2 km. Come back the same way.",
+        "switches": "CAI 28 signs from Pesek; past Peski; past Tumulo del Monte Cocusso / Velika Groblja; on to Na Ožeji; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 28 (relation 2714849), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-028/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from The car park at Pesek, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 28 and Na Ožeji from Pesek, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2,3 km, 209 m of climb, 50′, between Pesek and Na Ožeji (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 28). There and back on the same path: 4.5 km with 185 m of climb in all, about 1 h 35, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 28 “Pesek – Na Ožeji”",
+          "Comune di San Dorligo della Valle / Dolina: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315). The Val Rosandra reserve, which covers much of the commune's walking ground, has its own lead rule (see the reserve entry).",
+          "Regolamento della Riserva naturale regionale della Val Rosandra (DPReg 27 October 2005, n. 0376/Pres., BUR 45 of 9 November 2005), Art. 10 c.2: “Sono ammessi esclusivamente i cani al guinzaglio”. Confirmed by the PCS, Norme di attuazione (R4), Art. 32 'Misure regolamentari' c.24: “All'interno della Riserva sono ammessi esclusivamente i cani al guinzaglio” (PCS approved by DGR 920 of 26 June 2026 and DPReg 089/2026 of 23 July 2026, BUR S.O. 23 of 5 August 2026). Exempt: working shepherd, police, rescue dogs. Whole reserve, no zone limit.",
+          "Natura 2000: the line crosses IT3341002 Aree Carsiche della Venezia Giulia; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Val Rosandra reserve asks for dogs on a lead in the whole reserve","About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Carso: from Pesek (about 476 m) through woods and clearings, past Peski and Tumulo del Monte Cocusso / Velika Groblja, to Na Ožeji (about 662 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Val Rosandra reserve requires one in the whole reserve.",
+      tips: "Start at Pesek: 2.2 km and about 185 m of climbing to Na Ožeji, then the same way back, about 1 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 28 Pesek – Na Ožeji", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-028/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, Regolamento Riserva Val Rosandra (DPReg 0376/Pres. 2005, PDF), Art. 10", url: "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/tutela-ambiente-gestione-risorse-naturali/FOGLIA400/FOGLIA11/allegati/Regolamento.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.627984, lng: 13.896548, label: "The car park at Pesek" },
+      desc: "CAI path 28 from Pesek through woods and clearings, past Peski and Tumulo del Monte Cocusso / Velika Groblja, to Na Ožeji at about 662 m: 4.5 km there and back with 185 m of climb, about 1 h 35."
+    },
+    'san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Rifugio Premuda – Vedetta di Crogole”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: San Dorligo della Valle / Dolina. Dog rules: San Dorligo della Valle: no walk dog rule (none); Riserva naturale regionale della Val Rosandra: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Riserva naturale regionale della Val Rosandra. Roads: 274 m of tertiary or bigger road in all, 1,914 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 46 “Rif. Premuda – Bagnoli della Rosandra – Crogole – Vedetta di Crogole”, 2,5 km, 160 m, , grade T; line 2277 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 165 m up and 29 m down one way, high point 233 m. Start access: car park within 200 m (OSM). Shade 46% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Premuda – Vedetta di Crogole (San Dorligo della Valle / Dolina, Carso)",
+      distance: 4.6,
+      elevation: 194,
+      hours: '1.66',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 46 one way, between Rifugio Premuda and Vedetta di Crogole (2,5 km, 160 m of climb, climb counted one way). ORMA walks it there and back on the same path: 4.6 km with 194 m of climb, about 1 h 40, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Rifugio Premuda (about 92 m), where CAI path 46 begins.",
+        "sequence": "Follow the red and white signs for CAI path 46 towards Vedetta di Crogole. On the way the path passes Stara torkla / Vecchio frantoio after about 0.9 km. It reaches Vedetta di Crogole (about 233 m) after 2.3 km. Come back the same way.",
+        "switches": "CAI 46 signs from Rifugio Premuda; past Stara torkla / Vecchio frantoio; on to Vedetta di Crogole; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 46 (relation 2718481), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-046/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from The car park at Rifugio Premuda, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 46 and Vedetta di Crogole from Rifugio Premuda, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2,5 km, 160 m of climb, between Rifugio Premuda and Vedetta di Crogole (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 46). There and back on the same path: 4.6 km with 194 m of climb in all, about 1 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 46 “Rifugio Premuda – Vedetta di Crogole”",
+          "Comune di San Dorligo della Valle / Dolina: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315). The Val Rosandra reserve, which covers much of the commune's walking ground, has its own lead rule (see the reserve entry).",
+          "Regolamento della Riserva naturale regionale della Val Rosandra (DPReg 27 October 2005, n. 0376/Pres., BUR 45 of 9 November 2005), Art. 10 c.2: “Sono ammessi esclusivamente i cani al guinzaglio”. Confirmed by the PCS, Norme di attuazione (R4), Art. 32 'Misure regolamentari' c.24: “All'interno della Riserva sono ammessi esclusivamente i cani al guinzaglio” (PCS approved by DGR 920 of 26 June 2026 and DPReg 089/2026 of 23 July 2026, BUR S.O. 23 of 5 August 2026). Exempt: working shepherd, police, rescue dogs. Whole reserve, no zone limit.",
+          "Natura 2000: the line crosses IT3341002 Aree Carsiche della Venezia Giulia; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Val Rosandra reserve asks for dogs on a lead in the whole reserve","The walk crosses or briefly follows a main road (about 274 m in all): keep your dog on a short lead there","About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Carso: from Rifugio Premuda (about 92 m) through woods and open meadows, past Stara torkla / Vecchio frantoio, to Vedetta di Crogole (about 233 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.7 and 1.0 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Mario Premuda serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: the Val Rosandra reserve requires one in the whole reserve.",
+      tips: "Start at Rifugio Premuda: 2.3 km and about 165 m of climbing to Vedetta di Crogole, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 46 Rifugio Premuda – Vedetta di Crogole", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-046/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, Regolamento Riserva Val Rosandra (DPReg 0376/Pres. 2005, PDF), Art. 10", url: "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/tutela-ambiente-gestione-risorse-naturali/FOGLIA400/FOGLIA11/allegati/Regolamento.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.619261, lng: 13.865602, label: "The car park at Rifugio Premuda" },
+      desc: "CAI path 46 from Rifugio Premuda through woods and open meadows, past Stara torkla / Vecchio frantoio, to Vedetta di Crogole at about 233 m: 4.6 km there and back with 194 m of climb, about 1 h 40."
+    },
+    'claut-cai-960a-rifugio-pradut': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Lesis – Rifugio Pradut”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Claut. Dog rules: Claut: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 652 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 960A “Lesis – Rifugio Pradut”, 4,2 km, 790 m, 2h 10′, grade E; line 4398 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 757 m up and 0 m down one way, high point 1422 m. Start access: public road within 200 m (OSM). Shade 96% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lesis – Rifugio Pradut (Claut, Prealpi Carniche)",
+      distance: 8.8,
+      elevation: 757,
+      hours: '5.14',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 960A one way, between Lesis and Rifugio Pradut (4,2 km, 790 m of climb, 2h 10′, climb counted one way). ORMA walks it there and back on the same path: 8.8 km with 757 m of climb, about 5 h 10, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lesis (about 665 m), where CAI path 960A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 960A towards Rifugio Pradut. On the way the path passes Bosco Lesis after about 1.4 km. It reaches Rifugio Pradut (about 1,422 m) after 4.4 km. Come back the same way.",
+        "switches": "CAI 960A signs from Lesis; past Bosco Lesis; on to Rifugio Pradut; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 960A (relation 139960), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-960a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from Lesis, where CAI path 960A begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 960A and Rifugio Pradut from Lesis, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4,2 km, 790 m of climb, 2h 10′, between Lesis and Rifugio Pradut (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 960A). There and back on the same path: 8.8 km with 757 m of climb in all, about 5 h 10, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 960A “Lesis – Rifugio Pradut”",
+          "Comune di Claut: no police-urbana, rural-police or animal regulation was found, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 652 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Prealpi Carniche: from Lesis (about 665 m) through the woods, past Bosco Lesis, to Rifugio Pradut (about 1,422 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Pradut serves drinks in its open season.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Lesis: 4.4 km and about 757 m of climbing to Rifugio Pradut, then the same way back, about 5 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 960A Lesis – Rifugio Pradut", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-960a/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.272733, lng: 12.553868, label: "Lesis, where CAI path 960A begins" },
+      desc: "CAI path 960A from Lesis through the woods, past Bosco Lesis, to Rifugio Pradut at about 1,422 m: 8.8 km there and back with 757 m of climb, about 5 h 10."
+    },
+    'aviano-cai-971-casera-montelonga': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Pian delle More – Casera Montelonga”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Aviano, Barcis. Dog rules: Aviano: lead (rural police art. 43, text unconfirmed; owner call 4 Dec 2026); Barcis: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 971 “Pian delle More – Bivio sentiero n.985 – Casera Montelonga”, 6,5 km, 300 m, 2h 30’, grade E; line 6192 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 293 m up and 146 m down one way, high point 1437 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian delle More – Casera Montelonga (Aviano, Barcis, Prealpi Carniche)",
+      distance: 12.4,
+      elevation: 439,
+      hours: '4.27',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 971 one way, between Pian delle More and Casera Montelonga (6,5 km, 300 m of climb, 2h 30’, climb counted one way). ORMA walks it there and back on the same path: 12.4 km with 439 m of climb, about 4 h 15, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pian delle More (about 1,171 m), where CAI path 971 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 971 towards Casera Montelonga. On the way the path passes Bus della Giacchettina after about 2.4 km and 8125 | CL05 after about 3.0 km. It reaches Casera Montelonga (about 1,323 m) after 6.2 km. Come back the same way.",
+        "switches": "CAI 971 signs from Pian delle More; past Bus della Giacchettina; past 8125 | CL05; on to Casera Montelonga; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 971 (relation 140115), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-971/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.2 km from Pian delle More, where CAI path 971 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 971 and Casera Montelonga from Pian delle More, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6,5 km, 300 m of climb, 2h 30’, between Pian delle More and Casera Montelonga (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 971). There and back on the same path: 12.4 km with 439 m of climb in all, about 4 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 971 “Pian delle More – Casera Montelonga”",
+          "Comune di Aviano, Regolamento di polizia rurale, art. 43: dogs on a lead in places open to the public (the regulation’s text did not open online; owner call of 4 Dec 2026 to build with this lead line, source unconfirmed)",
+          "Comune di Barcis: no police-urbana, rural-police or animal regulation was found, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Aviano asks for dogs on a lead in places open to the public","Cows may graze around Ricovero Casera Montelonga and Casera Montelonga in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Prealpi Carniche: from Pian delle More (about 1,171 m) through the woods, past Bus della Giacchettina and 8125 | CL05, to Casera Montelonga (about 1,323 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Aviano’s rural police regulation requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Pian delle More: 6.2 km and about 293 m of climbing to Casera Montelonga, then the same way back, about 4 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 971 Pian delle More – Casera Montelonga", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-971/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.131025, lng: 12.531322, label: "Pian delle More, where CAI path 971 begins" },
+      desc: "CAI path 971 from Pian delle More through the woods, past Bus della Giacchettina and 8125 | CL05, to Casera Montelonga at about 1,323 m: 12.4 km there and back with 439 m of climb, about 4 h 15."
+    },
+    'claut-cai-901-ricovero-casera-feron': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Ponte Feron – Ricovero Casera Feron”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Claut, Cimolais. Dog rules: Claut: no walk dog rule (none); Cimolais: lead or muzzle in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 901 “Ponte Val Feron – Forcella Feron – Ricovero Casera Feron”, 5 km, 490 m, , grade E; line 4230 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 491 m up and 13 m down one way, high point 1016 m. Start access: public road within 200 m (OSM). Shade 65% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte Feron – Ricovero Casera Feron (Claut, Cimolais, Prealpi Carniche)",
+      distance: 8.5,
+      elevation: 504,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 901 one way, between Ponte Feron and Ricovero Casera Feron (5 km, 490 m of climb, climb counted one way). ORMA walks it there and back on the same path: 8.5 km with 504 m of climb, about 3 h 45, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ponte Feron (about 530 m), where CAI path 901 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 901 towards Ricovero Casera Feron. It reaches Ricovero Casera Feron (about 1,014 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI 901 signs from Ponte Feron; on to Ricovero Casera Feron; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 901 (relation 141709), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-901/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from Ponte Feron, where CAI path 901 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 901 and Ricovero Casera Feron from Ponte Feron, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5 km, 490 m of climb, between Ponte Feron and Ricovero Casera Feron (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 901). There and back on the same path: 8.5 km with 504 m of climb in all, about 3 h 45, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 901 “Ponte Feron – Ricovero Casera Feron”",
+          "Comune di Claut: no police-urbana, rural-police or animal regulation was found, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Cimolais, Regolamento di Polizia Rurale (DCC 5 of 16 March 2001, CO.RE.CO. 11 July 2001), Art. 74 c.1: dogs on roads and in every place open to the public “devono essere muniti di idonea museruola quando non tenuti a guinzaglio”. Applies to the whole municipal territory (Art. 3). Exempt: working shepherd and hunting dogs.",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cimolais asks for dogs on a lead or muzzled in public places","About 1.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Casera Feron and Ricovero Casera Feron in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Prealpi Carniche: from Ponte Feron (about 530 m) through woods and clearings to Ricovero Casera Feron (about 1,014 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Cimolais’s regulation requires one or the other in public places. Keep it on a short lead near grazing cows.",
+      tips: "Start at Ponte Feron: 4.2 km and about 491 m of climbing to Ricovero Casera Feron, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 901 Ponte Feron – Ricovero Casera Feron", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-901/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Cimolais, Regolamento di Polizia Rurale (PDF, scanned; Art. 74 on PDF p. 29)", url: "https://comune.cimolais.pn.it/media/files/093014/attachment/Regolamento_polizia_rurale_SXaBfpe.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.250925, lng: 12.462677, label: "Ponte Feron, where CAI path 901 begins" },
+      desc: "CAI path 901 from Ponte Feron through woods and clearings to Ricovero Casera Feron at about 1,014 m: 8.5 km there and back with 504 m of climb, about 3 h 45."
+    },
+    'barcis-cai-974a-san-daniele-del-monte': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Roppe – San Daniele del Monte”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Barcis. Dog rules: Barcis: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 5.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 974A “SENTIERO DI SAN DANIELE”, 3 km, 610 m, 1h 50′, grade E; line 2763 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 579 m up and 21 m down one way, high point 1048 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roppe – San Daniele del Monte (Barcis, Prealpi Carniche)",
+      distance: 5.5,
+      elevation: 601,
+      hours: '3.89',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 974A one way, between Roppe and San Daniele del Monte (3 km, 610 m of climb, 1h 50′, climb counted one way). ORMA walks it there and back on the same path: 5.5 km with 601 m of climb, about 3 h 55, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Roppe (about 490 m), where CAI path 974A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 974A towards San Daniele del Monte. On the way the path passes Casa dal Pichel after about 1.2 km. It reaches San Daniele del Monte (about 1,045 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 974A signs from Roppe; past Casa dal Pichel; on to San Daniele del Monte; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 974A (relation 12280174), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-974a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Roppe, where CAI path 974A begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 974A and San Daniele del Monte from Roppe, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, 610 m of climb, 1h 50′, between Roppe and San Daniele del Monte (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 974A). There and back on the same path: 5.5 km with 601 m of climb in all, about 3 h 55, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 974A “Roppe – San Daniele del Monte”",
+          "Comune di Barcis: no police-urbana, rural-police or animal regulation was found, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Prealpi Carniche: from Roppe (about 490 m) through the woods, past Casa dal Pichel, to San Daniele del Monte (about 1,045 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Roppe: 2.8 km and about 579 m of climbing to San Daniele del Monte, then the same way back, about 3 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 974A Roppe – San Daniele del Monte", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-9-prealpi-carniche/s9-974a/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.194254, lng: 12.565452, label: "Roppe, where CAI path 974A begins" },
+      desc: "CAI path 974A from Roppe through the woods, past Casa dal Pichel, to San Daniele del Monte at about 1,045 m: 5.5 km there and back with 601 m of climb, about 3 h 55."
+    },
+    'savogna-cai-751-malga-gosgnach': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Montemaggiore – Malga Gosgnach”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Savogna. Dog rules: Savogna: no walk dog rule (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 751 “SENTIERO NATURA MONTE MATAJUR”, 1,1 km, 186 m, 45′, grade E; line 1034 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 168 m up and 0 m down one way, high point 1186 m. Start access: bus stop within 200 m (OSM). Shade 22% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Montemaggiore – Malga Gosgnach (Savogna, Prealpi Giulie)",
+      distance: 2.1,
+      elevation: 168,
+      hours: '1.16',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 751 one way, between Montemaggiore and Malga Gosgnach (1,1 km, 186 m of climb, 45′, climb counted one way). ORMA walks it there and back on the same path: 2.1 km with 168 m of climb, about 1 h 10, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Montemaggiore (about 1,010 m), where CAI path 751 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 751 towards Malga Gosgnach. It reaches Malga Gosgnach (about 1,186 m) after 1.0 km. Come back the same way.",
+        "switches": "CAI 751 signs from Montemaggiore; on to Malga Gosgnach; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 751 (relation 3000305), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-751/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from Montemaggiore, where CAI path 751 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 751 and Malga Gosgnach from Montemaggiore, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1,1 km, 186 m of climb, 45′, between Montemaggiore and Malga Gosgnach (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 751). There and back on the same path: 2.1 km with 168 m of climb in all, about 1 h 10, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 751 “Montemaggiore – Malga Gosgnach”",
+          "Comune di Savogna publishes the UTI del Natisone, Regolamento di Polizia Urbana 'Norme per la civile convivenza' (approved by the Assemblea dei Sindaci; act number and date not printed), Art. 56 'Cani' covers only private property and droppings (“chiunque conduca cani in area pubblica… raccoglierne le deiezioni”): no lead or muzzle rule, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Cows may graze around Malga Gosgnach in summer: keep your dog on a short lead near the herd and walk calmly past","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Prealpi Giulie: from Montemaggiore (about 1,010 m) over open ground to Malga Gosgnach (about 1,186 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Montemaggiore: 1.0 km and about 168 m of climbing to Malga Gosgnach, then the same way back, about 1 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 751 Montemaggiore – Malga Gosgnach", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-751/" },
+        { label: "UTI del Natisone, Regolamento di Polizia Urbana (PDF, Savogna's site), Art. 56", url: "https://comune.savogna.ud.it/media/files/030108/attachment/REG.POL.URBANA_DEFINITIVO.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.196267, lng: 13.528407, label: "Montemaggiore, where CAI path 751 begins" },
+      desc: "CAI path 751 from Montemaggiore over open ground to Malga Gosgnach at about 1,186 m: 2.1 km there and back with 168 m of climb, about 1 h 10."
+    },
+    'pulfero-cai-723-chiesa-di-santandrea': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Stupizza – Chiesa di Sant’Andrea”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Pulfero. Dog rules: Pulfero: no walk dog rule (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Forra del Pradolino e Monte Mia. Roads: 0 m of tertiary or bigger road in all, 402 m of quiet lanes in all; 4.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 723 “Stupizza – Erbezzo – Goregnavas – Chiesa di S. Andrea”, 3,78 km, 699 m, 2h, grade E; line 3660 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 615 m up and 26 m down one way, high point 795 m. Start access: bus stop within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stupizza – Chiesa di Sant’Andrea (Pulfero, Prealpi Giulie)",
+      distance: 7.3,
+      elevation: 641,
+      hours: '4.34',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 723 one way, between Stupizza and Chiesa di Sant’Andrea (3,78 km, 699 m of climb, 2h, climb counted one way). ORMA walks it there and back on the same path: 7.3 km with 641 m of climb, about 4 h 20, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Stupizza (about 206 m), where CAI path 723 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 723 towards Chiesa di Sant’Andrea. It reaches Chiesa di Sant’Andrea (about 794 m) after 3.7 km. Come back the same way.",
+        "switches": "CAI 723 signs from Stupizza; on to Chiesa di Sant’Andrea; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 723 (relation 4859455), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-723/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from Stupizza, where CAI path 723 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 723 and Chiesa di Sant’Andrea from Stupizza, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3,78 km, 699 m of climb, 2h, between Stupizza and Chiesa di Sant’Andrea (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 723). There and back on the same path: 7.3 km with 641 m of climb in all, about 4 h 20, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 723 “Stupizza – Chiesa di Sant’Andrea”",
+          "Comune di Pulfero is a member of the UTI del Natisone, Regolamento di Polizia Urbana 'Norme per la civile convivenza' (approved by the Assemblea dei Sindaci; act number and date not printed), Art. 56 'Cani' covers only private property and droppings (“chiunque conduca cani in area pubblica… raccoglierne le deiezioni”): no lead or muzzle rule, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 402 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Prealpi Giulie: from Stupizza (about 206 m) through woods and clearings to Chiesa di Sant’Andrea (about 794 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Stupizza: 3.7 km and about 615 m of climbing to Chiesa di Sant’Andrea, then the same way back, about 4 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 723 Stupizza – Chiesa di Sant’Andrea", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-723/" },
+        { label: "UTI del Natisone, Regolamento di Polizia Urbana (PDF, as published by Savogna), Art. 56", url: "https://comune.savogna.ud.it/media/files/030108/attachment/REG.POL.URBANA_DEFINITIVO.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.199678, lng: 13.46901, label: "Stupizza, where CAI path 723 begins" },
+      desc: "CAI path 723 from Stupizza through woods and clearings to Chiesa di Sant’Andrea at about 794 m: 7.3 km there and back with 641 m of climb, about 4 h 20."
+    },
+    'ampezzo-cai-238-rifugio-tita-piaz': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Rifugio Tita Piaz”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ampezzo. Dog rules: Ampezzo: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.8 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 238 “SENTIERO DEGLI ALPINI”, 6,5 km, 600 m, 2h, grade E; line 6365 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 508 m up and 502 m down one way, high point 1807 m. Start access: car park within 200 m (OSM). Shade 76% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Tita Piaz (Ampezzo, Dolomiti Pesarine e Monti di Sauris)",
+      distance: 6.4,
+      elevation: 508,
+      hours: '3.49',
+      routeShape: 'lollipop',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 238 as a loop from Rifugio Tita Piaz (6,5 km, 600 m of climb, 2h). ORMA measured it on its line: 6.4 km with 508 m of climb, about 3 h 30.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Rifugio Tita Piaz (about 1,417 m), where CAI path 238 begins.",
+        "sequence": "Follow the red and white signs for CAI path 238 towards Rifugio Tita Piaz. On the way the path passes Ricovero Casera Nauleni after about 1.2 km, Ricovero Casera Colmaier after about 3.1 km, Monte Colmaier after about 4.2 km and Monte Nauleni after about 4.9 km. The path comes back round to Rifugio Tita Piaz after 6.4 km.",
+        "switches": "CAI 238 signs from Rifugio Tita Piaz; past Ricovero Casera Nauleni; past Ricovero Casera Colmaier; past Monte Colmaier; past Monte Nauleni; round to Rifugio Tita Piaz.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 238 (relation 2430834), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-2-dolomiti-pesarine-monti-di-sauris/s2-238/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.4 km from The car park at Rifugio Tita Piaz, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it; the stored line is drawn on 14 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 238 from Rifugio Tita Piaz, round the loop past Ricovero Casera Nauleni and back to Rifugio Tita Piaz, as the CAI Friuli Venezia Giulia path pages numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6,5 km, 600 m of climb, 2h (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 238). Measured by ORMA on the line: 6.4 km with 508 m of climb, about 3 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 238 “Rifugio Tita Piaz”",
+          "Comune di Ampezzo: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Ricovero Casera Nauleni and Ricovero Casera Colmaier in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI loop in the Dolomiti Pesarine e Monti di Sauris: from Rifugio Tita Piaz (about 1,417 m) through the woods, past Ricovero Casera Nauleni and Ricovero Casera Colmaier,, up to about 1,807 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Tita Piaz serves drinks in its open season.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Rifugio Tita Piaz: the loop is 6.4 km with about 508 m of climbing, about 3 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 238 Rifugio Tita Piaz", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-2-dolomiti-pesarine-monti-di-sauris/s2-238/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.42561, lng: 12.741509, label: "The car park at Rifugio Tita Piaz" },
+      desc: "CAI path 238, a loop from Rifugio Tita Piaz through the woods: 6.4 km with 508 m of climb, about 3 h 30."
+    },
+    'sappada-cai-319-rifugio-monte-siera': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Cima Sappada – Rifugio Monte Siera”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sappada. Dog rules: Sappada: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 319 “SAPPADA”, 1,7 km, 315 m, 1 h, grade E; line 1899 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 322 m up and 0 m down one way, high point 1609 m. Start access: car park within 200 m (OSM). Shade 62% from OSM forest polygons. Largest overlap with a live walk 69%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cima Sappada – Rifugio Monte Siera (Sappada, Dolomiti Friulane)",
+      distance: 3.8,
+      elevation: 322,
+      hours: '2.19',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 319 one way, between Cima Sappada and Rifugio Monte Siera (1,7 km, 315 m of climb, 1 h, climb counted one way). ORMA walks it there and back on the same path: 3.8 km with 322 m of climb, about 2 h 10, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cima Sappada (about 1,286 m), where CAI path 319 begins.",
+        "sequence": "Follow the red and white signs for CAI path 319 towards Rifugio Monte Siera. It reaches Rifugio Monte Siera (about 1,609 m) after 1.9 km. Come back the same way.",
+        "switches": "CAI 319 signs from Cima Sappada; on to Rifugio Monte Siera; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 319 (relation 4048722), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-319/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from The car park at Cima Sappada, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 319 and Rifugio Monte Siera from Cima Sappada, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1,7 km, 315 m of climb, 1 h, between Cima Sappada and Rifugio Monte Siera (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 319). There and back on the same path: 3.8 km with 322 m of climb in all, about 2 h 10, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 319 “Cima Sappada – Rifugio Monte Siera”",
+          "Comune di Sappada / Plodar Gemande, Regolamento di Polizia Rurale (DCC 12 of 30 April 2015), Art. 12-bis c.4 (Condotta dei cani): “è fatto obbligo di utilizzare il guinzaglio e, ove sia necessario, anche la apposita museruola qualora gli animali possano determinare pericolo, danni o disturbo”; owners must not let dogs roam uncontrolled. Exempt: guide dogs, police and civil-protection dogs. Art. 1: the rural police service covers the whole commune territory.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Sappada asks for dogs on a lead in places open to the public","About 1.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Dolomiti Friulane: from Cima Sappada (about 1,286 m) through woods and clearings to Rifugio Monte Siera (about 1,609 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Monte Siera serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Sappada requires one in places open to the public.",
+      tips: "Start at Cima Sappada: 1.9 km and about 322 m of climbing to Rifugio Monte Siera, then the same way back, about 2 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 319 Cima Sappada – Rifugio Monte Siera", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-319/" },
+        { label: "Comune di Sappada, Regolamento di Polizia Rurale (PDF), Art. 12-bis", url: "https://www.comune.sappada.ud.it/media/files/030189/attachment/Reg_Polizia_Rurale.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.566193, lng: 12.720033, label: "The car park at Cima Sappada" },
+      desc: "CAI path 319 from Cima Sappada through woods and clearings to Rifugio Monte Siera at about 1,609 m: 3.8 km there and back with 322 m of climb, about 2 h 10."
+    },
+    'cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Parcheggio Rifugio Pordenone – 1° Belvedere del Campanile di Val Montanaia”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cimolais. Dog rules: Cimolais: lead or muzzle in public places; Parco naturale regionale delle Dolomiti Friulane: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Parco Naturale Dolomiti Friulane. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 352 “Parcheggio Rif. Pordenone – Belvedere Campanile di Val Montanaia”, 1,1 km, + 245 m -3m, 30′, grade E; line 843 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 232 m up and 0 m down one way, high point 1459 m. Start access: car park within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parcheggio Rifugio Pordenone – 1° Belvedere del Campanile di Val Montanaia (Cimolais, Dolomiti Friulane)",
+      distance: 1.7,
+      elevation: 232,
+      hours: '1.45',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 352 one way, between Parcheggio Rifugio Pordenone and 1° Belvedere del Campanile di Val Montanaia (1,1 km, + 245 m -3m of climb, 30′, climb counted one way). ORMA walks it there and back on the same path: 1.7 km with 232 m of climb, about 1 h 25, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Parcheggio Rifugio Pordenone (about 1,227 m), where CAI path 352 begins.",
+        "sequence": "Follow the red and white signs for CAI path 352 towards 1° Belvedere del Campanile di Val Montanaia. It reaches 1° Belvedere del Campanile di Val Montanaia (about 1,459 m) after 0.8 km. Come back the same way.",
+        "switches": "CAI 352 signs from Parcheggio Rifugio Pordenone; on to 1° Belvedere del Campanile di Val Montanaia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 352 (relation 21001152), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-352/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.8 km from The car park at Parcheggio Rifugio Pordenone, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 352 and 1° Belvedere del Campanile di Val Montanaia from Parcheggio Rifugio Pordenone, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1,1 km, + 245 m -3m of climb, 30′, between Parcheggio Rifugio Pordenone and 1° Belvedere del Campanile di Val Montanaia (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 352). There and back on the same path: 1.7 km with 232 m of climb in all, about 1 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 352 “Parcheggio Rifugio Pordenone – 1° Belvedere del Campanile di Val Montanaia”",
+          "Comune di Cimolais, Regolamento di Polizia Rurale (DCC 5 of 16 March 2001, CO.RE.CO. 11 July 2001), Art. 74 c.1: dogs on roads and in every place open to the public “devono essere muniti di idonea museruola quando non tenuti a guinzaglio”. Applies to the whole municipal territory (Art. 3). Exempt: working shepherd and hunting dogs.",
+          "Regolamento del Parco naturale regionale delle Dolomiti Friulane (DPReg 12 February 2021, n. 013/Pres., BUR 8 of 24 February 2021), Art. 10 c.3: “Sono ammessi esclusivamente i cani al guinzaglio, nelle zone RN”, except rescue dogs and dogs with herds or flocks under the shepherd's control. Outside RN zones the regulation sets no lead rule.",
+          "Natura 2000: the line crosses IT3310001 Dolomiti Friulane; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cimolais asks for dogs on a lead or muzzled in public places","The Dolomiti Friulane park asks for dogs on a lead in its nature-reserve (RN) zones","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Dolomiti Friulane: from Parcheggio Rifugio Pordenone (about 1,227 m) through the woods to 1° Belvedere del Campanile di Val Montanaia (about 1,459 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Cimolais’s regulation requires one or the other in public places. Keep your dog on a lead in the park’s nature-reserve (RN) zones: the Dolomiti Friulane park regulation requires it (DPReg 013/Pres. 2021, art. 10 c.3).",
+      tips: "Start at Parcheggio Rifugio Pordenone: 0.8 km and about 232 m of climbing to 1° Belvedere del Campanile di Val Montanaia, then the same way back, about 1 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 352 Parcheggio Rifugio Pordenone – 1° Belvedere del Campanile di Val Montanaia", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-3-dolomiti-friulane-alpi-prealpi-carniche/s3-352/" },
+        { label: "Comune di Cimolais, Regolamento di Polizia Rurale (PDF, scanned; Art. 74 on PDF p. 29)", url: "https://comune.cimolais.pn.it/media/files/093014/attachment/Regolamento_polizia_rurale_SXaBfpe.pdf" },
+        { label: "Regione FVG Lexview, DPReg 013/Pres. 2021 (PDF), Art. 10", url: "https://lexview-int.regione.fvg.it/FontiNormative/ScaricaDocumento.aspx?Id=6363" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.379745, lng: 12.488618, label: "The car park at Parcheggio Rifugio Pordenone" },
+      desc: "CAI path 352 from Parcheggio Rifugio Pordenone through the woods to 1° Belvedere del Campanile di Val Montanaia at about 1,459 m: 1.7 km there and back with 232 m of climb, about 1 h 25."
+    },
+    'treppo-ligosullo-cai-447-castel-valdajer': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Ramaz – Castel Valdajer”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Treppo Ligosullo, Paularo. Dog rules: Treppo Ligosullo: no walk dog rule (none); Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Monti Dimon e Paularo, Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 18 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 447 “Castel Valdajer – Casera Ramaz”, 7 km, 290 m, 2h 30′, grade E; line 6211 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 564 m up and 155 m down one way, high point 1446 m. Start access: public road within 200 m (OSM). Shade 87% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Ramaz – Castel Valdajer (Treppo Ligosullo, Paularo, Alpi Carniche)",
+      distance: 12.4,
+      elevation: 719,
+      hours: '5.39',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 447 one way, between Casera Ramaz and Castel Valdajer (7 km, 290 m of climb, 2h 30′, climb counted one way). ORMA walks it there and back on the same path: 12.4 km with 719 m of climb, about 5 h 25, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casera Ramaz (about 986 m), where CAI path 447 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 447 towards Castel Valdajer. It reaches Castel Valdajer (about 1,395 m) after 6.2 km. Come back the same way.",
+        "switches": "CAI 447 signs from Casera Ramaz; on to Castel Valdajer; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 447 (relation 141416), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-447/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.2 km from Casera Ramaz, where CAI path 447 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 12.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 447 and Castel Valdajer from Casera Ramaz, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7 km, 290 m of climb, 2h 30′, between Casera Ramaz and Castel Valdajer (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 447). There and back on the same path: 12.4 km with 719 m of climb in all, about 5 h 25, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 447 “Casera Ramaz – Castel Valdajer”",
+          "Comune di Treppo Ligosullo: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Casera Ramaz (about 986 m) through the woods to Castel Valdajer (about 1,395 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public.",
+      tips: "Start at Casera Ramaz: 6.2 km and about 564 m of climbing to Castel Valdajer, then the same way back, about 5 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 447 Casera Ramaz – Castel Valdajer", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-447/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.577433, lng: 13.113728, label: "Casera Ramaz, where CAI path 447 begins" },
+      desc: "CAI path 447 from Casera Ramaz through the woods to Castel Valdajer at about 1,395 m: 12.4 km there and back with 719 m of climb, about 5 h 25."
+    },
+    'paluzza-cai-463-malga-promosio': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Cleulis di Laipacco – Malga Promosio”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Paluzza. Dog rules: Paluzza: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 640 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 463 “Cleulis – Pramosio”, 4,3 km, 721 m, 2h, grade E; line 4673 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 689 m up and 0 m down one way, high point 1524 m. Start access: bus stop within 200 m (OSM). Shade 86% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cleulis di Laipacco – Malga Promosio (Paluzza, Alpi Carniche)",
+      distance: 9.3,
+      elevation: 689,
+      hours: '4.84',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 463 one way, between Cleulis di Laipacco and Malga Promosio (4,3 km, 721 m of climb, 2h, climb counted one way). ORMA walks it there and back on the same path: 9.3 km with 689 m of climb, about 4 h 50, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cleulis di Laipacco (about 826 m), where CAI path 463 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 463 towards Malga Promosio. It reaches Malga Promosio (about 1,523 m) after 4.7 km. Come back the same way.",
+        "switches": "CAI 463 signs from Cleulis di Laipacco; on to Malga Promosio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 463 (relation 1968816), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-463/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.7 km from Cleulis di Laipacco, where CAI path 463 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 51 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 463 and Malga Promosio from Cleulis di Laipacco, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4,3 km, 721 m of climb, 2h, between Cleulis di Laipacco and Malga Promosio (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 463). There and back on the same path: 9.3 km with 689 m of climb in all, about 4 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 463 “Cleulis di Laipacco – Malga Promosio”",
+          "Comune di Paluzza, Regolamento Comunale di Polizia Rurale (adoption act and date not printed in the published text), Art. 18 (Obblighi di condotta per i proprietari dei cani): “È fatto obbligo di utilizzare il guinzaglio e, ove necessario, anche la museruola qualora gli animali possano determinare pericolo, danni o disturbo.” Exempt: guide, police and civil-protection dogs. Art. 1: applies to the rural, landscape and environmental zones of the town plan and to urban areas with rural activities.",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 86,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Paluzza asks for dogs on a lead in places open to the public","About 640 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Malga Promosio in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Cleulis di Laipacco (about 826 m) through the woods to Malga Promosio (about 1,523 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paluzza requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Cleulis di Laipacco: 4.7 km and about 689 m of climbing to Malga Promosio, then the same way back, about 4 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 463 Cleulis di Laipacco – Malga Promosio", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-463/" },
+        { label: "Comune di Paluzza, Regolamento di Polizia Rurale (PDF), Art. 18", url: "https://www.comune.paluzza.ud.it/media/files/030071/attachment/Regolamento_di_polizia_rurale.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.566584, lng: 13.00796, label: "Cleulis di Laipacco, where CAI path 463 begins" },
+      desc: "CAI path 463 from Cleulis di Laipacco through the woods to Malga Promosio at about 1,523 m: 9.3 km there and back with 689 m of climb, about 4 h 50."
+    },
+    'paularo-cai-454a-casera-lodin': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Ramaz – Casera Lodin”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Paularo. Dog rules: Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 454A “Casera Ramaz – Casera Lodinut bassa – Casera Lodin bivio sentiero 454”, 3,8 km, 400 m, 1h 30’, grade E; line 3778 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 475 m up and 74 m down one way, high point 1453 m. Start access: public road within 200 m (OSM). Shade 94% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Ramaz – Casera Lodin (Paularo, Alpi Carniche)",
+      distance: 7.6,
+      elevation: 549,
+      hours: '3.87',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 454A one way, between Casera Ramaz and Casera Lodin (3,8 km, 400 m of climb, 1h 30’, climb counted one way). ORMA walks it there and back on the same path: 7.6 km with 549 m of climb, about 3 h 50, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casera Ramaz (about 1,052 m), where CAI path 454A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 454A towards Casera Lodin. It reaches Casera Lodin (about 1,453 m) after 3.8 km. Come back the same way.",
+        "switches": "CAI 454A signs from Casera Ramaz; on to Casera Lodin; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 454A (relation 1968817), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-454a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from Casera Ramaz, where CAI path 454A begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 454A and Casera Lodin from Casera Ramaz, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3,8 km, 400 m of climb, 1h 30’, between Casera Ramaz and Casera Lodin (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 454A). There and back on the same path: 7.6 km with 549 m of climb in all, about 3 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 454A “Casera Ramaz – Casera Lodin”",
+          "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","Cows may graze around Casera Lodin in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Casera Ramaz (about 1,052 m) through the woods to Casera Lodin (about 1,453 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Casera Ramaz: 3.8 km and about 475 m of climbing to Casera Lodin, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 454A Casera Ramaz – Casera Lodin", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-454a/" },
+        { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.57994, lng: 13.115771, label: "Casera Ramaz, where CAI path 454A begins" },
+      desc: "CAI path 454A from Casera Ramaz through the woods to Casera Lodin at about 1,453 m: 7.6 km there and back with 549 m of climb, about 3 h 50."
+    },
+    'paularo-cai-449-sella-meledis': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Valbertad Bassa – Sella Meledis”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Paularo. Dog rules: Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 449 “Casera Valberta Bassa – Passo Meledis”, 4 km, 175 m, 1h 30′, grade E; line 2917 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 179 m up and 22 m down one way, high point 1575 m. Start access: car park within 200 m (OSM). Shade 58% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Valbertad Bassa – Sella Meledis (Paularo, Alpi Carniche)",
+      distance: 5.8,
+      elevation: 201,
+      hours: '2.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 449 one way, between Casera Valbertad Bassa and Sella Meledis (4 km, 175 m of climb, 1h 30′, climb counted one way). ORMA walks it there and back on the same path: 5.8 km with 201 m of climb, about 2 h, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Casera Valbertad Bassa (about 1,418 m), where CAI path 449 begins.",
+        "sequence": "Follow the red and white signs for CAI path 449 towards Sella Meledis. It reaches Sella Meledis (about 1,575 m) after 2.9 km. Come back the same way.",
+        "switches": "CAI 449 signs from Casera Valbertad Bassa; on to Sella Meledis; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 449 (relation 1969191), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The car park at Casera Valbertad Bassa, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 449 and Sella Meledis from Casera Valbertad Bassa, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 175 m of climb, 1h 30′, between Casera Valbertad Bassa and Sella Meledis (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 449). There and back on the same path: 5.8 km with 201 m of climb in all, about 2 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 449 “Casera Valbertad Bassa – Sella Meledis”",
+          "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Casera Valbertad Bassa (about 1,418 m) through woods and clearings to Sella Meledis (about 1,575 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public.",
+      tips: "Start at Casera Valbertad Bassa: 2.9 km and about 179 m of climbing to Sella Meledis, then the same way back, about 2 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 449 Casera Valbertad Bassa – Sella Meledis", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449/" },
+        { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.577407, lng: 13.152002, label: "The car park at Casera Valbertad Bassa" },
+      desc: "CAI path 449 from Casera Valbertad Bassa through woods and clearings to Sella Meledis at about 1,575 m: 5.8 km there and back with 201 m of climb, about 2 h."
+    },
+    'paularo-cai-451-sella-cordin': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Lanza – Sella Cordin”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Paularo. Dog rules: Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 451 “Casera Lanza – Casera Cordin Grande – Sella Cordin”, 4 km, 200 m, 1h 40′, grade E; line 2921 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 240 m up and 37 m down one way, high point 1743 m. Start access: public road within 200 m (OSM). Shade 77% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Lanza – Sella Cordin (Paularo, Alpi Carniche)",
+      distance: 5.8,
+      elevation: 277,
+      hours: '2.21',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 451 one way, between Casera Lanza and Sella Cordin (4 km, 200 m of climb, 1h 40′, climb counted one way). ORMA walks it there and back on the same path: 5.8 km with 277 m of climb, about 2 h 15, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casera Lanza (about 1,540 m), where CAI path 451 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 451 towards Sella Cordin. On the way the path passes Casera Cordin Grande after about 2.5 km. It reaches Sella Cordin (about 1,743 m) after 2.9 km. Come back the same way.",
+        "switches": "CAI 451 signs from Casera Lanza; past Casera Cordin Grande; on to Sella Cordin; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 451 (relation 1969192), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-451/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Casera Lanza, where CAI path 451 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 451 and Sella Cordin from Casera Lanza, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 200 m of climb, 1h 40′, between Casera Lanza and Sella Cordin (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 451). There and back on the same path: 5.8 km with 277 m of climb in all, about 2 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 451 “Casera Lanza – Sella Cordin”",
+          "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","Cows may graze around Casera Cordin Grande in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from Casera Lanza (about 1,540 m) through the woods, past Casera Cordin Grande, to Sella Cordin (about 1,743 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.5 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Casera Lanza: 2.9 km and about 240 m of climbing to Sella Cordin, then the same way back, about 2 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 451 Casera Lanza – Sella Cordin", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-451/" },
+        { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.571531, lng: 13.163456, label: "Casera Lanza, where CAI path 451 begins" },
+      desc: "CAI path 451 from Casera Lanza through the woods, past Casera Cordin Grande, to Sella Cordin at about 1,743 m: 5.8 km there and back with 277 m of climb, about 2 h 15."
+    },
+    'bordano-cai-838-monte-san-simeone': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Interneppo – Monte San Simeone”, drawn there and back on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Bordano, Cavazzo Carnico. Dog rules: Bordano: lead (primary); Cavazzo Carnico: lead or muzzle in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 890 m of quiet lanes in all; 3.0 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 838 “Interneppo – Monte Festa”, 4 km, 798, 2h 30′, grade E; line 4085 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 760 m up and 37 m down one way, high point 1015 m. Start access: car park within 200 m (OSM). Shade 98% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Interneppo – Monte San Simeone (Bordano, Cavazzo Carnico, Prealpi Carniche)",
+      distance: 8.2,
+      elevation: 797,
+      hours: '5.27',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 838 one way, between Interneppo and Monte San Simeone (4 km, 798 of climb, 2h 30′, climb counted one way). ORMA walks it there and back on the same path: 8.2 km with 797 m of climb, about 5 h 15, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Interneppo (about 269 m), where CAI path 838 begins.",
+        "sequence": "Follow the red and white signs for CAI path 838 towards Monte San Simeone. On the way the path passes Belvedere Tucjar after about 2.3 km and Batteria permanente del Monte Festa after about 3.9 km. It reaches Monte San Simeone (about 991 m) after 4.1 km. Come back the same way.",
+        "switches": "CAI 838 signs from Interneppo; past Belvedere Tucjar; past Batteria permanente del Monte Festa; on to Monte San Simeone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 838 (relation 2231928), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-8-prealpi-carniche/s8-838/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from The car park at Interneppo, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 53 OSM ways along the published line out and back, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 838 and Monte San Simeone from Interneppo, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 798 of climb, 2h 30′, between Interneppo and Monte San Simeone (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 838). There and back on the same path: 8.2 km with 797 m of climb in all, about 5 h 15, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 838 “Interneppo – Monte San Simeone”",
+          "Comune di Bordano, Regolamento di Polizia Urbana (DCC 23 of 25 June 2013), Art. 30 (Circolazione dei cani in luoghi pubblici o aperti al pubblico): “Nei luoghi pubblici o comunque aperti al pubblico, è vietato far circolare cani od altri animali se non assicurati al guinzaglio”; muzzle carried for use in case of risk. Exempt: hunting dogs in open country with the hunter, shepherd dogs with the flock, police and rescue dogs, guide dogs. The commune's own wording (same family as Gemona's text).",
+          "Comune di Cavazzo Carnico, Regolamento di Polizia Urbana (DCC 49 of 4 November 2008), Art. 45 c.5: “i cani devono sempre essere condotti, per le vie, piazze ed aree pubbliche … ed in quelle aperte indistintamente all'uso pubblico, al guinzaglio o museruola”; lead at most 2 m. Exempt: guard dogs within the guarded place, shepherd and hunting dogs while working, army and police dogs.",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Bordano asks for dogs on a lead in places open to the public","Cavazzo Carnico asks for dogs on a lead or muzzled in public places","About 3.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 890 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Prealpi Carniche: from Interneppo (about 269 m) through the woods, past Belvedere Tucjar and Batteria permanente del Monte Festa, to Monte San Simeone (about 991 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 3.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Bordano requires one in places open to the public. Keep your dog on a lead or muzzled: Cavazzo Carnico’s regulation requires one or the other in public places.",
+      tips: "Start at Interneppo: 4.1 km and about 760 m of climbing to Monte San Simeone, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 838 Interneppo – Monte San Simeone", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-8-prealpi-carniche/s8-838/" },
+        { label: "Comune di Bordano, Regolamento di Polizia Urbana (PDF), Art. 30", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/778/allegati/Amministrazione%20trasparente/Regolamenti/regolamento_polizia_urbana_2013_01.pdf" },
+        { label: "Comune di Cavazzo Carnico, Regolamento di Polizia Urbana (PDF on the Città di Tolmezzo site), Art. 45", url: "https://www.comune.tolmezzo.ud.it/wp-content/uploads/2024/06/Reg_Polizia_Urbana_CAVAZZO_CARNICO_3596jVg.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.32541, lng: 13.084175, label: "The car park at Interneppo" },
+      desc: "CAI path 838 from Interneppo through the woods, past Belvedere Tucjar and Batteria permanente del Monte Festa, to Monte San Simeone at about 991 m: 8.2 km there and back with 797 m of climb, about 5 h 15."
+    },
+    'tolmezzo-cai-459-tolmezzo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Tolmezzo”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Tolmezzo. Dog rules: Tolmezzo: lead or muzzle in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 37 m of quiet lanes in all; 5.7 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 459 “ANELLO DELLO STRABUT”, 8 km, 660 m, 3h 40′, grade E; line 7353 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 708 m up and 700 m down one way, high point 992 m. Start access: car park within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tolmezzo (Tolmezzo, Alpi Carniche)",
+      distance: 7.4,
+      elevation: 708,
+      hours: '4.68',
+      routeShape: 'loop',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 459 as a loop from Tolmezzo (8 km, 660 m of climb, 3h 40′). ORMA measured it on its line: 7.4 km with 708 m of climb, about 4 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Tolmezzo (about 349 m), where CAI path 459 begins.",
+        "sequence": "Follow the red and white signs for CAI path 459 towards Tolmezzo. On the way the path passes Pale dal Pup after about 2.5 km, La Foromate after about 5.5 km and Madonna della Pace after about 6.5 km. The path comes back round to Tolmezzo after 7.4 km.",
+        "switches": "CAI 459 signs from Tolmezzo; past Pale dal Pup; past La Foromate; past Madonna della Pace; round to Tolmezzo.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 459 (relation 3162484), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-459/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.4 km from The car park at Tolmezzo, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it; the stored line is drawn on 18 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 459 from Tolmezzo, round the loop past Pale dal Pup and back to Tolmezzo, as the CAI Friuli Venezia Giulia path pages numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km, 660 m of climb, 3h 40′ (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 459). Measured by ORMA on the line: 7.4 km with 708 m of climb, about 4 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 459 “Tolmezzo”",
+          "Città di Tolmezzo, Regolamento di Polizia Urbana (DCC 52 of 29 October 2008), Art. 45 c.5: “i cani devono sempre essere condotti, per le vie, piazze ed aree pubbliche e nonché in quelle private gravate da servitù di pubblico passaggio ed in quelle aperte indistintamente all'uso pubblico, al guinzaglio o museruola”; lead at most 2 m. Exempt: guard dogs within the guarded place, shepherd and hunting dogs while working, army and police dogs.",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Tolmezzo asks for dogs on a lead or muzzled in public places","About 5.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI loop in the Alpi Carniche: from Tolmezzo (about 349 m) through the woods, past Pale dal Pup and La Foromate,, up to about 992 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Tolmezzo’s regulation requires one or the other in public places.",
+      tips: "Start at Tolmezzo: the loop is 7.4 km with about 708 m of climbing, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 459 Tolmezzo", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-459/" },
+        { label: "Città di Tolmezzo, Regolamento di Polizia Urbana (PDF), Art. 45", url: "https://www.comune.tolmezzo.ud.it/wp-content/uploads/2024/06/Reg_Polizia_Urbana_TOLMEZZO_E4uJt9V.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.406312, lng: 13.016961, label: "The car park at Tolmezzo" },
+      desc: "CAI path 459, a loop from Tolmezzo through the woods: 7.4 km with 708 m of climb, about 4 h 40."
+    },
+    'zuglio-cai-157a-chiesa-filiale-di-san-rocco': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “San Pietro in Carnia – Chiesa filiale di San Rocco”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Zuglio. Dog rules: Zuglio: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 616 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 157A “Fielis – San Pietro in Carnia”, 1 km, 71 m, , grade E; line 909 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 101 m up and 0 m down one way, high point 823 m. Start access: car park within 200 m (OSM). Shade 57% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Pietro in Carnia – Chiesa filiale di San Rocco (Zuglio, Alpi Carniche)",
+      distance: 1.8,
+      elevation: 101,
+      hours: '0.77',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 157A one way, between San Pietro in Carnia and Chiesa filiale di San Rocco (1 km, 71 m of climb, climb counted one way). ORMA walks it there and back on the same path: 1.8 km with 101 m of climb, about 0 h 45, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at San Pietro in Carnia (about 722 m), where CAI path 157A begins.",
+        "sequence": "Follow the red and white signs for CAI path 157A towards Chiesa filiale di San Rocco. On the way the path passes Poç after about 0.6 km. It reaches Chiesa filiale di San Rocco (about 823 m) after 0.9 km. Come back the same way.",
+        "switches": "CAI 157A signs from San Pietro in Carnia; past Poç; on to Chiesa filiale di San Rocco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 157A (relation 6714909), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-1-alpi-carniche/s1-157a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.9 km from The car park at San Pietro in Carnia, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 157A and Chiesa filiale di San Rocco from San Pietro in Carnia, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1 km, 71 m of climb, between San Pietro in Carnia and Chiesa filiale di San Rocco (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 157A). There and back on the same path: 1.8 km with 101 m of climb in all, about 0 h 45, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 157A “San Pietro in Carnia – Chiesa filiale di San Rocco”",
+          "Comune di Zuglio: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 616 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from San Pietro in Carnia (about 722 m) through woods and clearings, past Poç, to Chiesa filiale di San Rocco (about 823 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.9 and 0.9 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at San Pietro in Carnia: 0.9 km and about 101 m of climbing to Chiesa filiale di San Rocco, then the same way back, about 0 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 157A San Pietro in Carnia – Chiesa filiale di San Rocco", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-1-alpi-carniche/s1-157a/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.468647, lng: 13.014798, label: "The car park at San Pietro in Carnia" },
+      desc: "CAI path 157A from San Pietro in Carnia through woods and clearings, past Poç, to Chiesa filiale di San Rocco at about 823 m: 1.8 km there and back with 101 m of climb, about 0 h 45."
+    },
+    'resia-cai-4-belvedere-roberto-buttolo': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Pendici del Piccolo Lanaro – Belvedere Roberto Buttolo”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Resia. Dog rules: Resia: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.8 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 4 “Repen – Bivio sentiero n. 024 (nord del Piccolo Lanaro)”, 2,4 km, 151 m, , grade E; line 2850 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 287 m up and 272 m down one way, high point 886 m. Start access: public road within 200 m (OSM). Shade 81% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pendici del Piccolo Lanaro – Belvedere Roberto Buttolo (Resia, Carso)",
+      distance: 5.7,
+      elevation: 559,
+      hours: '3.69',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 4 one way, between Pendici del Piccolo Lanaro and Belvedere Roberto Buttolo (2,4 km, 151 m of climb, climb counted one way). ORMA walks it there and back on the same path: 5.7 km with 559 m of climb, about 3 h 40, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pendici del Piccolo Lanaro (about 600 m), where CAI path 4 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 4 towards Belvedere Roberto Buttolo. On the way the path passes Tuurse after about 1.5 km. It reaches Belvedere Roberto Buttolo (about 614 m) after 2.9 km. Come back the same way.",
+        "switches": "CAI 4 signs from Pendici del Piccolo Lanaro; past Tuurse; on to Belvedere Roberto Buttolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 4 (relation 7085069), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-004/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Pendici del Piccolo Lanaro, where CAI path 4 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 4 and Belvedere Roberto Buttolo from Pendici del Piccolo Lanaro, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2,4 km, 151 m of climb, between Pendici del Piccolo Lanaro and Belvedere Roberto Buttolo (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 4). There and back on the same path: 5.7 km with 559 m of climb in all, about 3 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 4 “Pendici del Piccolo Lanaro – Belvedere Roberto Buttolo”",
+          "Comune di Resia: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Carso: from Pendici del Piccolo Lanaro (about 600 m) through the woods, past Tuurse, to Belvedere Roberto Buttolo (about 614 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Pendici del Piccolo Lanaro: 2.9 km and about 287 m of climbing to Belvedere Roberto Buttolo, then the same way back, about 3 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 4 Pendici del Piccolo Lanaro – Belvedere Roberto Buttolo", url: "https://www.cai-fvg.it/sentieri-cai-fvg/sentieri-cai-fvg-settore-0-carso/s0-004/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.360988, lng: 13.357438, label: "Pendici del Piccolo Lanaro, where CAI path 4 begins" },
+      desc: "CAI path 4 from Pendici del Piccolo Lanaro through the woods, past Tuurse, to Belvedere Roberto Buttolo at about 614 m: 5.7 km there and back with 559 m of climb, about 3 h 40."
+    },
+    'paularo-cai-449a-casera-meledis-alta-1085-m': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “. – Casera Meledis Alta: 1085 M”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Paularo. Dog rules: Paularo: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Creta di Aip e Sella di Lanza. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 449A “SBRIZZA ADRIANO”, 2 km, 469 m, 1h 30′, grade E; line 1999 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 432 m up and 0 m down one way, high point 1557 m. Start access: public road within 200 m (OSM). Shade 44% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: ". – Casera Meledis Alta: 1085 M (Paularo, Alpi Carniche)",
+      distance: 4,
+      elevation: 432,
+      hours: '2.80',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 449A one way, between . and Casera Meledis Alta: 1085 M (2 km, 469 m of climb, 1h 30′, climb counted one way). ORMA walks it there and back on the same path: 4.0 km with 432 m of climb, about 2 h 50, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at . (about 1,125 m), where CAI path 449A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 449A towards Casera Meledis Alta: 1085 M. It reaches Casera Meledis Alta: 1085 M (about 1,557 m) after 2.0 km. Come back the same way.",
+        "switches": "CAI 449A signs from .; on to Casera Meledis Alta: 1085 M; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 449A (relation 20727547), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449a/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from ., where CAI path 449A begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 449A and Casera Meledis Alta: 1085 M from ., as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2 km, 469 m of climb, 1h 30′, between . and Casera Meledis Alta: 1085 M (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 449A). There and back on the same path: 4.0 km with 432 m of climb in all, about 2 h 50, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 449A “. – Casera Meledis Alta: 1085 M”",
+          "Comune di Paularo, Regolamento di Polizia Urbana (cover: 'Approvato con Delibera di Giunta Comunale n. 138 di data 04/09/2004'), Art. 32 c.1 (Cani): “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; muzzle only for “morsicatori” dogs already reported to the vet service. Art. 1 c.2: the regolamento “è efficace in tutti gli spazi ed aree pubbliche nonchè in quelle private gravate da servitù di pubblico passaggio”. The commune's own wording, no place limit.",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321001 Alpi Carniche; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Paularo asks for dogs on a lead in places open to the public","Cows may graze around Casera Meledis Alta: 1085 M in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Alpi Carniche: from . (about 1,125 m) through woods and open meadows to Casera Meledis Alta: 1085 M (about 1,557 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Paularo requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at .: 2.0 km and about 432 m of climbing to Casera Meledis Alta: 1085 M, then the same way back, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 449A . – Casera Meledis Alta: 1085 M", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-4-alpi-carniche/s4-449a/" },
+        { label: "Comune di Paularo, Regolamento di Polizia Urbana (PDF), Art. 32", url: "https://www.comune.paularo.ud.it/media/files/030073/attachment/Regolamento_polizia_urbana_01.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.58057, lng: 13.12432, label: "., where CAI path 449A begins" },
+      desc: "CAI path 449A from . through woods and open meadows to Casera Meledis Alta: 1085 M at about 1,557 m: 4.0 km there and back with 432 m of climb, about 2 h 50."
+    },
+    'malborghetto-valbruna-cai-608-malga-stechizza': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Valbruna – Malga Stechizza”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Malborghetto-Valbruna. Dog rules: Malborghetto-Valbruna: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 608 “Valbruna – Forcella Nebria – Malga Strechizza”, 5 km, 560 m, 2, grade E; line 3701 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 633 m up and 52 m down one way, high point 1397 m. Start access: car park within 200 m (OSM). Shade 59% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valbruna – Malga Stechizza (Malborghetto-Valbruna, Alpi Giulie)",
+      distance: 7.4,
+      elevation: 684,
+      hours: '4.57',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 608 one way, between Valbruna and Malga Stechizza (5 km, 560 m of climb, 2, climb counted one way). ORMA walks it there and back on the same path: 7.4 km with 684 m of climb, about 4 h 35, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Valbruna (about 788 m), where CAI path 608 begins.",
+        "sequence": "Follow the red and white signs for CAI path 608 towards Malga Stechizza. It reaches Malga Stechizza (about 1,369 m) after 3.7 km. Come back the same way.",
+        "switches": "CAI 608 signs from Valbruna; on to Malga Stechizza; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 608 (relation 141523), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-608/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from The car park at Valbruna, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 608 and Malga Stechizza from Valbruna, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5 km, 560 m of climb, 2, between Valbruna and Malga Stechizza (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 608). There and back on the same path: 7.4 km with 684 m of climb in all, about 4 h 35, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 608 “Valbruna – Malga Stechizza”",
+          "Comune di Malborghetto-Valbruna: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Stechizza in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alpi Giulie: from Valbruna (about 788 m) through woods and clearings to Malga Stechizza (about 1,369 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Valbruna: 3.7 km and about 633 m of climbing to Malga Stechizza, then the same way back, about 4 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 608 Valbruna – Malga Stechizza", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-608/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.500946, lng: 13.484495, label: "The car park at Valbruna" },
+      desc: "CAI path 608 from Valbruna through woods and clearings to Malga Stechizza at about 1,369 m: 7.4 km there and back with 684 m of climb, about 4 h 35."
+    },
+    'resia-cai-741-monte-guarda': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Casera Coot – Monte Guarda”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Resia. Dog rules: Resia: no walk dog rule (none); Parco Naturale Regionale delle Prealpi Giulie: lead (primary); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Parco Naturale Regionale delle Prealpi Giulie. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI FVG path page: 741 “VIA ALPINA”, 2,1 km, Salita 480 m, 1h 20′, grade E; line 2113 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 456 m up and 0 m down one way, high point 1632 m. Start access: public road within 200 m (OSM). Shade 67% from OSM forest polygons. Largest overlap with a live walk 14%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Coot – Monte Guarda (Resia, Prealpi Giulie)",
+      distance: 4.2,
+      elevation: 456,
+      hours: '2.96',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 741 one way, between Casera Coot and Monte Guarda (2,1 km, Salita 480 m of climb, 1h 20′, climb counted one way). ORMA walks it there and back on the same path: 4.2 km with 456 m of climb, about 3 h, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casera Coot (about 1,176 m), where CAI path 741 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 741 towards Monte Guarda. It reaches Monte Guarda (about 1,632 m) after 2.1 km. Come back the same way.",
+        "switches": "CAI 741 signs from Casera Coot; on to Monte Guarda; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 741 (relation 141615), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-741/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Casera Coot, where CAI path 741 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 741 and Monte Guarda from Casera Coot, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2,1 km, Salita 480 m of climb, 1h 20′, between Casera Coot and Monte Guarda (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 741). There and back on the same path: 4.2 km with 456 m of climb in all, about 3 h, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 741 “Casera Coot – Monte Guarda”",
+          "Comune di Resia: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Regolamento del Parco naturale regionale delle Prealpi Giulie (DPReg 28 February 2017, n. 048/Pres., BUR 11 of 15 March 2017; Art. 16 amended by DPReg 055/2018), Art. 10 c.3 (Attività ricreative, sportive e turistiche): “Sono ammessi esclusivamente i cani al guinzaglio ad eccezione di quelli utilizzati nelle operazioni di soccorso e di quelli al seguito delle mandrie e delle greggi in transito o autorizzate al pascolo, purché controllati costantemente dal pastore.” Applies in the whole park (not tied to a zone).",
+          "Natura 2000: the line crosses IT3321002 Alpi Giulie; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Prealpi Giulie park asks for dogs on a lead throughout the park","About 3.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga Coot in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Prealpi Giulie: from Casera Coot (about 1,176 m) through woods and clearings to Monte Guarda (about 1,632 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Malga Coot serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: the Prealpi Giulie park regulation requires one throughout the park (DPReg 048/2017, art. 10 c.3). Keep it on a short lead near grazing cows.",
+      tips: "Start at Casera Coot: 2.1 km and about 456 m of climbing to Monte Guarda, then the same way back, about 3 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 741 Casera Coot – Monte Guarda", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-7-prealpi-giulie/s7-741/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, Regolamento del Parco naturale regionale delle Prealpi Giulie (DPReg 048/2017, PDF), Art. 10", url: "https://www.regione.fvg.it/rafvg/export/sites/default/RAFVG/ambiente-territorio/tutela-ambiente-gestione-risorse-naturali/FOGLIA401/FOGLIA2/allegati/Regolamento.pdf" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.329713, lng: 13.427749, label: "Casera Coot, where CAI path 741 begins" },
+      desc: "CAI path 741 from Casera Coot through woods and clearings to Monte Guarda at about 1,632 m: 4.2 km there and back with 456 m of climb, about 3 h."
+    },
+    'dogna-cai-651-rifugio-grego': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Area dei Plans - Fortificazioni della I guerra mondiale – Rifugio Grego”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Dogna, Malborghetto-Valbruna. Dog rules: Dogna: no walk dog rule (primary); Malborghetto-Valbruna: no walk dog rule (none); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule; N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. Protected areas on the line (OSM): Natura 2000 - Jof di Montasio e Jof Fuart. Roads: 0 m of tertiary or bigger road in all, 382 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 651 “Strada val Dogna (Cappella Zacchi) – Rif. Grego”, 5,5 km, 460 m, 1h 50′, grade E; line 5186 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 503 m up and 132 m down one way, high point 1476 m. Start access: public road within 200 m (OSM). Shade 85% from OSM forest polygons. Largest overlap with a live walk 14%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Area dei Plans - Fortificazioni della I guerra mondiale – Rifugio Grego (Dogna, Malborghetto-Valbruna, Alpi Giulie)",
+      distance: 10.4,
+      elevation: 635,
+      hours: '4.68',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 651 one way, between Area dei Plans - Fortificazioni della I guerra mondiale and Rifugio Grego (5,5 km, 460 m of climb, 1h 50′, climb counted one way). ORMA walks it there and back on the same path: 10.4 km with 635 m of climb, about 4 h 40, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Area dei Plans - Fortificazioni della I guerra mondiale (about 1,018 m), where CAI path 651 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 651 towards Rifugio Grego. It reaches Rifugio Grego (about 1,389 m) after 5.2 km. Come back the same way.",
+        "switches": "CAI 651 signs from Area dei Plans - Fortificazioni della I guerra mondiale; on to Rifugio Grego; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 651 (relation 11634437), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-651/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Area dei Plans - Fortificazioni della I guerra mondiale, where CAI path 651 begins, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 651 and Rifugio Grego from Area dei Plans - Fortificazioni della I guerra mondiale, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5,5 km, 460 m of climb, 1h 50′, between Area dei Plans - Fortificazioni della I guerra mondiale and Rifugio Grego (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 651). There and back on the same path: 10.4 km with 635 m of climb in all, about 4 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 651 “Area dei Plans - Fortificazioni della I guerra mondiale – Rifugio Grego”",
+          "Comune di Dogna, Regolamento di Polizia Rurale (DCC 8 of 30 March 2020; Arts. 31 and 34 amended by DCC 22 of 30 July 2024), Art. 12 (Cani a guardia di proprietà rurali): guard dogs may run free only on fenced land; “I proprietari dei cani devono impedire che gli stessi vaghino per la campagna e costituiscano pericolo per le persone e gli animali.” No lead or muzzle rule for walkers.",
+          "Comune di Malborghetto-Valbruna: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "Natura 2000: the line crosses IT3321002 Alpi Giulie; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 382 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpi Giulie: from Area dei Plans - Fortificazioni della I guerra mondiale (about 1,018 m) through the woods to Rifugio Grego (about 1,389 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 5.2 km and springs at about 3.8 and 5.1 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio Fratelli Grego serves drinks in its open season.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Area dei Plans - Fortificazioni della I guerra mondiale: 5.2 km and about 503 m of climbing to Rifugio Grego, then the same way back, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 651 Area dei Plans - Fortificazioni della I guerra mondiale – Rifugio Grego", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-651/" },
+        { label: "Comune di Dogna, Regolamento di Polizia Rurale 2020 (PDF), Art. 12", url: "https://www.comune.dogna.ud.it/media/files/md/030033/Regolamento_polizia_rurale_approvato_con_delibera_di_CC_8_del_30.03.2020.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.457638, lng: 13.408439, label: "Area dei Plans - Fortificazioni della I guerra mondiale, where CAI path 651 begins" },
+      desc: "CAI path 651 from Area dei Plans - Fortificazioni della I guerra mondiale through the woods to Rifugio Grego at about 1,389 m: 10.4 km there and back with 635 m of climb, about 4 h 40."
+    },
+    'chiusaforte-cai-623-casera-larice': {
+      // Hand audit: 11 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI FVG batch 1).
+      // the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG): “Rifugio Divisione Julia – Casera Larice”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path page gives its length, climb and time one way, so ORMA measured the walk there and back on the line (EU-DEM 25 m, DIN 33466).
+      // Communes: Chiusaforte. Dog rules: Chiusaforte: no walk dog rule (none); N2000 Friuli VG: DGR 1148 and 1149/2024 site measures, no dog rule. No park or reserve on the line in OSM. Roads: 124 m of tertiary or bigger road in all, 420 m of quiet lanes in all; no T2 or harder grade. CAI FVG path page: 623 “Rifugio Divisione Julia – Casera Barboz – Casera Larice”, 3,5 km, 500 m, 1 h, grade E; line 2685 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 361 m up and 10 m down one way, high point 1496 m. Start access: car park within 200 m (OSM). Shade 67% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Divisione Julia – Casera Larice (Chiusaforte, Alpi Giulie)",
+      distance: 5.4,
+      elevation: 371,
+      hours: '2.65',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The CAI Friuli Venezia Giulia path page gives path 623 one way, between Rifugio Divisione Julia and Casera Larice (3,5 km, 500 m of climb, 1 h, climb counted one way). ORMA walks it there and back on the same path: 5.4 km with 371 m of climb, about 2 h 40, measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Rifugio Divisione Julia (about 1,145 m), where CAI path 623 begins.",
+        "sequence": "Follow the red and white signs for CAI path 623 towards Casera Larice. It reaches Casera Larice (about 1,496 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 623 signs from Rifugio Divisione Julia; on to Casera Larice; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 623 (relation 12340037), the CAI path’s waymarked line",
+            "url": "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-623/",
+            "authority": "Club Alpino Italiano, Regione Friuli Venezia Giulia",
+            "tag": "CAI FVG path pages",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Rifugio Divisione Julia, as the CAI Friuli Venezia Giulia path pages (Sentieri CAI FVG) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 623 and Casera Larice from Rifugio Divisione Julia, as the CAI Friuli Venezia Giulia path pages numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3,5 km, 500 m of climb, 1 h, between Rifugio Divisione Julia and Casera Larice (CAI Friuli Venezia Giulia, Sentieri CAI FVG, path 623). There and back on the same path: 5.4 km with 371 m of climb in all, about 2 h 40, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Friuli Venezia Giulia, Sentieri CAI FVG: path 623 “Rifugio Divisione Julia – Casera Larice”",
+          "Comune di Chiusaforte: no police-urbana, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Natura 2000: the line crosses IT3321002 Alpi Giulie; Regione FVG, DGR 1148/2024 (alpine region) and DGR 1149/2024 (continental region), 'Individuazione degli obiettivi e aggiornamento delle misure di conservazione dei siti Natura 2000' (approved July 2024, in force for ZSC from 8 August 2024; replace the earlier DGR 726/2013, 546/2013, 1964/2016 measures): Allegato 1 of each has no dog rule for walkers; the only mention of dogs is funding for livestock guard dogs (“Acquisto cani da guardiania”).",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk crosses or briefly follows a main road (about 124 m in all): keep your dog on a short lead there","About 420 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Casera Larice in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alpi Giulie: from Rifugio Divisione Julia (about 1,145 m) through woods and clearings to Casera Larice (about 1,496 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 0.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Rifugio Divisione Julia: 2.7 km and about 361 m of climbing to Casera Larice, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Sentieri CAI FVG: 623 Rifugio Divisione Julia – Casera Larice", url: "https://www.cai-fvg.it/sentieri-cai-fvg/settore-6-alpi-giulie/s6-623/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, DGR 1148/2024 Allegato 1 (alpine measures, PDF)", url: "https://mtom.regione.fvg.it/storage//2024_1148/Allegato%201%20alla%20Delibera%201148-2024.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.389911, lng: 13.47306, label: "The car park at Rifugio Divisione Julia" },
+      desc: "CAI path 623 from Rifugio Divisione Julia through woods and clearings to Casera Larice at about 1,496 m: 5.4 km there and back with 371 m of climb, about 2 h 40."
     }
   };
 

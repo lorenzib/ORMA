@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sappada-cai-319-rifugio-monte-siera",
+  "distanceKm": 3.8,
+  "ascentM": 322,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1286
+    },
+    {
+      "km": 0.2,
+      "elev": 1278
+    },
+    {
+      "km": 0.3,
+      "elev": 1306
+    },
+    {
+      "km": 0.6,
+      "elev": 1369
+    },
+    {
+      "km": 0.9,
+      "elev": 1404
+    },
+    {
+      "km": 1.1,
+      "elev": 1487
+    },
+    {
+      "km": 1.4,
+      "elev": 1555
+    },
+    {
+      "km": 1.7,
+      "elev": 1595
+    },
+    {
+      "km": 1.9,
+      "elev": 1600
+    },
+    {
+      "km": 2,
+      "elev": 1597
+    },
+    {
+      "km": 2.3,
+      "elev": 1563
+    },
+    {
+      "km": 2.6,
+      "elev": 1506
+    },
+    {
+      "km": 2.9,
+      "elev": 1407
+    },
+    {
+      "km": 3.2,
+      "elev": 1382
+    },
+    {
+      "km": 3.4,
+      "elev": 1320
+    },
+    {
+      "km": 3.7,
+      "elev": 1287
+    },
+    {
+      "km": 3.8,
+      "elev": 1286
+    }
+  ]
+}

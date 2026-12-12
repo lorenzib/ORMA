@@ -205,6 +205,12 @@
       ],
       "highPoint": 1585
     },
+    "ampezzo-cai-238-rifugio-tita-piaz": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1806
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "regions": [
         "CH-4124"
@@ -640,6 +646,18 @@
       ],
       "highPoint": 1279
     },
+    "aviano-cai-971-casera-montelonga": {
+      "regions": [
+        "IT-36-PN-01"
+      ],
+      "highPoint": 1434
+    },
+    "barcis-cai-974a-san-daniele-del-monte": {
+      "regions": [
+        "IT-36-PN-01"
+      ],
+      "highPoint": 1048
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "regions": [
         "DE-BY-40",
@@ -742,6 +760,12 @@
         "IT-32-TN-02"
       ],
       "highPoint": 1453
+    },
+    "bordano-cai-838-monte-san-simeone": {
+      "regions": [
+        "IT-36-PN-02"
+      ],
+      "highPoint": 1018
     },
     "borgo-valsugana-sat-e208a-baite-lanzola": {
       "regions": [
@@ -1119,11 +1143,23 @@
       ],
       "highPoint": 1034
     },
+    "chiusaforte-cai-623-casera-larice": {
+      "regions": [
+        "IT-36-UD-04"
+      ],
+      "highPoint": 1491
+    },
     "cimirlo-chegul": {
       "regions": [
         "IT-32-TN-10"
       ],
       "highPoint": 1346
+    },
+    "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1454
     },
     "cinque-torri-assisted": {
       "regions": [
@@ -1137,6 +1173,18 @@
         "IT-32-TN-21"
       ],
       "highPoint": 940
+    },
+    "claut-cai-901-ricovero-casera-feron": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1016
+    },
+    "claut-cai-960a-rifugio-pradut": {
+      "regions": [
+        "IT-36-PN-01"
+      ],
+      "highPoint": 1410
     },
     "colle-passeggiata-intorno-al-colle": {
       "regions": [
@@ -1255,6 +1303,12 @@
         "IT-34-BL-06"
       ],
       "highPoint": 1745
+    },
+    "dogna-cai-651-rifugio-grego": {
+      "regions": [
+        "IT-36-UD-03"
+      ],
+      "highPoint": 1481
     },
     "dolomitiunesco-lavaze-malga-costa": {
       "regions": [
@@ -2561,6 +2615,12 @@
       ],
       "highPoint": 397
     },
+    "malborghetto-valbruna-cai-608-malga-stechizza": {
+      "regions": [
+        "IT-36-UD-03"
+      ],
+      "highPoint": 1397
+    },
     "malcesine-faigo-san-michele": {
       "regions": [
         "IT-34-VR-01"
@@ -3749,11 +3809,45 @@
       ],
       "highPoint": 1993
     },
+    "paluzza-cai-463-malga-promosio": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1525
+    },
     "passo-sommo-forte-sommo-alto": {
       "regions": [
         "IT-32-TN-06"
       ],
       "highPoint": 1581
+    },
+    "paularo-cai-449-sella-meledis": {
+      "regions": [
+        "AT-02-15",
+        "AT-02-15-02",
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1572
+    },
+    "paularo-cai-449a-casera-meledis-alta-1085-m": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1557
+    },
+    "paularo-cai-451-sella-cordin": {
+      "regions": [
+        "AT-02-15",
+        "AT-02-15-02",
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1741
+    },
+    "paularo-cai-454a-casera-lodin": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1446
     },
     "pecol-cai-556-rifugio-coldai": {
       "regions": [
@@ -4674,6 +4768,12 @@
       ],
       "highPoint": 1031
     },
+    "pulfero-cai-723-chiesa-di-santandrea": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 796
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "regions": [
         "IT-32-TN-01",
@@ -4687,6 +4787,20 @@
         "IT-32-TN-05"
       ],
       "highPoint": 797
+    },
+    "resia-cai-4-belvedere-roberto-buttolo": {
+      "regions": [
+        "IT-36-UD-03",
+        "IT-36-UD-04"
+      ],
+      "highPoint": 896
+    },
+    "resia-cai-741-monte-guarda": {
+      "regions": [
+        "IT-36-UD-04",
+        "IT-36-UD-05"
+      ],
+      "highPoint": 1626
     },
     "riva-bastione-santa-maria-maddalena": {
       "regions": [
@@ -4740,11 +4854,23 @@
       ],
       "highPoint": 1352
     },
+    "sappada-cai-319-rifugio-monte-siera": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1600
+    },
     "sassom-monte-corno-battisti": {
       "regions": [
         "IT-32-TN-14"
       ],
       "highPoint": 1744
+    },
+    "savogna-cai-751-malga-gosgnach": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 1187
     },
     "seceda": {
       "regions": [
@@ -5142,6 +5268,12 @@
       ],
       "highPoint": 798
     },
+    "tolmezzo-cai-459-tolmezzo": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 995
+    },
     "ton-castel-thun": {
       "regions": [
         "IT-32-TN-17"
@@ -5410,6 +5542,12 @@
         "IT-32-TN-10"
       ],
       "highPoint": 1078
+    },
+    "treppo-ligosullo-cai-447-castel-valdajer": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 1443
     },
     "tret-cascata-punto-panoramico": {
       "regions": [
@@ -6458,6 +6596,12 @@
         "IT-34-BL-01"
       ],
       "highPoint": 1366
+    },
+    "zuglio-cai-157a-chiesa-filiale-di-san-rocco": {
+      "regions": [
+        "IT-36-UD-02"
+      ],
+      "highPoint": 821
     }
   }
 }
