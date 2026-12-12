@@ -18144,6 +18144,10 @@
           "url": "https://www.outdooractive.com/de/r/801809910",
           "accessedAt": "2026-12-11"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-12",
+        "why": "Built from the board’s winter tour only (prepared winter path, December to April); the summer checks were not made for this line, so it sits out the summer."
       }
     },
     "winter-neukirchen-siggen-hopffeldboden": {
@@ -18160,6 +18164,10 @@
           "url": "https://www.outdooractive.com/de/r/809676598",
           "accessedAt": "2026-12-11"
         }
+      },
+      "winterOnly": {
+        "decided": "2026-12-12",
+        "why": "Built from the board’s winter tour only (Obersulzbach winter path, December to March); the summer checks were not made for this line, so it sits out the summer."
       }
     },
     "winter-pozza-canto-acqua": {
