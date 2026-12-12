@@ -8969,6 +8969,38 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "grindelwald-bussalp-bort": {
+      "url": "https://www.outdooractive.com/de/r/23431789",
+      "publisher": "Grindelwald Tourismus (the tourist board of Grindelwald, Jungfrau Region, on Outdooractive)",
+      "name": "Bussalp - Bort Nr. 13",
+      "quote": "Mittel · T1 · Strecke 6,9 km · Dauer 1:55 h · Aufstieg 116 hm · Abstieg 350 hm · Höchster Punkt 1.799 m · Tiefster Punkt 1.552 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "url": "https://www.outdooractive.com/de/r/59580385",
+      "publisher": "Haslital Tourismus (the tourist board of Meiringen, Hasliberg, Innertkirchen and Guttannen, on Outdooractive)",
+      "name": "Vom Brünigpass über die Halgenfluh nach Hohfluh",
+      "quote": "Mittel · Strecke 10,4 km · Dauer 3:25 h · Aufstieg 570 hm · Abstieg 570 hm · Höchster Punkt 1.343 m · Tiefster Punkt 967 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "url": "https://www.outdooractive.com/de/r/59415797",
+      "publisher": "Haslital Tourismus (the tourist board of Meiringen, Hasliberg, Innertkirchen and Guttannen, on Outdooractive)",
+      "name": "Urbachtal für Geniesser",
+      "quote": "Mittel · Strecke 9,1 km · Dauer 3:30 h · Aufstieg 620 hm · Abstieg 620 hm · Höchster Punkt 1.230 m · Tiefster Punkt 633 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "obwalden-haldimattstock": {
+      "url": "https://www.outdooractive.com/de/r/44513365",
+      "publisher": "Obwalden Tourismus (the cantonal tourist board, on Outdooractive)",
+      "name": "Haldimattstock Rundtour",
+      "quote": "Mittel · Strecke 13,1 km · Dauer 4:16 h · Aufstieg 508 hm · Abstieg 508 hm · Höchster Punkt 1.794 m · Tiefster Punkt 1.488 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:45:00.000Z"
     }
   }
 }

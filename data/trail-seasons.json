@@ -5130,6 +5130,30 @@
         }
       }
     },
+    "grindelwald-bussalp-bort": {
+      "highPoint": 1807,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Grindelwald Tourismus, Bussalp - Bort Nr. 13 (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23431789",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "hall-wattens-baumkirchner-tal": {
       "highPoint": 838,
       "snow": {
@@ -5251,6 +5275,43 @@
           "label": "Tourismusverband Region Hall-Wattens, Alla fioritura dei crochi sulla Walderalm (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/802174399",
           "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "highPoint": 1366,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Haslital Tourismus, Vom Brünigpass über die Halgenfluh nach Hohfluh (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/59580385",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "highPoint": 1229,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Haslital Tourismus, Urbachtal für Geniesser (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/59415797",
+          "accessedAt": "2026-12-11"
         }
       }
     },
@@ -7677,6 +7738,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 2524
+      }
+    },
+    "obwalden-haldimattstock": {
+      "highPoint": 1783,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Obwalden Tourismus, Haldimattstock Rundtour (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/44513365",
+          "accessedAt": "2026-12-11"
+        }
       }
     },
     "oetztal-kleblealm-soelden": {

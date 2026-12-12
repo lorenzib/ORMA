@@ -5138,6 +5138,26 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "grindelwald-bussalp-bort": {
+      "name": "From the Bussalp to Bort above Grindelwald and back",
+      "slug": "bussalp-to-bort-and-back-grindelwald",
+      "gloss": "a there-and-back balcony walk from the Bussalp above Grindelwald over alp meadows and through spruce woods to Bort, facing the Eiger, the Wetterhorn and the Schreckhorn"
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "name": "From the Brünig pass over the Halgenfluh to Hohfluh and back",
+      "slug": "bruenig-pass-halgenfluh-hohfluh-loop",
+      "gloss": "a loop from the Brünig pass through forest and flower meadows to the sunny Halgenfluh terrace and the hamlet of Hohfluh, with wide views over the Hasliberg and the Haslital"
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "name": "From Innertkirchen up to Unterstock and the Loibalp above the Urbachtal",
+      "slug": "innertkirchen-unterstock-loibalp-loop",
+      "gloss": "a loop from Innertkirchen up a forest mountain path to the hamlet of Unterstock and on to the Loibalp, looking into the wild Urbachtal below the Engelhörner"
+    },
+    "obwalden-haldimattstock": {
+      "name": "From Glaubenbielen through the moors and over the Haldimattstock ridge",
+      "slug": "haldimattstock",
+      "gloss": "a long loop from Glaubenbielen above Giswil, through protected fens and open forest to the Looegg and back along the grassy ridge of the Haldimattstock, with wide views over the Obwalden and Entlebuch mountains"
     }
   }
 }

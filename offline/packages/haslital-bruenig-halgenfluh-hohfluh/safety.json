@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haslital-bruenig-halgenfluh-hohfluh",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 570,
+    "highestPointM": 1366,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.757703,
+    "lng": 8.138554,
+    "label": "Brünig-Hasliberg station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts by crossing the Brünig pass road, a busy main road: lead on and cross with care.",
+    "The first 4 km and the last kilometre are in the canton of Obwalden (Lungern): lead on in and along the forest there, all year.",
+    "About 230 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed, and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Brünig pass over the Halgenfluh to Hohfluh and back": "Dal passo del Brünig per la Halgenfluh fino a Hohfluh e ritorno",
+    "Brünig-Hasliberg station": "La stazione di Brünig-Hasliberg",
+    "The walk starts by crossing the Brünig pass road, a busy main road: lead on and cross with care.": "Il percorso inizia attraversando la strada del passo del Brünig, una strada principale trafficata: guinzaglio e attraversa con attenzione.",
+    "The first 4 km and the last kilometre are in the canton of Obwalden (Lungern): lead on in and along the forest there, all year.": "I primi 4 km e l’ultimo chilometro sono nel Canton Obvaldo (Lungern): lì guinzaglio dentro e lungo il bosco, tutto l’anno.",
+    "About 230 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed, and keep your dog close.": "Circa 230 m di sentiero sono classificati T2 (escursionismo di montagna) su OpenStreetMap: serve passo sicuro, e tieni il cane vicino."
+  }
+}
