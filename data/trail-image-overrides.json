@@ -4400,6 +4400,21 @@
       }
     },
     {
+      "id": "fiemme-giro-larici-pra-del-manz",
+      "approvedReviewId": "orma-route-map-fiemme-giro-larici-pra-del-manz",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-giro-larici-pra-del-manz-route-map.jpg",
+        "heroImage": "images/trails/fiemme-giro-larici-pra-del-manz-route-map.jpg",
+        "imageAlt": "Route map of Larch loop of the Prà del Manz above Capriana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiemme-lago-juribrutto",
       "approvedReviewId": "commons-fiemme-lago-juribrutto-on-route",
       "approvedAt": "2026-11-10T21:00:00.000Z",
@@ -4567,6 +4582,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Krabes_Alm_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-scritte-dei-pastori-tesero",
+      "approvedReviewId": "orma-route-map-fiemme-scritte-dei-pastori-tesero",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-scritte-dei-pastori-tesero-route-map.jpg",
+        "heroImage": "images/trails/fiemme-scritte-dei-pastori-tesero-route-map.jpg",
+        "imageAlt": "Route map of The shepherds’ inscriptions above Tesero: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -4968,6 +4998,21 @@
       }
     },
     {
+      "id": "fvg-senons",
+      "approvedReviewId": "orma-route-map-fvg-senons",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fvg-senons-route-map.jpg",
+        "heroImage": "images/trails/fvg-senons-route-map.jpg",
+        "imageAlt": "Route map of Casera Senons from the Rifugio Pussa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fvg-ta-lipa-pot-corto",
       "approvedReviewId": "commons-fvg-ta-lipa-pot-corto-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -4982,6 +5027,21 @@
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Julian_Prealps_between_Cima_Tulsti_and_Bagni_Colc,_view_from_Resia_01.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fvg-troi-dal-von",
+      "approvedReviewId": "orma-route-map-fvg-troi-dal-von",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fvg-troi-dal-von-route-map.jpg",
+        "heroImage": "images/trails/fvg-troi-dal-von-route-map.jpg",
+        "imageAlt": "Route map of Troi dal Von loop at Forni di Sopra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -16494,6 +16554,51 @@
       }
     },
     {
+      "id": "valdisole-malga-mondent-alta",
+      "approvedReviewId": "orma-route-map-valdisole-malga-mondent-alta",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdisole-malga-mondent-alta-route-map.jpg",
+        "heroImage": "images/trails/valdisole-malga-mondent-alta-route-map.jpg",
+        "imageAlt": "Route map of Malga Mondent Alta from the Masi di Zora: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "valdisole-malga-presson-bassa",
+      "approvedReviewId": "orma-route-map-valdisole-malga-presson-bassa",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdisole-malga-presson-bassa-route-map.jpg",
+        "heroImage": "images/trails/valdisole-malga-presson-bassa-route-map.jpg",
+        "imageAlt": "Route map of Malga Presson Bassa up the Val Meledrio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "valdisole-malga-stableti",
+      "approvedReviewId": "orma-route-map-valdisole-malga-stableti",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdisole-malga-stableti-route-map.jpg",
+        "heroImage": "images/trails/valdisole-malga-stableti-route-map.jpg",
+        "imageAlt": "Route map of Malga Stableti from Rabbi Bagni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "valdisole-malga-strino",
       "approvedReviewId": "commons-valdisole-malga-strino-on-route",
       "approvedAt": "2026-11-09T21:00:00.000Z",
@@ -16559,6 +16664,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monclassico,_chiesa_di_San_Vigilio_01.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valdisole-ortise-malga-pozze",
+      "approvedReviewId": "orma-route-map-valdisole-ortise-malga-pozze",
+      "approvedAt": "2026-12-11T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdisole-ortise-malga-pozze-route-map.jpg",
+        "heroImage": "images/trails/valdisole-ortise-malga-pozze-route-map.jpg",
+        "imageAlt": "Route map of Malga Pozze above Ortisè: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

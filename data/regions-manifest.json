@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:20:49.803Z",
+  "generatedAt": "2026-12-12T19:40:06.888Z",
   "regions": {
     "dolomites": {
-      "trailCount": 571,
-      "trails": "data/regions/dolomites-trails.js?v=c298fa48986d",
+      "trailCount": 577,
+      "trails": "data/regions/dolomites-trails.js?v=58969e1c9878",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -576,6 +576,12 @@
         "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": "data/trail-details/primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei.js?v=560cb4afeffe",
         "borgo-valsugana-sat-e208a-baite-lanzola": "data/trail-details/borgo-valsugana-sat-e208a-baite-lanzola.js?v=7972438aef99",
         "pieve-tesino-sat-e397b-pra-castellana": "data/trail-details/pieve-tesino-sat-e397b-pra-castellana.js?v=77a56c337c31",
+        "fiemme-giro-larici-pra-del-manz": "data/trail-details/fiemme-giro-larici-pra-del-manz.js?v=f7d7208512cb",
+        "fiemme-scritte-dei-pastori-tesero": "data/trail-details/fiemme-scritte-dei-pastori-tesero.js?v=22c6f943b00a",
+        "valdisole-malga-mondent-alta": "data/trail-details/valdisole-malga-mondent-alta.js?v=17c4bd20878f",
+        "valdisole-malga-presson-bassa": "data/trail-details/valdisole-malga-presson-bassa.js?v=86b10e60364e",
+        "valdisole-malga-stableti": "data/trail-details/valdisole-malga-stableti.js?v=37b16d5d2fb8",
+        "valdisole-ortise-malga-pozze": "data/trail-details/valdisole-ortise-malga-pozze.js?v=6badd7d5bae3",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -761,8 +767,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 22,
-      "trails": "data/regions/friuli-trails.js?v=e1c6f677a316",
+      "trailCount": 24,
+      "trails": "data/regions/friuli-trails.js?v=d23f6d512203",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -785,7 +791,9 @@
         "gemona-piana-silans-scluses": "data/trail-details/gemona-piana-silans-scluses.js?v=58bb853a3b56",
         "fvg-bellavista": "data/trail-details/fvg-bellavista.js?v=21b69d0a42c1",
         "fvg-casavento": "data/trail-details/fvg-casavento.js?v=12c4ca633517",
-        "fvg-col-de-post": "data/trail-details/fvg-col-de-post.js?v=54c193cfea93"
+        "fvg-col-de-post": "data/trail-details/fvg-col-de-post.js?v=54c193cfea93",
+        "fvg-senons": "data/trail-details/fvg-senons.js?v=513240fcf851",
+        "fvg-troi-dal-von": "data/trail-details/fvg-troi-dal-von.js?v=453f7ed6fc4e"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -1859,6 +1867,12 @@
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": "dolomites",
     "borgo-valsugana-sat-e208a-baite-lanzola": "dolomites",
     "pieve-tesino-sat-e397b-pra-castellana": "dolomites",
+    "fiemme-giro-larici-pra-del-manz": "dolomites",
+    "fiemme-scritte-dei-pastori-tesero": "dolomites",
+    "valdisole-malga-mondent-alta": "dolomites",
+    "valdisole-malga-presson-bassa": "dolomites",
+    "valdisole-malga-stableti": "dolomites",
+    "valdisole-ortise-malga-pozze": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -2029,6 +2043,8 @@
     "fvg-bellavista": "friuli",
     "fvg-casavento": "friuli",
     "fvg-col-de-post": "friuli",
+    "fvg-senons": "friuli",
+    "fvg-troi-dal-von": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -3580,6 +3596,14 @@
     "hall-wattens-besinnungsweg-absam-gnadenwald": "besinnungsweg-absam-gnadenwald",
     "hall-wattens-gnadenwald-baumpfad": "gnadenwald-baumpfad",
     "hall-wattens-piepmatzweg-wattens": "piepmatzweg-wattens",
+    "fvg-senons": "claut-casera-senons-rifugio-pussa",
+    "fvg-troi-dal-von": "forni-di-sopra-troi-dal-von",
+    "fiemme-giro-larici-pra-del-manz": "capriana-giro-larici-pra-del-manz",
+    "fiemme-scritte-dei-pastori-tesero": "tesero-scritte-dei-pastori",
+    "valdisole-malga-mondent-alta": "male-malga-mondent-alta",
+    "valdisole-malga-presson-bassa": "dimaro-malga-presson-bassa",
+    "valdisole-malga-stableti": "rabbi-malga-stableti",
+    "valdisole-ortise-malga-pozze": "mezzana-ortise-malga-pozze",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -4727,6 +4751,14 @@
     "besinnungsweg-absam-gnadenwald": "hall-wattens-besinnungsweg-absam-gnadenwald",
     "gnadenwald-baumpfad": "hall-wattens-gnadenwald-baumpfad",
     "piepmatzweg-wattens": "hall-wattens-piepmatzweg-wattens",
+    "claut-casera-senons-rifugio-pussa": "fvg-senons",
+    "forni-di-sopra-troi-dal-von": "fvg-troi-dal-von",
+    "capriana-giro-larici-pra-del-manz": "fiemme-giro-larici-pra-del-manz",
+    "tesero-scritte-dei-pastori": "fiemme-scritte-dei-pastori-tesero",
+    "male-malga-mondent-alta": "valdisole-malga-mondent-alta",
+    "dimaro-malga-presson-bassa": "valdisole-malga-presson-bassa",
+    "rabbi-malga-stableti": "valdisole-malga-stableti",
+    "mezzana-ortise-malga-pozze": "valdisole-ortise-malga-pozze",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

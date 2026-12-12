@@ -5138,6 +5138,46 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "fvg-senons": {
+      "name": "Casera Senons from the Rifugio Pussa",
+      "slug": "claut-casera-senons-rifugio-pussa",
+      "gloss": "a climb from the Rifugio Pussa in the Val Settimana above Claut, up the old service road of Casera Senons (CAI path 393) through beech woods, in places a paved mule track, to the meadow basin of the malga under Cima di Bortoluth, San Francesco and Monte Caserine Alta, and back the same way"
+    },
+    "fvg-troi-dal-von": {
+      "name": "Troi dal Von loop at Forni di Sopra",
+      "slug": "forni-di-sopra-troi-dal-von",
+      "gloss": "a clockwise loop from the Varmost car park at Forni di Sopra, over the Tagliamento by the Sirai bridge and along the Troi dal Von (path 371) through a fine wood past lookouts over Cimacuta, the village, the Giaf valley and the Varmost, down into the gravel bed of the Lavinal and back by a forest road and a beaten track to the bridge"
+    },
+    "fiemme-giro-larici-pra-del-manz": {
+      "name": "Larch loop of the Prà del Manz above Capriana",
+      "slug": "capriana-giro-larici-pra-del-manz",
+      "gloss": "an easy loop from the Prà del Manz above Capriana up path 1 to the Pradi, along a level forest road past remarkable trees such as the monumental silver fir called the Pec del Bosnia, and down path 2 to the old larch meadows of the Pradi, where cattle graze under the light crowns"
+    },
+    "fiemme-scritte-dei-pastori-tesero": {
+      "name": "The shepherds’ inscriptions above Tesero",
+      "slug": "tesero-scritte-dei-pastori",
+      "gloss": "a short walk on a gravel road above Tesero, through a fine Scots pine wood on the dry slopes of Monte Cornon and the Pizzancae, to the boulders and rock faces where the shepherds of the Val di Fiemme painted their initials, the year and the size of their flocks in red ochre from the 1600s to the last century, past a small waterfall, and back the same way"
+    },
+    "valdisole-malga-mondent-alta": {
+      "name": "Malga Mondent Alta from the Masi di Zora",
+      "slug": "male-malga-mondent-alta",
+      "gloss": "a climb at the mouth of the Val di Rabbi, from the car park at the Masi di Zora above Pracorno up the white road across wide pastures to Malga Mondent Bassa and on to Malga Mondent Alta at about 1,900 m, a working dairy alp with a view of the Brenta Dolomites, and back the same way"
+    },
+    "valdisole-malga-presson-bassa": {
+      "name": "Malga Presson Bassa up the Val Meledrio",
+      "slug": "dimaro-malga-presson-bassa",
+      "gloss": "a climb from the Venetian sawmill at Dimaro under the SP239 into the wild Val Meledrio, up the forest road past the Cascata del Pison to Malga Presson Bassa at about 1,290 m on the edge of the Adamello Brenta Nature Park, and back the same way"
+    },
+    "valdisole-malga-stableti": {
+      "name": "Malga Stableti from Rabbi Bagni",
+      "slug": "rabbi-malga-stableti",
+      "gloss": "a climb on the edge of the Stelvio National Park from the Terme di Rabbi up a forest road through tall spruce and along the Ragaiolo stream to the Fontanon and Malga Stableti, a traditional dairy alp where you can watch the cheese being made, and back the same way"
+    },
+    "valdisole-ortise-malga-pozze": {
+      "name": "Malga Pozze above Ortisè",
+      "slug": "mezzana-ortise-malga-pozze",
+      "gloss": "a climb from the road end above Ortisè up the valley of the Rio Pozze, through woods and up hairpins to the open pastures under Cima Vegaia, past the Baita Pozze to Malga Pozze at about 2,200 m, a balcony over the Val di Sole facing the Presanella, and back the same way"
     }
   }
 }

@@ -1666,6 +1666,13 @@
       ],
       "highPoint": 1024
     },
+    "fiemme-giro-larici-pra-del-manz": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1425
+    },
     "fiemme-lago-juribrutto": {
       "regions": [
         "IT-32-TN-13"
@@ -1728,6 +1735,12 @@
         "IT-32-TN-09"
       ],
       "highPoint": 1583
+    },
+    "fiemme-scritte-dei-pastori-tesero": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1376
     },
     "fiemme-sentiero-botanico": {
       "regions": [
@@ -1878,11 +1891,24 @@
       ],
       "highPoint": 1594
     },
+    "fvg-senons": {
+      "regions": [
+        "IT-36-PN-01",
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1325
+    },
     "fvg-ta-lipa-pot-corto": {
       "regions": [
         "IT-36-UD-03"
       ],
       "highPoint": 599
+    },
+    "fvg-troi-dal-von": {
+      "regions": [
+        "IT-36-UD-01"
+      ],
+      "highPoint": 1254
     },
     "fvg-venzone-anello-delle-chiesette": {
       "regions": [
@@ -5550,6 +5576,24 @@
       ],
       "highPoint": 1538
     },
+    "valdisole-malga-mondent-alta": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 1902
+    },
+    "valdisole-malga-presson-bassa": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 1305
+    },
+    "valdisole-malga-stableti": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 1575
+    },
     "valdisole-malga-strino": {
       "regions": [
         "IT-32-TN-19"
@@ -5573,6 +5617,12 @@
         "IT-32-TN-19"
       ],
       "highPoint": 791
+    },
+    "valdisole-ortise-malga-pozze": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 2242
     },
     "valdisole-ortise-malga-stabli": {
       "regions": [

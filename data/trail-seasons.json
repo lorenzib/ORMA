@@ -4319,6 +4319,18 @@
         }
       }
     },
+    "fiemme-giro-larici-pra-del-manz": {
+      "highPoint": 1425,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1425
+      }
+    },
     "fiemme-larici-verso-anterivo": {
       "highPoint": 1249,
       "recommended": {
@@ -4473,6 +4485,18 @@
           "url": "https://www.outdooractive.com/it/r/808275016",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-scritte-dei-pastori-tesero": {
+      "highPoint": 1376,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1376
       }
     },
     "fiemme-sentiero-botanico": {
@@ -4859,6 +4883,18 @@
         }
       }
     },
+    "fvg-senons": {
+      "highPoint": 1325,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1325
+      }
+    },
     "fvg-ta-lipa-pot-corto": {
       "highPoint": 599,
       "snow": {
@@ -4869,6 +4905,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 599
+      }
+    },
+    "fvg-troi-dal-von": {
+      "highPoint": 1254,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1254
       }
     },
     "fvg-venzone-anello-delle-chiesette": {
@@ -15756,6 +15804,45 @@
         }
       }
     },
+    "valdisole-malga-mondent-alta": {
+      "highPoint": 1902,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1902
+      }
+    },
+    "valdisole-malga-presson-bassa": {
+      "highPoint": 1305,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1305
+      }
+    },
+    "valdisole-malga-stableti": {
+      "highPoint": 1575,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1575
+      }
+    },
     "valdisole-marilleva-1400-malga-alta-di-fazzon": {
       "highPoint": 1664,
       "recommended": {
@@ -15802,6 +15889,22 @@
           "url": "https://www.outdooractive.com/it/r/58792487",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "valdisole-ortise-malga-pozze": {
+      "highPoint": 2242,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2242
       }
     },
     "valdisole-ortise-malga-stabli": {

@@ -8969,6 +8969,70 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "fvg-senons": {
+      "url": "https://www.outdooractive.com/it/r/805560061",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Casera Senons dal Rifugio Pussa",
+      "quote": "Media · Distanza 3,8 km · Durata 1:30 h · Salita 393 m · Discesa 0 m · Punto più alto 1.321 m · Punto più basso 928 m · “Si ritorna per la stessa forestale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "fvg-troi-dal-von": {
+      "url": "https://www.outdooractive.com/it/r/805560662",
+      "publisher": "PromoTurismoFVG (Friuli Venezia Giulia, verified partner on Outdooractive)",
+      "name": "Anello Troi dal Von a Forni di Sopra",
+      "quote": "Media · Distanza 6,5 km · Durata 2:35 h · Salita 371 m · Discesa 371 m · Punto più alto 1.260 m · Punto più basso 901 m · “Si consiglia di percorrere l’anello in senso orario”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "fiemme-giro-larici-pra-del-manz": {
+      "url": "https://www.outdooractive.com/it/r/36924189",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Giro dei larici del Prà del Manz",
+      "quote": "Facile · Distanza 6,9 km · Durata 2:20 h · Salita 225 m · Discesa 225 m · Punto più alto 1.402 m · Punto più basso 1.181 m · “Un percorso ad anello, un’escursione attorno ai grandi larici di Capriana”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "fiemme-scritte-dei-pastori-tesero": {
+      "url": "https://www.outdooractive.com/it/r/61054732",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Le scritte dei pastori - Tesero",
+      "quote": "Facile · Distanza 4 km · Durata 1:25 h · Salita 225 m · Discesa 225 m · Punto più alto 1.373 m · Punto più basso 1.149 m · Strada sterrata 99,99%",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "valdisole-malga-mondent-alta": {
+      "url": "https://www.outdooractive.com/it/r/58070374",
+      "publisher": "APT Valli di Sole, Peio e Rabbi (on Outdooractive)",
+      "name": "Malga Mondent alta",
+      "quote": "Distanza 7,1 km · Durata 2:30 h · Salita 520 m · Discesa 521 m · Punto più alto 1.904 m · Punto più basso 1.419 m · “si percorre la strada bianca in direzione Malga Mondent Bassa”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "valdisole-malga-presson-bassa": {
+      "url": "https://www.outdooractive.com/it/r/806373444",
+      "publisher": "APT Valli di Sole, Peio e Rabbi (on Outdooractive)",
+      "name": "Malga Presson Bassa",
+      "quote": "Facile · Distanza 5,9 km · Durata 2:30 h · Salita 463 m · Discesa 1 m · Punto più alto 1.291 m · Punto più basso 827 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "valdisole-malga-stableti": {
+      "url": "https://www.outdooractive.com/it/r/58070343",
+      "publisher": "APT Valli di Sole, Peio e Rabbi (on Outdooractive)",
+      "name": "Malga Stableti",
+      "quote": "Media · Distanza 6,5 km · Durata 2:50 h · Salita 353 m · Discesa 358 m · Punto più alto Malga Stableti, 1.603 m · Punto più basso Rabbi Bagni, 1.250 m · “Il ritorno avviene sulla stessa via”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
+    },
+    "valdisole-ortise-malga-pozze": {
+      "url": "https://www.outdooractive.com/it/r/8057236",
+      "publisher": "APT Valli di Sole, Peio e Rabbi (on Outdooractive)",
+      "name": "Ortisè – Malga Pozze",
+      "quote": "Facile · Distanza 10 km · Durata 3:30 h · Salita 466 m · Discesa 466 m · “Il rientro avviene lungo il percorso di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T18:00:00.000Z"
     }
   }
 }

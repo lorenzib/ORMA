@@ -117898,6 +117898,546 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'fvg-senons': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // PromoTurismoFVG on Outdooractive: “Casera Senons dal Rifugio Pussa”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Claut (no dog rule of its own found online: national rule and FVG LR 20/2012 art. 21). Protected areas (FVG SITI_PROT WFS, lon,lat, 11 December 2026): the whole line is in the Parco naturale regionale delle Dolomiti Friulane and in the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban, and the walk keeps the dog on the lead throughout. The page gives the walk one way from the Rifugio Pussa to Casera Senons (3.8 km, 393 m up, 0 m down, 1:30 h, Media) and says to come back on the same forest road; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 7.6 km with 393 m of climb, time measured (DIN 33466 on the board’s figures: about 3 h 05). Roads: the service road of the malga (CAI 393), gravel and in places stone-paved, closed to traffic; no public road. OSM sac_scale not set; Media on the page. No other ORMA walk on the line (Col de Post, also from the Rifugio Pussa, takes path 364 the other way). Between 928 m and 1,321 m; the board recommends the opening season of the Rifugio Pussa and lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Pussa – Valle di Senons – Casera Senons, Val Settimana, Claut",
+      distance: 7.6,
+      elevation: 393,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "PromoTurismoFVG publishes the walk one way, from the Rifugio Pussa to Casera Senons (3.8 km, 393 m up, 1:30 h), and says to come back on the same forest road. ORMA walks it there and back on the same path: 7.6 km with 393 m of climb. The time, about 3 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start just before the Rifugio Pussa in the Val Settimana above Claut, at the large crossroads sign board at the foot of Casera Pussa, the start PromoTurismoFVG publishes.",
+        "sequence": "Take CAI path 393 towards Senons: it follows the long service road of the casera. The road climbs at an easy gradient along the left side of the Valle di Senons, in places a fine stone-paved track under beech woods, with a few tight hairpins. The trees hide the view until about 1,300 m, where the meadow basin of the malga opens up under Cima di Bortoluth, San Francesco and Monte Caserine Alta. Follow the road until Casera Senons (1,323 m) appears on your left. Come back the same way on the same road.",
+        "switches": "CAI path 393 from the sign board at Casera Pussa; the service road up the left side of the Valle di Senons; the meadow basin at about 1,300 m; Casera Senons on the left; back the same way.",
+        "sources": [
+          {
+            "label": "PromoTurismoFVG, Casera Senons dal Rifugio Pussa (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805560061",
+            "authority": "PromoTurismoFVG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo on the forest road to Casera Senons or of the meadow basin at the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from The crossroads sign board at the foot of Casera Pussa, just before the Rifugio Pussa, as PromoTurismoFVG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "CAI path 393, the service road of Casera Senons, from the Rifugio Pussa to the malga, as PromoTurismoFVG describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.8 km, 393 m up and 0 m down, 1:30 h, Media, between 928 m and 1,321 m (PromoTurismoFVG, Outdooractive). There and back on the same path: 7.6 km, 393 m up and down; about 3 h 05 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "PromoTurismoFVG, “Casera Senons dal Rifugio Pussa” (Outdooractive tour 805560061, with figures, directions and line)",
+          "Comune di Claut publishes no dog rule (none among its regulations; the Val Settimana tourism rules have no dog clause), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public",
+          "Regione FVG, protected sites (SITI_PROT WFS, 11 December 2026): the line is in the Parco naturale regionale delle Dolomiti Friulane and the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["There is no water on the way except run-off, as the board warns: carry enough for you and your dog, above all in the warm season","The malga basin may have grazing cattle in summer: keep your dog on a short lead near the herd"],
+      terrainType: "Gravel and stone-paved forest road",
+      shadeDescription: "Shaded almost all the way under the beech woods of the Valle di Senons; the meadow basin at the malga is open.",
+      terrainDescription: "An easy, steady climb in the Friulian Dolomites from the Rifugio Pussa up the long service road of Casera Senons, in places a fine stone-paved mule track under the beeches. The wood hides every view until about 1,300 m, where the green basin of the malga suddenly opens below a ring of striking peaks: Cima di Bortoluth, San Francesco and Monte Caserine Alta.",
+      waterDescription: "No water on the way except run-off from the slopes, as the board warns: carry water for you and your dog. The Rifugio Pussa serves food and drink in its season (check its opening times).",
+      dogNotes: "Claut publishes no dog rule of its own, so the national and regional rules apply: a lead of at most 1.5 m in places open to the public and a muzzle carried. The walk is inside the Friulian Dolomites Natural Park, whose rules ask for dogs on a lead in its strictly protected zones: keep your dog on the lead throughout.",
+      tips: "Start at the Rifugio Pussa in the Val Settimana: 3.8 km up to Casera Senons as the board lists it, 7.6 km there and back with 393 m of climb, about 3 hours by ORMA’s estimate. Go in the hut’s opening season, as the board suggests, and check its opening times.",
+      sourceLinks: [
+        { label: "PromoTurismoFVG, Casera Senons dal Rifugio Pussa (Outdooractive)", url: "https://www.outdooractive.com/it/r/805560061" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, protected sites (SITI_PROT WFS)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.34491, lng: 12.591436, label: "The crossroads sign board at the foot of Casera Pussa, just before the Rifugio Pussa, the published start" },
+      desc: "A climb in the Val Settimana above Claut from the Rifugio Pussa up the beech-shaded service road of Casera Senons to the malga’s meadow basin under Cima di Bortoluth, and back the same way: 7.6 km, 393 m of climb, about 3 h."
+    },
+    'fvg-troi-dal-von': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // PromoTurismoFVG on Outdooractive: “Anello Troi dal Von a Forni di Sopra”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Forni di Sopra (no dog rule found online, the site is script-only: national rule and FVG LR 20/2012 art. 21). Protected areas (FVG SITI_PROT WFS, lon,lat, 11 December 2026): about a third of the line (4 of 14 samples, on the Varmost side) is in the Parco naturale regionale delle Dolomiti Friulane and the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban: lead line for the park stretch. The page gives a clockwise loop of 6.5 km, 371 m up and down, 2:35 h, Media, on path 371 (Troi dal Von); ORMA uses the board’s figures. At a fork on the forest road down from the Lavinal the page lets the walker choose either bank of the Tagliamento back to the car park and describes the right bank, by a beaten track to the Sirai bridge: built on the way it describes (owner, 11 December 2026: a suggested different way back is fine; flagged in owner-calls.md). Roads: none tertiary or bigger; the car park and bridge approach on quiet lanes. OSM sac_scale not set; Media on the page, which warns of a few sudden awkward spots: caution line. No other ORMA walk on the line. Between 901 m and 1,260 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Varmost car park – Ponte dal Sirai – Troi dal Von – Lavinal – Ponte dal Sirai, Forni di Sopra",
+      distance: 6.5,
+      elevation: 371,
+      hours: '2.58',
+      routeShape: 'lollipop',
+      routeShapeNote: "PromoTurismoFVG publishes the walk as a clockwise loop: 6.5 km with 371 m of climb, 2:35 h, the board’s own figures. The stretch between the car park and the Ponte dal Sirai is walked both ways (about 14% of the line), so ORMA draws it as a loop with a short stem. The page lets you take either bank of the Tagliamento for the last stretch; ORMA follows the right bank, the way it describes.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park of the Varmost lifts at Forni di Sopra, the start PromoTurismoFVG publishes. No lift is used.",
+        "sequence": "From the car park go down towards the Tagliamento and cross it on the Ponte dal Sirai. On the far bank turn right and find the start of the Troi dal Von (waymark 371). Follow this path faithfully for the whole walk: it alternates climbs with level stretches and passes several lookouts, over Cimacuta, the village of Forni di Sopra, the Giaf valley and the Varmost. The last lookout shows the gravel flow of the Lavinal: go down into it, follow it downhill for a stretch and meet the forest road that closes the loop. Follow the forest road down to a fork, keep to the right bank of the Tagliamento, and a comfortable beaten track brings you back to the Ponte dal Sirai and the car park.",
+        "switches": "Down to the Tagliamento and over the Ponte dal Sirai; right on the far bank onto the Troi dal Von (371); the lookouts over Cimacuta, Forni di Sopra, the Giaf valley and the Varmost; down into the Lavinal; the forest road down to the fork; the right bank of the Tagliamento on a beaten track; back over the Ponte dal Sirai.",
+        "sources": [
+          {
+            "label": "PromoTurismoFVG, Anello Troi dal Von a Forni di Sopra (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805560662",
+            "authority": "PromoTurismoFVG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo on the Troi dal Von above Forni di Sopra, on the path or from one of its lookouts): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from The car park of the Varmost lifts at Forni di Sopra, as PromoTurismoFVG on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 371, the Troi dal Von, from the Ponte dal Sirai past its lookouts to the Lavinal, then the forest road and the right-bank track back to the bridge, as PromoTurismoFVG describes it, walked clockwise.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.5 km, 371 m up and 371 m down, 2:35 h, Media, between 901 m and 1,260 m (PromoTurismoFVG, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "PromoTurismoFVG, “Anello Troi dal Von a Forni di Sopra” (Outdooractive tour 805560662, with figures, directions and line)",
+          "Comune di Forni di Sopra: no dog rule found online (its site lists documents only through a script), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; Regione Friuli Venezia Giulia, LR 20/2012 art. 21: a lead in urban areas and places open to the public",
+          "Regione FVG, protected sites (SITI_PROT WFS, 11 December 2026): about a third of the line is in the Parco naturale regionale delle Dolomiti Friulane and the Dolomiti Friulane SIC/ZPS; the park regulation (DPReg 013/Pres. 2021, Art. 15 c.3) asks for dogs on a lead in its RN zones, not a ban",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board warns that the easy path has a few sudden awkward spots: keep your dog close and watch your footing","The descent into the Lavinal crosses loose gravel: take it slowly with your dog on a short lead","Part of the loop is in the Friulian Dolomites Natural Park, whose rules ask for dogs on a lead: keep your dog on the lead there"],
+      terrainType: "Woodland path, a gravel stream bed and forest road",
+      shadeDescription: "Mostly shaded in the wood above the Tagliamento; open at the lookouts, in the Lavinal and along the river.",
+      terrainDescription: "A varied loop from Forni di Sopra, in the Friulian Dolomites, that soon leaves the village for a fine wood. The Troi dal Von climbs and runs level in turn past lookouts over Cimacuta, the village, the Giaf valley and the Varmost, then drops into the pale gravel flow of the Lavinal before a forest road and a riverside track lead back along the Tagliamento.",
+      waterDescription: "No drinking water is mapped on the path (OSM); the Tagliamento runs beside the start and the last stretch. Bring water for your dog; Forni di Sopra has cafés.",
+      dogNotes: "Forni di Sopra publishes no dog rule online, so the national and regional rules apply: a lead of at most 1.5 m in places open to the public and a muzzle carried. Part of the loop is inside the Friulian Dolomites Natural Park, whose rules ask for dogs on a lead in its strictly protected zones: keep your dog on the lead there.",
+      tips: "Park at the Varmost lifts car park in Forni di Sopra: a 6.5 km loop with 371 m of climb, 2 h 35 as the board lists it. Walk it clockwise, as the board advises, for a gentler climb.",
+      sourceLinks: [
+        { label: "PromoTurismoFVG, Anello Troi dal Von a Forni di Sopra (Outdooractive)", url: "https://www.outdooractive.com/it/r/805560662" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione FVG, protected sites (SITI_PROT WFS)", url: "https://serviziogc.regione.fvg.it/geoserver/SITI_PROT/wfs?service=WFS&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.425566, lng: 12.567966, label: "The car park of the Varmost lifts at Forni di Sopra, the published start" },
+      desc: "A woodland loop from Forni di Sopra over the Tagliamento and along the Troi dal Von past lookouts over the village, the Giaf valley and the Varmost, down through the Lavinal and back by the river: 6.5 km, 371 m of climb, 2 h 35."
+    },
+    'fiemme-giro-larici-pra-del-manz': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Giro dei larici del Prà del Manz”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Capriana for the whole line (no dog rule found online: national rule). No park or reserve on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives a loop of 6.9 km, 225 m up and down, 2:20 h, Facile, on paths n. 1 and n. 2 and forest roads; ORMA uses the board’s figures. Roads: none; forest road and path, 0 m on roads in the screen. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line; the shorter “I Larici di Prà del Manz” (OA 811024937) lies 92% inside this one and is not built. Between 1,181 m and 1,402 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prà del Manz – Pradi – Peschiera – Pradi – Prà del Manz, Capriana (Val di Cembra / Val di Fiemme)",
+      distance: 6.9,
+      elevation: 225,
+      hours: '2.33',
+      routeShape: 'lollipop',
+      routeShapeNote: "The Rete di Riserve Val di Cembra Avisio publishes the walk as a loop: 6.9 km with 225 m of climb, 2:20 h, the board’s own figures. The stretch between the Prà del Manz and the Pradi is walked both ways (about 12% of the line), so ORMA draws it as a loop with a short stem.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the free car park on the Prà del Manz above Capriana. On the SS612, just before entering Capriana from either direction, follow the signs for the Prà del Manz.",
+        "sequence": "From the Prà del Manz climb gently to the Pradi on path n. 1, into a wide mixed wood of larch and spruce. At the place called Peschiera turn left onto a fine, mostly level forest road, which passes many remarkable trees, among them the monumental silver fir called the Pec del Bosnia. Turn left down path n. 2, then a comfortable forest road brings you back to the old, striking larch wood of the Pradi and the Prà del Manz.",
+        "switches": "Path n. 1 from the Prà del Manz up to the Pradi; left at the Peschiera onto the level forest road past the Pec del Bosnia; left down path n. 2; the forest road back through the larches of the Pradi to the Prà del Manz.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Giro dei larici del Prà del Manz (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/36924189",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer or autumn photo of the larch meadows of the Prà del Manz on paths 1 and 2 above Capriana): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.9 km from The free car park on the Prà del Manz above Capriana, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path n. 1 from the Prà del Manz to the Pradi and the Peschiera, the forest road past the Pec del Bosnia, path n. 2 down and the forest road back by the Pradi, as the Rete di Riserve Val di Cembra Avisio describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.9 km, 225 m up and 225 m down, 2:20 h, Facile, between 1,181 m and 1,402 m (Rete di Riserve Val di Cembra Avisio, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Giro dei larici del Prà del Manz” (Outdooractive tour 36924189, with figures, directions and line)",
+          "Comune di Capriana: no police, rural-police or animal regulation with a dog rule was found online (its published regulations list has no police or animal regulation), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "Province of Trento protected-area layers: no park or reserve on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle graze under the larches of the Pradi in summer: keep your dog on a short lead near the herd and give the animals room","The forest roads are used by forestry vehicles now and then: keep your dog close when you hear one"],
+      terrainType: "Forest roads and woodland paths",
+      shadeDescription: "Mostly under larch and spruce; the larch meadows of the Pradi let in plenty of light.",
+      terrainDescription: "An easy loop through a wide mixed wood of larch and spruce above Capriana. On the way stands the Pec del Bosnia, a monumental silver fir that an old forest warden spared from the axe so that it would belong to everyone. Above all it is a walk among larches: humble, generous trees whose light crowns let the grass grow beneath them, so that cattle can graze. In autumn the larches turn gold.",
+      waterDescription: "No drinking water is mapped on the loop (OSM): bring water for you and your dog.",
+      dogNotes: "Capriana has no dog rule of its own, so the Italian national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Cattle graze under the larches in summer: keep your dog on a short lead near them.",
+      tips: "Park free on the Prà del Manz above Capriana: a 6.9 km loop with 225 m of climb, 2 h 20 as the board lists it. Go in autumn for the golden larches.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Giro dei larici del Prà del Manz (Outdooractive)", url: "https://www.outdooractive.com/it/r/36924189" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.276444, lng: 11.351672, label: "The free car park on the Prà del Manz above Capriana, the published start" },
+      desc: "An easy loop in the larch and spruce woods above Capriana, from the Prà del Manz past the monumental Pec del Bosnia fir and back through the old larch meadows of the Pradi: 6.9 km, 225 m of climb, 2 h 20."
+    },
+    'fiemme-scritte-dei-pastori-tesero': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Fiemme Cembra on Outdooractive: “Le scritte dei pastori - Tesero”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Tesero for the whole line (Regolamento di Polizia Urbana, Art. 48: dogs on a lead and with a muzzle or other safety device in all public areas): lead-and-muzzle line for every dog (owner, 11 December 2026: “Build with muzzle line”). No park or reserve on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 4 km, 225 m up and down, 1:25 h, Facile, with the line drawn out and back on the same gravel road (the directions describe the way out; the line comes back the same way); ORMA uses the board’s figures. Roads: none; the page counts 99.99% gravel road (Strada sterrata). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 1,149 m and 1,373 m on a dry, sunny slope; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Via Cavada car park – Salime – the shepherds’ inscriptions, above Tesero (Val di Fiemme)",
+      distance: 4,
+      elevation: 225,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way on the gravel road from the car park above Tesero to the shepherds’ inscriptions, as APT Fiemme Cembra draws it (4 km in all, 225 m up, 1:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Cavalese or Predazzo drive to Tesero and take Via Cavada. The paved road, narrow and very steep, becomes gravel. Past a junction with a forest road, park in the clearing on the left: this is the published start.",
+        "sequence": "From the car park walk up the gravel road, which climbs gently and steadily towards the place called Salime. At a fork keep to the road on the right, which enters a beautiful Scots pine wood. Just before the stream you see on the left a boulder covered in red writing. Past the bridge there is a small waterfall on the right and, high on the left, a piece of rock with more inscriptions. Come back the same way.",
+        "switches": "The gravel road up from the car park towards Salime; right at the fork into the pine wood; the inscribed boulder on the left before the stream; over the bridge, the waterfall on the right and the inscribed rock on the left; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Le scritte dei pastori - Tesero (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/61054732",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the gravel road through the pine wood above Tesero, or of the shepherds’ red inscriptions by the stream): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from The clearing on the left of the gravel road above Via Cavada, Tesero, as APT Fiemme Cembra on Outdooractive publishes it; the stored line is drawn on 13 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The gravel road from the Via Cavada car park towards Salime, right at the fork through the pine wood to the stream and the inscriptions, as APT Fiemme Cembra describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km there and back, 225 m up and 225 m down, 1:25 h, Facile, between 1,149 m and 1,373 m (APT Fiemme Cembra, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Le scritte dei pastori - Tesero” (Outdooractive tour 61054732, with figures, directions and line)",
+          "Comune di Tesero, Regolamento di Polizia Urbana, Art. 48 c.1: dogs may enter all public areas and areas open to the public on a lead and with a muzzle or another suitable safety device; Art. 48 c.2: no dogs in children’s play areas, schools or places of worship",
+          "Province of Trento protected-area layers: no park or reserve on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The inscriptions are fragile and centuries old: do not touch them, and keep your dog off the painted rocks","The slope above Tesero is dry and sunny: on hot days go early and carry water for your dog"],
+      terrainType: "Gravel road through a pine wood",
+      shadeDescription: "Shaded in the Scots pine wood; the first stretch from the car park and the dry slopes are sunnier.",
+      terrainDescription: "For centuries the steep, dry slopes above the villages of the Val di Fiemme were sheep and goat pastures. The shepherds left their mark in red ochre on the rocks of Monte Cornon and the Pizzancae, from the second half of the 1600s to the middle of the last century: mostly their initials, the year and the number of animals they took to graze, painted with a chewed twig dipped in haematite mixed with saliva or milk. This short walk follows a gravel road through a fine Scots pine wood to some of these inscriptions, by a stream with a small waterfall.",
+      waterDescription: "The walk crosses a stream with a small waterfall; no drinking water is mapped (OSM). Bring water for your dog.",
+      dogNotes: "Tesero’s police regulation (Art. 48) asks for dogs on a lead and with a muzzle or another safety device in all public areas: keep your dog on a lead and carry and use a muzzle. Keep your dog away from the painted rocks.",
+      tips: "Park in the clearing above Via Cavada in Tesero (the road is narrow and very steep): 4 km there and back with 225 m of climb, 1 h 25 as the board lists it. The APT offices in Cavalese and Predazzo sell a guide to the shepherds’ paths.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Le scritte dei pastori - Tesero (Outdooractive)", url: "https://www.outdooractive.com/it/r/61054732" },
+        { label: "Comune di Tesero, Regolamento di Polizia Urbana (dogs: Art. 48)", url: "https://www.comune.tesero.tn.it/content/download/669/10372/2/Regolamento%2Bdi%2BPolizia%2BUrbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.289832, lng: 11.524194, label: "The clearing on the left of the gravel road above Via Cavada, Tesero, the published start" },
+      desc: "A short walk on a gravel road through a Scots pine wood above Tesero to the red ochre inscriptions the Fiemme shepherds painted on the rocks for three centuries, and back the same way: 4 km, 225 m of climb, 1 h 25."
+    },
+    'valdisole-malga-mondent-alta': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Mondent alta”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Malé for the whole line (no dog rule among its published regulations: national rule). Outside the Stelvio National Park (OSM polygon and the screen’s check) and no Natura 2000 site on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 7.1 km, 520 m up and 521 m down, 2:30 h, with the line drawn out and back on the white road (99% walked twice); ORMA uses the board’s figures. The directions are short (start, then the white road to Mondent Bassa and on to Mondent Alta, no path numbers): built in landmark mode. Roads: none; the white (gravel) road of the malghe, closed to through traffic. OSM sac_scale not set. No other ORMA walk on the line. Between 1,419 m and 1,904 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Masi di Zora – Malga Mondent Bassa – Malga Mondent Alta, above Pracorno (Malé, Val di Sole)",
+      distance: 7.1,
+      elevation: 520,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way on the white road from the Masi di Zora to Malga Mondent Alta, as APT Valli di Sole, Peio e Rabbi draws it (7.1 km in all, 520 m up, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the SS42 take the Terzolas exit, go round the roundabout towards the Val di Rabbi and follow the SP86. Just before Pracorno turn right on the signs for Malga Mondent and drive up to the Masi di Zora, where there is a large car park.",
+        "sequence": "From the car park walk up the white road towards Malga Mondent Bassa, across the wide pastures at the mouth of the Val di Rabbi. Past Mondent Bassa carry on up the same road to Malga Mondent Alta, a working dairy alp with a view of the Brenta Dolomites. Come back the same way.",
+        "switches": "The white road from the Masi di Zora car park; Malga Mondent Bassa; on up the road to Malga Mondent Alta; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Malga Mondent alta (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/58070374",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the white road between Malga Mondent Bassa and Alta above Pracorno, or of the view from the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.1 km from The large car park at the Masi di Zora above Pracorno, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it; the stored line is drawn on 5 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The white road from the Masi di Zora past Malga Mondent Bassa to Malga Mondent Alta, as APT Valli di Sole, Peio e Rabbi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.1 km there and back, 520 m up and 521 m down, 2:30 h, between 1,419 m and 1,904 m (APT Valli di Sole, Peio e Rabbi, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Malga Mondent alta” (Outdooractive tour 58070374, with figures, directions and line)",
+          "Comune di Malé: no dog rule found among its published regulations, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Trento protected-area layers: outside the Stelvio National Park, no Natura 2000 site on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows graze the Mondent pastures in summer: keep your dog on a short lead near the herd and give the animals room","The white road is used by the malga’s vehicles: keep your dog close when one comes"],
+      terrainType: "Gravel alp road",
+      shadeDescription: "Some shade in the woods on the lower road; the pastures and the upper malga are open.",
+      terrainDescription: "A steady climb at the mouth of the Val di Rabbi across wide pastures to a traditional dairy alp. In summer Malga Mondent Alta has cows at pasture, and its cheesemakers turn their milk into cheeses you can taste on the spot, with a view across to the Brenta Dolomites.",
+      waterDescription: "No drinking water is mapped on the road (OSM); the malga serves food and drink in summer (check it is open). Carry water for your dog.",
+      dogNotes: "Malé has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. The board asks walkers to keep dogs on a lead if wild animals are about, and cows graze at the malga: keep your dog on a short lead near them.",
+      tips: "Park at the Masi di Zora above Pracorno: 7.1 km there and back with 520 m of climb, 2 h 30 as the board lists it. If you plan to eat at the malga, check that it is open and book ahead, as the board advises.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Mondent alta (Outdooractive)", url: "https://www.outdooractive.com/it/r/58070374" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.379554, lng: 10.901137, label: "The large car park at the Masi di Zora above Pracorno, the published start" },
+      desc: "A climb from the Masi di Zora above Pracorno on the white road across the pastures to Malga Mondent Alta, a dairy alp with a view of the Brenta Dolomites, and back the same way: 7.1 km, 520 m of climb, 2 h 30."
+    },
+    'valdisole-malga-presson-bassa': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Presson Bassa”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Dimaro Folgarida for the whole line (no dog regulation: national rule). The page places Malga Presson inside the Adamello Brenta Nature Park (the OSM polygon does not): the walk is built with the park’s lead rule (Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park). Natura 2000: the line touches IT3120176 Monte Sadron and IT3120159 Brenta; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives the walk one way from the Segheria Veneziana to the malga (5.9 km, 463 m up, 1 m down, 2:30 h, Facile) with no return; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 11.8 km with 464 m of climb, time measured (DIN 33466 on the board’s figures: about 4 h 10). The page’s tip that the malga can also be reached by car with a permit is information only. Roads: none on the line; the SP239 is passed in an underpass, then the Val Meledrio forest road. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 827 m and 1,291 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Segheria Veneziana (Dimaro) – Val Meledrio – Cascata del Pison – Malga Presson Bassa, Dimaro Folgarida",
+      distance: 11.8,
+      elevation: 464,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Valli di Sole, Peio e Rabbi publishes the walk one way, from the Segheria Veneziana to Malga Presson Bassa (5.9 km, 463 m up, 2:30 h), with no return. ORMA walks it there and back on the same path: 11.8 km with 464 m of climb. The time, about 4 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Segheria Veneziana, the old water-powered sawmill at Dimaro, where you can park. From the SS42 take the third exit at the roundabout and follow the SS239 to the sawmill.",
+        "sequence": "Walk past the sawmill, where the Meledrio stream once drove the saw (worth a visit), and cross under the SP239 in the underpass to the mouth of the Val Meledrio. Follow the forest road that runs up inside the wild valley, past the Cascata del Pison, to Malga Presson Bassa at 1,292 m. Come back the same way.",
+        "switches": "Past the Segheria Veneziana; the underpass under the SP239; the forest road up the Val Meledrio; the Cascata del Pison; Malga Presson Bassa; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Malga Presson Bassa (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806373444",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the forest road up the Val Meledrio to Malga Presson Bassa above Dimaro): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.9 km from The Segheria Veneziana (Venetian sawmill) at Dimaro, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Segheria Veneziana at Dimaro through the SP239 underpass and up the Val Meledrio forest road past the Cascata del Pison to Malga Presson Bassa, as APT Valli di Sole, Peio e Rabbi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.5 (OSM nodes 281435983).",
+        elevation: "Official one way: 5.9 km, 463 m up and 1 m down, 2:30 h, Facile, between 827 m and 1,291 m (APT Valli di Sole, Peio e Rabbi, Outdooractive). There and back on the same path: 11.8 km, 464 m up and down; about 4 h 10 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Malga Presson Bassa” (Outdooractive tour 806373444, with figures, directions and line)",
+          "Comune di Dimaro Folgarida publishes no dog regulation, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (Variante 2018, Giunta provinciale deliberation 2029 of 13 December 2019), Art. 28 c.6 c: dogs must always be kept on a lead in the park (the board places Malga Presson in the park)",
+          "Natura 2000: the line touches IT3120176 Monte Sadron and IT3120159 Brenta; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Val Meledrio forest road is used by forestry and malga vehicles with a permit: keep your dog close when one comes","The board places the malga in the Adamello Brenta Nature Park, whose rules ask for dogs on a lead throughout the park: keep your dog on the lead"],
+      terrainType: "Forest road up a wooded valley",
+      shadeDescription: "Shaded almost all the way in the wooded Val Meledrio; open at the malga.",
+      terrainDescription: "A long, gentle climb into the wild Val Meledrio above Dimaro. It starts at the Venetian sawmill, where you can still see how timber was cut with the power of the Meledrio stream, and follows the forest road up the wooded valley past the Cascata del Pison to Malga Presson Bassa, at the edge of the Adamello Brenta Nature Park, the largest protected area in Trentino.",
+      waterDescription: "The Meledrio stream and the Cascata del Pison are beside the road; no drinking water is mapped (OSM). Carry water for your dog.",
+      dogNotes: "Dimaro Folgarida has no dog regulation of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. The board places the malga inside the Adamello Brenta Nature Park, whose rules ask for dogs on a lead everywhere in the park: keep your dog on the lead.",
+      tips: "Park by the Segheria Veneziana at Dimaro: 5.9 km up to the malga as the board lists it, 11.8 km there and back with 464 m of climb, about 4 h by ORMA’s estimate. A shaded walk for a warm day.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Presson Bassa (Outdooractive)", url: "https://www.outdooractive.com/it/r/806373444" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Naturale Adamello Brenta, Norme di attuazione del Piano del Parco (PDF), Art. 28", url: "https://www.pnab.it/getFile?type=allegato&id=2464&code=e2d7b13498a021db381eaf04ded24d58" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.31958, lng: 10.874542, label: "The Segheria Veneziana (Venetian sawmill) at Dimaro, the published start" },
+      desc: "A long, shaded climb from the Venetian sawmill at Dimaro up the wild Val Meledrio past the Cascata del Pison to Malga Presson Bassa, and back the same way: 11.8 km, 464 m of climb, about 4 h."
+    },
+    'valdisole-malga-stableti': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Stableti”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rabbi for the whole line (no dog rule found: national rule). Stelvio National Park, Trentino sector: the track follows the park boundary with zone C on the park side for about 61% of the line (Piano del Parco zoning map, read 10 November 2026; no zone A or B on or beside the line), where the Regolamento (Art. 34 c.1) allows dogs only on a lead and only on roads and paths: lead line for the whole walk. Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 6.5 km, 353 m up and 358 m down, 2:50 h, Media, and says to come back the same way, suggesting a side trip to the suspension bridge over the Cascate del Ragaiolo before the car (information only, not in the figures); the drawn line is out and back (99% walked twice). ORMA uses the board’s figures. Roads: about 56 m of the SP86 at the start, by the Terme; then the forest road. In July and August the Val di Rabbi road is closed to traffic above Plazze dei Forni: the page says to park there and walk on along the Rabbies (about 0.9 km to the start) or take the Stelviobus; the bus is not needed. The earlier screen found the line about 70% on the APT’s Malga Monte Sole walk, which is not on ORMA. OSM sac_scale not set; Media on the page. Between 1,250 m and 1,603 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rabbi Bagni (Terme di Rabbi) – Ragaiolo – Fontanon – Malga Stableti, Val di Rabbi",
+      distance: 6.5,
+      elevation: 353,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up the forest road from the Terme di Rabbi to Malga Stableti and back the same way, as APT Valli di Sole, Peio e Rabbi draws it (6.5 km in all, 353 m up, 2:50 h). The side trip to the Ragaiolo suspension bridge the board suggests is not in these figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Follow the SP86 up the Val di Rabbi to Rabbi Bagni and park near the Terme di Rabbi (not in the spaces kept for the spa). From late June to early September the valley road is closed to traffic: leave the car at the large Plazze dei Forni car park and walk on along the Rabbies stream to the Terme (about 1 km), or take the Stelviobus Rabbi.",
+        "sequence": "A few dozen metres past the Terme di Rabbi take the forest road that climbs on the left, signed for Val Cercen, Malga Monte Sole and the Al Fontanon car park. Tall, sturdy spruce line the steep slopes. Climb until the road runs beside the Ragaiolo stream, which keeps you company up to the fork where a sign on the left says the malga is near. From the Fontanon the cowbells of the grazing herd guide you to Malga Stableti, where you can watch the cheese being made. Come back the same way; before you reach the car, the board suggests a short side trip to the suspension bridge over the 60 m Cascate del Ragaiolo.",
+        "switches": "The forest road on the left just past the Terme, signed Val Cercen – Malga Monte Sole – Al Fontanon; along the Ragaiolo stream; left at the fork for the malga; the Fontanon; Malga Stableti; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Malga Stableti (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/58070343",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the forest road from Rabbi Bagni to Malga Stableti, on the road or at the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from The forest road just past the Terme di Rabbi at Rabbi Bagni, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it; the stored line is drawn on 5 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The forest road from the Terme di Rabbi towards Val Cercen and Al Fontanon, along the Ragaiolo to the fork for the malga and on to Malga Stableti, as APT Valli di Sole, Peio e Rabbi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.9 (OSM nodes 2363333682).",
+        elevation: "Official 6.5 km, 353 m up and 358 m down, 2:50 h, Media, between 1,250 m at Rabbi Bagni and 1,603 m at Malga Stableti (APT Valli di Sole, Peio e Rabbi, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Malga Stableti” (Outdooractive tour 58070343, with figures, directions and line)",
+          "No dog rule found on the Comune di Rabbi’s site, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, Piano e Regolamento del Parco Nazionale dello Stelvio (Trentino sector), Art. 34 c.1: dogs only in zones B, C and D, always on a lead (outside D1) and only on roads and paths; zoning map GA (November 2022): zone C along the line",
+          "Natura 2000: Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk follows the edge of the Stelvio National Park, where dogs are allowed only on a lead and only on roads and paths: keep your dog on the lead and on the road","Cows graze around Malga Stableti, and the malga keeps pigs, hens and ponies: keep your dog on a short lead near the animals","Vehicles with a permit drive up to the malga: keep your dog close on the forest road"],
+      terrainType: "Forest road",
+      shadeDescription: "Shaded most of the way under tall spruce; the pastures around the malga are open.",
+      terrainDescription: "A climb through centuries-old spruce on the steep slopes above Rabbi Bagni, beside the Ragaiolo stream, to Malga Stableti, one of the alps that keep their traditional charm. Its cheesemaker welcomes visitors to watch, and the malga sells its own cheese. On the way back, the suspension bridge over the 60 m Cascate del Ragaiolo is a short detour away.",
+      waterDescription: "The Ragaiolo stream runs beside the road for much of the climb; no drinking water is mapped (OSM). The malga sells its products in summer. Carry water for your dog.",
+      dogNotes: "Rabbi has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. The walk runs along the edge of the Stelvio National Park, where dogs are allowed only on a lead and only on roads and paths: keep your dog on the lead for the whole walk, and on a short one near the malga’s animals.",
+      tips: "Park near the Terme di Rabbi, or in July and August at Plazze dei Forni and walk along the Rabbies to the start: 6.5 km there and back with 353 m of climb, 2 h 50 as the board lists it. The suspension bridge over the Cascate del Ragaiolo is worth the short detour on the way back.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Stableti (Outdooractive)", url: "https://www.outdooractive.com/it/r/58070343" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, Piano e Regolamento del Parco Nazionale dello Stelvio", url: "https://www.provincia.tn.it/News/Approfondimenti/Piano-e-Regolamento-del-Parco-Nazionale-dello-Stelvio" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.407614, lng: 10.805895, label: "The forest road just past the Terme di Rabbi at Rabbi Bagni, the published start" },
+      desc: "A shaded climb from Rabbi Bagni on a forest road along the Ragaiolo stream to Malga Stableti, a traditional dairy alp on the edge of the Stelvio National Park, and back the same way: 6.5 km, 353 m of climb, 2 h 50."
+    },
+    'valdisole-ortise-malga-pozze': {
+      // Hand audit: 11 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-2, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Ortisè – Malga Pozze”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mezzana at the start (Regolamento detenzione cani, Art. 3: a muzzle for a dog off the lead in public places, lead and muzzle for large or aggressive dogs) and Pellizzano for the upper part (Regolamento per la cura di animali d’affezione, Art. 6: a lead in public areas, small dogs too): lead line for every dog and a muzzle line for large dogs (owner, 11 December 2026: “Build with muzzle line”). No park and no Natura 2000 site on the line (screen); Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 10 km, 466 m up and down, 3:30 h, Facile, out and back on the same road (“Il rientro avviene lungo il percorso di salita”); the page swaps its high and low points (1,764 m is the start, the malga is at about 2,230 m). ORMA uses the board’s figures. Start: the no-through-traffic sign at the Pozze/Bronzolo fork on the gravel road above Ortisè, where the page says to park; reached by car. Roads: none on the line; forest and alp road (the page counts 99.88% Sentiero naturalistico). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between about 1,764 m and 2,230 m: the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pozze/Bronzolo fork above Ortisè – Rio Pozze valley – Baita Pozze – Malga Pozze (Mezzana and Pellizzano, Val di Sole)",
+      distance: 10,
+      elevation: 466,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from the Pozze/Bronzolo fork above Ortisè to Malga Pozze, as APT Valli di Sole, Peio e Rabbi publishes it (10 km in all, 466 m up, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "In the Val di Sole, between Mezzana and Pellizzano, take the turning north for Ortisè and Menas. Climb the paved road past Castello to the Ortisè sign, turn left past the church and the school and go round above the village, keeping left of the centre. Carry on up the gravel road towards Malga Pozze and park at the no-through-traffic sign at the fork for Malga Pozze and Malga Bronzolo.",
+        "sequence": "From the fork with the no-through-traffic sign go straight on. The road climbs into the valley of the Rio Pozze and heads north towards the malga’s pasture under Cima Vegaia. After a few hairpins you leave the trees and reach the Baita Pozze at 2,100 m. Go straight on past the fork for the Lago di Celentino. The road makes a hairpin to the right and then, heading north and north-east, brings you to Malga Pozze, a fine balcony over the Presanella group. Come back the way you came up.",
+        "switches": "Straight on at the Pozze/Bronzolo fork; up the Rio Pozze valley; the hairpins out of the wood; the Baita Pozze; straight on past the Lago di Celentino fork; the hairpin right and on to Malga Pozze; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Ortisè – Malga Pozze (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/8057236",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the road from the Pozze/Bronzolo fork up to Malga Pozze, or of the view of the Presanella from the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The no-through-traffic sign at the Pozze/Bronzolo fork above Ortisè, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it; the stored line is drawn on 5 OSM ways along the published line, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The road from the Pozze/Bronzolo fork above Ortisè up the Rio Pozze valley past the Baita Pozze and the Lago di Celentino fork to Malga Pozze, as APT Valli di Sole, Peio e Rabbi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 4.5 (OSM nodes 1393571849).",
+        elevation: "Official 10 km there and back, 466 m up and 466 m down, 3:30 h, Facile (APT Valli di Sole, Peio e Rabbi, Outdooractive); from about 1,764 m at the fork to about 2,230 m at the malga (the page swaps its high and low points)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Ortisè – Malga Pozze” (Outdooractive tour 8057236, with figures, directions and line)",
+          "Comune di Mezzana, Regolamento detenzione cani e animali d’affezione, Art. 3: a dog off the lead must wear a muzzle on streets and places open to the public; large or aggressive dogs need both a lead and a muzzle",
+          "Comune di Pellizzano, Regolamento per la cura di animali d’affezione (2021), Art. 6: dogs on a lead in public areas and areas open to the public, small dogs too",
+          "Province of Trento protected-area layers: no park and no Natura 2000 site on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Above the Baita Pozze the road crosses open alpine pasture: carry water and sun cover for your dog, and turn back if a storm builds","Cows graze the Pozze pastures in summer: keep your dog on a short lead near the herd and give the animals room"],
+      terrainType: "Forest and alp road",
+      shadeDescription: "Shaded in the woods of the lower valley; above the hairpins the pastures up to the malga are open.",
+      terrainDescription: "A panoramic climb through the woods and pastures of Malga Pozze, high above the Val di Sole. The road leaves the forest after a few hairpins and crosses the open pastures under Cima Vegaia to the malga, a spectacular balcony with wide views of the Presanella group.",
+      waterDescription: "No drinking water is mapped on the road (OSM): carry water for you and your dog, above all for the open upper part.",
+      dogNotes: "Pellizzano asks for every dog to be kept on a lead in public areas, small dogs too, and Mezzana asks for a lead and a muzzle for large dogs: keep your dog on a lead for the whole walk, and carry and use a muzzle if your dog is large. Cows graze the pastures in summer: keep your dog on a short lead near them.",
+      tips: "Drive up through Ortisè to the no-through-traffic sign at the Pozze/Bronzolo fork: 10 km there and back with 466 m of climb, 3 h 30 as the board lists it. The upper half is open: go on a clear, cool day for the view of the Presanella.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Ortisè – Malga Pozze (Outdooractive)", url: "https://www.outdooractive.com/it/r/8057236" },
+        { label: "Comune di Mezzana, Regolamento detenzione cani e animali d’affezione (dogs: Art. 3)", url: "https://www.comune.mezzana.tn.it/content/download/712/13985/2/Regolamento_detenzione_cani_e_animali_d%2527affezione.pdf" },
+        { label: "Comune di Pellizzano, Regolamento per la cura di animali d’affezione (dogs: Art. 6)", url: "https://www.comune.pellizzano.tn.it/content/download/545/8874/6/AP20210022C.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.335142, lng: 10.775752, label: "The no-through-traffic sign at the Pozze/Bronzolo fork above Ortisè, the published start" },
+      desc: "A climb from the road end above Ortisè up the Rio Pozze valley and across the open pastures under Cima Vegaia to Malga Pozze, a balcony over the Presanella, and back the same way: 10 km, 466 m of climb, 3 h 30."
     }
   };
 

@@ -304,6 +304,7 @@
     'fvg-salita-casera-canin': "Salita a Casera Canin: balcone panoramico sulla val Resia",
     'fvg-sappada-rifugio-calvi': "Rifugio Calvi",
     'fvg-sappada-rifugio-siera-longrone': "Cima Sappada to Rifugio Siera through the Longrone forest",
+    'fvg-senons': "Casera Senons from the Rifugio Pussa",
     'fvg-ta-lipa-pot-corto': "Ta Lipa Pot - Percorso breve",
     'fvg-venzone-anello-delle-chiesette': "Sentiero Natura - Anello delle chiesette di Venzone",
     'gailtal-almkaese-sonnenalpe': "Alpine cheese walk, Sonnenalpe Nassfeld",
