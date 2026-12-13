@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-13T14:18:04.707Z",
+  "generatedAt": "2026-12-13T17:16:44.347Z",
   "hazards": [
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1226",
@@ -16,15 +16,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Adelboden",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches in some places, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "f2b96e42-3cde-45f2-8f7e-4f483448cf1e",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "30f8f4a3-0051-4927-8934-c958d55aad7c",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -88,49 +88,13 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bayrischzell-soinsee-ursprungtal"
       ],
       "trailNames": [
         "From the Ursprungtal up to the Soinsee"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "avalanche-switzerland:avalanche-3:ch-7112",
-      "kind": "avalanche",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Avalanche danger",
-      "area": "Bernina",
-      "dangerLevel": 3,
-      "dangerWord": "considerable",
-      "regionIds": [
-        "CH-7112"
-      ],
-      "title": "Avalanche danger 3 of 5, considerable, for Bernina",
-      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
-      "sourceKey": "avalanche-switzerland",
-      "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
-      "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "76e111a9-b25f-40e4-b5db-ead07f77b3fc",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
-      "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "engadin-diavolezza-sass-queder",
-        "engadin-morteratsch-glacier-route",
-        "valposchiavo-lago-bianco"
-      ],
-      "trailNames": [
-        "Sass Queder from Diavolezza",
-        "Morteratsch glacier path",
-        "Lago Bianco loop from Ospizio Bernina"
       ],
       "sourceStatus": "available"
     },
@@ -156,49 +120,13 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-le-thumel-rifugio-gian-federico-benevolo"
       ],
       "trailNames": [
         "Rifugio Gian Federico Benevolo from Le Thumel"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "avalanche-switzerland:avalanche-3:ch-7111",
-      "kind": "avalanche",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Avalanche danger",
-      "area": "Corvatsch",
-      "dangerLevel": 3,
-      "dangerWord": "considerable",
-      "regionIds": [
-        "CH-7111"
-      ],
-      "title": "Avalanche danger 3 of 5, considerable, for Corvatsch",
-      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
-      "sourceKey": "avalanche-switzerland",
-      "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
-      "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "63429f2d-05f4-4488-8d1e-81b668fd6fe1",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
-      "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "engadin-corvatsch-murtel-fuorcla-surlej",
-        "engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej",
-        "engadin-corvatsch-hahnensee-st-moritz"
-      ],
-      "trailNames": [
-        "Fuorcla Surlej from Murtèl",
-        "Murtèl to Surlej via Alpetta",
-        "Hahnensee from Murtèl to St. Moritz"
       ],
       "sourceStatus": "available"
     },
@@ -224,7 +152,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-eternod-dessus-monte-paglietta"
@@ -256,7 +184,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-rognettaz-desot-chapelle-de-saint-grat",
@@ -290,7 +218,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-buillet-colle-della-croce",
@@ -316,15 +244,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Engstligen",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are prone to triggering. Avalanches can in very isolated cases penetrate deep layers and reach large size. This applies in particular on very steep shady slopes above approximately 2600 m. Even single backcountry tourers or freeriders can release avalanches in some places. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "Fresh wind slabs are prone to triggering. Even single backcountry tourers or freeriders can release avalanches in some places. Avalanches can in very isolated cases penetrate deep layers and reach large size. This applies in particular on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "35a5aa30-07c0-443b-a635-f3605af0d37b",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "ce7372f9-401f-4fb5-9bd4-17d0874ca4b0",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -356,7 +284,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -388,7 +316,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -420,7 +348,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -452,7 +380,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -478,15 +406,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Lenk",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches in some places, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "0596ce44-28f4-4835-8c74-1e1fa1b1b03e",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "e0ab5073-762a-47ba-a0a7-ad75a4010d63",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -510,22 +438,20 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Lower Visp valleys",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The fresh and older wind slabs can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "c275f179-7309-4509-a14b-c2c722c0d595",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "bddaed90-d946-4bea-a7e1-2fba151cdd16",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
-        "saastal-suone-rittmal-saas-balen",
         "saastal-alpentour-saas-balen"
       ],
       "trailNames": [
-        "The Rittmal water channel above Saas-Balen",
         "The alp round above Saas-Balen"
       ],
       "sourceStatus": "available"
@@ -544,15 +470,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Mattmark",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The fresh and older wind slabs can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "174d6cb1-f1ac-488a-964f-8f9e2d01121a",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "eeaa0d67-ec4d-40f2-8d1d-ad3ae1a343d7",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -576,15 +502,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Niedersimmental",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches in some places, including medium-sized ones. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "55138b53-9e73-491d-978a-18cf67f012b1",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "aa6cdc04-655a-4187-bb22-34f57d406de8",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "gantrisch-ochsen-schwefelbergbad"
@@ -608,15 +534,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Riederalp",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are prone to triggering. Avalanches can in very isolated cases penetrate deep layers and reach large size. This applies in particular on very steep shady slopes above approximately 2600 m. Even single backcountry tourers or freeriders can release avalanches in some places. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "Fresh wind slabs are prone to triggering. Even single backcountry tourers or freeriders can release avalanches in some places. Avalanches can in very isolated cases penetrate deep layers and reach large size. This applies in particular on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "53137b66-eafa-4750-bda9-631bd5c26012",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "a158bb59-1026-4c9e-a6a1-8e1fbffffb47",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "belalp-salwald-brischeru"
@@ -648,7 +574,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T02:25:45.514Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -672,15 +598,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Saas Fee",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The fresh and older wind slabs can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "515ae48d-bb71-4c0a-8312-658ccd4330ef",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "7b32a623-a1a2-4624-9497-d59162b984ec",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-familienweg-hannig",
@@ -718,45 +644,13 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
       ],
       "trailNames": [
         "Rifugio Sesvenna to Mals"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "avalanche-switzerland:avalanche-3:ch-7114",
-      "kind": "avalanche",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Avalanche danger",
-      "area": "St. Moritz",
-      "dangerLevel": 3,
-      "dangerWord": "considerable",
-      "regionIds": [
-        "CH-7114"
-      ],
-      "title": "Avalanche danger 3 of 5, considerable, for St. Moritz",
-      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
-      "sourceKey": "avalanche-switzerland",
-      "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
-      "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "096f245f-dc04-4670-9113-177124cf4bea",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
-      "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "engadin-corvatsch-hahnensee-st-moritz"
-      ],
-      "trailNames": [
-        "Hahnensee from Murtèl to St. Moritz"
       ],
       "sourceStatus": "available"
     },
@@ -782,7 +676,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -791,42 +685,6 @@
       "trailNames": [
         "Up the winter forest road from Sölden to the Stallwiesalm",
         "From Sölden up the old alpine path to the Kleblealm"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "avalanche-switzerland:avalanche-3:ch-7221",
-      "kind": "avalanche",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Avalanche danger",
-      "area": "Upper Val Poschiavo",
-      "dangerLevel": 3,
-      "dangerWord": "considerable",
-      "regionIds": [
-        "CH-7221"
-      ],
-      "title": "Avalanche danger 3 of 5, considerable, for Upper Val Poschiavo",
-      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The wind slabs of the last few days can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
-      "sourceKey": "avalanche-switzerland",
-      "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
-      "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "bb1a3351-1cfa-44c5-adf6-baa7efbf3f02",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
-      "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "valposchiavo-alp-grum-cavaglia-via-stablini",
-        "valposchiavo-alp-grum-cavaglia-via-palu",
-        "valposchiavo-lago-bianco"
-      ],
-      "trailNames": [
-        "Alp Grüm to Cavaglia via Stablini",
-        "Alp Grüm to Cavaglia via Lagh da Palü",
-        "Lago Bianco loop from Ospizio Bernina"
       ],
       "sourceStatus": "available"
     },
@@ -844,15 +702,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Val d'Anniviers",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "The fresh and older wind slabs can be released even by a single winter sport participant. They are to be avoided in steep terrain. Additionally in isolated cases avalanches can be released in the old snowpack and reach medium size. This applies on very steep shady slopes above approximately 2600 m. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "2ef1eeee-4fb8-4f76-8db7-c4f1d2a33278",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "d1731178-c5e5-4b58-9c24-815b7370f34c",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "anniviers-chandolin-lac-noir-illsee"
@@ -876,15 +734,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Val S-charl",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "Fresh and older wind slabs are prone to triggering. Single winter sport participants can release avalanches. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible in isolated cases. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "c1a561ac-52f9-4c19-a9ee-eab85c691c93",
-      "effectiveAt": "2026-12-13T07:00:00Z",
-      "expiresAt": "2026-12-13T16:00:00Z",
+      "identifier": "25ab5303-4863-4535-8c5c-6ac40e3db3ef",
+      "effectiveAt": "2026-12-13T16:00:00Z",
+      "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -916,7 +774,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -948,7 +806,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -957,88 +815,6 @@
         "Lake Neves to the Ponte di Ghiaccio hut"
       ],
       "sourceStatus": "available"
-    },
-    {
-      "id": "meteoalarm-france:avalanches:alpes-de-haute-provence",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Moderate avalanches warning",
-      "area": "Alpes-de-Haute-Provence",
-      "title": "avalanches warning for Alpes-de-Haute-Provence",
-      "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-france",
-      "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
-      "effectiveAt": "2026-12-13T23:00:00+00:00",
-      "expiresAt": "2026-12-14T23:00:00+00:00",
-      "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "alpes-de-haute-provence-sentier-de-la-rochaille",
-        "alpes-de-haute-provence-les-metairies",
-        "alpes-de-haute-provence-les-vistes-fouillouse",
-        "alpes-de-haute-provence-canal-de-l-adroit-colmars",
-        "provence-defens-des-colettes",
-        "provence-sentier-des-muletiers",
-        "provence-ferme-brulee-demandolx",
-        "provence-sentier-des-sireniens",
-        "provence-balade-de-l-observatoire",
-        "provence-chemin-des-eveques-lurs"
-      ],
-      "trailNames": [
-        "Sentier de la Rochaille from Meyronnes",
-        "Les Métairies loop from La Condamine",
-        "Les Vistes loop from Fouillouse",
-        "Canal de l’Adroit loop from Colmars",
-        "Défens des Colettes loop from Soleilhas",
-        "Sentier des Muletiers loop from Sainte-Croix-du-Verdon",
-        "Ferme brûlée loop from Demandolx",
-        "Sentier des Siréniens from the Col des Lèques",
-        "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire",
-        "Chemin des Évêques and Roman bridge loop from Lurs"
-      ],
-      "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
-    },
-    {
-      "id": "meteoalarm-france:avalanches:alpes-maritimes",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Moderate avalanches warning",
-      "area": "Alpes-Maritimes",
-      "title": "avalanches warning for Alpes-Maritimes",
-      "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-france",
-      "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
-      "effectiveAt": "2026-12-13T23:00:00+00:00",
-      "expiresAt": "2026-12-14T23:00:00+00:00",
-      "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "alpes-maritimes-col-d-anelle",
-        "provence-coursegoules-saint-michel",
-        "provence-mont-vial",
-        "provence-cime-du-cheiron",
-        "provence-col-de-coursegoules",
-        "liguria-osm-upega-colla-bassa"
-      ],
-      "trailNames": [
-        "Col d’Anelle from Saint-Dalmas-le-Selvage",
-        "Chapelle Saint-Michel from Coursegoules",
-        "Mont-Vial from Revest-les-Roches",
-        "Cime du Cheiron from Gréolières-les-Neiges",
-        "Baisse de Viériou and Col de Coursegoules loop from Coursegoules",
-        "Upega to Colla Bassa"
-      ],
-      "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
     {
       "id": "meteoalarm-france:avalanches:haute-savoie",
@@ -1050,12 +826,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/bd55cd7c-b2c7-4852-b517-97e69ca5aff9",
+      "identifier": "2.49.0.0.250.0.FR.20261213160024.968028",
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1117,12 +893,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/bd55cd7c-b2c7-4852-b517-97e69ca5aff9",
+      "identifier": "2.49.0.0.250.0.FR.20261213160024.968028",
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -1172,12 +948,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/bd55cd7c-b2c7-4852-b517-97e69ca5aff9",
+      "identifier": "2.49.0.0.250.0.FR.20261213160024.968028",
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1211,12 +987,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
-      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/bd55cd7c-b2c7-4852-b517-97e69ca5aff9",
+      "identifier": "2.49.0.0.250.0.FR.20261213160024.968028",
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -1323,113 +1099,6 @@
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
     {
-      "id": "meteoalarm-germany:heavy-thunderstorms-with-gale-or-storm-force-gusts:kreis-miesbach",
-      "state": "active",
-      "severity": "moderate",
-      "event": "heavy thunderstorms with gale- or storm-force gusts",
-      "area": "Kreis Miesbach",
-      "title": "heavy thunderstorms with gale- or storm-force gusts warning for Kreis Miesbach",
-      "message": "An official moderate heavy thunderstorms with gale- or storm-force gusts warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-germany",
-      "sourceLabel": "MeteoAlarm Germany",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/81178001-8a09-4ad0-8be1-f11a1d4b71c9",
-      "identifier": "2.49.0.0.276.0.DWD.PVW.1796970300000.b89c5434-2931-4e5a-8d92-2fc529e4767d.MUL",
-      "effectiveAt": "2026-12-11T06:25:00+00:00",
-      "expiresAt": "2026-12-11T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "winter-kreuth-schwarzentenn",
-        "spitzingsee-barrierefreier-wanderweg",
-        "hausham-huberspitz-gindelalm",
-        "bayrischzell-bayrischzeller-hoehenweg",
-        "tegernsee-baumgartenschneid",
-        "bayrischzell-soinsee-ursprungtal",
-        "tegernsee-riederstein"
-      ],
-      "trailNames": [
-        "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm",
-        "The level path round the Spitzingsee",
-        "From Hausham over the Huberspitz to the Gindelalm",
-        "The Bayrischzell high path over the Seeberg and round the Sillberg",
-        "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein",
-        "From the Ursprungtal up to the Soinsee",
-        "Riederstein chapel and the Galaun from Tegernsee"
-      ],
-      "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
-    },
-    {
-      "id": "meteoalarm-germany:heavy-thunderstorms-with-gale-or-storm-force-gusts:kreis-und-stadt-rosenheim",
-      "state": "active",
-      "severity": "moderate",
-      "event": "heavy thunderstorms with gale- or storm-force gusts",
-      "area": "Kreis und Stadt Rosenheim",
-      "title": "heavy thunderstorms with gale- or storm-force gusts warning for Kreis und Stadt Rosenheim",
-      "message": "An official moderate heavy thunderstorms with gale- or storm-force gusts warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-germany",
-      "sourceLabel": "MeteoAlarm Germany",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/81178001-8a09-4ad0-8be1-f11a1d4b71c9",
-      "identifier": "2.49.0.0.276.0.DWD.PVW.1796970300000.b89c5434-2931-4e5a-8d92-2fc529e4767d.MUL",
-      "effectiveAt": "2026-12-11T05:48:00+00:00",
-      "expiresAt": "2026-12-11T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-11T08:23:31.781Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "aschau-baernsee-naturerlebnisweg",
-        "aschau-bankerlweg"
-      ],
-      "trailNames": [
-        "The Bärnsee nature trail near Aschau im Chiemgau",
-        "The Bankerlweg bench path above Aschau im Chiemgau"
-      ],
-      "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
-    },
-    {
-      "id": "meteoalarm-france:snow-ice:is-re",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Moderate snow-ice warning",
-      "area": "Isère",
-      "title": "snow-ice warning for Isère",
-      "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-france",
-      "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/1a3e0da3-870a-4d8a-8d59-5a3521ffd59b",
-      "identifier": "2.49.0.0.250.0.FR.20261213060128.121025",
-      "effectiveAt": "2026-12-13T05:00:00+00:00",
-      "expiresAt": "2026-12-13T23:00:00+00:00",
-      "firstPublishedAt": "2026-12-12T17:15:47.521Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "isere-circuit-pedestre-alpage-des-cloutons",
-        "isere-la-vallee-de-la-gresse",
-        "isere-le-canal-de-clelles",
-        "isere-tour-de-chichilianne",
-        "isere-boucle-du-couzon",
-        "isere-le-plateau-de-la-moliere",
-        "isere-le-fort-du-murier"
-      ],
-      "trailNames": [
-        "Alpage des Cloutons loop from Saint-Honoré 1500",
-        "Gresse valley loop from Miribel-Lanchâtre",
-        "Clelles canal loop",
-        "Tour de Chichilianne",
-        "Couzon loop from Saint-Pierre-de-Chartreuse",
-        "Molière plateau loop above Autrans",
-        "Fort du Murier loop above Gières"
-      ],
-      "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
-    },
-    {
       "id": "meteoalarm-germany:snowfall:kreis-garmisch-partenkirchen",
       "state": "active",
       "severity": "moderate",
@@ -1439,12 +1108,12 @@
       "message": "An official moderate snowfall warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-germany",
       "sourceLabel": "MeteoAlarm Germany",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/904d2a05-aa95-448c-8fa8-5ffcbb657d44",
-      "identifier": "2.49.0.0.276.0.DWD.PVW.1796771220000.670fed6a-cc49-4167-ba4c-2028338f960a.MUL",
-      "effectiveAt": "2026-12-09T11:00:00+00:00",
-      "expiresAt": "2026-12-11T17:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/11f12878-b5cf-440a-80ca-f2cda86d3521",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1797139260000.fb45a9f7-2b3c-4d3a-8b86-d8104837be88.MUL",
+      "effectiveAt": "2026-12-13T08:00:00+00:00",
+      "expiresAt": "2026-12-15T08:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -1466,12 +1135,12 @@
       "message": "An official moderate snowfall warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-germany",
       "sourceLabel": "MeteoAlarm Germany",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/904d2a05-aa95-448c-8fa8-5ffcbb657d44",
-      "identifier": "2.49.0.0.276.0.DWD.PVW.1796771220000.670fed6a-cc49-4167-ba4c-2028338f960a.MUL",
-      "effectiveAt": "2026-12-09T11:00:00+00:00",
-      "expiresAt": "2026-12-11T17:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/11f12878-b5cf-440a-80ca-f2cda86d3521",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1797139260000.fb45a9f7-2b3c-4d3a-8b86-d8104837be88.MUL",
+      "effectiveAt": "2026-12-13T08:00:00+00:00",
+      "expiresAt": "2026-12-15T08:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -1505,12 +1174,12 @@
       "message": "An official moderate snowfall warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-germany",
       "sourceLabel": "MeteoAlarm Germany",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/904d2a05-aa95-448c-8fa8-5ffcbb657d44",
-      "identifier": "2.49.0.0.276.0.DWD.PVW.1796771220000.670fed6a-cc49-4167-ba4c-2028338f960a.MUL",
-      "effectiveAt": "2026-12-09T11:00:00+00:00",
-      "expiresAt": "2026-12-11T17:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/11f12878-b5cf-440a-80ca-f2cda86d3521",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1797139260000.fb45a9f7-2b3c-4d3a-8b86-d8104837be88.MUL",
+      "effectiveAt": "2026-12-13T08:00:00+00:00",
+      "expiresAt": "2026-12-15T11:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T14:18:04.707Z",
+      "lastSeenAt": "2026-12-13T17:16:44.347Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
