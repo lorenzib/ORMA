@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-13T05:18:57.662Z",
+  "generatedAt": "2026-12-13T08:22:53.780Z",
   "hazards": [
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1226",
@@ -20,11 +20,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "7492b5bf-450f-477f-847d-0d4ca4617d98",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "f2b96e42-3cde-45f2-8f7e-4f483448cf1e",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bayrischzell-soinsee-ursprungtal"
@@ -116,11 +116,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "51130e5c-9ae4-4e85-a059-52adb06a0ff1",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "76e111a9-b25f-40e4-b5db-ead07f77b3fc",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -156,14 +156,15 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-le-thumel-rifugio-gian-federico-benevolo"
       ],
       "trailNames": [
         "Rifugio Gian Federico Benevolo from Le Thumel"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-7111",
@@ -183,11 +184,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "7abe573a-a37d-4ebb-ab78-cf7a8d9d828d",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "63429f2d-05f4-4488-8d1e-81b668fd6fe1",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -223,14 +224,15 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-eternod-dessus-monte-paglietta"
       ],
       "trailNames": [
         "Monte Paglietta from Éternod-Dessus"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-aineva:avalanche-3:it-23-ao-16",
@@ -254,7 +256,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-rognettaz-desot-chapelle-de-saint-grat",
@@ -288,7 +290,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-buillet-colle-della-croce",
@@ -318,11 +320,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "d9ea0ef2-0ad7-4aad-b5c6-19f163f9f266",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "35a5aa30-07c0-443b-a635-f3605af0d37b",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -354,7 +356,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -386,7 +388,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -418,7 +420,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -450,7 +452,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -480,11 +482,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "ee3ea8d1-2f4d-404f-91c3-993338c09e64",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "0596ce44-28f4-4835-8c74-1e1fa1b1b03e",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -512,11 +514,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "ad25247a-f168-4ee9-bab9-db7865a58a81",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "c275f179-7309-4509-a14b-c2c722c0d595",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-suone-rittmal-saas-balen",
@@ -525,7 +527,8 @@
       "trailNames": [
         "The Rittmal water channel above Saas-Balen",
         "The alp round above Saas-Balen"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-4225",
@@ -545,18 +548,19 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "7eebb8a1-5ca9-4600-9b1a-2193d8114475",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "174d6cb1-f1ac-488a-964f-8f9e2d01121a",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
       ],
       "trailNames": [
         "Round the Mattmark lake"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1221",
@@ -576,18 +580,19 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "24c57629-5c0e-4b49-8aaf-98e776e250c2",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "55138b53-9e73-491d-978a-18cf67f012b1",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "gantrisch-ochsen-schwefelbergbad"
       ],
       "trailNames": [
         "Up the Ochsen, the highest peak of the Gantrisch park, from Schwefelbergbad"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-4214",
@@ -607,18 +612,19 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "da2cd00b-b703-4d1e-9089-1d1fa11f5f77",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "53137b66-eafa-4750-bda9-631bd5c26012",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "belalp-salwald-brischeru"
       ],
       "trailNames": [
         "Up to the Brischeru alp from the Salwald above Mund"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-euregio:avalanche-3:it-32-bz-12",
@@ -642,7 +648,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T02:25:45.514Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -670,11 +676,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "b51ca1fe-9927-4cff-9de0-9ee5a8d8681d",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "515ae48d-bb71-4c0a-8312-658ccd4330ef",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-familienweg-hannig",
@@ -687,7 +693,8 @@
         "The Carl Zuckmayer path above Saas-Fee",
         "The Rittmal water channel above Saas-Balen",
         "The alp round above Saas-Balen"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-euregio:avalanche-3:it-32-bz-01-02",
@@ -711,7 +718,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -739,11 +746,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "fa9ec9ad-10c6-48e4-8334-2fa5748cb6d6",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "096f245f-dc04-4670-9113-177124cf4bea",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -775,7 +782,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -805,11 +812,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "87e79fe8-a54e-42af-b6ad-06859f29f45e",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "bb1a3351-1cfa-44c5-adf6-baa7efbf3f02",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-alp-grum-cavaglia-via-stablini",
@@ -841,11 +848,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "7903a2dd-ec5d-47fd-bdc0-0b0716cc2f61",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "2ef1eeee-4fb8-4f76-8db7-c4f1d2a33278",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "anniviers-chandolin-lac-noir-illsee"
@@ -873,11 +880,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "ad6ccc0d-4acb-4f4a-b703-c51933a22268",
-      "effectiveAt": "2026-12-12T16:00:00Z",
+      "identifier": "c1a561ac-52f9-4c19-a9ee-eab85c691c93",
+      "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -909,7 +916,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -941,7 +948,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T05:18:57.662Z",
+      "lastSeenAt": "2026-12-13T08:22:53.780Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -990,7 +997,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:avalanches:alpes-maritimes",
@@ -1025,7 +1032,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:avalanches:haute-savoie",
@@ -1092,7 +1099,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:avalanches:hautes-alpes",
@@ -1147,7 +1154,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:avalanches:is-re",
@@ -1186,7 +1193,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:avalanches:savoie",
@@ -1307,7 +1314,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-germany:heavy-thunderstorms-with-gale-or-storm-force-gusts:kreis-miesbach",
@@ -1346,7 +1353,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-germany:heavy-thunderstorms-with-gale-or-storm-force-gusts:kreis-und-stadt-rosenheim",
@@ -1375,7 +1382,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-france:snow-ice:is-re",
@@ -1414,7 +1421,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-garmisch-partenkirchen",
@@ -1441,7 +1448,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-miesbach",
@@ -1480,7 +1487,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-und-stadt-rosenheim",
@@ -1509,7 +1516,7 @@
       ],
       "sourceStatus": "unavailable",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T05:18:57.662Z"
+      "lastCheckedAt": "2026-12-13T08:22:53.780Z"
     }
   ]
 }
