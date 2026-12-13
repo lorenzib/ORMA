@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-13T17:16:44.347Z",
+  "generatedAt": "2026-12-13T20:18:48.642Z",
   "hazards": [
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1226",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bayrischzell-soinsee-ursprungtal"
@@ -120,7 +120,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-le-thumel-rifugio-gian-federico-benevolo"
@@ -152,7 +152,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-eternod-dessus-monte-paglietta"
@@ -184,7 +184,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-rognettaz-desot-chapelle-de-saint-grat",
@@ -218,7 +218,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-buillet-colle-della-croce",
@@ -252,7 +252,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -284,7 +284,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -316,7 +316,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -348,7 +348,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -380,7 +380,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -414,7 +414,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -446,7 +446,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-alpentour-saas-balen"
@@ -478,7 +478,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -510,7 +510,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "gantrisch-ochsen-schwefelbergbad"
@@ -542,7 +542,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "belalp-salwald-brischeru"
@@ -574,7 +574,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T02:25:45.514Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -606,7 +606,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-familienweg-hannig",
@@ -644,7 +644,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -676,7 +676,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -710,7 +710,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "anniviers-chandolin-lac-noir-illsee"
@@ -742,7 +742,7 @@
       "effectiveAt": "2026-12-13T16:00:00Z",
       "expiresAt": "2026-12-14T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -774,7 +774,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -806,7 +806,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -831,7 +831,7 @@
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -898,7 +898,7 @@
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -953,7 +953,7 @@
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -992,7 +992,7 @@
       "effectiveAt": "2026-12-12T15:00:00+00:00",
       "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -1113,7 +1113,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T08:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -1140,7 +1140,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T08:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -1179,7 +1179,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T11:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T17:16:44.347Z",
+      "lastSeenAt": "2026-12-13T20:18:48.642Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
