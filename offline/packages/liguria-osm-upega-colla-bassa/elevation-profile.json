@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-upega-colla-bassa",
+  "distanceKm": 4.9,
+  "ascentM": 322,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1292
+    },
+    {
+      "km": 0.4,
+      "elev": 1279
+    },
+    {
+      "km": 0.7,
+      "elev": 1265
+    },
+    {
+      "km": 0.9,
+      "elev": 1256
+    },
+    {
+      "km": 1.2,
+      "elev": 1280
+    },
+    {
+      "km": 1.5,
+      "elev": 1328
+    },
+    {
+      "km": 1.9,
+      "elev": 1393
+    },
+    {
+      "km": 2.3,
+      "elev": 1494
+    },
+    {
+      "km": 2.5,
+      "elev": 1541
+    },
+    {
+      "km": 2.6,
+      "elev": 1528
+    },
+    {
+      "km": 2.9,
+      "elev": 1413
+    },
+    {
+      "km": 3.3,
+      "elev": 1347
+    },
+    {
+      "km": 3.7,
+      "elev": 1291
+    },
+    {
+      "km": 4.1,
+      "elev": 1259
+    },
+    {
+      "km": 4.4,
+      "elev": 1268
+    },
+    {
+      "km": 4.8,
+      "elev": 1283
+    },
+    {
+      "km": 4.9,
+      "elev": 1292
+    }
+  ]
+}

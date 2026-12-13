@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cereto-oratorio-di-san-marco",
+  "distanceKm": 4.3,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 453
+    },
+    {
+      "km": 0.3,
+      "elev": 477
+    },
+    {
+      "km": 0.7,
+      "elev": 546
+    },
+    {
+      "km": 1,
+      "elev": 530
+    },
+    {
+      "km": 1.3,
+      "elev": 570
+    },
+    {
+      "km": 1.6,
+      "elev": 618
+    },
+    {
+      "km": 2,
+      "elev": 647
+    },
+    {
+      "km": 2.1,
+      "elev": 673
+    },
+    {
+      "km": 2.3,
+      "elev": 654
+    },
+    {
+      "km": 2.6,
+      "elev": 605
+    },
+    {
+      "km": 2.9,
+      "elev": 578
+    },
+    {
+      "km": 3.2,
+      "elev": 531
+    },
+    {
+      "km": 3.5,
+      "elev": 533
+    },
+    {
+      "km": 3.9,
+      "elev": 491
+    },
+    {
+      "km": 4.2,
+      "elev": 454
+    },
+    {
+      "km": 4.3,
+      "elev": 453
+    }
+  ]
+}

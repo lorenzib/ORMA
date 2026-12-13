@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roccapietra-rifugio-primatesta",
+  "distanceKm": 10.5,
+  "ascentM": 582,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 431
+    },
+    {
+      "km": 0.8,
+      "elev": 476
+    },
+    {
+      "km": 1.6,
+      "elev": 564
+    },
+    {
+      "km": 2.4,
+      "elev": 682
+    },
+    {
+      "km": 3.2,
+      "elev": 811
+    },
+    {
+      "km": 4,
+      "elev": 866
+    },
+    {
+      "km": 4.8,
+      "elev": 940
+    },
+    {
+      "km": 5.2,
+      "elev": 987
+    },
+    {
+      "km": 5.5,
+      "elev": 958
+    },
+    {
+      "km": 6.3,
+      "elev": 890
+    },
+    {
+      "km": 7.1,
+      "elev": 823
+    },
+    {
+      "km": 7.9,
+      "elev": 741
+    },
+    {
+      "km": 8.6,
+      "elev": 596
+    },
+    {
+      "km": 9.4,
+      "elev": 493
+    },
+    {
+      "km": 10.3,
+      "elev": 442
+    },
+    {
+      "km": 10.5,
+      "elev": 431
+    }
+  ]
+}

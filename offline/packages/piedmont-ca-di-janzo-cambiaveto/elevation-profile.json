@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ca-di-janzo-cambiaveto",
+  "distanceKm": 6.8,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1351
+    },
+    {
+      "km": 0.5,
+      "elev": 1469
+    },
+    {
+      "km": 1,
+      "elev": 1507
+    },
+    {
+      "km": 1.6,
+      "elev": 1473
+    },
+    {
+      "km": 2.1,
+      "elev": 1488
+    },
+    {
+      "km": 2.6,
+      "elev": 1505
+    },
+    {
+      "km": 3.1,
+      "elev": 1541
+    },
+    {
+      "km": 3.5,
+      "elev": 1525
+    },
+    {
+      "km": 3.8,
+      "elev": 1550
+    },
+    {
+      "km": 4,
+      "elev": 1527
+    },
+    {
+      "km": 4.6,
+      "elev": 1504
+    },
+    {
+      "km": 5.1,
+      "elev": 1489
+    },
+    {
+      "km": 5.6,
+      "elev": 1508
+    },
+    {
+      "km": 6.1,
+      "elev": 1476
+    },
+    {
+      "km": 6.6,
+      "elev": 1363
+    },
+    {
+      "km": 6.8,
+      "elev": 1351
+    }
+  ]
+}
