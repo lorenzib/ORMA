@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-13T11:16:42.885Z",
+  "generatedAt": "2026-12-13T14:18:04.707Z",
   "hazards": [
     {
       "id": "avalanche-switzerland:avalanche-3:ch-1226",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bayrischzell-soinsee-ursprungtal"
@@ -120,7 +120,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -156,7 +156,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-le-thumel-rifugio-gian-federico-benevolo"
@@ -188,7 +188,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -224,7 +224,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-eternod-dessus-monte-paglietta"
@@ -256,7 +256,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-rognettaz-desot-chapelle-de-saint-grat",
@@ -290,7 +290,7 @@
       "effectiveAt": "2026-12-12T23:00:00Z",
       "expiresAt": "2026-12-13T23:00:00Z",
       "firstPublishedAt": "2026-12-11T14:20:36.774Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-buillet-colle-della-croce",
@@ -324,7 +324,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -356,7 +356,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -388,7 +388,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -420,7 +420,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -452,7 +452,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -486,7 +486,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bern-adelboden-buetschi-hahnenmoos"
@@ -518,7 +518,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-suone-rittmal-saas-balen",
@@ -552,7 +552,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -584,7 +584,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "gantrisch-ochsen-schwefelbergbad"
@@ -616,7 +616,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "belalp-salwald-brischeru"
@@ -648,7 +648,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-11T02:25:45.514Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -680,7 +680,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-13T05:18:57.662Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-familienweg-hannig",
@@ -718,7 +718,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -750,7 +750,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -782,7 +782,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -816,7 +816,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-alp-grum-cavaglia-via-stablini",
@@ -852,7 +852,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "anniviers-chandolin-lac-noir-illsee"
@@ -884,7 +884,7 @@
       "effectiveAt": "2026-12-13T07:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -916,7 +916,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -948,7 +948,7 @@
       "effectiveAt": "2026-12-12T16:00:00Z",
       "expiresAt": "2026-12-13T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-13T11:16:42.885Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -968,12 +968,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/e3b629d7-2587-45fe-82e5-b852d6c55370",
-      "identifier": "2.49.0.0.250.0.FR.20261211160049.144028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-11T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-13T23:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -983,7 +983,9 @@
         "provence-defens-des-colettes",
         "provence-sentier-des-muletiers",
         "provence-ferme-brulee-demandolx",
-        "provence-sentier-des-sireniens"
+        "provence-sentier-des-sireniens",
+        "provence-balade-de-l-observatoire",
+        "provence-chemin-des-eveques-lurs"
       ],
       "trailNames": [
         "Sentier de la Rochaille from Meyronnes",
@@ -993,9 +995,11 @@
         "Défens des Colettes loop from Soleilhas",
         "Sentier des Muletiers loop from Sainte-Croix-du-Verdon",
         "Ferme brûlée loop from Demandolx",
-        "Sentier des Siréniens from the Col des Lèques"
+        "Sentier des Siréniens from the Col des Lèques",
+        "Tour de Porchères and plateau loop from Saint-Michel-l’Observatoire",
+        "Chemin des Évêques and Roman bridge loop from Lurs"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1009,28 +1013,30 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/e3b629d7-2587-45fe-82e5-b852d6c55370",
-      "identifier": "2.49.0.0.250.0.FR.20261211160049.144028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-11T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-13T23:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
         "provence-coursegoules-saint-michel",
         "provence-mont-vial",
         "provence-cime-du-cheiron",
-        "provence-col-de-coursegoules"
+        "provence-col-de-coursegoules",
+        "liguria-osm-upega-colla-bassa"
       ],
       "trailNames": [
         "Col d’Anelle from Saint-Dalmas-le-Selvage",
         "Chapelle Saint-Michel from Coursegoules",
         "Mont-Vial from Revest-les-Roches",
         "Cime du Cheiron from Gréolières-les-Neiges",
-        "Baisse de Viériou and Col de Coursegoules loop from Coursegoules"
+        "Baisse de Viériou and Col de Coursegoules loop from Coursegoules",
+        "Upega to Colla Bassa"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1044,12 +1050,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/2d926aeb-82e5-48d1-9c6e-c9afe6597941",
-      "identifier": "2.49.0.0.250.0.FR.20261212160019.963028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-13T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-12T15:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1097,7 +1103,7 @@
         "Sentier de Lornaz loop from Verchaix",
         "Châtillon-sur-Cluses down to Cluses and back"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1111,12 +1117,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/2d926aeb-82e5-48d1-9c6e-c9afe6597941",
-      "identifier": "2.49.0.0.250.0.FR.20261212160019.963028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-13T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-12T15:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -1152,7 +1158,7 @@
         "Lac Long and Lac Rond loop from Laval",
         "Lac Lavoir from the Granges de la Vallée Étroite"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1166,12 +1172,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/2d926aeb-82e5-48d1-9c6e-c9afe6597941",
-      "identifier": "2.49.0.0.250.0.FR.20261212160019.963028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-13T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-12T15:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1191,7 +1197,7 @@
         "Molière plateau loop above Autrans",
         "Fort du Murier loop above Gières"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1205,12 +1211,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/2d926aeb-82e5-48d1-9c6e-c9afe6597941",
-      "identifier": "2.49.0.0.250.0.FR.20261212160019.963028",
-      "effectiveAt": "2026-12-11T15:00:00+00:00",
-      "expiresAt": "2026-12-13T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/494f8211-76e9-4b32-bb03-04cf64d55430",
+      "identifier": "2.49.0.0.250.0.FR.20261213060130.475028",
+      "effectiveAt": "2026-12-12T15:00:00+00:00",
+      "expiresAt": "2026-12-14T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -1312,7 +1318,7 @@
         "Montbenoit and La Barme loop from Saint-Pierre-d’Albigny",
         "Lac des Cerces and the three lakes from Plan Lachat"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1331,7 +1337,7 @@
       "effectiveAt": "2026-12-11T06:25:00+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-11T17:18:12.581Z",
-      "lastSeenAt": "2026-12-12T08:22:31.808Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -1351,7 +1357,7 @@
         "From the Ursprungtal up to the Soinsee",
         "Riederstein chapel and the Galaun from Tegernsee"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1370,7 +1376,7 @@
       "effectiveAt": "2026-12-11T05:48:00+00:00",
       "expiresAt": "2026-12-11T07:00:00+00:00",
       "firstPublishedAt": "2026-12-11T08:23:31.781Z",
-      "lastSeenAt": "2026-12-12T08:22:31.808Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
@@ -1380,7 +1386,7 @@
         "The Bärnsee nature trail near Aschau im Chiemgau",
         "The Bankerlweg bench path above Aschau im Chiemgau"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1394,12 +1400,12 @@
       "message": "An official moderate snow-ice warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/76a666a3-ca30-4856-ba21-7cedcb1c5c75",
-      "identifier": "2.49.0.0.250.0.FR.20261212160018.489025",
-      "effectiveAt": "2026-12-12T23:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/1a3e0da3-870a-4d8a-8d59-5a3521ffd59b",
+      "identifier": "2.49.0.0.250.0.FR.20261213060128.121025",
+      "effectiveAt": "2026-12-13T05:00:00+00:00",
       "expiresAt": "2026-12-13T23:00:00+00:00",
       "firstPublishedAt": "2026-12-12T17:15:47.521Z",
-      "lastSeenAt": "2026-12-12T20:17:47.376Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1419,7 +1425,7 @@
         "Molière plateau loop above Autrans",
         "Fort du Murier loop above Gières"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1438,7 +1444,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-12T08:22:31.808Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -1446,7 +1452,7 @@
       "trailNames": [
         "From Unternogg to the Niederbleick and the Hohe Bleick"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1465,7 +1471,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-12T08:22:31.808Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -1485,7 +1491,7 @@
         "From the Ursprungtal up to the Soinsee",
         "Riederstein chapel and the Galaun from Tegernsee"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
@@ -1504,7 +1510,7 @@
       "effectiveAt": "2026-12-09T11:00:00+00:00",
       "expiresAt": "2026-12-11T17:00:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-12T08:22:31.808Z",
+      "lastSeenAt": "2026-12-13T14:18:04.707Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
@@ -1514,7 +1520,7 @@
         "The Bärnsee nature trail near Aschau im Chiemgau",
         "The Bankerlweg bench path above Aschau im Chiemgau"
       ],
-      "sourceStatus": "unavailable",
+      "sourceStatus": "available",
       "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     }
