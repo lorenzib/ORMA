@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cortivazzo-gatera",
+  "distanceKm": 3.1,
+  "ascentM": 214,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 398
+    },
+    {
+      "km": 0.2,
+      "elev": 436
+    },
+    {
+      "km": 0.5,
+      "elev": 481
+    },
+    {
+      "km": 0.7,
+      "elev": 529
+    },
+    {
+      "km": 1,
+      "elev": 540
+    },
+    {
+      "km": 1.2,
+      "elev": 567
+    },
+    {
+      "km": 1.4,
+      "elev": 603
+    },
+    {
+      "km": 1.5,
+      "elev": 609
+    },
+    {
+      "km": 1.6,
+      "elev": 602
+    },
+    {
+      "km": 1.9,
+      "elev": 567
+    },
+    {
+      "km": 2.1,
+      "elev": 543
+    },
+    {
+      "km": 2.3,
+      "elev": 521
+    },
+    {
+      "km": 2.6,
+      "elev": 476
+    },
+    {
+      "km": 2.8,
+      "elev": 447
+    },
+    {
+      "km": 3,
+      "elev": 411
+    },
+    {
+      "km": 3.1,
+      "elev": 398
+    }
+  ]
+}
