@@ -15,5 +15,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the red and white signs for CAI path 268 towards Contrada Maso. On the way the path passes Casetta Maso after about 2.4 km. It reaches Contrada Maso (about 455 m) after 5.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 268 in direzione Contrada Maso. Lungo il percorso il sentiero passa per Casetta Maso dopo circa 2,4 km. Arriva a Contrada Maso (circa 455 m) dopo 5,9 km. Torna per la stessa via.",
   "CAI 268 signs from Quinzano; past Casetta Maso; on to Contrada Maso; back the same way.": "Segnavia CAI 268 da Quinzano; oltre Casetta Maso; fino a Contrada Maso; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Lavatoio e Fontanella": "Lavatoio e Fontanella",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

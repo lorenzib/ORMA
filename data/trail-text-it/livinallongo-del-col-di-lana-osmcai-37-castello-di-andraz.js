@@ -13,5 +13,6 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Follow the red and white signs for CAI path 37 towards Castello di Andraz. It reaches Castello di Andraz (about 1,760 m) after 3.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 37 in direzione del Castello di Andraz. Arriva al Castello di Andraz (circa 1.760 m) dopo 3,4 km. Torna per la stessa via.",
   "CAI 37 signs from Agai; on to Castello di Andraz; back the same way.": "Segnavia CAI 37 da Agai; fino al Castello di Andraz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
+  "Fontana": "Fontana",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });
