@@ -6943,20 +6943,6 @@
         "highPoint": 213
       }
     },
-    "lombardy-avolasio-piani-di-artavaggio": {
-      "highPoint": 1634,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1634
-      }
-    },
     "lombardy-baite-barresi-passo-del-gandazzo": {
       "highPoint": 1650,
       "snow": {
@@ -7213,22 +7199,6 @@
         "highPoint": 1810
       }
     },
-    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
-      "highPoint": 2116,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2116
-      }
-    },
     "lombardy-piazza-brembana-chiesa-di-san-rocco": {
       "highPoint": 872,
       "snow": {
@@ -7315,37 +7285,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1245
-      }
-    },
-    "lombardy-rifugio-saba-cima-di-grem": {
-      "highPoint": 2002,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2002
-      }
-    },
-    "lombardy-roccolo-del-tino-passo-del-branchino": {
-      "highPoint": 1851,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1851
       }
     },
     "lombardy-roccolo-del-tino-rifugio-alpe-corte": {

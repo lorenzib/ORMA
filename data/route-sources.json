@@ -8970,27 +8970,11 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
     },
-    "lombardy-rifugio-saba-cima-di-grem": {
-      "url": "https://www.openstreetmap.org/relation/12255257",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Rifugio SABA – Cima di Grem",
-      "quote": "OpenStreetMap hiking route 12255257 · ref 237 · to Cima di Grem · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2370 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-santissima-trinita-posa-spi": {
       "url": "https://www.openstreetmap.org/relation/12271964",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Santissima Trinità – Posa Spì",
       "quote": "OpenStreetMap hiking route 12271964 · ref 249 · to Rifugio Baita Grem · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2490 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-roccolo-del-tino-passo-del-branchino": {
-      "url": "https://www.openstreetmap.org/relation/3413902",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Sentiero delle Farfalle",
-      "quote": "OpenStreetMap hiking route 3413902 · name Sentiero delle Farfalle · ref 219 · to Passo Branchino · operator Club Alpino Italiano Bergamo · source survey:CAI · RPE/REI code DBGA2190 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
@@ -9015,14 +8999,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Rovera – Lago Dordona",
       "quote": "OpenStreetMap hiking route 2348246 · ref 202 · to Passo di Dordona · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2020 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
-      "url": "https://www.openstreetmap.org/relation/2132583",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Piani dell'Avaro – Lago di Ponteranica superiore",
-      "quote": "OpenStreetMap hiking route 2132583 · ref 109 · to Laghi Ponteranica · source survey:CAI · RPE/REI code DBGA1090 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
@@ -9151,14 +9127,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Piazza Brembana – Roccolo di Calche",
       "quote": "OpenStreetMap hiking route 11206106 · name Piazza Brembana – Roccolo di Calche · ref 123 · to Roccolo di Calche (1230) · operator Club Alpino Italiano (sezioni di Bergamo) · source survey:CAI · RPE/REI code DBGA1230 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-avolasio-piani-di-artavaggio": {
-      "url": "https://www.openstreetmap.org/relation/12222247",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Avolasio – Piani di Artavaggio",
-      "quote": "OpenStreetMap hiking route 12222247 · ref 151 · to Piani di Artavaggio · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1510 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },

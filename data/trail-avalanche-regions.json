@@ -2500,13 +2500,6 @@
       ],
       "highPoint": 1585
     },
-    "lombardy-avolasio-piani-di-artavaggio": {
-      "regions": [
-        "IT-25-BG-02",
-        "IT-25-LC-01"
-      ],
-      "highPoint": 1634
-    },
     "lombardy-baite-barresi-passo-del-gandazzo": {
       "regions": [
         "IT-25-BG-01",
@@ -2623,12 +2616,6 @@
       ],
       "highPoint": 1810
     },
-    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
-      "regions": [
-        "IT-25-BG-01"
-      ],
-      "highPoint": 2116
-    },
     "lombardy-piazza-brembana-chiesa-di-san-rocco": {
       "regions": [
         "IT-25-BG-01"
@@ -2670,20 +2657,6 @@
         "IT-25-BG-01"
       ],
       "highPoint": 1245
-    },
-    "lombardy-rifugio-saba-cima-di-grem": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BG-02"
-      ],
-      "highPoint": 2002
-    },
-    "lombardy-roccolo-del-tino-passo-del-branchino": {
-      "regions": [
-        "IT-25-BG-01",
-        "IT-25-BG-02"
-      ],
-      "highPoint": 1851
     },
     "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
       "regions": [

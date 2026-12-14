@@ -712,8 +712,10 @@ describe('the existing-site verification boundary',()=>{
     // comes).
     // Then 1184 and 1182 with 39 walks on waymarked OSM/CAI paths in
     // Lombardy (OSM west lane, batch 17).
-    expect(catalogue).toHaveLength(1184);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1182);
+    // Then 1180 and 1178 with 35 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 17).
+    expect(catalogue).toHaveLength(1180);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1178);
   });
 
   test('requires the artwork the public trail page needs',()=>{

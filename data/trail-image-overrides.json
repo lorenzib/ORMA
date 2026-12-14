@@ -7453,21 +7453,6 @@
       }
     },
     {
-      "id": "lombardy-avolasio-piani-di-artavaggio",
-      "approvedReviewId": "orma-route-map-lombardy-avolasio-piani-di-artavaggio",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-avolasio-piani-di-artavaggio-route-map.jpg",
-        "heroImage": "images/trails/lombardy-avolasio-piani-di-artavaggio-route-map.jpg",
-        "imageAlt": "Route map of Piani di Artavaggio from Avolasio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-baite-barresi-passo-del-gandazzo",
       "approvedReviewId": "orma-route-map-lombardy-baite-barresi-passo-del-gandazzo",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -7768,21 +7753,6 @@
       }
     },
     {
-      "id": "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore",
-      "approvedReviewId": "orma-route-map-lombardy-piani-dell-avaro-lago-di-ponteranica-superiore",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-piani-dell-avaro-lago-di-ponteranica-superiore-route-map.jpg",
-        "heroImage": "images/trails/lombardy-piani-dell-avaro-lago-di-ponteranica-superiore-route-map.jpg",
-        "imageAlt": "Route map of Lago di Ponteranica superiore from Piani dell'Avaro: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-piazza-brembana-chiesa-di-san-rocco",
       "approvedReviewId": "orma-route-map-lombardy-piazza-brembana-chiesa-di-san-rocco",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -7880,36 +7850,6 @@
         "imageIcon": "images/trails/lombardy-portici-roccolo-di-calche-route-map.jpg",
         "heroImage": "images/trails/lombardy-portici-roccolo-di-calche-route-map.jpg",
         "imageAlt": "Route map of Roccolo di Calche from Portici: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "lombardy-rifugio-saba-cima-di-grem",
-      "approvedReviewId": "orma-route-map-lombardy-rifugio-saba-cima-di-grem",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-rifugio-saba-cima-di-grem-route-map.jpg",
-        "heroImage": "images/trails/lombardy-rifugio-saba-cima-di-grem-route-map.jpg",
-        "imageAlt": "Route map of Cima di Grem from Rifugio SABA: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "lombardy-roccolo-del-tino-passo-del-branchino",
-      "approvedReviewId": "orma-route-map-lombardy-roccolo-del-tino-passo-del-branchino",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-roccolo-del-tino-passo-del-branchino-route-map.jpg",
-        "heroImage": "images/trails/lombardy-roccolo-del-tino-passo-del-branchino-route-map.jpg",
-        "imageAlt": "Route map of Passo del Branchino from Roccolo del Tino: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -2096,11 +2096,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-avolasio-piani-di-artavaggio": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-baite-barresi-passo-del-gandazzo": {
       "hours": 3.1,
       "noSunShare": 0,
@@ -2201,11 +2196,6 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-piazza-brembana-chiesa-di-san-rocco": {
       "hours": 5,
       "noSunShare": 0,
@@ -2239,16 +2229,6 @@
     "lombardy-portici-roccolo-di-calche": {
       "hours": 4.9,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "lombardy-rifugio-saba-cima-di-grem": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-roccolo-del-tino-passo-del-branchino": {
-      "hours": 2.9,
-      "noSunShare": 0,
       "points": 20
     },
     "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
