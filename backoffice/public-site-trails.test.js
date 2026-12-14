@@ -755,11 +755,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    // Then 1479 and 1477 with 25 walks from the SAT path register in
+    // Then 1477 and 1475 with 25 walks from the SAT path register in
     // Trentino (Val di Non, Val di Sole and Val di Fassa), drawn from the
     // OSM waymarked line with figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(1479);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1477);
+    expect(catalogue).toHaveLength(1477);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1475);
   });
 
   test('requires the artwork the public trail page needs',()=>{

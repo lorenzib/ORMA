@@ -18892,21 +18892,6 @@
       }
     },
     {
-      "id": "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe",
-      "approvedReviewId": "orma-route-map-san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe",
-      "approvedAt": "2026-12-11T14:49:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe-route-map.jpg",
-        "heroImage": "images/trails/san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe-route-map.jpg",
-        "imageAlt": "Route map of Pra Repe from Pozza di Fassa / Poza - Località Chieva: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn",
       "approvedReviewId": "orma-route-map-san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn",
       "approvedAt": "2026-12-11T14:49:00.000Z",
@@ -19847,21 +19832,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Venth%C3%B4ne-ch%C3%A2teaux-eglise.jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "soraga-di-fassa-sat-e556-pra-de-carolina",
-      "approvedReviewId": "orma-route-map-soraga-di-fassa-sat-e556-pra-de-carolina",
-      "approvedAt": "2026-12-11T14:49:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/soraga-di-fassa-sat-e556-pra-de-carolina-route-map.jpg",
-        "heroImage": "images/trails/soraga-di-fassa-sat-e556-pra-de-carolina-route-map.jpg",
-        "imageAlt": "Route map of Pra de Carolina from Barbida - Soraga: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
       }
     },
     {

@@ -6166,12 +6166,6 @@
       ],
       "highPoint": 1986
     },
-    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
-      "regions": [
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1579
-    },
     "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
       "regions": [
         "IT-32-TN-16"
@@ -6426,13 +6420,6 @@
         "CH-4121"
       ],
       "highPoint": 1032
-    },
-    "soraga-di-fassa-sat-e556-pra-de-carolina": {
-      "regions": [
-        "IT-32-TN-09",
-        "IT-32-TN-16"
-      ],
-      "highPoint": 1694
     },
     "soraga-di-fassa-sat-e571-col-da-la-polenta": {
       "regions": [

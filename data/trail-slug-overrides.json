@@ -6769,11 +6769,6 @@
       "slug": "rifugio-ciampedie-pera-de-sot",
       "gloss": "SAT path 543 from Pera de Sot in the Val di Fassa, up through woods and clearings to Rifugio Ciampedìe, and back the same way"
     },
-    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
-      "name": "Pra Repe from Pozza di Fassa / Poza - Località Chieva",
-      "slug": "pra-repe-pozza-di-fassa-poza-localita-chieva",
-      "gloss": "SAT path 543B from Pozza di Fassa / Poza - Località Chieva in the Val di Fassa, up through woods and open meadows to Pra Repe, and back the same way"
-    },
     "moena-sat-e519-passo-carezza": {
       "name": "Passo Carezza from Moena - Piaz Scopol",
       "slug": "passo-carezza-moena-piaz-scopol",
@@ -6788,11 +6783,6 @@
       "name": "Col da la Polenta from Sester - Frazione di Soraga",
       "slug": "col-da-la-polenta-sester-frazione-di-soraga",
       "gloss": "SAT path 571 from Sester - Frazione di Soraga in the Val di Fassa, up through woods and clearings to Col da la Polenta, and back the same way"
-    },
-    "soraga-di-fassa-sat-e556-pra-de-carolina": {
-      "name": "Pra de Carolina from Barbida - Soraga",
-      "slug": "pra-de-carolina-barbida-soraga",
-      "gloss": "SAT path 556 from Barbida - Soraga in the Val di Fassa, up through woods and open meadows to Pra de Carolina, and back the same way"
     },
     "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
       "name": "Pra Salorn from Pozza di Fassa / Poza",

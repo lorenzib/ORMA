@@ -17565,18 +17565,6 @@
         "highPoint": 1986
       }
     },
-    "san-giovanni-di-fassa-sen-jan-sat-e543b-pra-repe": {
-      "highPoint": 1579,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1579
-      }
-    },
     "san-giovanni-di-fassa-sen-jan-sat-e544b-pra-salorn": {
       "highPoint": 1687,
       "snow": {
@@ -18491,20 +18479,6 @@
           "url": "https://www.outdooractive.com/it/r/67981605",
           "accessedAt": "2026-12-02"
         }
-      }
-    },
-    "soraga-di-fassa-sat-e556-pra-de-carolina": {
-      "highPoint": 1694,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1694
       }
     },
     "soraga-di-fassa-sat-e571-col-da-la-polenta": {
