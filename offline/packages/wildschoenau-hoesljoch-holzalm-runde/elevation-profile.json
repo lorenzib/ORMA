@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-hoesljoch-holzalm-runde",
+  "distanceKm": 6.9,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1111
+    },
+    {
+      "km": 0.5,
+      "elev": 1153
+    },
+    {
+      "km": 1.1,
+      "elev": 1247
+    },
+    {
+      "km": 1.6,
+      "elev": 1355
+    },
+    {
+      "km": 2.1,
+      "elev": 1433
+    },
+    {
+      "km": 2.6,
+      "elev": 1477
+    },
+    {
+      "km": 3.1,
+      "elev": 1490
+    },
+    {
+      "km": 3.4,
+      "elev": 1544
+    },
+    {
+      "km": 3.7,
+      "elev": 1512
+    },
+    {
+      "km": 4.2,
+      "elev": 1461
+    },
+    {
+      "km": 4.7,
+      "elev": 1435
+    },
+    {
+      "km": 5.2,
+      "elev": 1419
+    },
+    {
+      "km": 5.7,
+      "elev": 1286
+    },
+    {
+      "km": 6.3,
+      "elev": 1197
+    },
+    {
+      "km": 6.8,
+      "elev": 1138
+    },
+    {
+      "km": 6.9,
+      "elev": 1126
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-di-cadore-osmcai-120a-bus-de-pogofa",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 414,
+    "highestPointM": 2054,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.577623,
+    "lng": 12.253218,
+    "label": "The car park at Misurina"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Auronzo di Cadore asks for dogs on a lead in public places, and a muzzle on large dogs.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bus de Pogofa from Misurina": "Bus de Pogofa da Misurina",
+    "The car park at Misurina": "Il parcheggio di Misurina",
+    "Auronzo di Cadore asks for dogs on a lead in public places, and a muzzle on large dogs.": "Auronzo di Cadore chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

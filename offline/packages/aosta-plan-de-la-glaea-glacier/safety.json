@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plan-de-la-glaea-glacier",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 705,
+    "highestPointM": 2270,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 45.889172,
+    "lng": 7.623715,
+    "label": "Plan de la Glaea, Valtournenche, where waymarked path 3 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8905504,
+      "lng": 7.6296103,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8888708,
+      "lng": 7.6335494,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Glacier from Plan de la Glaea": "Dal Plan de la Glaea a Glacier",
+    "Plan de la Glaea, Valtournenche, where waymarked path 3 starts": "Plan de la Glaea, Valtournenche, dove parte il sentiero 3",
+    "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "iseo-sarnico-croce-predore",
+  "distanceKm": 11.6,
+  "ascentM": 756,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 211
+    },
+    {
+      "km": 0.9,
+      "elev": 383
+    },
+    {
+      "km": 1.8,
+      "elev": 553
+    },
+    {
+      "km": 2.6,
+      "elev": 598
+    },
+    {
+      "km": 3.5,
+      "elev": 742
+    },
+    {
+      "km": 4.4,
+      "elev": 768
+    },
+    {
+      "km": 5.1,
+      "elev": 823
+    },
+    {
+      "km": 5.6,
+      "elev": 952
+    },
+    {
+      "km": 6,
+      "elev": 952
+    },
+    {
+      "km": 6.9,
+      "elev": 755
+    },
+    {
+      "km": 7.8,
+      "elev": 745
+    },
+    {
+      "km": 8.7,
+      "elev": 676
+    },
+    {
+      "km": 9.5,
+      "elev": 551
+    },
+    {
+      "km": 10.4,
+      "elev": 403
+    },
+    {
+      "km": 11.3,
+      "elev": 252
+    },
+    {
+      "km": 11.6,
+      "elev": 211
+    }
+  ]
+}

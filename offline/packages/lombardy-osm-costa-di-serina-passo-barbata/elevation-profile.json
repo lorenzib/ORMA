@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-costa-di-serina-passo-barbata",
+  "distanceKm": 4.4,
+  "ascentM": 454,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 850
+    },
+    {
+      "km": 0.3,
+      "elev": 871
+    },
+    {
+      "km": 0.7,
+      "elev": 926
+    },
+    {
+      "km": 1,
+      "elev": 992
+    },
+    {
+      "km": 1.4,
+      "elev": 1047
+    },
+    {
+      "km": 1.7,
+      "elev": 1166
+    },
+    {
+      "km": 2,
+      "elev": 1276
+    },
+    {
+      "km": 2.2,
+      "elev": 1307
+    },
+    {
+      "km": 2.3,
+      "elev": 1294
+    },
+    {
+      "km": 2.6,
+      "elev": 1208
+    },
+    {
+      "km": 3,
+      "elev": 1072
+    },
+    {
+      "km": 3.3,
+      "elev": 1004
+    },
+    {
+      "km": 3.7,
+      "elev": 960
+    },
+    {
+      "km": 4,
+      "elev": 892
+    },
+    {
+      "km": 4.3,
+      "elev": 865
+    },
+    {
+      "km": 4.4,
+      "elev": 850
+    }
+  ]
+}

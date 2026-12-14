@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-franziskusweg-niederau-oberau",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 76,
+    "highestPointM": 905,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 16
+  },
+  "trailhead": {
+    "lat": 47.449868,
+    "lng": 12.079216,
+    "label": "Niederau, at the start of the Franziskusweg towards Oberau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Short stretches use farm lanes and the Maurerweg with local traffic: keep your dog on a short lead there.",
+    "Cows may graze the meadows beside the path in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Franziskusweg from Niederau to Oberau and back": "Il Franziskusweg da Niederau a Oberau, andata e ritorno",
+    "Niederau, at the start of the Franziskusweg towards Oberau": "A Niederau, all’inizio del Franziskusweg verso Oberau",
+    "Short stretches use farm lanes and the Maurerweg with local traffic: keep your dog on a short lead there.": "Brevi tratti usano stradine dei masi e il Maurerweg con traffico locale: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze the meadows beside the path in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare sui prati accanto al sentiero: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

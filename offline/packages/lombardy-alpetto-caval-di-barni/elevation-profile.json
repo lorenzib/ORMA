@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpetto-caval-di-barni",
+  "distanceKm": 5.2,
+  "ascentM": 231,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 690
+    },
+    {
+      "km": 0.4,
+      "elev": 767
+    },
+    {
+      "km": 0.8,
+      "elev": 802
+    },
+    {
+      "km": 1.2,
+      "elev": 823
+    },
+    {
+      "km": 1.6,
+      "elev": 801
+    },
+    {
+      "km": 2,
+      "elev": 786
+    },
+    {
+      "km": 2.4,
+      "elev": 834
+    },
+    {
+      "km": 2.6,
+      "elev": 858
+    },
+    {
+      "km": 2.8,
+      "elev": 842
+    },
+    {
+      "km": 3.2,
+      "elev": 789
+    },
+    {
+      "km": 3.5,
+      "elev": 797
+    },
+    {
+      "km": 3.9,
+      "elev": 824
+    },
+    {
+      "km": 4.3,
+      "elev": 801
+    },
+    {
+      "km": 4.7,
+      "elev": 776
+    },
+    {
+      "km": 5.1,
+      "elev": 700
+    },
+    {
+      "km": 5.2,
+      "elev": 690
+    }
+  ]
+}
