@@ -305,6 +305,10 @@
     if(window.DoloPawsAuthReady) watch();
     else window.addEventListener('dolopaws-auth-ready', watch, { once:true });
     window.addEventListener('dolopaws-auth-changed', render);
+    // The menu's Notifications and Account settings are parts of this same
+    // address (#notifications, #details). From You they would only change
+    // the address and show nothing, so the account page is loaded for them.
+    window.addEventListener('hashchange', () => { if(window.location.hash) window.location.reload(); });
     // Coming back from Edit or Settings shows what changed there.
     window.addEventListener('pageshow', event => { if(event.persisted) render(); });
   }

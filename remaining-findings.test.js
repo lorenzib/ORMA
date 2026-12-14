@@ -126,6 +126,9 @@ describe('App: About ORMA lives on You (M7)', () => {
     for(const href of ['/about.html', '/contact.html', '/privacy.html', '/terms.html']) expect(you).toContain(`['${href}'`);
     expect(you).toContain('body.appendChild(about());');
   });
+  test('from You, the menu\'s Notifications and Account settings open the account page', () => {
+    expect(read('app-you.js')).toContain("window.addEventListener('hashchange', () => { if(window.location.hash) window.location.reload(); });");
+  });
   test('the website footer is not shown under the account page in the app', () => {
     expect(read('app-shell.css')).toContain('html.orma-app body:has(.acct-wrap) .site-footer{display:none !important;}');
   });
