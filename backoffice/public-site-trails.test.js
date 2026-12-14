@@ -755,8 +755,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1456 and 1454 with two more walks above Bagno di Romagna: the
+    // Partisan Janosik loop at Strabatenza and La Strada to Metato.
+    expect(catalogue).toHaveLength(1456);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1454);
   });
 
   test('requires the artwork the public trail page needs',()=>{

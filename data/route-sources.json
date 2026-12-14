@@ -11441,6 +11441,22 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "romagna-299-strabatenza-sentiero-del-partigiano-janosik": {
+      "url": "https://www.openstreetmap.org/relation/11486795",
+      "publisher": "Comune di Bagno di Romagna and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "299 Sentiero del Partigiano Janosik (Strabatenza)",
+      "quote": "OSM route 299 · Sentiero del Partigiano Janosik · from Strabatenza to Strabatenza · roundtrip · operator Comune di Bagno di Romagna · distance 5 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T15:00:00.000Z"
+    },
+    "romagna-179-la-strada-metato": {
+      "url": "https://www.openstreetmap.org/relation/10685996",
+      "publisher": "Comune di Bagno di Romagna and Fumaiolo Sentieri, on OpenStreetMap",
+      "name": "179 La Strada – Metato – Percorso 169",
+      "quote": "OSM route 179 · La Strada - Metato - Percorso 169 · from La Strada to Percorso 169 (Villa S.Alessio) · operator Fumaiolo Sentieri · distance 3.4 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T15:00:00.000Z"
     }
   }
 }

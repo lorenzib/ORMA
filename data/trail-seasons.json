@@ -17016,6 +17016,30 @@
         "highPoint": 387
       }
     },
+    "romagna-179-la-strada-metato": {
+      "highPoint": 981,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 981
+      }
+    },
+    "romagna-299-strabatenza-sentiero-del-partigiano-janosik": {
+      "highPoint": 755,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 755
+      }
+    },
     "ronzo-chienis-sat-o623-malga-campo-di-arco": {
       "highPoint": 1684,
       "snow": {

@@ -139393,6 +139393,141 @@
       ],
       startPoint: { lat: 46.760244, lng: 7.301746, label: "The Zumholz, Guggersbachbrücke stop" },
       desc: "An easy, shady walk up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back; good all year. 4.5 km, about 1 h 30."
+    },
+    'romagna-299-strabatenza-sentiero-del-partigiano-janosik': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 2).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “299 Sentiero del Partigiano Janosik (Strabatenza)”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Park: Parco Nazionale delle Foreste Casentinesi (dogs on a lead), outside zone A (zonecheck.py); Natura 2000 sites IT4080003 Monte Gemelli, Monte Guffone (lead: “Obbligo di conduzione dei cani al guinzaglio”, BURERT 87/2024, Allegato 3) and IT4080011 Rami del Bidente, Monte Marino (no dog clause). Line: OSM relation 11486795 (path 299, Sentiero del Partigiano Janosik, operator Comune di Bagno di Romagna, roundtrip, distance tag 5 km), 5.37 km chained, closed at Strabatenza. Measured by ORMA, EU-DEM 25 m: 708 m at Strabatenza, 313 m up and down; DIN 2 h 20. Roads: about 175 m of the gravel road at Strabatenza. Ground: mountain path 4.9 km, with about 50 m tagged demanding mountain hiking (caution line). OSM: the Fonte di Giovanni, the monument to the partisans of the 8th Garibaldi Brigade and the church of San Donato at Strabatenza; drinking water and the Fonte di Guido picnic place at about 0.9 km; scree at 1.3 km; a waterfall at 1.9 km; the Maestà della Casaccia at 3.5 km. Shade 100% on OSM woods. No overlap with any ORMA walk. No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Strabatenza (Bagno di Romagna, Foreste Casentinesi)",
+      distance: 5.4,
+      elevation: 313,
+      hours: '2.34',
+      routeShape: 'loop',
+      routeShapeNote: "Path 299 is a loop: 5.4 km with 313 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Strabatenza, an old hamlet at the end of a gravel road in the Pietrapazza valley, in the Foreste Casentinesi National Park above Bagno di Romagna, by the Fonte di Giovanni, the partisan monument and the church of San Donato, where path 299 starts.",
+        "sequence": "Path 299, the Sentiero del Partigiano Janosik, climbs from Strabatenza past the Fonte di Guido and its picnic place, crosses a short scree slope, passes a waterfall and the Fosso del Palaino, reaches the Maestà della Casaccia, a wayside shrine, and comes down through the woods past Trappisa di Sopra and along the Fosso di Strabatenza back to the hamlet.",
+        "switches": "Path 299 signs by the church at Strabatenza; the Fonte di Guido; the scree slope; the waterfall; the Fosso del Palaino; the Maestà della Casaccia; Trappisa di Sopra; the Fosso di Strabatenza; back at Strabatenza.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 299 (relation 11486795), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/11486795",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.4 km from The hamlet of Strabatenza in the Pietrapazza valley, by the partisan monument and the church, where path 299 starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start by the church and the partisan monument at Strabatenza and follow the path 299 signs of the Sentiero del Partigiano Janosik up past the Fonte di Guido and the waterfall to the Maestà della Casaccia, then down through the woods back to Strabatenza.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 299 as a loop: 5.4 km with 313 m of climb in all, about 2 h 20, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 299: 299 Sentiero del Partigiano Janosik (Strabatenza) (relation 11486795)",
+          "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna: dogs on a lead in the park (park page “Escursioni nel parco”); zone A (Sasso Fratino, La Pietra, Monte Falco) only with the park’s authorisation (Piano del Parco, NTA art. 6 c. 2); the path stays outside zone A",
+          "Regione Emilia-Romagna, Natura 2000 site IT4080003 “Monte Gemelli, Monte Guffone”, site-specific measures (BURERT n. 87 of 25 March 2024, Allegato 3): “Obbligo di conduzione dei cani al guinzaglio”",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried; the park’s rule (a lead everywhere) is the stricter one",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","A short scree slope and about 50 m of rougher path: keep your dog close there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded all the way in the forest.",
+      terrainDescription: "A woodland loop from a remote hamlet deep in the Foreste Casentinesi, past springs, a waterfall and a wayside shrine, on a path named after a partisan of the Second World War.",
+      waterDescription: "The Fonte di Giovanni at Strabatenza and the Fonte di Guido about a kilometre in; streams along the way.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Foreste Casentinesi National Park asks for dogs on a lead everywhere in the park. Stay on the path.",
+      tips: "Start at Strabatenza: a 5.4 km loop with about 310 m of climb, about 2 h 20, measured by ORMA. The spring at the Fonte di Guido is a good first stop for your dog.",
+      sourceLinks: [
+        { label: "Path 299 Sentiero del Partigiano Janosik (Strabatenza) (OpenStreetMap relation 11486795)", url: "https://www.openstreetmap.org/relation/11486795" },
+        { label: "Parco Nazionale delle Foreste Casentinesi, Monte Falterona e Campigna, “Escursioni nel parco” (dogs on a lead)", url: "https://www.parcoforestecasentinesi.it/it/news/escursioni-nel-parco" },
+        { label: "Regione Emilia-Romagna, Misure di conservazione dei siti Natura 2000 (BURERT n. 87 of 25 March 2024), Allegato 3: site-specific measures", url: "https://bur.regione.emilia-romagna.it/area-bollettini/n-87-del-25-03-2024-parte-seconda/misure-di-conservazione-dei-siti-natura-2000/allegato-3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.872434, lng: 11.881264, label: "The hamlet of Strabatenza in the Pietrapazza valley, by the partisan monument and the church, where path 299 starts" },
+      desc: "The Sentiero del Partigiano Janosik, path 299, a loop from Strabatenza through the woods of the Foreste Casentinesi past springs and a waterfall: 5.4 km with 313 m of climb, about 2 h 20."
+    },
+    'romagna-179-la-strada-metato': {
+      // Hand audit: 12 December 2026, verified on arrival (new-trail Apennines, Romagna Apennines batch 2).
+      // the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them: “179 La Strada – Metato – Percorso 169”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives the one-way length only, so the round trip’s length, climb and time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // No park; no Natura 2000 site on the line (erareas.py). Line: OSM relation 10685996 (path 179, operator Fumaiolo Sentieri, distance tag 3.4 km), 3.40 km chained, from La Strada. Measured by ORMA, EU-DEM 25 m: 942 m at La Strada to 641 m at the 169 junction, 22/323 m up and down one way (down first); there and back 6.79 km, 345 m, DIN 2 h 45. Roads: none beyond the hamlet lane at La Strada. Ground: forest tracks 3.4 km. OSM: Poggio Castellaccio at about 2 km. Shade 85% on OSM woods. About 1% shared with path 179A (Apennines batch 14). No photo: map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Strada – Metato (Bagno di Romagna, upper Savio valley)",
+      distance: 6.8,
+      elevation: 345,
+      hours: '2.756',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 179 runs one way (3.4 km). ORMA walks it there and back on the same path: 6.8 km with 345 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Strada, a hamlet on the ridge road in the hills above Bagno di Romagna, where path 179 leaves the lane.",
+        "sequence": "Path 179 follows forest tracks from La Strada past La Croce and Ronco dell’Asino, past Poggio Castellaccio, and down through the woods past Metato, Vaccareccia and the Val di Scalpello to the junction with path 169 below Villa di Sant’Alessio, at about 640 m. Come back the same way, uphill.",
+        "switches": "Path 179 signs at La Strada; La Croce and Ronco dell’Asino; Poggio Castellaccio; Metato; Vaccareccia and the Val di Scalpello; the 169 junction below Villa di Sant’Alessio; back the same way, uphill.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 179 (relation 10685996), the CAI path’s line",
+            "url": "https://www.openstreetmap.org/relation/10685996",
+            "authority": "the CAI section or local path group that numbers, waymarks and keeps the path",
+            "tag": "CAI waymarked path",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons photo within 60 m of the line that shows the walk under a licence ORMA can use without a further check, and no Mapillary image within 20 m (checked 11 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from The hamlet of La Strada in the hills above Bagno di Romagna, where path 179 starts, as the numbered hiking routes of the Romagna Apennines on OpenStreetMap, kept by the CAI sections and the local path groups that waymark them publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start at La Strada and follow the signs for path 179 along the forest tracks past Poggio Castellaccio and down past Metato to the junction with path 169, then come back the same way, uphill to La Strada.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 179 there and back on the same path: 6.8 km with 345 m of climb in all (up and down added), about 2 h 45, measured by ORMA on the line (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 179: 179 La Strada – Metato – Percorso 169 (relation 10685996)",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife","The way out is downhill and the way back climbs about 320 m: keep some energy for the return"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A walk on forest tracks from a ridge hamlet above Bagno di Romagna down through the woods into a side valley of the Savio, and back up.",
+      waterDescription: "OSM maps no water on the path. Bring water for your dog.",
+      dogNotes: "Keep your dog on a short lead near flocks, other walkers and the villages, as the national dog ordinance asks in public places.",
+      tips: "Start at La Strada: 3.4 km down the forest tracks to the 169 junction, then back up the same way, about 2 h 45 in all, measured by ORMA. The climb comes at the end.",
+      sourceLinks: [
+        { label: "Path 179 La Strada – Metato – Percorso 169 (OpenStreetMap relation 10685996)", url: "https://www.openstreetmap.org/relation/10685996" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.809809, lng: 12.00679, label: "The hamlet of La Strada in the hills above Bagno di Romagna, where path 179 starts" },
+      desc: "Path 179 from La Strada past Poggio Castellaccio down the forest tracks to Metato and the 169 junction: 6.8 km there and back with 345 m of climb, about 2 h 45."
     }
   };
 

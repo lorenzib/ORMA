@@ -1147,6 +1147,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "riva-bastione-santa-maria-maddalena": "Bastione, Santa Maria Maddalena e Foci di San Giacomo",
   "riva-monte-brione-forti": "I forti del Monte Brione sopra Riva del Garda",
   "roero-sentiero-del-gioco": "Sentiero del Gioco, Santo Stefano Roero",
+  "romagna-179-la-strada-metato": "Da La Strada a Metato per Poggio Castellaccio, sentiero 179",
+  "romagna-299-strabatenza-sentiero-del-partigiano-janosik": "L’anello del Partigiano Janosik da Strabatenza, sentiero 299",
   "ronzo-chienis-sat-o623-malga-campo-di-arco": "Malga Campo di Arco da Passo Bordala",
   "ronzo-chienis-sat-o678-baita-biaena": "Baita Biaena da Chienis",
   "rovereto-camminando-nella-pace": "Camminando nella Pace, da Castel Dante alla Campana dei Caduti",

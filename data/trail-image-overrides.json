@@ -18365,6 +18365,36 @@
       }
     },
     {
+      "id": "romagna-179-la-strada-metato",
+      "approvedReviewId": "orma-route-map-romagna-179-la-strada-metato",
+      "approvedAt": "2026-12-12T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-179-la-strada-metato-route-map.jpg",
+        "heroImage": "images/trails/romagna-179-la-strada-metato-route-map.jpg",
+        "imageAlt": "Route map of From La Strada along path 179 past Poggio Castellaccio down the forest tracks to Metato: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "romagna-299-strabatenza-sentiero-del-partigiano-janosik",
+      "approvedReviewId": "orma-route-map-romagna-299-strabatenza-sentiero-del-partigiano-janosik",
+      "approvedAt": "2026-12-12T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/romagna-299-strabatenza-sentiero-del-partigiano-janosik-route-map.jpg",
+        "heroImage": "images/trails/romagna-299-strabatenza-sentiero-del-partigiano-janosik-route-map.jpg",
+        "imageAlt": "Route map of The Partisan Janosik loop on path 299 from Strabatenza through the Foreste Casentinesi woods: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "ronzo-chienis-sat-o623-malga-campo-di-arco",
       "approvedReviewId": "orma-route-map-ronzo-chienis-sat-o623-malga-campo-di-arco",
       "approvedAt": "2026-12-10T18:00:00.000Z",

@@ -1118,6 +1118,8 @@
     'riva-bastione-santa-maria-maddalena': "Bastione, Santa Maria Maddalena and the Foci di San Giacomo",
     'riva-monte-brione-forti': "The forts of Monte Brione above Riva del Garda",
     'roero-sentiero-del-gioco': "Sentiero del Gioco, Santo Stefano Roero",
+    'romagna-179-la-strada-metato': "From La Strada along path 179 past Poggio Castellaccio down the forest tracks to Metato",
+    'romagna-299-strabatenza-sentiero-del-partigiano-janosik': "The Partisan Janosik loop on path 299 from Strabatenza through the Foreste Casentinesi woods",
     'ronzo-chienis-sat-o623-malga-campo-di-arco': "Malga Campo di Arco from Passo Bordala",
     'ronzo-chienis-sat-o678-baita-biaena': "Baita Biaena from Chienis",
     'rovereto-camminando-nella-pace': "Camminando nella Pace, Castel Dante to the Campana dei Caduti",

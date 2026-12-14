@@ -6683,6 +6683,16 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "romagna-299-strabatenza-sentiero-del-partigiano-janosik": {
+      "name": "The Partisan Janosik loop on path 299 from Strabatenza through the Foreste Casentinesi woods",
+      "slug": "bagno-di-romagna-strabatenza-sentiero-del-partigiano-janosik-299",
+      "gloss": "path 299, the Sentiero del Partigiano Janosik, a loop in the Foreste Casentinesi National Park from the old hamlet of Strabatenza in the Pietrapazza valley, through the woods past springs, a waterfall and a wayside shrine, and back to the hamlet"
+    },
+    "romagna-179-la-strada-metato": {
+      "name": "From La Strada along path 179 past Poggio Castellaccio down the forest tracks to Metato",
+      "slug": "bagno-di-romagna-la-strada-sentiero-179-metato",
+      "gloss": "path 179 in the hills above Bagno di Romagna, from the hamlet of La Strada along forest tracks past Poggio Castellaccio and down past Metato to the junction with path 169 below Villa di Sant’Alessio, and back the same way"
     }
   }
 }

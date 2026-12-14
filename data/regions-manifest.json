@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:44:58.342Z",
+  "generatedAt": "2026-12-14T10:19:36.586Z",
   "regions": {
     "dolomites": {
       "trailCount": 573,
@@ -1396,8 +1396,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 28,
-      "trails": "data/regions/apennines-trails.js?v=127d5dbe3e2b",
+      "trailCount": 30,
+      "trails": "data/regions/apennines-trails.js?v=85727747131e",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -1426,7 +1426,9 @@
         "emilia-725-lagdei-bocchetta-del-tavola": "data/trail-details/emilia-725-lagdei-bocchetta-del-tavola.js?v=d5f1eca838b2",
         "emilia-831-passo-del-chiodo-sella-del-penna": "data/trail-details/emilia-831-passo-del-chiodo-sella-del-penna.js?v=4e236502f2c0",
         "emilia-804a-careno-monte-santa-cristina": "data/trail-details/emilia-804a-careno-monte-santa-cristina.js?v=10e0c9e06f41",
-        "emilia-835-corchia-termine-del-gatto": "data/trail-details/emilia-835-corchia-termine-del-gatto.js?v=aa1485f816e4"
+        "emilia-835-corchia-termine-del-gatto": "data/trail-details/emilia-835-corchia-termine-del-gatto.js?v=aa1485f816e4",
+        "romagna-299-strabatenza-sentiero-del-partigiano-janosik": "data/trail-details/romagna-299-strabatenza-sentiero-del-partigiano-janosik.js?v=f1b635e105af",
+        "romagna-179-la-strada-metato": "data/trail-details/romagna-179-la-strada-metato.js?v=390045bc8ab3"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2909,6 +2911,8 @@
     "emilia-831-passo-del-chiodo-sella-del-penna": "apennines",
     "emilia-804a-careno-monte-santa-cristina": "apennines",
     "emilia-835-corchia-termine-del-gatto": "apennines",
+    "romagna-299-strabatenza-sentiero-del-partigiano-janosik": "apennines",
+    "romagna-179-la-strada-metato": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -4507,6 +4511,8 @@
     "gantrisch-guerbequelle-wasserscheide": "guerbe-source-loop-from-gurnigel-wasserscheide",
     "gantrisch-ochsen-schwefelbergbad": "ochsen-summit-from-schwefelbergbad",
     "gantrisch-guggersbach-senseauen-duetschbachfall": "guggersbach-sense-floodplain-and-duetschbach-falls",
+    "romagna-299-strabatenza-sentiero-del-partigiano-janosik": "bagno-di-romagna-strabatenza-sentiero-del-partigiano-janosik-299",
+    "romagna-179-la-strada-metato": "bagno-di-romagna-la-strada-sentiero-179-metato",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -5963,6 +5969,8 @@
     "guerbe-source-loop-from-gurnigel-wasserscheide": "gantrisch-guerbequelle-wasserscheide",
     "ochsen-summit-from-schwefelbergbad": "gantrisch-ochsen-schwefelbergbad",
     "guggersbach-sense-floodplain-and-duetschbach-falls": "gantrisch-guggersbach-senseauen-duetschbachfall",
+    "bagno-di-romagna-strabatenza-sentiero-del-partigiano-janosik-299": "romagna-299-strabatenza-sentiero-del-partigiano-janosik",
+    "bagno-di-romagna-la-strada-sentiero-179-metato": "romagna-179-la-strada-metato",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
