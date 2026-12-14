@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-casun-du-rissu-case-luxiata",
+  "distanceKm": 2.4,
+  "ascentM": 21,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 426
+    },
+    {
+      "km": 0.2,
+      "elev": 415
+    },
+    {
+      "km": 0.4,
+      "elev": 417
+    },
+    {
+      "km": 0.5,
+      "elev": 420
+    },
+    {
+      "km": 0.7,
+      "elev": 421
+    },
+    {
+      "km": 0.9,
+      "elev": 406
+    },
+    {
+      "km": 1.1,
+      "elev": 416
+    },
+    {
+      "km": 1.2,
+      "elev": 415
+    },
+    {
+      "km": 1.4,
+      "elev": 408
+    },
+    {
+      "km": 1.5,
+      "elev": 406
+    },
+    {
+      "km": 1.6,
+      "elev": 418
+    },
+    {
+      "km": 1.8,
+      "elev": 418
+    },
+    {
+      "km": 2,
+      "elev": 415
+    },
+    {
+      "km": 2.1,
+      "elev": 415
+    },
+    {
+      "km": 2.3,
+      "elev": 427
+    },
+    {
+      "km": 2.4,
+      "elev": 426
+    }
+  ]
+}

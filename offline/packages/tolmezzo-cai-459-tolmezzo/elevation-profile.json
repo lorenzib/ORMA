@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tolmezzo-cai-459-tolmezzo",
+  "distanceKm": 7.4,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 349
+    },
+    {
+      "km": 0.6,
+      "elev": 445
+    },
+    {
+      "km": 1.1,
+      "elev": 538
+    },
+    {
+      "km": 1.7,
+      "elev": 631
+    },
+    {
+      "km": 2.2,
+      "elev": 724
+    },
+    {
+      "km": 2.8,
+      "elev": 834
+    },
+    {
+      "km": 3.3,
+      "elev": 884
+    },
+    {
+      "km": 3.8,
+      "elev": 967
+    },
+    {
+      "km": 4.4,
+      "elev": 991
+    },
+    {
+      "km": 4.5,
+      "elev": 995
+    },
+    {
+      "km": 4.9,
+      "elev": 938
+    },
+    {
+      "km": 5.5,
+      "elev": 710
+    },
+    {
+      "km": 6.1,
+      "elev": 557
+    },
+    {
+      "km": 6.6,
+      "elev": 444
+    },
+    {
+      "km": 7.2,
+      "elev": 365
+    },
+    {
+      "km": 7.4,
+      "elev": 349
+    }
+  ]
+}

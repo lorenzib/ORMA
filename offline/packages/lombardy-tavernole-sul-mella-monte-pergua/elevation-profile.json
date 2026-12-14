@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-tavernole-sul-mella-monte-pergua",
+  "distanceKm": 9.7,
+  "ascentM": 742,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 488
+    },
+    {
+      "km": 0.8,
+      "elev": 588
+    },
+    {
+      "km": 1.5,
+      "elev": 717
+    },
+    {
+      "km": 2.2,
+      "elev": 759
+    },
+    {
+      "km": 3,
+      "elev": 822
+    },
+    {
+      "km": 3.7,
+      "elev": 923
+    },
+    {
+      "km": 4.4,
+      "elev": 1068
+    },
+    {
+      "km": 4.8,
+      "elev": 1145
+    },
+    {
+      "km": 5,
+      "elev": 1106
+    },
+    {
+      "km": 5.8,
+      "elev": 959
+    },
+    {
+      "km": 6.5,
+      "elev": 847
+    },
+    {
+      "km": 7.2,
+      "elev": 781
+    },
+    {
+      "km": 8,
+      "elev": 754
+    },
+    {
+      "km": 8.7,
+      "elev": 615
+    },
+    {
+      "km": 9.4,
+      "elev": 512
+    },
+    {
+      "km": 9.7,
+      "elev": 488
+    }
+  ]
+}

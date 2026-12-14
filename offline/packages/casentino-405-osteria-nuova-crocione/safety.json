@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-405-osteria-nuova-crocione",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 331,
+    "highestPointM": 977,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 43.965395,
+    "lng": 11.66942,
+    "label": "Osteria Nuova on the SS67 Muraglione road, where CAI path 405 leaves the road"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The path starts on the SS67, a main road: keep your dog on a short lead until you are on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Osteria Nuova on the Muraglione road up CAI path 405 through the woods to Il Crocione": "Da Osteria Nuova al Crocione nel bosco, sentiero CAI 405",
+    "Osteria Nuova on the SS67 Muraglione road, where CAI path 405 leaves the road": "Osteria Nuova sulla SS67 del Muraglione, dove il sentiero CAI 405 lascia la strada",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "The path starts on the SS67, a main road: keep your dog on a short lead until you are on the path.": "Il sentiero parte dalla SS67, una strada principale: tieni il cane al guinzaglio corto finché non sei sul sentiero."
+  }
+}

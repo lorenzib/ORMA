@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-fracia-teglio",
+  "distanceKm": 13.6,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 540
+    },
+    {
+      "km": 1,
+      "elev": 667
+    },
+    {
+      "km": 2.1,
+      "elev": 787
+    },
+    {
+      "km": 3.1,
+      "elev": 898
+    },
+    {
+      "km": 3.6,
+      "elev": 901
+    },
+    {
+      "km": 4.1,
+      "elev": 858
+    },
+    {
+      "km": 5.2,
+      "elev": 863
+    },
+    {
+      "km": 6.2,
+      "elev": 866
+    },
+    {
+      "km": 7,
+      "elev": 864
+    },
+    {
+      "km": 8.1,
+      "elev": 860
+    },
+    {
+      "km": 9.1,
+      "elev": 848
+    },
+    {
+      "km": 10.2,
+      "elev": 894
+    },
+    {
+      "km": 11.2,
+      "elev": 845
+    },
+    {
+      "km": 12.2,
+      "elev": 682
+    },
+    {
+      "km": 13.2,
+      "elev": 593
+    },
+    {
+      "km": 13.6,
+      "elev": 540
+    }
+  ]
+}

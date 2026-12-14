@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-corvara-sant-anna",
+  "distanceKm": 6.2,
+  "ascentM": 219,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 269
+    },
+    {
+      "km": 0.5,
+      "elev": 309
+    },
+    {
+      "km": 1,
+      "elev": 304
+    },
+    {
+      "km": 1.4,
+      "elev": 305
+    },
+    {
+      "km": 1.9,
+      "elev": 309
+    },
+    {
+      "km": 2.3,
+      "elev": 358
+    },
+    {
+      "km": 2.8,
+      "elev": 405
+    },
+    {
+      "km": 3.2,
+      "elev": 414
+    },
+    {
+      "km": 3.4,
+      "elev": 417
+    },
+    {
+      "km": 3.7,
+      "elev": 386
+    },
+    {
+      "km": 4.2,
+      "elev": 325
+    },
+    {
+      "km": 4.6,
+      "elev": 296
+    },
+    {
+      "km": 5.1,
+      "elev": 302
+    },
+    {
+      "km": 5.7,
+      "elev": 311
+    },
+    {
+      "km": 6.1,
+      "elev": 281
+    },
+    {
+      "km": 6.2,
+      "elev": 269
+    }
+  ]
+}

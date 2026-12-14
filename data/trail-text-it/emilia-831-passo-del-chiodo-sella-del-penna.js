@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Passo del Chiodo: 2 km and about 200 m up through the beech forest to the Sella del Penna, then the same way back, about 1 h 30 by the register’s times. An easy walk, cool in summer.": "Parti dal Passo del Chiodo: 2 km e circa 200 m di salita nella faggeta fino alla Sella del Penna, poi ritorno per la stessa via, circa 1 h 30 secondo i tempi del catasto. Una camminata facile e fresca d’estate.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "The start is on the road over the pass: keep your dog close at the car park": "La partenza è sulla strada del valico: tieni il cane vicino al parcheggio",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The Passo del Chiodo on the Strada Provinciale del Penna (Tornolo), where path 831 starts": "Il Passo del Chiodo sulla Strada Provinciale del Penna (Tornolo), dove parte il sentiero 831",
   "Route map of From the Passo del Chiodo along path 831 through the beech forest of Monte Penna to the Sella del Penna: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo del Chiodo alla Sella del Penna nella faggeta, sentiero 831: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the beech forest.": "Per lo più all’ombra della faggeta.",

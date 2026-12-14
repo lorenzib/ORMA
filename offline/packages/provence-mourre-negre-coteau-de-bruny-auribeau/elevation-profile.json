@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mourre-negre-coteau-de-bruny-auribeau",
+  "distanceKm": 11.3,
+  "ascentM": 667,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 586
+    },
+    {
+      "km": 0.9,
+      "elev": 604
+    },
+    {
+      "km": 1.7,
+      "elev": 747
+    },
+    {
+      "km": 2.6,
+      "elev": 722
+    },
+    {
+      "km": 3.5,
+      "elev": 872
+    },
+    {
+      "km": 4.3,
+      "elev": 1022
+    },
+    {
+      "km": 5,
+      "elev": 1068
+    },
+    {
+      "km": 5.9,
+      "elev": 1115
+    },
+    {
+      "km": 6.1,
+      "elev": 1117
+    },
+    {
+      "km": 6.8,
+      "elev": 1005
+    },
+    {
+      "km": 7.6,
+      "elev": 968
+    },
+    {
+      "km": 8.5,
+      "elev": 873
+    },
+    {
+      "km": 9.3,
+      "elev": 761
+    },
+    {
+      "km": 10.2,
+      "elev": 693
+    },
+    {
+      "km": 11.1,
+      "elev": 598
+    },
+    {
+      "km": 11.3,
+      "elev": 586
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vedeseta-madonna-della-neve",
+  "distanceKm": 4.5,
+  "ascentM": 173,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 983
+    },
+    {
+      "km": 0.3,
+      "elev": 985
+    },
+    {
+      "km": 0.5,
+      "elev": 958
+    },
+    {
+      "km": 0.7,
+      "elev": 974
+    },
+    {
+      "km": 1,
+      "elev": 1012
+    },
+    {
+      "km": 1.4,
+      "elev": 1046
+    },
+    {
+      "km": 1.7,
+      "elev": 1071
+    },
+    {
+      "km": 2,
+      "elev": 1081
+    },
+    {
+      "km": 2.3,
+      "elev": 1060
+    },
+    {
+      "km": 2.6,
+      "elev": 1097
+    },
+    {
+      "km": 2.7,
+      "elev": 1087
+    },
+    {
+      "km": 3,
+      "elev": 1056
+    },
+    {
+      "km": 3.3,
+      "elev": 1020
+    },
+    {
+      "km": 3.7,
+      "elev": 979
+    },
+    {
+      "km": 4,
+      "elev": 966
+    },
+    {
+      "km": 4.4,
+      "elev": 980
+    },
+    {
+      "km": 4.5,
+      "elev": 983
+    }
+  ]
+}

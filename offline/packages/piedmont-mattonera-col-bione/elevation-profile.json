@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mattonera-col-bione",
+  "distanceKm": 5.4,
+  "ascentM": 332,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1093
+    },
+    {
+      "km": 0.1,
+      "elev": 1093
+    },
+    {
+      "km": 0.4,
+      "elev": 1161
+    },
+    {
+      "km": 0.8,
+      "elev": 1212
+    },
+    {
+      "km": 1.2,
+      "elev": 1252
+    },
+    {
+      "km": 1.6,
+      "elev": 1309
+    },
+    {
+      "km": 2.1,
+      "elev": 1387
+    },
+    {
+      "km": 2.5,
+      "elev": 1429
+    },
+    {
+      "km": 2.6,
+      "elev": 1432
+    },
+    {
+      "km": 2.8,
+      "elev": 1430
+    },
+    {
+      "km": 3.2,
+      "elev": 1411
+    },
+    {
+      "km": 3.7,
+      "elev": 1327
+    },
+    {
+      "km": 4.1,
+      "elev": 1268
+    },
+    {
+      "km": 4.5,
+      "elev": 1233
+    },
+    {
+      "km": 4.9,
+      "elev": 1172
+    },
+    {
+      "km": 5.3,
+      "elev": 1094
+    },
+    {
+      "km": 5.4,
+      "elev": 1093
+    }
+  ]
+}

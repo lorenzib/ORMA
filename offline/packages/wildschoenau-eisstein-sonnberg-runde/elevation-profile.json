@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-eisstein-sonnberg-runde",
+  "distanceKm": 9.9,
+  "ascentM": 292,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 878
+    },
+    {
+      "km": 0.3,
+      "elev": 875
+    },
+    {
+      "km": 0.8,
+      "elev": 925
+    },
+    {
+      "km": 1.5,
+      "elev": 974
+    },
+    {
+      "km": 2.3,
+      "elev": 991
+    },
+    {
+      "km": 3,
+      "elev": 1026
+    },
+    {
+      "km": 3.8,
+      "elev": 1031
+    },
+    {
+      "km": 4.5,
+      "elev": 1032
+    },
+    {
+      "km": 5,
+      "elev": 1120
+    },
+    {
+      "km": 5.2,
+      "elev": 1112
+    },
+    {
+      "km": 5.9,
+      "elev": 1094
+    },
+    {
+      "km": 6.7,
+      "elev": 1013
+    },
+    {
+      "km": 7.5,
+      "elev": 1036
+    },
+    {
+      "km": 8.2,
+      "elev": 1080
+    },
+    {
+      "km": 8.9,
+      "elev": 940
+    },
+    {
+      "km": 9.7,
+      "elev": 875
+    },
+    {
+      "km": 9.9,
+      "elev": 878
+    }
+  ]
+}

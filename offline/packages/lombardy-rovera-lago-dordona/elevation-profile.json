@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rovera-lago-dordona",
+  "distanceKm": 4.8,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1672
+    },
+    {
+      "km": 0.4,
+      "elev": 1715
+    },
+    {
+      "km": 0.7,
+      "elev": 1781
+    },
+    {
+      "km": 1.1,
+      "elev": 1823
+    },
+    {
+      "km": 1.5,
+      "elev": 1892
+    },
+    {
+      "km": 1.8,
+      "elev": 1981
+    },
+    {
+      "km": 2.2,
+      "elev": 2050
+    },
+    {
+      "km": 2.3,
+      "elev": 2057
+    },
+    {
+      "km": 2.6,
+      "elev": 2053
+    },
+    {
+      "km": 2.9,
+      "elev": 1989
+    },
+    {
+      "km": 3.3,
+      "elev": 1907
+    },
+    {
+      "km": 3.7,
+      "elev": 1829
+    },
+    {
+      "km": 4,
+      "elev": 1795
+    },
+    {
+      "km": 4.4,
+      "elev": 1716
+    },
+    {
+      "km": 4.8,
+      "elev": 1678
+    }
+  ]
+}
