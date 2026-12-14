@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lanzo-torinese-colle-momello",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 274,
+    "highestPointM": 734,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 45.274192,
+    "lng": 7.47399,
+    "label": "Lanzo Torinese, where waymarked path 427 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle Momello from Lanzo Torinese": "Da Lanzo Torinese al Colle Momello",
+    "Lanzo Torinese, where waymarked path 427 starts": "Lanzo Torinese, dove parte il sentiero 427",
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

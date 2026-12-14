@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-gravella-immacolata-concezione-di-maria",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 308,
+    "highestPointM": 994,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 45.121259,
+    "lng": 6.977479,
+    "label": "La Gravella, Chiomonte, where waymarked path 808C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Immacolata Concezione di Maria from La Gravella": "Da La Gravella a Immacolata Concezione di Maria",
+    "La Gravella, Chiomonte, where waymarked path 808C starts": "La Gravella, Chiomonte, dove parte il sentiero 808C",
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

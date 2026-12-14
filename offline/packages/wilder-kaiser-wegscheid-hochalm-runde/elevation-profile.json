@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-wegscheid-hochalm-runde",
+  "distanceKm": 5,
+  "ascentM": 350,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 900
+    },
+    {
+      "km": 0.4,
+      "elev": 934
+    },
+    {
+      "km": 0.8,
+      "elev": 952
+    },
+    {
+      "km": 1.1,
+      "elev": 1012
+    },
+    {
+      "km": 1.5,
+      "elev": 1083
+    },
+    {
+      "km": 1.9,
+      "elev": 1152
+    },
+    {
+      "km": 2.1,
+      "elev": 1192
+    },
+    {
+      "km": 2.2,
+      "elev": 1189
+    },
+    {
+      "km": 2.6,
+      "elev": 1129
+    },
+    {
+      "km": 3,
+      "elev": 1114
+    },
+    {
+      "km": 3.4,
+      "elev": 1074
+    },
+    {
+      "km": 3.8,
+      "elev": 1045
+    },
+    {
+      "km": 4.1,
+      "elev": 964
+    },
+    {
+      "km": 4.5,
+      "elev": 934
+    },
+    {
+      "km": 4.9,
+      "elev": 900
+    },
+    {
+      "km": 5,
+      "elev": 900
+    }
+  ]
+}

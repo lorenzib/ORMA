@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sarnonico-sat-o514-bait-del-prinz",
+  "distanceKm": 14.6,
+  "ascentM": 348,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1299
+    },
+    {
+      "km": 1.1,
+      "elev": 1374
+    },
+    {
+      "km": 2.3,
+      "elev": 1324
+    },
+    {
+      "km": 3.3,
+      "elev": 1366
+    },
+    {
+      "km": 4.4,
+      "elev": 1372
+    },
+    {
+      "km": 5.5,
+      "elev": 1440
+    },
+    {
+      "km": 6.7,
+      "elev": 1486
+    },
+    {
+      "km": 7.2,
+      "elev": 1545
+    },
+    {
+      "km": 7.6,
+      "elev": 1531
+    },
+    {
+      "km": 8.7,
+      "elev": 1465
+    },
+    {
+      "km": 9.8,
+      "elev": 1395
+    },
+    {
+      "km": 10.9,
+      "elev": 1368
+    },
+    {
+      "km": 12,
+      "elev": 1323
+    },
+    {
+      "km": 13.1,
+      "elev": 1362
+    },
+    {
+      "km": 14.2,
+      "elev": 1310
+    },
+    {
+      "km": 14.6,
+      "elev": 1299
+    }
+  ]
+}

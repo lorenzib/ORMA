@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-pascoso-casoli",
+  "distanceKm": 7.6,
+  "ascentM": 336,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 665
+    },
+    {
+      "km": 0.6,
+      "elev": 657
+    },
+    {
+      "km": 1.2,
+      "elev": 691
+    },
+    {
+      "km": 1.8,
+      "elev": 718
+    },
+    {
+      "km": 2.3,
+      "elev": 800
+    },
+    {
+      "km": 2.9,
+      "elev": 838
+    },
+    {
+      "km": 3.5,
+      "elev": 935
+    },
+    {
+      "km": 3.8,
+      "elev": 957
+    },
+    {
+      "km": 3.9,
+      "elev": 938
+    },
+    {
+      "km": 4.5,
+      "elev": 864
+    },
+    {
+      "km": 5.1,
+      "elev": 806
+    },
+    {
+      "km": 5.7,
+      "elev": 767
+    },
+    {
+      "km": 6.3,
+      "elev": 689
+    },
+    {
+      "km": 6.9,
+      "elev": 663
+    },
+    {
+      "km": 7,
+      "elev": 657
+    },
+    {
+      "km": 7.4,
+      "elev": 670
+    },
+    {
+      "km": 7.6,
+      "elev": 665
+    }
+  ]
+}

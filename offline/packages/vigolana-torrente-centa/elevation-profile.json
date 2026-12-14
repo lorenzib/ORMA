@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vigolana-torrente-centa",
+  "distanceKm": 4.1,
+  "ascentM": 83,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 575
+    },
+    {
+      "km": 0.3,
+      "elev": 559
+    },
+    {
+      "km": 0.6,
+      "elev": 570
+    },
+    {
+      "km": 1,
+      "elev": 581
+    },
+    {
+      "km": 1.3,
+      "elev": 597
+    },
+    {
+      "km": 1.6,
+      "elev": 625
+    },
+    {
+      "km": 1.9,
+      "elev": 620
+    },
+    {
+      "km": 2.2,
+      "elev": 636
+    },
+    {
+      "km": 2.5,
+      "elev": 626
+    },
+    {
+      "km": 2.8,
+      "elev": 621
+    },
+    {
+      "km": 3.1,
+      "elev": 582
+    },
+    {
+      "km": 3.4,
+      "elev": 602
+    },
+    {
+      "km": 3.7,
+      "elev": 575
+    },
+    {
+      "km": 4.1,
+      "elev": 559
+    }
+  ]
+}

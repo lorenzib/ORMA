@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sassello-sella-vaneccio",
+  "distanceKm": 12.2,
+  "ascentM": 724,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 819
+    },
+    {
+      "km": 0.9,
+      "elev": 828
+    },
+    {
+      "km": 1.9,
+      "elev": 838
+    },
+    {
+      "km": 2.8,
+      "elev": 922
+    },
+    {
+      "km": 3.8,
+      "elev": 1102
+    },
+    {
+      "km": 4.5,
+      "elev": 1235
+    },
+    {
+      "km": 5.4,
+      "elev": 1326
+    },
+    {
+      "km": 6.4,
+      "elev": 1311
+    },
+    {
+      "km": 6.6,
+      "elev": 1332
+    },
+    {
+      "km": 7.3,
+      "elev": 1270
+    },
+    {
+      "km": 8.2,
+      "elev": 1127
+    },
+    {
+      "km": 9.1,
+      "elev": 991
+    },
+    {
+      "km": 10.1,
+      "elev": 862
+    },
+    {
+      "km": 10.6,
+      "elev": 804
+    },
+    {
+      "km": 11,
+      "elev": 809
+    },
+    {
+      "km": 11.9,
+      "elev": 830
+    },
+    {
+      "km": 12.2,
+      "elev": 819
+    }
+  ]
+}

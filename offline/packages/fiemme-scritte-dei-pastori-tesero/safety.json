@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-scritte-dei-pastori-tesero",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 225,
+    "highestPointM": 1376,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.289832,
+    "lng": 11.524194,
+    "label": "The clearing on the left of the gravel road above Via Cavada, Tesero, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The inscriptions are fragile and centuries old: do not touch them, and keep your dog off the painted rocks.",
+    "The slope above Tesero is dry and sunny: on hot days go early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The shepherds’ inscriptions above Tesero": "Le scritte dei pastori sopra Tesero",
+    "The clearing on the left of the gravel road above Via Cavada, Tesero, the published start": "Lo spiazzo sulla sinistra della strada sterrata sopra via Cavada, Tesero, la partenza indicata",
+    "The inscriptions are fragile and centuries old: do not touch them, and keep your dog off the painted rocks.": "Le scritte sono fragili e vecchie di secoli: non toccarle e tieni il cane lontano dalle rocce dipinte.",
+    "The slope above Tesero is dry and sunny: on hot days go early and carry water for your dog.": "Il versante sopra Tesero è arido e soleggiato: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

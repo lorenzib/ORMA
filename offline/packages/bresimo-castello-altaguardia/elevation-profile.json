@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-castello-altaguardia",
+  "distanceKm": 4.4,
+  "ascentM": 250,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1016
+    },
+    {
+      "km": 0.1,
+      "elev": 999
+    },
+    {
+      "km": 0.3,
+      "elev": 1102
+    },
+    {
+      "km": 0.7,
+      "elev": 1118
+    },
+    {
+      "km": 1,
+      "elev": 1151
+    },
+    {
+      "km": 1.4,
+      "elev": 1208
+    },
+    {
+      "km": 1.7,
+      "elev": 1258
+    },
+    {
+      "km": 2,
+      "elev": 1328
+    },
+    {
+      "km": 2.1,
+      "elev": 1341
+    },
+    {
+      "km": 2.4,
+      "elev": 1248
+    },
+    {
+      "km": 2.6,
+      "elev": 1212
+    },
+    {
+      "km": 3,
+      "elev": 1182
+    },
+    {
+      "km": 3.3,
+      "elev": 1210
+    },
+    {
+      "km": 3.7,
+      "elev": 1124
+    },
+    {
+      "km": 4,
+      "elev": 1121
+    },
+    {
+      "km": 4.3,
+      "elev": 1022
+    },
+    {
+      "km": 4.4,
+      "elev": 1016
+    }
+  ]
+}
