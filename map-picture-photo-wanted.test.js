@@ -82,7 +82,7 @@ describe('a walk whose picture is not a real photo', () => {
 
   test('every page that decides it loads trail-photo-provenance.js first', () => {
     for (const [page, user] of [['index.html', 'collections-data.js'], ['index.html', 'trail-card-visual.js'],
-      ['collections.html', 'collections-data.js'], ['browse-trails.html', 'trail-card-visual.js'], ['saved.html', 'trail-card-visual.js']]) {
+      ['collections.html', 'collections-data.js'], ['saved.html', 'trail-card-visual.js']]) {
       const html = read(page);
       const at = html.indexOf('trail-photo-provenance.js?v=');
       expect([page, at]).not.toEqual([page, -1]);

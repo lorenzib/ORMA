@@ -77,10 +77,11 @@ describe('the pages', () => {
     expect(it).toContain('Di stagione · da giugno a ottobre');
   });
 
-  test('the trail list and the app show the tags', () => {
-    const list = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
-    expect(list).toContain('${seasonTags(t)}');
-    expect(list.indexOf('trail-season-words.js')).toBeGreaterThan(-1);
+  // The Trails page (browse-trails.html) was retired on 11 Dec 2026; its card tag check was removed.
+  test('the list loads the season words and the app shows the tags', () => {
+    const index = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
+    expect(index.indexOf('trail-season-words.js')).toBeGreaterThan(-1);
+    expect(index.indexOf('trail-season-words.js')).toBeLessThan(index.indexOf('<script src="script.js'));
     expect(fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8')).toContain("trail-season-tag--${chip.out ? 'out' : 'best'}");
   });
 });

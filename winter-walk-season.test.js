@@ -48,6 +48,8 @@ describe('winter walks are offered only in winter', () => {
       'winter-carezza-passeggiata-elisabetta',
       'winter-kreuth-schwarzentenn',
       'winter-maranza-valle-altafossa',
+      'winter-neukirchen-rechtegg-steineralm',
+      'winter-neukirchen-siggen-hopffeldboden',
       'winter-pozza-canto-acqua',
       'winter-steinegg-osservatorio',
       'winter-voels-voelser-weiher',

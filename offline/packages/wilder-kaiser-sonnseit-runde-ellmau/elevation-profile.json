@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-sonnseit-runde-ellmau",
+  "distanceKm": 13.5,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 797
+    },
+    {
+      "km": 1,
+      "elev": 817
+    },
+    {
+      "km": 2.1,
+      "elev": 859
+    },
+    {
+      "km": 3.1,
+      "elev": 914
+    },
+    {
+      "km": 4.1,
+      "elev": 1088
+    },
+    {
+      "km": 5.1,
+      "elev": 1140
+    },
+    {
+      "km": 6,
+      "elev": 1308
+    },
+    {
+      "km": 7,
+      "elev": 1181
+    },
+    {
+      "km": 8,
+      "elev": 1068
+    },
+    {
+      "km": 9,
+      "elev": 966
+    },
+    {
+      "km": 10.1,
+      "elev": 867
+    },
+    {
+      "km": 11.1,
+      "elev": 831
+    },
+    {
+      "km": 11.8,
+      "elev": 767
+    },
+    {
+      "km": 12.1,
+      "elev": 776
+    },
+    {
+      "km": 13.2,
+      "elev": 785
+    },
+    {
+      "km": 13.5,
+      "elev": 797
+    }
+  ]
+}

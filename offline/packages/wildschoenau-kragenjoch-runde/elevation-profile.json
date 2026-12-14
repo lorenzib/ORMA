@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-kragenjoch-runde",
+  "distanceKm": 7,
+  "ascentM": 504,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 944
+    },
+    {
+      "km": 0.5,
+      "elev": 1075
+    },
+    {
+      "km": 1.1,
+      "elev": 1154
+    },
+    {
+      "km": 1.6,
+      "elev": 1190
+    },
+    {
+      "km": 2.1,
+      "elev": 1274
+    },
+    {
+      "km": 2.6,
+      "elev": 1313
+    },
+    {
+      "km": 3,
+      "elev": 1382
+    },
+    {
+      "km": 3.1,
+      "elev": 1382
+    },
+    {
+      "km": 3.6,
+      "elev": 1278
+    },
+    {
+      "km": 4.2,
+      "elev": 1321
+    },
+    {
+      "km": 4.7,
+      "elev": 1315
+    },
+    {
+      "km": 5.2,
+      "elev": 1291
+    },
+    {
+      "km": 5.7,
+      "elev": 1202
+    },
+    {
+      "km": 6.3,
+      "elev": 1149
+    },
+    {
+      "km": 6.8,
+      "elev": 992
+    },
+    {
+      "km": 7,
+      "elev": 944
+    }
+  ]
+}

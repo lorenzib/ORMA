@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pedemonte-osmcai-599-sella-del-cavallo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 357,
+    "highestPointM": 820,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.909504,
+    "lng": 11.304698,
+    "label": "The car park at Ponte Rio Torto"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9130425,
+      "lng": 11.3040939,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Pedemonte asks for dogs on a lead in public places, and a muzzle on large dogs.",
+    "About 1.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella del Cavallo from Ponte Rio Torto": "Sella del Cavallo da Ponte Rio Torto",
+    "The car park at Ponte Rio Torto": "Il parcheggio del Ponte Rio Torto",
+    "Pedemonte asks for dogs on a lead in public places, and a muzzle on large dogs.": "Pedemonte chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
+    "About 1.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}
