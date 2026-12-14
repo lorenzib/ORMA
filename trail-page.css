@@ -1643,9 +1643,11 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-reasons .recommendation-know h4{font-size:15px;}
   .td2 .tp-reasons .recommendation-know h4 small{font-size:12.5px;}
   .td2 .tp-reasons .recommendation-how{display:none;}
-  /* The sum is in the main column; the score card keeps the score, the
-     verdict and the link to how ORMA scores. */
-  .td2 .td2-fit-shell .recommendation-breakdown>h3,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-sum,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-know,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-breakdown-note{display:none;}
+  /* The score card on a wide screen: the score and verdict lead, so the
+     "Why N%" title is not repeated; the sum itself shows, open. */
+  .td2 .td2-fit-shell .recommendation-breakdown>h3{display:none;}
+  .td2 .td2-fit-shell .recommendation-sum>li{font-size:13.5px;padding:8px 0;}
+  .td2 .td2-fit-shell .recommendation-sum-name small,.td2 .td2-fit-shell .recommendation-sum-name ul{font-size:12.5px;}
   .td2 .td2-fit-shell .recommendation-breakdown{margin-top:10px;}
   /* Score card: the score leads, Directions is the main button. */
   .td2 .td2-fit-shell .recommendation-head h2{gap:10px 14px;}
