@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brixen-tschiffernaun",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 504,
+    "highestPointM": 2222,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 46.880059,
+    "lng": 11.621338,
+    "label": "The Fane Alm car park above Vals, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze the pastures around the Stin and Tschiffernaun Alms in summer: keep your dog on a short lead near the herds and go round them calmly.",
+    "The forest road from the car park to the Fane Alm is busy with walkers and farm vehicles in summer: keep your dog close there.",
+    "OSM marks about 0.6 km of the path towards the Tschiffernaun Alm as a T2 mountain path: wear proper shoes and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Fane Alm car park to the Tschiffernaun Alm": "Dal parcheggio di Malga Fane alla malga Tschiffernaun",
+    "The Fane Alm car park above Vals, the published start": "Il parcheggio di Malga Fane sopra Valles, la partenza indicata",
+    "Cattle graze the pastures around the Stin and Tschiffernaun Alms in summer: keep your dog on a short lead near the herds and go round them calmly.": "In estate sui pascoli intorno alle malghe Stin e Tschiffernaun pascolano i bovini: vicino alle mandrie tieni il cane al guinzaglio corto e aggirale con calma.",
+    "The forest road from the car park to the Fane Alm is busy with walkers and farm vehicles in summer: keep your dog close there.": "La strada forestale dal parcheggio a Malga Fane in estate è frequentata da escursionisti e mezzi agricoli: lì tieni il cane vicino.",
+    "OSM marks about 0.6 km of the path towards the Tschiffernaun Alm as a T2 mountain path: wear proper shoes and keep your dog close.": "OSM classifica circa 0,6 km del sentiero verso la malga Tschiffernaun come sentiero di montagna T2: indossa scarpe adatte e tieni il cane vicino."
+  }
+}

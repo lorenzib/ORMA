@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-sat-o452b-baita-vesi",
+  "distanceKm": 4.8,
+  "ascentM": 606,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 912
+    },
+    {
+      "km": 0.4,
+      "elev": 960
+    },
+    {
+      "km": 0.7,
+      "elev": 1115
+    },
+    {
+      "km": 1.1,
+      "elev": 1096
+    },
+    {
+      "km": 1.5,
+      "elev": 1238
+    },
+    {
+      "km": 1.8,
+      "elev": 1346
+    },
+    {
+      "km": 2.2,
+      "elev": 1483
+    },
+    {
+      "km": 2.4,
+      "elev": 1511
+    },
+    {
+      "km": 2.5,
+      "elev": 1469
+    },
+    {
+      "km": 2.8,
+      "elev": 1382
+    },
+    {
+      "km": 3.2,
+      "elev": 1264
+    },
+    {
+      "km": 3.6,
+      "elev": 1124
+    },
+    {
+      "km": 3.9,
+      "elev": 1053
+    },
+    {
+      "km": 4.3,
+      "elev": 980
+    },
+    {
+      "km": 4.7,
+      "elev": 922
+    },
+    {
+      "km": 4.8,
+      "elev": 912
+    }
+  ]
+}

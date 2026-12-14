@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-i3-civitella-alfedena-barrea",
+  "distanceKm": 10.3,
+  "ascentM": 216,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1072
+    },
+    {
+      "km": 0.8,
+      "elev": 981
+    },
+    {
+      "km": 1.6,
+      "elev": 969
+    },
+    {
+      "km": 1.7,
+      "elev": 967
+    },
+    {
+      "km": 2.4,
+      "elev": 991
+    },
+    {
+      "km": 3.2,
+      "elev": 979
+    },
+    {
+      "km": 3.9,
+      "elev": 977
+    },
+    {
+      "km": 4.7,
+      "elev": 974
+    },
+    {
+      "km": 5.4,
+      "elev": 967
+    },
+    {
+      "km": 6.2,
+      "elev": 970
+    },
+    {
+      "km": 7,
+      "elev": 974
+    },
+    {
+      "km": 7.8,
+      "elev": 990
+    },
+    {
+      "km": 8.5,
+      "elev": 978
+    },
+    {
+      "km": 9.3,
+      "elev": 979
+    },
+    {
+      "km": 10.1,
+      "elev": 1045
+    },
+    {
+      "km": 10.3,
+      "elev": 1072
+    }
+  ]
+}

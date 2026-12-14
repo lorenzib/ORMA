@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plante-verconey-dessus",
+  "distanceKm": 2.7,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1658
+    },
+    {
+      "km": 0.2,
+      "elev": 1705
+    },
+    {
+      "km": 0.4,
+      "elev": 1737
+    },
+    {
+      "km": 0.6,
+      "elev": 1806
+    },
+    {
+      "km": 0.8,
+      "elev": 1848
+    },
+    {
+      "km": 1.1,
+      "elev": 1915
+    },
+    {
+      "km": 1.2,
+      "elev": 1945
+    },
+    {
+      "km": 1.3,
+      "elev": 1968
+    },
+    {
+      "km": 1.4,
+      "elev": 1945
+    },
+    {
+      "km": 1.7,
+      "elev": 1880
+    },
+    {
+      "km": 1.8,
+      "elev": 1848
+    },
+    {
+      "km": 2.1,
+      "elev": 1759
+    },
+    {
+      "km": 2.2,
+      "elev": 1737
+    },
+    {
+      "km": 2.4,
+      "elev": 1705
+    },
+    {
+      "km": 2.6,
+      "elev": 1663
+    },
+    {
+      "km": 2.7,
+      "elev": 1658
+    }
+  ]
+}

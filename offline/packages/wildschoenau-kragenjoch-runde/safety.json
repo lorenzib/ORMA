@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-kragenjoch-runde",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 504,
+    "highestPointM": 1382,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 21
+  },
+  "trailhead": {
+    "lat": 47.444041,
+    "lng": 12.04853,
+    "label": "The centre of Oberau in the Wildschönau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb to the Georgkapelle and the end of the way down are steep: take them slowly and keep your dog close.",
+    "Cows graze the alm pastures round the Achentalalm and the top in summer: keep your dog on a short lead and give the herd room.",
+    "The first stretch uses village and farm lanes with local traffic: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Kragenjoch from Oberau": "Il giro del Kragenjoch da Oberau",
+    "The centre of Oberau in the Wildschönau": "Il centro del paese di Oberau nella Wildschönau",
+    "The climb to the Georgkapelle and the end of the way down are steep: take them slowly and keep your dog close.": "La salita alla Georgkapelle e la fine della discesa sono ripide: vai con calma e tieni il cane vicino.",
+    "Cows graze the alm pastures round the Achentalalm and the top in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano attorno all’Achentalalm e in cima: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "The first stretch uses village and farm lanes with local traffic: keep your dog on a short lead there.": "Il primo tratto usa stradine di paese e dei masi con traffico locale: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-gimillan-tsavanis",
+  "distanceKm": 6.3,
+  "ascentM": 250,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1823
+    },
+    {
+      "km": 0.5,
+      "elev": 1854
+    },
+    {
+      "km": 1,
+      "elev": 1879
+    },
+    {
+      "km": 1.4,
+      "elev": 1881
+    },
+    {
+      "km": 1.9,
+      "elev": 1967
+    },
+    {
+      "km": 2.4,
+      "elev": 1958
+    },
+    {
+      "km": 2.9,
+      "elev": 1925
+    },
+    {
+      "km": 3.3,
+      "elev": 1928
+    },
+    {
+      "km": 3.7,
+      "elev": 1959
+    },
+    {
+      "km": 4.2,
+      "elev": 1939
+    },
+    {
+      "km": 4.4,
+      "elev": 1979
+    },
+    {
+      "km": 4.7,
+      "elev": 1878
+    },
+    {
+      "km": 5.2,
+      "elev": 1886
+    },
+    {
+      "km": 5.7,
+      "elev": 1881
+    },
+    {
+      "km": 6.1,
+      "elev": 1830
+    },
+    {
+      "km": 6.3,
+      "elev": 1823
+    }
+  ]
+}

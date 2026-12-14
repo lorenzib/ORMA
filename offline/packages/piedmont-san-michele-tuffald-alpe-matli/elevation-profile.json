@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-michele-tuffald-alpe-matli",
+  "distanceKm": 6,
+  "ascentM": 725,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1265
+    },
+    {
+      "km": 0.5,
+      "elev": 1349
+    },
+    {
+      "km": 0.9,
+      "elev": 1529
+    },
+    {
+      "km": 1.4,
+      "elev": 1587
+    },
+    {
+      "km": 1.8,
+      "elev": 1714
+    },
+    {
+      "km": 2.3,
+      "elev": 1841
+    },
+    {
+      "km": 2.7,
+      "elev": 1953
+    },
+    {
+      "km": 3,
+      "elev": 1995
+    },
+    {
+      "km": 3.1,
+      "elev": 1955
+    },
+    {
+      "km": 3.6,
+      "elev": 1881
+    },
+    {
+      "km": 4,
+      "elev": 1759
+    },
+    {
+      "km": 4.5,
+      "elev": 1623
+    },
+    {
+      "km": 5,
+      "elev": 1566
+    },
+    {
+      "km": 5.4,
+      "elev": 1385
+    },
+    {
+      "km": 5.9,
+      "elev": 1263
+    },
+    {
+      "km": 6,
+      "elev": 1265
+    }
+  ]
+}

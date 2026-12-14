@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-ayez-genevrey",
+  "distanceKm": 5.8,
+  "ascentM": 462,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1119
+    },
+    {
+      "km": 0.4,
+      "elev": 1207
+    },
+    {
+      "km": 0.9,
+      "elev": 1243
+    },
+    {
+      "km": 1.3,
+      "elev": 1326
+    },
+    {
+      "km": 1.8,
+      "elev": 1387
+    },
+    {
+      "km": 2.2,
+      "elev": 1468
+    },
+    {
+      "km": 2.7,
+      "elev": 1574
+    },
+    {
+      "km": 3,
+      "elev": 1549
+    },
+    {
+      "km": 3.1,
+      "elev": 1579
+    },
+    {
+      "km": 3.5,
+      "elev": 1484
+    },
+    {
+      "km": 3.9,
+      "elev": 1416
+    },
+    {
+      "km": 4.4,
+      "elev": 1347
+    },
+    {
+      "km": 4.8,
+      "elev": 1286
+    },
+    {
+      "km": 5.3,
+      "elev": 1228
+    },
+    {
+      "km": 5.7,
+      "elev": 1180
+    },
+    {
+      "km": 5.8,
+      "elev": 1119
+    }
+  ]
+}

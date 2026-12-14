@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli",
+  "distanceKm": 10.3,
+  "ascentM": 146,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 101
+    },
+    {
+      "km": 0.1,
+      "elev": 105
+    },
+    {
+      "km": 0.8,
+      "elev": 102
+    },
+    {
+      "km": 1.6,
+      "elev": 65
+    },
+    {
+      "km": 2.2,
+      "elev": 48
+    },
+    {
+      "km": 2.3,
+      "elev": 48
+    },
+    {
+      "km": 3.1,
+      "elev": 55
+    },
+    {
+      "km": 3.9,
+      "elev": 64
+    },
+    {
+      "km": 4.7,
+      "elev": 93
+    },
+    {
+      "km": 5.3,
+      "elev": 96
+    },
+    {
+      "km": 6.1,
+      "elev": 68
+    },
+    {
+      "km": 6.9,
+      "elev": 58
+    },
+    {
+      "km": 7.7,
+      "elev": 52
+    },
+    {
+      "km": 8.5,
+      "elev": 56
+    },
+    {
+      "km": 9.3,
+      "elev": 93
+    },
+    {
+      "km": 10,
+      "elev": 104
+    },
+    {
+      "km": 10.3,
+      "elev": 101
+    }
+  ]
+}

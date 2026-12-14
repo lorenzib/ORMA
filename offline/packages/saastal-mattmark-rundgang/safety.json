@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-mattmark-rundgang",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 57,
+    "highestPointM": 2268,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.04826,
+    "lng": 7.954989,
+    "label": "The car park at the Mattmark dam"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk is at 2,200 m with no shade: watch your dog for heat and sun on clear days.",
+    "Sheep or cattle may graze round the Distelalp in summer: Valais law asks for a lead near livestock.",
+    "Mountain bikes and joggers use the shore track: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Mattmark lake": "Il giro del lago di Mattmark",
+    "The car park at the Mattmark dam": "Il parcheggio alla diga di Mattmark",
+    "The walk is at 2,200 m with no shade: watch your dog for heat and sun on clear days.": "Il giro è a 2.200 m senza ombra: controlla il cane per caldo e sole nelle giornate limpide.",
+    "Sheep or cattle may graze round the Distelalp in summer: Valais law asks for a lead near livestock.": "D’estate pecore o mucche possono pascolare attorno alla Distelalp: la legge vallesana chiede il guinzaglio vicino al bestiame.",
+    "Mountain bikes and joggers use the shore track: keep your dog close.": "Mountain bike e chi corre usano la strada lungo la riva: tieni il cane vicino."
+  }
+}

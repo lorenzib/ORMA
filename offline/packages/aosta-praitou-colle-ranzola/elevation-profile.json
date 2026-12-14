@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-praitou-colle-ranzola",
+  "distanceKm": 6.7,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1877
+    },
+    {
+      "km": 0.5,
+      "elev": 1882
+    },
+    {
+      "km": 1.1,
+      "elev": 1908
+    },
+    {
+      "km": 1.6,
+      "elev": 1923
+    },
+    {
+      "km": 2,
+      "elev": 1971
+    },
+    {
+      "km": 2.6,
+      "elev": 2031
+    },
+    {
+      "km": 3.1,
+      "elev": 2103
+    },
+    {
+      "km": 3.3,
+      "elev": 2147
+    },
+    {
+      "km": 3.5,
+      "elev": 2147
+    },
+    {
+      "km": 4,
+      "elev": 2053
+    },
+    {
+      "km": 4.5,
+      "elev": 1997
+    },
+    {
+      "km": 5,
+      "elev": 1934
+    },
+    {
+      "km": 5.5,
+      "elev": 1903
+    },
+    {
+      "km": 6.2,
+      "elev": 1887
+    },
+    {
+      "km": 6.6,
+      "elev": 1887
+    },
+    {
+      "km": 6.7,
+      "elev": 1877
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-jouvenceaux-tachier",
+  "distanceKm": 11.7,
+  "ascentM": 668,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1374
+    },
+    {
+      "km": 0.9,
+      "elev": 1334
+    },
+    {
+      "km": 1.8,
+      "elev": 1371
+    },
+    {
+      "km": 2.7,
+      "elev": 1443
+    },
+    {
+      "km": 3.6,
+      "elev": 1601
+    },
+    {
+      "km": 4.3,
+      "elev": 1793
+    },
+    {
+      "km": 4.5,
+      "elev": 1822
+    },
+    {
+      "km": 5.2,
+      "elev": 1758
+    },
+    {
+      "km": 6.1,
+      "elev": 1692
+    },
+    {
+      "km": 7,
+      "elev": 1791
+    },
+    {
+      "km": 7.9,
+      "elev": 1669
+    },
+    {
+      "km": 8.8,
+      "elev": 1471
+    },
+    {
+      "km": 9.7,
+      "elev": 1358
+    },
+    {
+      "km": 10.5,
+      "elev": 1335
+    },
+    {
+      "km": 10.7,
+      "elev": 1323
+    },
+    {
+      "km": 11.4,
+      "elev": 1353
+    },
+    {
+      "km": 11.7,
+      "elev": 1374
+    }
+  ]
+}

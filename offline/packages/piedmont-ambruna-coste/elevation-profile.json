@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ambruna-coste",
+  "distanceKm": 4.8,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 498
+    },
+    {
+      "km": 0.4,
+      "elev": 567
+    },
+    {
+      "km": 0.7,
+      "elev": 634
+    },
+    {
+      "km": 1.1,
+      "elev": 669
+    },
+    {
+      "km": 1.5,
+      "elev": 697
+    },
+    {
+      "km": 1.8,
+      "elev": 776
+    },
+    {
+      "km": 2.2,
+      "elev": 828
+    },
+    {
+      "km": 2.5,
+      "elev": 827
+    },
+    {
+      "km": 2.6,
+      "elev": 828
+    },
+    {
+      "km": 2.8,
+      "elev": 788
+    },
+    {
+      "km": 3.2,
+      "elev": 728
+    },
+    {
+      "km": 3.6,
+      "elev": 709
+    },
+    {
+      "km": 3.9,
+      "elev": 665
+    },
+    {
+      "km": 4.3,
+      "elev": 581
+    },
+    {
+      "km": 4.6,
+      "elev": 512
+    },
+    {
+      "km": 4.8,
+      "elev": 498
+    }
+  ]
+}

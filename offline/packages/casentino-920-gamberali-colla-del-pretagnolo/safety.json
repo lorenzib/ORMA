@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-920-gamberali-colla-del-pretagnolo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.7,
+    "ascentM": 602,
+    "highestPointM": 1092,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 39
+  },
+  "trailhead": {
+    "lat": 43.910002,
+    "lng": 11.649644,
+    "label": "The hamlet of Gamberali above San Godenzo, where CAI path 920 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 560 m: carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Gamberali above San Godenzo up CAI path 920 past Casale to the Colla del Pretagnolo": "Da Gamberali alla Colla del Pretagnolo, sentiero CAI 920",
+    "The hamlet of Gamberali above San Godenzo, where CAI path 920 starts": "La frazione di Gamberali sopra San Godenzo, dove parte il sentiero CAI 920",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steady climb of about 560 m: carry water for your dog.": "Una salita costante di circa 560 m: porta acqua per il cane."
+  }
+}

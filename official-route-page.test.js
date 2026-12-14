@@ -45,7 +45,11 @@ describe('a route with no number is not a route with no identity',()=>{
     const {routeSourceReady}=require('./backoffice/workflows/run-trail-specialist');
     const {loadProductionTrails}=require('./scripts/load-production-trails');
     const trails=loadProductionTrails(require('path').resolve(__dirname));
-    const ready=trails.filter(routeSourceReady);
+    // Owner call 10 Dec: a walk whose own source page is the OSM route relation
+    // has no route page to cite; its other https links are dog-rule pages.
+    const osmRelationWalk=item=>item.source==='board-line'&&
+      /openstreetmap\.org\/relation\//.test(String(item.sourceUrl||''));
+    const ready=trails.filter(routeSourceReady).filter(item=>!osmRelationWalk(item));
     const citingRelation=ready.filter(item=>
       /waymarkedtrails|openstreetmap/i.test(String(item.routeNumberSource?.url||'')));
     expect(ready.length).toBeGreaterThan(40);

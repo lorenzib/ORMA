@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sover-sat-e469-baita-monte-pat",
+  "distanceKm": 7.7,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1128
+    },
+    {
+      "km": 0.6,
+      "elev": 1189
+    },
+    {
+      "km": 1.2,
+      "elev": 1234
+    },
+    {
+      "km": 1.8,
+      "elev": 1300
+    },
+    {
+      "km": 2.4,
+      "elev": 1384
+    },
+    {
+      "km": 2.9,
+      "elev": 1421
+    },
+    {
+      "km": 3.5,
+      "elev": 1490
+    },
+    {
+      "km": 3.8,
+      "elev": 1500
+    },
+    {
+      "km": 4,
+      "elev": 1499
+    },
+    {
+      "km": 4.6,
+      "elev": 1439
+    },
+    {
+      "km": 5.2,
+      "elev": 1404
+    },
+    {
+      "km": 5.8,
+      "elev": 1325
+    },
+    {
+      "km": 6.4,
+      "elev": 1245
+    },
+    {
+      "km": 7,
+      "elev": 1211
+    },
+    {
+      "km": 7.6,
+      "elev": 1142
+    },
+    {
+      "km": 7.7,
+      "elev": 1128
+    }
+  ]
+}

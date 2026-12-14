@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-serre-shafaou-cappella-di-san-clemente",
+  "distanceKm": 5.8,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1794
+    },
+    {
+      "km": 0.5,
+      "elev": 1791
+    },
+    {
+      "km": 0.9,
+      "elev": 1728
+    },
+    {
+      "km": 1.3,
+      "elev": 1697
+    },
+    {
+      "km": 1.8,
+      "elev": 1588
+    },
+    {
+      "km": 2.2,
+      "elev": 1475
+    },
+    {
+      "km": 2.7,
+      "elev": 1355
+    },
+    {
+      "km": 3,
+      "elev": 1239
+    },
+    {
+      "km": 3.5,
+      "elev": 1447
+    },
+    {
+      "km": 3.9,
+      "elev": 1583
+    },
+    {
+      "km": 4.4,
+      "elev": 1660
+    },
+    {
+      "km": 4.8,
+      "elev": 1721
+    },
+    {
+      "km": 5.3,
+      "elev": 1778
+    },
+    {
+      "km": 5.5,
+      "elev": 1809
+    },
+    {
+      "km": 5.7,
+      "elev": 1788
+    },
+    {
+      "km": 5.8,
+      "elev": 1794
+    }
+  ]
+}

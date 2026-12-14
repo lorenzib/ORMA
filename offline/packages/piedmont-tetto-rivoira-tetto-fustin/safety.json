@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-rivoira-tetto-fustin",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 262,
+    "highestPointM": 1177,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.221802,
+    "lng": 7.528618,
+    "label": "Tetto Rivoira, Vernante, where waymarked path L31A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tetto Fustin from Tetto Rivoira": "Dal Tetto Rivoira al Tetto Fustin",
+    "Tetto Rivoira, Vernante, where waymarked path L31A starts": "Tetto Rivoira, Vernante, dove parte il sentiero L31A",
+    "About 1.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

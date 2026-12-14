@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e403a-sella-di-val-mistai",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 321,
+    "highestPointM": 1032,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 46.090652,
+    "lng": 11.164772,
+    "label": "The car park at Ristorante Campel"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Trento asks for dogs on a lead in places open to the public.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella di Val Mistai from Ristorante Campel": "Sella di Val Mistai da Ristorante Campel",
+    "The car park at Ristorante Campel": "Il parcheggio di Ristorante Campel",
+    "Trento asks for dogs on a lead in places open to the public.": "Trento chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

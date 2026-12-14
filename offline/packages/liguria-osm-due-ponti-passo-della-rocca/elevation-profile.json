@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-due-ponti-passo-della-rocca",
+  "distanceKm": 11.3,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 617
+    },
+    {
+      "km": 0.9,
+      "elev": 772
+    },
+    {
+      "km": 1.7,
+      "elev": 784
+    },
+    {
+      "km": 2.6,
+      "elev": 883
+    },
+    {
+      "km": 3.4,
+      "elev": 982
+    },
+    {
+      "km": 4.3,
+      "elev": 1094
+    },
+    {
+      "km": 5.2,
+      "elev": 1178
+    },
+    {
+      "km": 5.7,
+      "elev": 1236
+    },
+    {
+      "km": 5.9,
+      "elev": 1197
+    },
+    {
+      "km": 6.7,
+      "elev": 1104
+    },
+    {
+      "km": 7.6,
+      "elev": 993
+    },
+    {
+      "km": 8.5,
+      "elev": 926
+    },
+    {
+      "km": 9.3,
+      "elev": 808
+    },
+    {
+      "km": 10.2,
+      "elev": 808
+    },
+    {
+      "km": 11,
+      "elev": 659
+    },
+    {
+      "km": 11.3,
+      "elev": 617
+    }
+  ]
+}

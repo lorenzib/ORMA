@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-larieto",
+  "distanceKm": 5.2,
+  "ascentM": 396,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 897
+    },
+    {
+      "km": 0.4,
+      "elev": 942
+    },
+    {
+      "km": 0.8,
+      "elev": 1049
+    },
+    {
+      "km": 1.2,
+      "elev": 1120
+    },
+    {
+      "km": 1.6,
+      "elev": 1147
+    },
+    {
+      "km": 2,
+      "elev": 1259
+    },
+    {
+      "km": 2.4,
+      "elev": 1306
+    },
+    {
+      "km": 2.7,
+      "elev": 1325
+    },
+    {
+      "km": 2.9,
+      "elev": 1331
+    },
+    {
+      "km": 3.1,
+      "elev": 1266
+    },
+    {
+      "km": 3.5,
+      "elev": 1147
+    },
+    {
+      "km": 3.9,
+      "elev": 1122
+    },
+    {
+      "km": 4.3,
+      "elev": 1044
+    },
+    {
+      "km": 4.7,
+      "elev": 969
+    },
+    {
+      "km": 5.1,
+      "elev": 914
+    },
+    {
+      "km": 5.2,
+      "elev": 897
+    }
+  ]
+}
