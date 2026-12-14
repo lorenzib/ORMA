@@ -1,0 +1,15 @@
+// lombardy-alpe-di-crinco-rifugio-bugone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Alpe di Crinco along across open slopes and pastures past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone, and back the same way": "il sentiero segnato dall’Alpe di Crinco su pendii aperti e pascoli passando per Colma Murelli, Rifugio Murelli, Phende Ling e Colma del Bugone fino al Rifugio Bugone, e ritorno per la stessa via",
+  "The waymarked path from Alpe di Crinco along across open slopes and pastures past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone, and back the same way: 5.6 km there and back with 141 m of climb, about 1 h 45.": "Il sentiero segnato dall’Alpe di Crinco su pendii aperti e pascoli passando per Colma Murelli, Rifugio Murelli, Phende Ling e Colma del Bugone fino al Rifugio Bugone, e ritorno per la stessa via: 5,6 km andata e ritorno con 141 m di dislivello, circa 1 h 45.",
+  "Start at Alpe di Crinco: 2.8 km and about 29 m up to Rifugio Bugone, then the same way back, about 1 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dall’Alpe di Crinco: 2,8 km e circa 29 m di salita fino al Rifugio Bugone, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Alpe di Crinco, Carate Urio, where the waymarked path starts": "Alpe di Crinco, Carate Urio, dove parte il sentiero segnato",
+  "Route map of Rifugio Bugone from Alpe di Crinco: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Crinco al Rifugio Bugone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Alpe di Crinco (Carate Urio), at about 1,182 m. The red and white signs for the waymarked path start here.": "Parti dall’Alpe di Crinco (Carate Urio), a circa 1.182 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Colma Murelli, Rifugio Murelli, Phende Ling and Colma del Bugone to Rifugio Bugone. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Colma Murelli, Rifugio Murelli, Phende Ling e Colma del Bugone fino al Rifugio Bugone. Torna per la stessa via.",
+  "The waymarked path signs at Alpe di Crinco; Colma Murelli; Rifugio Murelli; Phende Ling; Colma del Bugone; Rifugio Bugone; back the same way.": "Segnavia del sentiero segnato all’Alpe di Crinco; Colma Murelli; Rifugio Murelli; Phende Ling; Colma del Bugone; Rifugio Bugone; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

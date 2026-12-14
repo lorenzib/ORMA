@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "il-val-sanguigno-rifugio-gianpace",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 360,
+    "highestPointM": 1399,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 45.975058,
+    "lng": 9.898752,
+    "label": "The car park of the Aviasco power station (Centrale Enel) above Valgoglio, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Almost the whole way, about 2.6 km each way, is mountain path (T2 on OSM) with steep stretches: keep your dog close on the way down.",
+    "The path runs beside the Sanguigno stream and its pools: keep your dog away from the fast water and the falls.",
+    "Wet roots and stones are slippery after rain.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Sanguigno to the Rifugio Gianpace": "La Val Sanguigno fino al Rifugio Gianpace",
+    "The car park of the Aviasco power station (Centrale Enel) above Valgoglio, the published start": "Il parcheggio della centrale di Aviasco (Centrale Enel) sopra Valgoglio, la partenza indicata",
+    "Almost the whole way, about 2.6 km each way, is mountain path (T2 on OSM) with steep stretches: keep your dog close on the way down.": "Quasi tutto il percorso, circa 2,6 km per senso, è sentiero di montagna (T2 su OSM) con tratti ripidi: tieni il cane vicino in discesa.",
+    "The path runs beside the Sanguigno stream and its pools: keep your dog away from the fast water and the falls.": "Il sentiero corre accanto al torrente Sanguigno e alle sue pozze: tieni il cane lontano dall’acqua impetuosa e dalle cascate.",
+    "Wet roots and stones are slippery after rain.": "Radici e sassi bagnati sono scivolosi dopo la pioggia."
+  }
+}

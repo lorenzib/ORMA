@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mecca-marsaglia",
+  "distanceKm": 12.2,
+  "ascentM": 647,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 928
+    },
+    {
+      "km": 0.9,
+      "elev": 1157
+    },
+    {
+      "km": 1.9,
+      "elev": 1265
+    },
+    {
+      "km": 2.8,
+      "elev": 1310
+    },
+    {
+      "km": 3.7,
+      "elev": 1329
+    },
+    {
+      "km": 4.6,
+      "elev": 1380
+    },
+    {
+      "km": 5.5,
+      "elev": 1371
+    },
+    {
+      "km": 6.3,
+      "elev": 1326
+    },
+    {
+      "km": 7.3,
+      "elev": 1380
+    },
+    {
+      "km": 7.6,
+      "elev": 1382
+    },
+    {
+      "km": 8.2,
+      "elev": 1356
+    },
+    {
+      "km": 9.1,
+      "elev": 1315
+    },
+    {
+      "km": 10,
+      "elev": 1285
+    },
+    {
+      "km": 11,
+      "elev": 1198
+    },
+    {
+      "km": 11.9,
+      "elev": 978
+    },
+    {
+      "km": 12.2,
+      "elev": 928
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetti-fresa-rialpo-col-del-bal",
+  "distanceKm": 3.9,
+  "ascentM": 450,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 801
+    },
+    {
+      "km": 0.3,
+      "elev": 849
+    },
+    {
+      "km": 0.6,
+      "elev": 922
+    },
+    {
+      "km": 0.9,
+      "elev": 1015
+    },
+    {
+      "km": 1.2,
+      "elev": 1043
+    },
+    {
+      "km": 1.5,
+      "elev": 1104
+    },
+    {
+      "km": 1.8,
+      "elev": 1220
+    },
+    {
+      "km": 1.9,
+      "elev": 1253
+    },
+    {
+      "km": 2,
+      "elev": 1252
+    },
+    {
+      "km": 2.3,
+      "elev": 1137
+    },
+    {
+      "km": 2.6,
+      "elev": 1049
+    },
+    {
+      "km": 2.9,
+      "elev": 1025
+    },
+    {
+      "km": 3.2,
+      "elev": 941
+    },
+    {
+      "km": 3.5,
+      "elev": 868
+    },
+    {
+      "km": 3.8,
+      "elev": 821
+    },
+    {
+      "km": 3.9,
+      "elev": 801
+    }
+  ]
+}

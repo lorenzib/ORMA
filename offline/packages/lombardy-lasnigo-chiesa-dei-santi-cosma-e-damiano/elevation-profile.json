@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-lasnigo-chiesa-dei-santi-cosma-e-damiano",
+  "distanceKm": 6.9,
+  "ascentM": 392,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 539
+    },
+    {
+      "km": 0.5,
+      "elev": 642
+    },
+    {
+      "km": 1.1,
+      "elev": 716
+    },
+    {
+      "km": 1.6,
+      "elev": 787
+    },
+    {
+      "km": 1.8,
+      "elev": 791
+    },
+    {
+      "km": 2.1,
+      "elev": 760
+    },
+    {
+      "km": 2.6,
+      "elev": 707
+    },
+    {
+      "km": 3.2,
+      "elev": 659
+    },
+    {
+      "km": 3.7,
+      "elev": 661
+    },
+    {
+      "km": 4.2,
+      "elev": 699
+    },
+    {
+      "km": 4.7,
+      "elev": 762
+    },
+    {
+      "km": 5.3,
+      "elev": 788
+    },
+    {
+      "km": 5.8,
+      "elev": 725
+    },
+    {
+      "km": 6.3,
+      "elev": 648
+    },
+    {
+      "km": 6.8,
+      "elev": 547
+    },
+    {
+      "km": 6.9,
+      "elev": 539
+    }
+  ]
+}

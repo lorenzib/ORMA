@@ -1,0 +1,17 @@
+// prato-carnico-osmcai-201-rifugio-de-gasperi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 201 from Pian di Casa in the Carnia, up through woods and open meadows, past Cavernetta di Clap Grande, to Rifugio de Gasperi, and back the same way": "il sentiero CAI 201 dal Pian di Casa in Carnia, su tra boschi e prati aperti, oltre Cavernetta di Clap Grande, fino al Rifugio de Gasperi, e ritorno per la stessa via",
+  "CAI path 201 from Pian di Casa through woods and open meadows, past Cavernetta di Clap Grande, to Rifugio de Gasperi at about 1,750 m: 5.8 km there and back with 551 m of climb, about 3 h 40.": "Il sentiero CAI 201 dal Pian di Casa tra boschi e prati aperti, oltre Cavernetta di Clap Grande, fino al Rifugio de Gasperi a circa 1.750 m: 5,8 km andata e ritorno con 551 m di dislivello, circa 3 h 40.",
+  "Start at Pian di Casa: 2.9 km and about 522 m of climbing to Rifugio de Gasperi, then the same way back, about 3 h 40 in all, measured by ORMA.": "Parti dal Pian di Casa: 2,9 km e circa 522 m di salita fino al Rifugio de Gasperi, poi ritorno per la stessa via, circa 3 h 40 in tutto, misurate da ORMA.",
+  "Prato Carnico asks for dogs on a lead in public places, and a muzzle on medium and large dogs": "Prato Carnico chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia",
+  "About 5.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 5,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
+  "The car park at Pian di Casa": "Il parcheggio del Pian di Casa",
+  "Route map of Rifugio de Gasperi from Pian di Casa: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio de Gasperi da Pian di Casa: il tracciato e la salita, disegnati da ORMA",
+  "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+  "Start at the car park at Pian di Casa (about 1,257 m), where CAI path 201 begins.": "Parti dal parcheggio del Pian di Casa (circa 1.257 m), dove inizia il sentiero CAI 201.",
+  "Follow the red and white signs for CAI path 201 towards Rifugio de Gasperi. On the way the path passes Cavernetta di Clap Grande after about 2.4 km. It reaches Rifugio de Gasperi (about 1,750 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 201 in direzione del Rifugio de Gasperi. Lungo il percorso il sentiero passa per Cavernetta di Clap Grande dopo circa 2,4 km. Arriva al Rifugio de Gasperi (circa 1.750 m) dopo 2,9 km. Torna per la stessa via.",
+  "CAI 201 signs from Pian di Casa; past Cavernetta di Clap Grande; on to Rifugio de Gasperi; back the same way.": "Segnavia CAI 201 dal Pian di Casa; oltre Cavernetta di Clap Grande; fino al Rifugio de Gasperi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

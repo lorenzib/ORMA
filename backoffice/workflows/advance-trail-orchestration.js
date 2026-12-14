@@ -178,9 +178,13 @@ async function orchestrationJobs(store,state){
 
 
 const GATE_STATES=Object.freeze({'geometry-human-gate':'geometry-approval','dossier-human-gate':'dossier-approval'});
-// A review item embeds the full specialist evidence, and Firestore caps a document
-// at 1 MiB. Restoring every stranded trail at once overflowed it and failed the
-// whole worker pass, so restoration fills the remaining room and stops.
+// A review item embeds the full specialist evidence until the queue is fitted on
+// write. Restoring every stranded trail at once once overflowed a 1 MiB document
+// and failed the whole worker pass, so one pass restores at most this many bytes
+// of reviews and the next pass carries on. It counts only what this pass adds:
+// measured against the whole queue, as it was until 14 December 2026, a queue
+// past 800 KB -- about 350 waiting reviews -- could never restore anything again.
+// The queue itself has no whole-catalogue ceiling now; the store pages it.
 const REVIEW_QUEUE_SAFE_BYTES=800000;
 const RESOLVED_REVIEWS_KEPT=25;
 
@@ -210,6 +214,7 @@ async function restoreMissingGateReviews(store,state,queue,at,jobs=[]){
   const live=new Set((queue.items||[]).filter(item=>item.state==='awaiting-human')
     .map(item=>String(item.trailId||item.candidateId)));
   const restored=[];
+  let restoredBytes=0;
   for(const trail of state.trails||[]){
     if(!String(trail.state||'').endsWith('-human-gate'))continue;
     if(live.has(String(trail.trailId))||live.has(String(trail.candidateId)))continue;
@@ -249,9 +254,10 @@ async function restoreMissingGateReviews(store,state,queue,at,jobs=[]){
       claimResolution:resolutionLedger(trail),restoredAt:at,
       allowedActions:gateType==='agent-failure'?['request-revision','reject']:['approve','request-revision','reject'],
       publicMutationAllowed:false};
-    const next=[...(queue.items||[]),item];
-    if(Buffer.byteLength(JSON.stringify({...queue,items:next}),'utf8')>REVIEW_QUEUE_SAFE_BYTES)break;
-    queue.items=next;
+    const bytes=Buffer.byteLength(JSON.stringify(item),'utf8');
+    if(restoredBytes+bytes>REVIEW_QUEUE_SAFE_BYTES)break;
+    restoredBytes+=bytes;
+    queue.items=[...(queue.items||[]),item];
     restored.push(trail.trailId);
   }
   return restored;

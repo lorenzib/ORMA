@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-civiglio-santuario-di-santa-rita",
+  "distanceKm": 6.8,
+  "ascentM": 373,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 626
+    },
+    {
+      "km": 0.1,
+      "elev": 619
+    },
+    {
+      "km": 0.5,
+      "elev": 660
+    },
+    {
+      "km": 1,
+      "elev": 720
+    },
+    {
+      "km": 1.6,
+      "elev": 772
+    },
+    {
+      "km": 2.1,
+      "elev": 823
+    },
+    {
+      "km": 2.6,
+      "elev": 910
+    },
+    {
+      "km": 3,
+      "elev": 980
+    },
+    {
+      "km": 3.1,
+      "elev": 974
+    },
+    {
+      "km": 3.6,
+      "elev": 975
+    },
+    {
+      "km": 4.2,
+      "elev": 923
+    },
+    {
+      "km": 4.7,
+      "elev": 823
+    },
+    {
+      "km": 5.2,
+      "elev": 773
+    },
+    {
+      "km": 5.7,
+      "elev": 736
+    },
+    {
+      "km": 6.2,
+      "elev": 670
+    },
+    {
+      "km": 6.8,
+      "elev": 622
+    }
+  ]
+}

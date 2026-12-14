@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fe-gere-di-sopra",
+  "distanceKm": 8.4,
+  "ascentM": 239,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 895
+    },
+    {
+      "km": 0.6,
+      "elev": 900
+    },
+    {
+      "km": 1.3,
+      "elev": 956
+    },
+    {
+      "km": 1.9,
+      "elev": 987
+    },
+    {
+      "km": 2.6,
+      "elev": 1006
+    },
+    {
+      "km": 3.2,
+      "elev": 1032
+    },
+    {
+      "km": 3.9,
+      "elev": 1051
+    },
+    {
+      "km": 4.4,
+      "elev": 1074
+    },
+    {
+      "km": 5,
+      "elev": 1035
+    },
+    {
+      "km": 5.7,
+      "elev": 1013
+    },
+    {
+      "km": 6.3,
+      "elev": 993
+    },
+    {
+      "km": 6.9,
+      "elev": 983
+    },
+    {
+      "km": 7.6,
+      "elev": 919
+    },
+    {
+      "km": 8.2,
+      "elev": 910
+    },
+    {
+      "km": 8.4,
+      "elev": 895
+    }
+  ]
+}

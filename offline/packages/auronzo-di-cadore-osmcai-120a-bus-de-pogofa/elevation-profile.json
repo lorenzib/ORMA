@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-di-cadore-osmcai-120a-bus-de-pogofa",
+  "distanceKm": 7.6,
+  "ascentM": 414,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1754
+    },
+    {
+      "km": 0.6,
+      "elev": 1838
+    },
+    {
+      "km": 1.2,
+      "elev": 1910
+    },
+    {
+      "km": 1.8,
+      "elev": 1998
+    },
+    {
+      "km": 2.2,
+      "elev": 2054
+    },
+    {
+      "km": 2.4,
+      "elev": 2029
+    },
+    {
+      "km": 2.9,
+      "elev": 2022
+    },
+    {
+      "km": 3.5,
+      "elev": 1973
+    },
+    {
+      "km": 4,
+      "elev": 1970
+    },
+    {
+      "km": 4.6,
+      "elev": 2002
+    },
+    {
+      "km": 5.1,
+      "elev": 2035
+    },
+    {
+      "km": 5.7,
+      "elev": 2017
+    },
+    {
+      "km": 6.3,
+      "elev": 1940
+    },
+    {
+      "km": 6.9,
+      "elev": 1867
+    },
+    {
+      "km": 7.5,
+      "elev": 1776
+    },
+    {
+      "km": 7.6,
+      "elev": 1754
+    }
+  ]
+}

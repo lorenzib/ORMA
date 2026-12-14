@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pedemonte-osmcai-599-sella-del-cavallo",
+  "distanceKm": 5.1,
+  "ascentM": 357,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 462
+    },
+    {
+      "km": 0.4,
+      "elev": 513
+    },
+    {
+      "km": 0.8,
+      "elev": 585
+    },
+    {
+      "km": 1.2,
+      "elev": 640
+    },
+    {
+      "km": 1.6,
+      "elev": 646
+    },
+    {
+      "km": 2,
+      "elev": 713
+    },
+    {
+      "km": 2.4,
+      "elev": 777
+    },
+    {
+      "km": 2.6,
+      "elev": 820
+    },
+    {
+      "km": 2.7,
+      "elev": 792
+    },
+    {
+      "km": 3,
+      "elev": 723
+    },
+    {
+      "km": 3.4,
+      "elev": 670
+    },
+    {
+      "km": 3.8,
+      "elev": 637
+    },
+    {
+      "km": 4.2,
+      "elev": 588
+    },
+    {
+      "km": 4.6,
+      "elev": 521
+    },
+    {
+      "km": 5,
+      "elev": 468
+    },
+    {
+      "km": 5.1,
+      "elev": 462
+    }
+  ]
+}
