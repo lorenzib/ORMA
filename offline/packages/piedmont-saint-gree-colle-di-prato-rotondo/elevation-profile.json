@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-saint-gree-colle-di-prato-rotondo",
+  "distanceKm": 12.4,
+  "ascentM": 604,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1017
+    },
+    {
+      "km": 0.9,
+      "elev": 1104
+    },
+    {
+      "km": 1.9,
+      "elev": 1210
+    },
+    {
+      "km": 2.8,
+      "elev": 1348
+    },
+    {
+      "km": 3.8,
+      "elev": 1479
+    },
+    {
+      "km": 4.7,
+      "elev": 1557
+    },
+    {
+      "km": 5.7,
+      "elev": 1509
+    },
+    {
+      "km": 6.5,
+      "elev": 1498
+    },
+    {
+      "km": 7.4,
+      "elev": 1556
+    },
+    {
+      "km": 7.7,
+      "elev": 1557
+    },
+    {
+      "km": 8.3,
+      "elev": 1518
+    },
+    {
+      "km": 9.3,
+      "elev": 1387
+    },
+    {
+      "km": 10.2,
+      "elev": 1268
+    },
+    {
+      "km": 11.2,
+      "elev": 1125
+    },
+    {
+      "km": 12.1,
+      "elev": 1053
+    },
+    {
+      "km": 12.4,
+      "elev": 1017
+    }
+  ]
+}

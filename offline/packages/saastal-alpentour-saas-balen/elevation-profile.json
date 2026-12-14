@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-alpentour-saas-balen",
+  "distanceKm": 10.2,
+  "ascentM": 784,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1489
+    },
+    {
+      "km": 0.8,
+      "elev": 1540
+    },
+    {
+      "km": 1.6,
+      "elev": 1663
+    },
+    {
+      "km": 2.4,
+      "elev": 1831
+    },
+    {
+      "km": 3.1,
+      "elev": 1969
+    },
+    {
+      "km": 3.9,
+      "elev": 2139
+    },
+    {
+      "km": 4.7,
+      "elev": 2222
+    },
+    {
+      "km": 5.5,
+      "elev": 2248
+    },
+    {
+      "km": 5.6,
+      "elev": 2264
+    },
+    {
+      "km": 6.2,
+      "elev": 2144
+    },
+    {
+      "km": 7,
+      "elev": 2084
+    },
+    {
+      "km": 7.8,
+      "elev": 1946
+    },
+    {
+      "km": 8.6,
+      "elev": 1788
+    },
+    {
+      "km": 9.4,
+      "elev": 1599
+    },
+    {
+      "km": 10.1,
+      "elev": 1493
+    },
+    {
+      "km": 10.2,
+      "elev": 1489
+    }
+  ]
+}

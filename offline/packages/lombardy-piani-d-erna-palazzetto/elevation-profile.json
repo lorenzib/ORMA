@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piani-d-erna-palazzetto",
+  "distanceKm": 2.4,
+  "ascentM": 354,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1314
+    },
+    {
+      "km": 0.2,
+      "elev": 1298
+    },
+    {
+      "km": 0.4,
+      "elev": 1247
+    },
+    {
+      "km": 0.6,
+      "elev": 1167
+    },
+    {
+      "km": 0.7,
+      "elev": 1098
+    },
+    {
+      "km": 0.9,
+      "elev": 1039
+    },
+    {
+      "km": 1.1,
+      "elev": 975
+    },
+    {
+      "km": 1.2,
+      "elev": 956
+    },
+    {
+      "km": 1.3,
+      "elev": 985
+    },
+    {
+      "km": 1.5,
+      "elev": 1038
+    },
+    {
+      "km": 1.7,
+      "elev": 1124
+    },
+    {
+      "km": 1.9,
+      "elev": 1201
+    },
+    {
+      "km": 2,
+      "elev": 1266
+    },
+    {
+      "km": 2.2,
+      "elev": 1297
+    },
+    {
+      "km": 2.4,
+      "elev": 1315
+    }
+  ]
+}
