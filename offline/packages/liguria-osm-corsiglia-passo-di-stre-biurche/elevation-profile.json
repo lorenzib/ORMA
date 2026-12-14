@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-corsiglia-passo-di-stre-biurche",
+  "distanceKm": 8.2,
+  "ascentM": 563,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 560
+    },
+    {
+      "km": 0.6,
+      "elev": 676
+    },
+    {
+      "km": 1.3,
+      "elev": 765
+    },
+    {
+      "km": 1.9,
+      "elev": 847
+    },
+    {
+      "km": 2.5,
+      "elev": 906
+    },
+    {
+      "km": 3.1,
+      "elev": 1038
+    },
+    {
+      "km": 3.8,
+      "elev": 1048
+    },
+    {
+      "km": 4.1,
+      "elev": 1109
+    },
+    {
+      "km": 4.3,
+      "elev": 1097
+    },
+    {
+      "km": 4.9,
+      "elev": 1027
+    },
+    {
+      "km": 5.5,
+      "elev": 952
+    },
+    {
+      "km": 6.2,
+      "elev": 862
+    },
+    {
+      "km": 6.8,
+      "elev": 805
+    },
+    {
+      "km": 7.4,
+      "elev": 683
+    },
+    {
+      "km": 8,
+      "elev": 580
+    },
+    {
+      "km": 8.2,
+      "elev": 560
+    }
+  ]
+}

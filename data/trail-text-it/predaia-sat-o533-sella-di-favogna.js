@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "SAT path 533 from Predaia - Località Lapide through the woods to Sella di Favogna at about 1,592 m: 12.5 km there and back with 549 m of climb, about 4 h 35.": "Il sentiero SAT 533 da Predaia - Località Lapide nel bosco fino alla Sella di Favogna a circa 1.592 m: 12,5 km andata e ritorno con 549 m di dislivello, circa 4 h 35.",
   "Start at Predaia - Località Lapide: 6.2 km and about 423 m of climbing to Sella di Favogna, then the same way back, about 4 h 35 in all, measured by ORMA.": "Parti da Predaia - Località Lapide: 6,2 km e circa 423 m di salita fino alla Sella di Favogna, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurate da ORMA.",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "Predaia - Località Lapide, where SAT path 533 begins": "Predaia - Località Lapide, dove inizia il sentiero SAT 533",
   "Route map of Sella di Favogna from Predaia - Località Lapide: its line and its climb, drawn by ORMA": "Mappa del percorso Sella di Favogna da Predaia - Località Lapide: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",

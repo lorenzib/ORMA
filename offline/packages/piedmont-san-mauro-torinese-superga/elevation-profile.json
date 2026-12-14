@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-mauro-torinese-superga",
+  "distanceKm": 7.4,
+  "ascentM": 461,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 204
+    },
+    {
+      "km": 0.6,
+      "elev": 241
+    },
+    {
+      "km": 1.1,
+      "elev": 296
+    },
+    {
+      "km": 1.7,
+      "elev": 355
+    },
+    {
+      "km": 2.3,
+      "elev": 449
+    },
+    {
+      "km": 2.8,
+      "elev": 564
+    },
+    {
+      "km": 3.4,
+      "elev": 631
+    },
+    {
+      "km": 3.5,
+      "elev": 659
+    },
+    {
+      "km": 3.9,
+      "elev": 648
+    },
+    {
+      "km": 4.4,
+      "elev": 568
+    },
+    {
+      "km": 5,
+      "elev": 495
+    },
+    {
+      "km": 5.5,
+      "elev": 397
+    },
+    {
+      "km": 6.1,
+      "elev": 318
+    },
+    {
+      "km": 6.7,
+      "elev": 261
+    },
+    {
+      "km": 7.3,
+      "elev": 216
+    },
+    {
+      "km": 7.4,
+      "elev": 204
+    }
+  ]
+}

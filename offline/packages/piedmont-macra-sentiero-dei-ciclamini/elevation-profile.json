@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-macra-sentiero-dei-ciclamini",
+  "distanceKm": 6.4,
+  "ascentM": 361,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 834
+    },
+    {
+      "km": 0.5,
+      "elev": 870
+    },
+    {
+      "km": 1,
+      "elev": 867
+    },
+    {
+      "km": 1.5,
+      "elev": 902
+    },
+    {
+      "km": 1.9,
+      "elev": 994
+    },
+    {
+      "km": 2.4,
+      "elev": 1074
+    },
+    {
+      "km": 2.9,
+      "elev": 1068
+    },
+    {
+      "km": 3.4,
+      "elev": 1043
+    },
+    {
+      "km": 3.9,
+      "elev": 1099
+    },
+    {
+      "km": 4.3,
+      "elev": 1113
+    },
+    {
+      "km": 4.4,
+      "elev": 1052
+    },
+    {
+      "km": 4.8,
+      "elev": 1029
+    },
+    {
+      "km": 5.3,
+      "elev": 975
+    },
+    {
+      "km": 5.8,
+      "elev": 918
+    },
+    {
+      "km": 6.2,
+      "elev": 859
+    },
+    {
+      "km": 6.4,
+      "elev": 834
+    }
+  ]
+}
