@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-surrier-rifugio-mario-bezzi",
+  "distanceKm": 11.1,
+  "ascentM": 457,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1798
+    },
+    {
+      "km": 0.9,
+      "elev": 1880
+    },
+    {
+      "km": 1.7,
+      "elev": 1905
+    },
+    {
+      "km": 2.6,
+      "elev": 1981
+    },
+    {
+      "km": 3.4,
+      "elev": 2023
+    },
+    {
+      "km": 4.3,
+      "elev": 2084
+    },
+    {
+      "km": 5.1,
+      "elev": 2188
+    },
+    {
+      "km": 5.7,
+      "elev": 2264
+    },
+    {
+      "km": 5.8,
+      "elev": 2240
+    },
+    {
+      "km": 6.6,
+      "elev": 2110
+    },
+    {
+      "km": 7.5,
+      "elev": 2023
+    },
+    {
+      "km": 8.3,
+      "elev": 1997
+    },
+    {
+      "km": 9.2,
+      "elev": 1929
+    },
+    {
+      "km": 10,
+      "elev": 1893
+    },
+    {
+      "km": 10.9,
+      "elev": 1812
+    },
+    {
+      "km": 11.1,
+      "elev": 1798
+    }
+  ]
+}

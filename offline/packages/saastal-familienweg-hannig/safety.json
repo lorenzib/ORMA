@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-familienweg-hannig",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 516,
+    "highestPointM": 2380,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 46.116393,
+    "lng": 7.93239,
+    "label": "The Wildi on the north edge of Saas-Fee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Mountain bikes and the gondola service vehicles use the track: keep your dog close.",
+    "Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Hannig on the family path from Saas-Fee": "Su all’Hannig per il sentiero delle famiglie da Saas-Fee",
+    "The Wildi on the north edge of Saas-Fee": "La Wildi al margine nord di Saas-Fee",
+    "Mountain bikes and the gondola service vehicles use the track: keep your dog close.": "Mountain bike e mezzi di servizio della cabinovia usano la strada: tieni il cane vicino.",
+    "Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there.": "D’estate mucche o pecore possono pascolare sui prati vicino all’Hannig: tieni il cane al guinzaglio."
+  }
+}

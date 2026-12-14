@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sibillini-n15-san-ginesio-san-liberato-faggio",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 1.7,
+    "ascentM": 78,
+    "highestPointM": 912,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 43.048248,
+    "lng": 13.245669,
+    "label": "San Liberato on the SP 4/7 (San Ginesio), where Sentiero Natura N15 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "The loop starts and ends by the SP 4/7: keep your dog close at the road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero Natura N15 “Il Faggio”: a short woodland loop at San Liberato (San Ginesio)": "Sentiero Natura N15 “Il Faggio”: breve anello nel bosco a San Liberato (San Ginesio)",
+    "San Liberato on the SP 4/7 (San Ginesio), where Sentiero Natura N15 starts": "San Liberato sulla SP 4/7 (San Ginesio), dove parte il Sentiero Natura N15",
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.": "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).": "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "The loop starts and ends by the SP 4/7: keep your dog close at the road.": "L’anello parte e arriva presso la SP 4/7: tieni il cane vicino sulla strada."
+  }
+}
