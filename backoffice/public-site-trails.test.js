@@ -755,8 +755,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1477 and 1475 with more walks in Provence & Côte d’Azur, from
+    // the Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and
+    // Préalpes d’Azur regional parks and the Département du Var.
+    expect(catalogue).toHaveLength(1477);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1475);
   });
 
   test('requires the artwork the public trail page needs',()=>{

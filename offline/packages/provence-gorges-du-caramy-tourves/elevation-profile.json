@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-gorges-du-caramy-tourves",
+  "distanceKm": 10.6,
+  "ascentM": 343,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 287
+    },
+    {
+      "km": 0.8,
+      "elev": 327
+    },
+    {
+      "km": 1.6,
+      "elev": 452
+    },
+    {
+      "km": 2.4,
+      "elev": 498
+    },
+    {
+      "km": 2.7,
+      "elev": 506
+    },
+    {
+      "km": 3.2,
+      "elev": 466
+    },
+    {
+      "km": 4,
+      "elev": 444
+    },
+    {
+      "km": 4.8,
+      "elev": 379
+    },
+    {
+      "km": 5.5,
+      "elev": 311
+    },
+    {
+      "km": 6.3,
+      "elev": 306
+    },
+    {
+      "km": 7.1,
+      "elev": 288
+    },
+    {
+      "km": 7.9,
+      "elev": 289
+    },
+    {
+      "km": 8.2,
+      "elev": 280
+    },
+    {
+      "km": 8.7,
+      "elev": 314
+    },
+    {
+      "km": 9.5,
+      "elev": 349
+    },
+    {
+      "km": 10.3,
+      "elev": 311
+    },
+    {
+      "km": 10.6,
+      "elev": 287
+    }
+  ]
+}

@@ -16429,6 +16429,18 @@
         "highPoint": 617
       }
     },
+    "provence-bauxite-les-baux": {
+      "highPoint": 166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 166
+      }
+    },
     "provence-bois-de-cavaillon": {
       "highPoint": 658,
       "snow": {
@@ -16439,6 +16451,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 658
+      }
+    },
+    "provence-bois-de-la-lare-auriol": {
+      "highPoint": 510,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 510
       }
     },
     "provence-bois-du-defends-sault": {
@@ -16475,6 +16499,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 300
+      }
+    },
+    "provence-casteldiaou-les-arcs": {
+      "highPoint": 331,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 331
+      }
+    },
+    "provence-chapelle-du-saint-pilon": {
+      "highPoint": 969,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 969
+      }
+    },
+    "provence-chapelle-saint-auxile": {
+      "highPoint": 444,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 444
       }
     },
     "provence-chapelle-saint-probace-tourves": {
@@ -16523,6 +16583,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 597
+      }
+    },
+    "provence-cime-des-collettes-toudon": {
+      "highPoint": 1502,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1502
       }
     },
     "provence-cime-du-cheiron": {
@@ -16599,6 +16671,18 @@
         "highPoint": 1361
       }
     },
+    "provence-deux-chapelles-riboux": {
+      "highPoint": 986,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 986
+      }
+    },
     "provence-elephant-de-pierre-siou-blanc": {
       "highPoint": 692,
       "snow": {
@@ -16609,6 +16693,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 692
+      }
+    },
+    "provence-ermitage-de-saint-gens-venasque": {
+      "highPoint": 661,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 661
       }
     },
     "provence-ferme-brulee-demandolx": {
@@ -16623,6 +16719,30 @@
         "highPoint": 1292
       }
     },
+    "provence-ferme-de-lausemolan-monieux": {
+      "highPoint": 886,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 886
+      }
+    },
+    "provence-foret-de-pelicier-manosque": {
+      "highPoint": 593,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 593
+      }
+    },
     "provence-foret-du-pelenc": {
       "highPoint": 552,
       "snow": {
@@ -16633,6 +16753,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 552
+      }
+    },
+    "provence-gorges-du-caramy-tourves": {
+      "highPoint": 506,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 506
+      }
+    },
+    "provence-grand-cap-siou-blanc": {
+      "highPoint": 775,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 775
+      }
+    },
+    "provence-grande-pinede-saint-etienne-du-gres": {
+      "highPoint": 224,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 224
       }
     },
     "provence-gros-cerveau-sanary": {
@@ -16769,6 +16925,18 @@
         "highPoint": 256
       }
     },
+    "provence-mourre-negre-coteau-de-bruny-auribeau": {
+      "highPoint": 1117,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1117
+      }
+    },
     "provence-mur-de-la-peste-cabrieres": {
       "highPoint": 313,
       "snow": {
@@ -16803,6 +16971,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 581
+      }
+    },
+    "provence-plateau-de-briasq-escragnolles": {
+      "highPoint": 1042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1042
+      }
+    },
+    "provence-plateau-de-calern-cipieres": {
+      "highPoint": 1265,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1265
+      }
+    },
+    "provence-pont-de-carajuan-trigance": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
       }
     },
     "provence-pont-des-fees-grimaud": {
@@ -16841,6 +17045,18 @@
         "highPoint": 473
       }
     },
+    "provence-rocsaliere": {
+      "highPoint": 563,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 563
+      }
+    },
     "provence-saint-amas-viens": {
       "highPoint": 688,
       "snow": {
@@ -16851,6 +17067,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 688
+      }
+    },
+    "provence-sentier-des-aiguiers": {
+      "highPoint": 1049,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1049
+      }
+    },
+    "provence-sentier-des-chapelles-tarascon": {
+      "highPoint": 200,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 200
       }
     },
     "provence-sentier-des-muletiers": {
@@ -16889,6 +17129,18 @@
         "highPoint": 1228
       }
     },
+    "provence-sentier-geologique-cabrieres-d-aigues": {
+      "highPoint": 644,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 644
+      }
+    },
     "provence-tete-de-cade": {
       "highPoint": 523,
       "snow": {
@@ -16911,6 +17163,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 360
+      }
+    },
+    "provence-tour-du-paty": {
+      "highPoint": 755,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 755
+      }
+    },
+    "provence-valcolombe-villecroze": {
+      "highPoint": 453,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 453
       }
     },
     "provence-valmouriane-saint-remy": {
