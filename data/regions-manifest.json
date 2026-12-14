@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T11:24:26.137Z",
+  "generatedAt": "2026-12-14T12:19:56.286Z",
   "regions": {
     "dolomites": {
-      "trailCount": 608,
-      "trails": "data/regions/dolomites-trails.js?v=48e7f648cb03",
+      "trailCount": 607,
+      "trails": "data/regions/dolomites-trails.js?v=d2cb2671e4b1",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -600,7 +600,6 @@
         "castelfondo-lez-di-dovena": "data/trail-details/castelfondo-lez-di-dovena.js?v=e2f018c817cc",
         "castello-tesino-percorso-fradea": "data/trail-details/castello-tesino-percorso-fradea.js?v=d369d63e575f",
         "folgaria-salt-dela-volp": "data/trail-details/folgaria-salt-dela-volp.js?v=bb9e7345c846",
-        "borso-del-grappa-osmcai-190-localita-busa": "data/trail-details/borso-del-grappa-osmcai-190-localita-busa.js?v=53ce9fabe1f5",
         "pedemonte-osmcai-599-sella-del-cavallo": "data/trail-details/pedemonte-osmcai-599-sella-del-cavallo.js?v=aa25b24e8d67",
         "pedemonte-osmcai-595-baiti-dei-sordi": "data/trail-details/pedemonte-osmcai-595-baiti-dei-sordi.js?v=73f057381d4b",
         "folgaria-osmsat-295-baiti-dei-sordi": "data/trail-details/folgaria-osmsat-295-baiti-dei-sordi.js?v=754788008a9c",
@@ -918,7 +917,7 @@
     },
     "friuli": {
       "trailCount": 32,
-      "trails": "data/regions/friuli-trails.js?v=aab910ed6174",
+      "trails": "data/regions/friuli-trails.js?v=a6b1f983eafd",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -944,9 +943,9 @@
         "fvg-col-de-post": "data/trail-details/fvg-col-de-post.js?v=54c193cfea93",
         "prato-carnico-osmcai-201-rifugio-de-gasperi": "data/trail-details/prato-carnico-osmcai-201-rifugio-de-gasperi.js?v=d4da4818c0fd",
         "tarvisio-osmcai-509a-cima-muli": "data/trail-details/tarvisio-osmcai-509a-cima-muli.js?v=cf1a4633c769",
-        "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": "data/trail-details/fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli.js?v=3ccbdad256fd",
-        "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": "data/trail-details/monfalcone-cai-82-sella-monte-cosici-e-monte-deboli.js?v=1ce353251095",
-        "savogna-cai-755-monte-san-canziano": "data/trail-details/savogna-cai-755-monte-san-canziano.js?v=c9495ddaa2b5",
+        "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli": "data/trail-details/fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli.js?v=be0e6309045e",
+        "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli": "data/trail-details/monfalcone-cai-82-sella-monte-cosici-e-monte-deboli.js?v=2d5a690448b8",
+        "savogna-cai-755-monte-san-canziano": "data/trail-details/savogna-cai-755-monte-san-canziano.js?v=152bb3db32a5",
         "prato-carnico-cai-204a-casera-malins": "data/trail-details/prato-carnico-cai-204a-casera-malins.js?v=9d51d1744073",
         "tarvisio-cai-522-monte-forno": "data/trail-details/tarvisio-cai-522-monte-forno.js?v=8742b2a74c51",
         "tarvisio-cai-612a-malga-lussari": "data/trail-details/tarvisio-cai-612a-malga-lussari.js?v=56c22a5949b8",
@@ -1446,8 +1445,8 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 13,
-      "trails": "data/regions/veneto-trails.js?v=bf3c5c008e9f",
+      "trailCount": 14,
+      "trails": "data/regions/veneto-trails.js?v=306fb4bd1e99",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0ec0f6369cf3",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=e75796a0fafd",
@@ -1461,7 +1460,8 @@
         "veneto-percorso-7-santantonio-zauna-tisati": "data/trail-details/veneto-percorso-7-santantonio-zauna-tisati.js?v=4e89cc1a0470",
         "veneto-sentiero-del-sentinello": "data/trail-details/veneto-sentiero-del-sentinello.js?v=d1c565305a6a",
         "veneto-sentiero-della-lora": "data/trail-details/veneto-sentiero-della-lora.js?v=071f70e98064",
-        "veneto-sentiero-di-malga-ronchetta": "data/trail-details/veneto-sentiero-di-malga-ronchetta.js?v=a3729912cb06"
+        "veneto-sentiero-di-malga-ronchetta": "data/trail-details/veneto-sentiero-di-malga-ronchetta.js?v=a3729912cb06",
+        "borso-del-grappa-osmcai-190-localita-busa": "data/trail-details/borso-del-grappa-osmcai-190-localita-busa.js?v=c5b15a7ec1c7"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -2501,7 +2501,6 @@
     "castelfondo-lez-di-dovena": "dolomites",
     "castello-tesino-percorso-fradea": "dolomites",
     "folgaria-salt-dela-volp": "dolomites",
-    "borso-del-grappa-osmcai-190-localita-busa": "dolomites",
     "pedemonte-osmcai-599-sella-del-cavallo": "dolomites",
     "pedemonte-osmcai-595-baiti-dei-sordi": "dolomites",
     "folgaria-osmsat-295-baiti-dei-sordi": "dolomites",
@@ -3293,6 +3292,7 @@
     "veneto-sentiero-del-sentinello": "veneto",
     "veneto-sentiero-della-lora": "veneto",
     "veneto-sentiero-di-malga-ronchetta": "veneto",
+    "borso-del-grappa-osmcai-190-localita-busa": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
