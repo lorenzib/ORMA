@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-133-granaglione-monte-granaglione",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 447,
+    "highestPointM": 1122,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 44.115614,
+    "lng": 10.959656,
+    "label": "The village of Granaglione in the upper Reno valley, where CAI path 133 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steep climb of about 400 m in under 2.5 km: go at your dog’s pace.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Granaglione up CAI path 133 past an old lime kiln to the beech woods": "Da Granaglione ai boschi del Monte di Granaglione, sentiero CAI 133",
+    "The village of Granaglione in the upper Reno valley, where CAI path 133 starts": "Il paese di Granaglione in alta valle del Reno, dove parte il sentiero CAI 133",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steep climb of about 400 m in under 2.5 km: go at your dog’s pace.": "Una salita ripida di circa 400 m in meno di 2,5 km: segui il ritmo del cane."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-307-fiumicello-colla-pian-di-mezzano",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 458,
+    "highestPointM": 1033,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 43.936702,
+    "lng": 11.749913,
+    "label": "The car park in Fiumicello in the upper Rabbi valley, where park path 307 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "Keep your dog away from the mill race and the rocks at the waterfall.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Fiumicello up park path 307 past the Mengozzi mill to the Pian di Mezzano pass": "Da Fiumicello al Mulino Mengozzi e alla Colla di Pian di Mezzano, sentiero 307",
+    "The car park in Fiumicello in the upper Rabbi valley, where park path 307 starts": "Il parcheggio di Fiumicello in alta valle del Rabbi, dove parte il sentiero 307 del Parco",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "Keep your dog away from the mill race and the rocks at the waterfall.": "Tieni il cane lontano dal canale del mulino e dalle rocce della cascata."
+  }
+}
