@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
+// browse-trails.html only forwards to the Explore list since 11 Dec 2026.
 const pages = [
-  'browse-trails.html',
   'collections.html',
   'safety-guide.html',
   'journal.html',

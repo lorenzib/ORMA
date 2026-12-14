@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borgo-d-anaunia-sat-o508-monte-penegal",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.5,
+    "ascentM": 651,
+    "highestPointM": 1721,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 46.43629,
+    "lng": 11.147524,
+    "label": "Malosco, where SAT path 508 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4410644,
+      "lng": 11.1727918,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Malga di Malosco in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Penegal from Malosco": "Monte Penegal da Malosco",
+    "Malosco, where SAT path 508 begins": "Malosco, dove inizia il sentiero SAT 508",
+    "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 3,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Malga di Malosco in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga di Malosco: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

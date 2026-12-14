@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-luceto-pian-del-pero-loop",
+  "distanceKm": 7.9,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 13
+    },
+    {
+      "km": 0.6,
+      "elev": 31
+    },
+    {
+      "km": 1.2,
+      "elev": 65
+    },
+    {
+      "km": 1.8,
+      "elev": 94
+    },
+    {
+      "km": 2.4,
+      "elev": 130
+    },
+    {
+      "km": 3,
+      "elev": 169
+    },
+    {
+      "km": 3.6,
+      "elev": 242
+    },
+    {
+      "km": 3.9,
+      "elev": 289
+    },
+    {
+      "km": 4.1,
+      "elev": 255
+    },
+    {
+      "km": 4.7,
+      "elev": 205
+    },
+    {
+      "km": 5.3,
+      "elev": 188
+    },
+    {
+      "km": 5.9,
+      "elev": 189
+    },
+    {
+      "km": 6.5,
+      "elev": 161
+    },
+    {
+      "km": 7.1,
+      "elev": 64
+    },
+    {
+      "km": 7.7,
+      "elev": 18
+    },
+    {
+      "km": 7.9,
+      "elev": 13
+    }
+  ]
+}

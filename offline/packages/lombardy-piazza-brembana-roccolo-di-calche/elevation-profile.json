@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazza-brembana-roccolo-di-calche",
+  "distanceKm": 6.7,
+  "ascentM": 711,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 532
+    },
+    {
+      "km": 0.5,
+      "elev": 668
+    },
+    {
+      "km": 1,
+      "elev": 771
+    },
+    {
+      "km": 1.5,
+      "elev": 904
+    },
+    {
+      "km": 2,
+      "elev": 1025
+    },
+    {
+      "km": 2.5,
+      "elev": 1139
+    },
+    {
+      "km": 3.1,
+      "elev": 1219
+    },
+    {
+      "km": 3.2,
+      "elev": 1245
+    },
+    {
+      "km": 3.5,
+      "elev": 1242
+    },
+    {
+      "km": 4,
+      "elev": 1167
+    },
+    {
+      "km": 4.5,
+      "elev": 1067
+    },
+    {
+      "km": 5,
+      "elev": 933
+    },
+    {
+      "km": 5.5,
+      "elev": 838
+    },
+    {
+      "km": 6,
+      "elev": 697
+    },
+    {
+      "km": 6.5,
+      "elev": 548
+    },
+    {
+      "km": 6.7,
+      "elev": 532
+    }
+  ]
+}

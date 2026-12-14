@@ -2,6 +2,7 @@
 
 const { getApps, initializeApp, applicationDefault, cert } = require('firebase-admin/app');
 const { getFirestore, FieldValue, Timestamp } = require('firebase-admin/firestore');
+const { createHash } = require('crypto');
 const { providerOutage } = require('./provider-outage');
 const { FirestoreUsageMeter, queryReads } = require('./firestore-usage');
 
@@ -44,7 +45,9 @@ function decodeArtifactData(document){
  * reviews at their worst, and on 29 October 2026 the catalogue reached 406
  * trails. Splitting the queue is the fix its compaction test asked for. It is
  * done here, where the bytes are written, so the twenty places that read the
- * queue go on calling getArtifact and see one object.
+ * queue go on calling getArtifact and see one object. (The queue has
+ * since outgrown shards too and is kept in pages; see PAGED_ARTIFACTS below.
+ * Shards still carry every other artifact over one property.)
  *
  * Under SHARD_BYTES nothing changes: the artifact is one document in json-v1,
  * exactly as before. Over it, the JSON text is cut into pieces of at most
@@ -89,6 +92,130 @@ function artifactPieces(data){
 function joinArtifactPieces(head, shards){
   if(shards.some(shard => !shard || shard.shardToken !== head.shardToken)) return null;
   return JSON.parse([head.data, ...shards.map(shard => shard.data)].join(''));
+}
+
+/**
+ * An artifact whose list outgrows any fixed number of pieces, kept in pages.
+ *
+ * Shards hold the review queue whole, but whole is the problem: every lined
+ * trail adds a review, and by December 2026 the queue was budgeted at 3.5 MB
+ * against MAX_ARTIFACT_BYTES of 7.2 MB and a commit ceiling of about 10 MiB.
+ * The catalogue is heading for 10,000 trails, so no budget raise reaches it.
+ *
+ * So the list (`items` of `dossier-review-queue`) is not written as one value.
+ * Each item goes to a page chosen by a hash of its review id, the page count
+ * grows in powers of two with the list, and each page is its own document
+ * named by a hash of its content. The artifact's own document keeps everything
+ * else plus an index: the page ids and, for each item in order, which page it
+ * is on. Nothing is a whole-catalogue value any more: a page is at most
+ * PAGE_BYTES, an item at most what fits one page, and a write sends only the
+ * pages whose content changed -- a decision on one review rewrites one page.
+ *
+ * Why pages and not literally one document per review: Firestore bills per
+ * document read, the project is on the free tier (50,000 reads a day), and
+ * the desk re-reads the queue every minute. A page holds a few hundred
+ * reviews, and because a page id is a hash of its content, a page already read
+ * is never read again: the desk and the worker re-read only the index and the
+ * pages that changed.
+ *
+ * Written pages first, the index second, and the pages it no longer names last,
+ * so a reader always finds every page its index names, or (catching a write
+ * between the last two steps) a missing page, and reads again.
+ */
+const PAGED_ARTIFACTS = Object.freeze({ 'dossier-review-queue':'items' });
+const ITEM_PAGES_ENCODING = 'item-pages-v1';
+const ITEM_PAGES_KEY = 'storedItemPages';
+const PAGE_BYTES = SHARD_BYTES;
+const PAGE_TARGET_BYTES = 450_000;
+const MAX_PAGE_COUNT = 8192;
+/** Under Firestore's 10 MiB commit, with room for the per-document overhead. */
+const COMMIT_BYTES = 8_000_000;
+const COMMIT_WRITES = 400;
+
+function pageDocumentId(id, hash){ return `${id}~page-${hash}`; }
+
+function itemKey(item, index){
+  const key = item && typeof item === 'object' && (item.reviewId || item.candidateId || item.trailId);
+  return key ? String(key) : `#${index}`;
+}
+
+function nextPowerOfTwo(value){ let count = 1; while(count < value) count *= 2; return count; }
+
+/** Keep the page count a write found unless the list has clearly outgrown or shrunk past it. */
+function pageCountFor(totalBytes, previousCount){
+  const fresh = Math.min(MAX_PAGE_COUNT, nextPowerOfTwo(Math.ceil(totalBytes / PAGE_TARGET_BYTES)));
+  if(Number.isInteger(previousCount) && previousCount > 0 && previousCount === nextPowerOfTwo(previousCount)
+    && totalBytes <= previousCount * PAGE_TARGET_BYTES * 1.5
+    && (previousCount === 1 || totalBytes >= previousCount * PAGE_TARGET_BYTES / 4)) return previousCount;
+  return fresh;
+}
+
+/**
+ * The documents a paged artifact is written as: the index (`head`, written
+ * as an ordinary artifact) and the pages. Pure, so the browser reader's
+ * counterpart and the capacity tests can check it without a database.
+ */
+function planItemPages(id, data, field, previousCount){
+  const items = data[field];
+  const texts = items.map((item, index) => {
+    const text = JSON.stringify(item);
+    if(text === undefined) throw new TypeError(`Item ${index} of ${id} is not JSON-serializable`);
+    return text;
+  });
+  const sizes = texts.map(text => Buffer.byteLength(text, 'utf8'));
+  const oversized = sizes.findIndex(size => size + 2 > PAGE_BYTES);
+  if(oversized >= 0) throw new RangeError(`Item ${oversized} of ${id} is ${sizes[oversized]} bytes, over the ${PAGE_BYTES}-byte page`);
+  const total = sizes.reduce((sum, size) => sum + size + 1, 2);
+  const hashes = items.map((item, index) => parseInt(createHash('sha1').update(itemKey(item, index)).digest('hex').slice(0, 8), 16));
+  let count = pageCountFor(total, previousCount);
+  for(;;){
+    const bytes = new Array(count).fill(2);
+    hashes.forEach((hash, index) => { bytes[hash % count] += sizes[index] + 1; });
+    if(bytes.every(size => size <= PAGE_BYTES)) break;
+    if(count >= MAX_PAGE_COUNT) throw new RangeError(`${id} does not fit ${MAX_PAGE_COUNT} pages of ${PAGE_BYTES} bytes`);
+    count *= 2;
+  }
+  const order = hashes.map(hash => hash % count);
+  const buckets = Array.from({ length:count }, () => []);
+  order.forEach((bucket, index) => buckets[bucket].push(texts[index]));
+  const pages = buckets.map((bucket, index) => {
+    if(!bucket.length) return null;
+    const text = `[${bucket.join(',')}]`;
+    // The bucket is part of the name, so two pages can never share a document.
+    const hash = createHash('sha256').update(`${index}\n${text}`).digest('hex').slice(0, 24);
+    return { id:pageDocumentId(id, hash), index, text, bytes:Buffer.byteLength(text, 'utf8') };
+  });
+  const { [field]:unused, ...rest } = data;
+  const head = { ...rest, [ITEM_PAGES_KEY]:{
+    encoding:ITEM_PAGES_ENCODING, field, count, pages:pages.map(page => (page ? page.id : null)), order,
+  } };
+  return { count, head, pages:pages.filter(Boolean) };
+}
+
+function isPagedHead(data){
+  return Boolean(data && typeof data === 'object' && data[ITEM_PAGES_KEY]
+    && data[ITEM_PAGES_KEY].encoding === ITEM_PAGES_ENCODING);
+}
+
+/**
+ * The artifact back in one piece, or null when a page is missing or does not
+ * hold what the index says -- a write caught half applied.
+ * `pageItems(pageId)` returns that page's parsed list, or undefined.
+ */
+function assembleItemPages(head, pageItems){
+  const { [ITEM_PAGES_KEY]:index, ...rest } = head;
+  const lists = index.pages.map(pageId => (pageId === null ? [] : pageItems(pageId)));
+  if(lists.some(list => !Array.isArray(list))) return null;
+  const cursors = lists.map(() => 0);
+  const items = [];
+  for(const bucket of index.order){
+    const list = lists[bucket];
+    if(!list || cursors[bucket] >= list.length) return null;
+    items.push(list[cursors[bucket]]);
+    cursors[bucket] += 1;
+  }
+  if(lists.some((list, bucket) => cursors[bucket] !== list.length)) return null;
+  return { ...rest, [index.field]:items };
 }
 
 function adminApp(options = {}){
@@ -174,8 +301,53 @@ class FirestoreBackofficeStore {
   /** How many pieces each artifact was last seen in, so a shrinking write can drop the spares. */
   get artifactShardCounts(){ if(!this._artifactShardCounts) this._artifactShardCounts = new Map(); return this._artifactShardCounts; }
 
+  /** Page ids each paged artifact was last seen with, so a write sends only what changed. */
+  get artifactPages(){ if(!this._artifactPages) this._artifactPages = new Map(); return this._artifactPages; }
+
+  /**
+   * Pages already read or written, by id. A page id is a hash of its content,
+   * so a cached page can never be stale; it is only dropped once no index
+   * names it.
+   */
+  get pageCache(){ if(!this._pageCache) this._pageCache = new Map(); return this._pageCache; }
+
+  rememberPages(id, pageIds){
+    const keep = new Set(pageIds.filter(Boolean));
+    const prefix = pageDocumentId(id, '');
+    for(const key of this.pageCache.keys()) if(key.startsWith(prefix) && !keep.has(key)) this.pageCache.delete(key);
+    return keep;
+  }
+
   async getArtifact(id){
     if(this.artifactCache.has(id)) return this.artifactCache.get(id);
+    // Three tries: a reader can meet a half-applied write of the index's
+    // shards or of its pages, and each is over in one round trip.
+    for(let attempt = 0; attempt < 3; attempt += 1){
+      const head = await this.readArtifactDocument(id);
+      if(!isPagedHead(head)){ this.artifactCache.set(id, head); return head; }
+      const index = head[ITEM_PAGES_KEY];
+      const keep = this.rememberPages(id, index.pages);
+      const wanted = [...keep].filter(pageId => !this.pageCache.has(pageId));
+      const collection = this.db.collection(COLLECTIONS.artifacts);
+      for(let from = 0; from < wanted.length; from += 300){
+        const refs = wanted.slice(from, from + 300).map(pageId => collection.doc(pageId));
+        const snapshots = await this.db.getAll(...refs);
+        this.usage.read(refs.length, 'artifact-get-page');
+        snapshots.forEach((snapshot, at) => {
+          if(snapshot.exists) this.pageCache.set(refs[at].id, decodeArtifactData(snapshot.data()));
+        });
+      }
+      const data = assembleItemPages(head, pageId => this.pageCache.get(pageId));
+      if(data !== null){
+        this.artifactPages.set(id, { count:index.count, pageIds:keep });
+        this.artifactCache.set(id, data); return data;
+      }
+    }
+    throw new Error(`Backoffice artifact ${id} names pages that are missing or from a different write`);
+  }
+
+  /** One artifact document as stored, joined from its shards if it has them; no cache. */
+  async readArtifactDocument(id){
     const collection = this.db.collection(COLLECTIONS.artifacts);
     // Twice at most: a second try covers a reader that met a write half applied.
     for(let attempt = 0; attempt < 2; attempt += 1){
@@ -184,8 +356,7 @@ class FirestoreBackofficeStore {
       const head = snapshot.exists ? snapshot.data() : null;
       if(!head || head.dataEncoding !== SHARDED_ARTIFACT_ENCODING){
         this.artifactShardCounts.set(id, 1);
-        const data = decodeArtifactData(head);
-        this.artifactCache.set(id,data);return data;
+        return decodeArtifactData(head);
       }
       const refs = Array.from({ length:head.shardCount - 1 }, (_, index) => collection.doc(shardDocumentId(id, index + 1)));
       const snapshots = refs.length ? await this.db.getAll(...refs) : [];
@@ -193,13 +364,64 @@ class FirestoreBackofficeStore {
       const data = joinArtifactPieces(head, snapshots.map(shard => (shard.exists ? shard.data() : null)));
       if(data !== null){
         this.artifactShardCounts.set(id, head.shardCount);
-        this.artifactCache.set(id,data);return data;
+        return data;
       }
     }
     throw new Error(`Backoffice artifact ${id} is split across documents from different writes`);
   }
 
   async setArtifact(id, data, metadata = {}){
+    const field = PAGED_ARTIFACTS[id];
+    if(field && data && Array.isArray(data[field])) await this.setPagedArtifact(id, data, metadata, field);
+    else await this.writeArtifactDocument(id, data, metadata);
+    this.artifactCache.set(id,data);
+  }
+
+  /** Pages first, then the index that names them, then the pages nothing names. */
+  async setPagedArtifact(id, data, metadata, field){
+    if(!this.artifactPages.has(id)){
+      // Learn what is stored, so the pages this write replaces can be deleted
+      // rather than left behind. One read of the index, none of the pages.
+      const stored = await this.readArtifactDocument(id).catch(() => null);
+      if(isPagedHead(stored)){
+        this.artifactPages.set(id, { count:stored[ITEM_PAGES_KEY].count,
+          pageIds:new Set(stored[ITEM_PAGES_KEY].pages.filter(Boolean)) });
+      }
+    }
+    const previous = this.artifactPages.get(id) || { count:null, pageIds:new Set() };
+    const plan = planItemPages(id, data, field, previous.count);
+    const collection = this.db.collection(COLLECTIONS.artifacts);
+    const fresh = plan.pages.filter(page => !previous.pageIds.has(page.id));
+    await this.commitInChunks(fresh.map(page => ({ bytes:page.bytes, apply:batch => batch.set(collection.doc(page.id), {
+      contractVersion:'1.0.0', artifactId:page.id, pageOf:id, pageIndex:page.index,
+      data:page.text, dataEncoding:ARTIFACT_DATA_ENCODING, updatedAt:FieldValue.serverTimestamp(),
+    }) })));
+    if(fresh.length) this.usage.write(fresh.length, 'artifact-page-set');
+    await this.writeArtifactDocument(id, plan.head, metadata);
+    const keep = new Set(plan.pages.map(page => page.id));
+    const stale = [...previous.pageIds].filter(pageId => !keep.has(pageId));
+    await this.commitInChunks(stale.map(pageId => ({ bytes:0, apply:batch => batch.delete(collection.doc(pageId)) })));
+    if(stale.length) this.usage.write(stale.length, 'artifact-page-delete');
+    this.rememberPages(id, [...keep]);
+    plan.pages.forEach(page => { if(!this.pageCache.has(page.id)) this.pageCache.set(page.id, JSON.parse(page.text)); });
+    this.artifactPages.set(id, { count:plan.count, pageIds:keep });
+  }
+
+  /** Batched writes, each under Firestore's commit ceiling. */
+  async commitInChunks(operations){
+    let batch = null; let writes = 0; let bytes = 0;
+    for(const operation of operations){
+      if(batch && (writes >= COMMIT_WRITES || bytes + operation.bytes > COMMIT_BYTES)){
+        await batch.commit(); batch = null;
+      }
+      if(!batch){ batch = this.db.batch(); writes = 0; bytes = 0; }
+      operation.apply(batch); writes += 1; bytes += operation.bytes;
+    }
+    if(batch) await batch.commit();
+  }
+
+  /** One artifact document, in shards when it is over one property. */
+  async writeArtifactDocument(id, data, metadata = {}){
     const collection = this.db.collection(COLLECTIONS.artifacts);
     const pieces = artifactPieces(data);
     const previous = this.artifactShardCounts.get(id) || 1;
@@ -227,7 +449,6 @@ class FirestoreBackofficeStore {
       await this.dropArtifactShards(id, pieces.length, previous);
     }
     this.artifactShardCounts.set(id, pieces ? pieces.length : 1);
-    this.artifactCache.set(id,data);
   }
 
   /**
@@ -705,5 +926,7 @@ module.exports = {
   COLLECTIONS, ARTIFACT_DATA_ENCODING, encodeArtifactData, decodeArtifactData,
   SHARDED_ARTIFACT_ENCODING, SHARD_BYTES, MAX_ARTIFACT_SHARDS, MAX_ARTIFACT_BYTES,
   shardDocumentId, splitUtf8, joinArtifactPieces,
+  PAGED_ARTIFACTS, ITEM_PAGES_ENCODING, ITEM_PAGES_KEY, PAGE_BYTES, PAGE_TARGET_BYTES, MAX_PAGE_COUNT,
+  COMMIT_BYTES, COMMIT_WRITES, pageDocumentId, pageCountFor, planItemPages, isPagedHead, assembleItemPages,
   adminApp, backofficeDb, FirestoreBackofficeStore,
 };

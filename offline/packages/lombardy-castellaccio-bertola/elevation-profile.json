@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castellaccio-bertola",
+  "distanceKm": 3.2,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 463
+    },
+    {
+      "km": 0.3,
+      "elev": 518
+    },
+    {
+      "km": 0.5,
+      "elev": 556
+    },
+    {
+      "km": 0.7,
+      "elev": 591
+    },
+    {
+      "km": 1,
+      "elev": 638
+    },
+    {
+      "km": 1.2,
+      "elev": 694
+    },
+    {
+      "km": 1.5,
+      "elev": 742
+    },
+    {
+      "km": 1.6,
+      "elev": 763
+    },
+    {
+      "km": 1.7,
+      "elev": 742
+    },
+    {
+      "km": 2,
+      "elev": 694
+    },
+    {
+      "km": 2.2,
+      "elev": 638
+    },
+    {
+      "km": 2.4,
+      "elev": 593
+    },
+    {
+      "km": 2.7,
+      "elev": 554
+    },
+    {
+      "km": 2.9,
+      "elev": 531
+    },
+    {
+      "km": 3.1,
+      "elev": 475
+    },
+    {
+      "km": 3.2,
+      "elev": 463
+    }
+  ]
+}

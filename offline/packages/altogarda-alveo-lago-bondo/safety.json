@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "altogarda-alveo-lago-bondo",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 71,
+    "highestPointM": 715,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.794116,
+    "lng": 10.748082,
+    "label": "The car park at Pertica above Vesio di Tremosine, by the Bicigrill, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.3 km is on the quiet asphalt road towards Passo Nota, where cars occasionally pass, as the park warns: keep your dog on the lead there.",
+    "Take care by the streams and on stony or limestone ground, slippery after rain.",
+    "The loop crosses the Valle di Bondo nature reserve and the park’s Natura 2000 site: keep your dog on the tracks and on the lead near grazing animals.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bondo lake-bed loop from Pertica above Vesio": "L’anello dell’alveo del lago di Bondo dalla Pertica di Vesio",
+    "The car park at Pertica above Vesio di Tremosine, by the Bicigrill, the published start": "Il parcheggio della Pertica sopra Vesio di Tremosine, presso il Bicigrill, la partenza indicata",
+    "About 2.3 km is on the quiet asphalt road towards Passo Nota, where cars occasionally pass, as the park warns: keep your dog on the lead there.": "Circa 2,3 km sono sulla tranquilla strada asfaltata verso il Passo Nota, dove a volte passano auto, come avverte il parco: lì tieni il cane al guinzaglio.",
+    "Take care by the streams and on stony or limestone ground, slippery after rain.": "Fai attenzione vicino ai ruscelli e sui terreni sassosi o calcarei, scivolosi dopo la pioggia.",
+    "The loop crosses the Valle di Bondo nature reserve and the park’s Natura 2000 site: keep your dog on the tracks and on the lead near grazing animals.": "L’anello attraversa la Riserva naturale Valle di Bondo e il sito Natura 2000 del parco: tieni il cane sulle sterrate e al guinzaglio vicino agli animali al pascolo."
+  }
+}

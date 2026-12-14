@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce",
+  "distanceKm": 6.4,
+  "ascentM": 133,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 161
+    },
+    {
+      "km": 0.5,
+      "elev": 164
+    },
+    {
+      "km": 1,
+      "elev": 181
+    },
+    {
+      "km": 1.4,
+      "elev": 185
+    },
+    {
+      "km": 1.9,
+      "elev": 230
+    },
+    {
+      "km": 2.4,
+      "elev": 254
+    },
+    {
+      "km": 2.9,
+      "elev": 260
+    },
+    {
+      "km": 3.4,
+      "elev": 260
+    },
+    {
+      "km": 3.8,
+      "elev": 266
+    },
+    {
+      "km": 3.9,
+      "elev": 262
+    },
+    {
+      "km": 4.4,
+      "elev": 234
+    },
+    {
+      "km": 4.8,
+      "elev": 188
+    },
+    {
+      "km": 5.3,
+      "elev": 175
+    },
+    {
+      "km": 5.8,
+      "elev": 171
+    },
+    {
+      "km": 6,
+      "elev": 152
+    },
+    {
+      "km": 6.3,
+      "elev": 157
+    },
+    {
+      "km": 6.4,
+      "elev": 161
+    }
+  ]
+}

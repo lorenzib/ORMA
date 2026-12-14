@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-giro-larici-pra-del-manz",
+  "distanceKm": 6.8,
+  "ascentM": 225,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1206
+    },
+    {
+      "km": 0.5,
+      "elev": 1238
+    },
+    {
+      "km": 1,
+      "elev": 1300
+    },
+    {
+      "km": 1.6,
+      "elev": 1338
+    },
+    {
+      "km": 2.1,
+      "elev": 1364
+    },
+    {
+      "km": 2.6,
+      "elev": 1369
+    },
+    {
+      "km": 3.2,
+      "elev": 1387
+    },
+    {
+      "km": 3.4,
+      "elev": 1425
+    },
+    {
+      "km": 3.7,
+      "elev": 1412
+    },
+    {
+      "km": 4.1,
+      "elev": 1370
+    },
+    {
+      "km": 4.6,
+      "elev": 1283
+    },
+    {
+      "km": 5.1,
+      "elev": 1263
+    },
+    {
+      "km": 5.6,
+      "elev": 1260
+    },
+    {
+      "km": 6.2,
+      "elev": 1241
+    },
+    {
+      "km": 6.7,
+      "elev": 1196
+    },
+    {
+      "km": 6.8,
+      "elev": 1195
+    }
+  ]
+}
