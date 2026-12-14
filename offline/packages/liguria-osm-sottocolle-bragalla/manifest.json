@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-sottocolle-bragalla",
   "name": "Sottocolle to Bragalla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:37:21.798Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:05:56.628Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1157759,
@@ -217,7 +217,7 @@
       "label": "Sottocolle to Bragalla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219508,
-      "sha256": "a33bd9c755fb25f5b99ad6e56d698f993924abd330dc606a1550a679cb54bf84"
+      "sha256": "ff616adb52411457a50319f8d14c7ed54c33bea45105d6b6a1c4848e28e89289"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Sottocolle to Bragalla safety information",
       "url": "safety.json",
       "bytes": 2022,
-      "sha256": "3c1e156f86bddbf2f57ffa3cdaa8143f1b38d582e96eb43439c3b2e1f862c727"
+      "sha256": "ab6860f024e800cccc4bc50dee8e85e3f855e721fa77f607f2e1709e235ef4fb"
     }
   ]
 }

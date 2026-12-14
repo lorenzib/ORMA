@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pian-sottano-tre-abeti",
   "name": "Pian Sottano to Tre Abeti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:22:09.556Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:45:51.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 511951,
@@ -217,7 +217,7 @@
       "label": "Pian Sottano to Tre Abeti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 85466,
-      "sha256": "b68fad92f464e9a1492a0de074d12d82719607c604fcc511243b8b926e594a0d"
+      "sha256": "c60af1e09ce34270e92a0cb0b007905cb3014e4a742e909b231a2e34ed580b0c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Pian Sottano to Tre Abeti safety information",
       "url": "safety.json",
       "bytes": 2041,
-      "sha256": "d7a3cea585602348c00618666217e0b59deabdfc70c5c0f0d8ae478edad0edef"
+      "sha256": "3ece7ee09eb171f0e17eabd52e90802dc0ef537c959fdce0476b7af2ffde715e"
     }
   ]
 }

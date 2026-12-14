@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-curlo-passo-della-gava",
   "name": "Curlo to Passo della Gava",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:41:30.525Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:13:34.683Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1171058,
@@ -217,7 +217,7 @@
       "label": "Curlo to Passo della Gava routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 421796,
-      "sha256": "8ec92166f5c4868e7916c47b24df400cb4e4e7cac49025103a3ce4eb28884d16"
+      "sha256": "b0d1c21bf00ea4f025736a3d5fcc18580303df67af708e9acbe4db580140aa26"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Curlo to Passo della Gava safety information",
       "url": "safety.json",
       "bytes": 2037,
-      "sha256": "ee37808708b962d3b5e5bd1c7356c95e8a496d2e6a49bd7752f632622ca657ea"
+      "sha256": "82f332a24c51ea0be80957976d92e520ce2f75605822d39184c05dc6ebc8a8d4"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hollenauer-kreuz-going",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 290,
+    "highestPointM": 1009,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 47.514557,
+    "lng": 12.326977,
+    "label": "The Going Zentrum car park by the fire station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first stretch goes through the village of Going on lanes and footways, and the walk crosses the Söllner Straße: keep your dog on a short lead there.",
+    "Cattle may graze the meadows round Nottenberg and the Hollenauer Kreuz in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Hollenauer Kreuz from Going": "Su all’Hollenauer Kreuz da Going",
+    "The Going Zentrum car park by the fire station": "Il parcheggio Zentrum di Going presso i vigili del fuoco",
+    "The first stretch goes through the village of Going on lanes and footways, and the walk crosses the Söllner Straße: keep your dog on a short lead there.": "Il primo tratto passa per il paese di Going su stradine e marciapiedi, e il giro attraversa la Söllner Straße: tieni il cane al guinzaglio corto.",
+    "Cattle may graze the meadows round Nottenberg and the Hollenauer Kreuz in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche possono pascolare sui prati attorno a Nottenberg e all’Hollenauer Kreuz: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

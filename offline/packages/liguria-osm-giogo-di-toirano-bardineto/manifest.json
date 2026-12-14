@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-giogo-di-toirano-bardineto",
   "name": "Giogo di Toirano to Bardineto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:24:59.691Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:46:44.271Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 332304,
@@ -217,7 +217,7 @@
       "label": "Giogo di Toirano to Bardineto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47159,
-      "sha256": "944e43a263bfdf8b2d688a46599d4d7f5e8ab0c051afc0a7664a7586feae1661"
+      "sha256": "0a827b22bd9b4e58c7a6932921708c489d985748533a67076e87b05ed8d8348e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Giogo di Toirano to Bardineto safety information",
       "url": "safety.json",
       "bytes": 1614,
-      "sha256": "2a21b850c788b37ebf74da532bd0fdc6f7970d9509bd9bc97b34a90b6c99d1ec"
+      "sha256": "91c3c6b89aa7e19c605628a051627354005e5076bd6c755566f0b7d3ba75d681"
     }
   ]
 }

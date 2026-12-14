@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-mallare-colla-di-san-giacomo",
   "name": "Mallare to Colla di San Giacomo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:26:35.422Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:47:35.519Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 644143,
@@ -217,7 +217,7 @@
       "label": "Mallare to Colla di San Giacomo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219634,
-      "sha256": "3983c5c3ddd71dad0ba54c29959f1aaa4420b196e40d3c33c3bdb64fa1e7f9dc"
+      "sha256": "5485f9eba5a4ebf9d7870a4d2d374b33b7b8e682da81319cf9e74db2dc3a0a3a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Mallare to Colla di San Giacomo safety information",
       "url": "safety.json",
       "bytes": 1583,
-      "sha256": "01fbdca985b3349c5ec07691e5e1e0e5444e43e92fce0ef22efb3e6bc3099a40"
+      "sha256": "c48cd6b8f92181ec0d2a42620be27736be0466b9b17282e1398335f99b33c0c9"
     }
   ]
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-loz-manda-desot",
+  "distanceKm": 4,
+  "ascentM": 421,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1691
+    },
+    {
+      "km": 0.3,
+      "elev": 1689
+    },
+    {
+      "km": 0.6,
+      "elev": 1721
+    },
+    {
+      "km": 0.9,
+      "elev": 1785
+    },
+    {
+      "km": 1.2,
+      "elev": 1935
+    },
+    {
+      "km": 1.5,
+      "elev": 2028
+    },
+    {
+      "km": 1.8,
+      "elev": 2046
+    },
+    {
+      "km": 2,
+      "elev": 2082
+    },
+    {
+      "km": 2.1,
+      "elev": 2049
+    },
+    {
+      "km": 2.4,
+      "elev": 2022
+    },
+    {
+      "km": 2.7,
+      "elev": 1991
+    },
+    {
+      "km": 3,
+      "elev": 1818
+    },
+    {
+      "km": 3.3,
+      "elev": 1768
+    },
+    {
+      "km": 3.6,
+      "elev": 1709
+    },
+    {
+      "km": 3.7,
+      "elev": 1666
+    },
+    {
+      "km": 3.9,
+      "elev": 1675
+    },
+    {
+      "km": 4,
+      "elev": 1691
+    }
+  ]
+}

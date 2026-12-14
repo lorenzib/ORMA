@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-valico-della-foce-grata",
   "name": "Valico della Foce to Grata",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:51:36.282Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:23:08.647Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 255749,
@@ -217,7 +217,7 @@
       "label": "Valico della Foce to Grata routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 18892,
-      "sha256": "f932462d727e6a4941085722d072e95ace5d0b65d3f53eb2cf11e67bad7f4591"
+      "sha256": "4247d028968768e41673e2576f7049bf99147195603898b2772b6c78486c017d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Valico della Foce to Grata safety information",
       "url": "safety.json",
       "bytes": 1600,
-      "sha256": "735840590f53695bd8a4226dd4bae02d4d84fd73988f7e1680553a58ba75508f"
+      "sha256": "a1b85cb4f216e0d71818bc7159c9720ed77b6450720940220a3692b9b9bfb399"
     }
   ]
 }

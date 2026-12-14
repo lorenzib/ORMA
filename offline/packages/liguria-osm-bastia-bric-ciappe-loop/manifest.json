@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastia-bric-ciappe-loop",
   "name": "Bastia and Bric Ciappe loop",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:36:19.520Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:04:50.387Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 331497,
@@ -217,7 +217,7 @@
       "label": "Bastia and Bric Ciappe loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40288,
-      "sha256": "0338b37d530c25f53d8fc123cb8248412956001d659e586159fa300482b58595"
+      "sha256": "3ae02d6a408e0fede4cf88b250a80e3ccb0048c025699d7779f9f0d9f868fdb8"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bastia and Bric Ciappe loop safety information",
       "url": "safety.json",
       "bytes": 1574,
-      "sha256": "3b593028f7c4f5cd536187553d22f4f29895d5f211bfa9c1a85b65c3454431c4"
+      "sha256": "2c308092b2909a9c321392c55d86bd9159d3b49137d0b91b16e982fca90d7f40"
     }
   ]
 }

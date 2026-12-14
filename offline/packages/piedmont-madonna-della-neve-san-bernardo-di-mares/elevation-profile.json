@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-madonna-della-neve-san-bernardo-di-mares",
+  "distanceKm": 11.5,
+  "ascentM": 650,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 889
+    },
+    {
+      "km": 0.9,
+      "elev": 1008
+    },
+    {
+      "km": 1.7,
+      "elev": 1100
+    },
+    {
+      "km": 2.6,
+      "elev": 1196
+    },
+    {
+      "km": 3.5,
+      "elev": 1283
+    },
+    {
+      "km": 4.4,
+      "elev": 1391
+    },
+    {
+      "km": 5.1,
+      "elev": 1495
+    },
+    {
+      "km": 5.7,
+      "elev": 1536
+    },
+    {
+      "km": 6,
+      "elev": 1522
+    },
+    {
+      "km": 6.8,
+      "elev": 1440
+    },
+    {
+      "km": 7.7,
+      "elev": 1317
+    },
+    {
+      "km": 8.6,
+      "elev": 1214
+    },
+    {
+      "km": 9.5,
+      "elev": 1110
+    },
+    {
+      "km": 10.3,
+      "elev": 1036
+    },
+    {
+      "km": 11.2,
+      "elev": 920
+    },
+    {
+      "km": 11.5,
+      "elev": 889
+    }
+  ]
+}

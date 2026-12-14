@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-evigno-la-colla",
   "name": "Evigno to La Colla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:33:51.932Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:48:44.537Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 357496,
@@ -217,7 +217,7 @@
       "label": "Evigno to La Colla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 64517,
-      "sha256": "3663fbd9645f328236f3b0c8ebc9ab3ee2947a3c39401aa4375a8bc3103085b6"
+      "sha256": "6439198fc73ad5ca983fa70ab7d6284b1e2f2d95275b9e8bad975ca36140afee"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Evigno to La Colla safety information",
       "url": "safety.json",
       "bytes": 1990,
-      "sha256": "9900e1b2735b677301b034a8f4a093aa02e76beb85ed37beea59dda703264f04"
+      "sha256": "43f13c11cd37f7ec702710d077de842ea31f836a1c28b04d67a3d055744221ac"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-terisso-gambatesa",
   "name": "Terisso to Gambatesa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:58:45.058Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:38:31.797Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 771259,
@@ -217,7 +217,7 @@
       "label": "Terisso to Gambatesa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 166216,
-      "sha256": "0939311f08ad2fdb6aeb9b74fbdf55b05a37cfe4f0f146fa9064bf5748a5a05a"
+      "sha256": "0b5d23ffcd9424a46caff747fabb3e29941491e7b43964e82fc88beed8bd781f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Terisso to Gambatesa safety information",
       "url": "safety.json",
       "bytes": 2001,
-      "sha256": "c1cc002373cd1f37b61858b4a9d2f0d618ec676cb8e3efd7eb1860c770e574db"
+      "sha256": "6b1ba6ec179c9efec765a65caad3ba995b74bd33526b285900c3fb9a0f24f224"
     }
   ]
 }

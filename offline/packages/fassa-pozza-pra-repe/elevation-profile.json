@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-pozza-pra-repe",
+  "distanceKm": 4.7,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1311
+    },
+    {
+      "km": 0.4,
+      "elev": 1376
+    },
+    {
+      "km": 0.7,
+      "elev": 1484
+    },
+    {
+      "km": 1.1,
+      "elev": 1575
+    },
+    {
+      "km": 1.5,
+      "elev": 1556
+    },
+    {
+      "km": 1.8,
+      "elev": 1510
+    },
+    {
+      "km": 2.1,
+      "elev": 1418
+    },
+    {
+      "km": 2.5,
+      "elev": 1329
+    },
+    {
+      "km": 2.8,
+      "elev": 1320
+    },
+    {
+      "km": 3.2,
+      "elev": 1324
+    },
+    {
+      "km": 3.5,
+      "elev": 1317
+    },
+    {
+      "km": 3.9,
+      "elev": 1311
+    },
+    {
+      "km": 4.2,
+      "elev": 1308
+    },
+    {
+      "km": 4.5,
+      "elev": 1305
+    },
+    {
+      "km": 4.7,
+      "elev": 1311
+    }
+  ]
+}

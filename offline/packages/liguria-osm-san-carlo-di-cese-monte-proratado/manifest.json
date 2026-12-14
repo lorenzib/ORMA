@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-carlo-di-cese-monte-proratado",
   "name": "San Carlo di Cese to Monte Proratado",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:20:31.663Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:45:10.855Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 688331,
@@ -217,7 +217,7 @@
       "label": "San Carlo di Cese to Monte Proratado routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 121315,
-      "sha256": "82419e458d88d1d92a2102ec62fbcec8be7bf20e150312cbdf6cd89f4197a24d"
+      "sha256": "85234f530cb1321610e669487a8cb3e99675c86549f3bb6f9b8a6ffeb0fb87fb"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Carlo di Cese to Monte Proratado safety information",
       "url": "safety.json",
       "bytes": 2389,
-      "sha256": "9a74ebfdefe5d96ba6d2329124b9e3cdcec46bbaf982cda360e1cb9c33853f45"
+      "sha256": "64ae73d313fe6a47e1ef9849be6fc327fd421b2b35f4d79be981e2f44649fe21"
     }
   ]
 }

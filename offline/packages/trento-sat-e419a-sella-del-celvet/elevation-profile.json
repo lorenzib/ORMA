@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e419a-sella-del-celvet",
+  "distanceKm": 2.8,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 668
+    },
+    {
+      "km": 0.3,
+      "elev": 657
+    },
+    {
+      "km": 0.4,
+      "elev": 640
+    },
+    {
+      "km": 0.6,
+      "elev": 598
+    },
+    {
+      "km": 0.7,
+      "elev": 585
+    },
+    {
+      "km": 0.9,
+      "elev": 599
+    },
+    {
+      "km": 1.1,
+      "elev": 610
+    },
+    {
+      "km": 1.3,
+      "elev": 647
+    },
+    {
+      "km": 1.4,
+      "elev": 673
+    },
+    {
+      "km": 1.7,
+      "elev": 619
+    },
+    {
+      "km": 1.9,
+      "elev": 598
+    },
+    {
+      "km": 2.1,
+      "elev": 594
+    },
+    {
+      "km": 2.3,
+      "elev": 630
+    },
+    {
+      "km": 2.5,
+      "elev": 657
+    },
+    {
+      "km": 2.7,
+      "elev": 666
+    },
+    {
+      "km": 2.8,
+      "elev": 668
+    }
+  ]
+}

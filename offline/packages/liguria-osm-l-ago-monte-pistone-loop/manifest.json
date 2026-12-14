@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-l-ago-monte-pistone-loop",
   "name": "Monte Pistone loop from L’Ago",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:56:39.503Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:34:50.902Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 383581,
@@ -217,7 +217,7 @@
       "label": "Monte Pistone loop from L’Ago routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 97691,
-      "sha256": "8d21fbdef60e2379c3d58b64469844b1a36d3ae69a6541c6bdee637dbe8a26d1"
+      "sha256": "13ef2139a1e52d6601741aa5ec0e0139880dd9553f15c57b127e09148a984415"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Monte Pistone loop from L’Ago safety information",
       "url": "safety.json",
       "bytes": 1579,
-      "sha256": "f402621c0acb75d2ead4da30a8f08e4acd18683a8af46d2513ded2b791fc572d"
+      "sha256": "1a018e172f262b7364d0520aa3fecf35133b676b0f8425282fa982498ab41b2f"
     }
   ]
 }

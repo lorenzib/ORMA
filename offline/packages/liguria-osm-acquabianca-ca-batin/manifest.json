@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-acquabianca-ca-batin",
   "name": "Acquabianca to Ca’ Batin",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:54:45.857Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:26:58.187Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287243,
@@ -217,7 +217,7 @@
       "label": "Acquabianca to Ca’ Batin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31906,
-      "sha256": "33b8216f4c3fe2405b5f80266797d97a601b62edde15ef6b2b6bdf5efaa8a0ff"
+      "sha256": "764c6ccfb88ea76099911d2993e8e726cb0afa1ea246946c91d0b988c90ba0c4"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Acquabianca to Ca’ Batin safety information",
       "url": "safety.json",
       "bytes": 1600,
-      "sha256": "126561a966ddaa3f86615c7a31d1189b6d9ecf78d4154a67c4360d4520f39876"
+      "sha256": "9f3362cdc6237c9a6554fadeb03fd4d9d0f29cb7c7505f3ac21578179dd00733"
     }
   ]
 }

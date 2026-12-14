@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-cerisola-lago-delle-lame",
   "name": "Cerisola to Lago delle Lame",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:18:57.500Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:43:37.881Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 377882,
@@ -217,7 +217,7 @@
       "label": "Cerisola to Lago delle Lame routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50827,
-      "sha256": "bbda589c534df730b5eaad92df28ec4a48b8b17b4fa0ce46bec4e77657a63f34"
+      "sha256": "d167227756833635d4b35e4702fc614aba7a7095d6a084d5cbc364ac02b8d1ca"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Cerisola to Lago delle Lame safety information",
       "url": "safety.json",
       "bytes": 1577,
-      "sha256": "9e78cbf96b5b2145dc679001b3de3242a886244e5b399e7ed0bc802f5e21e0f1"
+      "sha256": "a80258d8cecc171c1adcc16f4c0b8bf0e7cd73cf032b17e347db58f52b385999"
     }
   ]
 }

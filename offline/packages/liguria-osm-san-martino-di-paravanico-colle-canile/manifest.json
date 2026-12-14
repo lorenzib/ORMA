@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-martino-di-paravanico-colle-canile",
   "name": "San Martino di Paravanico to Colle Canile",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:23:38.075Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:46:12.780Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 597075,
@@ -217,7 +217,7 @@
       "label": "San Martino di Paravanico to Colle Canile routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 107349,
-      "sha256": "dd449eab879af4d9d334bcc1aaba7b3fedf4888642c0ff4a51ba045ed0d8665d"
+      "sha256": "9548eae7f9cf32066945bb035c1af5260fd08c041dd72d233aeeba1a6352049a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Martino di Paravanico to Colle Canile safety information",
       "url": "safety.json",
       "bytes": 2434,
-      "sha256": "7ba84cf24e0e50cb0b36d8b08c669f73457d6aed0af6310c126a1b8d7e606ee7"
+      "sha256": "c49cd1b316cd6da5379b494e98630687c14a15a97e6825ee77abff236e33d91d"
     }
   ]
 }

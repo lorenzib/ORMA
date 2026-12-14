@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-lisorno-groppo",
   "name": "Lisorno to Groppo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:39:53.915Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:08:13.878Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313426,
@@ -217,7 +217,7 @@
       "label": "Lisorno to Groppo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50602,
-      "sha256": "32d327006bc4020fa3d5348356e247f9710a7b1dc2e9b5c55edd87595a707289"
+      "sha256": "de10296e8e4762f0094afe9131f6e5b6ff8e80bc36a9503eb7c56812ce9b085e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lisorno to Groppo safety information",
       "url": "safety.json",
       "bytes": 1553,
-      "sha256": "14388518edfce7ee1676fc0f4589126a71bfd89d1f2e487538b8ff4b88b3f9cc"
+      "sha256": "c30267819947c96bc578d84938539eb2fde721064644d439fc606c7c5012f87f"
     }
   ]
 }

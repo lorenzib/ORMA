@@ -320,13 +320,9 @@ function initTrailReports(map, trail){
       });
     updatePhotoStripControls(visible.length);
     if (!visible.length){
-      photosListEl.innerHTML = `<div class="empty-state empty-state--compact">
-        <p class="empty-state__title">${tx('No trail photos yet')}</p>
-        <p class="empty-state__copy">${tx('Add a recent, useful view so others can recognise the route and conditions.')}</p>
-        <div class="empty-state__actions"><button type="button" class="empty-state__action" data-empty-photo>${tx('Add the first photo')}</button></div>
-      </div>`;
-      const emptyPhoto = photosListEl.querySelector('[data-empty-photo]');
-      if (emptyPhoto) emptyPhoto.addEventListener('click', openPhotoModal);
+      // Photos and reviews share one card (owner, 10 Dec): with no photos the
+      // strip is simply left out; "Add a photo" sits in the card's header.
+      photosListEl.innerHTML = '';
       return;
     }
     photosListEl.innerHTML = visible.map((photo, index) => {
@@ -585,6 +581,24 @@ function initTrailReports(map, trail){
     });
   }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
+
+  // Only a member can rate, review or add a photo (owner, 10 Dec). A guest
+  // sees one line with Log in instead of the paws and the two buttons; after
+  // logging in they land on the review form. Nothing shows until sign-in is
+  // known, so a member never sees the guest line flash first.
+  const guestReview = document.getElementById('tpGuestReview');
+  const guestReviewBtn = document.getElementById('tpGuestReviewBtn');
+  function paintReviewAccess(user){
+    const member = !!user;
+    document.querySelectorAll('#td2ReviewsCard [data-member-only]').forEach(el => { el.hidden = !member; });
+    if (guestReview) guestReview.hidden = member;
+  }
+  if (guestReviewBtn) guestReviewBtn.addEventListener('click', () => openReviewModal());
+  function watchReviewAccess(){
+    if (window.DoloPawsAuth && typeof window.DoloPawsAuth.onChange === 'function') window.DoloPawsAuth.onChange(paintReviewAccess);
+  }
+  if (window.DoloPawsAuth) watchReviewAccess();
+  else window.addEventListener('dolopaws-auth-ready', watchReviewAccess, { once: true });
 
   let resumedAction = false;
   function resumePendingAction(user){

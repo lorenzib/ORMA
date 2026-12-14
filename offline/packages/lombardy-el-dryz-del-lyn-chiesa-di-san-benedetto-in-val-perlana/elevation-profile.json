@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-el-dryz-del-lyn-chiesa-di-san-benedetto-in-val-perlana",
+  "distanceKm": 7.5,
+  "ascentM": 594,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 328
+    },
+    {
+      "km": 0.6,
+      "elev": 454
+    },
+    {
+      "km": 1.1,
+      "elev": 534
+    },
+    {
+      "km": 1.7,
+      "elev": 608
+    },
+    {
+      "km": 2.3,
+      "elev": 717
+    },
+    {
+      "km": 2.9,
+      "elev": 788
+    },
+    {
+      "km": 3.4,
+      "elev": 860
+    },
+    {
+      "km": 4,
+      "elev": 829
+    },
+    {
+      "km": 4.1,
+      "elev": 861
+    },
+    {
+      "km": 4.6,
+      "elev": 788
+    },
+    {
+      "km": 5.1,
+      "elev": 719
+    },
+    {
+      "km": 5.7,
+      "elev": 621
+    },
+    {
+      "km": 6.2,
+      "elev": 537
+    },
+    {
+      "km": 6.8,
+      "elev": 463
+    },
+    {
+      "km": 7.4,
+      "elev": 345
+    },
+    {
+      "km": 7.5,
+      "elev": 328
+    }
+  ]
+}

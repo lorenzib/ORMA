@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-schleierwasserfall-runde",
+  "distanceKm": 5.5,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 854
+    },
+    {
+      "km": 0.4,
+      "elev": 897
+    },
+    {
+      "km": 0.8,
+      "elev": 962
+    },
+    {
+      "km": 1.3,
+      "elev": 1058
+    },
+    {
+      "km": 1.7,
+      "elev": 1095
+    },
+    {
+      "km": 2.1,
+      "elev": 1173
+    },
+    {
+      "km": 2.4,
+      "elev": 1263
+    },
+    {
+      "km": 2.8,
+      "elev": 1305
+    },
+    {
+      "km": 3,
+      "elev": 1334
+    },
+    {
+      "km": 3.3,
+      "elev": 1244
+    },
+    {
+      "km": 3.7,
+      "elev": 1146
+    },
+    {
+      "km": 4.1,
+      "elev": 1018
+    },
+    {
+      "km": 4.5,
+      "elev": 963
+    },
+    {
+      "km": 4.9,
+      "elev": 926
+    },
+    {
+      "km": 5.3,
+      "elev": 873
+    },
+    {
+      "km": 5.5,
+      "elev": 854
+    }
+  ]
+}

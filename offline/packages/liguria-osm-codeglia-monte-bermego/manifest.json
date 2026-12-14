@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-codeglia-monte-bermego",
   "name": "Codeglia to Monte Bermego",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:00:01.370Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:40:27.128Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 286504,
@@ -217,7 +217,7 @@
       "label": "Codeglia to Monte Bermego routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38191,
-      "sha256": "50d31819b11db6532525d16d4b07d88ce0ca9b41552941a398d6830be25826da"
+      "sha256": "dfe26a2daa3572a916362317edab6b7ba15aaecea62d515e76fbf033daeb13a8"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Codeglia to Monte Bermego safety information",
       "url": "safety.json",
       "bytes": 1738,
-      "sha256": "41320da86ccfd5fa4f3f471407bec690f9d66cf80821323fdb4f6c0c7d35a6c4"
+      "sha256": "910fdd4174fd94805eecb24e74b1d40f48123807004bd4bd073ae212bb116994"
     }
   ]
 }

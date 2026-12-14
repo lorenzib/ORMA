@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-ronco-scrivia-monte-reale",
   "name": "Ronco Scrivia to Monte Reale",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:24:17.007Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:46:29.426Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504533,
@@ -217,7 +217,7 @@
       "label": "Ronco Scrivia to Monte Reale routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 86825,
-      "sha256": "9ac288f565d708ce22175b03433871c55eda44350e936ea2f3f8b84c5ee36303"
+      "sha256": "c6025d69d26df385c327f63b287c252913cddbc5223d31a79b85d21faad6a3de"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Ronco Scrivia to Monte Reale safety information",
       "url": "safety.json",
       "bytes": 2044,
-      "sha256": "4211a75d7347be4101e40b53fe320b1505597e4f32799ef21406c5a0aacd3b06"
+      "sha256": "2a4377531e268970db9ddccaebcb3923a099f7f7547107bd171a87af856418ea"
     }
   ]
 }

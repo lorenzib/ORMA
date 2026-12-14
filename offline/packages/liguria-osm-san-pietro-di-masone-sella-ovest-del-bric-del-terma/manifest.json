@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma",
   "name": "San Pietro di Masone to Sella ovest del Bric del Terma",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:47:46.334Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:15:30.034Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 338781,
@@ -217,7 +217,7 @@
       "label": "San Pietro di Masone to Sella ovest del Bric del Terma routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42149,
-      "sha256": "2da4b9d9b87d57f3fce85a5085ec43717449925255ce8c68e6e2094830951ef1"
+      "sha256": "816772caab69903536c82f9794419ef353094c7e808737b5a0ac5ba66d327cab"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Pietro di Masone to Sella ovest del Bric del Terma safety information",
       "url": "safety.json",
       "bytes": 2154,
-      "sha256": "3047ef6eef1d37e0eee194e4327126dde34d78e69a6fde8b4fe66ff49ba37be7"
+      "sha256": "d9e548a77e83e9caf6796f07dd51423eaff0a759e6caff613cfd450bd1e51a09"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo",
   "name": "Passo dei Giovi to Pendici ovest del Bric Montaldo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:03:19.991Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:43:50.745Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 436943,
@@ -217,7 +217,7 @@
       "label": "Passo dei Giovi to Pendici ovest del Bric Montaldo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 63738,
-      "sha256": "211789ff9f1c2813ba8cdb365e6e590a293929605c86278ab001ceb1e4b64df4"
+      "sha256": "86ae1983a2350b559826f33d28e9f3a0cc50f6223dbba58a5906e6eab24cc467"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Passo dei Giovi to Pendici ovest del Bric Montaldo safety information",
       "url": "safety.json",
       "bytes": 2121,
-      "sha256": "8f96f5ee1717715583099a39ebf496b5467d2f159aa14cf4b8f43b50418d6a2b"
+      "sha256": "3a95e9e1f496536d7195aaab2226271cfe44317f77fc43d3fe6d6d58ce7df478"
     }
   ]
 }

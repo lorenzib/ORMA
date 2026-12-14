@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-quinto-monte-fasce",
   "name": "Quinto to Monte Fasce",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:25:37.168Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:47:19.684Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 924044,
@@ -217,7 +217,7 @@
       "label": "Quinto to Monte Fasce routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 324027,
-      "sha256": "07c2a45046c679f2c605340534b040f6215e43c0ed58437c4b0eba6be8765270"
+      "sha256": "802971c7ce2a5b32877d5c01fea4c106bade541337ad0f4114e5bfe54bc98643"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Quinto to Monte Fasce safety information",
       "url": "safety.json",
       "bytes": 2001,
-      "sha256": "e6d07fb921c28056988dfb644b2ae4dab742d15e97d57510a2476a6414b72a56"
+      "sha256": "466ac66bbc99b8fa57bf386e44ba5d2782f949feea22bea7b8d71188bd435b03"
     }
   ]
 }

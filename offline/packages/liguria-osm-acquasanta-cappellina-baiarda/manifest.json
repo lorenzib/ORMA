@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-acquasanta-cappellina-baiarda",
   "name": "Acquasanta to Cappellina Baiarda",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:52:32.985Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:25:33.947Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 658261,
@@ -217,7 +217,7 @@
       "label": "Acquasanta to Cappellina Baiarda routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 181143,
-      "sha256": "4e0f8447712109448bd1f7dc9db638c6a615b87cdf04df42e959daec7f0203ce"
+      "sha256": "4c9cb58cb583fea0212dd2fc961a3622632476b5b699795c7cb033c3d32c1bea"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Acquasanta to Cappellina Baiarda safety information",
       "url": "safety.json",
       "bytes": 2046,
-      "sha256": "580620387d226aca8d26e76892fd264c739625e6a5896afa82293f439e0ece8e"
+      "sha256": "a4b234c801111f16c88b9cdb33ed4a8caa47c19ca12e2ad2785928e33eecc4f6"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pignone-prato-di-corno",
   "name": "Pignone to Prato di Corno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:53:36.056Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:26:17.818Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 423438,
@@ -217,7 +217,7 @@
       "label": "Pignone to Prato di Corno routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122781,
-      "sha256": "1fbb5dc08c82ec75fd536ed4e38aa37907e580dae3f50b55606cd79a9045d394"
+      "sha256": "754015a42cf26ddf97754e0d1a3ae951907accc450b760bb38b9a702cc42aa14"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Pignone to Prato di Corno safety information",
       "url": "safety.json",
       "bytes": 1570,
-      "sha256": "a482a370006cc417c9ba1cef193ed2477a78581cfc4f58ea526e10e07c8e33da"
+      "sha256": "229a932a79f7167d19a2d55d4cb8d5a6d077249a8a54afd4bb17f3f4bd272f57"
     }
   ]
 }

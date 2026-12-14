@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-giacomo-costa-di-san-giacomo",
   "name": "San Giacomo to Costa di San Giacomo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:01:27.859Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:41:57.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 287929,
@@ -217,7 +217,7 @@
       "label": "San Giacomo to Costa di San Giacomo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 17702,
-      "sha256": "6d45a5bec7ba08dc81696f09a75be4b03f07da7d74fe5dbaff9834a2aaa9e0e9"
+      "sha256": "e3fd8c2dab36d6390d88b4149f4b7ab029cde4471aec9227169278f4f86c9be7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Giacomo to Costa di San Giacomo safety information",
       "url": "safety.json",
       "bytes": 2057,
-      "sha256": "68fec320864c0c25707ff3b666d340054a9b386a6e7977e6ad637e21e0e99dd7"
+      "sha256": "cd0d73c7ee763f16d0fbe20ae9e6e23797e505220fe825fc7ed57f37ebcff95f"
     }
   ]
 }

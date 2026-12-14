@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-montoggio-casa-teitin",
   "name": "Montoggio to Casa Teitin",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:21:24.962Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T09:45:32.985Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 514308,
@@ -217,7 +217,7 @@
       "label": "Montoggio to Casa Teitin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 108299,
-      "sha256": "02fdb7c7e1052ced0d1e70a42b9fe41abe5514438b4ac83d4b2d50616c54b422"
+      "sha256": "fb9f829f0d87f28bf62ff9a5beb93a5c4d1936c8fc8fad9c1a3a861ed7ec0e1d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Montoggio to Casa Teitin safety information",
       "url": "safety.json",
       "bytes": 1736,
-      "sha256": "66438b1718585f3e4b3dd01262a5e189b79ecf23bda25fddb332d05483d384ca"
+      "sha256": "fa2edcec58eb67ba47420d75e6e961b68179cdaabb5a91044377a8c832fe5e66"
     }
   ]
 }

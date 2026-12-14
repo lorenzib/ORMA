@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-dolceacqua-cima-tramontina",
   "name": "Dolceacqua to Cima Tramontina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:46:01.713Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:14:37.171Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1090792,
@@ -217,7 +217,7 @@
       "label": "Dolceacqua to Cima Tramontina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 375927,
-      "sha256": "2300291df80f32886e72e1ac23e9756a76a1a279fbced5807a37ba700070518e"
+      "sha256": "e9dffcd353ea3351c6fdf32b065baa848b8927b6c2114b1e45723d68059ee856"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Dolceacqua to Cima Tramontina safety information",
       "url": "safety.json",
       "bytes": 2064,
-      "sha256": "a4c1a52e72c0b6f749d8e60fada513dbf79ca20586df957a5655f7d99b4889b6"
+      "sha256": "73a554d6b2b57f717869ca084d061c10301ad359c036c3f773c7077517d68176"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-corniglia-la-cigoletta",
   "name": "Corniglia to La Cigoletta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:05:43.172Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T10:44:44.947Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 398930,
@@ -217,7 +217,7 @@
       "label": "Corniglia to La Cigoletta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65863,
-      "sha256": "28ce01850b56e2bfc10e94f2376261e0349ea425a67535c6b9ef501554c5865b"
+      "sha256": "da43a944902be749a49bae24bdc2182893ccab082cf878d8bddd9bc07a598bad"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Corniglia to La Cigoletta safety information",
       "url": "safety.json",
       "bytes": 1587,
-      "sha256": "c2c2e825c23ccdc35c1d58e2699eea4ea09cdefc11059c775d890801a50d9932"
+      "sha256": "0d0efe50dbac0910ccaa75450e1a5acea03e1d3f14ebd48ded3d5704198e9514"
     }
   ]
 }

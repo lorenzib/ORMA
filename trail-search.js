@@ -125,6 +125,8 @@
     ['bavaria', 'baviera', 'bayern'],
     ['bavarian alps', 'alpi bavaresi', 'bayerische alpen'],
     ['apennines', 'appennini', 'appennino', 'apennin'],
+    ['provence', 'provenza'],
+    ['cote d azur', 'costa azzurra', 'french riviera', 'riviera francese'],
   ];
 
   function fold(value){

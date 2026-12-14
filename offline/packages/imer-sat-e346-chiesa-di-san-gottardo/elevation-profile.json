@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "imer-sat-e346-chiesa-di-san-gottardo",
+  "distanceKm": 7.2,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 628
+    },
+    {
+      "km": 0.6,
+      "elev": 683
+    },
+    {
+      "km": 1.1,
+      "elev": 729
+    },
+    {
+      "km": 1.7,
+      "elev": 819
+    },
+    {
+      "km": 2.2,
+      "elev": 922
+    },
+    {
+      "km": 2.8,
+      "elev": 927
+    },
+    {
+      "km": 3.2,
+      "elev": 940
+    },
+    {
+      "km": 3.6,
+      "elev": 999
+    },
+    {
+      "km": 3.8,
+      "elev": 979
+    },
+    {
+      "km": 4.3,
+      "elev": 930
+    },
+    {
+      "km": 4.9,
+      "elev": 940
+    },
+    {
+      "km": 5.4,
+      "elev": 870
+    },
+    {
+      "km": 6,
+      "elev": 734
+    },
+    {
+      "km": 6.5,
+      "elev": 698
+    },
+    {
+      "km": 7.1,
+      "elev": 653
+    },
+    {
+      "km": 7.2,
+      "elev": 628
+    }
+  ]
+}
