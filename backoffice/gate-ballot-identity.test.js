@@ -133,7 +133,7 @@ describe('when the queue genuinely has to shorten a ballot',()=>{
   });
 
   test('it says so, rather than offering boxes that cannot add up',()=>{
-    const fitted=fitReviewQueue({items:Array.from({length:60},(unused,index)=>heavy(index))});
+    const fitted=fitReviewQueue({items:Array.from({length:60},(unused,index)=>heavy(index))},{budget:2_700_000});
     const abridged=fitted.items.filter(entry=>entry.blockingReasonsAbridged===true);
     expect(abridged.length).toBeGreaterThan(0);
     // Abridged means cut, and cut means short of the full list by construction.

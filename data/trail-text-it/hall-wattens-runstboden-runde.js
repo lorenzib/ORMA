@@ -1,0 +1,16 @@
+// hall-wattens-runstboden-runde in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a loop from the Absam sports ground up the forest road to the Runstboden west above the Halltal, with a bench at the top, and down into the Halltal and back beside the Halltal road": "un anello dal campo sportivo di Absam su per la strada forestale fino al Runstboden a ovest sopra l’Halltal, con una panchina in cima, e giù nell’Halltal con ritorno accanto alla strada della valle",
+  "An easy loop from the Absam sports ground up the forest road to a bench on the Runstboden above the Halltal, and back into the valley. 4.6 km, about 1 h 30.": "Un facile anello dal campo sportivo di Absam su per la strada forestale fino a una panchina sul Runstboden sopra l’Halltal, e ritorno in valle. 4,6 km, circa 1 h 30.",
+  "Start at the Absam sports ground: about 4.6 km with 186 m of climb, about 1 h 30. The board lists it from April to October.": "Parti dal campo sportivo di Absam: circa 4,6 km con 186 m di dislivello, circa 1 h 30. L’ente turistico lo indica da aprile a ottobre.",
+  "The start and end are on quiet lanes by the sports ground, and the way back runs beside the Halltal road: keep your dog on a short lead there": "La partenza e l’arrivo sono su stradine tranquille presso il campo sportivo, e il ritorno corre accanto alla strada dell’Halltal: tieni il cane al guinzaglio corto",
+  "Forestry work may close the forest road for a time: follow the signs": "I lavori forestali possono chiudere per un periodo la strada forestale: segui i cartelli",
+  "Forest roads and quiet lanes": "Strade forestali e stradine tranquille",
+  "The Absam sports ground, at the foot of the Halltal": "Il campo sportivo di Absam, ai piedi dell’Halltal",
+  "Route map of The Runstboden round above the Halltal from Absam: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro del Runstboden sopra l’Halltal da Absam: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the forest road climbs through the woods.": "Per lo più all’ombra: la strada forestale sale nel bosco.",
+  "Start at the car park by the Absam sports ground; buses stop at “Absam Eichat Bettelwurfsiedlung”, about 5 minutes on foot.": "Parti dal parcheggio presso il campo sportivo di Absam; gli autobus fermano a “Absam Eichat Bettelwurfsiedlung”, a circa 5 minuti a piedi.",
+  "Climb on the forest road west above the Halltal to the Runstboden, where a bench waits at the highest point. From there the path goes north down into the Halltal. Walk back beside the Halltal road to the sports ground.": "Sali sulla strada forestale a ovest sopra l’Halltal fino al Runstboden, dove nel punto più alto c’è una panchina. Da lì il sentiero scende verso nord nell’Halltal. Torna accanto alla strada dell’Halltal fino al campo sportivo.",
+  "Forest road up to the Runstboden; down north into the Halltal; back beside the Halltal road to the sports ground.": "Strada forestale fino al Runstboden; giù verso nord nell’Halltal; ritorno accanto alla strada dell’Halltal fino al campo sportivo.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

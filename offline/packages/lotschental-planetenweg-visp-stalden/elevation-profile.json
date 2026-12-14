@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lotschental-planetenweg-visp-stalden",
+  "distanceKm": 14.8,
+  "ascentM": 194,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 656
+    },
+    {
+      "km": 0.9,
+      "elev": 655
+    },
+    {
+      "km": 1.2,
+      "elev": 658
+    },
+    {
+      "km": 2.3,
+      "elev": 662
+    },
+    {
+      "km": 3.4,
+      "elev": 673
+    },
+    {
+      "km": 4.5,
+      "elev": 694
+    },
+    {
+      "km": 5.7,
+      "elev": 712
+    },
+    {
+      "km": 6.7,
+      "elev": 720
+    },
+    {
+      "km": 7.1,
+      "elev": 813
+    },
+    {
+      "km": 7.7,
+      "elev": 813
+    },
+    {
+      "km": 8.8,
+      "elev": 737
+    },
+    {
+      "km": 10,
+      "elev": 701
+    },
+    {
+      "km": 11.1,
+      "elev": 690
+    },
+    {
+      "km": 12.2,
+      "elev": 668
+    },
+    {
+      "km": 13.3,
+      "elev": 671
+    },
+    {
+      "km": 14.4,
+      "elev": 660
+    },
+    {
+      "km": 14.8,
+      "elev": 656
+    }
+  ]
+}

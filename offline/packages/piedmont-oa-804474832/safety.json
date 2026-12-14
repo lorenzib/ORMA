@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804474832",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 174,
+    "highestPointM": 1134,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 44.792256,
+    "lng": 7.200259,
+    "label": "The village centre of Rorà, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of mountain path (T2): watch your dog’s footing on roots and stones.",
+    "The first and last metres are on the village lane: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Bandì loop above Rorà": "L’anello dei Bandì sopra Rorà",
+    "The village centre of Rorà, the published start": "Il centro di Rorà, la partenza ufficiale",
+    "About 1.1 km of mountain path (T2): watch your dog’s footing on roots and stones.": "Circa 1,1 km di sentiero di montagna (T2): attenzione all’appoggio del cane su radici e sassi.",
+    "The first and last metres are on the village lane: keep your dog close.": "I primi e gli ultimi metri sono sulla strada del paese: tieni il cane vicino."
+  }
+}

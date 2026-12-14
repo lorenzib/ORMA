@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bedollo-sat-e443b-malga-stramaiolo-bassa",
+  "distanceKm": 7.7,
+  "ascentM": 215,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1464
+    },
+    {
+      "km": 0.6,
+      "elev": 1491
+    },
+    {
+      "km": 1.2,
+      "elev": 1528
+    },
+    {
+      "km": 1.8,
+      "elev": 1621
+    },
+    {
+      "km": 2.4,
+      "elev": 1640
+    },
+    {
+      "km": 2.9,
+      "elev": 1656
+    },
+    {
+      "km": 3.5,
+      "elev": 1676
+    },
+    {
+      "km": 3.7,
+      "elev": 1689
+    },
+    {
+      "km": 4,
+      "elev": 1688
+    },
+    {
+      "km": 4.6,
+      "elev": 1655
+    },
+    {
+      "km": 5.1,
+      "elev": 1635
+    },
+    {
+      "km": 5.7,
+      "elev": 1626
+    },
+    {
+      "km": 6.3,
+      "elev": 1546
+    },
+    {
+      "km": 6.9,
+      "elev": 1501
+    },
+    {
+      "km": 7.5,
+      "elev": 1470
+    },
+    {
+      "km": 7.7,
+      "elev": 1464
+    }
+  ]
+}

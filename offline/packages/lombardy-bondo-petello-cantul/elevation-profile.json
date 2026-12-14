@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bondo-petello-cantul",
+  "distanceKm": 8.8,
+  "ascentM": 618,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 422
+    },
+    {
+      "km": 0.7,
+      "elev": 490
+    },
+    {
+      "km": 1.4,
+      "elev": 566
+    },
+    {
+      "km": 2,
+      "elev": 686
+    },
+    {
+      "km": 2.7,
+      "elev": 793
+    },
+    {
+      "km": 3.4,
+      "elev": 907
+    },
+    {
+      "km": 4,
+      "elev": 950
+    },
+    {
+      "km": 4.4,
+      "elev": 1018
+    },
+    {
+      "km": 4.6,
+      "elev": 988
+    },
+    {
+      "km": 5.3,
+      "elev": 926
+    },
+    {
+      "km": 5.9,
+      "elev": 825
+    },
+    {
+      "km": 6.6,
+      "elev": 724
+    },
+    {
+      "km": 7.3,
+      "elev": 621
+    },
+    {
+      "km": 7.9,
+      "elev": 509
+    },
+    {
+      "km": 8.6,
+      "elev": 436
+    },
+    {
+      "km": 8.8,
+      "elev": 422
+    }
+  ]
+}
