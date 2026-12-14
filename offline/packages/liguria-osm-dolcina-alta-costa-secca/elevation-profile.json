@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-dolcina-alta-costa-secca",
+  "distanceKm": 3.1,
+  "ascentM": 174,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 319
+    },
+    {
+      "km": 0.2,
+      "elev": 322
+    },
+    {
+      "km": 0.5,
+      "elev": 338
+    },
+    {
+      "km": 0.7,
+      "elev": 346
+    },
+    {
+      "km": 0.9,
+      "elev": 360
+    },
+    {
+      "km": 1.2,
+      "elev": 332
+    },
+    {
+      "km": 1.4,
+      "elev": 370
+    },
+    {
+      "km": 1.5,
+      "elev": 385
+    },
+    {
+      "km": 1.6,
+      "elev": 365
+    },
+    {
+      "km": 1.9,
+      "elev": 343
+    },
+    {
+      "km": 2.1,
+      "elev": 352
+    },
+    {
+      "km": 2.3,
+      "elev": 357
+    },
+    {
+      "km": 2.6,
+      "elev": 363
+    },
+    {
+      "km": 2.8,
+      "elev": 329
+    },
+    {
+      "km": 2.9,
+      "elev": 313
+    },
+    {
+      "km": 3,
+      "elev": 329
+    },
+    {
+      "km": 3.1,
+      "elev": 319
+    }
+  ]
+}

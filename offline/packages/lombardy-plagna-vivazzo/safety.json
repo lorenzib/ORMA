@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-plagna-vivazzo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.9,
+    "ascentM": 762,
+    "highestPointM": 1238,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.774803,
+    "lng": 10.229718,
+    "label": "Plagna, Pezzaze, where waymarked path 329 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vivazzo from Plagna": "Da Plagna a Vivazzo",
+    "Plagna, Pezzaze, where waymarked path 329 starts": "Plagna, Pezzaze, dove parte il sentiero 329",
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

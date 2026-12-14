@@ -45,12 +45,6 @@
       ],
       "highPoint": 1134
     },
-    "albiano-biotopo-monte-barco": {
-      "regions": [
-        "IT-32-TN-15"
-      ],
-      "highPoint": 900
-    },
     "albiano-lago-di-santa-colomba": {
       "regions": [
         "IT-32-TN-03",
@@ -1423,12 +1417,6 @@
       ],
       "highPoint": 1762
     },
-    "carano-passeggiata-dei-pini": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 1193
-    },
     "carbonare-giro-del-diaol": {
       "regions": [
         "IT-32-TN-06",
@@ -1447,12 +1435,6 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1279
-    },
-    "castelir-forte-dossaccio": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1830
     },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
       "regions": [
@@ -2157,12 +2139,6 @@
         "IT-34-BL-06"
       ],
       "highPoint": 940
-    },
-    "ferrari-biotopo-laghestel": {
-      "regions": [
-        "IT-32-TN-21"
-      ],
-      "highPoint": 947
     },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "regions": [
@@ -3922,12 +3898,6 @@
       ],
       "highPoint": 1851
     },
-    "maranza-boschi-della-maranza": {
-      "regions": [
-        "IT-32-TN-10"
-      ],
-      "highPoint": 1258
-    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
         "IT-32-BZ-08",
@@ -5102,12 +5072,6 @@
         "IT-32-TN-21"
       ],
       "highPoint": 1993
-    },
-    "paluat-malga-valmaggiore": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1623
     },
     "passo-sommo-forte-sommo-alto": {
       "regions": [
@@ -7207,12 +7171,6 @@
       ],
       "highPoint": 1207
     },
-    "pine-ferrari-montagnaga-ciclabile": {
-      "regions": [
-        "IT-32-TN-21"
-      ],
-      "highPoint": 945
-    },
     "pinzolo-sat-o277-lago-ritort": {
       "regions": [
         "IT-32-TN-04"
@@ -7237,18 +7195,6 @@
         "IT-32-TN-03"
       ],
       "highPoint": 507
-    },
-    "ponciach-giro-monte-pincaldo": {
-      "regions": [
-        "IT-32-TN-15"
-      ],
-      "highPoint": 1297
-    },
-    "ponciach-lago-di-valda": {
-      "regions": [
-        "IT-32-TN-15"
-      ],
-      "highPoint": 1421
     },
     "ponte-conseria-passo-cinque-croci": {
       "regions": [
@@ -7586,13 +7532,6 @@
       ],
       "highPoint": 1383
     },
-    "santa-colomba-sentiero-delle-canope": {
-      "regions": [
-        "IT-32-TN-03",
-        "IT-32-TN-15"
-      ],
-      "highPoint": 963
-    },
     "santa-maddalena": {
       "regions": [
         "IT-32-BZ-18",
@@ -7828,12 +7767,6 @@
         "CH-4121"
       ],
       "highPoint": 1032
-    },
-    "smarano-passeggiata-della-merlonga": {
-      "regions": [
-        "IT-32-TN-17"
-      ],
-      "highPoint": 1111
     },
     "sover-sat-e469-baita-monte-pat": {
       "regions": [
@@ -8371,12 +8304,6 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1783
-    },
-    "val-campelle-sentiero-dell-acqua": {
-      "regions": [
-        "IT-32-TN-08"
-      ],
-      "highPoint": 1493
     },
     "val-corpassa-cai-555-rifugio-vazzoler": {
       "regions": [

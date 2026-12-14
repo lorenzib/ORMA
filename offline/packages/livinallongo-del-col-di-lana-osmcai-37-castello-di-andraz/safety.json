@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 401,
+    "highestPointM": 1936,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 46.505311,
+    "lng": 11.989759,
+    "label": "The car park at Agai"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.505764,
+      "lng": 11.9900237,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5027257,
+      "lng": 11.9863522,
+      "label": "Fontana",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.485352,
+      "lng": 11.9740508,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Castello di Andraz from Agai": "Castello di Andraz da Agai",
+    "The car park at Agai": "Il parcheggio di Agai",
+    "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

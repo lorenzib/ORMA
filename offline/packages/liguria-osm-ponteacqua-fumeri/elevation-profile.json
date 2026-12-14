@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-ponteacqua-fumeri",
+  "distanceKm": 3.2,
+  "ascentM": 199,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 173
+    },
+    {
+      "km": 0.2,
+      "elev": 212
+    },
+    {
+      "km": 0.5,
+      "elev": 246
+    },
+    {
+      "km": 0.7,
+      "elev": 282
+    },
+    {
+      "km": 1,
+      "elev": 306
+    },
+    {
+      "km": 1.2,
+      "elev": 335
+    },
+    {
+      "km": 1.5,
+      "elev": 358
+    },
+    {
+      "km": 1.6,
+      "elev": 371
+    },
+    {
+      "km": 1.7,
+      "elev": 360
+    },
+    {
+      "km": 1.9,
+      "elev": 336
+    },
+    {
+      "km": 2.2,
+      "elev": 309
+    },
+    {
+      "km": 2.4,
+      "elev": 290
+    },
+    {
+      "km": 2.7,
+      "elev": 247
+    },
+    {
+      "km": 2.9,
+      "elev": 215
+    },
+    {
+      "km": 3.1,
+      "elev": 175
+    },
+    {
+      "km": 3.2,
+      "elev": 173
+    }
+  ]
+}

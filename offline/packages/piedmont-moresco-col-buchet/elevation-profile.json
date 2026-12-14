@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-moresco-col-buchet",
+  "distanceKm": 9.7,
+  "ascentM": 388,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 343
+    },
+    {
+      "km": 0.8,
+      "elev": 394
+    },
+    {
+      "km": 1.5,
+      "elev": 428
+    },
+    {
+      "km": 2.2,
+      "elev": 461
+    },
+    {
+      "km": 2.9,
+      "elev": 409
+    },
+    {
+      "km": 3.7,
+      "elev": 492
+    },
+    {
+      "km": 4.4,
+      "elev": 624
+    },
+    {
+      "km": 4.6,
+      "elev": 627
+    },
+    {
+      "km": 5,
+      "elev": 623
+    },
+    {
+      "km": 5.8,
+      "elev": 528
+    },
+    {
+      "km": 6.5,
+      "elev": 414
+    },
+    {
+      "km": 7.2,
+      "elev": 452
+    },
+    {
+      "km": 8,
+      "elev": 444
+    },
+    {
+      "km": 8.7,
+      "elev": 405
+    },
+    {
+      "km": 9.4,
+      "elev": 367
+    },
+    {
+      "km": 9.7,
+      "elev": 343
+    }
+  ]
+}

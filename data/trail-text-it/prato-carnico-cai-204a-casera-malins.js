@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Prato Carnico asks for dogs on a lead in public places, and a muzzle on medium and large dogs": "Prato Carnico chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia",
   "Cows may graze around Malga Malins and Casera Malìns in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Malins e alla Casera Malìns: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "Val Pesarina, where CAI path 204A begins": "La Val Pesarina, dove inizia il sentiero CAI 204A",
   "Route map of Casera Malìns from Val Pesarina: its line and its climb, drawn by ORMA": "Mappa del percorso Casera Malìns da Val Pesarina: il tracciato e la salita, disegnati da ORMA",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",

@@ -430,6 +430,36 @@
       "dogRules": [
         "stelvio-zones-a-b"
       ]
+    },
+    "provence-grand-cap-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-cane-corni-della-torre": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
     }
   },
   "checked": [
@@ -509,6 +539,15 @@
       "why": "Not shut for the season: the Dolomitenhütte at its end is open nearly all year (28 November 2025 – 1 November 2026), and the walk's own season (May to September, the board's best months) already sits inside any closure.",
       "url": "https://www.osttirol.com/fileadmin/userdaten/pdf/a-z/H%C3%BCtten%C3%B6ffnungszeiten_Lienz_Winter.pdf",
       "accessedAt": "2026-12-07"
+    },
+    {
+      "road": "Kalser Glocknerstraße (Kals – Lucknerhaus, toll road)",
+      "trails": [
+        "osttirol-lucknerhuette-glocknerwinkel"
+      ],
+      "why": "Not shut in winter: the operator says the toll road is open all year (Ganzjährig geöffnet); the walk's own season sits inside it anyway.",
+      "url": "https://www.glocknerstrasse.at/",
+      "accessedAt": "2026-12-10"
     }
   ],
   "dogRules": {

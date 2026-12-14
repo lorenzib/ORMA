@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-malga-dell-alpe-ponte-dell-alpe",
+  "distanceKm": 3.4,
+  "ascentM": 134,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2304
+    },
+    {
+      "km": 0.3,
+      "elev": 2322
+    },
+    {
+      "km": 0.5,
+      "elev": 2350
+    },
+    {
+      "km": 0.8,
+      "elev": 2373
+    },
+    {
+      "km": 1,
+      "elev": 2386
+    },
+    {
+      "km": 1.3,
+      "elev": 2410
+    },
+    {
+      "km": 1.6,
+      "elev": 2436
+    },
+    {
+      "km": 1.7,
+      "elev": 2443
+    },
+    {
+      "km": 1.8,
+      "elev": 2437
+    },
+    {
+      "km": 2.1,
+      "elev": 2411
+    },
+    {
+      "km": 2.3,
+      "elev": 2389
+    },
+    {
+      "km": 2.6,
+      "elev": 2367
+    },
+    {
+      "km": 2.9,
+      "elev": 2350
+    },
+    {
+      "km": 3.2,
+      "elev": 2322
+    },
+    {
+      "km": 3.4,
+      "elev": 2308
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "breguzzo-rifugio-trivena",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 416,
+    "highestPointM": 1665,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.040068,
+    "lng": 10.632386,
+    "label": "The Ponte Pianone car park in the Valle di Breguzzo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0430889,
+      "lng": 10.6286661,
+      "label": "Fonte Ferrugginosa",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0455006,
+      "lng": 10.6240948,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0496927,
+      "lng": 10.611658,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board advises against the climb in the late morning and early afternoon of summer days, when the sun and the slope tire you out: go early with your dog.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Trivena from Ponte Pianone": "Al Rifugio Trivena da Ponte Pianone",
+    "The Ponte Pianone car park in the Valle di Breguzzo, the published start": "Il parcheggio di Ponte Pianone in Valle di Breguzzo, la partenza ufficiale",
+    "The board advises against the climb in the late morning and early afternoon of summer days, when the sun and the slope tire you out: go early with your dog.": "L’APT sconsiglia la salita in tarda mattinata e nel primo pomeriggio delle giornate estive, quando il sole e la salita affaticano molto: parti presto con il cane.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+  }
+}

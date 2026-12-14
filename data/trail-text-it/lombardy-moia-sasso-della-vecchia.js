@@ -1,0 +1,16 @@
+// lombardy-moia-sasso-della-vecchia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 301 from Moia up across open slopes and pastures past Piani di Barra, Località Cappello dell'Alpino, Culcinera and Faée Alto to Sasso della Vecchia, and back the same way": "il sentiero 301 da Moia su pendii aperti e pascoli passando per Piani di Barra, Località Cappello dell'Alpino, Culcinera e Faée Alto fino al Sasso della Vecchia, e ritorno per la stessa via",
+  "Waymarked path 301 from Moia up across open slopes and pastures past Piani di Barra, Località Cappello dell'Alpino, Culcinera and Faée Alto to Sasso della Vecchia, and back the same way: 10.0 km there and back with 792 m of climb, about 5 h 30.": "Il sentiero 301 da Moia su pendii aperti e pascoli passando per Piani di Barra, Località Cappello dell'Alpino, Culcinera e Faée Alto fino al Sasso della Vecchia, e ritorno per la stessa via: 10,0 km andata e ritorno con 792 m di dislivello, circa 5 h 30.",
+  "Start at Moia: 5.0 km and about 459 m up to Sasso della Vecchia, then the same way back, about 5 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Moia: 5,0 km e circa 459 m di salita fino al Sasso della Vecchia, poi ritorno per la stessa via, circa 5 h 30 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 6.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Moia, Galbiate, where waymarked path 301 starts": "Moia, Galbiate, dove parte il sentiero 301",
+  "Route map of Sasso della Vecchia from Moia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moia al Sasso della Vecchia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Moia (Galbiate), at about 407 m. The red and white signs for waymarked path 301 start here.": "Parti da Moia (Galbiate), a circa 407 m. Qui partono i segnavia bianco-rossi del sentiero 301.",
+  "Follow the signs for waymarked path 301 past Piani di Barra, Località Cappello dell'Alpino, Culcinera and Faée Alto to Sasso della Vecchia. Come back the same way.": "Segui i segnavia del sentiero 301 passando per Piani di Barra, Località Cappello dell'Alpino, Culcinera e Faée Alto fino al Sasso della Vecchia. Torna per la stessa via.",
+  "Waymarked path 301 signs at Moia; Piani di Barra; Località Cappello dell'Alpino; Culcinera; Faée Alto; Sasso della Vecchia; back the same way.": "Segnavia del sentiero 301 a Moia; Piani di Barra; Località Cappello dell'Alpino; Culcinera; Faée Alto; Sasso della Vecchia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

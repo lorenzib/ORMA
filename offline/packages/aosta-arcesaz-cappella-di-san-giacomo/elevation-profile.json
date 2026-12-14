@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-arcesaz-cappella-di-san-giacomo",
+  "distanceKm": 7.5,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1134
+    },
+    {
+      "km": 0.6,
+      "elev": 1173
+    },
+    {
+      "km": 1.2,
+      "elev": 1187
+    },
+    {
+      "km": 1.7,
+      "elev": 1198
+    },
+    {
+      "km": 2.3,
+      "elev": 1235
+    },
+    {
+      "km": 2.8,
+      "elev": 1249
+    },
+    {
+      "km": 3.4,
+      "elev": 1278
+    },
+    {
+      "km": 3.7,
+      "elev": 1281
+    },
+    {
+      "km": 3.9,
+      "elev": 1279
+    },
+    {
+      "km": 4.5,
+      "elev": 1250
+    },
+    {
+      "km": 5,
+      "elev": 1254
+    },
+    {
+      "km": 5.6,
+      "elev": 1205
+    },
+    {
+      "km": 6.2,
+      "elev": 1188
+    },
+    {
+      "km": 6.7,
+      "elev": 1191
+    },
+    {
+      "km": 7.3,
+      "elev": 1146
+    },
+    {
+      "km": 7.5,
+      "elev": 1134
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-cai-449-sella-meledis",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 201,
+    "highestPointM": 1572,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 46.577407,
+    "lng": 13.152002,
+    "label": "The car park at Casera Valbertad Bassa"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paularo asks for dogs on a lead in places open to the public.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella Meledis from Casera Valbertad Bassa": "Sella Meledis da Casera Valbertad Bassa",
+    "The car park at Casera Valbertad Bassa": "Il parcheggio della Casera Valbertad Bassa",
+    "Paularo asks for dogs on a lead in places open to the public.": "Paularo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,15 @@
+// lombardy-cascina-oro-rifugio-sec-marisa-consigliere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 11 from Cascina Oro up across open slopes and pastures past Linate, Sason, Pater and Prà Spino to Rifugio SEC Marisa Consigliere, and back the same way": "il sentiero 11 dalla Cascina Oro su pendii aperti e pascoli passando per Linate, Sason, Pater e Prà Spino fino al Rifugio SEC Marisa Consigliere, e ritorno per la stessa via",
+  "Waymarked path 11 from Cascina Oro up across open slopes and pastures past Linate, Sason, Pater and Prà Spino to Rifugio SEC Marisa Consigliere, and back the same way: 6.9 km there and back with 723 m of climb, about 4 h 45.": "Il sentiero 11 dalla Cascina Oro su pendii aperti e pascoli passando per Linate, Sason, Pater e Prà Spino fino al Rifugio SEC Marisa Consigliere, e ritorno per la stessa via: 6,9 km andata e ritorno con 723 m di dislivello, circa 4 h 45.",
+  "Start at Cascina Oro: 3.5 km and about 723 m up to Rifugio SEC Marisa Consigliere, then the same way back, about 4 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Cascina Oro: 3,5 km e circa 723 m di salita fino al Rifugio SEC Marisa Consigliere, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Cascina Oro, Civate, where waymarked path 11 starts": "Cascina Oro, Civate, dove parte il sentiero 11",
+  "Route map of Rifugio SEC Marisa Consigliere from Cascina Oro: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Oro al Rifugio SEC Marisa Consigliere: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Cascina Oro (Civate), at about 376 m. The red and white signs for waymarked path 11 start here.": "Parti dalla Cascina Oro (Civate), a circa 376 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
+  "Follow the signs for waymarked path 11 past Linate, Sason, Pater and Prà Spino to Rifugio SEC Marisa Consigliere. Come back the same way.": "Segui i segnavia del sentiero 11 passando per Linate, Sason, Pater e Prà Spino fino al Rifugio SEC Marisa Consigliere. Torna per la stessa via.",
+  "Waymarked path 11 signs at Cascina Oro; Linate; Sason; Pater; Prà Spino; Rifugio SEC Marisa Consigliere; back the same way.": "Segnavia del sentiero 11 alla Cascina Oro; Linate; Sason; Pater; Prà Spino; Rifugio SEC Marisa Consigliere; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
