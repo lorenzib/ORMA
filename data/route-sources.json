@@ -11441,6 +11441,14 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "obwalden-haldimattstock": {
+      "url": "https://www.outdooractive.com/de/r/44513365",
+      "publisher": "Obwalden Tourismus (the cantonal tourist board, on Outdooractive)",
+      "name": "Haldimattstock Rundtour",
+      "quote": "Mittel · Strecke 13,1 km · Dauer 4:16 h · Aufstieg 508 hm · Abstieg 508 hm · Höchster Punkt 1.794 m · Tiefster Punkt 1.488 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:45:00.000Z"
     }
   }
 }

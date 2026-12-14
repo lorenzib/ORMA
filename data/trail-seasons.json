@@ -9622,6 +9622,22 @@
         "highPoint": 2524
       }
     },
+    "obwalden-haldimattstock": {
+      "highPoint": 1783,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Obwalden Tourismus, Haldimattstock Rundtour (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/44513365",
+          "accessedAt": "2026-12-11"
+        }
+      }
+    },
     "oetztal-kleblealm-soelden": {
       "highPoint": 1995,
       "recommended": {

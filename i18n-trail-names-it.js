@@ -640,6 +640,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "nassfeld-ruine-khuenburg": "Ai ruderi di Khünburg sopra il Pressegger See",
   "nosellari-lago-di-lavarone": "Da Nosellari al Lago di Lavarone",
   "nuvolau": "Da Passo Giau al Rifugio Nuvolau",
+  "obwalden-haldimattstock": "Da Glaubenbielen tra le torbiere e sulla cresta dell’Haldimattstock",
   "oetztal-kleblealm-soelden": "Da Sölden per il vecchio sentiero alpino alla Kleblealm",
   "oetztal-sattele-runde-ochsengarten": "Il giro del Sattele sopra Ochsengarten, per Marlstein e la Feldringalm",
   "oetztal-schoenwieshuette-obergurgl": "Da Obergurgl per il bosco di pini cembri alla Schönwieshütte",

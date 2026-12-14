@@ -139393,6 +139393,76 @@
       ],
       startPoint: { lat: 46.760244, lng: 7.301746, label: "The Zumholz, Guggersbachbrücke stop" },
       desc: "An easy, shady walk up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back; good all year. 4.5 km, about 1 h 30."
+    },
+    'obwalden-haldimattstock': {
+      // Hand audit: 11 December 2026, verified on arrival (Obwalden Tourismus on Outdooractive, queue row 84 (screened with VISIT Glarnerland AG, row 73), 11 December 2026; Giswil dog regulation (GSR 808 art. 4) and the Obwalden wildlife rest zones (GDB 651.150)).
+      // Obwalden Tourismus on Outdooractive: “Haldimattstock Rundtour”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 13.1 km, 508 m up and down, 4:16 h, Mittel. Drawn 12.86 km on 26 OSM ways, guide on the line 99% (98.6%), line on the guide 99%; a lollipop: the first 0.9 km from the Glaubenbielen car park to the Rübihütte signpost is walked again on the way back, as the board’s own line goes (walkedTwice; dry run clean with it). North past the Rübiseeli on the restored log path (Prügelweg) through fens and open forest by the Unterwengen and Ror alps to Loo, up to the Looegg, south along the ridge over the Haldimattstock (1,792 m) and down by the Nünalp, the Heimegg and the Rotspitz to the Glaubenbielen alp huts: a nature walk. Commune: Giswil (OW) along the whole line (geo.admin.ch commune layer, 15 sample points). Roads: none tertiary or bigger (the Panoramastrasse is only crossed at the car park); lanes 18% (the asphalt Glaubenbielen service road, 0.9 km each way, and a gravel service road near the end). OSM: T2 (mountain_hiking) 3.1 km, km 6.1 to 8.9 along the ridge; no T3. Protected areas (geo.admin.ch, identify call proved with the Aletsch BLN control point): BLN 1608 Flyschlandschaft Haglere – Glaubenberg – Schlieren over the whole line; Glaubenberg moorland of national importance over almost all of it; Rormettlen fen (about 2.5 km), Totmoos and Rossboden/Looegg fens, Nördlich Haldimattstock raised bogs (about 0.6 km), Glaubenbielen Ribihütte amphibian site (the Rübiseeli, km 1.0), Rossboden forest reserve (touched, 0.09 km); the cantonal wildlife rest zones no. 7 Ross- und Dälenboden (about 0.7 km between km 3.0 and 5.2) and no. 6 Teufimatt (about 0.5 km between km 8.0 and 8.6), where dogs must be on a lead and walkers stay on marked paths from 1 December to 15 July (OW GDB 651.150 art. 3 and 4); no federal hunting reserve. Giswil dog regulation GSR 808 art. 4: lead on paths before meeting people, animals or vehicles, in and along forests mid-March to end of June, and in signed rest and nature zones. Start at the Glaubenbielen car park and PostBus stop on the Panoramastrasse Giswil–Sörenberg (a pass road closed in winter). Shade 10%. Board months July to October. Map picture.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Glaubenbielen – Haldimattstock (Giswil)",
+      distance: 13.1,
+      elevation: 508,
+      hours: '4.27',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem of about 0.9 km on the small road between the Glaubenbielen car park and the Rübihütte signpost, walked both ways, as the board draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Glaubenbielen car park on the Panoramastrasse between Giswil and Sörenberg, where the summer PostBus also stops (Glaubenbielen Parkplatz).",
+        "sequence": "From the car park follow the small road north to the Rübiseeli, a pond of national importance for amphibians. Carry on along the restored log path through fens and open forest, past the Unterwengen and Ror alps, to Loo, then climb over the alp to the Looegg. Turn south along the ridge to the Haldimattstock, at 1,792 m, with a view all round. Follow the flat ridge on, then drop past the Nünalp and over the Heimegg to the Rotspitz, and go down steeply to the Glaubenbielen alp huts and its alp café. Walk back along the small road to the car park.",
+        "switches": "From the car park north to the Rübiseeli; on the log path by Unterwengen and Ror to Loo; up to the Looegg; south along the ridge over the Haldimattstock; down by the Nünalp, the Heimegg and the Rotspitz to the Glaubenbielen alp huts; back along the small road.",
+        "sources": [
+          {
+            "label": "Obwalden Tourismus, Haldimattstock Rundtour",
+            "url": "https://www.outdooractive.com/de/r/44513365",
+            "authority": "Obwalden Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path on the Haldimattstock or the log path through the Glaubenbielen fens): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.1 km from The Glaubenbielen car park, as Obwalden Tourismus on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 12.9 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Glaubenbielen car park north by the Rübiseeli on the log path to Loo and the Looegg, then south along the ridge over the Haldimattstock and down by the Heimegg and the Rotspitz back to Glaubenbielen, as Obwalden Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 13.1 km, 508 m up and down, 4:16 h (Obwalden Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Obwalden Tourismus, “Haldimattstock Rundtour”",
+          "Gemeinde Giswil, Reglement über das Halten von Hunden und die Hundesteuer (GSR 808, 28 November 1994, as amended 17 September 2018), art. 4 para. 1: dogs on a lead (d) on paths and hiking trails before meeting people, animals or vehicles, (e) in and along forests from mid-March to the end of June, (f) where signed, namely in wildlife rest zones and nature reserves; art. 3: no dogs in cemeteries, pools, school sports grounds and playgrounds (none on the walk); https://www.giswil.ch/_doc/5043964 (listed on https://www.giswil.ch/reglemente)",
+          "Canton Obwalden, Reglement über die kantonalen Wildruhezonen (GDB 651.150, 21 January 2014, as of 1 August 2021), art. 3 and 4: in zones no. 1 to 7 from 1 December to 15 July only on marked paths, and dogs on a lead; zones no. 6 Teufimatt and no. 7 Ross- und Dälenboden (Giswil) on this walk; https://ow.lexwork.naz.ch/de/dta/651.150.pdf; perimeters from geo.admin.ch (ch.bafu.wrz-wildruhezonen_portal), 11 December 2026",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026: federal hunting reserves, wildlife rest zones, raised bogs, fens, moorlands, floodplains, dry meadows, amphibian sites, BLN, Ramsar and Emerald sites and forest reserves checked along the line (identify call proved with the Aletsch BLN control point); no federal hunting reserve; the Glaubenberg moorland, the BLN Flyschlandschaft Haglere – Glaubenberg – Schlieren and the federal moor inventories have no dog rule of their own; findings in the audit comment",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.1 km along the ridge from the Looegg over the Haldimattstock is a mountain path (graded T2): wear proper shoes and keep your dog close","The descent from the Rotspitz to the Glaubenbielen alp huts is steep: take it slowly with your dog","The log path through the fens is slippery when wet, and the moors are protected: keep your dog on the path","Cattle graze the alps in summer: keep your dog on a lead near the herds"],
+      terrainType: "Moor log path, alp tracks and ridge path",
+      shadeDescription: "Almost all open moor, alp and ridge, with only short stretches of thin forest.",
+      terrainDescription: "A small asphalt road at the start, then a log path and alp tracks through fens and open forest, a mountain path along a grassy ridge and a steep descent back to the alp huts.",
+      waterDescription: "A spring by the path about 1.3 km from the start and streams in the moors on the way out; nothing on the ridge. The alp café at Glaubenbielen and the Jänzimatt alp shop by the car park sell food and drinks. Bring water and a bowl.",
+      dogNotes: "Giswil asks for a lead on paths before you meet people, animals or vehicles, which here includes the herds on the alps, and in and along the forest from mid-March to the end of June. In the two wildlife rest zones on the walk, Ross- und Dälenboden and Teufimatt, dogs must be on a lead and stay on the paths from 1 December to 15 July.",
+      tips: "Start at Glaubenbielen: a 13.1 km loop with 508 m of climb, about 4 h 15. The Panoramastrasse to the start is closed in winter; the board suggests July to October.",
+      sourceLinks: [
+        { label: "Obwalden Tourismus, Haldimattstock Rundtour", url: "https://www.outdooractive.com/de/r/44513365" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.87, note: "The small road from the Glaubenbielen car park to the Rübihütte signpost on the way out, as the board’s own line goes." },
+        { from: 11.95, to: 12.86, note: "The same small road back from the Rübihütte signpost to the car park, as the board’s own line goes." }
+      ],
+      startPoint: { lat: 46.818386, lng: 8.085873, label: "The Glaubenbielen car park" },
+      desc: "A long moor and ridge loop from Glaubenbielen: a log path through protected fens, then a grassy ridge over the Haldimattstock with a view all round. 13.1 km, about 4 h 15."
     }
   };
 

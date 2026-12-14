@@ -641,6 +641,7 @@
     'nassfeld-ruine-khuenburg': "Up to the Khünburg ruins above the Pressegger See",
     'nosellari-lago-di-lavarone': "From Nosellari to the Lago di Lavarone",
     'nuvolau': "Passo Giau to Rifugio Nuvolau",
+    'obwalden-haldimattstock': "From Glaubenbielen through the moors and over the Haldimattstock ridge",
     'oetztal-kleblealm-soelden': "From Sölden up the old alpine path to the Kleblealm",
     'oetztal-sattele-runde-ochsengarten': "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
     'oetztal-schoenwieshuette-obergurgl': "From Obergurgl through the stone-pine forest to the Schönwieshütte",
