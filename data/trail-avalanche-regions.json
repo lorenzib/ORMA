@@ -1358,12 +1358,6 @@
       ],
       "highPoint": 1460
     },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "regions": [
-        "IT-32-TN-05"
-      ],
-      "highPoint": 1857
-    },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "regions": [
         "IT-32-TN-18"
@@ -1428,12 +1422,6 @@
         "IT-34-BL-02"
       ],
       "highPoint": 1488
-    },
-    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 2051
     },
     "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
       "regions": [
@@ -2842,12 +2830,6 @@
         "IT-32-TN-18"
       ],
       "highPoint": 213
-    },
-    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
-      "regions": [
-        "IT-34-BL-01"
-      ],
-      "highPoint": 2096
     },
     "lombardia-bergamo-colle-maresana": {
       "regions": [
@@ -5845,12 +5827,6 @@
       ],
       "highPoint": 1207
     },
-    "pinzolo-sat-o277-lago-ritort": {
-      "regions": [
-        "IT-32-TN-04"
-      ],
-      "highPoint": 2060
-    },
     "pinzolo-sat-o355-malga-scale-ruderi": {
       "regions": [
         "IT-32-TN-04"
@@ -6005,12 +5981,6 @@
         "IT-32-TN-13"
       ],
       "highPoint": 1666
-    },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1964
     },
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
       "regions": [

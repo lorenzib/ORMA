@@ -1116,11 +1116,6 @@
       "noSunShare": 0,
       "points": 6
     },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "hours": 4.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -1170,11 +1165,6 @@
       "hours": 4,
       "noSunShare": 0,
       "points": 12
-    },
-    "cortina-d-ampezzo-cai-bl204-ristoro-col-tondo": {
-      "hours": 6,
-      "noSunShare": 0.1,
-      "points": 20
     },
     "cortina-d-ampezzo-cai-bl430-lago-de-pianozes": {
       "hours": 5.9,
@@ -2808,11 +2798,6 @@
     },
     "limone-sentiero-del-sole": {
       "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "livinallongo-del-col-di-lana-cai-bl22-rifugio-cherz": {
-      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -5396,11 +5381,6 @@
       "noSunShare": 0.53,
       "points": 19
     },
-    "pinzolo-sat-o277-lago-ritort": {
-      "hours": 6.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "pinzolo-sat-o355-malga-scale-ruderi": {
       "hours": 4,
       "noSunShare": 0.1,
@@ -5553,11 +5533,6 @@
     },
     "primiero-rifugio-treviso-val-canali": {
       "hours": 4.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "hours": 5,
       "noSunShare": 0,
       "points": 20
     },

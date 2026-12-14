@@ -755,12 +755,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    // Then 1494 and 1492 with 40 walks on CAI paths from Veneto's regional
+    // Then 1489 and 1487 with 40 walks on CAI paths from Veneto's regional
     // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
     // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
     // waymarked line with figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(1494);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1492);
+    expect(catalogue).toHaveLength(1489);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1487);
   });
 
   test('requires the artwork the public trail page needs',()=>{

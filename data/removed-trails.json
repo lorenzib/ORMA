@@ -184,6 +184,36 @@
       "reason": "roads",
       "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
       "removedAt": "2026-12-09"
+    },
+    {
+      "id": "comano-terme-sat-o333-passo-del-gotro",
+      "name": "Passo del Gotro from Rifugio Ghedina",
+      "slug": "passo-del-gotro-rifugio-ghedina",
+      "area": "Val Rendena – Val d’Algone",
+      "reason": "duplicate",
+      "note": "Built by the OSM east lane on the same ground as campiglio-val-d-algone-malga-movlina (Val d’Algone: from Malga Nambi to Malga Movlina), which was already on ORMA: 55% of this line runs within 110 m of it, and 82% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "campiglio-val-d-algone-malga-movlina"
+    },
+    {
+      "id": "pinzolo-sat-o277-lago-ritort",
+      "name": "Lago Ritort from Madonna di Campiglio",
+      "slug": "lago-ritort-madonna-di-campiglio",
+      "area": "Madonna di Campiglio",
+      "reason": "duplicate",
+      "note": "Built by the OSM east lane on the same ground as campiglio-lago-ritorto-nel-blu-dipinto-di-blu (Lago Ritorto), which was already on ORMA: 55% of this line runs within 110 m of it, and 77% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "campiglio-lago-ritorto-nel-blu-dipinto-di-blu"
+    },
+    {
+      "id": "primiero-san-martino-di-castrozza-sat-e348-malga-rolle",
+      "name": "Malga Rolle from Ristorante Malga Ces",
+      "slug": "malga-rolle-ristorante-malga-ces",
+      "area": "San Martino di Castrozza",
+      "reason": "duplicate",
+      "note": "Built by the OSM east lane on the same ground as primiero-laghi-di-colbricon (Laghi di Colbricon from Malga Rolle), which was already on ORMA: 62% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "primiero-laghi-di-colbricon"
     }
   ]
 }
