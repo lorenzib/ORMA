@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lona-lases-sat-e474a-pian-del-gacc",
+  "distanceKm": 3.8,
+  "ascentM": 143,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 861
+    },
+    {
+      "km": 0.3,
+      "elev": 866
+    },
+    {
+      "km": 0.7,
+      "elev": 873
+    },
+    {
+      "km": 0.9,
+      "elev": 889
+    },
+    {
+      "km": 1.2,
+      "elev": 918
+    },
+    {
+      "km": 1.5,
+      "elev": 938
+    },
+    {
+      "km": 1.8,
+      "elev": 994
+    },
+    {
+      "km": 1.9,
+      "elev": 1012
+    },
+    {
+      "km": 2,
+      "elev": 999
+    },
+    {
+      "km": 2.3,
+      "elev": 938
+    },
+    {
+      "km": 2.6,
+      "elev": 918
+    },
+    {
+      "km": 3,
+      "elev": 880
+    },
+    {
+      "km": 3.3,
+      "elev": 870
+    },
+    {
+      "km": 3.5,
+      "elev": 866
+    },
+    {
+      "km": 3.8,
+      "elev": 862
+    }
+  ]
+}

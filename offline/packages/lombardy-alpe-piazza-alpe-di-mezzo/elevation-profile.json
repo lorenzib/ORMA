@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-piazza-alpe-di-mezzo",
+  "distanceKm": 7,
+  "ascentM": 441,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1262
+    },
+    {
+      "km": 0.1,
+      "elev": 1260
+    },
+    {
+      "km": 0.5,
+      "elev": 1330
+    },
+    {
+      "km": 1.1,
+      "elev": 1486
+    },
+    {
+      "km": 1.6,
+      "elev": 1565
+    },
+    {
+      "km": 2.1,
+      "elev": 1639
+    },
+    {
+      "km": 2.7,
+      "elev": 1615
+    },
+    {
+      "km": 3.2,
+      "elev": 1586
+    },
+    {
+      "km": 3.6,
+      "elev": 1573
+    },
+    {
+      "km": 4.1,
+      "elev": 1619
+    },
+    {
+      "km": 4.7,
+      "elev": 1632
+    },
+    {
+      "km": 5.2,
+      "elev": 1570
+    },
+    {
+      "km": 5.7,
+      "elev": 1520
+    },
+    {
+      "km": 6.3,
+      "elev": 1387
+    },
+    {
+      "km": 6.8,
+      "elev": 1260
+    },
+    {
+      "km": 7,
+      "elev": 1262
+    }
+  ]
+}

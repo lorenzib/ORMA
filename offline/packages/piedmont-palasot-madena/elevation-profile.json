@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-palasot-madena",
+  "distanceKm": 6.2,
+  "ascentM": 142,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1040
+    },
+    {
+      "km": 0.1,
+      "elev": 1039
+    },
+    {
+      "km": 0.5,
+      "elev": 1049
+    },
+    {
+      "km": 1,
+      "elev": 1070
+    },
+    {
+      "km": 1.5,
+      "elev": 1106
+    },
+    {
+      "km": 1.9,
+      "elev": 1132
+    },
+    {
+      "km": 2.4,
+      "elev": 1089
+    },
+    {
+      "km": 2.8,
+      "elev": 1102
+    },
+    {
+      "km": 3.2,
+      "elev": 1106
+    },
+    {
+      "km": 3.7,
+      "elev": 1088
+    },
+    {
+      "km": 4.2,
+      "elev": 1113
+    },
+    {
+      "km": 4.3,
+      "elev": 1133
+    },
+    {
+      "km": 4.7,
+      "elev": 1108
+    },
+    {
+      "km": 5.1,
+      "elev": 1078
+    },
+    {
+      "km": 5.6,
+      "elev": 1065
+    },
+    {
+      "km": 6,
+      "elev": 1040
+    },
+    {
+      "km": 6.2,
+      "elev": 1040
+    }
+  ]
+}

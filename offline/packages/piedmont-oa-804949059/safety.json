@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oa-804949059",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 767,
+    "highestPointM": 1362,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.269332,
+    "lng": 7.42817,
+    "label": "The car park by the town hall and church of Traves, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The short climb to Punta Lunelle is a steep trace with small rock steps at the top: keep your dog on a short lead, or wait for it at the junction.",
+    "The upper mule track is rocky: watch your dog’s paws on the way down.",
+    "There is no water or food on the way, as the board warns: fill up at the fountains at the start.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle and Punta Lunelle on the Frassati path from Traves": "Colle e Punta Lunelle lungo il sentiero Frassati da Traves",
+    "The car park by the town hall and church of Traves, the published start": "Il parcheggio di fronte al municipio e alla chiesa di Traves, la partenza ufficiale",
+    "The short climb to Punta Lunelle is a steep trace with small rock steps at the top: keep your dog on a short lead, or wait for it at the junction.": "La breve salita alla Punta Lunelle è una traccia ripida con piccoli balzi di roccia finali: tieni il cane al guinzaglio corto, oppure aspettalo al bivio.",
+    "The upper mule track is rocky: watch your dog’s paws on the way down.": "La mulattiera alta è rocciosa: attenzione alle zampe del cane in discesa.",
+    "There is no water or food on the way, as the board warns: fill up at the fountains at the start.": "Lungo il percorso non ci sono acqua né cibo, come avverte la scheda: riempi le borracce alle fontane della partenza."
+  }
+}

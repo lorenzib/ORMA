@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-brunate-santuario-di-santa-rita",
+  "distanceKm": 3.9,
+  "ascentM": 306,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 696
+    },
+    {
+      "km": 0.2,
+      "elev": 669
+    },
+    {
+      "km": 0.3,
+      "elev": 680
+    },
+    {
+      "km": 0.6,
+      "elev": 703
+    },
+    {
+      "km": 0.9,
+      "elev": 739
+    },
+    {
+      "km": 1.2,
+      "elev": 817
+    },
+    {
+      "km": 1.5,
+      "elev": 882
+    },
+    {
+      "km": 1.8,
+      "elev": 957
+    },
+    {
+      "km": 2.1,
+      "elev": 970
+    },
+    {
+      "km": 2.4,
+      "elev": 909
+    },
+    {
+      "km": 2.7,
+      "elev": 823
+    },
+    {
+      "km": 2.9,
+      "elev": 748
+    },
+    {
+      "km": 3.2,
+      "elev": 702
+    },
+    {
+      "km": 3.5,
+      "elev": 688
+    },
+    {
+      "km": 3.8,
+      "elev": 698
+    },
+    {
+      "km": 3.9,
+      "elev": 696
+    }
+  ]
+}
