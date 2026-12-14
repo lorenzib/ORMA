@@ -1,0 +1,16 @@
+// piedmont-cadiano-madonna-del-balmone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 507 from Cadiano up through the woods past Sant'Antonio Abate, Scarpioi, Alpe Giavinai and Sassello to Madonna del Balmone, and back the same way": "il sentiero 507 da Cadiano nel bosco passando per Sant'Antonio Abate, Scarpioi, Alpe Giavinai e Sassello fino alla Madonna del Balmone, e ritorno per la stessa via",
+  "Waymarked path 507 from Cadiano up through the woods past Sant'Antonio Abate, Scarpioi, Alpe Giavinai and Sassello to Madonna del Balmone, and back the same way: 4.6 km there and back with 381 m of climb, about 2 h 35.": "Il sentiero 507 da Cadiano nel bosco passando per Sant'Antonio Abate, Scarpioi, Alpe Giavinai e Sassello fino alla Madonna del Balmone, e ritorno per la stessa via: 4,6 km andata e ritorno con 381 m di dislivello, circa 2 h 35.",
+  "Start at Cadiano: 2.3 km and about 362 m up to Madonna del Balmone, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Cadiano: 2,3 km e circa 362 m di salita fino alla Madonna del Balmone, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Cadiano, Cervatto, where waymarked path 507 starts": "Cadiano, Cervatto, dove parte il sentiero 507",
+  "Route map of Madonna del Balmone from Cadiano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadiano alla Madonna del Balmone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Cadiano (Cervatto), at about 1,027 m. The red and white signs for waymarked path 507 start here.": "Parti da Cadiano (Cervatto), a circa 1.027 m. Qui partono i segnavia bianco-rossi del sentiero 507.",
+  "Follow the signs for waymarked path 507 past Sant'Antonio Abate, Scarpioi, Alpe Giavinai and Sassello to Madonna del Balmone. Come back the same way.": "Segui i segnavia del sentiero 507 passando per Sant'Antonio Abate, Scarpioi, Alpe Giavinai e Sassello fino alla Madonna del Balmone. Torna per la stessa via.",
+  "Waymarked path 507 signs at Cadiano; Sant'Antonio Abate; Scarpioi; Alpe Giavinai; Sassello; Madonna del Balmone; back the same way.": "Segnavia del sentiero 507 a Cadiano; Sant'Antonio Abate; Scarpioi; Alpe Giavinai; Sassello; Madonna del Balmone; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

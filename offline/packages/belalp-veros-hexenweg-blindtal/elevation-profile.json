@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-veros-hexenweg-blindtal",
+  "distanceKm": 4.4,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1335
+    },
+    {
+      "km": 0.3,
+      "elev": 1292
+    },
+    {
+      "km": 0.7,
+      "elev": 1257
+    },
+    {
+      "km": 1.1,
+      "elev": 1150
+    },
+    {
+      "km": 1.4,
+      "elev": 1133
+    },
+    {
+      "km": 1.7,
+      "elev": 1128
+    },
+    {
+      "km": 2,
+      "elev": 1076
+    },
+    {
+      "km": 2.2,
+      "elev": 1063
+    },
+    {
+      "km": 2.4,
+      "elev": 1076
+    },
+    {
+      "km": 2.7,
+      "elev": 1128
+    },
+    {
+      "km": 3.1,
+      "elev": 1124
+    },
+    {
+      "km": 3.4,
+      "elev": 1167
+    },
+    {
+      "km": 3.7,
+      "elev": 1257
+    },
+    {
+      "km": 4,
+      "elev": 1297
+    },
+    {
+      "km": 4.4,
+      "elev": 1327
+    }
+  ]
+}

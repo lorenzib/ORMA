@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sopravilla-chiesa-di-san-maurizio",
+  "distanceKm": 5.4,
+  "ascentM": 587,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 291
+    },
+    {
+      "km": 0.4,
+      "elev": 397
+    },
+    {
+      "km": 0.8,
+      "elev": 491
+    },
+    {
+      "km": 1.2,
+      "elev": 645
+    },
+    {
+      "km": 1.6,
+      "elev": 755
+    },
+    {
+      "km": 2.1,
+      "elev": 840
+    },
+    {
+      "km": 2.4,
+      "elev": 867
+    },
+    {
+      "km": 2.5,
+      "elev": 875
+    },
+    {
+      "km": 2.8,
+      "elev": 874
+    },
+    {
+      "km": 3.2,
+      "elev": 844
+    },
+    {
+      "km": 3.6,
+      "elev": 803
+    },
+    {
+      "km": 4,
+      "elev": 691
+    },
+    {
+      "km": 4.4,
+      "elev": 535
+    },
+    {
+      "km": 4.8,
+      "elev": 440
+    },
+    {
+      "km": 5.3,
+      "elev": 309
+    },
+    {
+      "km": 5.4,
+      "elev": 291
+    }
+  ]
+}

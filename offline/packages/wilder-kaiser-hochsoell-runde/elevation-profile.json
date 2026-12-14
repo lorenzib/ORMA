@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hochsoell-runde",
+  "distanceKm": 7.9,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 726
+    },
+    {
+      "km": 0.6,
+      "elev": 737
+    },
+    {
+      "km": 1.2,
+      "elev": 815
+    },
+    {
+      "km": 1.8,
+      "elev": 891
+    },
+    {
+      "km": 2.4,
+      "elev": 974
+    },
+    {
+      "km": 3,
+      "elev": 993
+    },
+    {
+      "km": 3.6,
+      "elev": 1085
+    },
+    {
+      "km": 4.1,
+      "elev": 1118
+    },
+    {
+      "km": 4.4,
+      "elev": 1138
+    },
+    {
+      "km": 4.7,
+      "elev": 1108
+    },
+    {
+      "km": 5.3,
+      "elev": 1040
+    },
+    {
+      "km": 5.9,
+      "elev": 980
+    },
+    {
+      "km": 6.5,
+      "elev": 846
+    },
+    {
+      "km": 7.1,
+      "elev": 785
+    },
+    {
+      "km": 7.7,
+      "elev": 733
+    },
+    {
+      "km": 7.9,
+      "elev": 726
+    }
+  ]
+}

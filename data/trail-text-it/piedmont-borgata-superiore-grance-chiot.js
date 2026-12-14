@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "The path crosses or follows a road for about 140 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 140 m in tutto: lì tieni il cane al guinzaglio",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Carrareccia e sentiero nel bosco",
   "Borgata Superiore, Marmora, where waymarked path S42 starts": "Borgata Superiore, Marmora, dove parte il sentiero S42",
   "Route map of Grance Chiot from Borgata Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Superiore alle Grance Chiot: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

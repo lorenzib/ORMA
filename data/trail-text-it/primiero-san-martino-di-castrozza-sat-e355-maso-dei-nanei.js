@@ -1,0 +1,19 @@
+// primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 355 from Nolesca - Ponte sul Torrente Cismon in the Primiero – Pale, up through the woods to Maso dei Nanei, and back the same way": "il sentiero SAT 355 da Nolesca - Ponte sul Torrente Cismon in Primiero – Pale, su nel bosco fino al Maso dei Nanei, e ritorno per la stessa via",
+  "SAT path 355 from Nolesca - Ponte sul Torrente Cismon through the woods to Maso dei Nanei at about 1,302 m: 4.9 km there and back with 533 m of climb, about 3 h 25.": "Il sentiero SAT 355 da Nolesca - Ponte sul Torrente Cismon nel bosco fino al Maso dei Nanei a circa 1.302 m: 4,9 km andata e ritorno con 533 m di dislivello, circa 3 h 25.",
+  "Start at Nolesca - Ponte sul Torrente Cismon: 2.5 km and about 533 m of climbing to Maso dei Nanei, then the same way back, about 3 h 25 in all, measured by ORMA.": "Parti da Nolesca - Ponte sul Torrente Cismon: 2,5 km e circa 533 m di salita fino al Maso dei Nanei, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurate da ORMA.",
+  "Primiero San Martino di Castrozza asks for dogs on a lead in places open to the public": "Primiero San Martino di Castrozza chiede i cani al guinzaglio nei luoghi aperti al pubblico",
+  "About 3.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 3,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "The walk crosses or briefly follows a main road (about 272 m in all): keep your dog on a short lead there": "Il percorso attraversa o segue per breve tratto una strada principale (circa 272 m in tutto): lì tieni il cane al guinzaglio corto",
+  "About 638 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 638 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
+  "The car park at Nolesca - Ponte sul Torrente Cismon": "Il parcheggio di Nolesca - Ponte sul Torrente Cismon",
+  "Route map of Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon: its line and its climb, drawn by ORMA": "Mappa del percorso Maso dei Nanei da Nolesca - Ponte sul Torrente Cismon: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Nolesca - Ponte sul Torrente Cismon (about 761 m), where SAT path 355 begins.": "Parti dal parcheggio di Nolesca - Ponte sul Torrente Cismon (circa 761 m), dove inizia il sentiero SAT 355.",
+  "Follow the red and white signs for SAT path 355 towards Maso dei Nanei. It reaches Maso dei Nanei (about 1,302 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 355 in direzione del Maso dei Nanei. Arriva al Maso dei Nanei (circa 1.302 m) dopo 2,5 km. Torna per la stessa via.",
+  "SAT 355 signs from Nolesca - Ponte sul Torrente Cismon; on to Maso dei Nanei; back the same way.": "Segnavia SAT 355 da Nolesca - Ponte sul Torrente Cismon; fino al Maso dei Nanei; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
