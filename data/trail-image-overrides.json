@@ -69,6 +69,21 @@
       }
     },
     {
+      "id": "albiano-biotopo-monte-barco",
+      "approvedReviewId": "orma-route-map-albiano-biotopo-monte-barco",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/albiano-biotopo-monte-barco-route-map.jpg",
+        "heroImage": "images/trails/albiano-biotopo-monte-barco-route-map.jpg",
+        "imageAlt": "Route map of The wetlands of Monte Barco above Albiano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "albiano-lago-di-santa-colomba",
       "approvedReviewId": "commons-albiano-lago-di-santa-colomba-on-route",
       "approvedAt": "2026-12-02T14:00:00.000Z",
@@ -3655,6 +3670,21 @@
       }
     },
     {
+      "id": "carano-passeggiata-dei-pini",
+      "approvedReviewId": "orma-route-map-carano-passeggiata-dei-pini",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/carano-passeggiata-dei-pini-route-map.jpg",
+        "heroImage": "images/trails/carano-passeggiata-dei-pini-route-map.jpg",
+        "imageAlt": "Route map of The Passeggiata dei Pini above Carano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "carbonare-giro-del-diaol",
       "approvedReviewId": "orma-route-map-carbonare-giro-del-diaol",
       "approvedAt": "2026-12-10T20:00:00.000Z",
@@ -3902,6 +3932,21 @@
         "imageIcon": "images/trails/castelfondo-lez-di-dovena-route-map.jpg",
         "heroImage": "images/trails/castelfondo-lez-di-dovena-route-map.jpg",
         "imageAlt": "Route map of The Lez di Dovena from the Rifugio Arnica: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "castelir-forte-dossaccio",
+      "approvedReviewId": "orma-route-map-castelir-forte-dossaccio",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/castelir-forte-dossaccio-route-map.jpg",
+        "heroImage": "images/trails/castelir-forte-dossaccio-route-map.jpg",
+        "imageAlt": "Route map of Forte Dossaccio from Castelir: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -6107,6 +6152,21 @@
         "imageIcon": "images/trails/feltre-castelli-perduti-route-map.jpg",
         "heroImage": "images/trails/feltre-castelli-perduti-route-map.jpg",
         "imageAlt": "Route map of Sentiero dei castelli perduti at Roncoi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "ferrari-biotopo-laghestel",
+      "approvedReviewId": "orma-route-map-ferrari-biotopo-laghestel",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ferrari-biotopo-laghestel-route-map.jpg",
+        "heroImage": "images/trails/ferrari-biotopo-laghestel-route-map.jpg",
+        "imageAlt": "Route map of The Laghestel biotope from località Ferrari: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -12322,6 +12382,21 @@
       }
     },
     {
+      "id": "maranza-boschi-della-maranza",
+      "approvedReviewId": "orma-route-map-maranza-boschi-della-maranza",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/maranza-boschi-della-maranza-route-map.jpg",
+        "heroImage": "images/trails/maranza-boschi-della-maranza-route-map.jpg",
+        "imageAlt": "Route map of Through the Maranza woods on the Marzola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof",
       "approvedReviewId": "commons-meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",
@@ -16120,6 +16195,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Fontana_rifugio_Sette_Selle_Lagorai_Trentino.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "paluat-malga-valmaggiore",
+      "approvedReviewId": "orma-route-map-paluat-malga-valmaggiore",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/paluat-malga-valmaggiore-route-map.jpg",
+        "heroImage": "images/trails/paluat-malga-valmaggiore-route-map.jpg",
+        "imageAlt": "Route map of Malga Valmaggiore from Paluat: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -21048,6 +21138,21 @@
       }
     },
     {
+      "id": "pine-ferrari-montagnaga-ciclabile",
+      "approvedReviewId": "orma-route-map-pine-ferrari-montagnaga-ciclabile",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pine-ferrari-montagnaga-ciclabile-route-map.jpg",
+        "heroImage": "images/trails/pine-ferrari-montagnaga-ciclabile-route-map.jpg",
+        "imageAlt": "Route map of From Ferrari to Montagnaga on the Piné cycle path: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "pinzolo-sat-o277-lago-ritort",
       "approvedReviewId": "orma-route-map-pinzolo-sat-o277-lago-ritort",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -21291,6 +21396,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pomarolo,_chiesa_della_Madonna_de_la_Salette_by_drone_01.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ponciach-giro-monte-pincaldo",
+      "approvedReviewId": "orma-route-map-ponciach-giro-monte-pincaldo",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ponciach-giro-monte-pincaldo-route-map.jpg",
+        "heroImage": "images/trails/ponciach-giro-monte-pincaldo-route-map.jpg",
+        "imageAlt": "Route map of Round Monte Pincaldo from Ponciach: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "ponciach-lago-di-valda",
+      "approvedReviewId": "orma-route-map-ponciach-lago-di-valda",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ponciach-lago-di-valda-route-map.jpg",
+        "heroImage": "images/trails/ponciach-lago-di-valda-route-map.jpg",
+        "imageAlt": "Route map of Round the mountain of Faver to the Lago di Valda: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -22931,6 +23066,21 @@
       }
     },
     {
+      "id": "santa-colomba-sentiero-delle-canope",
+      "approvedReviewId": "orma-route-map-santa-colomba-sentiero-delle-canope",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/santa-colomba-sentiero-delle-canope-route-map.jpg",
+        "heroImage": "images/trails/santa-colomba-sentiero-delle-canope-route-map.jpg",
+        "imageAlt": "Route map of The Sentiero delle Canope by the Lago di Santa Colomba: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "santa-maddalena",
       "approvedReviewId": "commons-santa-maddalena",
       "approvedAt": "2026-09-06T14:27:06.592Z",
@@ -23824,6 +23974,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Venth%C3%B4ne-ch%C3%A2teaux-eglise.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "smarano-passeggiata-della-merlonga",
+      "approvedReviewId": "orma-route-map-smarano-passeggiata-della-merlonga",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/smarano-passeggiata-della-merlonga-route-map.jpg",
+        "heroImage": "images/trails/smarano-passeggiata-della-merlonga-route-map.jpg",
+        "imageAlt": "Route map of The Merlonga walk above the lakes of Coredo and Tavon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -25214,6 +25379,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Malga_Caldenave_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "val-campelle-sentiero-dell-acqua",
+      "approvedReviewId": "orma-route-map-val-campelle-sentiero-dell-acqua",
+      "approvedAt": "2026-12-14T16:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/val-campelle-sentiero-dell-acqua-route-map.jpg",
+        "heroImage": "images/trails/val-campelle-sentiero-dell-acqua-route-map.jpg",
+        "imageAlt": "Route map of The Sentiero dell’acqua in the Val Campelle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

@@ -26,6 +26,11 @@
       "noSunShare": 0.13,
       "points": 15
     },
+    "albiano-biotopo-monte-barco": {
+      "hours": 6.1,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "albiano-lago-di-santa-colomba": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1156,6 +1161,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "carano-passeggiata-dei-pini": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 18
+    },
     "carbonare-giro-del-diaol": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -1238,6 +1248,11 @@
     },
     "castelfondo-lez-di-dovena": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castelir-forte-dossaccio": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -1920,6 +1935,11 @@
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "ferrari-biotopo-laghestel": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 18
     },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "hours": 5.4,
@@ -3876,6 +3896,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "maranza-boschi-della-maranza": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "hours": 3.1,
       "noSunShare": 0.4,
@@ -5015,6 +5040,11 @@
       "hours": 4.6,
       "noSunShare": 0,
       "points": 20
+    },
+    "paluat-malga-valmaggiore": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 16
     },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
@@ -6651,6 +6681,11 @@
       "noSunShare": 0.53,
       "points": 19
     },
+    "pine-ferrari-montagnaga-ciclabile": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "pinzolo-sat-o277-lago-ritort": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -6729,6 +6764,16 @@
     "pomarolo-savignano": {
       "hours": 6.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "ponciach-giro-monte-pincaldo": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ponciach-lago-di-valda": {
+      "hours": 5.3,
+      "noSunShare": 0.15,
       "points": 20
     },
     "ponte-conseria-passo-cinque-croci": {
@@ -7256,6 +7301,11 @@
       "noSunShare": 0,
       "points": 11
     },
+    "santa-colomba-sentiero-delle-canope": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 15
+    },
     "santa-maddalena": {
       "hours": 4.5,
       "noSunShare": 0,
@@ -7523,6 +7573,11 @@
     },
     "sierre-miege-bisse-neuf-venthone": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "smarano-passeggiata-della-merlonga": {
+      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -7950,6 +8005,11 @@
       "hours": 0.8,
       "noSunShare": 0.4,
       "points": 20
+    },
+    "val-campelle-sentiero-dell-acqua": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 17
     },
     "val-corpassa-cai-555-rifugio-vazzoler": {
       "hours": 4.3,

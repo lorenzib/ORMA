@@ -827,8 +827,10 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1775 and 1773 with 12 photo-held Trentino walks built with their
+    // route map (holds-trentino-3).
+    expect(catalogue).toHaveLength(1775);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1773);
   });
 
   test('requires the artwork the public trail page needs',()=>{

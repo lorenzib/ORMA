@@ -83,6 +83,24 @@
         }
       }
     },
+    "albiano-biotopo-monte-barco": {
+      "highPoint": 900,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Rete di Riserve Val di Cembra Avisio, Il biotopo del Monte Barco (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/59818511",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "albiano-lago-di-santa-colomba": {
       "highPoint": 948,
       "snow": {
@@ -3502,6 +3520,27 @@
         "highPoint": 1762
       }
     },
+    "carano-passeggiata-dei-pini": {
+      "highPoint": 1193,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Carano – Passeggiata dei Pini (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/11308134",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "carbonare-giro-del-diaol": {
       "highPoint": 1171,
       "snow": {
@@ -3704,6 +3743,23 @@
         ],
         "likelihood": "possible",
         "highPoint": 1279
+      }
+    },
+    "castelir-forte-dossaccio": {
+      "highPoint": 1830,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Il Forte Dossaccio (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/17069059",
+          "accessedAt": "2026-12-14"
+        }
       }
     },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
@@ -5944,6 +6000,30 @@
           "label": "Parco Nazionale Dolomiti Bellunesi, Il sentiero dei castelli perduti: periodo consigliato da marzo a ottobre",
           "url": "https://www.dolomitipark.it/visitare-il-parco/itinerari/a-piedi/due-passi-alle-porte-del-parco/il-sentiero-dei-castelli-perduti/",
           "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "ferrari-biotopo-laghestel": {
+      "highPoint": 947,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Trento, Il biotopo del Laghestel da Loc. Ferrari (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/800174920",
+          "accessedAt": "2026-12-14"
         }
       }
     },
@@ -11244,6 +11324,30 @@
         "highPoint": 1851
       }
     },
+    "maranza-boschi-della-maranza": {
+      "highPoint": 1258,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Trento, Tra i boschi della Maranza (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/806950090",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "highPoint": 1561,
       "recommended": {
@@ -14949,6 +15053,23 @@
         ],
         "likelihood": "likely",
         "highPoint": 1993
+      }
+    },
+    "paluat-malga-valmaggiore": {
+      "highPoint": 1623,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Col passeggino a Malga Valmaggiore (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/23266234",
+          "accessedAt": "2026-12-14"
+        }
       }
     },
     "passo-sommo-forte-sommo-alto": {
@@ -19184,6 +19305,30 @@
         "highPoint": 1207
       }
     },
+    "pine-ferrari-montagnaga-ciclabile": {
+      "highPoint": 945,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Trento, Passeggiata da Baselga a Montagnaga (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/810697650",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "pinzolo-sat-o277-lago-ritort": {
       "highPoint": 2060,
       "snow": {
@@ -19388,6 +19533,48 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "ponciach-giro-monte-pincaldo": {
+      "highPoint": 1297,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Rete di Riserve Val di Cembra Avisio, Giro del Monte Pincaldo di Faver (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/36900193",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
+    "ponciach-lago-di-valda": {
+      "highPoint": 1421,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Rete di Riserve Val di Cembra Avisio, Escursione al Lago di Valda da Ponciach (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/36898438",
+          "accessedAt": "2026-12-14"
+        }
       }
     },
     "ponte-conseria-passo-cinque-croci": {
@@ -20976,6 +21163,30 @@
         "highPoint": 1383
       }
     },
+    "santa-colomba-sentiero-delle-canope": {
+      "highPoint": 963,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Trento, Sentiero delle Canope (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/805103306",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "santa-maddalena": {
       "highPoint": 1352,
       "snow": {
@@ -21841,6 +22052,25 @@
           "label": "Sierre Tourisme, Outdooractive 67981605: a fine-season walk, possible from April after a mild winter",
           "url": "https://www.outdooractive.com/it/r/67981605",
           "accessedAt": "2026-12-02"
+        }
+      }
+    },
+    "smarano-passeggiata-della-merlonga": {
+      "highPoint": 1111,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Val di Non, Passeggiata della Merlonga (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/17081229",
+          "accessedAt": "2026-12-14"
         }
       }
     },
@@ -23286,6 +23516,25 @@
         ],
         "likelihood": "likely",
         "highPoint": 1783
+      }
+    },
+    "val-campelle-sentiero-dell-acqua": {
+      "highPoint": 1493,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Valsugana e Lagorai, Sentiero dell’acqua (Outdooractive), Periodo consigliato",
+          "url": "https://www.outdooractive.com/it/r/6204024",
+          "accessedAt": "2026-12-14"
+        }
       }
     },
     "val-corpassa-cai-555-rifugio-vazzoler": {

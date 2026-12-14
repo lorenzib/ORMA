@@ -8228,6 +8228,66 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "val-campelle-sentiero-dell-acqua": {
+      "name": "The Sentiero dell’acqua in the Val Campelle",
+      "slug": "sentiero-dell-acqua-val-campelle",
+      "gloss": "an easy stroll from the chapel of the Rifugio Carlettini in the Val Campelle along path L32 beside the Torrente Maso, with picnic areas and panels about water, and back the same way"
+    },
+    "pine-ferrari-montagnaga-ciclabile": {
+      "name": "From Ferrari to Montagnaga on the Piné cycle path",
+      "slug": "ferrari-montagnaga-pine-cycle-path",
+      "gloss": "an easy, almost level walk on the Altopiano di Piné from località Ferrari along the cycle and foot path beside the Laghestel biotope to the village and sanctuary of Montagnaga, and back the same way"
+    },
+    "smarano-passeggiata-della-merlonga": {
+      "name": "The Merlonga walk above the lakes of Coredo and Tavon",
+      "slug": "passeggiata-della-merlonga-smarano",
+      "gloss": "an easy, almost level loop from località Merlonga at Smarano on path 12 of the Percorsi d’Anaunia, through the wood to two viewing terraces over the lakes of Coredo and Tavon and the sanctuary of San Romedio, past the Busa del Lièver and Dos en Ciaura, and back"
+    },
+    "santa-colomba-sentiero-delle-canope": {
+      "name": "The Sentiero delle Canope by the Lago di Santa Colomba",
+      "slug": "sentiero-delle-canope-santa-colomba",
+      "gloss": "a short loop from the Lago di Santa Colomba on the Argentario on waymark 18, through a thick mixed wood past medieval silver-mine shafts (canope) and the Dos dei Brusadi viewpoint, and back to the lake"
+    },
+    "maranza-boschi-della-maranza": {
+      "name": "Through the Maranza woods on the Marzola",
+      "slug": "boschi-della-maranza-marzola",
+      "gloss": "a gentle loop from the Rifugio Maranza on the western Marzola above Trento, on the Senter de le Pegore (E426) through the wood to the bivouac of Malga Nova, and back by the forest road and path E412 past First World War remains at Secondo Forte"
+    },
+    "ponciach-giro-monte-pincaldo": {
+      "name": "Round Monte Pincaldo from Ponciach",
+      "slug": "giro-monte-pincaldo-ponciach",
+      "gloss": "a loop in the mixed woods of the Val di Cembra from the meadows of Ponciach above Faver, up the paved path 415A under the beeches to the crossroads of Zise, round Monte Pincaldo on path 415 and back down the botanical nature path"
+    },
+    "ponciach-lago-di-valda": {
+      "name": "Round the mountain of Faver to the Lago di Valda",
+      "slug": "lago-di-valda-from-ponciach",
+      "gloss": "a loop from Ponciach above Faver round the mountain between the Val di Cembra and the Adige valley, on path 415A and a level forest road to the Lago di Valda bog in the Prati di Monte reserve, then by Zise and the paved way back down, with wide views over the Adige valley"
+    },
+    "carano-passeggiata-dei-pini": {
+      "name": "The Passeggiata dei Pini above Carano",
+      "slug": "passeggiata-dei-pini-carano",
+      "gloss": "a short loop from the centre of Carano in the Val di Fiemme, up the cobbled Via Vecchia per Veronza and a path through birches and larches, down the Sentiero dei Pini across the pastures, along a level path and back by the meadows of the Passeggiata Fontanelle to the old village"
+    },
+    "castelir-forte-dossaccio": {
+      "name": "Forte Dossaccio from Castelir",
+      "slug": "forte-dossaccio-from-castelir",
+      "gloss": "a walk from Castelir above Bellamonte on a dirt road through mountain meadows and a wood still marked by the Vaia storm to Forte Dossaccio, an Austrian fort of 1886–1900 with a wide view of the Lagorai and the Pale di San Martino, and back the same way"
+    },
+    "paluat-malga-valmaggiore": {
+      "name": "Malga Valmaggiore from Paluat",
+      "slug": "malga-valmaggiore-from-paluat",
+      "gloss": "a short, almost level stroll for buggies above Predazzo from Paluat on a smooth forest road over the Rio di Valmaggiore and across the pastures of the Valmaggiore to its malga, with the Lagorai ahead and the Latemar behind, and back the same way"
+    },
+    "ferrari-biotopo-laghestel": {
+      "name": "The Laghestel biotope from località Ferrari",
+      "slug": "biotopo-laghestel-from-ferrari",
+      "gloss": "an easy, almost level loop from località Ferrari on the Altopiano di Piné along the visitor path of the Laghestel, an old lake turned to peat bog and marsh round a small pool and a wide reed bed, past twelve marked points of interest and back to the entrance"
+    },
+    "albiano-biotopo-monte-barco": {
+      "name": "The wetlands of Monte Barco above Albiano",
+      "slug": "biotopo-monte-barco-albiano",
+      "gloss": "an easy loop from the Montebarco porphyry works on the edge of Albiano on the signed visitor path through the Monte Barco biotope, a rolling landscape of glacial hollows with 21 bogs and marshes in a pinewood of Scots pine and heather, and back to the start"
     }
   }
 }

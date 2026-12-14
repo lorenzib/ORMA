@@ -160952,6 +160952,814 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'val-campelle-sentiero-dell-acqua': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata – Sentiero dell’acqua”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back, as the board draws it (“Per il rientro seguire il percorso dell’andata”); the published figures are the round trip, so nothing is doubled; two short spurs by the rifugio are marked as side trips. Commune: Scurelle for the whole line (Nominatim, 8 of 8 points; its animal regulation asks for a lead only in the village): no dog line. No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS). Roads: none of tertiary class or bigger; the quiet Strada della Val Campelle 46% of the walk, within the lanes rule (the board: asphalt 1.7 km, path 1.9 km). Grade T (turistico), no T2. High point 1,474 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Carlettini – path L32 along the Torrente Maso (Scurelle, Val Campelle)",
+      distance: 3.9,
+      elevation: 101,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same way, as APT Valsugana e Lagorai draws it: 3.6 km in all, 1:30 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little church of the Rifugio Carlettini in the upper Val Campelle, where there is a car park. From the SS47 of the Valsugana take the exit for Strigno, go on towards Spera and follow the only road out of the village into the Val Campelle; past località Cenon, carry on to the Rifugio Carlettini.",
+        "sequence": "From the chapel of the Rifugio Carlettini, just inside the wood, the Sentiero dell’acqua, path L32, follows the Torrente Maso. Along the way there are many areas with benches, tables and barbecue places. Come back the same way.",
+        "switches": "Path L32 from the chapel of the Rifugio Carlettini; along the Torrente Maso past the picnic areas; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata – Sentiero dell’acqua (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/6204024",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path beside the Torrente Maso, or the chapel of the Rifugio Carlettini): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from The chapel of the Rifugio Carlettini, as APT Valsugana e Lagorai on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the chapel of the Rifugio Carlettini along path L32 beside the Torrente Maso, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.1, km 1.2 (OSM nodes 6558207295, 6558184932).",
+        elevation: "Official: 3.6 km there and back, 101 m up and down, 1:30 h, Facile, between 1,377 m and 1,474 m (APT Valsugana e Lagorai on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata – Sentiero dell’acqua” (Outdooractive tour 6204024, with figures, directions and line)",
+          "Comune di Scurelle, Regolamento per la detenzione di animali domestici (DCC 19 of 7 April 2016), Art. 2 c.3 and Art. 6 c.1: dogs on a lead in public areas of the village only; no rule for the Val Campelle",
+          "No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost half the walk is on the quiet paved road of the Val Campelle, which cars use to reach the rifugi: keep your dog on a short lead there","The path runs beside the Torrente Maso: keep your dog away from the water when the stream is high"],
+      terrainType: "A valley road and a path beside the stream",
+      shadeDescription: "Partly in the wood beside the stream, partly open on the valley road.",
+      terrainDescription: "Water is the leading element of the Val Campelle: streams run a few steps from the huts and inns, and small alpine lakes lie higher up. The Sentiero dell’acqua, made by the Comune di Scurelle with the pupils of the Strigno school and the Borgo Valsugana forestry district, follows the Torrente Maso and tells of water as a force of nature and as a home for animals and plants. Along it are green areas with benches, tables and fireplaces.",
+      waterDescription: "The path runs beside the Torrente Maso; the Rifugio Carlettini at the start serves food and drink in season. Carry water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog close on the paved valley road, which cars use to reach the rifugi.",
+      tips: "Park at the Rifugio Carlettini: 3.6 km there and back with 101 m of climb, about 1 h 30. A stroll for families, with picnic places along the stream.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata – Sentiero dell’acqua (Outdooractive)", url: "https://www.outdooractive.com/it/r/6204024" },
+        { label: "Comune di Scurelle, Regolamento per la detenzione di animali domestici (PDF), Art. 2 and 6", url: "https://www.comune.scurelle.tn.it/content/download/903/15465/file/Regolamento+per+la+detenzione+di+animali+domestici+nel+Comune+di+Scurelle.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.25,"note":"a short spur by the Rifugio Carlettini, as the board’s line draws it"},{"km":3.78,"note":"the same short spur by the Rifugio Carlettini on the way back"}],
+      startPoint: { lat: 46.151435, lng: 11.516769, label: "The chapel of the Rifugio Carlettini, the published start" },
+      desc: "An easy stroll from the Rifugio Carlettini in the Val Campelle along the Torrente Maso on the Sentiero dell’acqua, with picnic areas along the way, and back the same way. 3.6 km, about 1 h 30."
+    },
+    'pine-ferrari-montagnaga-ciclabile': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Trento on Outdooractive: “Passeggiata da Baselga a Montagnaga, lungo la ciclabile”, drawn there and back on 50 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back, as the board draws it (“Il rientro avviene lungo lo stesso itinerario”); the published figures are the round trip, so nothing is doubled; three short spurs are marked as side trips. Commune: Baselga di Piné for the whole line (Nominatim, 8 of 8 points; 2006 ordinance recorded in November, text not found online again: unconfirmed). Protected: the Riserva naturale provinciale Laghestel di Piné and ZSC IT3120035 (17 of 129 samples), whose rules forbid letting dogs roam: lead line. Roads: none of tertiary class or bigger; quiet lanes 25%, the rest the paved cycle path and tracks. Grade T1. High point 936 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Loc. Ferrari – Laghestel – Montagnaga (Baselga di Piné, Altopiano di Piné)",
+      distance: 8.9,
+      elevation: 113,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same way, as APT Trento draws it: 8.7 km in all, 2:20 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Ferrari of Baselga di Piné, where there is a small free car park before the start of the cycle path. From Trento take the SS47 towards Pergine and Padova, leave for Civezzano and the Altopiano di Piné and follow the SP83 towards Baselga di Piné; at the roundabout at the entrance to the plateau turn towards Montagnaga. Buses B402 and B403 serve Baselga di Piné.",
+        "sequence": "From località Ferrari follow the comfortable cycle and foot path that runs beside the Laghestel biotope, a quiet natural area rich in wildlife; a short detour leads into the biotope. The path, mostly level and green, leads to the village of Montagnaga, with its well-known sanctuary. Come back the same way.",
+        "switches": "The cycle and foot path from località Ferrari; past the Laghestel biotope; on to Montagnaga and the sanctuary; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Passeggiata da Baselga a Montagnaga, lungo la ciclabile (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810697650",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the cycle and foot path beside the Laghestel, or the sanctuary of Montagnaga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 8.7 km from The car park at località Ferrari, as APT Trento on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 50 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From località Ferrari along the Montagnaga – Ferrari cycle and foot path past the Laghestel to Montagnaga, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 3.7, km 4, km 4, km 4.3 (OSM nodes 4260054326, 484779133, 4260052624, 484778731).",
+        elevation: "Official: 8.7 km there and back, 113 m up and down, 2:20 h, T1, between 865 m and 936 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Passeggiata da Baselga a Montagnaga, lungo la ciclabile” (Outdooractive tour 810697650, with figures, directions and line)",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Laghestel di Piné – attività ammesse e divieti: letting dogs or other domestic animals roam is forbidden (“lasciare vagare cani o altri animali domestici”)",
+          "Comune di Baselga di Piné: the November 2026 Trentino screen recorded a 2006 mayoral ordinance (lead in the villages, no roaming dogs, signed bans); its text could not be found online again on 14 December 2026, so the source is unconfirmed (owner rule of 4 Dec 2026)",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule",
+          "OpenStreetMap ways along the board’s line (50 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The cycle path is shared with bicycles, and the village lanes in Montagnaga with cars: keep your dog on a short lead"],
+      terrainType: "Paved cycle and foot path, tracks and village lanes",
+      shadeDescription: "Partly shaded by the woods round the Laghestel; open near Montagnaga.",
+      terrainDescription: "An easy, relaxing walk on the Altopiano di Piné for all ages. The comfortable cycle and foot path runs beside the Laghestel biotope, a natural area rich in biodiversity with quiet corners, and leads, mostly level and among the trees, to the village of Montagnaga, with pleasant views and a quiet atmosphere. The way back is the same, so the walk suits families and buggies too.",
+      waterDescription: "The board says there are no water sources along the way. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead by the Laghestel: the provincial nature reserve forbids letting dogs roam, and the cycle path is shared with bicycles.",
+      tips: "Park at località Ferrari: 8.7 km there and back with 113 m of climb, about 2 h 20. Stop at the sanctuary of Montagnaga.",
+      sourceLinks: [
+        { label: "APT Trento, Passeggiata da Baselga a Montagnaga, lungo la ciclabile (Outdooractive)", url: "https://www.outdooractive.com/it/r/810697650" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Laghestel di Piné – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Laghestel-di-Pine-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.31,"note":"a short detour into the Laghestel biotope, as the board suggests"},{"km":5.96,"note":"a short spur on the cycle path near Montagnaga, as the board’s line draws it"},{"km":7.62,"note":"the same short detour into the Laghestel biotope on the way back"}],
+      startPoint: { lat: 46.122033, lng: 11.237985, label: "The car park at località Ferrari, the published start" },
+      desc: "An easy, almost level walk on the Altopiano di Piné from località Ferrari along the cycle path beside the Laghestel biotope to Montagnaga and its sanctuary, and back the same way. 8.7 km, about 2 h 20."
+    },
+    'smarano-passeggiata-della-merlonga': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Val di Non on Outdooractive: “Passeggiata della Merlonga”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (1% walked twice: clean). Commune: Predaia for the whole line (Nominatim, 8 of 8 points; no dog regulation online). Natura 2000: ZSC IT3120144 Valle del Verdes at 1 of 71 samples; no dog rule. Roads: none of tertiary class or bigger; lanes 6%. Grade Facile; OSM tags the paths hiking. High point 1,107 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Smarano, loc. Merlonga – path 12 – San Romedio viewpoint – Dos en Ciaura (Predaia, Val di Non)",
+      distance: 4.5,
+      elevation: 125,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Val di Non draws it (4.5 km, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Merlonga, above the Ristorante Pizzeria “I Tre Briganti” at Smarano in the Val di Non. From the A22 Trento Nord exit follow the SP235 and the SS43 into the Val di Non; at Dermulo follow the signs for Fondo, Bolzano and the Passo della Mendola to Smarano. By public transport: the Trento – Malè railway to Dermulo, then bus 627 Cles – Sfruz to Smarano.",
+        "sequence": "From località Merlonga the walk follows an almost level path in the wood, marked by posts with the number 12 of the “16 Percorsi d’Anaunia”. A viewing terrace looks over the two lakes of Coredo and Tavon and the Brenta group; a little further, another shows the sanctuary of San Romedio in its valley, the Maddalene, Monte Ozol and part of the upper Val di Non. The path then climbs a little, levels out and crosses a wood of pines and firs, where the sign “4 Passi en tel bosc” marks a short detour; stay on path 12 to a clearing with a shrine and a hut with a roof. Pass the Busa del Lièver, with a small playground, and reach località Dos en Ciaura, with an old football pitch and a picnic area. Just below Smarano, by the fire station, follow the sign on the right back to the start.",
+        "switches": "Path 12 from località Merlonga; the terrace over the lakes of Coredo and Tavon; the San Romedio terrace; through the pines, staying on path 12 at the “4 Passi en tel bosc” sign; the clearing with the shrine; Busa del Lièver; Dos en Ciaura; right by the fire station below Smarano back to the start.",
+        "sources": [
+          {
+            "label": "APT Val di Non, Passeggiata della Merlonga (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17081229",
+            "authority": "APT Val di Non Soc. Coop.",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line, or one of the viewing terraces (a named point on it, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from Località Merlonga above Smarano, as APT Val di Non on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From località Merlonga on path 12 of the Percorsi d’Anaunia past the two viewing terraces, the Busa del Lièver and Dos en Ciaura, and back by the fire station of Smarano.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.5 km loop, 125 m up and down, 1:30 h, Facile, between 1,015 m and 1,107 m (APT Val di Non on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Val di Non, “Passeggiata della Merlonga” (Outdooractive tour 17081229, with figures, directions and line)",
+          "Comune di Predaia: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule (ZSC IT3120144 Valle del Verdes, 1 of 71 samples)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The viewing terraces stand above the steep slopes towards the lakes and the Val di San Romedio: keep your dog on its lead there"],
+      terrainType: "Level woodland path",
+      shadeDescription: "In the wood most of the way, with open views from the terraces.",
+      terrainDescription: "The Merlonga walk is a comfortable, level path that starts at Smarano and skirts the woods above the lakes of Coredo and Tavon. It is liked because it has no climbs and many viewpoints over the lakes and the sanctuary of San Romedio. At Dos en Ciaura there are fireplaces, a wooden hut with a kitchen (bookable from the Asuc of Smarano), a playground and a sports field.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog close at the viewing terraces, above steep slopes.",
+      tips: "Park at località Merlonga: 4.5 km round with 125 m of climb, about 1 h 30. Coredo is about ten minutes on foot from the San Romedio terrace or from Merlonga.",
+      sourceLinks: [
+        { label: "APT Val di Non, Passeggiata della Merlonga (Outdooractive)", url: "https://www.outdooractive.com/it/r/17081229" },
+        { label: "Ministero della Salute, dog ordinance (trovanorme)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.344366, lng: 11.113039, label: "Località Merlonga above Smarano, the published start" },
+      desc: "An easy, almost level loop from Smarano in the Val di Non through the wood to viewing terraces over the lakes of Coredo and Tavon and the sanctuary of San Romedio. 4.5 km, about 1 h 30."
+    },
+    'santa-colomba-sentiero-delle-canope': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Trento on Outdooractive: “Sentiero delle Canope”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (1% walked twice: clean). Commune: Civezzano for the whole line (Nominatim, 8 of 8 points; no dog regulation online). Natura 2000: ZSC IT3120102 Lago di Santa Colomba at 7 of 56 samples; no dog rule. Roads: about 260 m on the SP225 by the lake, under the 300 m limit: hazard line; no lanes. Grade Facile, no T2. High point 952 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Santa Colomba – waymark 18 – Dos dei Brusadi (Civezzano, Argentario)",
+      distance: 3.3,
+      elevation: 114,
+      hours: '1.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Trento draws it (3.3 km, 1:05 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park by the Lago di Santa Colomba. From the A22 (Trento Sud or Trento Nord) and the SS12, take the SS47 of the Valsugana towards Pergine and Padova to the Mochena junction for the Altopiano di Piné, then the SP71 towards Lona-Lases; turn left for Albiano and follow the signs for the Lago di Santa Colomba. No bus reaches the lake.",
+        "sequence": "The walk starts near the Lago di Santa Colomba and follows waymark 18, the “Sentiero delle canope”, into the wood. It goes round a loop past old mine shafts dug by medieval miners in search of silver, and the panels on geology, history and the life of the canòpi; the wood opens at the Dos dei Brusadi viewpoint. The loop then comes back to the lake.",
+        "switches": "Waymark 18 from the Lago di Santa Colomba; round the loop past the canope and the Dos dei Brusadi; back to the lake.",
+        "sources": [
+          {
+            "label": "APT Trento, Sentiero delle Canope (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/805103306",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the wood, or the Lago di Santa Colomba (a named point on the line, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.3 km from The car park at the Lago di Santa Colomba, as APT Trento on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lago di Santa Colomba round waymark 18, the Sentiero delle canope, and back to the lake.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.7 (OSM nodes 8696341261).",
+        elevation: "Official: 3.3 km loop, 114 m up and down, 1:05 h, Facile, between 850 m and 952 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Sentiero delle Canope” (Outdooractive tour 805103306, with figures, directions and line)",
+          "Comune di Civezzano: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule (ZSC IT3120102 Lago di Santa Colomba, 7 of 56 samples)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 260 m of the walk follows the SP225 by the lake: keep your dog on a short lead there","Old mine openings lie beside the path: keep your dog on the path and away from them"],
+      terrainType: "Woodland path",
+      shadeDescription: "In a thick wood of conifers and broadleaves almost all the way.",
+      terrainDescription: "The Sentiero delle Canope was made by the Ecomuseo Argentario and the people of the Argentario to bring out the mining heritage of the area and its finest places, such as the Lago di Santa Colomba. The relaxing loop crosses a thick wood of conifers and broadleaves to some old canope, shafts dug by medieval miners looking for silver, which gave the Argentario its name. The wood opens now and then onto views such as the one from the Dos dei Brusadi, and panels along the path tell of the geology, the history and the life of the canòpi, and of the legends of the place.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the short stretch of provincial road by the lake and near the old mine openings.",
+      tips: "Park at the Lago di Santa Colomba: 3.3 km round with 114 m of climb, about 1 h. One of the mines, the Canopa delle Acque, opens on certain dates for a guided caving visit (www.ecoargentario.it).",
+      sourceLinks: [
+        { label: "APT Trento, Sentiero delle Canope (Outdooractive)", url: "https://www.outdooractive.com/it/r/805103306" },
+        { label: "Ministero della Salute, dog ordinance (trovanorme)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.124911, lng: 11.179775, label: "The car park at the Lago di Santa Colomba, the published start" },
+      desc: "A short loop through the woods of the Argentario from the Lago di Santa Colomba, past medieval silver-mine shafts and the Dos dei Brusadi viewpoint, and back to the lake. 3.3 km, about 1 h."
+    },
+    'maranza-boschi-della-maranza': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Trento on Outdooractive: “Tra i boschi della Maranza”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (0% walked twice). Commune: Trento for the whole line (Nominatim, 8 of 8 points; Regolamento di polizia urbana, Art. 42 c.1 b): lead line. No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS). Roads: none; forest roads and paths (lanes 0%). Grade T1; OSM tags the paths hiking. Under 20% of the line on the live Rifugio Maranza walks. High point 1,238 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Rifugio Maranza – E426 Senter de le Pegore – Malga Nova – Secondo Forte – E412 (Trento, Marzola)",
+      distance: 4.8,
+      elevation: 207,
+      hours: '1.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Trento draws it (4.9 km, 1:40 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rifugio Maranza on the western Marzola. From Trento drive through Povo and Oltrecastello to the Passo del Cimirlo and on along the same road to the rifugio, where you can park; or leave the car at the Passo del Cimirlo and walk up in about an hour on path 455. Bus 5 from Piazza Dante goes to Oltrecastello and bus CM on to the Passo del Cimirlo.",
+        "sequence": "From the Rifugio Maranza take path E426, the Senter de le Pegore, which enters the wood and goes on with pleasant ups and downs to the bivouac of Malga Nova. Near the malga, at the fork, take the road uphill on the right and, soon after, the turning on the left, keeping to the direction of the main road back towards the Rifugio Maranza. At località Secondo Forte the way joins path E412, past some remains of the Great War. Then go down back to the start at the Rifugio Maranza.",
+        "switches": "Path E426, the Senter de le Pegore, from the Rifugio Maranza; to the bivouac of Malga Nova; right uphill at the fork, then left on the main road towards the Maranza; path E412 at Secondo Forte; down to the rifugio.",
+        "sources": [
+          {
+            "label": "APT Trento, Tra i boschi della Maranza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806950090",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Senter de le Pegore through the wood, or the bivouac of Malga Nova (a named point on the line, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.9 km from The Rifugio Maranza, as APT Trento on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 4.8 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rifugio Maranza on E426 to Malga Nova, and back by the forest road and E412 past Secondo Forte.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.9 km loop, 207 m up and down, 1:40 h, T1, between 1,063 m and 1,238 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Tra i boschi della Maranza” (Outdooractive tour 806950090, with figures, directions and line)",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest roads are used by forestry and farm vehicles: keep your dog close if one comes","First World War trenches and galleries lie beside the path at Secondo Forte: keep your dog on the path"],
+      terrainType: "Forest roads and woodland paths",
+      shadeDescription: "In the thick wood almost all the way: cool on hot summer days.",
+      terrainDescription: "A walk in the woods of the Maranza, on the thick, varied forest of the western Marzola. It suits everyone, gives cool shade on hot summer days and the calm of mountain scents in the colder seasons. The Senter de le Pegore runs with gentle ups and downs to the bivouac of Malga Nova, and the way back passes remains of the Great War at Secondo Forte.",
+      waterDescription: "OSM maps no drinking water on the line; the Rifugio Maranza at the start serves food and drink. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Trento’s police regulation (Art. 42) requires one in places open to the public.",
+      tips: "Park at the Rifugio Maranza: 4.9 km round with 207 m of climb, about 1 h 40. For a longer day in the wood, start from the Passo del Cimirlo, as the board suggests.",
+      sourceLinks: [
+        { label: "APT Trento, Tra i boschi della Maranza (Outdooractive)", url: "https://www.outdooractive.com/it/r/806950090" },
+        { label: "Comune di Trento, Regolamento di polizia urbana (PDF), Art. 42", url: "https://www.comune.trento.it/content/download/2668/43686/file/A12_Regolamento_di_Polizia_urbana.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.027687, lng: 11.166223, label: "The Rifugio Maranza, the published start" },
+      desc: "A gentle loop in the woods of the western Marzola above Trento, from the Rifugio Maranza on the Senter de le Pegore to Malga Nova and back past First World War remains. 4.9 km, about 1 h 40."
+    },
+    'ponciach-giro-monte-pincaldo': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Giro del Monte Pincaldo di Faver”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it; the first stretch from Ponciach is walked again on the way back (13% walked twice, accepted as a lollipop). Communes: Altavalle and Cembra Lisignago (Nominatim, 4 and 4 of 8 points; no dog regulation online for either). No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS). Roads: none of tertiary class or bigger; lanes 8%. Grade Facile; OSM sac_scale none. High point 1,297 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponciach – SAT 415A – Zise – SAT 415 – Sentiero Botanico Naturalistico (Altavalle and Cembra Lisignago, Val di Cembra)",
+      distance: 5.4,
+      elevation: 290,
+      hours: '1.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop, as the Rete di Riserve Val di Cembra Avisio draws it, with the first stretch from Ponciach walked both ways (5.6 km, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the two small lakes at the entrance to Ponciach, a hamlet of Faver (Altavalle), where there is a car park. From Trento follow the SS612 north to Faver and, at the entrance to the village, the signs for Ponciach, 3.5 km on; from the Val di Fiemme, pass Faver through the tunnel, turn back at the roundabout and follow the signs for Ponciach at the start of the village.",
+        "sequence": "From the lakes climb on path 415A, a fine paved way in the shade of beeches, to località Zise, a crossroads of forest roads with a wooden crucifix in the middle. From there turn towards the Lago Santo on path 415, gently up and down through woods of beech, spruce and silver fir, until you meet the Sentiero Botanico Naturalistico, which takes you down back to Ponciach.",
+        "switches": "Path 415A from the lakes at Ponciach; the crucifix at Zise; path 415 towards the Lago Santo; the Sentiero Botanico Naturalistico down to Ponciach.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Giro del Monte Pincaldo di Faver (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/36900193",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the paved path 415A under the beeches, or the crucifix at Zise (a named point on the line, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.6 km from The two small lakes at Ponciach, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Ponciach on SAT 415A to Zise, round Monte Pincaldo on SAT 415, and down the Sentiero Botanico Naturalistico to Ponciach.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7 (OSM nodes 336580748).",
+        elevation: "Official: 5.6 km loop, 290 m up and down, 1:45 h, Facile, between 1,011 m and 1,297 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Giro del Monte Pincaldo di Faver” (Outdooractive tour 36900193, with figures, directions and line)",
+          "Comune di Altavalle: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "Comune di Cembra Lisignago: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest roads are used by forestry and farm vehicles: keep your dog close if one comes"],
+      terrainType: "A paved old path, forest roads and woodland paths",
+      shadeDescription: "In the wood almost all the way.",
+      terrainDescription: "From the meadow basin of Ponciach the walk climbs steadily on a fine paved way in the shade of beeches, a long climb to località Zise. Then it turns gentler, up and down through woods of beech, spruce and silver fir, where it is easy to find the tracks of squirrels, foxes and roe deer, or hear woodpeckers drumming and the call of coal tits. The walk goes round Monte Pincaldo and comes back with a long descent to Ponciach.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog close when forestry vehicles come along the forest roads.",
+      tips: "Park by the lakes at Ponciach: 5.6 km round with 290 m of climb, about 1 h 45. A short walk, well suited to Nordic walking.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Giro del Monte Pincaldo di Faver (Outdooractive)", url: "https://www.outdooractive.com/it/r/36900193" },
+        { label: "Ministero della Salute, dog ordinance (trovanorme)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.203134, lng: 11.231906, label: "The two small lakes at Ponciach, the published start" },
+      desc: "A loop through the mixed woods of the Val di Cembra round Monte Pincaldo, from the meadows and small lakes of Ponciach above Faver. 5.6 km, about 1 h 45."
+    },
+    'ponciach-lago-di-valda': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Escursione al Lago di Valda – da Ponciach”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it; the paved way between Ponciach and the fountain is walked again on the way back (20% walked twice, accepted as a lollipop). Commune: Altavalle for the whole line (Nominatim, 8 of 8 points; no dog regulation online). Protected: the Riserva naturale provinciale Prati di Monte and ZSC IT3120046 round the Lago di Valda (2 of 153 samples), whose rules forbid letting dogs roam: lead line for the reserve; the Rete di Riserve Alta Val di Cembra-Avisio (26 of 153) sets no dog rule. Roads: none of tertiary class or bigger; lanes 5%. Grade Media; OSM sac_scale none. 23% of the line lies on the Monte Pincaldo loop (this batch); no overlap with the live Lago di Valda walk from Valda over 20%. High point 1,417 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponciach – SAT 415A – Lago di Valda – Zise (Altavalle, Val di Cembra)",
+      distance: 9.7,
+      elevation: 500,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop, as the Rete di Riserve Val di Cembra Avisio draws it, with the first stretch from Ponciach walked both ways (9.8 km, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the two small lakes at the entrance to Ponciach, a hamlet of Faver (Altavalle). From Trento follow the SS612 north to Faver and, at the entrance to the village, the signs for Ponciach, 3.5 km on.",
+        "sequence": "From the car park follow path 415A, the paved and then cobbled way that climbs beside the house opposite the car park. Go on to the fork just above the small wooden fountain. From there take the dirt road on the right, which runs level into the wood, and the waymarks for the Lago di Valda. From the bog go on towards the Rifugio Potzmauer. At the fork turn left on the signs for Zise – Lago Santo. At località Zise (a crossroads with a wooden crucifix) take the cobbled way down back to Ponciach.",
+        "switches": "Path 415A from the lakes of Ponciach; right on the level dirt road above the wooden fountain; the waymarks for the Lago di Valda; on towards the Rifugio Potzmauer; left at the fork for Zise – Lago Santo; the cobbled way down from the crucifix at Zise to Ponciach.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Escursione al Lago di Valda – da Ponciach (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/36898438",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Lago di Valda bog, or the path on the line (within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.8 km from The two small lakes at Ponciach, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Ponciach on SAT 415A and the forest road to the Lago di Valda, towards the Potzmauer, left for Zise and down the cobbled way to Ponciach.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7 (OSM nodes 336580748).",
+        elevation: "Official: 9.8 km loop, 500 m up and down, 4:30 h, Media, between 1,011 m and 1,417 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Escursione al Lago di Valda – da Ponciach” (Outdooractive tour 36898438, with figures, directions and line)",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Prati di Monte – attività ammesse e divieti: letting dogs or other domestic animals roam is forbidden (“lasciare vagare cani o altri animali domestici”)",
+          "Comune di Altavalle: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "Rete di Riserve Val di Cembra Avisio: no dog rule of its own is published",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest roads are used by forestry and farm vehicles: keep your dog close if one comes","On the way back the path runs along the slope that drops steeply to the Adige valley: keep your dog on its lead there"],
+      terrainType: "Paved old way, forest roads and mountain paths",
+      shadeDescription: "Mostly in the wood, with open stretches by the hay huts and at the bog.",
+      terrainDescription: "The walk goes round the mountain of Faver and shows both its faces, one towards the Val di Cembra, the other towards the Adige valley. Along the way stand many hay huts, once shelters for people and animals at haymaking time. The walk reaches the Lago di Valda bog in the Prati di Monte provincial reserve, one of the most important and striking protected areas of the Rete di Riserve Val di Cembra Avisio. On the way back the path runs along the slope that drops to the Adige valley, with wide, unexpected views.",
+      waterDescription: "There is a small wooden fountain above Ponciach near the start; OSM maps no other drinking water. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on its lead round the Lago di Valda: the Prati di Monte provincial nature reserve forbids letting dogs roam.",
+      tips: "Park by the lakes at Ponciach: 9.8 km round with 500 m of climb, about 4 h 30. Afterwards, try the potato focaccia at the Gens Paolazzi agritur in Ponciach.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Escursione al Lago di Valda – da Ponciach (Outdooractive)", url: "https://www.outdooractive.com/it/r/36898438" },
+        { label: "Ministero della Salute, dog ordinance (trovanorme)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Prati di Monte – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Prati-di-Monte-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.203134, lng: 11.231906, label: "The two small lakes at Ponciach, the published start" },
+      desc: "A loop from Ponciach above Faver round the mountain between the Val di Cembra and the Adige valley, past hay huts to the Lago di Valda bog in the Prati di Monte reserve. 9.8 km, about 4 h 30."
+    },
+    'carano-passeggiata-dei-pini': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Fiemme Cembra on Outdooractive: “Carano – Passeggiata dei Pini”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (9% walked twice: clean). Commune: Ville di Fiemme for the whole line (Nominatim, 8 of 8 points; no dog regulation online). No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS). Roads: crossings of the SP126 and the Dosso Veronza road only; village lanes 15%. Grade Facile; OSM tags 2.8 km hiking. High point 1,182 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Carano – Via Vecchia per Veronza – Calvello – Sentiero dei Pini – Passeggiata Fontanelle (Ville di Fiemme, Val di Fiemme)",
+      distance: 4.2,
+      elevation: 140,
+      hours: '1.33',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as APT Fiemme Cembra draws it (4 km, 1:20 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Coop in the centre of Carano (Piazza Ciresa), in the Val di Fiemme; parking near the primary school. Carano is reached from Cavalese and the villages around; Trentino Trasporti buses run from Cavalese.",
+        "sequence": "From the Coop walk up Via Libertà to the last house on the left. There turn left onto Via Vecchia per Veronza and climb the fine cobbled way. Cross the paved road, go up 50 m and take the little path signed Calvello, which leads through a grove of birches and larches to the roundabout. Go left for a few metres and, before Maso Bortolotti, take the lane on the left signed “Sentiero dei Pini”. Follow the lane down through the pasture and, at the fork above Maso Toffa, turn left onto the level path until it meets the paved road. Cross the road and go on along the lane through the meadows signed “Passeggiata Fontanelle”. At the bench take the path that, with a short but steep climb, leads to another panoramic lane ending in the old centre of the village. At the houses turn right and walk back to the start.",
+        "switches": "Up Via Libertà; left on the cobbled Via Vecchia per Veronza; across the road and up the Calvello path to the roundabout; left, then left again before Maso Bortolotti on the Sentiero dei Pini; left at the fork above Maso Toffa; across the road on the Passeggiata Fontanelle; the path up from the bench to the old village; right back to the Coop.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Carano – Passeggiata dei Pini (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/11308134",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the pines on the loop): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from The Coop in Piazza Ciresa at Carano, as APT Fiemme Cembra on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Carano by Via Vecchia per Veronza and the Calvello path, the Sentiero dei Pini and the Passeggiata Fontanelle back to the village.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 3.5 (OSM nodes 270297542, 270297543, 270297545, 270297546).",
+        elevation: "Official: 4 km loop, 140 m up and down, 1:20 h, Facile, between 1,072 m and 1,182 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Carano – Passeggiata dei Pini” (Outdooractive tour 11308134, with figures, directions and line)",
+          "Comune di Ville di Fiemme: no police, rural-police or animal regulation with a dog rule was found online, so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315)",
+          "No park, reserve or Natura 2000 site on the line (Provincia di Trento WFS)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk crosses two paved roads and starts on village lanes: keep your dog on a short lead there"],
+      terrainType: "Village lanes, a cobbled old way and paths through pastures and pinewood",
+      shadeDescription: "Shade in the birch, larch and pine groves; open on the pastures and meadows.",
+      terrainDescription: "The walk is a loop, so you can join it anywhere. Its lanes and paths lead into the quiet of nature, even though they circle the Dosso Veronza, home to a holiday village busy in season. Along the way many panels describe the plants and animals around, and benches invite you to sit and look at the landscape and listen to the sounds of nature.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the village lanes and at the two road crossings.",
+      tips: "Park near the primary school in Carano: 4 km round with 140 m of climb, about 1 h 20. Rest on one of the benches along the way.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Carano – Passeggiata dei Pini (Outdooractive)", url: "https://www.outdooractive.com/it/r/11308134" },
+        { label: "Ministero della Salute, dog ordinance (trovanorme)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.29187, lng: 11.438598, label: "The Coop in Piazza Ciresa at Carano, the published start" },
+      desc: "A short loop from the centre of Carano in the Val di Fiemme, up a cobbled old way and through birches, larches and pines across the pastures above the village. 4 km, about 1 h 20."
+    },
+    'castelir-forte-dossaccio': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Fiemme Cembra on Outdooractive: “Il Forte Dossaccio”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back, as the board draws it (“Il ritorno avviene sullo stesso percorso dell’andata”); the published figures are the round trip, so nothing is doubled. Commune: Predazzo for the whole line (Nominatim, 8 of 8 points; Regolamento di Polizia Urbana 2017, Art. 38 c.1: dogs on a lead). Park: 93 of 123 samples inside the Parco Naturale Paneveggio Pale di San Martino (Norme di Attuazione, Art. 54 c.2: dogs always on a lead; no zone bans dogs): lead line. Natura 2000: ZSC IT3120168 Lagorai Orientale – Cima Bocche and ZPS IT3120160 Lagorai, no dog rule; the Cheta local reserve at 1 sample, no dog rule. Roads: none; the whole line is a dirt road (lanes 0%; the start is beside the SP231). Grade T1, OSM sac_scale none. High point 1,827 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castelir (Bellamonte) – Forte Dossaccio (Predazzo, Parco Naturale Paneveggio Pale di San Martino)",
+      distance: 8.1,
+      elevation: 330,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same way, as APT Fiemme Cembra draws it: 8.3 km in all, 2:30 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Castelir above Bellamonte. From Predazzo drive towards the Passo Rolle; after Bellamonte turn left towards the Castelir lifts and park just after the first hairpin on the left, where there is plenty of room. The Trentino Trasporti bus from Predazzo to San Martino di Castrozza stops at Castelir.",
+        "sequence": "From località Castelir follow the signs for Forte Dossaccio. The walk is all on a dirt road: first across green mountain meadows with a few lone huts, then into a wood that still bears the marks of the Vaia storm of October 2018. You reach Forte Dossaccio, with a magnificent view of the Pale di San Martino and the peaks of the Lagorai. Come back the way you came.",
+        "switches": "The dirt road from Castelir on the signs for Forte Dossaccio; across the meadows and through the wood; Forte Dossaccio; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Il Forte Dossaccio (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17069059",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path to Forte Dossaccio, or the fort (in colour)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 8.3 km from Località Castelir above Bellamonte, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Castelir on the dirt road signed for Forte Dossaccio, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.3 km there and back, 330 m up and down, 2:30 h, T1, between 1,504 m and 1,827 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Il Forte Dossaccio” (Outdooractive tour 17069059, with figures, directions and line)",
+          "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco, Norme di Attuazione, Art. 54 c. 2 (Giunta Provinciale di Trento, del. n. 29 of 22.1.2016): “i cani devono sempre essere tenuti al guinzaglio”; no zone of the park bans dogs",
+          "Comune di Predazzo, Regolamento comunale di Polizia Urbana (in force from 12 December 2017), Art. 38 “Cani” c.1: owners and keepers must lead their dogs on a lead; a muzzle only for dogs already reported as biters",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule (ZSC IT3120168 Lagorai Orientale – Cima Bocche, ZPS IT3120160 Lagorai)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Round the fort the walkways run beside the deep moat and the high walls: keep your dog on its lead there","The forest roads are used by forestry and farm vehicles: keep your dog close if one comes"],
+      terrainType: "Dirt road through meadows and wood",
+      shadeDescription: "Open on the meadows at the start; part shade in the wood towards the fort.",
+      terrainDescription: "A walk that joins history and nature. The fort, a witness of the late nineteenth-century Austrian fortifications, built between 1886 and 1900 and updated in 1912, stands in a very panoramic spot with an extraordinary view of the Lagorai and the Pale di San Martino. Dug into the rock of the Dossaccio and built of porphyry blocks, it resisted even 280 mm shells in 1915–1916. The way is a little long but has little climb, so it suits families with children too. The inside of the fort cannot be visited at present, but walkways lead round its mighty walls.",
+      waterDescription: "The fort was built on the highest point, where there are no springs; OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the walk is inside the Paneveggio – Pale di San Martino nature park, whose rules require one, and Predazzo’s police regulation (Art. 38) requires one too.",
+      tips: "Park after the first hairpin at Castelir: 8.3 km there and back with 330 m of climb, about 2 h 30. The visitor centre of the Paneveggio park, reached by the forest road from Paneveggio, is well worth a visit.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Il Forte Dossaccio (Outdooractive)", url: "https://www.outdooractive.com/it/r/17069059" },
+        { label: "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco (Norme di Attuazione, Art. 54)", url: "https://www.parcopan.org/ente-parco/il-piano-del-parco/" },
+        { label: "Comune di Predazzo, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://www.comune.predazzo.tn.it/content/download/9669/118301/file/Regolamento_in_vigore_dal_12_12_2017.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.310673, lng: 11.689128, label: "Località Castelir above Bellamonte, the published start" },
+      desc: "A walk from Castelir above Bellamonte on a dirt road through meadows and woods to Forte Dossaccio, an Austrian fort with a wide view of the Lagorai and the Pale di San Martino, and back the same way. 8.3 km, about 2 h 30."
+    },
+    'paluat-malga-valmaggiore': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Fiemme Cembra on Outdooractive: “Col passeggino a Malga Valmaggiore”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Out and back, as the board draws it (97% walked twice); the published figures are the round trip, so nothing is doubled. Commune: Predazzo for the whole line (Nominatim, 8 of 8 points; Regolamento di Polizia Urbana 2017, Art. 38 c.1: dogs on a lead): lead line. Protected: the Paluat local reserve at 2 of 47 samples (no dog rule published); no park or Natura 2000 site (Provincia di Trento WFS). Roads: none; forest road throughout (OSM lanes 36% are service ways of the forest road; no asphalt on the board’s figures, “Strada sterrata 100%”). Grade Facile. High point 1,615 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valmaggiore – Paluat – Rio di Valmaggiore – Malga Valmaggiore (Predazzo)",
+      distance: 3.6,
+      elevation: 60,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Out and back on the same way, as APT Fiemme Cembra draws it: 3.6 km in all, 1:00 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at località Paluat (1,542 m) in the Valmaggiore above Predazzo. From Predazzo follow the signs for the Ristorante Miola and the Valmaggiore for about 7 km through the wood, until the paved road becomes a dirt road; a little further on, park in the very small parking area on the left.",
+        "sequence": "Walk along the forest road on the left that enters the wood; its smooth surface suits country buggies. After about 10 minutes you reach the bridge over the Rio di Valmaggiore, with another small car park and the start of the forest road to the Lago di Cece, built for wheelchairs. Carry on to the right, still almost level, beside the Rio di Valmaggiore for about a hundred metres; the firs give way and the valley opens, with the Lagorai mountains at its head. Malga Valmaggiore stands at the end of this flat ground, used as summer pasture since ancient times. Come back the same way.",
+        "switches": "The forest road on the left from Paluat; the bridge over the Rio di Valmaggiore; right beside the stream; across the pastures to Malga Valmaggiore; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Col passeggino a Malga Valmaggiore (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/23266234",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track to Malga Valmaggiore, or the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from The small parking area at Paluat in the Valmaggiore, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Paluat on the forest road over the Rio di Valmaggiore and across the pastures to Malga Valmaggiore, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.6, km 1.5 (OSM nodes 1907615289, 4315036037, 4319518921).",
+        elevation: "Official: 3.6 km there and back, 60 m up and down, 1:00 h, Facile, between 1,549 m and 1,615 m (APT Fiemme Cembra on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Col passeggino a Malga Valmaggiore” (Outdooractive tour 23266234, with figures, directions and line)",
+          "Comune di Predazzo, Regolamento comunale di Polizia Urbana (in force from 12 December 2017), Art. 38 “Cani” c.1: owners and keepers must lead their dogs on a lead; a muzzle only for dogs already reported as biters",
+          "Riserva locale Paluat (2 of 47 samples): no dog rule is published; no park or Natura 2000 site on the line (Provincia di Trento WFS)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Horses, llamas, sheep and cows graze round the malga in summer: keep your dog on a lead and give them room","The Rio di Valmaggiore runs close to the pastures: keep your dog away from the water when it is high"],
+      terrainType: "Smooth forest road across pastures",
+      shadeDescription: "A short stretch in the firs, then open pasture to the malga.",
+      terrainDescription: "A gem just above Predazzo: Malga Valmaggiore lies in its valley like a pearl among green meadows and pastures, at the end of a level road. As you walk the valley opens to the mountains of the Lagorai, the Cima di Valmaggiore and Cima di Cece, while the pale peaks of the Latemar appear behind you. Horses, llamas, sheep and cows graze the lush pastures, and at the end of the day you can watch the milking through the windows of the stone stable by the malga.",
+      waterDescription: "The Rio di Valmaggiore runs beside the pastures; the malga serves yogurt, cream, fresh cheeses and, in high season, strauben. Carry water and a bowl for your dog all the same.",
+      dogNotes: "Keep your dog on a lead: Predazzo’s police regulation (Art. 38) requires one, and animals graze round the malga.",
+      tips: "Park at Paluat: 3.6 km there and back with 60 m of climb, about 1 h. A walk for small children and buggies.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Col passeggino a Malga Valmaggiore (Outdooractive)", url: "https://www.outdooractive.com/it/r/23266234" },
+        { label: "Comune di Predazzo, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://www.comune.predazzo.tn.it/content/download/9669/118301/file/Regolamento_in_vigore_dal_12_12_2017.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.294104, lng: 11.640979, label: "The small parking area at Paluat in the Valmaggiore, the published start" },
+      desc: "A short, almost level stroll above Predazzo on a smooth forest road across the pastures of the Valmaggiore to its malga, with the Lagorai ahead and the Latemar behind, and back the same way. 3.6 km, about 1 h."
+    },
+    'ferrari-biotopo-laghestel': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // APT Trento on Outdooractive: “Il biotopo del Laghestel da Loc. Ferrari”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it; the way from the entrance into the biotope is walked again on the way back (32% walked twice, accepted as a lollipop). Commune: Baselga di Piné for the whole line (Nominatim, 8 of 8 points; 2006 ordinance recorded in November, text not found online again: unconfirmed). Protected: the Riserva naturale provinciale Laghestel di Piné and ZSC IT3120035 (47 of 65 samples), whose rules forbid letting dogs roam: lead line. Roads: none of tertiary class or bigger (the entrance is beside the provincial road to Montagnaga); lanes 3%. Grade Facile; OSM sac_scale none. 30% of this line lies on the Ferrari – Montagnaga cycle path walk (this batch). High point 938 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Loc. Ferrari – Laghestel visitor path (Baselga di Piné, Altopiano di Piné)",
+      distance: 4.2,
+      elevation: 34,
+      hours: '1.17',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop, as APT Trento draws it, with the way in from the entrance walked both ways (4.3 km, 1:10 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the entrance to the visitor path of the biotope, on the provincial road from Baselga di Piné to Montagnaga at località Ferrari, where there is a free car park by the start of the cycle path. From the SS47 take the Mochena junction for the Altopiano di Piné and the SP83; at the roundabout at the entrance to the plateau turn towards Montagnaga and go on about 1 km. Bus B402 to Baselga di Piné Municipio and then B403 to the Ferrari stop (on request), or get off at Tressilla and walk about 20 minutes.",
+        "sequence": "From the entrance follow the visitor path, a loop that winds through the area of the biotope and brings you back, at the end of the visit, to the main entrance. The way has no technical difficulty and is almost level. Along it twelve points of particular interest are marked, each with a panel and a short explanatory sentence.",
+        "switches": "The visitor path from the entrance at località Ferrari; round the loop past the twelve marked points; back to the entrance.",
+        "sources": [
+          {
+            "label": "APT Trento, Il biotopo del Laghestel da Loc. Ferrari (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800174920",
+            "authority": "APT Trento",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line, or the Laghestel pool (a named point on it, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.3 km from The entrance to the Laghestel visitor path at località Ferrari, as APT Trento on Outdooractive publishes it; the stored line is drawn on 13 OSM ways along the published line, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the entrance at località Ferrari round the visitor path of the Laghestel biotope, past its twelve marked points, and back to the entrance.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.3 km loop, 34 m up and down, 1:10 h, Facile, between 907 m and 938 m (APT Trento on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Il biotopo del Laghestel da Loc. Ferrari” (Outdooractive tour 800174920, with figures, directions and line)",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Laghestel di Piné – attività ammesse e divieti: letting dogs or other domestic animals roam is forbidden (“lasciare vagare cani o altri animali domestici”)",
+          "Comune di Baselga di Piné: the November 2026 Trentino screen recorded a 2006 mayoral ordinance (lead in the villages, no roaming dogs, signed bans); its text could not be found online again on 14 December 2026, so the source is unconfirmed (owner rule of 4 Dec 2026)",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path runs beside the bog and the reed bed: keep your dog on the path and out of the water"],
+      terrainType: "Level dirt paths round a peat bog",
+      shadeDescription: "Part shade from the woods round the bog; open by the reed bed.",
+      terrainDescription: "The Laghestel, a nature reserve first set up by the Comune di Baselga di Piné, is a peat and marsh basin: an old lake almost wholly filled with peat and turned to marsh, where a fair-sized pool still remains, ringed by a wide reed bed. The bog is shaped like a U open to the south, and at the end of its western arm lies the small pool (Laghestel means little lake) that names the whole area.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Laghestel provincial nature reserve forbids letting dogs roam.",
+      tips: "Park at località Ferrari: 4.3 km round with 34 m of climb, about 1 h 10. Wear comfortable clothes and proper shoes; the walk can go on towards Montagnaga along the cycle path.",
+      sourceLinks: [
+        { label: "APT Trento, Il biotopo del Laghestel da Loc. Ferrari (Outdooractive)", url: "https://www.outdooractive.com/it/r/800174920" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Laghestel di Piné – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Laghestel-di-Pine-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.122059, lng: 11.237409, label: "The entrance to the Laghestel visitor path at località Ferrari, the published start" },
+      desc: "An easy, almost level loop round the Laghestel biotope on the Altopiano di Piné, an old lake turned to peat bog round a small pool and a wide reed bed. 4.3 km, about 1 h 10."
+    },
+    'albiano-biotopo-monte-barco': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks, holds-trentino-3: Trentino board walks on Outdooractive, built with their route map).
+      // Rete di Riserve Val di Cembra Avisio on Outdooractive: “Il biotopo del Monte Barco”, drawn on 4 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop, as the board draws it (0% walked twice). Communes: Albiano (Nominatim, 7 of 8 points; Regolamento di polizia urbana 2003, Art. 32: dogs always on a lead on public land) and Trento (Art. 42: lead): lead line. Protected: the Riserva naturale provinciale Monte Barco (11 of 66 samples), whose rules forbid letting dogs roam, and ZSC IT3120170 Monte Barco – Le Grave (23 of 66, no dog rule). Roads: none of tertiary class or bigger; the service roads of the porphyry works at the start 29%, within the lanes rule. Grade Facile; OSM sac_scale none. High point 877 m. Photo: none on the line; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zona artigianale Montebarco – Monte Barco biotope (Albiano, with a stretch in Trento)",
+      distance: 4.7,
+      elevation: 150,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the Rete di Riserve Val di Cembra Avisio draws it (4.7 km, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the public car park by the Montebarco – Possender works area, the porphyry-working zone on the edge of Albiano; follow the signs for “Porfidi Montebarco”.",
+        "sequence": "From the car park take the visitor path that starts a little way downhill. Following the signs, walk the loop that enters the Monte Barco biotope, mostly on forest road and in places on paths through the wood, past the wetlands among them the pool of Palù Gross, and back at the end to the start.",
+        "switches": "The visitor path just below the car park; the signed loop into the Monte Barco biotope, past Palù Gross; back to the car park.",
+        "sources": [
+          {
+            "label": "Rete di Riserve Val di Cembra Avisio, Il biotopo del Monte Barco (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/59818511",
+            "authority": "Rete di Riserve Val di Cembra Avisio",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the pinewood, or the pool of Palù Gross (a named point on the line, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.7 km from The public car park by the Montebarco – Possender works area, as Rete di Riserve Val di Cembra Avisio on Outdooractive publishes it; the stored line is drawn on 4 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Montebarco car park on the signed visitor path round the Monte Barco biotope, past Palù Gross, and back to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.7 km loop, 150 m up and down, 2:00 h, Facile, between 788 m and 877 m (Rete di Riserve Val di Cembra Avisio on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Rete di Riserve Val di Cembra Avisio, “Il biotopo del Monte Barco” (Outdooractive tour 59818511, with figures, directions and line)",
+          "Comune di Albiano, Regolamento comunale di polizia urbana (DCC 12 of 26 March 2003, amended 2007), Art. 32 c.1–2: on public land dogs must always be on a lead, at most 2 m long",
+          "Comune di Trento, Regolamento di polizia urbana, Art. 42 “Cani”, c. 1 b: dogs are led on a lead along streets and other places that are public or open to the public; in urban areas and places open to the public the lead is at most 1.5 m",
+          "Provincia autonoma di Trento, Riserva naturale provinciale Monte Barco – attività ammesse e divieti: letting dogs or other domestic animals roam is forbidden (“lasciare vagare cani o altri animali domestici”)",
+          "Natura 2000: the Trentino conservation measures for the site set no dog rule (ZSC IT3120170 Monte Barco – Le Grave)",
+          "OpenStreetMap ways along the board’s line (4 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start is in a porphyry-working area with lorries on the service roads: keep your dog on a short lead there","Keep your dog out of the bogs and pools, home to rare amphibians"],
+      terrainType: "Forest roads and woodland paths among bogs",
+      shadeDescription: "In a thick pinewood most of the way; open by the wetlands.",
+      terrainDescription: "Monte Barco keeps a precious wetland of small and large marshes, home to many plants and animals. The biotope shows a landscape very rare in Trentino: small rises alternate with wide hollows in a rolling surface shaped by the scouring of the old glaciers, and in these hollows lie 21 wetlands, marshes and bogs of different sizes, where peat can be 2 or 3 metres thick. Each hollow has its own plants, often rare, and the area is rich in animals, amphibians above all, the rare yellow-bellied toad among them, as well as reptiles and birds. The way runs through a thick pinewood of Scots pine and heather, with some broadleaves and, in the south-east, spruce woods.",
+      waterDescription: "OSM maps no drinking water on the line. Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Albiano’s police regulation (Art. 32) requires one on public land, and the Monte Barco provincial nature reserve forbids letting dogs roam.",
+      tips: "Park by the Montebarco works area: 4.7 km round with 150 m of climb, about 2 h. Best in spring and autumn, when the frogs croak in the pools, Palù Gross above all; avoid high summer for the mosquitoes.",
+      sourceLinks: [
+        { label: "Rete di Riserve Val di Cembra Avisio, Il biotopo del Monte Barco (Outdooractive)", url: "https://www.outdooractive.com/it/r/59818511" },
+        { label: "Comune di Albiano, Regolamento di polizia urbana (Word), Art. 32", url: "https://www.comune.albiano.tn.it/content/download/949/16992/1/polizia%2Burbana.doc" },
+        { label: "Provincia autonoma di Trento, Riserva naturale provinciale Monte Barco – attività ammesse e divieti", url: "https://www.provincia.tn.it/News/Approfondimenti/Riserva-naturale-provinciale-Monte-Barco-attivita-ammesse-e-divieti" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.135448, lng: 11.178184, label: "The public car park by the Montebarco – Possender works area, the published start" },
+      desc: "An easy loop through the Monte Barco biotope above Albiano, a rolling landscape of glacial hollows with 21 bogs and marshes in a pinewood of Scots pine and heather. 4.7 km, about 2 h."
     }
   };
 

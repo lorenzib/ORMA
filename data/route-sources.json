@@ -13913,6 +13913,102 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "val-campelle-sentiero-dell-acqua": {
+      "url": "https://www.outdooractive.com/it/r/6204024",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata – Sentiero dell’acqua",
+      "quote": "Distanza 3,6 km · Durata 1:30 h · Salita 101 m · Discesa 101 m · Difficoltà Facile · “Per il rientro seguire il percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "pine-ferrari-montagnaga-ciclabile": {
+      "url": "https://www.outdooractive.com/it/r/810697650",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Passeggiata da Baselga a Montagnaga, lungo la ciclabile",
+      "quote": "Distanza 8,7 km · Durata 2:20 h · Salita 113 m · Discesa 113 m · Difficoltà T1 · “Il rientro avviene lungo lo stesso itinerario”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "smarano-passeggiata-della-merlonga": {
+      "url": "https://www.outdooractive.com/it/r/17081229",
+      "publisher": "APT Val di Non Soc. Coop. (on Outdooractive)",
+      "name": "Passeggiata della Merlonga",
+      "quote": "Distanza 4,5 km · Durata 1:30 h · Salita 125 m · Discesa 125 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "santa-colomba-sentiero-delle-canope": {
+      "url": "https://www.outdooractive.com/it/r/805103306",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Sentiero delle Canope",
+      "quote": "Distanza 3,3 km · Durata 1:05 h · Salita 114 m · Discesa 114 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "maranza-boschi-della-maranza": {
+      "url": "https://www.outdooractive.com/it/r/806950090",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Tra i boschi della Maranza",
+      "quote": "Distanza 4,9 km · Durata 1:40 h · Salita 207 m · Discesa 207 m · Difficoltà T1",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "ponciach-giro-monte-pincaldo": {
+      "url": "https://www.outdooractive.com/it/r/36900193",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Giro del Monte Pincaldo di Faver",
+      "quote": "Distanza 5,6 km · Durata 1:45 h · Salita 290 m · Discesa 290 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "ponciach-lago-di-valda": {
+      "url": "https://www.outdooractive.com/it/r/36898438",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Escursione al Lago di Valda – da Ponciach",
+      "quote": "Distanza 9,8 km · Durata 4:30 h · Salita 500 m · Discesa 500 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "carano-passeggiata-dei-pini": {
+      "url": "https://www.outdooractive.com/it/r/11308134",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Carano – Passeggiata dei Pini",
+      "quote": "Distanza 4 km · Durata 1:20 h · Salita 140 m · Discesa 140 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "castelir-forte-dossaccio": {
+      "url": "https://www.outdooractive.com/it/r/17069059",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Il Forte Dossaccio",
+      "quote": "Distanza 8,3 km · Durata 2:30 h · Salita 330 m · Discesa 330 m · Difficoltà T1 · “Il ritorno avviene sullo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "paluat-malga-valmaggiore": {
+      "url": "https://www.outdooractive.com/it/r/23266234",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Col passeggino a Malga Valmaggiore",
+      "quote": "Distanza 3,6 km · Durata 1:00 h · Salita 60 m · Discesa 60 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "ferrari-biotopo-laghestel": {
+      "url": "https://www.outdooractive.com/it/r/800174920",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Il biotopo del Laghestel da Loc. Ferrari",
+      "quote": "Distanza 4,3 km · Durata 1:10 h · Salita 34 m · Discesa 34 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
+    },
+    "albiano-biotopo-monte-barco": {
+      "url": "https://www.outdooractive.com/it/r/59818511",
+      "publisher": "Rete di Riserve Val di Cembra Avisio (on Outdooractive)",
+      "name": "Il biotopo del Monte Barco",
+      "quote": "Distanza 4,7 km · Durata 2:00 h · Salita 150 m · Discesa 150 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T16:00:00.000Z"
     }
   }
 }
