@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saastal-im-sengg",
+  "distanceKm": 6.5,
+  "ascentM": 310,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1547
+    },
+    {
+      "km": 0.5,
+      "elev": 1575
+    },
+    {
+      "km": 0.7,
+      "elev": 1545
+    },
+    {
+      "km": 1,
+      "elev": 1629
+    },
+    {
+      "km": 1.5,
+      "elev": 1782
+    },
+    {
+      "km": 2,
+      "elev": 1825
+    },
+    {
+      "km": 2.5,
+      "elev": 1833
+    },
+    {
+      "km": 2.7,
+      "elev": 1862
+    },
+    {
+      "km": 3,
+      "elev": 1842
+    },
+    {
+      "km": 3.4,
+      "elev": 1830
+    },
+    {
+      "km": 3.9,
+      "elev": 1842
+    },
+    {
+      "km": 4.4,
+      "elev": 1830
+    },
+    {
+      "km": 4.8,
+      "elev": 1807
+    },
+    {
+      "km": 5.3,
+      "elev": 1656
+    },
+    {
+      "km": 5.8,
+      "elev": 1550
+    },
+    {
+      "km": 6.3,
+      "elev": 1560
+    },
+    {
+      "km": 6.5,
+      "elev": 1547
+    }
+  ]
+}

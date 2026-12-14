@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste",
+  "distanceKm": 2.8,
+  "ascentM": 131,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 755
+    },
+    {
+      "km": 0.2,
+      "elev": 763
+    },
+    {
+      "km": 0.4,
+      "elev": 781
+    },
+    {
+      "km": 0.6,
+      "elev": 823
+    },
+    {
+      "km": 0.8,
+      "elev": 850
+    },
+    {
+      "km": 1.1,
+      "elev": 883
+    },
+    {
+      "km": 1.3,
+      "elev": 899
+    },
+    {
+      "km": 1.5,
+      "elev": 882
+    },
+    {
+      "km": 1.7,
+      "elev": 866
+    },
+    {
+      "km": 1.9,
+      "elev": 855
+    },
+    {
+      "km": 2.1,
+      "elev": 824
+    },
+    {
+      "km": 2.4,
+      "elev": 796
+    },
+    {
+      "km": 2.5,
+      "elev": 784
+    },
+    {
+      "km": 2.7,
+      "elev": 764
+    },
+    {
+      "km": 2.8,
+      "elev": 763
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-brengon-lago-pilaz",
+  "distanceKm": 5.7,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1639
+    },
+    {
+      "km": 0.4,
+      "elev": 1670
+    },
+    {
+      "km": 0.9,
+      "elev": 1741
+    },
+    {
+      "km": 1.3,
+      "elev": 1792
+    },
+    {
+      "km": 1.7,
+      "elev": 1840
+    },
+    {
+      "km": 2.2,
+      "elev": 1916
+    },
+    {
+      "km": 2.6,
+      "elev": 1944
+    },
+    {
+      "km": 2.9,
+      "elev": 1965
+    },
+    {
+      "km": 3,
+      "elev": 1957
+    },
+    {
+      "km": 3.4,
+      "elev": 1924
+    },
+    {
+      "km": 3.9,
+      "elev": 1854
+    },
+    {
+      "km": 4.3,
+      "elev": 1802
+    },
+    {
+      "km": 4.7,
+      "elev": 1765
+    },
+    {
+      "km": 5.2,
+      "elev": 1686
+    },
+    {
+      "km": 5.6,
+      "elev": 1668
+    },
+    {
+      "km": 5.7,
+      "elev": 1639
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+// piedmont-grangia-pratolungo-gias-della-margherina in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path S39 from Grangia Pratolungo up across open slopes and pastures past Passaggio del Preit to Gias della Margherina, and back the same way": "il sentiero S39 dalla Grangia Pratolungo su pendii aperti e pascoli passando per Passaggio del Preit fino al Gias della Margherina, e ritorno per la stessa via",
+  "Waymarked path S39 from Grangia Pratolungo up across open slopes and pastures past Passaggio del Preit to Gias della Margherina, and back the same way: 8.5 km there and back with 508 m of climb, about 3 h 45.": "Il sentiero S39 dalla Grangia Pratolungo su pendii aperti e pascoli passando per Passaggio del Preit fino al Gias della Margherina, e ritorno per la stessa via: 8,5 km andata e ritorno con 508 m di dislivello, circa 3 h 45.",
+  "Start at Grangia Pratolungo: 4.2 km and about 508 m up to Gias della Margherina, then the same way back, about 3 h 45 in all, measured by ORMA. The top is at about 2,190 m, where snow lies late: a walk for summer and early autumn.": "Parti dalla Grangia Pratolungo: 4,2 km e circa 508 m di salita fino al Gias della Margherina, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 2.190 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 1.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Grangia Pratolungo, Canosio, where waymarked path S39 starts": "Grangia Pratolungo, Canosio, dove parte il sentiero S39",
+  "Route map of Gias della Margherina from Grangia Pratolungo: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Grangia Pratolungo al Gias della Margherina: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Grangia Pratolungo (Canosio), at about 1,676 m; there is a car park. The red and white signs for waymarked path S39 start here.": "Parti dalla Grangia Pratolungo (Canosio), a circa 1.676 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero S39.",
+  "Follow the signs for waymarked path S39 past Passaggio del Preit to Gias della Margherina. Come back the same way.": "Segui i segnavia del sentiero S39 passando per Passaggio del Preit fino al Gias della Margherina. Torna per la stessa via.",
+  "Waymarked path S39 signs at Grangia Pratolungo; Passaggio del Preit; Gias della Margherina; back the same way.": "Segnavia del sentiero S39 alla Grangia Pratolungo; Passaggio del Preit; Gias della Margherina; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

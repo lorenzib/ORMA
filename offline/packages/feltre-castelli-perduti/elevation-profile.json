@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "feltre-castelli-perduti",
+  "distanceKm": 5.8,
+  "ascentM": 250,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 865
+    },
+    {
+      "km": 0.4,
+      "elev": 847
+    },
+    {
+      "km": 0.9,
+      "elev": 729
+    },
+    {
+      "km": 1.3,
+      "elev": 673
+    },
+    {
+      "km": 1.8,
+      "elev": 682
+    },
+    {
+      "km": 2.2,
+      "elev": 690
+    },
+    {
+      "km": 2.7,
+      "elev": 674
+    },
+    {
+      "km": 3.1,
+      "elev": 654
+    },
+    {
+      "km": 3.2,
+      "elev": 649
+    },
+    {
+      "km": 3.5,
+      "elev": 666
+    },
+    {
+      "km": 3.9,
+      "elev": 736
+    },
+    {
+      "km": 4.3,
+      "elev": 850
+    },
+    {
+      "km": 4.8,
+      "elev": 880
+    },
+    {
+      "km": 5.2,
+      "elev": 890
+    },
+    {
+      "km": 5.6,
+      "elev": 940
+    },
+    {
+      "km": 5.7,
+      "elev": 868
+    },
+    {
+      "km": 5.8,
+      "elev": 865
+    }
+  ]
+}

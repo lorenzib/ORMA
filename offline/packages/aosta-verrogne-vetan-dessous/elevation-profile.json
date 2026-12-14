@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-verrogne-vetan-dessous",
+  "distanceKm": 4.7,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1583
+    },
+    {
+      "km": 0.4,
+      "elev": 1598
+    },
+    {
+      "km": 0.8,
+      "elev": 1662
+    },
+    {
+      "km": 1.1,
+      "elev": 1679
+    },
+    {
+      "km": 1.4,
+      "elev": 1690
+    },
+    {
+      "km": 1.8,
+      "elev": 1697
+    },
+    {
+      "km": 2.2,
+      "elev": 1692
+    },
+    {
+      "km": 2.4,
+      "elev": 1705
+    },
+    {
+      "km": 2.5,
+      "elev": 1700
+    },
+    {
+      "km": 2.8,
+      "elev": 1703
+    },
+    {
+      "km": 3.2,
+      "elev": 1691
+    },
+    {
+      "km": 3.5,
+      "elev": 1676
+    },
+    {
+      "km": 3.9,
+      "elev": 1665
+    },
+    {
+      "km": 4.3,
+      "elev": 1606
+    },
+    {
+      "km": 4.6,
+      "elev": 1603
+    },
+    {
+      "km": 4.7,
+      "elev": 1583
+    }
+  ]
+}

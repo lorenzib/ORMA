@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-sentiero-del-sentinello",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 470,
+    "highestPointM": 928,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 95
+  },
+  "trailhead": {
+    "lat": 45.69006,
+    "lng": 11.273516,
+    "label": "Contrà Retassene above Bonomini, where the Sentinello mule track begins, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some rocky stretches of the mule track can be slippery: wear shoes with a good grip and keep your dog close.",
+    "Keep out of the wartime shelters and caverns: some structures are unstable, as the board warns.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentinello path to the Civillina ridge": "Il sentiero del Sentinello sul Monte Civillina",
+    "Contrà Retassene above Bonomini, where the Sentinello mule track begins, the published start": "Contrà Retassene sopra Bonomini, dove inizia la mulattiera del Sentinello, la partenza indicata",
+    "Some rocky stretches of the mule track can be slippery: wear shoes with a good grip and keep your dog close.": "Alcuni tratti rocciosi della mulattiera possono essere scivolosi: usa scarpe con una buona aderenza e tieni il cane vicino.",
+    "Keep out of the wartime shelters and caverns: some structures are unstable, as the board warns.": "Non entrare nei ricoveri e nelle caverne di guerra: alcune strutture sono instabili, come avverte l’ente."
+  }
+}
