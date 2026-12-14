@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "torcegno-sat-e311-forcella-delle-conelle-sensattel",
+  "distanceKm": 9.6,
+  "ascentM": 671,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1508
+    },
+    {
+      "km": 0.7,
+      "elev": 1611
+    },
+    {
+      "km": 1.5,
+      "elev": 1718
+    },
+    {
+      "km": 2.2,
+      "elev": 1798
+    },
+    {
+      "km": 2.9,
+      "elev": 1904
+    },
+    {
+      "km": 3.7,
+      "elev": 1986
+    },
+    {
+      "km": 4.4,
+      "elev": 2117
+    },
+    {
+      "km": 4.9,
+      "elev": 2185
+    },
+    {
+      "km": 5,
+      "elev": 2157
+    },
+    {
+      "km": 5.7,
+      "elev": 2034
+    },
+    {
+      "km": 6.5,
+      "elev": 1911
+    },
+    {
+      "km": 7.2,
+      "elev": 1813
+    },
+    {
+      "km": 7.9,
+      "elev": 1735
+    },
+    {
+      "km": 8.6,
+      "elev": 1670
+    },
+    {
+      "km": 9.4,
+      "elev": 1554
+    },
+    {
+      "km": 9.6,
+      "elev": 1508
+    }
+  ]
+}

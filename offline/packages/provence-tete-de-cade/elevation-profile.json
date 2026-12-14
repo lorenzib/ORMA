@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tete-de-cade",
+  "distanceKm": 9.1,
+  "ascentM": 231,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 366
+    },
+    {
+      "km": 0.7,
+      "elev": 363
+    },
+    {
+      "km": 1.4,
+      "elev": 379
+    },
+    {
+      "km": 2.1,
+      "elev": 432
+    },
+    {
+      "km": 2.8,
+      "elev": 462
+    },
+    {
+      "km": 3.5,
+      "elev": 487
+    },
+    {
+      "km": 4.1,
+      "elev": 521
+    },
+    {
+      "km": 4.2,
+      "elev": 523
+    },
+    {
+      "km": 4.7,
+      "elev": 490
+    },
+    {
+      "km": 5.4,
+      "elev": 479
+    },
+    {
+      "km": 6.1,
+      "elev": 477
+    },
+    {
+      "km": 6.8,
+      "elev": 460
+    },
+    {
+      "km": 7.5,
+      "elev": 415
+    },
+    {
+      "km": 8.2,
+      "elev": 369
+    },
+    {
+      "km": 8.5,
+      "elev": 353
+    },
+    {
+      "km": 8.8,
+      "elev": 362
+    },
+    {
+      "km": 9.1,
+      "elev": 366
+    }
+  ]
+}
