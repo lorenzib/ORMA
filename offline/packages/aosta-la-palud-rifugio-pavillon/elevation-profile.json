@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-la-palud-rifugio-pavillon",
+  "distanceKm": 6.6,
+  "ascentM": 753,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1417
+    },
+    {
+      "km": 0.5,
+      "elev": 1476
+    },
+    {
+      "km": 1,
+      "elev": 1583
+    },
+    {
+      "km": 1.5,
+      "elev": 1769
+    },
+    {
+      "km": 2,
+      "elev": 1948
+    },
+    {
+      "km": 2.6,
+      "elev": 2083
+    },
+    {
+      "km": 3,
+      "elev": 2169
+    },
+    {
+      "km": 3.3,
+      "elev": 2176
+    },
+    {
+      "km": 3.4,
+      "elev": 2167
+    },
+    {
+      "km": 4,
+      "elev": 2102
+    },
+    {
+      "km": 4.5,
+      "elev": 1948
+    },
+    {
+      "km": 5,
+      "elev": 1792
+    },
+    {
+      "km": 5.5,
+      "elev": 1700
+    },
+    {
+      "km": 6,
+      "elev": 1495
+    },
+    {
+      "km": 6.5,
+      "elev": 1430
+    },
+    {
+      "km": 6.6,
+      "elev": 1417
+    }
+  ]
+}

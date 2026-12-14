@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-barbato-bellavista",
+  "distanceKm": 3.6,
+  "ascentM": 238,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 782
+    },
+    {
+      "km": 0.3,
+      "elev": 847
+    },
+    {
+      "km": 0.5,
+      "elev": 889
+    },
+    {
+      "km": 0.8,
+      "elev": 930
+    },
+    {
+      "km": 1.1,
+      "elev": 968
+    },
+    {
+      "km": 1.4,
+      "elev": 996
+    },
+    {
+      "km": 1.6,
+      "elev": 1007
+    },
+    {
+      "km": 1.8,
+      "elev": 1024
+    },
+    {
+      "km": 1.9,
+      "elev": 1021
+    },
+    {
+      "km": 2.1,
+      "elev": 1004
+    },
+    {
+      "km": 2.4,
+      "elev": 969
+    },
+    {
+      "km": 2.7,
+      "elev": 936
+    },
+    {
+      "km": 3,
+      "elev": 895
+    },
+    {
+      "km": 3.2,
+      "elev": 862
+    },
+    {
+      "km": 3.5,
+      "elev": 806
+    },
+    {
+      "km": 3.6,
+      "elev": 782
+    }
+  ]
+}

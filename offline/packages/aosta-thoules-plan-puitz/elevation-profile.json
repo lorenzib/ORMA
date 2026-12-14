@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-thoules-plan-puitz",
+  "distanceKm": 4.8,
+  "ascentM": 408,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1706
+    },
+    {
+      "km": 0.4,
+      "elev": 1781
+    },
+    {
+      "km": 0.7,
+      "elev": 1880
+    },
+    {
+      "km": 1.1,
+      "elev": 1959
+    },
+    {
+      "km": 1.5,
+      "elev": 2016
+    },
+    {
+      "km": 1.8,
+      "elev": 2041
+    },
+    {
+      "km": 2.2,
+      "elev": 2093
+    },
+    {
+      "km": 2.3,
+      "elev": 2116
+    },
+    {
+      "km": 2.5,
+      "elev": 2116
+    },
+    {
+      "km": 2.9,
+      "elev": 2040
+    },
+    {
+      "km": 3.3,
+      "elev": 2016
+    },
+    {
+      "km": 3.6,
+      "elev": 1994
+    },
+    {
+      "km": 4,
+      "elev": 1899
+    },
+    {
+      "km": 4.4,
+      "elev": 1803
+    },
+    {
+      "km": 4.7,
+      "elev": 1709
+    },
+    {
+      "km": 4.8,
+      "elev": 1706
+    }
+  ]
+}

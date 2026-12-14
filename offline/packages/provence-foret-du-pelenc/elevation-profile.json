@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-du-pelenc",
+  "distanceKm": 14.4,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 547
+    },
+    {
+      "km": 0.2,
+      "elev": 552
+    },
+    {
+      "km": 1.1,
+      "elev": 518
+    },
+    {
+      "km": 2.2,
+      "elev": 529
+    },
+    {
+      "km": 3.3,
+      "elev": 513
+    },
+    {
+      "km": 4.4,
+      "elev": 516
+    },
+    {
+      "km": 5.5,
+      "elev": 518
+    },
+    {
+      "km": 6.5,
+      "elev": 467
+    },
+    {
+      "km": 7.5,
+      "elev": 445
+    },
+    {
+      "km": 7.6,
+      "elev": 446
+    },
+    {
+      "km": 8.6,
+      "elev": 470
+    },
+    {
+      "km": 9.6,
+      "elev": 514
+    },
+    {
+      "km": 10.8,
+      "elev": 512
+    },
+    {
+      "km": 11.8,
+      "elev": 530
+    },
+    {
+      "km": 13,
+      "elev": 519
+    },
+    {
+      "km": 14,
+      "elev": 526
+    },
+    {
+      "km": 14.4,
+      "elev": 547
+    }
+  ]
+}

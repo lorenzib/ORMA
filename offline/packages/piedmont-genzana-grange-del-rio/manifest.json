@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-genzana-grange-del-rio",
   "name": "Grange del Rio from Genzana",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:18.756Z",
+  "version": "2026.12.13-beta.2",
+  "generatedAt": "2026-12-13T17:30:12.620Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 525854,
@@ -225,7 +225,7 @@
       "label": "Grange del Rio from Genzana stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 950,
-      "sha256": "2eb7a38e171c18a12b54a720d90e30dbd47774380168a69c664a0f91c374f983"
+      "sha256": "15b54dee5de239fcb0715c6d9dd781950297213f434d0dd8fa29597c0ce7756d"
     },
     {
       "role": "safety",

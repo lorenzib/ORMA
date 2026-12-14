@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-vial",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 715,
+    "highestPointM": 1531,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 56
+  },
+  "trailhead": {
+    "lat": 43.881511,
+    "lng": 7.155717,
+    "label": "The car parks in the centre of Revest-les-Roches (Revest-les-Roches), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6.9 km of the walk, out and back, is a mountain path (T2), with a long climb of 715 m: wear walking shoes and give your dog rests and water.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mont-Vial from Revest-les-Roches": "Mont-Vial da Revest-les-Roches",
+    "The car parks in the centre of Revest-les-Roches (Revest-les-Roches), the published start": "I parcheggi nel centro di Revest-les-Roches (Revest-les-Roches), la partenza ufficiale",
+    "About 6.9 km of the walk, out and back, is a mountain path (T2), with a long climb of 715 m: wear walking shoes and give your dog rests and water.": "Circa 6,9 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2), con una lunga salita di 715 m: porta scarpe da escursionismo e concedi al cane pause e acqua.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire."
+  }
+}

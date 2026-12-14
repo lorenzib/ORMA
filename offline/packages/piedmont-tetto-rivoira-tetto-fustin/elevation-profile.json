@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-rivoira-tetto-fustin",
+  "distanceKm": 3.9,
+  "ascentM": 262,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1003
+    },
+    {
+      "km": 0.3,
+      "elev": 1028
+    },
+    {
+      "km": 0.6,
+      "elev": 1053
+    },
+    {
+      "km": 0.9,
+      "elev": 1076
+    },
+    {
+      "km": 1.2,
+      "elev": 1130
+    },
+    {
+      "km": 1.5,
+      "elev": 1128
+    },
+    {
+      "km": 1.7,
+      "elev": 1177
+    },
+    {
+      "km": 1.8,
+      "elev": 1173
+    },
+    {
+      "km": 2.1,
+      "elev": 1162
+    },
+    {
+      "km": 2.4,
+      "elev": 1131
+    },
+    {
+      "km": 2.7,
+      "elev": 1127
+    },
+    {
+      "km": 2.9,
+      "elev": 1086
+    },
+    {
+      "km": 3.3,
+      "elev": 1053
+    },
+    {
+      "km": 3.6,
+      "elev": 1032
+    },
+    {
+      "km": 3.8,
+      "elev": 1011
+    },
+    {
+      "km": 3.9,
+      "elev": 1003
+    }
+  ]
+}

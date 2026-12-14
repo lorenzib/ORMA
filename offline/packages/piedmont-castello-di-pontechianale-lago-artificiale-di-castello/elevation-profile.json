@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-castello-di-pontechianale-lago-artificiale-di-castello",
+  "distanceKm": 4.7,
+  "ascentM": 189,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1591
+    },
+    {
+      "km": 0.4,
+      "elev": 1576
+    },
+    {
+      "km": 0.5,
+      "elev": 1574
+    },
+    {
+      "km": 0.7,
+      "elev": 1578
+    },
+    {
+      "km": 1.1,
+      "elev": 1617
+    },
+    {
+      "km": 1.5,
+      "elev": 1624
+    },
+    {
+      "km": 1.7,
+      "elev": 1633
+    },
+    {
+      "km": 1.8,
+      "elev": 1611
+    },
+    {
+      "km": 2.2,
+      "elev": 1603
+    },
+    {
+      "km": 2.5,
+      "elev": 1604
+    },
+    {
+      "km": 2.8,
+      "elev": 1626
+    },
+    {
+      "km": 3.2,
+      "elev": 1616
+    },
+    {
+      "km": 3.5,
+      "elev": 1598
+    },
+    {
+      "km": 3.9,
+      "elev": 1597
+    },
+    {
+      "km": 4.3,
+      "elev": 1583
+    },
+    {
+      "km": 4.6,
+      "elev": 1578
+    },
+    {
+      "km": 4.7,
+      "elev": 1591
+    }
+  ]
+}

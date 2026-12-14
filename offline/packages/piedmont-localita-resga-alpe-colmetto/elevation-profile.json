@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-localita-resga-alpe-colmetto",
+  "distanceKm": 4.2,
+  "ascentM": 717,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1284
+    },
+    {
+      "km": 0.3,
+      "elev": 1405
+    },
+    {
+      "km": 0.6,
+      "elev": 1527
+    },
+    {
+      "km": 1,
+      "elev": 1599
+    },
+    {
+      "km": 1.3,
+      "elev": 1732
+    },
+    {
+      "km": 1.6,
+      "elev": 1856
+    },
+    {
+      "km": 1.9,
+      "elev": 1938
+    },
+    {
+      "km": 2.1,
+      "elev": 1976
+    },
+    {
+      "km": 2.2,
+      "elev": 1958
+    },
+    {
+      "km": 2.5,
+      "elev": 1877
+    },
+    {
+      "km": 2.8,
+      "elev": 1770
+    },
+    {
+      "km": 3.2,
+      "elev": 1630
+    },
+    {
+      "km": 3.5,
+      "elev": 1547
+    },
+    {
+      "km": 3.8,
+      "elev": 1450
+    },
+    {
+      "km": 4.1,
+      "elev": 1323
+    },
+    {
+      "km": 4.2,
+      "elev": 1284
+    }
+  ]
+}

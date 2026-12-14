@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-moulin-cortinaz-superiore",
+  "distanceKm": 7.4,
+  "ascentM": 766,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1341
+    },
+    {
+      "km": 0.6,
+      "elev": 1493
+    },
+    {
+      "km": 1.1,
+      "elev": 1569
+    },
+    {
+      "km": 1.7,
+      "elev": 1719
+    },
+    {
+      "km": 2.2,
+      "elev": 1874
+    },
+    {
+      "km": 2.8,
+      "elev": 1941
+    },
+    {
+      "km": 3.3,
+      "elev": 2104
+    },
+    {
+      "km": 3.8,
+      "elev": 2087
+    },
+    {
+      "km": 4.4,
+      "elev": 1962
+    },
+    {
+      "km": 4.9,
+      "elev": 1884
+    },
+    {
+      "km": 5.5,
+      "elev": 1782
+    },
+    {
+      "km": 6.1,
+      "elev": 1644
+    },
+    {
+      "km": 6.6,
+      "elev": 1513
+    },
+    {
+      "km": 7.2,
+      "elev": 1374
+    },
+    {
+      "km": 7.4,
+      "elev": 1341
+    }
+  ]
+}

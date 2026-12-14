@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-terribile-cima-del-bosco",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.4,
+    "ascentM": 725,
+    "highestPointM": 2353,
+    "expectedDuration": "5 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 44.92551,
+    "lng": 6.876298,
+    "label": "Ponte Terribile, Sauze di Cesana, where waymarked path 622 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cima del Bosco from Ponte Terribile": "Dal Ponte Terribile alla Cima del Bosco",
+    "Ponte Terribile, Sauze di Cesana, where waymarked path 622 starts": "Ponte Terribile, Sauze di Cesana, dove parte il sentiero 622",
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

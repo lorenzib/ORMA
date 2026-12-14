@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-thumel-rifugio-gian-federico-benevolo",
+  "distanceKm": 7.6,
+  "ascentM": 363,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1902
+    },
+    {
+      "km": 0.6,
+      "elev": 1959
+    },
+    {
+      "km": 1.2,
+      "elev": 2029
+    },
+    {
+      "km": 1.7,
+      "elev": 2072
+    },
+    {
+      "km": 2.3,
+      "elev": 2097
+    },
+    {
+      "km": 2.9,
+      "elev": 2114
+    },
+    {
+      "km": 3.5,
+      "elev": 2216
+    },
+    {
+      "km": 3.8,
+      "elev": 2275
+    },
+    {
+      "km": 4,
+      "elev": 2249
+    },
+    {
+      "km": 4.5,
+      "elev": 2150
+    },
+    {
+      "km": 5.1,
+      "elev": 2101
+    },
+    {
+      "km": 5.7,
+      "elev": 2073
+    },
+    {
+      "km": 6.3,
+      "elev": 2060
+    },
+    {
+      "km": 6.8,
+      "elev": 1971
+    },
+    {
+      "km": 7.4,
+      "elev": 1920
+    },
+    {
+      "km": 7.6,
+      "elev": 1902
+    }
+  ]
+}

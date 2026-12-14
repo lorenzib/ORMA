@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-grangiasse-rifugio-meira-garneri",
+  "distanceKm": 2.4,
+  "ascentM": 198,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1621
+    },
+    {
+      "km": 0.2,
+      "elev": 1638
+    },
+    {
+      "km": 0.5,
+      "elev": 1646
+    },
+    {
+      "km": 0.6,
+      "elev": 1683
+    },
+    {
+      "km": 0.7,
+      "elev": 1714
+    },
+    {
+      "km": 0.9,
+      "elev": 1771
+    },
+    {
+      "km": 1.1,
+      "elev": 1788
+    },
+    {
+      "km": 1.2,
+      "elev": 1813
+    },
+    {
+      "km": 1.3,
+      "elev": 1788
+    },
+    {
+      "km": 1.5,
+      "elev": 1771
+    },
+    {
+      "km": 1.7,
+      "elev": 1714
+    },
+    {
+      "km": 1.9,
+      "elev": 1683
+    },
+    {
+      "km": 2.1,
+      "elev": 1639
+    },
+    {
+      "km": 2.2,
+      "elev": 1638
+    },
+    {
+      "km": 2.4,
+      "elev": 1621
+    }
+  ]
+}

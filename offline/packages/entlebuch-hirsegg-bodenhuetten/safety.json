@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-hirsegg-bodenhuetten",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 402,
+    "highestPointM": 1516,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 46.838609,
+    "lng": 8.012348,
+    "label": "The Hirsegg bus stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2 km is a mountain path (graded T2), narrow and rocky in places: wear proper shoes and keep your dog close.",
+    "Cattle graze the alps below the Schrattenflue in summer: keep your dog on a lead near the herds.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Below the Schrattenflue from Hirsegg to the Bodenhütten and back": "Sotto la Schrattenflue da Hirsegg alle Bodenhütten e ritorno",
+    "The Hirsegg bus stop": "La fermata dell’autobus di Hirsegg",
+    "About 2 km is a mountain path (graded T2), narrow and rocky in places: wear proper shoes and keep your dog close.": "Circa 2 km sono un sentiero di montagna (grado T2), stretto e roccioso in alcuni punti: indossa scarpe adatte e tieni il cane vicino.",
+    "Cattle graze the alps below the Schrattenflue in summer: keep your dog on a lead near the herds.": "D’estate le mucche pascolano sugli alpeggi sotto la Schrattenflue: vicino alle mandrie tieni il cane al guinzaglio."
+  }
+}

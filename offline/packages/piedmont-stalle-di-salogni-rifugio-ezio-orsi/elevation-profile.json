@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-stalle-di-salogni-rifugio-ezio-orsi",
+  "distanceKm": 3.1,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1368
+    },
+    {
+      "km": 0.3,
+      "elev": 1389
+    },
+    {
+      "km": 0.5,
+      "elev": 1394
+    },
+    {
+      "km": 0.7,
+      "elev": 1431
+    },
+    {
+      "km": 0.8,
+      "elev": 1458
+    },
+    {
+      "km": 1,
+      "elev": 1456
+    },
+    {
+      "km": 1.2,
+      "elev": 1446
+    },
+    {
+      "km": 1.4,
+      "elev": 1411
+    },
+    {
+      "km": 1.7,
+      "elev": 1406
+    },
+    {
+      "km": 1.9,
+      "elev": 1446
+    },
+    {
+      "km": 2.1,
+      "elev": 1456
+    },
+    {
+      "km": 2.4,
+      "elev": 1405
+    },
+    {
+      "km": 2.6,
+      "elev": 1394
+    },
+    {
+      "km": 2.9,
+      "elev": 1384
+    },
+    {
+      "km": 3,
+      "elev": 1371
+    },
+    {
+      "km": 3.1,
+      "elev": 1368
+    }
+  ]
+}
