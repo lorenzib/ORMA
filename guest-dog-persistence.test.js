@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 
@@ -44,14 +45,11 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the chairlift chip and wizard question carry Italian copy', () => {
     const dictionary = read('i18n.js');
-    const browse = read('browse-trails.html');
     for(const key of ['browse.chairlifts.label','browse.chairlifts.title','hp.wizard.chairlift.question','hp.wizard.chairlift.note','hp.wizard.chairlift.never','hp.wizard.chairlift.ok','hp.wizard.chairlift.summary']){
       expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'browse.chairlifts.label': 'Includi percorsi con seggiovia'");
     expect(dictionary).toContain("'hp.wizard.chairlift.question': 'Sta tranquillo in braccio a te su una seggiovia aperta?'");
-    expect(browse).toContain('data-i18n-title="browse.chairlifts.title"');
-    expect(browse).toContain('<span data-i18n="browse.chairlifts.label">Include chairlift routes</span>');
   });
 
   test('the whole quick wizard carries Italian copy', () => {
@@ -102,38 +100,24 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(controller).toContain("'low-risk': { label: tr('hp.difficulty.lowRisk', 'Low risk'), dot: '#2C5C34' }");
   });
 
-  test('the Browse page carries Italian copy for its controls, cards, tray and empty states', () => {
+  test('the list controls, cards, tray and empty states carry Italian copy', () => {
     const dictionary = read('i18n.js');
-    const browse = read('browse-trails.html');
     for(const key of ['browse.search.ph','browse.search.go','browse.geo.country','browse.geo.allCountries','browse.filters.button','browse.filters.showCount','browse.quick.shade','browse.saved.onlySaved','browse.view.list','browse.map.searchArea','browse.results.ofTotal','browse.compare.count','browse.compare.go','browse.card.forDog','browse.card.waterMany','browse.empty.title','browse.empty.remove','browse.coll.shady.title']){
       expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
     expect(dictionary).toContain("'browse.empty.title': 'Nessun sentiero corrisponde a questa combinazione'");
-    expect(browse).toContain('data-i18n-ph="browse.search.ph"');
-    expect(browse).toContain('<span data-i18n="browse.filters.button">Filters</span>');
+    expect(read('index.html')).toContain('data-i18n="browse.filters.quick"');
     for(const key of ['browse.filters.forDog','browse.filters.include','browse.when.label','browse.chip.anyDistance']){
       expect(dictionary.split(`'${key}'`).length).toBe(3);
     }
     for(const key of ['browse.filters.quick','browse.area.all','browse.chips.remove','browse.chips.clear','browse.card.view','browse.card.levelMeans','browse.card.levelLink','level.easy','level.moderate','level.demanding']){
       expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
-    expect(browse).toContain('data-browse-view="list" aria-pressed="true" data-i18n="browse.view.list">List</button>');
-    expect(browse).toContain("bt('browse.compare.count', '{n} of 3 selected', { n: selected.length })");
-    expect(browse).toContain("bt('browse.results.ofTotal', '{n} of {total} trails', { n: pool.length, total: trails.length })");
-    expect(browse).toContain("bt('browse.card.forDog', 'For {name}', { name: scoredSubjectName() })");
-    // Segment options reuse the homepage vocabulary keys so both panels say the same thing.
-    expect(browse).toContain("{ label:bt('hp.filters.rocky', 'Demanding is okay'), v:'rocky' }");
   });
 
   test('a declared small dog sees chairlift-assisted routes on the guest homepage', () => {
     expect(controller).toContain('adapters.chairliftSafe(activeProfile())');
     expect(controller).toContain('filters.matches(t, fstate, options)');
-  });
-
-  test('Browse scores for the device dog unless the URL names a dog', () => {
-    const browse = read('browse-trails.html');
-    expect(browse).toContain("dogValue = urlParams.has('dog') ? (canonical.dog || 'medium') : (deviceDogProfile() ? 'custom' : 'medium');");
-    expect(browse).toContain("if(dogValue === 'custom') dogProfile = deviceDogProfile() || dogProfile;");
   });
 
   test('Compare defaults to the device dog unless the URL names a dog', () => {
@@ -153,8 +137,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261210-1');
+    expect(html).toContain('homepage-search.js?v=20261211-1');
     expect(html).toContain('guest-context.js?v=20261208-2');
-    expect(read('browse-trails.html')).toContain('guest-context.js?v=20261208-2');
   });
 });
