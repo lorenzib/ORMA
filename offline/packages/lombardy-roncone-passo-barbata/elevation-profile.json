@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-roncone-passo-barbata",
+  "distanceKm": 3.8,
+  "ascentM": 451,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 909
+    },
+    {
+      "km": 0.3,
+      "elev": 959
+    },
+    {
+      "km": 0.6,
+      "elev": 1056
+    },
+    {
+      "km": 0.9,
+      "elev": 1188
+    },
+    {
+      "km": 1.2,
+      "elev": 1264
+    },
+    {
+      "km": 1.5,
+      "elev": 1335
+    },
+    {
+      "km": 1.8,
+      "elev": 1307
+    },
+    {
+      "km": 2,
+      "elev": 1316
+    },
+    {
+      "km": 2.3,
+      "elev": 1341
+    },
+    {
+      "km": 2.6,
+      "elev": 1288
+    },
+    {
+      "km": 2.9,
+      "elev": 1203
+    },
+    {
+      "km": 3.2,
+      "elev": 1091
+    },
+    {
+      "km": 3.5,
+      "elev": 984
+    },
+    {
+      "km": 3.8,
+      "elev": 934
+    }
+  ]
+}

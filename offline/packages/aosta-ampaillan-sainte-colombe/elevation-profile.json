@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-ampaillan-sainte-colombe",
+  "distanceKm": 2.4,
+  "ascentM": 175,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 735
+    },
+    {
+      "km": 0.2,
+      "elev": 776
+    },
+    {
+      "km": 0.4,
+      "elev": 791
+    },
+    {
+      "km": 0.6,
+      "elev": 826
+    },
+    {
+      "km": 0.7,
+      "elev": 844
+    },
+    {
+      "km": 0.9,
+      "elev": 881
+    },
+    {
+      "km": 1.1,
+      "elev": 911
+    },
+    {
+      "km": 1.2,
+      "elev": 924
+    },
+    {
+      "km": 1.3,
+      "elev": 911
+    },
+    {
+      "km": 1.5,
+      "elev": 882
+    },
+    {
+      "km": 1.7,
+      "elev": 845
+    },
+    {
+      "km": 1.8,
+      "elev": 828
+    },
+    {
+      "km": 2,
+      "elev": 794
+    },
+    {
+      "km": 2.2,
+      "elev": 779
+    },
+    {
+      "km": 2.4,
+      "elev": 736
+    }
+  ]
+}

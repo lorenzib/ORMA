@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sibillini-n16-cessapalombo-tribbio-antico-bosco",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.9,
+    "ascentM": 172,
+    "highestPointM": 707,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 43.103639,
+    "lng": 13.222351,
+    "label": "Tribbio (Cessapalombo), where Sentiero Natura N16 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "The end of the loop is on the hamlet lane: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero Natura N16 “Un Antico Bosco che si Rinnova”: a loop from Tribbio (Cessapalombo)": "Sentiero Natura N16 “Un Antico Bosco che si Rinnova”: anello da Tribbio (Cessapalombo)",
+    "Tribbio (Cessapalombo), where Sentiero Natura N16 starts": "Tribbio (Cessapalombo), dove parte il Sentiero Natura N16",
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.": "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).": "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "The end of the loop is on the hamlet lane: keep your dog close.": "La fine dell’anello è sulla strada della frazione: tieni il cane vicino."
+  }
+}

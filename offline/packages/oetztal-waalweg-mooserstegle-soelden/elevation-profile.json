@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oetztal-waalweg-mooserstegle-soelden",
+  "distanceKm": 4.6,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1351
+    },
+    {
+      "km": 0.2,
+      "elev": 1350
+    },
+    {
+      "km": 0.4,
+      "elev": 1352
+    },
+    {
+      "km": 0.7,
+      "elev": 1390
+    },
+    {
+      "km": 1.1,
+      "elev": 1456
+    },
+    {
+      "km": 1.4,
+      "elev": 1549
+    },
+    {
+      "km": 1.8,
+      "elev": 1603
+    },
+    {
+      "km": 1.9,
+      "elev": 1631
+    },
+    {
+      "km": 2.1,
+      "elev": 1603
+    },
+    {
+      "km": 2.5,
+      "elev": 1533
+    },
+    {
+      "km": 2.8,
+      "elev": 1556
+    },
+    {
+      "km": 3.2,
+      "elev": 1438
+    },
+    {
+      "km": 3.5,
+      "elev": 1364
+    },
+    {
+      "km": 3.8,
+      "elev": 1353
+    },
+    {
+      "km": 4.2,
+      "elev": 1359
+    },
+    {
+      "km": 4.6,
+      "elev": 1351
+    }
+  ]
+}
