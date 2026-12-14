@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rovegro-erfo",
+  "distanceKm": 4.8,
+  "ascentM": 312,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 358
+    },
+    {
+      "km": 0.4,
+      "elev": 462
+    },
+    {
+      "km": 0.7,
+      "elev": 531
+    },
+    {
+      "km": 1.1,
+      "elev": 597
+    },
+    {
+      "km": 1.5,
+      "elev": 647
+    },
+    {
+      "km": 1.8,
+      "elev": 662
+    },
+    {
+      "km": 2.2,
+      "elev": 673
+    },
+    {
+      "km": 2.5,
+      "elev": 678
+    },
+    {
+      "km": 2.7,
+      "elev": 681
+    },
+    {
+      "km": 2.9,
+      "elev": 678
+    },
+    {
+      "km": 3.2,
+      "elev": 654
+    },
+    {
+      "km": 3.6,
+      "elev": 611
+    },
+    {
+      "km": 4,
+      "elev": 541
+    },
+    {
+      "km": 4.3,
+      "elev": 490
+    },
+    {
+      "km": 4.7,
+      "elev": 367
+    },
+    {
+      "km": 4.8,
+      "elev": 358
+    }
+  ]
+}
