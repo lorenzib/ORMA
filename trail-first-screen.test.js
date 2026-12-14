@@ -3,7 +3,7 @@
  *  - "Reviewed by ORMA" took a line of its own; it is now a small grey mark
  *    after the name, like the green Verified seal, its words on hover or tap.
  *  - "Salted roads" did not say what it meant; the tag now says what to do
- *    and links to the sentence that explains it under "For your dog".
+ *    and links to the sentence that explains it ("For your dog", When card).
  *  - In the app the map gives up height so the four walk facts sit above the
  *    Directions / Record bar.
  * @jest-environment node
@@ -35,13 +35,16 @@ describe('trail page first screen (owner, 14 Dec)', () => {
   test('the app draws the same mark and drops the empty tag row', () => {
     expect(appCss).toContain('html.orma-app body #trailName .td-title-seal--reviewed{background:#E7E6DA;color:#59695D;}');
     expect(appCss).toContain('html.orma-app body #trailName .td-title-seal.is-open::after{opacity:1;}');
+    expect(appCss).toContain('html.orma-app body .td2-hero .td2-tags>[hidden]{display:none;}');
     expect(appCss).toContain('html.orma-app body .td2-hero .td2-tags:not(:has(> :not([hidden]):not(.is-empty):not(.trail-season-tag--best))){display:none;}');
   });
 
   test('the salt tag says what to do and links to its explanation, in both languages', () => {
     expect(blueprint).toContain("const DOG_TAG_WORDS = { salt: 'Salted roads in winter: rinse paws' };");
-    expect(blueprint).toContain('<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#td2SafetyCard"');
-    expect(read('trail.html')).toContain('id="td2SafetyCard"');
+    // The sentence is under "For your dog" in the When card on every walk
+    // with a dog season; the overview card only repeats it on some walks.
+    expect(blueprint).toContain('<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#tdSeasonDog"');
+    expect(blueprint).toContain('<h3 class="sp-season-dog" id="tdSeasonDog">');
     const context = { window: {} };
     vm.createContext(context);
     vm.runInContext(read('i18n-phrases-it.js'), context);

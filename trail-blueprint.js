@@ -93,7 +93,7 @@
       ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
-      words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
+      words.dogSeasons.length ? `<h3 class="sp-season-dog" id="tdSeasonDog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
         `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
   }
@@ -469,11 +469,12 @@
       // Seasonal risks to dogs, only in the months they apply.
       // Two words did not say what the tag is about (owner, 14 Dec: "Salted
       // roads, what is this?"), so here the tag also says what to do, and a
-      // tap goes to the sentence that explains it under "For your dog". The
+      // tap goes to the sentence that explains it: "For your dog" in the
+      // When card, which every walk with a dog season has. The
       // short name stays as that sentence's heading and on the walk cards.
       const DOG_TAG_WORDS = { salt: 'Salted roads in winter: rinse paws' };
       const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
-        .map(risk => `<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#td2SafetyCard" data-dog-season="${esc(risk.kind)}"><span>${esc(DOG_TAG_WORDS[risk.kind] ? tx(DOG_TAG_WORDS[risk.kind]) : risk.label)}</span></a>`).join('');
+        .map(risk => `<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#tdSeasonDog" data-dog-season="${esc(risk.kind)}"><span>${esc(DOG_TAG_WORDS[risk.kind] ? tx(DOG_TAG_WORDS[risk.kind]) : risk.label)}</span></a>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
