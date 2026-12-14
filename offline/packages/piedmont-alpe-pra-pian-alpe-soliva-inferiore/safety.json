@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-pra-pian-alpe-soliva-inferiore",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.7,
+    "ascentM": 236,
+    "highestPointM": 1081,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.764893,
+    "lng": 8.230086,
+    "label": "Alpe Pra Pian, Quarona, where waymarked path 711 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Soliva Inferiore from Alpe Pra Pian": "Dall’Alpe Pra Pian all’Alpe Soliva Inferiore",
+    "Alpe Pra Pian, Quarona, where waymarked path 711 starts": "Alpe Pra Pian, Quarona, dove parte il sentiero 711",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-felisa-santuario-della-madonna-della-cornabusa",
+  "distanceKm": 6.1,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 403
+    },
+    {
+      "km": 0.5,
+      "elev": 407
+    },
+    {
+      "km": 0.9,
+      "elev": 418
+    },
+    {
+      "km": 1.4,
+      "elev": 462
+    },
+    {
+      "km": 1.9,
+      "elev": 465
+    },
+    {
+      "km": 2.3,
+      "elev": 525
+    },
+    {
+      "km": 2.7,
+      "elev": 605
+    },
+    {
+      "km": 3.1,
+      "elev": 653
+    },
+    {
+      "km": 3.2,
+      "elev": 644
+    },
+    {
+      "km": 3.6,
+      "elev": 564
+    },
+    {
+      "km": 4.1,
+      "elev": 472
+    },
+    {
+      "km": 4.5,
+      "elev": 454
+    },
+    {
+      "km": 5,
+      "elev": 440
+    },
+    {
+      "km": 5.5,
+      "elev": 406
+    },
+    {
+      "km": 5.9,
+      "elev": 409
+    },
+    {
+      "km": 6,
+      "elev": 403
+    },
+    {
+      "km": 6.1,
+      "elev": 403
+    }
+  ]
+}

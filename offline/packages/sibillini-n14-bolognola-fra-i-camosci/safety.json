@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sibillini-n14-bolognola-fra-i-camosci",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 3.2,
+    "ascentM": 268,
+    "highestPointM": 1314,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 42.993419,
+    "lng": 13.227754,
+    "label": "The church of San Michele Arcangelo in Bolognola, where Sentiero Natura N14 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).",
+    "Chamois live in the enclosure beside the path: keep your dog on a short lead and quiet, and do not stop to let it bark at them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero Natura N14 “Passeggiando fra i Camosci”: a loop through the woods above Bolognola": "Sentiero Natura N14 “Passeggiando fra i Camosci”: anello nel bosco sopra Bolognola",
+    "The church of San Michele Arcangelo in Bolognola, where Sentiero Natura N14 starts": "La chiesa di San Michele Arcangelo a Bolognola, dove parte il Sentiero Natura N14",
+    "Wolves, deer and wild boar live in the park: keep your dog on a short lead and never let it chase wildlife.": "Nel Parco vivono lupi, cervi e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "African swine fever: the park asks anyone who finds a dead wild boar not to go near it and to report it (1515).": "Peste suina africana: il Parco chiede a chi trova un cinghiale morto di non avvicinarsi e di segnalarlo (1515).",
+    "Chamois live in the enclosure beside the path: keep your dog on a short lead and quiet, and do not stop to let it bark at them.": "Nell’area faunistica accanto al sentiero vivono i camosci: tieni il cane al guinzaglio corto e tranquillo, e non fermarti a lasciarlo abbaiare."
+  }
+}

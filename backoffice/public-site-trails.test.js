@@ -710,10 +710,117 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    // Then 1153 and 1151 with more photo-held Dolomites walks built with
+    // Then 1190 and 1188 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1216 and 1214 with more walks in Provence & Côte d’Azur: the
+    // Luberon and Alpilles regional parks and the Département du Var’s
+    // walks in the Var hills.
+    // Then 1222 and 1220 with the first walks in the Monti Sibillini
+    // National Park, six of the park’s own Sentieri Natura loops: Garulla,
+    // Montefortino, Nocelleto, Bolognola, San Liberato and Tribbio.
+    // Then 1236 and 1234 with fourteen walks round Saas-Fee, Saas-Grund,
+    // Saas-Almagell and Saas-Balen (all with the map picture until a photo
+    // comes).
+    // Then 1242 and 1240 with six walks round Blatten bei Naters and Mund
+    // above Brig (all with the map picture until a photo comes).
+    // Then 1302 and 1300 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 8).
+    // Then 1308 and 1306 with 6 photo-held Veneto walks built with their
+    // route map (holds-veneto-1): four UM.PASUBIO paths in the Vicenza
+    // prealps and two walks above Feltre.
+    // Then 1311 and 1309 with three walks round Visp, Unterbäch and Bürchen
+    // above the Rhône (all with the map picture until a photo comes).
+    // Then 1371 and 1369 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 9).
+    // Then 1374 and 1372 with the first Majella walks, on park paths the
+    // Majella National Park opens to dogs on a lead: Bolognano, Macchia
+    // Metola and the Rifugio Il Majo.
+    // Then 1377 and 1375 with the first walks in the Modena Apennines,
+    // three paths of the Emilia-Romagna path register: Ospitale to the
+    // Passo della Croce Arcana and to the Passo del Colombino, and
+    // Barigazzo to Monte Cantiere.
+    // Then 1437 and 1435 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 10).
+    // Then 1439 and 1437 with the first walks in the Piacenza Apennines,
+    // two paths of the Emilia-Romagna path register in the upper Nure
+    // valley: Gambaro to Monte Carevolo and Selva to Pertuso past the Selva
+    // waterfalls.
+    // Then 1443 and 1441 with four more paths of the Emilia-Romagna path
+    // register in the western Parma Apennines: Lagdei to the Bocchetta del
+    // Tavola, the Passo del Chiodo to the Sella del Penna, Careno to Monte
+    // Santa Cristina and Corchia to the Termine del Gatto.
+    // Then 1450 and 1448 with seven walks in the UNESCO Biosphäre Entlebuch
+    // round Sörenberg, Flühli, Bramboden, Gfellen and Heiligkreuz (all with
+    // the map picture until a photo comes).
+    // Then 1454 and 1452 with four walks in the Gantrisch park: the
+    // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
+    // (all with the map picture until a photo comes).
+    // Then 1461 and 1459 with more Apennines walks on paths of the Abruzzo,
+    // Lazio and Molise National Park open to dogs on a lead: Civitella
+    // Alfedena, Aschi Alto, Villavallelonga, Gioia dei Marsi, Barrea and
+    // Scanno.
+    // Then 1467 and 1465 with the first walks in the Parma and Reggio
+    // Apennines, six paths of the Emilia-Romagna path register: Lagdei to
+    // the Sella del Braiola, the Lago Santo, Schia to Monte Nocellara,
+    // Capriglio to Monte di Botta, Ramiseto to Monte Segalari and the Lago
+    // Calamone.
+    // Then 1527 and 1525 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 11).
+    // Then 1548 and 1546 with 23 photo-held Trentino walks built with their
+    // route map (holds-trentino-1).
+    // Then 1608 and 1606 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 12).
+    // Then 1612 and 1610 with four paths of the Emilia-Romagna path
+    // register in the Ceno, Arda and upper Taro valleys: the Passo del
+    // Pelizzone to Monte Lama, Monte Moria to the Fontana delle Croci,
+    // Dadomo to Luneto and the Chalet Molinatico to Monte Borraccia.
+    // Then 1617 and 1615 with the first walks in the Foreste Casentinesi
+    // National Park: the spring of the Arno, the Acquacheta waterfall, the
+    // Mulattiera del Granduca, Il Crocione and Casanova dell’Alpe, on CAI
+    // paths.
+    // Then 1677 and 1675 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 13).
+    // Then 1682 and 1680 with five more walks round Ellmau, Going, Scheffau
+    // and Söll below the Wilder Kaiser (all with the map picture until a
+    // photo comes).
+    // Then 1695 and 1693 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    // Then 1700 and 1698 with five more walks in the Foreste Casentinesi
+    // National Park: Premilcuore to Piansegni, Bocconi past the Brusia
+    // waterfall to Monte Mandria, Gamberali to the Colla del Pretagnolo,
+    // and Fiumicello to the Poggio di Coloreto and past the Mengozzi mill
+    // to the Colla di Pian di Mezzano.
+    // Then 1715 and 1713 with 15 walks held for a commune lead-and-muzzle
+    // rule and built with a muzzle line (owner, 11 Dec 2026), on CAI and
+    // SAT paths in Veneto, Trentino and Friuli, drawn from the OSM
+    // waymarked line with figures measured by ORMA.
+    // Then 1719 and 1717 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1723 and 1721 with four more walks in the Foreste Casentinesi
+    // National Park, in the upper Bidente valley: Fiumari to San Paolo in
+    // Alpe, Campigna past the Villaneta hut, the Passo dei Tre Faggi to the
+    // Poggio Palaio and Spescia to the Poggio Montironi.
+    // Then 1725 and 1723 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1733 and 1731 with 8 photo-held Lombardy walks built with their
+    // route map (holds-lombardy-1): Sarnico to the Croce di Predore, two in
+    // the Alto Garda Bresciano park, three in Valle Camonica, and the Val
+    // Sanguigno and Curone walks from in-Lombardia.
+    // Then 1735 and 1733 with a loop from Bellwald into the Fieschertal and
+    // the Kneipp path at Blitzingen in the Goms (both with the map picture
+    // until a photo comes).
+    // Then 1741 and 1739 with the first six walks from the Pinzgau in the
+    // Hohe Tauern National Park region of Land Salzburg: the
+    // Trattenbachtal, the Smaragdweg, two Neukirchen winter walks, the
+    // Plattenkogel from the Finkau and the Feldereralm above Rauris (all
+    // with the map picture until a photo comes).
+    // Then 1746 and 1744 with four walks in the Wildschönau and the
+    // Lebenberg round from Kitzbühel (all with the map picture until a
+    // photo comes).
+    // Then 1754 and 1752 with more photo-held Dolomites walks built with
     // their route map as the picture (owner, 10 December 2026).
-    expect(catalogue).toHaveLength(1153);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1151);
+    expect(catalogue).toHaveLength(1754);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1752);
   });
 
   test('requires the artwork the public trail page needs',()=>{

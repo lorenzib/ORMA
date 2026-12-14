@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-suvero-casoni",
+  "distanceKm": 8.1,
+  "ascentM": 434,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 605
+    },
+    {
+      "km": 0.6,
+      "elev": 673
+    },
+    {
+      "km": 1.2,
+      "elev": 696
+    },
+    {
+      "km": 1.9,
+      "elev": 698
+    },
+    {
+      "km": 2.5,
+      "elev": 793
+    },
+    {
+      "km": 3.1,
+      "elev": 841
+    },
+    {
+      "km": 3.7,
+      "elev": 928
+    },
+    {
+      "km": 4,
+      "elev": 957
+    },
+    {
+      "km": 4.2,
+      "elev": 951
+    },
+    {
+      "km": 4.8,
+      "elev": 863
+    },
+    {
+      "km": 5.5,
+      "elev": 817
+    },
+    {
+      "km": 6.1,
+      "elev": 712
+    },
+    {
+      "km": 6.7,
+      "elev": 703
+    },
+    {
+      "km": 7.3,
+      "elev": 701
+    },
+    {
+      "km": 7.9,
+      "elev": 628
+    },
+    {
+      "km": 8.1,
+      "elev": 605
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pioda-chiesa-di-santa-marta",
+  "distanceKm": 2.8,
+  "ascentM": 162,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 538
+    },
+    {
+      "km": 0.2,
+      "elev": 586
+    },
+    {
+      "km": 0.4,
+      "elev": 624
+    },
+    {
+      "km": 0.6,
+      "elev": 666
+    },
+    {
+      "km": 0.7,
+      "elev": 688
+    },
+    {
+      "km": 0.9,
+      "elev": 676
+    },
+    {
+      "km": 1.1,
+      "elev": 671
+    },
+    {
+      "km": 1.2,
+      "elev": 665
+    },
+    {
+      "km": 1.5,
+      "elev": 668
+    },
+    {
+      "km": 1.7,
+      "elev": 666
+    },
+    {
+      "km": 1.9,
+      "elev": 673
+    },
+    {
+      "km": 2.1,
+      "elev": 686
+    },
+    {
+      "km": 2.3,
+      "elev": 632
+    },
+    {
+      "km": 2.5,
+      "elev": 612
+    },
+    {
+      "km": 2.7,
+      "elev": 546
+    },
+    {
+      "km": 2.8,
+      "elev": 538
+    }
+  ]
+}
