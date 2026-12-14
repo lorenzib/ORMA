@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-reggetto-piani-di-artavaggio",
+  "distanceKm": 10.6,
+  "ascentM": 729,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 964
+    },
+    {
+      "km": 0.8,
+      "elev": 1041
+    },
+    {
+      "km": 1.6,
+      "elev": 1112
+    },
+    {
+      "km": 2.4,
+      "elev": 1208
+    },
+    {
+      "km": 3.2,
+      "elev": 1327
+    },
+    {
+      "km": 4,
+      "elev": 1431
+    },
+    {
+      "km": 4.9,
+      "elev": 1572
+    },
+    {
+      "km": 5.3,
+      "elev": 1637
+    },
+    {
+      "km": 5.5,
+      "elev": 1617
+    },
+    {
+      "km": 6.3,
+      "elev": 1497
+    },
+    {
+      "km": 7.1,
+      "elev": 1381
+    },
+    {
+      "km": 8,
+      "elev": 1277
+    },
+    {
+      "km": 8.8,
+      "elev": 1128
+    },
+    {
+      "km": 9.6,
+      "elev": 1033
+    },
+    {
+      "km": 10.4,
+      "elev": 984
+    },
+    {
+      "km": 10.6,
+      "elev": 964
+    }
+  ]
+}

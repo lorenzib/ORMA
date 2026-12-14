@@ -1,0 +1,16 @@
+// lombardy-quindicina-bocchetta-di-regadur in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 120 from Quindicina up across open slopes and pastures past Foppalunga and Rifugio Gherardi to Bocchetta di Regadur, and back the same way": "il sentiero CAI 120 da Quindicina su pendii aperti e pascoli passando per Foppalunga e Rifugio Gherardi fino alla Bocchetta di Regadur, e ritorno per la stessa via",
+  "CAI path 120 from Quindicina up across open slopes and pastures past Foppalunga and Rifugio Gherardi to Bocchetta di Regadur, and back the same way: 8.7 km there and back with 548 m of climb, about 4 h.": "Il sentiero CAI 120 da Quindicina su pendii aperti e pascoli passando per Foppalunga e Rifugio Gherardi fino alla Bocchetta di Regadur, e ritorno per la stessa via: 8,7 km andata e ritorno con 548 m di dislivello, circa 4 h.",
+  "Start at Quindicina: 4.3 km and about 548 m up to Bocchetta di Regadur, then the same way back, about 4 h in all, measured by ORMA. The top is at about 1,843 m, where snow lies late: a walk for summer and early autumn.": "Parti da Quindicina: 4,3 km e circa 548 m di salita fino alla Bocchetta di Regadur, poi ritorno per la stessa via, circa 4 h in tutto, misurati da ORMA. Il punto più alto è a circa 1.843 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Quindicina, Taleggio, where CAI path 120 starts": "Quindicina, Taleggio, dove parte il sentiero CAI 120",
+  "Route map of Bocchetta di Regadur from Quindicina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quindicina alla Bocchetta di Regadur: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Quindicina (Taleggio), at about 1,295 m. The red and white signs for CAI path 120 start here.": "Parti da Quindicina (Taleggio), a circa 1.295 m. Qui partono i segnavia bianco-rossi del sentiero CAI 120.",
+  "Follow the signs for CAI path 120 past Foppalunga and Rifugio Gherardi to Bocchetta di Regadur. Come back the same way.": "Segui i segnavia del sentiero CAI 120 passando per Foppalunga e Rifugio Gherardi fino alla Bocchetta di Regadur. Torna per la stessa via.",
+  "CAI path 120 signs at Quindicina; Foppalunga; Rifugio Gherardi; Bocchetta di Regadur; back the same way.": "Segnavia del sentiero CAI 120 a Quindicina; Foppalunga; Rifugio Gherardi; Bocchetta di Regadur; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,16 @@
+// lombardy-paradiso-monte-molinasco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 506C from Paradiso up across open slopes and pastures past Chiesa dei Santi Bernardino e Lino, Alino and Ca' Boffelli to Monte Molinasco, and back the same way": "il sentiero 506C da Paradiso su pendii aperti e pascoli passando per Chiesa dei Santi Bernardino e Lino, Alino e Ca' Boffelli fino al Monte Molinasco, e ritorno per la stessa via",
+  "Waymarked path 506C from Paradiso up across open slopes and pastures past Chiesa dei Santi Bernardino e Lino, Alino and Ca' Boffelli to Monte Molinasco, and back the same way: 9.0 km there and back with 724 m of climb, about 5 h.": "Il sentiero 506C da Paradiso su pendii aperti e pascoli passando per Chiesa dei Santi Bernardino e Lino, Alino e Ca' Boffelli fino al Monte Molinasco, e ritorno per la stessa via: 9,0 km andata e ritorno con 724 m di dislivello, circa 5 h.",
+  "Start at Paradiso: 4.5 km and about 724 m up to Monte Molinasco, then the same way back, about 5 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Paradiso: 4,5 km e circa 724 m di salita fino al Monte Molinasco, poi ritorno per la stessa via, circa 5 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 1.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Paradiso, San Pellegrino Terme, where waymarked path 506C starts": "Paradiso, San Pellegrino Terme, dove parte il sentiero 506C",
+  "Route map of Monte Molinasco from Paradiso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Paradiso al Monte Molinasco: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Paradiso (San Pellegrino Terme), at about 420 m. The red and white signs for waymarked path 506C start here.": "Parti da Paradiso (San Pellegrino Terme), a circa 420 m. Qui partono i segnavia bianco-rossi del sentiero 506C.",
+  "Follow the signs for waymarked path 506C past Chiesa dei Santi Bernardino e Lino, Alino and Ca' Boffelli to Monte Molinasco. Come back the same way.": "Segui i segnavia del sentiero 506C passando per Chiesa dei Santi Bernardino e Lino, Alino e Ca' Boffelli fino al Monte Molinasco. Torna per la stessa via.",
+  "Waymarked path 506C signs at Paradiso; Chiesa dei Santi Bernardino e Lino; Alino; Ca' Boffelli; Monte Molinasco; back the same way.": "Segnavia del sentiero 506C a Paradiso; Chiesa dei Santi Bernardino e Lino; Alino; Ca' Boffelli; Monte Molinasco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

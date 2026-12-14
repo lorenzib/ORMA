@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-caraver-san-bartolomeo",
+  "distanceKm": 2.8,
+  "ascentM": 119,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 872
+    },
+    {
+      "km": 0.2,
+      "elev": 868
+    },
+    {
+      "km": 0.4,
+      "elev": 874
+    },
+    {
+      "km": 0.6,
+      "elev": 846
+    },
+    {
+      "km": 0.9,
+      "elev": 868
+    },
+    {
+      "km": 1.1,
+      "elev": 880
+    },
+    {
+      "km": 1.3,
+      "elev": 876
+    },
+    {
+      "km": 1.5,
+      "elev": 873
+    },
+    {
+      "km": 1.7,
+      "elev": 886
+    },
+    {
+      "km": 1.9,
+      "elev": 881
+    },
+    {
+      "km": 2.1,
+      "elev": 860
+    },
+    {
+      "km": 2.3,
+      "elev": 870
+    },
+    {
+      "km": 2.5,
+      "elev": 856
+    },
+    {
+      "km": 2.7,
+      "elev": 869
+    },
+    {
+      "km": 2.8,
+      "elev": 872
+    }
+  ]
+}

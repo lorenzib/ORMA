@@ -6683,6 +6683,211 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "lombardy-bessimo-inferiore-anfurro": {
+      "name": "Anfurro from Bessimo Inferiore",
+      "slug": "anfurro-from-bessimo-inferiore",
+      "gloss": "waymarked path 139 from Bessimo Inferiore up across open slopes and pastures to Anfurro, and back the same way"
+    },
+    "lombardy-foppelle-passo-grialeggio": {
+      "name": "Passo Grialeggio from Foppelle",
+      "slug": "passo-grialeggio-from-foppelle",
+      "gloss": "CAI path 136 from Foppelle up across open slopes and pastures to Passo Grialeggio, and back the same way"
+    },
+    "piedmont-alpe-balma-raschera": {
+      "name": "Raschera from Alpe Balma",
+      "slug": "raschera-from-alpe-balma",
+      "gloss": "CAI path E09 from Alpe Balma up across open slopes and pastures past Colletto Balma, Lago della Brignola and Bocchino della Brignola to Raschera, and back the same way"
+    },
+    "lombardy-piani-di-artavaggio-rifugio-gherardi": {
+      "name": "Rifugio Gherardi from Piani di Artavaggio",
+      "slug": "rifugio-gherardi-from-piani-di-artavaggio",
+      "gloss": "waymarked path 150A from Piani di Artavaggio along across open slopes and pastures to Rifugio Gherardi, and back the same way"
+    },
+    "aosta-vedun-court-de-bard": {
+      "name": "Court de Bard from Vedun",
+      "slug": "court-de-bard-from-vedun",
+      "gloss": "waymarked path 1C from Vedun up across open slopes and pastures to Court de Bard, and back the same way"
+    },
+    "lombardy-casette-miniere-del-paglio": {
+      "name": "Miniere del Paglio from Casette",
+      "slug": "miniere-del-paglio-from-casette",
+      "gloss": "CAI path 599C from Casette along across open slopes and pastures past Chiesa della SS. Trinità to Miniere del Paglio, and back the same way"
+    },
+    "aosta-vedun-pre-andre": {
+      "name": "Pré André from Vedun",
+      "slug": "pre-andre-from-vedun",
+      "gloss": "waymarked path 1D from Vedun up across open slopes and pastures past Clapion and Le Châtelet to Pré André, and back the same way"
+    },
+    "piedmont-miroglio-oratorio-santi-pietro-e-paolo": {
+      "name": "Oratorio Santi Pietro e Paolo from Miroglio",
+      "slug": "oratorio-santi-pietro-e-paolo-from-miroglio",
+      "gloss": "waymarked path F12 from Miroglio along through woods and clearings past Borgata Crevirola and Case Spa to Oratorio Santi Pietro e Paolo, and back the same way"
+    },
+    "lombardy-portec-zucco-di-pralongone": {
+      "name": "Zucco di Pralongone from Portec",
+      "slug": "zucco-di-pralongone-from-portec",
+      "gloss": "waymarked path 570 from Portec up across open slopes and pastures past Forcella di Bura and Piavigin to Zucco di Pralongone, and back the same way"
+    },
+    "aosta-baulin-glacier": {
+      "name": "Glacier from Baulin",
+      "slug": "glacier-from-baulin",
+      "gloss": "waymarked path 20B from Baulin up across open slopes and pastures to Glacier, and back the same way"
+    },
+    "lombardy-capo-foppa-passo-baciamorti": {
+      "name": "Passo Baciamorti from Capo Foppa",
+      "slug": "passo-baciamorti-from-capo-foppa",
+      "gloss": "CAI path 153 from Capo Foppa up across open slopes and pastures past Baita Baciamorti to Passo Baciamorti, and back the same way"
+    },
+    "piedmont-maccari-rocciaia": {
+      "name": "Rocciaia from Maccari",
+      "slug": "rocciaia-from-maccari",
+      "gloss": "waymarked path V36 from Maccari up through woods and clearings past Chiesa di San Giuseppe, Croesio, Borghini and Salis to Rocciaia, and back the same way"
+    },
+    "piedmont-oncino-paschie": {
+      "name": "Paschie from Oncino",
+      "slug": "paschie-from-oncino",
+      "gloss": "waymarked path V41C from Oncino up across open slopes and pastures past Chiesa parrocchiale di Santo Stefano, Serre Logie and Chiotti to Paschie, and back the same way"
+    },
+    "lombardy-piani-di-caregno-malga-stalletti-alti": {
+      "name": "Malga Stalletti Alti from Piani di Caregno",
+      "slug": "malga-stalletti-alti-from-piani-di-caregno",
+      "gloss": "CAI path 318 from Piani di Caregno up across open slopes and pastures past Cascina dei Cacciatori, Passo del Sabbione and Malga Stalletti Bassi to Malga Stalletti Alti, and back the same way"
+    },
+    "lombardy-portole-punta-dei-dossi": {
+      "name": "Punta dei Dossi from Portole",
+      "slug": "punta-dei-dossi-from-portole",
+      "gloss": "waymarked path 236B from Portole up across open slopes and pastures to Punta dei Dossi, and back the same way"
+    },
+    "lombardy-i-ciar-pila": {
+      "name": "Pila from I Ciar",
+      "slug": "pila-from-i-ciar",
+      "gloss": "waymarked path Q04 from I Ciar along across open slopes and pastures past Stramazzano to Pila, and back the same way"
+    },
+    "lombardy-i-ciar-rifugio-magnolini": {
+      "name": "Rifugio Magnolini from I Ciar",
+      "slug": "rifugio-magnolini-from-i-ciar",
+      "gloss": "CAI path 558 from I Ciar up across open slopes and pastures past Madonna delle Nevi, C.se di Monte Alto and Cascina Doro to Rifugio Magnolini, and back the same way"
+    },
+    "aosta-baulin-mont-colombo": {
+      "name": "Mont-Colombo from Baulin",
+      "slug": "mont-colombo-from-baulin",
+      "gloss": "waymarked path 20A from Baulin along across open slopes and pastures past Milliéry to Mont-Colombo, and back the same way"
+    },
+    "lombardy-quindicina-bocchetta-di-regadur": {
+      "name": "Bocchetta di Regadur from Quindicina",
+      "slug": "bocchetta-di-regadur-from-quindicina",
+      "gloss": "CAI path 120 from Quindicina up across open slopes and pastures past Foppalunga and Rifugio Gherardi to Bocchetta di Regadur, and back the same way"
+    },
+    "lombardy-paradiso-monte-molinasco": {
+      "name": "Monte Molinasco from Paradiso",
+      "slug": "monte-molinasco-from-paradiso",
+      "gloss": "waymarked path 506C from Paradiso up across open slopes and pastures past Chiesa dei Santi Bernardino e Lino, Alino and Ca' Boffelli to Monte Molinasco, and back the same way"
+    },
+    "lombardy-tavernole-sul-mella-monte-pergua": {
+      "name": "Monte Pergua from Tavernole sul Mella",
+      "slug": "monte-pergua-from-tavernole-sul-mella",
+      "gloss": "waymarked path 1 from Tavernole sul Mella up across open slopes and pastures past Chiesa dei Santi Filippo e Giacomo, Chiesa di San Rocco, Care and Mazzocca to Monte Pergua, and back the same way"
+    },
+    "aosta-echarlod-superiore-vedun": {
+      "name": "Vedun from Echarlod superiore",
+      "slug": "vedun-from-echarlod-superiore",
+      "gloss": "waymarked path 1 from Echarlod superiore up through woods and clearings past Chez-Béneyton and Moras to Vedun, and back the same way"
+    },
+    "aosta-vedun-jovencan": {
+      "name": "Jovençan from Vedun",
+      "slug": "jovencan-from-vedun",
+      "gloss": "waymarked path 1E from Vedun up across open slopes and pastures past Le Clapay and Maison-de-Plan to Jovençan, and back the same way"
+    },
+    "lombardy-roccolo-di-san-zeno-rifugio-enzo-aldo-in-pontogna": {
+      "name": "Rifugio Enzo Aldo in Pontogna from Roccolo di San Zeno",
+      "slug": "rifugio-enzo-aldo-in-pontogna-from-roccolo-di-san-zeno",
+      "gloss": "CAI path 327 from Roccolo di San Zeno along across open slopes and pastures past Roccolo dell'Istituto, Vivazzo, Mattone and Faggio della Gogna di Bovidori to Rifugio Enzo Aldo in Pontogna, and back the same way"
+    },
+    "lombardy-olda-chiesa-di-san-giacomo": {
+      "name": "Chiesa di San Giacomo from Olda",
+      "slug": "chiesa-di-san-giacomo-from-olda",
+      "gloss": "waymarked path 570B from Olda along across open slopes and pastures past Olda Centro and Chiesa dei Santi Pietro e Paolo to Chiesa di San Giacomo, and back the same way"
+    },
+    "lombardy-reggetto-piani-di-artavaggio": {
+      "name": "Piani di Artavaggio from Reggetto",
+      "slug": "piani-di-artavaggio-from-reggetto",
+      "gloss": "CAI path 150 from Reggetto up across open slopes and pastures past Cantoldo and Traversino to Piani di Artavaggio, and back the same way"
+    },
+    "lombardy-piani-di-caregno-dos-de-macc": {
+      "name": "Dos de Macc from Piani di Caregno",
+      "slug": "dos-de-macc-from-piani-di-caregno",
+      "gloss": "CAI path 320 from Piani di Caregno up across open slopes and pastures past Menegotto, Cinesso Poffelle, Roccolo del Sapèl and Casoer to Dos de Macc, and back the same way"
+    },
+    "lombardy-caraver-san-bartolomeo": {
+      "name": "San Bartolomeo from Caraver",
+      "slug": "san-bartolomeo-from-caraver",
+      "gloss": "waymarked path 155B from Caraver along across open slopes and pastures to San Bartolomeo, and back the same way"
+    },
+    "lombardy-stallino-vestone-di-lodrino": {
+      "name": "Vestone di Lodrino from Stallino",
+      "slug": "vestone-di-lodrino-from-stallino",
+      "gloss": "the waymarked path from Stallino up across open slopes and pastures to Vestone di Lodrino, and back the same way"
+    },
+    "lombardy-grasso-ponte-di-forcola": {
+      "name": "Ponte di Forcola from Grasso",
+      "slug": "ponte-di-forcola-from-grasso",
+      "gloss": "waymarked path 130B from Grasso down across open slopes and pastures past Oratorio di San Francesco d'Assisi, Cassinella, Ca' Corviglio and Oratorio di San Rocco to Ponte di Forcola, and back the same way"
+    },
+    "aosta-vedun-cappella-dei-santi-leonardo-e-bernardo": {
+      "name": "Cappella dei santi Leonardo e Bernardo from Vedun",
+      "slug": "cappella-dei-santi-leonardo-e-bernardo-from-vedun",
+      "gloss": "waymarked path 21 from Vedun up across open slopes and pastures past Vens to Cappella dei santi Leonardo e Bernardo, and back the same way"
+    },
+    "lombardy-prato-piavigin": {
+      "name": "Piavigin from Prato",
+      "slug": "piavigin-from-prato",
+      "gloss": "waymarked path 570A from Prato up across open slopes and pastures past Chiesa di San Giacomo to Piavigin, and back the same way"
+    },
+    "piedmont-moresco-col-buchet": {
+      "name": "Col Buchet from Moresco",
+      "slug": "col-buchet-from-moresco",
+      "gloss": "CAI path 454 from Moresco up through the woods to Col Buchet, and back the same way"
+    },
+    "lombardy-roncacci-sentiero-dei-cervi": {
+      "name": "Sentiero dei cervi",
+      "slug": "sentiero-dei-cervi",
+      "gloss": "waymarked path 171, a waymarked loop from Roncacci across open slopes and pastures past La Rasega and Mola, back to the start"
+    },
+    "lombardy-foppe-ristoro-malga-magnolta": {
+      "name": "Ristoro Malga Magnolta from Foppe",
+      "slug": "ristoro-malga-magnolta-from-foppe",
+      "gloss": "waymarked path 328 from Foppe up through the woods to Ristoro Malga Magnolta, and back the same way"
+    },
+    "lombardy-taceno-santa-maria-maddalena": {
+      "name": "Santa Maria Maddalena from Taceno",
+      "slug": "santa-maria-maddalena-from-taceno",
+      "gloss": "waymarked path 675A from Taceno up across open slopes and pastures past Chiesa di Santa Maria Assunta, Presallo, Mulini bassi and Inesio to Santa Maria Maddalena, and back the same way"
+    },
+    "lombardy-olda-costa-di-peghera": {
+      "name": "Costa di Peghera from Olda",
+      "slug": "costa-di-peghera-from-olda",
+      "gloss": "waymarked path 570C from Olda along across open slopes and pastures past Chiesa dei Santi Pietro e Paolo, Olda Centro and La Costa to Costa di Peghera, and back the same way"
+    },
+    "piedmont-san-bernardo-colle-di-gilba": {
+      "name": "Colle di Gilba from San Bernardo",
+      "slug": "colle-di-gilba-from-san-bernardo",
+      "gloss": "waymarked path V03 from San Bernardo up through the woods past San Bernardo Comba Albetta, Pian Pasturel and Meire della Boera to Colle di Gilba, and back the same way"
+    },
+    "lombardy-monte-marone-chiesa-di-sant-antonio": {
+      "name": "Chiesa di Sant'Antonio from Monte Marone",
+      "slug": "chiesa-di-sant-antonio-from-monte-marone",
+      "gloss": "CAI path 264A from Monte Marone up across open slopes and pastures to Chiesa di Sant'Antonio, and back the same way"
+    },
+    "lombardy-la-radio-baite-bruno": {
+      "name": "Baite Brunò from La Radio",
+      "slug": "baite-bruno-from-la-radio",
+      "gloss": "waymarked path 195A from La Radio up across open slopes and pastures to Baite Brunò, and back the same way"
+    },
+    "piedmont-fenestrelle-pequerel": {
+      "name": "Pequerel from Fenestrelle",
+      "slug": "pequerel-from-fenestrelle",
+      "gloss": "waymarked path 335B from Fenestrelle up through woods and clearings to Pequerel, and back the same way"
     }
   }
 }
