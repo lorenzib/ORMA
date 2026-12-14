@@ -1,0 +1,16 @@
+// piedmont-pradleves-san-bartolomeo-e-san-giovanni in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path R15 from Pradleves up across open slopes and pastures past San Giuseppe, Riosecco, Comba and Frise to San Bartolomeo e San Giovanni, and back the same way": "il sentiero R15 da Pradleves su pendii aperti e pascoli passando per San Giuseppe, Riosecco, Comba e Frise fino a San Bartolomeo e San Giovanni, e ritorno per la stessa via",
+  "Waymarked path R15 from Pradleves up across open slopes and pastures past San Giuseppe, Riosecco, Comba and Frise to San Bartolomeo e San Giovanni, and back the same way: 8.7 km there and back with 731 m of climb, about 5 h.": "Il sentiero R15 da Pradleves su pendii aperti e pascoli passando per San Giuseppe, Riosecco, Comba e Frise fino a San Bartolomeo e San Giovanni, e ritorno per la stessa via: 8,7 km andata e ritorno con 731 m di dislivello, circa 5 h.",
+  "Start at Pradleves: 4.4 km and about 575 m up to San Bartolomeo e San Giovanni, then the same way back, about 5 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Pradleves: 4,4 km e circa 575 m di salita fino a San Bartolomeo e San Giovanni, poi ritorno per la stessa via, circa 5 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Pradleves, where waymarked path R15 starts": "Pradleves, dove parte il sentiero R15",
+  "Route map of San Bartolomeo e San Giovanni from Pradleves: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pradleves a San Bartolomeo e San Giovanni: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pradleves, at about 812 m; there is a car park. The red and white signs for waymarked path R15 start here.": "Parti da Pradleves, a circa 812 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero R15.",
+  "Follow the signs for waymarked path R15 past San Giuseppe, Riosecco, Comba and Frise to San Bartolomeo e San Giovanni. Come back the same way.": "Segui i segnavia del sentiero R15 passando per San Giuseppe, Riosecco, Comba e Frise fino a San Bartolomeo e San Giovanni. Torna per la stessa via.",
+  "Waymarked path R15 signs at Pradleves; San Giuseppe; Riosecco; Comba; Frise; San Bartolomeo e San Giovanni; back the same way.": "Segnavia del sentiero R15 a Pradleves; San Giuseppe; Riosecco; Comba; Frise; San Bartolomeo e San Giovanni; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

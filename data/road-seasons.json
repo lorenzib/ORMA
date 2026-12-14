@@ -259,6 +259,11 @@
         "bus-rifugio-auronzo"
       ]
     },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "roads": [
+        "tre-cime-toll-road"
+      ]
+    },
     "cadini": {
       "roads": [
         "tre-cime-toll-road"
@@ -402,6 +407,31 @@
       ]
     },
     "provence-aiguilles-de-valbelle": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-les-charbonnieres": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-la-lebriere": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "camonica-val-grande-vezza": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "provence-grand-cap-siou-blanc": {
       "roads": [
         "siou-blanc-forest-road"
       ]

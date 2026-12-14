@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pianezze-molino-azario",
+  "distanceKm": 2.4,
+  "ascentM": 46,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 596
+    },
+    {
+      "km": 0.1,
+      "elev": 594
+    },
+    {
+      "km": 0.2,
+      "elev": 597
+    },
+    {
+      "km": 0.4,
+      "elev": 605
+    },
+    {
+      "km": 0.6,
+      "elev": 607
+    },
+    {
+      "km": 0.8,
+      "elev": 624
+    },
+    {
+      "km": 0.9,
+      "elev": 622
+    },
+    {
+      "km": 1.1,
+      "elev": 642
+    },
+    {
+      "km": 1.3,
+      "elev": 641
+    },
+    {
+      "km": 1.5,
+      "elev": 623
+    },
+    {
+      "km": 1.7,
+      "elev": 624
+    },
+    {
+      "km": 1.8,
+      "elev": 609
+    },
+    {
+      "km": 2,
+      "elev": 605
+    },
+    {
+      "km": 2.2,
+      "elev": 596
+    },
+    {
+      "km": 2.4,
+      "elev": 596
+    }
+  ]
+}

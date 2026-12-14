@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "krimml-finkau-leitenkammerklamm-plattenkogel",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.5,
+    "ascentM": 731,
+    "highestPointM": 2030,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 47.203031,
+    "lng": 12.105657,
+    "label": "The Gasthof Finkau in the Wildgerlostal (paid Wildgerlostal car park), Krimml, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.85 km of the Leitenkammersteig towards the Plattenkogel is a mountain path (T2, about 925 m each way): wear proper boots, keep your dog close and check the weather forecast, as the board asks.",
+    "The path through the Leitenkammerklamm runs above a roaring gorge with viewing pulpits: keep your dog on a short lead there.",
+    "Cattle graze around the Trisslalm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Finkau through the Leitenkammerklamm to the Plattenkogel": "Dalla Finkau attraverso la Leitenkammerklamm fino al Plattenkogel",
+    "The Gasthof Finkau in the Wildgerlostal (paid Wildgerlostal car park), Krimml, the published start": "Il Gasthof Finkau nella Wildgerlostal (parcheggio Wildgerlostal a pagamento), Krimml, la partenza ufficiale",
+    "About 1.85 km of the Leitenkammersteig towards the Plattenkogel is a mountain path (T2, about 925 m each way): wear proper boots, keep your dog close and check the weather forecast, as the board asks.": "Circa 1,85 km del Leitenkammersteig verso il Plattenkogel sono un sentiero di montagna (T2, circa 925 m per ogni senso): porta scarponi adatti, tieni il cane vicino e controlla le previsioni del tempo, come chiede l’ente.",
+    "The path through the Leitenkammerklamm runs above a roaring gorge with viewing pulpits: keep your dog on a short lead there.": "Il sentiero nella Leitenkammerklamm passa sopra una gola fragorosa con dei belvedere: lì tieni il cane al guinzaglio corto.",
+    "Cattle graze around the Trisslalm in summer: keep your dog on a short lead and give the herd room.": "D’estate intorno alla Trisslalm pascolano le mucche: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

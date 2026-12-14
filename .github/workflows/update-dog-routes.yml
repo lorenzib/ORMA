@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write          # the helper opens one reminder issue when it cannot open the PR
 
 jobs:
   fetch-routes:
@@ -31,6 +32,7 @@ jobs:
       - name: Commit refreshed scouting packet
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
         run: |
           git config user.name "dolopaws-bot"
           git config user.email "actions@github.com"
@@ -54,6 +56,12 @@ jobs:
           git checkout -b "$branch"
           git commit -m "Refresh new trail scouting candidates"
           git push origin "$branch"
-          gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" \
-            --title "Refresh new trail scouting candidates" \
-            --body "Refreshed dog-friendly route candidates and access points. Opened automatically because main requires a reviewed pull request."
+          # Actions may not open pull requests in this repository (owner, 30 Nov
+          # 2026): the shared helper opens it with ORMA_PR_TOKEN, or leaves one
+          # reminder issue when it cannot.
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "Refresh new trail scouting candidates" "Refreshed dog-friendly route candidates and access points. Opened automatically because main requires a reviewed pull request.")"
+          if [ -n "$pr" ]; then
+            echo "Opened pull request #${pr}."
+          else
+            echo "The branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
+          fi

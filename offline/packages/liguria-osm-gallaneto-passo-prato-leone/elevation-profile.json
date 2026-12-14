@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-gallaneto-passo-prato-leone",
+  "distanceKm": 6.7,
+  "ascentM": 531,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 242
+    },
+    {
+      "km": 0.5,
+      "elev": 301
+    },
+    {
+      "km": 1,
+      "elev": 385
+    },
+    {
+      "km": 1.5,
+      "elev": 455
+    },
+    {
+      "km": 2,
+      "elev": 554
+    },
+    {
+      "km": 2.5,
+      "elev": 612
+    },
+    {
+      "km": 3,
+      "elev": 745
+    },
+    {
+      "km": 3.3,
+      "elev": 774
+    },
+    {
+      "km": 3.5,
+      "elev": 768
+    },
+    {
+      "km": 4,
+      "elev": 646
+    },
+    {
+      "km": 4.5,
+      "elev": 551
+    },
+    {
+      "km": 5,
+      "elev": 494
+    },
+    {
+      "km": 5.5,
+      "elev": 399
+    },
+    {
+      "km": 6,
+      "elev": 329
+    },
+    {
+      "km": 6.5,
+      "elev": 262
+    },
+    {
+      "km": 6.7,
+      "elev": 242
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-trincee-del-novegno-cai-440",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 194,
+    "highestPointM": 1600,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.77682,
+    "lng": 11.314989,
+    "label": "Passo Campedello (about 1,437 m) on the Novegno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Keep to the signed structures and out of the other wartime tunnels and posts, which may not be safe, as the board warns.",
+    "Short rocky stretches near the Passo di Vaccaresse: keep your dog close where the path runs above the rock walls.",
+    "Cows graze on the Novegno in summer: keep your dog on the lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Trenches of the Novegno from Passo Campedello (CAI 440)": "Le trincee del Novegno dal Passo Campedello (CAI 440)",
+    "Passo Campedello (about 1,437 m) on the Novegno, the published start": "Il Passo Campedello (circa 1.437 m) sul Novegno, la partenza indicata",
+    "Keep to the signed structures and out of the other wartime tunnels and posts, which may not be safe, as the board warns.": "Visita solo le strutture segnalate e non entrare nelle altre gallerie e postazioni di guerra, che potrebbero non essere sicure, come avverte l’ente.",
+    "Short rocky stretches near the Passo di Vaccaresse: keep your dog close where the path runs above the rock walls.": "Brevi tratti rocciosi vicino al Passo di Vaccaresse: tieni il cane vicino dove il sentiero corre sopra le pareti.",
+    "Cows graze on the Novegno in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche pascolano sul Novegno: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

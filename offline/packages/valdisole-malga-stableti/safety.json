@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-stableti",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.5,
+    "ascentM": 353,
+    "highestPointM": 1575,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.407614,
+    "lng": 10.805895,
+    "label": "The forest road just past the Terme di Rabbi at Rabbi Bagni, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3912093,
+      "lng": 10.7850089,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk follows the edge of the Stelvio National Park, where dogs are allowed only on a lead and only on roads and paths: keep your dog on the lead and on the road.",
+    "Cows graze around Malga Stableti, and the malga keeps pigs, hens and ponies: keep your dog on a short lead near the animals.",
+    "Vehicles with a permit drive up to the malga: keep your dog close on the forest road.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Stableti from Rabbi Bagni": "Malga Stableti da Rabbi Bagni",
+    "The forest road just past the Terme di Rabbi at Rabbi Bagni, the published start": "La strada forestale poco oltre le Terme di Rabbi a Rabbi Bagni, la partenza indicata",
+    "The walk follows the edge of the Stelvio National Park, where dogs are allowed only on a lead and only on roads and paths: keep your dog on the lead and on the road.": "Il percorso segue il margine del Parco Nazionale dello Stelvio, dove i cani sono ammessi solo al guinzaglio e solo su strade e sentieri: tieni il cane al guinzaglio e sulla strada.",
+    "Cows graze around Malga Stableti, and the malga keeps pigs, hens and ponies: keep your dog on a short lead near the animals.": "Intorno a Malga Stableti pascolano le vacche, e la malga ha maiali, galline e pony: tieni il cane al guinzaglio corto vicino agli animali.",
+    "Vehicles with a permit drive up to the malga: keep your dog close on the forest road.": "I mezzi con permesso salgono fino alla malga: tieni il cane vicino sulla strada forestale."
+  }
+}

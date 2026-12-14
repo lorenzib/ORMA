@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monfalcone-cai-82-sella-monte-cosici-e-monte-deboli",
+  "distanceKm": 4.4,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 13
+    },
+    {
+      "km": 0.4,
+      "elev": 42
+    },
+    {
+      "km": 0.7,
+      "elev": 69
+    },
+    {
+      "km": 0.8,
+      "elev": 70
+    },
+    {
+      "km": 1.1,
+      "elev": 49
+    },
+    {
+      "km": 1.4,
+      "elev": 18
+    },
+    {
+      "km": 1.7,
+      "elev": 23
+    },
+    {
+      "km": 2,
+      "elev": 55
+    },
+    {
+      "km": 2.4,
+      "elev": 59
+    },
+    {
+      "km": 2.7,
+      "elev": 25
+    },
+    {
+      "km": 3,
+      "elev": 18
+    },
+    {
+      "km": 3.5,
+      "elev": 60
+    },
+    {
+      "km": 3.7,
+      "elev": 70
+    },
+    {
+      "km": 4.1,
+      "elev": 42
+    },
+    {
+      "km": 4.4,
+      "elev": 16
+    }
+  ]
+}

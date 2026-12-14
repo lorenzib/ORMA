@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-praz-col-fenetre",
+  "distanceKm": 4,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1764
+    },
+    {
+      "km": 0.3,
+      "elev": 1750
+    },
+    {
+      "km": 0.4,
+      "elev": 1711
+    },
+    {
+      "km": 0.6,
+      "elev": 1722
+    },
+    {
+      "km": 0.9,
+      "elev": 1783
+    },
+    {
+      "km": 1.2,
+      "elev": 1859
+    },
+    {
+      "km": 1.5,
+      "elev": 1877
+    },
+    {
+      "km": 1.8,
+      "elev": 2095
+    },
+    {
+      "km": 2,
+      "elev": 2167
+    },
+    {
+      "km": 2.1,
+      "elev": 2140
+    },
+    {
+      "km": 2.4,
+      "elev": 1919
+    },
+    {
+      "km": 2.7,
+      "elev": 1866
+    },
+    {
+      "km": 3,
+      "elev": 1810
+    },
+    {
+      "km": 3.3,
+      "elev": 1732
+    },
+    {
+      "km": 3.6,
+      "elev": 1712
+    },
+    {
+      "km": 3.9,
+      "elev": 1732
+    },
+    {
+      "km": 4,
+      "elev": 1764
+    }
+  ]
+}

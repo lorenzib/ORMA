@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bouil-damian",
+  "distanceKm": 8.1,
+  "ascentM": 496,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1000
+    },
+    {
+      "km": 0.1,
+      "elev": 977
+    },
+    {
+      "km": 0.6,
+      "elev": 1095
+    },
+    {
+      "km": 1.2,
+      "elev": 1068
+    },
+    {
+      "km": 1.9,
+      "elev": 1105
+    },
+    {
+      "km": 2.5,
+      "elev": 1076
+    },
+    {
+      "km": 3.1,
+      "elev": 1055
+    },
+    {
+      "km": 3.7,
+      "elev": 1110
+    },
+    {
+      "km": 4.2,
+      "elev": 1066
+    },
+    {
+      "km": 4.9,
+      "elev": 1057
+    },
+    {
+      "km": 5.5,
+      "elev": 1079
+    },
+    {
+      "km": 6.1,
+      "elev": 1103
+    },
+    {
+      "km": 6.7,
+      "elev": 1103
+    },
+    {
+      "km": 7.2,
+      "elev": 1119
+    },
+    {
+      "km": 7.3,
+      "elev": 1114
+    },
+    {
+      "km": 7.9,
+      "elev": 981
+    },
+    {
+      "km": 8.1,
+      "elev": 1000
+    }
+  ]
+}

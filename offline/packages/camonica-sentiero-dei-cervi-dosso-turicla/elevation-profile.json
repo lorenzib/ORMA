@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "camonica-sentiero-dei-cervi-dosso-turicla",
+  "distanceKm": 3.5,
+  "ascentM": 161,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1684
+    },
+    {
+      "km": 0.3,
+      "elev": 1696
+    },
+    {
+      "km": 0.6,
+      "elev": 1723
+    },
+    {
+      "km": 0.8,
+      "elev": 1745
+    },
+    {
+      "km": 1.1,
+      "elev": 1774
+    },
+    {
+      "km": 1.3,
+      "elev": 1813
+    },
+    {
+      "km": 1.5,
+      "elev": 1831
+    },
+    {
+      "km": 1.6,
+      "elev": 1823
+    },
+    {
+      "km": 1.9,
+      "elev": 1823
+    },
+    {
+      "km": 2.1,
+      "elev": 1813
+    },
+    {
+      "km": 2.4,
+      "elev": 1774
+    },
+    {
+      "km": 2.7,
+      "elev": 1745
+    },
+    {
+      "km": 3,
+      "elev": 1729
+    },
+    {
+      "km": 3.2,
+      "elev": 1696
+    },
+    {
+      "km": 3.4,
+      "elev": 1693
+    },
+    {
+      "km": 3.5,
+      "elev": 1684
+    }
+  ]
+}

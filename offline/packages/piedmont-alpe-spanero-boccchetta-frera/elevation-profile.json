@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-spanero-boccchetta-frera",
+  "distanceKm": 10.1,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1220
+    },
+    {
+      "km": 0.8,
+      "elev": 1168
+    },
+    {
+      "km": 1.6,
+      "elev": 1273
+    },
+    {
+      "km": 2.3,
+      "elev": 1267
+    },
+    {
+      "km": 3.1,
+      "elev": 1283
+    },
+    {
+      "km": 3.8,
+      "elev": 1239
+    },
+    {
+      "km": 4.6,
+      "elev": 1353
+    },
+    {
+      "km": 5.1,
+      "elev": 1394
+    },
+    {
+      "km": 5.3,
+      "elev": 1387
+    },
+    {
+      "km": 6,
+      "elev": 1269
+    },
+    {
+      "km": 6.8,
+      "elev": 1253
+    },
+    {
+      "km": 7.6,
+      "elev": 1281
+    },
+    {
+      "km": 8.3,
+      "elev": 1248
+    },
+    {
+      "km": 9.1,
+      "elev": 1225
+    },
+    {
+      "km": 9.6,
+      "elev": 1156
+    },
+    {
+      "km": 9.9,
+      "elev": 1192
+    },
+    {
+      "km": 10.1,
+      "elev": 1220
+    }
+  ]
+}

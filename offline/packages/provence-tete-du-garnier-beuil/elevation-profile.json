@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tete-du-garnier-beuil",
+  "distanceKm": 11.2,
+  "ascentM": 540,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1451
+    },
+    {
+      "km": 0.9,
+      "elev": 1614
+    },
+    {
+      "km": 1.8,
+      "elev": 1697
+    },
+    {
+      "km": 2.6,
+      "elev": 1731
+    },
+    {
+      "km": 3.5,
+      "elev": 1750
+    },
+    {
+      "km": 4.1,
+      "elev": 1732
+    },
+    {
+      "km": 5,
+      "elev": 1761
+    },
+    {
+      "km": 5.8,
+      "elev": 1896
+    },
+    {
+      "km": 6.7,
+      "elev": 1764
+    },
+    {
+      "km": 7.5,
+      "elev": 1712
+    },
+    {
+      "km": 8.4,
+      "elev": 1647
+    },
+    {
+      "km": 9.3,
+      "elev": 1576
+    },
+    {
+      "km": 10.1,
+      "elev": 1495
+    },
+    {
+      "km": 11,
+      "elev": 1445
+    },
+    {
+      "km": 11.1,
+      "elev": 1441
+    },
+    {
+      "km": 11.2,
+      "elev": 1451
+    }
+  ]
+}

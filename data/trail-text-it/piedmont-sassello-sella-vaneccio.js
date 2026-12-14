@@ -1,0 +1,16 @@
+// piedmont-sassello-sella-vaneccio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 622 from Sassello up through the woods past Oratorio di San Defendente, Alpe Sulidot, Oro del Volta and Alpe Pontine to Sella Vaneccio, and back the same way": "il sentiero 622 da Sassello nel bosco passando per Oratorio di San Defendente, Alpe Sulidot, Oro del Volta e Alpe Pontine fino alla Sella Vaneccio, e ritorno per la stessa via",
+  "Waymarked path 622 from Sassello up through the woods past Oratorio di San Defendente, Alpe Sulidot, Oro del Volta and Alpe Pontine to Sella Vaneccio, and back the same way: 12.2 km there and back with 724 m of climb, about 5 h 25.": "Il sentiero 622 da Sassello nel bosco passando per Oratorio di San Defendente, Alpe Sulidot, Oro del Volta e Alpe Pontine fino alla Sella Vaneccio, e ritorno per la stessa via: 12,2 km andata e ritorno con 724 m di dislivello, circa 5 h 25.",
+  "Start at Sassello: 6.1 km and about 594 m up to Sella Vaneccio, then the same way back, about 5 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Sassello: 6,1 km e circa 594 m di salita fino alla Sella Vaneccio, poi ritorno per la stessa via, circa 5 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 12.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 12,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Sassello, Varallo, where waymarked path 622 starts": "Sassello, Varallo, dove parte il sentiero 622",
+  "Route map of Sella Vaneccio from Sassello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sassello alla Sella Vaneccio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Sassello (Varallo), at about 820 m. The red and white signs for waymarked path 622 start here.": "Parti da Sassello (Varallo), a circa 820 m. Qui partono i segnavia bianco-rossi del sentiero 622.",
+  "Follow the signs for waymarked path 622 past Oratorio di San Defendente, Alpe Sulidot, Oro del Volta and Alpe Pontine to Sella Vaneccio. Come back the same way.": "Segui i segnavia del sentiero 622 passando per Oratorio di San Defendente, Alpe Sulidot, Oro del Volta e Alpe Pontine fino alla Sella Vaneccio. Torna per la stessa via.",
+  "Waymarked path 622 signs at Sassello; Oratorio di San Defendente; Alpe Sulidot; Oro del Volta; Alpe Pontine; Sella Vaneccio; back the same way.": "Segnavia del sentiero 622 a Sassello; Oratorio di San Defendente; Alpe Sulidot; Oro del Volta; Alpe Pontine; Sella Vaneccio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

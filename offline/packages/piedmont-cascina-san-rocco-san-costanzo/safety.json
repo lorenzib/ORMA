@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-san-rocco-san-costanzo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 309,
+    "highestPointM": 919,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.358019,
+    "lng": 7.46946,
+    "label": "Cascina San Rocco, Vignolo, where waymarked path R51 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Costanzo from Cascina San Rocco": "Dalla Cascina San Rocco a San Costanzo",
+    "Cascina San Rocco, Vignolo, where waymarked path R51 starts": "Cascina San Rocco, Vignolo, dove parte il sentiero R51",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

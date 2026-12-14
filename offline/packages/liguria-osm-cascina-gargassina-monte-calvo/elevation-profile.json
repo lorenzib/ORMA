@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cascina-gargassina-monte-calvo",
+  "distanceKm": 10.2,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 326
+    },
+    {
+      "km": 0.8,
+      "elev": 409
+    },
+    {
+      "km": 1.5,
+      "elev": 455
+    },
+    {
+      "km": 2.3,
+      "elev": 509
+    },
+    {
+      "km": 3.1,
+      "elev": 556
+    },
+    {
+      "km": 3.9,
+      "elev": 649
+    },
+    {
+      "km": 4.6,
+      "elev": 691
+    },
+    {
+      "km": 5.2,
+      "elev": 696
+    },
+    {
+      "km": 5.3,
+      "elev": 692
+    },
+    {
+      "km": 6,
+      "elev": 663
+    },
+    {
+      "km": 6.8,
+      "elev": 587
+    },
+    {
+      "km": 7.6,
+      "elev": 542
+    },
+    {
+      "km": 8.4,
+      "elev": 470
+    },
+    {
+      "km": 9.1,
+      "elev": 418
+    },
+    {
+      "km": 9.9,
+      "elev": 348
+    },
+    {
+      "km": 10.2,
+      "elev": 326
+    }
+  ]
+}
