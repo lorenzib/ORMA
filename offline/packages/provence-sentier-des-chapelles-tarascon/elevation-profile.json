@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-des-chapelles-tarascon",
+  "distanceKm": 14.4,
+  "ascentM": 406,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 16
+    },
+    {
+      "km": 1.1,
+      "elev": 53
+    },
+    {
+      "km": 2.2,
+      "elev": 49
+    },
+    {
+      "km": 3.3,
+      "elev": 115
+    },
+    {
+      "km": 4.4,
+      "elev": 178
+    },
+    {
+      "km": 5.5,
+      "elev": 163
+    },
+    {
+      "km": 6.4,
+      "elev": 116
+    },
+    {
+      "km": 7.5,
+      "elev": 102
+    },
+    {
+      "km": 8.6,
+      "elev": 185
+    },
+    {
+      "km": 9,
+      "elev": 200
+    },
+    {
+      "km": 9.7,
+      "elev": 168
+    },
+    {
+      "km": 10.8,
+      "elev": 131
+    },
+    {
+      "km": 11.9,
+      "elev": 91
+    },
+    {
+      "km": 13,
+      "elev": 105
+    },
+    {
+      "km": 14.1,
+      "elev": 44
+    },
+    {
+      "km": 14.4,
+      "elev": 16
+    }
+  ]
+}

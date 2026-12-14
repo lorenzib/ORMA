@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-dell-acqua-ca-san-marco",
+  "distanceKm": 5.8,
+  "ascentM": 449,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1301
+    },
+    {
+      "km": 0.2,
+      "elev": 1294
+    },
+    {
+      "km": 0.5,
+      "elev": 1348
+    },
+    {
+      "km": 0.9,
+      "elev": 1434
+    },
+    {
+      "km": 1.3,
+      "elev": 1519
+    },
+    {
+      "km": 1.8,
+      "elev": 1601
+    },
+    {
+      "km": 2.2,
+      "elev": 1663
+    },
+    {
+      "km": 2.6,
+      "elev": 1721
+    },
+    {
+      "km": 2.9,
+      "elev": 1756
+    },
+    {
+      "km": 3,
+      "elev": 1745
+    },
+    {
+      "km": 3.4,
+      "elev": 1678
+    },
+    {
+      "km": 3.9,
+      "elev": 1629
+    },
+    {
+      "km": 4.3,
+      "elev": 1539
+    },
+    {
+      "km": 4.8,
+      "elev": 1452
+    },
+    {
+      "km": 5.2,
+      "elev": 1385
+    },
+    {
+      "km": 5.7,
+      "elev": 1298
+    },
+    {
+      "km": 5.8,
+      "elev": 1301
+    }
+  ]
+}

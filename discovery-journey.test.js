@@ -15,19 +15,47 @@ describe('UX-01 canonical discovery integration', () => {
     expect(controller).toContain('window.location.href = browseHref()');
   });
 
-  test('Browse owns URL restoration and returns trail users to that exact state', () => {
-    const browse = source('browse-trails.html');
+  // One Explore screen (owner, 11 Dec 2026): the Trails page is retired. The
+  // address the homepage and every old link build still names it; the page
+  // forwards to the list with the same state, and the list reads it once.
+  test('a discovery link reaches the one list with its state intact', () => {
+    const vm = require('vm');
+    const state = require('./discovery-state.js');
+    const href = state.browseHref({ search:'lago', distance:'u5', water:true, theme:'winter-walks' });
+    const [file, query = ''] = href.split('?');
+    expect(file).toBe('browse-trails.html');
 
-    expect(browse).toContain('DoloPawsDiscoveryState.normalize(urlParams)');
-    expect(browse).toContain('DoloPawsDiscoveryState.browseHref(state)');
-    expect(browse).toContain('&from=${encodeURIComponent(browseStateTarget())}');
-    expect(browse).toContain('id="browseTerrain"');
-    expect(browse).toContain('id="browseHeat"');
-    expect(browse).toContain('id="browseExposure"');
-    expect(browse).toContain('id="browseAccess"');
-    expect(browse).not.toContain('id="browseVerification"');
-    expect(browse).toContain('Water point listed');
-    expect(browse).toContain('diagnoseZero(trails, currentFilterState(), filterOptions())');
+    const forwarding = (source('browse-trails.html').match(/<script>([\s\S]*?)<\/script>/) || [])[1];
+    let target = null;
+    const window = { location:{ pathname:'/' + file, search:query ? '?' + query : '', replace:url => { target = url; } } };
+    vm.runInNewContext(forwarding, { window, URLSearchParams });
+    expect(target.startsWith('./?view=explore&')).toBe(true);
+
+    // What the list is handed normalises to what the link was built from.
+    const sent = new URLSearchParams(target.split('?')[1]);
+    const arrived = state.normalize(sent);
+    const asked = state.normalize(new URLSearchParams(query));
+    expect(arrived).toEqual(asked);
+    expect(arrived.search).toBe('lago');
+    expect(arrived.distance).toBe('u5');
+    expect(arrived.water).toBe(true);
+    expect(arrived.theme).toBe('winter-walks');
+  });
+
+  test('the list reads that state through the shared reader and applies it', () => {
+    const list = source('script.js');
+    const start = list.indexOf('(function liReadAddressState(){');
+    expect(start).toBeGreaterThan(-1);
+    const reader = list.slice(start, list.indexOf('})();', start));
+    expect(reader).toContain('window.DoloPawsDiscoveryState');
+    expect(reader).toContain('reader.normalize(params)');
+    expect(reader).toContain('if(state.search) liQuery = state.search;');
+    expect(reader).toContain('if(state.water) liFilters.water = true;');
+    expect(reader).toContain('if(state.theme) liTheme = state.theme;');
+    // A filtered link shows the whole answer, not the top picks.
+    expect(reader).toContain('showFullList = true;');
+    const homepage = source('index.html');
+    expect(homepage.indexOf('<script src="discovery-state.js')).toBeLessThan(homepage.indexOf('<script src="script.js'));
   });
 
   test('Collections opens dedicated editorial pages instead of Browse filters', () => {

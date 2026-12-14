@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ogne-bosco-blu-pozze-val-sorda",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 561,
+    "highestPointM": 1427,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.940248,
+    "lng": 10.176128,
+    "label": "Ogne Bosco Blu, Borno, where waymarked path 105 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pozze Val Sorda from Ogne Bosco Blu": "Da Ogne Bosco Blu a Pozze Val Sorda",
+    "Ogne Bosco Blu, Borno, where waymarked path 105 starts": "Ogne Bosco Blu, Borno, dove parte il sentiero 105",
+    "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T14:00:47.395Z",
+  "generatedAt": "2026-12-14T12:19:56.286Z",
   "regions": {
     "dolomites": {
       "trailCount": 607,
@@ -1534,8 +1534,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 102,
-      "trails": "data/regions/tyrol-trails.js?v=1de927e316d8",
+      "trailCount": 100,
+      "trails": "data/regions/tyrol-trails.js?v=fc0cba5e99cc",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -1636,9 +1636,7 @@
         "wildschoenau-hoesljoch-holzalm-runde": "data/trail-details/wildschoenau-hoesljoch-holzalm-runde.js?v=4c5dea16f021",
         "wildschoenau-eisstein-sonnberg-runde": "data/trail-details/wildschoenau-eisstein-sonnberg-runde.js?v=e7193457cba1",
         "wildschoenau-kragenjoch-runde": "data/trail-details/wildschoenau-kragenjoch-runde.js?v=7ed67d005c29",
-        "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e",
-        "osttirol-porzehuette-klapfsee": "data/trail-details/osttirol-porzehuette-klapfsee.js?v=971422983dbd",
-        "osttirol-lucknerhuette-glocknerwinkel": "data/trail-details/osttirol-lucknerhuette-glocknerwinkel.js?v=4b5e7801eb21"
+        "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -3450,8 +3448,6 @@
     "wildschoenau-eisstein-sonnberg-runde": "tyrol",
     "wildschoenau-kragenjoch-runde": "tyrol",
     "kitzbuehel-lebenberg-runde": "tyrol",
-    "osttirol-porzehuette-klapfsee": "tyrol",
-    "osttirol-lucknerhuette-glocknerwinkel": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -5438,8 +5434,6 @@
     "emilia-123-segavecchia-sboccata-dei-bagnadori": "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori",
     "emilia-129a-vidiciatico-croce-dei-colli": "vidiciatico-sentiero-129a-croce-dei-colli",
     "emilia-133-granaglione-monte-granaglione": "alto-reno-terme-granaglione-sentiero-133",
-    "osttirol-porzehuette-klapfsee": "wanderung-porzehuette-ueber-fahrweg-1942m",
-    "osttirol-lucknerhuette-glocknerwinkel": "wanderung-zur-lucknerhuette-2241m",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -7205,8 +7199,6 @@
     "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori": "emilia-123-segavecchia-sboccata-dei-bagnadori",
     "vidiciatico-sentiero-129a-croce-dei-colli": "emilia-129a-vidiciatico-croce-dei-colli",
     "alto-reno-terme-granaglione-sentiero-133": "emilia-133-granaglione-monte-granaglione",
-    "wanderung-porzehuette-ueber-fahrweg-1942m": "osttirol-porzehuette-klapfsee",
-    "wanderung-zur-lucknerhuette-2241m": "osttirol-lucknerhuette-glocknerwinkel",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

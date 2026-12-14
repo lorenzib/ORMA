@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ballabio-sass-quader",
+  "distanceKm": 3.3,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 641
+    },
+    {
+      "km": 0.3,
+      "elev": 652
+    },
+    {
+      "km": 0.5,
+      "elev": 690
+    },
+    {
+      "km": 0.8,
+      "elev": 745
+    },
+    {
+      "km": 1,
+      "elev": 793
+    },
+    {
+      "km": 1.3,
+      "elev": 775
+    },
+    {
+      "km": 1.5,
+      "elev": 801
+    },
+    {
+      "km": 1.6,
+      "elev": 840
+    },
+    {
+      "km": 1.8,
+      "elev": 810
+    },
+    {
+      "km": 2,
+      "elev": 768
+    },
+    {
+      "km": 2.3,
+      "elev": 800
+    },
+    {
+      "km": 2.5,
+      "elev": 759
+    },
+    {
+      "km": 2.8,
+      "elev": 697
+    },
+    {
+      "km": 3,
+      "elev": 658
+    },
+    {
+      "km": 3.2,
+      "elev": 637
+    },
+    {
+      "km": 3.3,
+      "elev": 639
+    }
+  ]
+}

@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Prappernitze above Thurn (bus stop Thurn Rottmann): 4.1 km there and back with 260 m of climb, about 2 h 30. The board’s best season is May to September.": "Parti da Prappernitze sopra Thurn (fermata dell’autobus Thurn Rottmann): 4,1 km andata e ritorno con 260 m di dislivello, circa 2 h 30. La stagione migliore secondo l’ente turistico va da maggio a settembre.",
   "Forest tracks on the slope can be used by farm and forestry vehicles: keep your dog close": "Le strade forestali sul versante possono essere usate da mezzi agricoli e forestali: tieni il cane vicino",
   "Meadows near the hamlets may be grazed in summer: keep your dog on a short lead by the cattle": "D’estate i prati vicino ai masi possono essere pascolati: tieni il cane al guinzaglio corto vicino al bestiame",
-  "Forest tracks and a short path": "Strade forestali e un breve sentiero",
+  "Forest tracks and a short path": "Piste forestali e un breve sentiero",
   "Prappernitze above Thurn (bus stop Thurn Rottmann)": "Prappernitze sopra Thurn (fermata dell’autobus Thurn Rottmann)",
   "A huge, tall linden tree in full leaf beside the white wall of a small church with a pointed window, with wooden benches on a grassy terrace": "Un enorme e alto tiglio in piena foglia accanto al muro bianco di una piccola chiesa con una finestra a sesto acuto, con panche di legno su un terrazzo erboso",
   "Mostly shaded: the tracks climb through the wood above Thurn; the terrace at St. Helena is in the shade of the great linden.": "Quasi tutto all’ombra: le strade salgono nel bosco sopra Thurn; il terrazzo di Sant’Elena è all’ombra del grande tiglio.",

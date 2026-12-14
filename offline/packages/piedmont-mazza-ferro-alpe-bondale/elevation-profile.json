@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mazza-ferro-alpe-bondale",
+  "distanceKm": 5.9,
+  "ascentM": 245,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 875
+    },
+    {
+      "km": 0.5,
+      "elev": 906
+    },
+    {
+      "km": 0.9,
+      "elev": 938
+    },
+    {
+      "km": 1.4,
+      "elev": 925
+    },
+    {
+      "km": 1.8,
+      "elev": 931
+    },
+    {
+      "km": 1.9,
+      "elev": 949
+    },
+    {
+      "km": 2.2,
+      "elev": 905
+    },
+    {
+      "km": 2.5,
+      "elev": 850
+    },
+    {
+      "km": 2.7,
+      "elev": 871
+    },
+    {
+      "km": 3.1,
+      "elev": 889
+    },
+    {
+      "km": 3.5,
+      "elev": 873
+    },
+    {
+      "km": 4,
+      "elev": 935
+    },
+    {
+      "km": 4.4,
+      "elev": 937
+    },
+    {
+      "km": 4.9,
+      "elev": 935
+    },
+    {
+      "km": 5.3,
+      "elev": 897
+    },
+    {
+      "km": 5.8,
+      "elev": 883
+    },
+    {
+      "km": 5.9,
+      "elev": 875
+    }
+  ]
+}

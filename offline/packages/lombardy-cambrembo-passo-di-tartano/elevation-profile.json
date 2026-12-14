@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cambrembo-passo-di-tartano",
+  "distanceKm": 4.7,
+  "ascentM": 402,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1464
+    },
+    {
+      "km": 0.4,
+      "elev": 1482
+    },
+    {
+      "km": 0.7,
+      "elev": 1530
+    },
+    {
+      "km": 1.1,
+      "elev": 1589
+    },
+    {
+      "km": 1.5,
+      "elev": 1667
+    },
+    {
+      "km": 1.8,
+      "elev": 1752
+    },
+    {
+      "km": 2.2,
+      "elev": 1834
+    },
+    {
+      "km": 2.4,
+      "elev": 1874
+    },
+    {
+      "km": 2.5,
+      "elev": 1857
+    },
+    {
+      "km": 2.8,
+      "elev": 1764
+    },
+    {
+      "km": 3.2,
+      "elev": 1675
+    },
+    {
+      "km": 3.5,
+      "elev": 1610
+    },
+    {
+      "km": 3.9,
+      "elev": 1551
+    },
+    {
+      "km": 4.2,
+      "elev": 1487
+    },
+    {
+      "km": 4.6,
+      "elev": 1467
+    },
+    {
+      "km": 4.7,
+      "elev": 1464
+    }
+  ]
+}

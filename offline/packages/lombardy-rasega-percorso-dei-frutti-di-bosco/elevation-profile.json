@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rasega-percorso-dei-frutti-di-bosco",
+  "distanceKm": 3.2,
+  "ascentM": 138,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.3,
+      "elev": 861
+    },
+    {
+      "km": 0.5,
+      "elev": 865
+    },
+    {
+      "km": 0.8,
+      "elev": 874
+    },
+    {
+      "km": 1,
+      "elev": 882
+    },
+    {
+      "km": 1.2,
+      "elev": 906
+    },
+    {
+      "km": 1.5,
+      "elev": 960
+    },
+    {
+      "km": 1.7,
+      "elev": 951
+    },
+    {
+      "km": 2,
+      "elev": 966
+    },
+    {
+      "km": 2.2,
+      "elev": 968
+    },
+    {
+      "km": 2.4,
+      "elev": 956
+    },
+    {
+      "km": 2.7,
+      "elev": 921
+    },
+    {
+      "km": 2.9,
+      "elev": 889
+    },
+    {
+      "km": 3.2,
+      "elev": 867
+    }
+  ]
+}

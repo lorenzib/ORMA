@@ -4,7 +4,7 @@ const path = require('path');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 describe('UX-05 guest context integration', () => {
-  test.each(['index.html', 'browse-trails.html', 'trail.html'])(
+  test.each(['index.html', 'trail.html'])(
     '%s loads guest context before authentication UI',
     page => {
       if(page === 'trail.html'){

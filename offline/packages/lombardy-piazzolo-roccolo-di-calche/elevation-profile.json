@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazzolo-roccolo-di-calche",
+  "distanceKm": 4.6,
+  "ascentM": 514,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.4,
+      "elev": 808
+    },
+    {
+      "km": 0.7,
+      "elev": 869
+    },
+    {
+      "km": 1.1,
+      "elev": 950
+    },
+    {
+      "km": 1.4,
+      "elev": 993
+    },
+    {
+      "km": 1.8,
+      "elev": 1107
+    },
+    {
+      "km": 2.1,
+      "elev": 1181
+    },
+    {
+      "km": 2.3,
+      "elev": 1233
+    },
+    {
+      "km": 2.4,
+      "elev": 1214
+    },
+    {
+      "km": 2.7,
+      "elev": 1102
+    },
+    {
+      "km": 3.1,
+      "elev": 1024
+    },
+    {
+      "km": 3.4,
+      "elev": 982
+    },
+    {
+      "km": 3.8,
+      "elev": 901
+    },
+    {
+      "km": 4.1,
+      "elev": 823
+    },
+    {
+      "km": 4.5,
+      "elev": 732
+    },
+    {
+      "km": 4.6,
+      "elev": 719
+    }
+  ]
+}

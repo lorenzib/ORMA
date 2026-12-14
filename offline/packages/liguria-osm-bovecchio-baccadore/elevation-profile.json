@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bovecchio-baccadore",
+  "distanceKm": 5.8,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 364
+    },
+    {
+      "km": 0.4,
+      "elev": 346
+    },
+    {
+      "km": 0.9,
+      "elev": 378
+    },
+    {
+      "km": 1.3,
+      "elev": 416
+    },
+    {
+      "km": 1.8,
+      "elev": 468
+    },
+    {
+      "km": 2.2,
+      "elev": 528
+    },
+    {
+      "km": 2.6,
+      "elev": 520
+    },
+    {
+      "km": 3,
+      "elev": 516
+    },
+    {
+      "km": 3.4,
+      "elev": 511
+    },
+    {
+      "km": 3.7,
+      "elev": 540
+    },
+    {
+      "km": 3.9,
+      "elev": 512
+    },
+    {
+      "km": 4.3,
+      "elev": 425
+    },
+    {
+      "km": 4.8,
+      "elev": 384
+    },
+    {
+      "km": 5.2,
+      "elev": 356
+    },
+    {
+      "km": 5.6,
+      "elev": 365
+    },
+    {
+      "km": 5.8,
+      "elev": 364
+    }
+  ]
+}

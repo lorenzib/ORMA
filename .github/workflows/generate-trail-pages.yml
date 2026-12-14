@@ -21,6 +21,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write          # the helper opens one reminder issue when it cannot open the PR
 
 jobs:
   generate-pages:
@@ -44,6 +45,7 @@ jobs:
       - name: Commit generated pages
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
         run: |
           git config user.name "dolopaws-bot"
           git config user.email "actions@github.com"
@@ -67,6 +69,12 @@ jobs:
           git checkout -b "$branch"
           git commit -m "Regenerate static trail pages and sitemap"
           git push origin "$branch"
-          gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" \
-            --title "Regenerate static trail pages and sitemap" \
-            --body "Static trail pages and the sitemap regenerated from current source data. Opened automatically because main requires a reviewed pull request."
+          # Actions may not open pull requests in this repository (owner, 30 Nov
+          # 2026): the shared helper opens it with ORMA_PR_TOKEN, or leaves one
+          # reminder issue when it cannot.
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "Regenerate static trail pages and sitemap" "Static trail pages and the sitemap regenerated from current source data. Opened automatically because main requires a reviewed pull request.")"
+          if [ -n "$pr" ]; then
+            echo "Opened pull request #${pr}."
+          else
+            echo "The branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
+          fi

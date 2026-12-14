@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "iseo-sarnico-croce-predore",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.6,
+    "ascentM": 756,
+    "highestPointM": 952,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 45.670886,
+    "lng": 9.96263,
+    "label": "Via Faletto by the post office in Sarnico, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.8 km each way of path 701 is mountain path (T2 on OSM): keep your dog close on the steep, stony stretches on the way down.",
+    "A long day: 11.6 km and 756 m up and down in all. Turn back at the Colle Cambline if your dog tires.",
+    "The first stretch climbs on lanes in Sarnico and crosses a road at La Forcella: keep your dog on the lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sarnico to the Croce di Predore by path 701": "Da Sarnico alla Croce di Predore per il sentiero 701",
+    "Via Faletto by the post office in Sarnico, the published start": "Via Faletto vicino alle Poste di Sarnico, la partenza indicata",
+    "About 1.8 km each way of path 701 is mountain path (T2 on OSM): keep your dog close on the steep, stony stretches on the way down.": "Circa 1,8 km per senso del sentiero 701 è sentiero di montagna (T2 su OSM): tieni il cane vicino sui tratti ripidi e sassosi in discesa.",
+    "A long day: 11.6 km and 756 m up and down in all. Turn back at the Colle Cambline if your dog tires.": "Una giornata lunga: 11,6 km e 756 m di salita e discesa in tutto. Torna indietro al Colle Cambline se il cane si stanca.",
+    "The first stretch climbs on lanes in Sarnico and crosses a road at La Forcella: keep your dog on the lead there.": "Il primo tratto sale sulle stradine di Sarnico e attraversa una strada alla Forcella: lì tieni il cane al guinzaglio."
+  }
+}

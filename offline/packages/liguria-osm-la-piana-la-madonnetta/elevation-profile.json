@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-la-piana-la-madonnetta",
+  "distanceKm": 4,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 181
+    },
+    {
+      "km": 0.1,
+      "elev": 175
+    },
+    {
+      "km": 0.3,
+      "elev": 181
+    },
+    {
+      "km": 0.6,
+      "elev": 217
+    },
+    {
+      "km": 0.9,
+      "elev": 244
+    },
+    {
+      "km": 1.2,
+      "elev": 239
+    },
+    {
+      "km": 1.5,
+      "elev": 266
+    },
+    {
+      "km": 1.8,
+      "elev": 284
+    },
+    {
+      "km": 1.9,
+      "elev": 306
+    },
+    {
+      "km": 2.1,
+      "elev": 305
+    },
+    {
+      "km": 2.4,
+      "elev": 254
+    },
+    {
+      "km": 2.7,
+      "elev": 270
+    },
+    {
+      "km": 3,
+      "elev": 244
+    },
+    {
+      "km": 3.3,
+      "elev": 234
+    },
+    {
+      "km": 3.6,
+      "elev": 188
+    },
+    {
+      "km": 3.9,
+      "elev": 176
+    },
+    {
+      "km": 4,
+      "elev": 181
+    }
+  ]
+}

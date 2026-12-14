@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-campsirago-crosaccia",
+  "distanceKm": 2.9,
+  "ascentM": 111,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 685
+    },
+    {
+      "km": 0.3,
+      "elev": 678
+    },
+    {
+      "km": 0.5,
+      "elev": 676
+    },
+    {
+      "km": 0.7,
+      "elev": 684
+    },
+    {
+      "km": 0.9,
+      "elev": 674
+    },
+    {
+      "km": 1.1,
+      "elev": 667
+    },
+    {
+      "km": 1.3,
+      "elev": 629
+    },
+    {
+      "km": 1.4,
+      "elev": 601
+    },
+    {
+      "km": 1.5,
+      "elev": 620
+    },
+    {
+      "km": 1.7,
+      "elev": 660
+    },
+    {
+      "km": 2,
+      "elev": 674
+    },
+    {
+      "km": 2.2,
+      "elev": 684
+    },
+    {
+      "km": 2.3,
+      "elev": 689
+    },
+    {
+      "km": 2.4,
+      "elev": 677
+    },
+    {
+      "km": 2.6,
+      "elev": 678
+    },
+    {
+      "km": 2.8,
+      "elev": 681
+    },
+    {
+      "km": 2.9,
+      "elev": 685
+    }
+  ]
+}

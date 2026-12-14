@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-al-mare-costa-dell-omo",
+  "distanceKm": 10.7,
+  "ascentM": 495,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 14
+    },
+    {
+      "km": 0.8,
+      "elev": 68
+    },
+    {
+      "km": 1.6,
+      "elev": 126
+    },
+    {
+      "km": 2.5,
+      "elev": 140
+    },
+    {
+      "km": 3.3,
+      "elev": 250
+    },
+    {
+      "km": 4.1,
+      "elev": 320
+    },
+    {
+      "km": 4.8,
+      "elev": 350
+    },
+    {
+      "km": 5.2,
+      "elev": 389
+    },
+    {
+      "km": 5.6,
+      "elev": 380
+    },
+    {
+      "km": 6.4,
+      "elev": 370
+    },
+    {
+      "km": 7.2,
+      "elev": 259
+    },
+    {
+      "km": 8,
+      "elev": 195
+    },
+    {
+      "km": 8.9,
+      "elev": 100
+    },
+    {
+      "km": 9.6,
+      "elev": 113
+    },
+    {
+      "km": 10.5,
+      "elev": 35
+    },
+    {
+      "km": 10.7,
+      "elev": 14
+    }
+  ]
+}
