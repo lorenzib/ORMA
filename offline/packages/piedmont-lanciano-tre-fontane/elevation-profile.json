@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lanciano-tre-fontane",
+  "distanceKm": 3.6,
+  "ascentM": 111,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 611
+    },
+    {
+      "km": 0.3,
+      "elev": 644
+    },
+    {
+      "km": 0.6,
+      "elev": 642
+    },
+    {
+      "km": 0.8,
+      "elev": 657
+    },
+    {
+      "km": 1.1,
+      "elev": 659
+    },
+    {
+      "km": 1.4,
+      "elev": 661
+    },
+    {
+      "km": 1.6,
+      "elev": 663
+    },
+    {
+      "km": 1.8,
+      "elev": 676
+    },
+    {
+      "km": 1.9,
+      "elev": 665
+    },
+    {
+      "km": 2.1,
+      "elev": 656
+    },
+    {
+      "km": 2.4,
+      "elev": 658
+    },
+    {
+      "km": 2.7,
+      "elev": 657
+    },
+    {
+      "km": 3,
+      "elev": 651
+    },
+    {
+      "km": 3.2,
+      "elev": 650
+    },
+    {
+      "km": 3.5,
+      "elev": 625
+    },
+    {
+      "km": 3.6,
+      "elev": 611
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asmara-santuario-di-san-giovanni-d-andorno",
+  "distanceKm": 3.2,
+  "ascentM": 246,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 758
+    },
+    {
+      "km": 0.2,
+      "elev": 791
+    },
+    {
+      "km": 0.5,
+      "elev": 826
+    },
+    {
+      "km": 0.7,
+      "elev": 856
+    },
+    {
+      "km": 1,
+      "elev": 892
+    },
+    {
+      "km": 1.2,
+      "elev": 948
+    },
+    {
+      "km": 1.5,
+      "elev": 993
+    },
+    {
+      "km": 1.6,
+      "elev": 1013
+    },
+    {
+      "km": 1.7,
+      "elev": 1000
+    },
+    {
+      "km": 1.9,
+      "elev": 952
+    },
+    {
+      "km": 2.2,
+      "elev": 899
+    },
+    {
+      "km": 2.4,
+      "elev": 862
+    },
+    {
+      "km": 2.7,
+      "elev": 823
+    },
+    {
+      "km": 2.9,
+      "elev": 794
+    },
+    {
+      "km": 3.1,
+      "elev": 760
+    },
+    {
+      "km": 3.2,
+      "elev": 758
+    }
+  ]
+}

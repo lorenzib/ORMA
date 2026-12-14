@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-hoesljoch-holzalm-runde",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 407,
+    "highestPointM": 1544,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 48
+  },
+  "trailhead": {
+    "lat": 47.422974,
+    "lng": 11.970074,
+    "label": "The Klinglerhof car park in Hinterthierbach, at the head of the Wildschönau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 740 m of the walk is the Kupfersteig, a narrow mountain path below the Gratlspitz (graded T2): wear proper shoes and keep your dog close.",
+    "Cattle graze the alm meadows round the Hösljoch and the Holzalm in summer: keep your dog on a short lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Hösljoch and the Brixlegger Holzalm from Hinterthierbach": "Giro dello Hösljoch e della Brixlegger Holzalm da Hinterthierbach",
+    "The Klinglerhof car park in Hinterthierbach, at the head of the Wildschönau": "Il parcheggio del Klinglerhof a Hinterthierbach, in fondo alla Wildschönau",
+    "About 740 m of the walk is the Kupfersteig, a narrow mountain path below the Gratlspitz (graded T2): wear proper shoes and keep your dog close.": "Circa 740 m del giro sono il Kupfersteig, uno stretto sentiero di montagna sotto il Gratlspitz (T2): porta scarpe adatte e tieni il cane vicino.",
+    "Cattle graze the alm meadows round the Hösljoch and the Holzalm in summer: keep your dog on a short lead and give the herd room.": "D’estate il bestiame pascola sui prati attorno allo Hösljoch e alla Holzalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

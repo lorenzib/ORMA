@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-el-dryz-del-lyn-cumulo",
+  "distanceKm": 6,
+  "ascentM": 633,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 328
+    },
+    {
+      "km": 0.5,
+      "elev": 453
+    },
+    {
+      "km": 0.9,
+      "elev": 556
+    },
+    {
+      "km": 1.4,
+      "elev": 643
+    },
+    {
+      "km": 1.8,
+      "elev": 733
+    },
+    {
+      "km": 2.3,
+      "elev": 813
+    },
+    {
+      "km": 2.7,
+      "elev": 919
+    },
+    {
+      "km": 3,
+      "elev": 961
+    },
+    {
+      "km": 3.1,
+      "elev": 937
+    },
+    {
+      "km": 3.6,
+      "elev": 842
+    },
+    {
+      "km": 4,
+      "elev": 766
+    },
+    {
+      "km": 4.5,
+      "elev": 671
+    },
+    {
+      "km": 4.9,
+      "elev": 572
+    },
+    {
+      "km": 5.4,
+      "elev": 483
+    },
+    {
+      "km": 5.8,
+      "elev": 367
+    },
+    {
+      "km": 6,
+      "elev": 328
+    }
+  ]
+}

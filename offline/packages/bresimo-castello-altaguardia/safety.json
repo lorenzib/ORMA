@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-castello-altaguardia",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 250,
+    "highestPointM": 1341,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.415319,
+    "lng": 10.98564,
+    "label": "The sanctuary of Baselga di Bresimo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4154835,
+      "lng": 10.9858725,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4157211,
+      "lng": 10.9857782,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4180979,
+      "lng": 10.9824274,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4172843,
+      "lng": 10.9791961,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The castle stands on a rocky spur with old walls and drops: keep your dog on a lead round the ruins.",
+    "The forest road is also used by farm and forestry vehicles: keep your dog close when one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Bresimo to the Castello d’Altaguardia": "Da Bresimo al panoramico Castello d’Altaguardia",
+    "The sanctuary of Baselga di Bresimo, the published start": "Il santuario di Baselga di Bresimo, la partenza ufficiale",
+    "The castle stands on a rocky spur with old walls and drops: keep your dog on a lead round the ruins.": "Il castello sorge su uno sperone roccioso con vecchie mura e salti: tieni il cane al guinzaglio intorno ai ruderi.",
+    "The forest road is also used by farm and forestry vehicles: keep your dog close when one comes.": "La strada forestale è usata anche da mezzi agricoli e forestali: tieni il cane vicino quando ne arriva uno."
+  }
+}
