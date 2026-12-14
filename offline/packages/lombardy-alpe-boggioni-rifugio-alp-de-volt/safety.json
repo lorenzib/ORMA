@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-boggioni-rifugio-alp-de-volt",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 267,
+    "highestPointM": 1565,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.00841,
+    "lng": 9.167691,
+    "label": "Alpe Boggioni, Tremezzina, where waymarked path 872B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Alp de Volt from Alpe Boggioni": "Dall’Alpe Boggioni al Rifugio Alp de Volt",
+    "Alpe Boggioni, Tremezzina, where waymarked path 872B starts": "Alpe Boggioni, Tremezzina, dove parte il sentiero 872B",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

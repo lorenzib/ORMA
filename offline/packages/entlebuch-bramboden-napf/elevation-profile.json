@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-bramboden-napf",
+  "distanceKm": 14,
+  "ascentM": 414,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1029
+    },
+    {
+      "km": 1.1,
+      "elev": 1111
+    },
+    {
+      "km": 2.1,
+      "elev": 1194
+    },
+    {
+      "km": 3.2,
+      "elev": 1216
+    },
+    {
+      "km": 4.3,
+      "elev": 1235
+    },
+    {
+      "km": 5.3,
+      "elev": 1227
+    },
+    {
+      "km": 6.4,
+      "elev": 1348
+    },
+    {
+      "km": 7.1,
+      "elev": 1395
+    },
+    {
+      "km": 7.3,
+      "elev": 1346
+    },
+    {
+      "km": 8.3,
+      "elev": 1287
+    },
+    {
+      "km": 9.4,
+      "elev": 1224
+    },
+    {
+      "km": 10.4,
+      "elev": 1252
+    },
+    {
+      "km": 11.5,
+      "elev": 1231
+    },
+    {
+      "km": 12.6,
+      "elev": 1166
+    },
+    {
+      "km": 13.6,
+      "elev": 1076
+    },
+    {
+      "km": 14,
+      "elev": 1029
+    }
+  ]
+}

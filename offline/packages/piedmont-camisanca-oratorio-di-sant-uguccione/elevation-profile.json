@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-camisanca-oratorio-di-sant-uguccione",
+  "distanceKm": 4.7,
+  "ascentM": 464,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 916
+    },
+    {
+      "km": 0.4,
+      "elev": 876
+    },
+    {
+      "km": 0.7,
+      "elev": 887
+    },
+    {
+      "km": 0.8,
+      "elev": 850
+    },
+    {
+      "km": 1.1,
+      "elev": 881
+    },
+    {
+      "km": 1.4,
+      "elev": 945
+    },
+    {
+      "km": 1.8,
+      "elev": 988
+    },
+    {
+      "km": 2.1,
+      "elev": 1096
+    },
+    {
+      "km": 2.3,
+      "elev": 1114
+    },
+    {
+      "km": 2.4,
+      "elev": 1097
+    },
+    {
+      "km": 2.8,
+      "elev": 1042
+    },
+    {
+      "km": 3.1,
+      "elev": 973
+    },
+    {
+      "km": 3.5,
+      "elev": 928
+    },
+    {
+      "km": 3.9,
+      "elev": 850
+    },
+    {
+      "km": 4.2,
+      "elev": 864
+    },
+    {
+      "km": 4.6,
+      "elev": 906
+    },
+    {
+      "km": 4.7,
+      "elev": 916
+    }
+  ]
+}

@@ -275,8 +275,13 @@ function compactReviewQueue(queue) {
  * up to MAX_ARTIFACT_BYTES), so the budget is three pieces' worth: about 1,050
  * reviews at their worst, and far from the store's own limit so the pass that
  * adds a review is never the pass that fails, which is how this artifact broke.
+ *
+ * 12 December 2026: the catalogue reached 1,454 lined trails at about 2.3 KB
+ * each at their worst (3.39 MB), so the budget rose to 3.5 MB, just under half
+ * the store's MAX_ARTIFACT_BYTES. That is the last raise the store allows: the
+ * next growth needs the queue in a different shape, not a bigger budget.
  */
-const QUEUE_BUDGET = 2_700_000;
+const QUEUE_BUDGET = 3_500_000;
 
 function itemBytes(item) {
   return Buffer.byteLength(JSON.stringify(item) || '', 'utf8');

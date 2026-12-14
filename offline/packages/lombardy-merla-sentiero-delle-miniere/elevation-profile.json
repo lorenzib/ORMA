@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-merla-sentiero-delle-miniere",
+  "distanceKm": 3.3,
+  "ascentM": 265,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 568
+    },
+    {
+      "km": 0.3,
+      "elev": 621
+    },
+    {
+      "km": 0.5,
+      "elev": 670
+    },
+    {
+      "km": 0.8,
+      "elev": 721
+    },
+    {
+      "km": 1,
+      "elev": 740
+    },
+    {
+      "km": 1.3,
+      "elev": 773
+    },
+    {
+      "km": 1.5,
+      "elev": 676
+    },
+    {
+      "km": 1.8,
+      "elev": 663
+    },
+    {
+      "km": 2,
+      "elev": 619
+    },
+    {
+      "km": 2.2,
+      "elev": 575
+    },
+    {
+      "km": 2.5,
+      "elev": 536
+    },
+    {
+      "km": 2.7,
+      "elev": 551
+    },
+    {
+      "km": 3,
+      "elev": 541
+    },
+    {
+      "km": 3.1,
+      "elev": 527
+    },
+    {
+      "km": 3.2,
+      "elev": 550
+    },
+    {
+      "km": 3.3,
+      "elev": 568
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-riabella-campello",
+  "distanceKm": 4.5,
+  "ascentM": 515,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 872
+    },
+    {
+      "km": 0.3,
+      "elev": 967
+    },
+    {
+      "km": 0.7,
+      "elev": 1024
+    },
+    {
+      "km": 1,
+      "elev": 1053
+    },
+    {
+      "km": 1.4,
+      "elev": 1136
+    },
+    {
+      "km": 1.7,
+      "elev": 1265
+    },
+    {
+      "km": 2.1,
+      "elev": 1372
+    },
+    {
+      "km": 2.3,
+      "elev": 1389
+    },
+    {
+      "km": 2.4,
+      "elev": 1365
+    },
+    {
+      "km": 2.7,
+      "elev": 1298
+    },
+    {
+      "km": 3.1,
+      "elev": 1157
+    },
+    {
+      "km": 3.4,
+      "elev": 1067
+    },
+    {
+      "km": 3.7,
+      "elev": 1052
+    },
+    {
+      "km": 4.1,
+      "elev": 987
+    },
+    {
+      "km": 4.4,
+      "elev": 914
+    },
+    {
+      "km": 4.5,
+      "elev": 872
+    }
+  ]
+}

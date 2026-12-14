@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rucca-cornella",
+  "distanceKm": 4.3,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 680
+    },
+    {
+      "km": 0.3,
+      "elev": 704
+    },
+    {
+      "km": 0.7,
+      "elev": 766
+    },
+    {
+      "km": 1,
+      "elev": 804
+    },
+    {
+      "km": 1.3,
+      "elev": 864
+    },
+    {
+      "km": 1.6,
+      "elev": 921
+    },
+    {
+      "km": 2,
+      "elev": 975
+    },
+    {
+      "km": 2.1,
+      "elev": 1005
+    },
+    {
+      "km": 2.2,
+      "elev": 989
+    },
+    {
+      "km": 2.5,
+      "elev": 940
+    },
+    {
+      "km": 2.9,
+      "elev": 874
+    },
+    {
+      "km": 3.2,
+      "elev": 816
+    },
+    {
+      "km": 3.5,
+      "elev": 774
+    },
+    {
+      "km": 3.8,
+      "elev": 716
+    },
+    {
+      "km": 4.2,
+      "elev": 677
+    },
+    {
+      "km": 4.3,
+      "elev": 680
+    }
+  ]
+}

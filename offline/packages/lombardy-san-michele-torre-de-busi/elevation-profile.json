@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-michele-torre-de-busi",
+  "distanceKm": 9,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 466
+    },
+    {
+      "km": 0.7,
+      "elev": 556
+    },
+    {
+      "km": 1.4,
+      "elev": 720
+    },
+    {
+      "km": 2.1,
+      "elev": 792
+    },
+    {
+      "km": 2.8,
+      "elev": 752
+    },
+    {
+      "km": 3.4,
+      "elev": 645
+    },
+    {
+      "km": 4.1,
+      "elev": 620
+    },
+    {
+      "km": 4.7,
+      "elev": 634
+    },
+    {
+      "km": 5.4,
+      "elev": 623
+    },
+    {
+      "km": 6.1,
+      "elev": 725
+    },
+    {
+      "km": 6.7,
+      "elev": 750
+    },
+    {
+      "km": 7,
+      "elev": 797
+    },
+    {
+      "km": 7.4,
+      "elev": 784
+    },
+    {
+      "km": 8.1,
+      "elev": 631
+    },
+    {
+      "km": 8.8,
+      "elev": 476
+    },
+    {
+      "km": 9,
+      "elev": 466
+    }
+  ]
+}
