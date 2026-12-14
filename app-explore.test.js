@@ -188,6 +188,11 @@ describe('the app Explore toolbar grid', () => {
     // The app hides Record a walk (#liNewWrap): the tab bar's Record replaces it.
     expect(shell).toContain('html.orma-app #liNewWrap{display:none !important;}');
     used.delete('new');
+    // The list header joins the toolbar on the computer website only
+    // (liTightenTop returns at once in the app; its rule says html:not(.orma-app)).
+    expect(editorial).toContain('html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar > .li-list-head{');
+    expect(read('script.js')).toContain("if(document.documentElement.classList.contains('orma-app')) return;");
+    used.delete('listhead');
     const rule = shell.match(/html\.orma-app body\.mhome-active #returningCustomerHomepage #liToolbar\{[^}]*grid-template-areas:([^;]+);/);
     expect(rule).not.toBeNull();
     const named = new Set(rule[1].match(/[a-z]+/g));
