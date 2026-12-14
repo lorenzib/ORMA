@@ -11441,6 +11441,286 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
+      "url": "https://www.openstreetmap.org/relation/7837924",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Novezza – Baito Novezza",
+      "quote": "Club Alpino Italiano Sezione di Verona · sentiero 652A · Novezza – Baito Novezza innesto sentiero 652",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "valdastico-osmcai-631-castelletto-di-rotzo": {
+      "url": "https://www.openstreetmap.org/relation/2769133",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pedescala – Castelletto di Rotzo",
+      "quote": "Club Alpino Italiano · sentiero 631 · Pedescala – Castelletto di Rotzo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "santorso-osmcai-457a-pra-minore": {
+      "url": "https://www.openstreetmap.org/relation/7721596",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cava di Pietra – Prà Minore",
+      "quote": "Club Alpino Italiano · sentiero 457A · Cava di Pietra (Santorso) – Prà Minore (innesto sentiero 457)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "velo-d-astico-osmcai-461a-bocca-del-lovo": {
+      "url": "https://www.openstreetmap.org/relation/7721741",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Meda di Sopra – Bocca del Lovo",
+      "quote": "Club Alpino Italiano sezione di Malo · sentiero 461A · Meda di Sopra – Bocca del Lovo - incrocio sent. n. 461",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "verona-osmcai-268-contrada-maso": {
+      "url": "https://www.openstreetmap.org/relation/10666457",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Quinzano – Contrada Maso",
+      "quote": "Club Alpino Italiano Sezione di Verona · sentiero 268 · Sentiero Girardi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "grezzana-osmcai-273-croce-di-romagnano": {
+      "url": "https://www.openstreetmap.org/relation/13468098",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tenda di Azzago – Croce di Romagnano",
+      "quote": "Club Alpino Italiano · sentiero 273 · Croce di Romagnano – Tenda di Azzago",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "recoaro-terme-osmcai-126-rifugio-la-guardia": {
+      "url": "https://www.openstreetmap.org/relation/16124442",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Staro Mille – Rifugio la Guardia",
+      "quote": "Club Alpino Italiano · sentiero 126 · rifugio La Guardia – nei pressi di Staro Mille",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "possagno-osmcai-195-castel-cesil": {
+      "url": "https://www.openstreetmap.org/relation/13946210",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tempio di Possagno – Castel Cesil",
+      "quote": "CAI Pedemontana del Grappa · sentiero 195 · Sentiero Pietro Dal Broi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "pinzolo-osmsat-307b-malga-bandalors": {
+      "url": "https://www.openstreetmap.org/relation/6432067",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Prà Rodont – Malga Bandalors",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 307B · Sentiero \"Fratelli Carlo e Aldo Tartarotti\"",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "trento-osmsat-402-monte-calisio": {
+      "url": "https://www.openstreetmap.org/relation/129334",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cognola – Monte Calisio",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 402 · Sentiero Natura Cognola - Monte Calisio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "trento-osmsat-419-passo-del-cimirlo": {
+      "url": "https://www.openstreetmap.org/relation/228016",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oltrecastello – Passo del Cimirlo",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 419 · Oltrecastello – Passo del Cimirlo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "trento-osmsat-401-monte-calisio": {
+      "url": "https://www.openstreetmap.org/relation/7009824",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Martignano – Monte Calisio",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 401 · Sentiero di Predamala",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "asiago-osmcai-830-malga-galmarara": {
+      "url": "https://www.openstreetmap.org/relation/2757209",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Malga Galmarara",
+      "quote": "CAI Asiago · sentiero 830 · Malga Galmarara – Malga Galmarara",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "foza-osmcai-860-meletta": {
+      "url": "https://www.openstreetmap.org/relation/6027019",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Cruni di Foza",
+      "quote": "Club Alpino Italiano · sentiero 860 · Foza - Meletta",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "setteville-osmcai-839-forcella-d-avien": {
+      "url": "https://www.openstreetmap.org/relation/8064312",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schievenin – Forcella d'Avien",
+      "quote": "Club Alpino Italiano Sezione di Montebelluna · sentiero 839 · Schievenin - Cava di pietra – Forcella d'Avien - innesto sentiero 843",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "setteville-osmcai-842-malga-sassuma": {
+      "url": "https://www.openstreetmap.org/relation/13797370",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Schievenin – Malga Sassumà",
+      "quote": "Club Alpino Italiano Sezione di Montebelluna · sentiero 842 · Schievenin - Palestra di roccia – Malga Sassumà - inn. sent. 847",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "sarmede-osmcai-982b-pian-della-loc": {
+      "url": "https://www.openstreetmap.org/relation/5878951",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valsalega – Pian della Loc",
+      "quote": "Club Alpino Italiano · sentiero 982B · Valsalega - da S.P. 422 – Pian della Loc - inn. sent. 982",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "fregona-osmcai-982a-passo-crosetta": {
+      "url": "https://www.openstreetmap.org/relation/6780717",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Villa Natalia – Passo Crosetta",
+      "quote": "Club Alpino Italiano · sentiero 982A · Villa Natalia – Passo Crosetta",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "valdobbiadene-osmcai-1011-malga-mariech": {
+      "url": "https://www.openstreetmap.org/relation/6877874",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Malga Mariech",
+      "quote": "CAI Feltre · sentiero 1011 · 1011 Anello di Mariech",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "barcis-osmcai-980-bivacco-val-di-zea": {
+      "url": "https://www.openstreetmap.org/relation/140150",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Palazzo del Prescudin – Bivacco Val di Zea",
+      "quote": "Club Alpino Italiano · sentiero 980 · Palazzo del Prescudin (quota 640 m) – Bivacco Val di Zea (quota 1245 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "chies-d-alpago-osmcai-934-dente-di-venal": {
+      "url": "https://www.openstreetmap.org/relation/5684603",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casera Crosetta – Dente di Venal",
+      "quote": "Club Alpino Italiano · sentiero 934 · Casera Crosetta – Soto il Dente di Venal - inn. sent. 936",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
+      "url": "https://www.openstreetmap.org/relation/13314379",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Canaie – Pozzetto presso la Grotta delle Trine",
+      "quote": "Club Alpino Italiano · sentiero 984 · Canaie - Val Bella Bassa – Confine Regionale Veneto/FVG - (innesto 984 Mezzomonte – Casera Valle del Friz – bivio sentiero n. 993)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "canazei-osmsat-627-rifugio-boe": {
+      "url": "https://www.openstreetmap.org/relation/7302480",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Passo Pordoi – Rifugio Boè",
+      "quote": "Società degli Alpinisti Tridentini · sentiero 627 · Passo Pordoi - Jouf de Pordoi (bivio 601) – Rifugio Boè (bivio E38 - 647 - 651 - 666)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "livinallongo-del-col-di-lana-osmcai-045-sotto-rifugio-cherz": {
+      "url": "https://www.openstreetmap.org/relation/19267819",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Varda – Sotto Rifugio Cherz",
+      "quote": "Club Alpino Italiano · sentiero 045 · Varda – sotto Rifugio Cherz - inn. sent. 22",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "valle-di-cadore-osmcai-251-rifugio-antelao": {
+      "url": "https://www.openstreetmap.org/relation/7508470",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rifugio Costapiana – Rifugio Antelao",
+      "quote": "Club Alpino Italiano · sentiero 251 · Rifugio Costapiana – Rifugio Antelao",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz": {
+      "url": "https://www.openstreetmap.org/relation/19286726",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Agai – Castello di Andraz",
+      "quote": "Club Alpino Italiano · sentiero 37 · Castello di Andraz – Agai",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "forni-avoltri-osmcai-144-passo-volaia": {
+      "url": "https://www.openstreetmap.org/relation/140628",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rifugio Tolazzi – Passo Volaia",
+      "quote": "Club Alpino Italiano · sentiero 144 · Rifugio Tolazzi (quota 1350 m) – Passo Volaia (quota 1955 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "forni-avoltri-osmcai-168a-giogo-del-chiadin": {
+      "url": "https://www.openstreetmap.org/relation/140712",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pierabech – Giogo del Chiadin",
+      "quote": "Club Alpino Italiano · sentiero 168a · Pierabech (quota 1032 m) – Giogo del Chiadin (quota 1799 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "forni-avoltri-osmcai-150-forcella-plumbs": {
+      "url": "https://www.openstreetmap.org/relation/140737",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Edelweiss – Forcella Plumbs",
+      "quote": "Club Alpino Italiano · sentiero 150 · Località Edelweiss (quota 1224 m) – Forcella Plumbs (bivio sentiero n. 174 quota 1976 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "lorenzago-di-cadore-osmcai-325-passo-mauria": {
+      "url": "https://www.openstreetmap.org/relation/8446889",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ricovero Miaron – Passo Mauria",
+      "quote": "Club Alpino Italiano · sentiero 325 · Passo Mauria – Ricovero Miaron",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti": {
+      "url": "https://www.openstreetmap.org/relation/8483140",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Forcella Zovo – Sella dei Pradetti",
+      "quote": "Club Alpino Italiano · sentiero 154 · Forcella Zovo (rifugio) – Sella dei Pradetti - innesto sentiero 165",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": {
+      "url": "https://www.openstreetmap.org/relation/15581317",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pra del Belf – Malga Chiastellin",
+      "quote": "Club Alpino Italiano · sentiero 197 · Pra del Belf – Malga Chiastellin",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "paularo-osmcai-454-passo-pecol-di-chiaula": {
+      "url": "https://www.openstreetmap.org/relation/1968858",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casera Ramaz – Passo Pecol di Chiaula",
+      "quote": "Club Alpino Italiano · sentiero 454 · Casera Ramaz (quota 1050 m) – Passo Pecol di Chiaula (quota 1873 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "resia-osmcai-738-forcella-praduline": {
+      "url": "https://www.openstreetmap.org/relation/8489165",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Ponte sul Torrente Resia – Forcella Praduline",
+      "quote": "Club Alpino Italiano · sentiero 738 · Località ponte sul Torrente Resia (quota 564 m) – Forcella Praduline (quota 1335 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
+    },
+    "resia-osmcai-739a-ricovero-casera-nischiuarch": {
+      "url": "https://www.openstreetmap.org/relation/8624845",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casere Taptomalicucon – Ricovero Casera Nischiuarch",
+      "quote": "Club Alpino Italiano · sentiero 739a · S.P. sopra Uccea (quota 700 m) – Ric. Casera Nischiuarch (quota 1207 m)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:49:00.000Z"
     }
   }
 }

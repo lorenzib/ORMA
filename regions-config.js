@@ -772,6 +772,9 @@
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
+    // The hills above Verona and the Valpolicella edge of the Lessinia.
+    ['Quinzano / Torricelle', 45.4720, 10.9750, 'Colline veronesi – Valpolicella', 'veneto', 'verona'],
+    ['Negrar', 45.5290, 10.9380, 'Colline veronesi – Valpolicella', 'veneto', 'verona'],
     // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
     // Arenzano) and the Valle Stura and Orba villages behind it.
     ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sarmede-osmcai-982b-pian-della-loc",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 336,
+    "highestPointM": 1137,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 46.017846,
+    "lng": 12.388229,
+    "label": "Valsalega, where CAI path 982B begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Sarmede asks for dogs on a lead in places open to the public.",
+    "Fregona asks for dogs on a lead in places open to the public.",
+    "About 1.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian della Loc from Valsalega": "Pian della Loc da Valsalega",
+    "Valsalega, where CAI path 982B begins": "Valsalega, dove inizia il sentiero CAI 982B",
+    "Sarmede asks for dogs on a lead in places open to the public.": "Sarmede chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Fregona asks for dogs on a lead in places open to the public.": "Fregona chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 1.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

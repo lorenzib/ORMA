@@ -6683,6 +6683,181 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
+      "name": "Baito Novezza from Novezza",
+      "slug": "baito-novezza-novezza",
+      "gloss": "CAI path 652A from Novezza in the Monte Baldo, up through woods and open meadows to Baito Novezza, and back the same way"
+    },
+    "valdastico-osmcai-631-castelletto-di-rotzo": {
+      "name": "Castelletto di Rotzo from Pedescala",
+      "slug": "castelletto-di-rotzo-pedescala",
+      "gloss": "CAI path 631 from Pedescala in the Val d’Astico, up through the woods, past Buso Banchette, to Castelletto di Rotzo, and back the same way"
+    },
+    "santorso-osmcai-457a-pra-minore": {
+      "name": "Prà Minore from Cava di Pietra",
+      "slug": "pra-minore-cava-di-pietra",
+      "gloss": "CAI path 457A from Cava di Pietra in the Alto Vicentino, up through woods and clearings to Prà Minore, and back the same way"
+    },
+    "velo-d-astico-osmcai-461a-bocca-del-lovo": {
+      "name": "Bocca del Lovo from Meda di Sopra",
+      "slug": "bocca-del-lovo-meda-di-sopra",
+      "gloss": "CAI path 461A from Meda di Sopra in the Val d’Astico, up through the woods to Bocca del Lovo, and back the same way"
+    },
+    "verona-osmcai-268-contrada-maso": {
+      "name": "Contrada Maso from Quinzano",
+      "slug": "contrada-maso-quinzano",
+      "gloss": "CAI path 268 from Quinzano in the Colline veronesi, up through woods and open meadows, past Casetta Maso, to Contrada Maso, and back the same way"
+    },
+    "grezzana-osmcai-273-croce-di-romagnano": {
+      "name": "Croce di Romagnano from Tenda di Azzago",
+      "slug": "croce-di-romagnano-tenda-di-azzago",
+      "gloss": "CAI path 273 from Tenda di Azzago in the Lessinia, up over open ground to Croce di Romagnano, and back the same way"
+    },
+    "recoaro-terme-osmcai-126-rifugio-la-guardia": {
+      "name": "Rifugio la Guardia from Staro Mille",
+      "slug": "rifugio-la-guardia-staro-mille",
+      "gloss": "CAI path 126 from Staro Mille in the Piccole Dolomiti, up through woods and clearings, past Madonna delle Grazie and Raute, to Rifugio la Guardia, and back the same way"
+    },
+    "possagno-osmcai-195-castel-cesil": {
+      "name": "Castel Cesil from Tempio di Possagno",
+      "slug": "castel-cesil-tempio-di-possagno",
+      "gloss": "CAI path 195 from Tempio di Possagno in the Monte Grappa, up through the woods, past Cristo del Buon Ladrone, to Castel Cesil, and back the same way"
+    },
+    "pinzolo-osmsat-307b-malga-bandalors": {
+      "name": "Malga Bandalors from Prà Rodont",
+      "slug": "malga-bandalors-pra-rodont",
+      "gloss": "SAT path 307B from Prà Rodont in the Val Rendena, up through woods and clearings to Malga Bandalors, and back the same way"
+    },
+    "trento-osmsat-402-monte-calisio": {
+      "name": "Monte Calisio from Cognola",
+      "slug": "monte-calisio-cognola",
+      "gloss": "SAT path 402 from Cognola in the Trento – Monte Bondone, up through woods and clearings, past Pez and Carbonaia, to Monte Calisio, and back the same way"
+    },
+    "trento-osmsat-419-passo-del-cimirlo": {
+      "name": "Passo del Cimirlo from Oltrecastello",
+      "slug": "passo-del-cimirlo-oltrecastello",
+      "gloss": "SAT path 419 from Oltrecastello in the Trento – Monte Bondone, up through woods and clearings, past Le fontane and Cima Celva, to Passo del Cimirlo, and back the same way"
+    },
+    "trento-osmsat-401-monte-calisio": {
+      "name": "Monte Calisio from Martignano",
+      "slug": "monte-calisio-martignano",
+      "gloss": "SAT path 401 from Martignano in the Trento – Monte Bondone, up through the woods, past Predamala and Quattro Strade, to Monte Calisio, and back the same way"
+    },
+    "asiago-osmcai-830-malga-galmarara": {
+      "name": "Malga Galmarara loop from Malga Galmarara",
+      "slug": "malga-galmarara-malga-galmarara",
+      "gloss": "CAI path 830, a loop from Malga Galmarara over open pastures and slopes, past Baito Busa del Molton and Monumenti, and back to the start"
+    },
+    "foza-osmcai-860-meletta": {
+      "name": "Foza and Meletta loop from Località Cruni di Foza",
+      "slug": "foza-meletta-loop-localita-cruni-di-foza",
+      "gloss": "CAI path 860, a loop from Località Cruni di Foza through woods and open meadows, past Malga Meletta di Foza and Malga Lora, and back to the start"
+    },
+    "setteville-osmcai-839-forcella-d-avien": {
+      "name": "Forcella d'Avien from Schievenin",
+      "slug": "forcella-d-avien-schievenin",
+      "gloss": "CAI path 839 from Schievenin in the Feltrino, up through the woods to Forcella d'Avien, and back the same way"
+    },
+    "setteville-osmcai-842-malga-sassuma": {
+      "name": "Malga Sassumà from Schievenin",
+      "slug": "malga-sassuma-schievenin",
+      "gloss": "CAI path 842 from Schievenin in the Feltrino, up through the woods to Malga Sassumà, and back the same way"
+    },
+    "sarmede-osmcai-982b-pian-della-loc": {
+      "name": "Pian della Loc from Valsalega",
+      "slug": "pian-della-loc-valsalega",
+      "gloss": "CAI path 982B from Valsalega in the Cansiglio, up over open ground to Pian della Loc, and back the same way"
+    },
+    "fregona-osmcai-982a-passo-crosetta": {
+      "name": "Passo Crosetta from Villa Natalia",
+      "slug": "passo-crosetta-villa-natalia",
+      "gloss": "CAI path 982A from Villa Natalia in the Cansiglio, up over open ground, past Grotta del Gatto Selvatico, to Passo Crosetta, and back the same way"
+    },
+    "valdobbiadene-osmcai-1011-malga-mariech": {
+      "name": "Anello di Mariech from Malga Mariech",
+      "slug": "malga-mariech-malga-mariech",
+      "gloss": "CAI path 1011, a loop from Malga Mariech through woods and open meadows and back to the start"
+    },
+    "barcis-osmcai-980-bivacco-val-di-zea": {
+      "name": "Bivacco Val di Zea from Palazzo del Prescudin",
+      "slug": "bivacco-val-di-zea-palazzo-del-prescudin",
+      "gloss": "CAI path 980 from Palazzo del Prescudin in the Valcellina – Piancavallo, up through the woods to Bivacco Val di Zea, and back the same way"
+    },
+    "chies-d-alpago-osmcai-934-dente-di-venal": {
+      "name": "Dente di Venal from Casera Crosetta",
+      "slug": "dente-di-venal-casera-crosetta",
+      "gloss": "CAI path 934 from Casera Crosetta in the Alpago – Cansiglio, up through woods and clearings to Dente di Venal, and back the same way"
+    },
+    "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
+      "name": "Pozzetto presso la Grotta delle Trine from Canaie",
+      "slug": "pozzetto-presso-la-grotta-delle-trine-canaie",
+      "gloss": "CAI path 984 from Canaie in the Alpago – Cansiglio, up through the woods, past Nostra Signora del Cansiglio and Pian delle Seraie, to Pozzetto presso la Grotta delle Trine, and back the same way"
+    },
+    "canazei-osmsat-627-rifugio-boe": {
+      "name": "Rifugio Boè from Passo Pordoi",
+      "slug": "rifugio-boe-passo-pordoi",
+      "gloss": "SAT path 627 from Passo Pordoi in the Val di Fassa, up over open pastures and slopes, past Rifugio Forcella Pordoi, to Rifugio Boè, and back the same way"
+    },
+    "livinallongo-del-col-di-lana-osmcai-045-sotto-rifugio-cherz": {
+      "name": "Sotto Rifugio Cherz from Varda",
+      "slug": "sotto-rifugio-cherz-varda",
+      "gloss": "CAI path 045 from Varda in the Fodom (Livinallongo), up through woods and clearings to Sotto Rifugio Cherz, and back the same way"
+    },
+    "valle-di-cadore-osmcai-251-rifugio-antelao": {
+      "name": "Rifugio Antelao from Rifugio Costapiana",
+      "slug": "rifugio-antelao-rifugio-costapiana",
+      "gloss": "CAI path 251 from Rifugio Costapiana in the Cadore, up through the woods, past In Col and San Dionisio, to Rifugio Antelao, and back the same way"
+    },
+    "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz": {
+      "name": "Castello di Andraz from Agai",
+      "slug": "castello-di-andraz-agai",
+      "gloss": "CAI path 37 from Agai in the Fodom (Livinallongo), along through woods and clearings to Castello di Andraz, and back the same way"
+    },
+    "forni-avoltri-osmcai-144-passo-volaia": {
+      "name": "Passo Volaia from Rifugio Tolazzi",
+      "slug": "passo-volaia-rifugio-tolazzi",
+      "gloss": "CAI path 144 from Rifugio Tolazzi in the Carnia, up over open pastures and slopes, past Pecol di Sopra and Rifugio Lambertenghi Romanin, to Passo Volaia, and back the same way"
+    },
+    "forni-avoltri-osmcai-168a-giogo-del-chiadin": {
+      "name": "Giogo del Chiadin from Pierabech",
+      "slug": "giogo-del-chiadin-pierabech",
+      "gloss": "CAI path 168a from Pierabech in the Carnia, up through the woods, past Busa del leone, to Giogo del Chiadin, and back the same way"
+    },
+    "forni-avoltri-osmcai-150-forcella-plumbs": {
+      "name": "Forcella Plumbs from Località Edelweiss",
+      "slug": "forcella-plumbs-localita-edelweiss",
+      "gloss": "CAI path 150 from Località Edelweiss in the Carnia, up through woods and open meadows, past San Leonardo and Casera Plumbs, to Forcella Plumbs, and back the same way"
+    },
+    "lorenzago-di-cadore-osmcai-325-passo-mauria": {
+      "name": "Passo Mauria from Ricovero Miaron",
+      "slug": "passo-mauria-ricovero-miaron",
+      "gloss": "CAI path 325 from Ricovero Miaron in the Cadore, up through the woods to Passo Mauria, and back the same way"
+    },
+    "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti": {
+      "name": "Sella dei Pradetti from Forcella Zovo",
+      "slug": "sella-dei-pradetti-forcella-zovo",
+      "gloss": "CAI path 154 from Forcella Zovo in the Comelico, up through the woods to Sella dei Pradetti, and back the same way"
+    },
+    "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": {
+      "name": "Malga Chiastellin from Pra del Belf",
+      "slug": "malga-chiastellin-pra-del-belf",
+      "gloss": "CAI path 197 from Pra del Belf in the Comelico, up through the woods to Malga Chiastellin, and back the same way"
+    },
+    "paularo-osmcai-454-passo-pecol-di-chiaula": {
+      "name": "Passo Pecol di Chiaula from Casera Ramaz",
+      "slug": "passo-pecol-di-chiaula-casera-ramaz",
+      "gloss": "CAI path 454 from Casera Ramaz in the Carnia, up through woods and clearings, past Rifugio Pietro Fabiani, to Passo Pecol di Chiaula, and back the same way"
+    },
+    "resia-osmcai-738-forcella-praduline": {
+      "name": "Forcella Praduline from Località Ponte sul Torrente Resia",
+      "slug": "forcella-praduline-localita-ponte-sul-torrente-resia",
+      "gloss": "CAI path 738 from Località Ponte sul Torrente Resia in the Canal del Ferro – Val Resia, up through the woods, past Slatina inferiore and Slatina superiore, to Forcella Praduline, and back the same way"
+    },
+    "resia-osmcai-739a-ricovero-casera-nischiuarch": {
+      "name": "Ricovero Casera Nischiuarch from Casere Taptomalicucon",
+      "slug": "ricovero-casera-nischiuarch-casere-taptomalicucon",
+      "gloss": "CAI path 739a from Casere Taptomalicucon in the Canal del Ferro – Val Resia, up through the woods, past Casera Polose, to Ricovero Casera Nischiuarch, and back the same way"
     }
   }
 }

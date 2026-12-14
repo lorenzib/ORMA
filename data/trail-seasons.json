@@ -1703,6 +1703,22 @@
         }
       }
     },
+    "asiago-osmcai-830-malga-galmarara": {
+      "highPoint": 2060,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2060
+      }
+    },
     "auronzo-bersaglio": {
       "highPoint": 1110,
       "recommended": {
@@ -1917,6 +1933,18 @@
           "url": "https://www.outdooractive.com/it/r/812604280",
           "accessedAt": "2026-11-12"
         }
+      }
+    },
+    "barcis-osmcai-980-bivacco-val-di-zea": {
+      "highPoint": 1232,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1232
       }
     },
     "bayrischzell-bayrischzeller-hoehenweg": {
@@ -2889,6 +2917,22 @@
         }
       }
     },
+    "canazei-osmsat-627-rifugio-boe": {
+      "highPoint": 2888,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2888
+      }
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "highPoint": 1715,
       "snow": {
@@ -3279,6 +3323,21 @@
           "url": "https://www.outdooractive.com/it/r/36923488",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "chies-d-alpago-osmcai-934-dente-di-venal": {
+      "highPoint": 1868,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1868
       }
     },
     "cimirlo-chegul": {
@@ -4928,6 +4987,20 @@
         }
       }
     },
+    "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
+      "highPoint": 1649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1649
+      }
+    },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "highPoint": 969,
       "snow": {
@@ -5248,6 +5321,50 @@
         "highPoint": 1659
       }
     },
+    "forni-avoltri-osmcai-144-passo-volaia": {
+      "highPoint": 1968,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1968
+      }
+    },
+    "forni-avoltri-osmcai-150-forcella-plumbs": {
+      "highPoint": 1957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1957
+      }
+    },
+    "forni-avoltri-osmcai-168a-giogo-del-chiadin": {
+      "highPoint": 1698,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1698
+      }
+    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "highPoint": 1206,
       "snow": {
@@ -5258,6 +5375,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1206
+      }
+    },
+    "foza-osmcai-860-meletta": {
+      "highPoint": 1772,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1772
+      }
+    },
+    "fregona-osmcai-982a-passo-crosetta": {
+      "highPoint": 1131,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1131
       }
     },
     "fvg-anello-casera-vas-monte-buoi": {
@@ -5905,6 +6048,18 @@
           "url": "https://www.outdooractive.com/it/r/805502035",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "grezzana-osmcai-273-croce-di-romagnano": {
+      "highPoint": 765,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 765
       }
     },
     "hall-wattens-baumkirchner-tal": {
@@ -8262,6 +8417,37 @@
         "highPoint": 213
       }
     },
+    "livinallongo-del-col-di-lana-osmcai-045-sotto-rifugio-cherz": {
+      "highPoint": 2071,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2071
+      }
+    },
+    "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz": {
+      "highPoint": 1936,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1936
+      }
+    },
     "lombardy-albino-forcella-di-pradalunga": {
       "highPoint": 847,
       "snow": {
@@ -8821,6 +9007,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1012
+      }
+    },
+    "lorenzago-di-cadore-osmcai-325-passo-mauria": {
+      "highPoint": 1680,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1680
       }
     },
     "lotschental-alte-suon-buerchen-brandalp": {
@@ -12777,6 +12977,21 @@
         "highPoint": 1581
       }
     },
+    "paularo-osmcai-454-passo-pecol-di-chiaula": {
+      "highPoint": 1800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1800
+      }
+    },
     "pecol-cai-556-rifugio-coldai": {
       "highPoint": 2130,
       "snow": {
@@ -15738,6 +15953,20 @@
         "highPoint": 1207
       }
     },
+    "pinzolo-osmsat-307b-malga-bandalors": {
+      "highPoint": 1664,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1664
+      }
+    },
     "pinzolo-sat-o277-lago-ritort": {
       "highPoint": 2060,
       "snow": {
@@ -15889,6 +16118,18 @@
           "url": "https://www.outdooractive.com/it/r/803136742",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "possagno-osmcai-195-castel-cesil": {
+      "highPoint": 1095,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1095
       }
     },
     "prato-piazza": {
@@ -16925,6 +17166,18 @@
         "highPoint": 285
       }
     },
+    "recoaro-terme-osmcai-126-rifugio-la-guardia": {
+      "highPoint": 1138,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1138
+      }
+    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "highPoint": 620,
       "recommended": {
@@ -16966,6 +17219,30 @@
           "url": "https://www.outdooractive.com/it/r/59358310",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "resia-osmcai-738-forcella-praduline": {
+      "highPoint": 1335,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1335
+      }
+    },
+    "resia-osmcai-739a-ricovero-casera-nischiuarch": {
+      "highPoint": 1180,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1180
       }
     },
     "riva-bastione-santa-maria-maddalena": {
@@ -17336,6 +17613,20 @@
         }
       }
     },
+    "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti": {
+      "highPoint": 1760,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1760
+      }
+    },
     "santa-maddalena": {
       "highPoint": 1352,
       "snow": {
@@ -17346,6 +17637,45 @@
         ],
         "likelihood": "possible",
         "highPoint": 1352
+      }
+    },
+    "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": {
+      "highPoint": 1959,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1959
+      }
+    },
+    "santorso-osmcai-457a-pra-minore": {
+      "highPoint": 767,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 767
+      }
+    },
+    "sarmede-osmcai-982b-pian-della-loc": {
+      "highPoint": 1137,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1137
       }
     },
     "sassom-monte-corno-battisti": {
@@ -18061,6 +18391,30 @@
         "highPoint": 1611
       }
     },
+    "setteville-osmcai-839-forcella-d-avien": {
+      "highPoint": 1097,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1097
+      }
+    },
+    "setteville-osmcai-842-malga-sassuma": {
+      "highPoint": 1116,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1116
+      }
+    },
     "settimo-vittone-pergole-castagneti": {
       "highPoint": 459,
       "recommended": {
@@ -18408,6 +18762,20 @@
           "url": "https://www.outdooractive.com/it/r/804474829",
           "accessedAt": "2026-11-19"
         }
+      }
+    },
+    "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
+      "highPoint": 1646,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1646
       }
     },
     "tegernsee-baumgartenschneid": {
@@ -19359,6 +19727,42 @@
         "highPoint": 1713
       }
     },
+    "trento-osmsat-401-monte-calisio": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
+      }
+    },
+    "trento-osmsat-402-monte-calisio": {
+      "highPoint": 1065,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1065
+      }
+    },
+    "trento-osmsat-419-passo-del-cimirlo": {
+      "highPoint": 981,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 981
+      }
+    },
     "trento-sat-e403a-sella-di-val-mistai": {
       "highPoint": 1032,
       "snow": {
@@ -19722,6 +20126,18 @@
         "highPoint": 1412
       }
     },
+    "valdastico-osmcai-631-castelletto-di-rotzo": {
+      "highPoint": 807,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 807
+      }
+    },
     "valdisole-bivacco-malga-baselga": {
       "highPoint": 1932,
       "recommended": {
@@ -19893,6 +20309,18 @@
           "url": "https://www.outdooractive.com/it/r/22488266",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "valdobbiadene-osmcai-1011-malga-mariech": {
+      "highPoint": 1500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1500
       }
     },
     "valfloriana-ischiazza": {
@@ -20496,6 +20924,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1603
+      }
+    },
+    "valle-di-cadore-osmcai-251-rifugio-antelao": {
+      "highPoint": 1930,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1930
       }
     },
     "valle-gesso-colletto-della-lausa": {
@@ -21196,6 +21639,18 @@
         }
       }
     },
+    "velo-d-astico-osmcai-461a-bocca-del-lovo": {
+      "highPoint": 802,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 802
+      }
+    },
     "veneto-percorso-7-santantonio-zauna-tisati": {
       "highPoint": 802,
       "snow": {
@@ -21311,6 +21766,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1974
+      }
+    },
+    "verona-osmcai-268-contrada-maso": {
+      "highPoint": 460,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 460
       }
     },
     "viamala-lueschersee-glaspass": {
