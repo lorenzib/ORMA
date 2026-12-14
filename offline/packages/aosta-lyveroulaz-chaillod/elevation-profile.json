@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-lyveroulaz-chaillod",
+  "distanceKm": 4.5,
+  "ascentM": 240,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 979
+    },
+    {
+      "km": 0.3,
+      "elev": 1040
+    },
+    {
+      "km": 0.7,
+      "elev": 1079
+    },
+    {
+      "km": 1,
+      "elev": 1122
+    },
+    {
+      "km": 1.4,
+      "elev": 1164
+    },
+    {
+      "km": 1.7,
+      "elev": 1206
+    },
+    {
+      "km": 1.9,
+      "elev": 1227
+    },
+    {
+      "km": 2,
+      "elev": 1217
+    },
+    {
+      "km": 2.3,
+      "elev": 1212
+    },
+    {
+      "km": 2.7,
+      "elev": 1199
+    },
+    {
+      "km": 3,
+      "elev": 1184
+    },
+    {
+      "km": 3.4,
+      "elev": 1132
+    },
+    {
+      "km": 3.7,
+      "elev": 1080
+    },
+    {
+      "km": 4,
+      "elev": 1056
+    },
+    {
+      "km": 4.4,
+      "elev": 1012
+    },
+    {
+      "km": 4.5,
+      "elev": 979
+    }
+  ]
+}

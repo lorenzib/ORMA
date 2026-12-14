@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vaie-chiesa-di-san-rocco",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 587,
+    "highestPointM": 973,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 45.101821,
+    "lng": 7.288718,
+    "label": "Vaie, where waymarked path 562 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Rocco from Vaie": "Da Vaie alla Chiesa di San Rocco",
+    "Vaie, where waymarked path 562 starts": "Vaie, dove parte il sentiero 562",
+    "About 4.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

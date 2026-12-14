@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-goletto-orgeri",
+  "distanceKm": 6.4,
+  "ascentM": 492,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 885
+    },
+    {
+      "km": 0.5,
+      "elev": 958
+    },
+    {
+      "km": 1,
+      "elev": 1008
+    },
+    {
+      "km": 1.5,
+      "elev": 1064
+    },
+    {
+      "km": 1.9,
+      "elev": 1152
+    },
+    {
+      "km": 2.4,
+      "elev": 1211
+    },
+    {
+      "km": 2.9,
+      "elev": 1351
+    },
+    {
+      "km": 3.2,
+      "elev": 1384
+    },
+    {
+      "km": 3.3,
+      "elev": 1365
+    },
+    {
+      "km": 3.8,
+      "elev": 1227
+    },
+    {
+      "km": 4.3,
+      "elev": 1157
+    },
+    {
+      "km": 4.8,
+      "elev": 1084
+    },
+    {
+      "km": 5.2,
+      "elev": 1022
+    },
+    {
+      "km": 5.7,
+      "elev": 996
+    },
+    {
+      "km": 6.2,
+      "elev": 907
+    },
+    {
+      "km": 6.4,
+      "elev": 885
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bocenago-cascata-masanel",
+  "distanceKm": 2.4,
+  "ascentM": 116,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 738
+    },
+    {
+      "km": 0.2,
+      "elev": 760
+    },
+    {
+      "km": 0.4,
+      "elev": 784
+    },
+    {
+      "km": 0.6,
+      "elev": 800
+    },
+    {
+      "km": 0.7,
+      "elev": 831
+    },
+    {
+      "km": 0.9,
+      "elev": 827
+    },
+    {
+      "km": 1.1,
+      "elev": 831
+    },
+    {
+      "km": 1.3,
+      "elev": 769
+    },
+    {
+      "km": 1.4,
+      "elev": 760
+    },
+    {
+      "km": 1.6,
+      "elev": 745
+    },
+    {
+      "km": 1.8,
+      "elev": 735
+    },
+    {
+      "km": 2,
+      "elev": 749
+    },
+    {
+      "km": 2.1,
+      "elev": 727
+    },
+    {
+      "km": 2.2,
+      "elev": 735
+    },
+    {
+      "km": 2.4,
+      "elev": 738
+    }
+  ]
+}

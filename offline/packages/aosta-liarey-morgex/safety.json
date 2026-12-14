@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-liarey-morgex",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 303,
+    "highestPointM": 1083,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 45.755988,
+    "lng": 7.034899,
+    "label": "Liarey, Morgex, where waymarked path 8 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7566596,
+      "lng": 7.0354658,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Morgex from Liarey": "Da Liarey a Morgex",
+    "Liarey, Morgex, where waymarked path 8 starts": "Liarey, Morgex, dove parte il sentiero 8",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

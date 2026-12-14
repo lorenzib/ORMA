@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-mund-finnen",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 435,
+    "highestPointM": 1633,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 46.314767,
+    "lng": 7.941394,
+    "label": "The village centre of Mund"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 570 m is a narrower mountain path (graded T2): keep your dog close.",
+    "Cattle may graze round Finnen in summer: Valais law asks for a lead near livestock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Mund over the Chastler to Finnen": "Da Mund per il Chastler fino a Finnen",
+    "The village centre of Mund": "Il centro di Mund",
+    "About 570 m is a narrower mountain path (graded T2): keep your dog close.": "Circa 570 m sono un sentiero di montagna più stretto (T2): tieni il cane vicino.",
+    "Cattle may graze round Finnen in summer: Valais law asks for a lead near livestock.": "D’estate le mucche possono pascolare attorno a Finnen: la legge vallesana chiede il guinzaglio vicino al bestiame."
+  }
+}

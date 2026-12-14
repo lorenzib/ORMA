@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Castello di Pontechianale: 2.4 km and about 95 m up to Lago artificiale di Castello, then the same way back, about 1 h 40 in all, measured by ORMA. The top is at about 1,629 m, where snow lies late: a walk for summer and early autumn.": "Parti dal Castello di Pontechianale: 2,4 km e circa 95 m di salita fino al Lago artificiale di Castello, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. Il punto più alto è a circa 1.629 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Carrareccia e sentiero nel bosco",
   "Castello di Pontechianale, Pontechianale, where waymarked path U54A starts": "Castello di Pontechianale, Pontechianale, dove parte il sentiero U54A",
   "Route map of Lago artificiale di Castello from Castello di Pontechianale: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Castello di Pontechianale al Lago artificiale di Castello: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",

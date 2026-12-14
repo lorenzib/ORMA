@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-camposilvano-monte-penello",
+  "distanceKm": 8,
+  "ascentM": 653,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 325
+    },
+    {
+      "km": 0.6,
+      "elev": 414
+    },
+    {
+      "km": 1.2,
+      "elev": 559
+    },
+    {
+      "km": 1.8,
+      "elev": 692
+    },
+    {
+      "km": 2.5,
+      "elev": 829
+    },
+    {
+      "km": 3.1,
+      "elev": 873
+    },
+    {
+      "km": 3.7,
+      "elev": 935
+    },
+    {
+      "km": 4,
+      "elev": 978
+    },
+    {
+      "km": 4.2,
+      "elev": 953
+    },
+    {
+      "km": 4.8,
+      "elev": 886
+    },
+    {
+      "km": 5.4,
+      "elev": 824
+    },
+    {
+      "km": 6,
+      "elev": 743
+    },
+    {
+      "km": 6.6,
+      "elev": 590
+    },
+    {
+      "km": 7.2,
+      "elev": 476
+    },
+    {
+      "km": 7.8,
+      "elev": 332
+    },
+    {
+      "km": 8,
+      "elev": 325
+    }
+  ]
+}
