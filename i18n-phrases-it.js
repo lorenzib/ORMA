@@ -2018,6 +2018,7 @@ window.ORMA_PHRASES_IT = {
   "Steepness": "Pendenza",
   "Drops": "Strapiombi",
   "Underfoot": "Fondo",
+  "Cautions on the way": "Attenzioni lungo il percorso",
   "Dog rules": "Regole per i cani",
   "Wildlife": "Fauna selvatica",
   "Roads": "Strade",

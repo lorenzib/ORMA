@@ -24015,7 +24015,10 @@ if(document.querySelector('.td2')){
     ['trail.descent.', () => tx('Way down')],
     ['trail.terrain.', () => tx('Steepness')],
     ['trail.exposure.', () => tx('Drops')],
-    ['trail.surface-hazards.', () => tx('Underfoot')],
+    // Not "Underfoot" or "Ground": the factor counts every recorded caution
+    // on the walk (an icy lane, a road stretch, a pond to keep off), 4 points
+    // each and 10 at most, so the name says what it is (14 Dec 2026).
+    ['trail.surface-hazards.', () => tx('Cautions on the way')],
     ['trail.water.', () => tx('Water')],
     ['trail.heat.', () => tx('Heat')],
     ['trail.shade.', () => tx('Shade')],
@@ -24301,8 +24304,11 @@ if(document.querySelector('.td2')){
     const factorRows = breakdownFactors
       .map((entry, index) => {
         const source = allFactors.find(factor => factor.code === entry.code) || entry;
+        // count: how many recorded cautions one factor stands for, so the
+        // trail page can say they are counted together.
+        const count = source.vars && Number.isFinite(source.vars.count) ? source.vars.count : null;
         return { topic:rowTopic(entry.code), detail:rowDetail(entry, source), code:entry.code,
-          impact:entry.impact, points:rowPoints(entry), index, ...rowStatus(entry) };
+          impact:entry.impact, points:rowPoints(entry), index, ...(count ? { count } : {}), ...rowStatus(entry) };
       })
       .sort((a, b) => toneOrder[a.tone] - toneOrder[b.tone]
         || (a.tone === 'cost' ? a.impact - b.impact : 0) || a.index - b.index)
@@ -24366,6 +24372,8 @@ if(document.querySelector('.td2')){
       // positive impact alongside the costs reads as a bonus. It closes the
       // list as a note instead, explaining why the total stops where it does.
       breakdownNote:floorEntry ? cardMessage(floorEntry, translate, tr, extra, 'trail') : null,
+      // What the floor added back, so the trail page's sum reaches the score.
+      floorPoints:floorEntry && Number.isFinite(floorEntry.impact) ? floorEntry.impact : 0,
       unknowns:unknowns.slice(0, 5),
       trailUnknowns:trailUnknowns.slice(0, 5),
       // For the homepage card's check lines (see CARD_SENTENCES).
@@ -24583,52 +24591,75 @@ if(document.querySelector('.td2')){
       const mark = tone === 'stop' ? 'stop' : (tone === 'cost' ? 'care' : null);
       return icons.print(hit ? hit[0] : 'paws', mark ? { mark } : {});
     }
-    const reasons = view.shortReasons || [];
-    const chips = view.fitChips || [];
-    if(!view.breakdown.length && !reasons.length) return '';
-    const title = view.score === null
+    // The score as one sum (owner, 14 Dec 2026): every walk starts at 100,
+    // one line per factor that costs points with its own reason and the
+    // points, one line naming the factors that cost nothing, and the total,
+    // which is the score on the card. The engine records every point it
+    // takes (and what its floor gives back), so the lines always add up.
+    // Cautions that cost nothing sit apart under "Good to know".
+    const rows = view.factorRows || [];
+    if(!view.breakdown.length && !rows.length) return '';
+    const hasScore = Number.isFinite(view.score);
+    const title = !hasScore
       ? tr('recommendation.breakdown.titleNoScore', 'Why this score for {name}', { name:view.breakdownFor })
       : tr('recommendation.breakdown.title', 'Why {score}% for {name}', { score:view.score, name:view.breakdownFor });
-    // One line per thing to know (3 Dec trail page): a reason that names two
-    // things ("roots and a steady climb; village streets") is two lines, each
-    // with the ORMA icon for its topic.
-    const lines = reasons.flatMap(reason => String(reason.text || '').split(/;\s+/)
-      .map(text => text.trim()).filter(Boolean)
-      .map(text => ({ text:text.charAt(0).toUpperCase() + text.slice(1), tone:reason.tone })));
-    const reasonList = lines.length
-      ? `<ul class="recommendation-reasons">${lines.map(reason => {
-          const icon = reasonIcon(reason.text, reason.tone);
-          return `<li class="is-${esc(reason.tone)}${icon ? ' has-icon' : ''}">${icon}<span>${esc(reason.text)}</span></li>`;
-        }).join('')}</ul>`
+    // A reason that names several things ("icy patches; a road stretch") is
+    // one line each.
+    const linesOf = text => String(text || '').split(/;\s+/)
+      .map(line => line.trim()).filter(Boolean)
+      .map(line => line.charAt(0).toUpperCase() + line.slice(1));
+    const minus = points => `−${Math.abs(points)}`;
+    const sumRow = (cls, name, detail, points) =>
+      `<li class="${cls}"><span class="recommendation-sum-name"><b>${name}</b>${detail}</span>` +
+        `<span class="recommendation-sum-points">${points}</span></li>`;
+    const counted = rows.filter(row => row.tone === 'cost' || row.tone === 'stop');
+    const free = rows.filter(row => row.tone === 'ok');
+    const notes = rows.filter(row => row.tone === 'note');
+    const costRows = counted.map(row => {
+      const lines = linesOf(row.detail);
+      const reason = lines.length > 1
+        ? `<ul>${lines.map(line => `<li>${esc(line)}</li>`).join('')}</ul>`
+        : (lines.length ? `<small>${esc(lines[0])}</small>` : '');
+      // Several recorded cautions are one factor: 4 points each, 10 at most,
+      // so no single one of them "is" the deduction.
+      const together = row.count > 1 && lines.length > 1
+        ? `<small class="recommendation-sum-together">${esc(tr('recommendation.breakdown.together', 'These {count} count together.', { count:row.count }))}</small>`
+        : '';
+      const points = row.tone === 'stop' && !(row.impact < 0)
+        ? esc(tr('recommendation.breakdown.stop', 'Stop'))
+        : esc(minus(row.impact));
+      return sumRow(`is-${esc(row.tone)}`, esc(row.topic), reason + together, points);
+    }).join('');
+    const freeTopics = free.map(row => row.topic).filter((topic, index, all) => topic && all.indexOf(topic) === index);
+    const freeRow = freeTopics.length
+      ? sumRow('is-free', esc(tr('recommendation.breakdown.free', 'No points lost')), `<small>${esc(freeTopics.join(' · '))}</small>`, '0')
       : '';
-    const fits = chips.length
-      ? `<div class="recommendation-fits"><strong>${esc(tr('recommendation.fits.title', 'Fits {name}', { name:view.breakdownFor }))}</strong>` +
-        `<ul>${chips.map(chip => `<li>${esc(chip)}</li>`).join('')}</ul></div>`
+    const floorRow = view.floorPoints > 0
+      ? sumRow('is-floor', esc(tr('recommendation.breakdown.floor', 'Lowest score a walk can get')),
+        view.breakdownNote ? `<small>${esc(view.breakdownNote)}</small>` : '', `+${esc(view.floorPoints)}`)
       : '';
-    const note = view.breakdownNote
+    const sum = hasScore
+      ? `<ol class="recommendation-sum">` +
+          sumRow('is-start', esc(tr('recommendation.breakdown.start', 'Every walk starts at 100')), '', '100') +
+          costRows + freeRow + floorRow +
+          sumRow('is-total', esc(tr('recommendation.breakdown.total', 'Score for {name}', { name:view.breakdownFor })), '', `${esc(view.score)}%`) +
+        `</ol>`
+      : (costRows || freeRow ? `<ol class="recommendation-sum">${costRows}${freeRow}</ol>` : '');
+    const noteLines = notes.flatMap(row => linesOf(row.detail));
+    const know = noteLines.length
+      ? `<div class="recommendation-know"><h4>${esc(tr('recommendation.breakdown.know', 'Good to know'))} ` +
+          `<small>${esc(tr('recommendation.breakdown.knowNote', 'Does not change the score'))}</small></h4>` +
+          `<ul class="recommendation-reasons">${noteLines.map(line => {
+            const icon = reasonIcon(line, 'note');
+            return `<li class="is-note${icon ? ' has-icon' : ''}">${icon}<span>${esc(line)}</span></li>`;
+          }).join('')}</ul></div>`
+      : '';
+    const note = view.breakdownNote && !floorRow
       ? `<p class="recommendation-breakdown-note">${esc(view.breakdownNote)}</p>`
       : '';
-    // Only what costs points (or stops the walk) gets a row of its own; every
-    // other factor still shows, named on one "Everything else · 0" line, so
-    // the list stays complete without a column of zeros.
-    const factorRows = view.factorRows || [];
-    const counted = factorRows.filter(row => row.tone === 'cost' || row.tone === 'stop');
-    const rest = factorRows.filter(row => row.tone !== 'cost' && row.tone !== 'stop');
-    const pointRows = counted.map(row =>
-      `<li><span class="recommendation-points-topic">${esc(row.topic)}</span>` +
-        `<span class="recommendation-points-value is-${esc(row.tone)}">${esc(row.points)}</span></li>`).join('') +
-      (rest.length
-        ? `<li class="recommendation-points-rest"><span class="recommendation-points-topic">${esc(tr('recommendation.breakdown.rest', 'Everything else'))}` +
-          `<small>${esc(rest.map(row => row.topic).filter((topic, index, all) => all.indexOf(topic) === index).join(' · '))}</small></span>` +
-          `<span class="recommendation-points-value is-ok">0</span></li>`
-        : '');
     const howLink = `<a class="recommendation-how" href="${esc(tr('recommendation.breakdown.howHref', 'how-scoring-works.html#steepness'))}">${esc(tr('recommendation.breakdown.how', 'How ORMA scores a walk'))}</a>`;
-    const points = pointRows
-      ? `<details class="recommendation-points"><summary>${esc(tr('recommendation.breakdown.points', 'How the score adds up'))}</summary>` +
-        `<ol>${pointRows}</ol>${howLink}</details>`
-      : howLink;
     return `<section class="recommendation-breakdown">` +
-      `<h3>${esc(title)}</h3>` + reasonList + fits + note + points + `</section>`;
+      `<h3>${esc(title)}</h3>` + sum + note + know + howLink + `</section>`;
   }
 
   function sections(entries){

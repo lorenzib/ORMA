@@ -709,21 +709,25 @@ body{background:#EFECE2;}
 .recommendation-reasons li::before{content:'';position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:50%;background:#C69A3A;}
 .recommendation-reasons li.is-stop::before{background:#B5473A;}
 .recommendation-reasons li.is-note::before{background:#9AA79D;}
-.recommendation-fits{margin-top:12px;}
-.recommendation-reasons+.recommendation-fits{padding-top:10px;border-top:1px solid #E5E2D8;}
-.recommendation-fits strong{display:block;margin-bottom:6px;color:#2E4034;font:700 12.5px/1.4 'Inter',sans-serif;}
-.recommendation-fits ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
-.recommendation-fits li{padding:2px 9px;border-radius:999px;background:#E3EEE3;color:#3B6A47;font:700 11.5px/1.5 'Inter',sans-serif;}
-.recommendation-points{margin-top:12px;}
-.recommendation-points .recommendation-how{margin-top:8px;}
-.recommendation-points summary{cursor:pointer;width:max-content;max-width:100%;color:#3E7A91;font:700 12px 'Inter',sans-serif;}
-.recommendation-points summary:hover{text-decoration:underline;}
-.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;}
-.recommendation-points li{display:flex;justify-content:space-between;gap:12px;color:#3E4A40;font:500 12.5px/1.5 'Inter',sans-serif;}
-.recommendation-points-rest small{display:block;color:#6B7A6E;font-size:11.5px;font-weight:500;}
-.recommendation-points-value{font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
-.recommendation-points-value.is-cost{color:#7A5A12;}
-.recommendation-points-value.is-stop{color:#8E2F24;}
+/* The score as one sum (owner, 14 Dec 2026): 100, a line per factor that
+   costs points with its reason, one line for what costs nothing, the total. */
+.recommendation-sum{list-style:none;margin:0;padding:0;border-top:1px solid #E5E2D8;}
+.recommendation-sum>li{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:8px 0;border-bottom:1px solid #E5E2D8;color:#3E4A40;font:500 13px/1.45 'Inter',sans-serif;}
+.recommendation-sum-name{min-width:0;}
+.recommendation-sum-name b{display:block;font-weight:700;color:#2E4034;}
+.recommendation-sum-name small{display:block;margin-top:1px;color:#59695D;font-size:12.5px;font-weight:400;}
+.recommendation-sum-name ul{list-style:disc;margin:2px 0 0;padding-left:16px;color:#59695D;font-size:12.5px;font-weight:400;}
+.recommendation-sum-name ul li+li{margin-top:1px;}
+.recommendation-sum-name .recommendation-sum-together{margin-top:3px;font-size:11.5px;color:#6B7A6E;}
+.recommendation-sum-points{flex:none;min-width:38px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
+.recommendation-sum .is-start b,.recommendation-sum .is-free b{font-weight:600;}
+.recommendation-sum .is-cost .recommendation-sum-points{color:#7A5A12;}
+.recommendation-sum .is-stop .recommendation-sum-points{color:#8E2F24;}
+.recommendation-sum .is-total{border-bottom:0;border-top:1px solid #2E4034;margin-top:-1px;padding-top:9px;}
+.recommendation-sum .is-total b,.recommendation-sum .is-total .recommendation-sum-points{font-weight:800;color:#2E4034;font-size:14px;}
+.recommendation-know{margin-top:12px;}
+.recommendation-know h4{margin:0 0 6px;color:#2E4034;font:700 12.5px/1.4 'Inter',sans-serif;}
+.recommendation-know h4 small{margin-left:6px;color:#6B7A6E;font-size:11.5px;font-weight:500;}
 .recommendation-breakdown-note{margin:10px 0 0;color:#6B7A6E;font:600 12px/1.5 'Inter',sans-serif;}
 .recommendation-how{display:inline-block;margin-top:10px;color:#3E7A91;font:700 12px 'Inter',sans-serif;text-decoration:none;}
 .recommendation-how:hover{text-decoration:underline;}
@@ -1533,9 +1537,10 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .recommendation-breakdown h3{margin:0 0 4px;color:var(--tp-soft);font:600 13px/1.3 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 .recommendation-reasons{gap:0;border-top:1px solid var(--tp-line);}
   .td2 .recommendation-reasons li,.td2 .recommendation-reasons li.has-icon{padding-top:9px;padding-bottom:9px;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 14px/1.35 'Inter',sans-serif;}
-  .td2 .recommendation-reasons+.recommendation-fits{border-top:0;}
-  .td2 .recommendation-fits strong{display:none;}
-  .td2 .recommendation-fits li{background:#F1EFE4;color:var(--tp-ink);font:500 12px/1.5 'Inter',sans-serif;}
+  .td2 .recommendation-sum,.td2 .recommendation-sum>li{border-color:var(--tp-line);}
+  .td2 .recommendation-sum>li{color:var(--tp-ink);font-size:14px;}
+  .td2 .recommendation-sum-name small,.td2 .recommendation-sum-name ul{font-size:13px;color:var(--tp-soft);}
+  .td2 .recommendation-sum-name .recommendation-sum-together{font-size:12px;}
   .td2 .tp-side-actions{padding:4px 20px 20px;}
   .td2 .tp-side-actions .td2-hero-actions{display:block;margin:0;padding:0;max-width:none;}
   .td2 .tp-side-actions .td2-actrow{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:8px;width:100%;max-width:none;}
@@ -1629,11 +1634,18 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-reasons .recommendation-reasons li,.td2 .tp-reasons .recommendation-reasons li.has-icon{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 16px/1.45 'Inter',sans-serif;}
   .td2 .tp-reasons .recommendation-reasons li .orma-icon{width:40px;height:40px;}
   .td2 .tp-reasons .recommendation-reasons li:last-child{border-bottom:0;}
-  .td2 .tp-reasons .recommendation-fits{margin:4px 0 14px;padding-top:14px;border-top:1px solid var(--tp-line);}
-  .td2 .tp-reasons .recommendation-fits ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;}
-  .td2 .tp-reasons .recommendation-fits li{padding:4px 12px;border-radius:999px;font-size:14px;}
-  .td2 .tp-reasons .recommendation-points,.td2 .tp-reasons .recommendation-how{display:none;}
-  .td2 .td2-fit-shell .recommendation-breakdown>h3,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-reasons,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-fits,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-breakdown-note{display:none;}
+  .td2 .tp-reasons .recommendation-sum{margin-top:6px;}
+  .td2 .tp-reasons .recommendation-sum>li{padding:12px 0;font-size:16px;}
+  .td2 .tp-reasons .recommendation-sum-name small,.td2 .tp-reasons .recommendation-sum-name ul{font-size:14.5px;}
+  .td2 .tp-reasons .recommendation-sum-name .recommendation-sum-together{font-size:12.5px;}
+  .td2 .tp-reasons .recommendation-sum .is-total b,.td2 .tp-reasons .recommendation-sum .is-total .recommendation-sum-points{font-size:17px;}
+  .td2 .tp-reasons .recommendation-know{margin:14px 0 6px;}
+  .td2 .tp-reasons .recommendation-know h4{font-size:15px;}
+  .td2 .tp-reasons .recommendation-know h4 small{font-size:12.5px;}
+  .td2 .tp-reasons .recommendation-how{display:none;}
+  /* The sum is in the main column; the score card keeps the score, the
+     verdict and the link to how ORMA scores. */
+  .td2 .td2-fit-shell .recommendation-breakdown>h3,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-sum,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-know,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-breakdown-note{display:none;}
   .td2 .td2-fit-shell .recommendation-breakdown{margin-top:10px;}
   /* Score card: the score leads, Directions is the main button. */
   .td2 .td2-fit-shell .recommendation-head h2{gap:10px 14px;}
