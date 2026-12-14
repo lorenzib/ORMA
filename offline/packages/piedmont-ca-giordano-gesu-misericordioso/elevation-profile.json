@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ca-giordano-gesu-misericordioso",
+  "distanceKm": 14.6,
+  "ascentM": 615,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 631
+    },
+    {
+      "km": 1.1,
+      "elev": 560
+    },
+    {
+      "km": 2.2,
+      "elev": 476
+    },
+    {
+      "km": 3.3,
+      "elev": 547
+    },
+    {
+      "km": 4.4,
+      "elev": 683
+    },
+    {
+      "km": 5.6,
+      "elev": 770
+    },
+    {
+      "km": 5.8,
+      "elev": 775
+    },
+    {
+      "km": 6.5,
+      "elev": 758
+    },
+    {
+      "km": 7.6,
+      "elev": 751
+    },
+    {
+      "km": 8.7,
+      "elev": 762
+    },
+    {
+      "km": 9.8,
+      "elev": 693
+    },
+    {
+      "km": 10.9,
+      "elev": 601
+    },
+    {
+      "km": 12,
+      "elev": 469
+    },
+    {
+      "km": 12.2,
+      "elev": 458
+    },
+    {
+      "km": 13.1,
+      "elev": 517
+    },
+    {
+      "km": 14.2,
+      "elev": 596
+    },
+    {
+      "km": 14.6,
+      "elev": 631
+    }
+  ]
+}

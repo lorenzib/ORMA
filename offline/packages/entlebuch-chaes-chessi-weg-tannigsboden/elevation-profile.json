@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-chaes-chessi-weg-tannigsboden",
+  "distanceKm": 6,
+  "ascentM": 343,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1137
+    },
+    {
+      "km": 0.5,
+      "elev": 1254
+    },
+    {
+      "km": 0.9,
+      "elev": 1307
+    },
+    {
+      "km": 1.4,
+      "elev": 1340
+    },
+    {
+      "km": 1.8,
+      "elev": 1361
+    },
+    {
+      "km": 2.3,
+      "elev": 1405
+    },
+    {
+      "km": 2.8,
+      "elev": 1437
+    },
+    {
+      "km": 3,
+      "elev": 1457
+    },
+    {
+      "km": 3.1,
+      "elev": 1450
+    },
+    {
+      "km": 3.6,
+      "elev": 1417
+    },
+    {
+      "km": 4.1,
+      "elev": 1364
+    },
+    {
+      "km": 4.5,
+      "elev": 1357
+    },
+    {
+      "km": 5,
+      "elev": 1319
+    },
+    {
+      "km": 5.4,
+      "elev": 1275
+    },
+    {
+      "km": 5.9,
+      "elev": 1165
+    },
+    {
+      "km": 6,
+      "elev": 1137
+    }
+  ]
+}
