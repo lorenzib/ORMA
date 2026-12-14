@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-porte-di-viu-madona-di-praculot",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 192,
+    "highestPointM": 858,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 45.236697,
+    "lng": 7.394502,
+    "label": "Porte di Viù, Viù, where CAI path 136 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Madona di Praculot from Porte di Viù": "Da Porte di Viù a Madona di Praculot",
+    "Porte di Viù, Viù, where CAI path 136 starts": "Porte di Viù, Viù, dove parte il sentiero CAI 136",
+    "About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

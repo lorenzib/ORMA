@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-presson-bassa",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 464,
+    "highestPointM": 1305,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.31958,
+    "lng": 10.874542,
+    "label": "The Segheria Veneziana (Venetian sawmill) at Dimaro, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3013004,
+      "lng": 10.8781198,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The Val Meledrio forest road is used by forestry and malga vehicles with a permit: keep your dog close when one comes.",
+    "The board places the malga in the Adamello Brenta Nature Park, whose rules ask for dogs on a lead throughout the park: keep your dog on the lead.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Presson Bassa up the Val Meledrio": "Malga Presson Bassa per la Val Meledrio",
+    "The Segheria Veneziana (Venetian sawmill) at Dimaro, the published start": "La Segheria Veneziana di Dimaro, la partenza indicata",
+    "The Val Meledrio forest road is used by forestry and malga vehicles with a permit: keep your dog close when one comes.": "La strada forestale della Val Meledrio è percorsa dai mezzi forestali e della malga con permesso: tieni il cane vicino quando ne arriva uno.",
+    "The board places the malga in the Adamello Brenta Nature Park, whose rules ask for dogs on a lead throughout the park: keep your dog on the lead.": "L’ente colloca la malga nel Parco Naturale Adamello Brenta, che chiede i cani al guinzaglio in tutto il parco: tieni il cane al guinzaglio."
+  }
+}

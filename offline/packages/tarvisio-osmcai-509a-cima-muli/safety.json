@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tarvisio-osmcai-509a-cima-muli",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 520,
+    "highestPointM": 1498,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 46.528541,
+    "lng": 13.546198,
+    "label": "The car park at Val Bartolo"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Tarvisio asks for dogs on a lead in public places, and a muzzle on medium and large dogs.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cima Muli from Val Bartolo": "Cima Muli da Val Bartolo",
+    "The car park at Val Bartolo": "Il parcheggio della Val Bartolo",
+    "Tarvisio asks for dogs on a lead in public places, and a muzzle on medium and large dogs.": "Tarvisio chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

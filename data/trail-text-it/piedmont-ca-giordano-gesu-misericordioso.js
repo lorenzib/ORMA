@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 798 from Cà Giordano along across open slopes and pastures past Cà Versaiga, Bagiarelle and Molino Ciotino to Gesù Misericordioso, and back the same way: 14.6 km there and back with 615 m of climb, about 5 h 15.": "Il sentiero 798 da Cà Giordano su pendii aperti e pascoli passando per Cà Versaiga, Bagiarelle e Molino Ciotino fino a Gesù Misericordioso, e ritorno per la stessa via: 14,6 km andata e ritorno con 615 m di dislivello, circa 5 h 15.",
   "Start at Cà Giordano: 7.3 km and about 367 m up to Gesù Misericordioso, then the same way back, about 5 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Cà Giordano: 7,3 km e circa 367 m di salita fino a Gesù Misericordioso, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Cà Giordano, Valduggia, where waymarked path 798 starts": "Cà Giordano, Valduggia, dove parte il sentiero 798",
   "Route map of Gesù Misericordioso from Cà Giordano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà Giordano a Gesù Misericordioso: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

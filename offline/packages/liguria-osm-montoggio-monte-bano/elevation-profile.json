@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-montoggio-monte-bano",
+  "distanceKm": 5.7,
+  "ascentM": 546,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 442
+    },
+    {
+      "km": 0.4,
+      "elev": 479
+    },
+    {
+      "km": 0.9,
+      "elev": 553
+    },
+    {
+      "km": 1.3,
+      "elev": 620
+    },
+    {
+      "km": 1.7,
+      "elev": 717
+    },
+    {
+      "km": 2.2,
+      "elev": 836
+    },
+    {
+      "km": 2.6,
+      "elev": 954
+    },
+    {
+      "km": 2.8,
+      "elev": 974
+    },
+    {
+      "km": 3,
+      "elev": 962
+    },
+    {
+      "km": 3.4,
+      "elev": 865
+    },
+    {
+      "km": 3.8,
+      "elev": 775
+    },
+    {
+      "km": 4.3,
+      "elev": 645
+    },
+    {
+      "km": 4.7,
+      "elev": 568
+    },
+    {
+      "km": 5.1,
+      "elev": 488
+    },
+    {
+      "km": 5.6,
+      "elev": 451
+    },
+    {
+      "km": 5.7,
+      "elev": 442
+    }
+  ]
+}

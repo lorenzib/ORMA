@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-bernardo-piana-della-sella",
+  "distanceKm": 9.1,
+  "ascentM": 375,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 593
+    },
+    {
+      "km": 0.7,
+      "elev": 692
+    },
+    {
+      "km": 1.4,
+      "elev": 794
+    },
+    {
+      "km": 2.1,
+      "elev": 849
+    },
+    {
+      "km": 2.8,
+      "elev": 890
+    },
+    {
+      "km": 3.3,
+      "elev": 931
+    },
+    {
+      "km": 3.5,
+      "elev": 922
+    },
+    {
+      "km": 4.2,
+      "elev": 894
+    },
+    {
+      "km": 4.7,
+      "elev": 883
+    },
+    {
+      "km": 5.4,
+      "elev": 899
+    },
+    {
+      "km": 6.1,
+      "elev": 924
+    },
+    {
+      "km": 6.8,
+      "elev": 854
+    },
+    {
+      "km": 7.5,
+      "elev": 818
+    },
+    {
+      "km": 8.2,
+      "elev": 722
+    },
+    {
+      "km": 8.8,
+      "elev": 634
+    },
+    {
+      "km": 9.1,
+      "elev": 593
+    }
+  ]
+}

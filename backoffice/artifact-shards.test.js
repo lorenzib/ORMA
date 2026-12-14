@@ -10,8 +10,9 @@ const {
 /**
  * dossier-review-queue outgrew one Firestore property when the catalogue
  * passed 400 trails (30 October 2026). The store writes an artifact over
- * SHARD_BYTES in pieces and reads it back whole, so nothing that reads the
- * queue changes. These hold the parts that would go wrong quietly: a piece
+ * SHARD_BYTES in pieces and reads it back whole, so nothing that reads it
+ * changes. (The queue itself has since moved to pages, review-queue-pages.test.js;
+ * every other large artifact still uses these pieces.) These hold the parts that would go wrong quietly: a piece
  * cut through a character, a reader joining two writes, and spare pieces
  * left to be read as current.
  */
@@ -51,21 +52,21 @@ function bigQueue(bytes){
 describe('an artifact larger than one Firestore property',()=>{
   test('a small artifact is still one document, exactly as before',async()=>{
     const db=memoryDb();
-    await new FirestoreBackofficeStore({db}).setArtifact('dossier-review-queue',{items:[]});
-    expect(db.docs.get('dossier-review-queue').dataEncoding).toBe(ARTIFACT_DATA_ENCODING);
-    expect(db.docs.has(shardDocumentId('dossier-review-queue',1))).toBe(false);
+    await new FirestoreBackofficeStore({db}).setArtifact('trail-orchestration',{items:[]});
+    expect(db.docs.get('trail-orchestration').dataEncoding).toBe(ARTIFACT_DATA_ENCODING);
+    expect(db.docs.has(shardDocumentId('trail-orchestration',1))).toBe(false);
   });
 
   test('is written in pieces under the limit and read back whole by a fresh store',async()=>{
     const db=memoryDb();
     const queue=bigQueue(SHARD_BYTES*2.4);
-    await new FirestoreBackofficeStore({db}).setArtifact('dossier-review-queue',queue);
-    const head=db.docs.get('dossier-review-queue');
+    await new FirestoreBackofficeStore({db}).setArtifact('trail-orchestration',queue);
+    const head=db.docs.get('trail-orchestration');
     expect(head.dataEncoding).toBe(SHARDED_ARTIFACT_ENCODING);
     expect(head.shardCount).toBe(3);
-    for(const id of ['dossier-review-queue',shardDocumentId('dossier-review-queue',1),shardDocumentId('dossier-review-queue',2)])
+    for(const id of ['trail-orchestration',shardDocumentId('trail-orchestration',1),shardDocumentId('trail-orchestration',2)])
       expect(Buffer.byteLength(db.docs.get(id).data,'utf8')).toBeLessThanOrEqual(SHARD_BYTES);
-    expect(await new FirestoreBackofficeStore({db}).getArtifact('dossier-review-queue')).toEqual(queue);
+    expect(await new FirestoreBackofficeStore({db}).getArtifact('trail-orchestration')).toEqual(queue);
   });
 
   test('never cuts a piece through a character',()=>{
@@ -77,21 +78,21 @@ describe('an artifact larger than one Firestore property',()=>{
 
   test('a reader that meets two writes reads again, and refuses rather than join them',async()=>{
     const db=memoryDb();
-    await new FirestoreBackofficeStore({db}).setArtifact('dossier-review-queue',bigQueue(SHARD_BYTES*1.5));
-    const shard=shardDocumentId('dossier-review-queue',1);
+    await new FirestoreBackofficeStore({db}).setArtifact('trail-orchestration',bigQueue(SHARD_BYTES*1.5));
+    const shard=shardDocumentId('trail-orchestration',1);
     db.docs.set(shard,{...db.docs.get(shard),shardToken:'another-write'});
-    await expect(new FirestoreBackofficeStore({db}).getArtifact('dossier-review-queue'))
+    await expect(new FirestoreBackofficeStore({db}).getArtifact('trail-orchestration'))
       .rejects.toThrow('split across documents from different writes');
   });
 
   test('a write that shrinks drops the pieces it no longer uses',async()=>{
     const db=memoryDb();
     const store=new FirestoreBackofficeStore({db});
-    await store.setArtifact('dossier-review-queue',bigQueue(SHARD_BYTES*2.4));
-    await store.setArtifact('dossier-review-queue',{items:[]});
-    expect(db.docs.has(shardDocumentId('dossier-review-queue',1))).toBe(false);
-    expect(db.docs.has(shardDocumentId('dossier-review-queue',2))).toBe(false);
-    expect(await new FirestoreBackofficeStore({db}).getArtifact('dossier-review-queue')).toEqual({items:[]});
+    await store.setArtifact('trail-orchestration',bigQueue(SHARD_BYTES*2.4));
+    await store.setArtifact('trail-orchestration',{items:[]});
+    expect(db.docs.has(shardDocumentId('trail-orchestration',1))).toBe(false);
+    expect(db.docs.has(shardDocumentId('trail-orchestration',2))).toBe(false);
+    expect(await new FirestoreBackofficeStore({db}).getArtifact('trail-orchestration')).toEqual({items:[]});
   });
 
   test('past the last piece it refuses the write instead of losing the end',async()=>{

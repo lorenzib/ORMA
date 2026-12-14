@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "goms-kneippweg-blitzingen",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 2.8,
+    "ascentM": 180,
+    "highestPointM": 1495,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 46.441789,
+    "lng": 8.201865,
+    "label": "Blitzingen, car park at the Chaschtebiel turning"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first stretch is a quiet lane through a short underpass in the avalanche dam: lead on there.",
+    "The Kneipp basins and barefoot stations are for people: keep your dog out of them.",
+    "Cattle may graze the meadows in summer: Valais law asks for a lead near livestock.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Kneipp path above Blitzingen by Wiler and Ammere": "Il percorso Kneipp sopra Blitzingen per Wiler e Ammere",
+    "Blitzingen, car park at the Chaschtebiel turning": "Blitzingen, parcheggio al bivio per Chaschtebiel",
+    "The first stretch is a quiet lane through a short underpass in the avalanche dam: lead on there.": "Il primo tratto è una stradina tranquilla che passa in un breve sottopasso nel vallo antivalanga: lì metti il guinzaglio.",
+    "The Kneipp basins and barefoot stations are for people: keep your dog out of them.": "Le vasche Kneipp e le stazioni a piedi nudi sono per le persone: tieni il cane fuori.",
+    "Cattle may graze the meadows in summer: Valais law asks for a lead near livestock.": "D’estate le mucche possono pascolare sui prati: la legge vallesana chiede il guinzaglio vicino al bestiame."
+  }
+}
