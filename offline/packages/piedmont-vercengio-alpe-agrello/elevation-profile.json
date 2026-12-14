@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vercengio-alpe-agrello",
+  "distanceKm": 6.3,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1304
+    },
+    {
+      "km": 0.2,
+      "elev": 1316
+    },
+    {
+      "km": 0.5,
+      "elev": 1302
+    },
+    {
+      "km": 1,
+      "elev": 1235
+    },
+    {
+      "km": 1.4,
+      "elev": 1171
+    },
+    {
+      "km": 2,
+      "elev": 1159
+    },
+    {
+      "km": 2.4,
+      "elev": 1152
+    },
+    {
+      "km": 3,
+      "elev": 1132
+    },
+    {
+      "km": 3.1,
+      "elev": 1093
+    },
+    {
+      "km": 3.5,
+      "elev": 1154
+    },
+    {
+      "km": 3.8,
+      "elev": 1152
+    },
+    {
+      "km": 4.3,
+      "elev": 1159
+    },
+    {
+      "km": 4.8,
+      "elev": 1171
+    },
+    {
+      "km": 5.3,
+      "elev": 1233
+    },
+    {
+      "km": 5.7,
+      "elev": 1279
+    },
+    {
+      "km": 6.2,
+      "elev": 1307
+    },
+    {
+      "km": 6.3,
+      "elev": 1304
+    }
+  ]
+}

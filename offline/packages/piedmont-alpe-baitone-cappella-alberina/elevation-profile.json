@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-baitone-cappella-alberina",
+  "distanceKm": 3.2,
+  "ascentM": 135,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 592
+    },
+    {
+      "km": 0.2,
+      "elev": 581
+    },
+    {
+      "km": 0.5,
+      "elev": 578
+    },
+    {
+      "km": 0.7,
+      "elev": 579
+    },
+    {
+      "km": 1,
+      "elev": 618
+    },
+    {
+      "km": 1.2,
+      "elev": 635
+    },
+    {
+      "km": 1.5,
+      "elev": 639
+    },
+    {
+      "km": 1.7,
+      "elev": 650
+    },
+    {
+      "km": 1.9,
+      "elev": 650
+    },
+    {
+      "km": 2.2,
+      "elev": 626
+    },
+    {
+      "km": 2.4,
+      "elev": 582
+    },
+    {
+      "km": 2.6,
+      "elev": 573
+    },
+    {
+      "km": 2.7,
+      "elev": 575
+    },
+    {
+      "km": 2.9,
+      "elev": 579
+    },
+    {
+      "km": 3.2,
+      "elev": 586
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pantera-ciargiur-di-sotto",
+  "distanceKm": 4,
+  "ascentM": 415,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 872
+    },
+    {
+      "km": 0.3,
+      "elev": 903
+    },
+    {
+      "km": 0.6,
+      "elev": 966
+    },
+    {
+      "km": 0.9,
+      "elev": 1050
+    },
+    {
+      "km": 1.2,
+      "elev": 1141
+    },
+    {
+      "km": 1.5,
+      "elev": 1173
+    },
+    {
+      "km": 1.9,
+      "elev": 1264
+    },
+    {
+      "km": 2,
+      "elev": 1289
+    },
+    {
+      "km": 2.1,
+      "elev": 1271
+    },
+    {
+      "km": 2.5,
+      "elev": 1182
+    },
+    {
+      "km": 2.8,
+      "elev": 1149
+    },
+    {
+      "km": 3.1,
+      "elev": 1061
+    },
+    {
+      "km": 3.4,
+      "elev": 968
+    },
+    {
+      "km": 3.7,
+      "elev": 906
+    },
+    {
+      "km": 4,
+      "elev": 878
+    }
+  ]
+}

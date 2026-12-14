@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-olgiate-molgora-crosaccia",
+  "distanceKm": 7.3,
+  "ascentM": 370,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 292
+    },
+    {
+      "km": 0.6,
+      "elev": 289
+    },
+    {
+      "km": 0.9,
+      "elev": 280
+    },
+    {
+      "km": 1.1,
+      "elev": 292
+    },
+    {
+      "km": 1.7,
+      "elev": 351
+    },
+    {
+      "km": 2.2,
+      "elev": 440
+    },
+    {
+      "km": 2.8,
+      "elev": 484
+    },
+    {
+      "km": 3.3,
+      "elev": 593
+    },
+    {
+      "km": 3.5,
+      "elev": 622
+    },
+    {
+      "km": 3.8,
+      "elev": 622
+    },
+    {
+      "km": 4.3,
+      "elev": 519
+    },
+    {
+      "km": 4.9,
+      "elev": 433
+    },
+    {
+      "km": 5.5,
+      "elev": 374
+    },
+    {
+      "km": 6,
+      "elev": 318
+    },
+    {
+      "km": 6.6,
+      "elev": 289
+    },
+    {
+      "km": 7.1,
+      "elev": 291
+    },
+    {
+      "km": 7.3,
+      "elev": 292
+    }
+  ]
+}

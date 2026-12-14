@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-243-campigna-rifugio-villaneta",
+  "distanceKm": 9.9,
+  "ascentM": 563,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1069
+    },
+    {
+      "km": 0.8,
+      "elev": 936
+    },
+    {
+      "km": 1.5,
+      "elev": 848
+    },
+    {
+      "km": 1.6,
+      "elev": 837
+    },
+    {
+      "km": 2.3,
+      "elev": 908
+    },
+    {
+      "km": 3,
+      "elev": 895
+    },
+    {
+      "km": 3.8,
+      "elev": 1023
+    },
+    {
+      "km": 4.1,
+      "elev": 1074
+    },
+    {
+      "km": 4.5,
+      "elev": 1033
+    },
+    {
+      "km": 5.1,
+      "elev": 1009
+    },
+    {
+      "km": 5.9,
+      "elev": 1060
+    },
+    {
+      "km": 6.6,
+      "elev": 950
+    },
+    {
+      "km": 7.4,
+      "elev": 890
+    },
+    {
+      "km": 8.1,
+      "elev": 840
+    },
+    {
+      "km": 8.9,
+      "elev": 923
+    },
+    {
+      "km": 9.7,
+      "elev": 1033
+    },
+    {
+      "km": 9.9,
+      "elev": 1069
+    }
+  ]
+}

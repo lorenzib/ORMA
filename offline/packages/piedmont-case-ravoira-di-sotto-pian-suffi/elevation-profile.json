@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-ravoira-di-sotto-pian-suffi",
+  "distanceKm": 8.2,
+  "ascentM": 411,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1219
+    },
+    {
+      "km": 0.6,
+      "elev": 1191
+    },
+    {
+      "km": 0.8,
+      "elev": 1172
+    },
+    {
+      "km": 1.3,
+      "elev": 1204
+    },
+    {
+      "km": 1.9,
+      "elev": 1222
+    },
+    {
+      "km": 2.5,
+      "elev": 1290
+    },
+    {
+      "km": 3.1,
+      "elev": 1371
+    },
+    {
+      "km": 3.7,
+      "elev": 1444
+    },
+    {
+      "km": 4.1,
+      "elev": 1463
+    },
+    {
+      "km": 4.3,
+      "elev": 1449
+    },
+    {
+      "km": 4.9,
+      "elev": 1413
+    },
+    {
+      "km": 5.5,
+      "elev": 1323
+    },
+    {
+      "km": 6.1,
+      "elev": 1250
+    },
+    {
+      "km": 6.8,
+      "elev": 1197
+    },
+    {
+      "km": 7.4,
+      "elev": 1173
+    },
+    {
+      "km": 8,
+      "elev": 1215
+    },
+    {
+      "km": 8.2,
+      "elev": 1219
+    }
+  ]
+}

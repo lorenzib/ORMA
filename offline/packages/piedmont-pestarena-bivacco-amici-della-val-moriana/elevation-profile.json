@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pestarena-bivacco-amici-della-val-moriana",
+  "distanceKm": 5.9,
+  "ascentM": 734,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1049
+    },
+    {
+      "km": 0.5,
+      "elev": 1113
+    },
+    {
+      "km": 0.9,
+      "elev": 1268
+    },
+    {
+      "km": 1.4,
+      "elev": 1349
+    },
+    {
+      "km": 1.8,
+      "elev": 1446
+    },
+    {
+      "km": 2.2,
+      "elev": 1633
+    },
+    {
+      "km": 2.7,
+      "elev": 1768
+    },
+    {
+      "km": 2.9,
+      "elev": 1782
+    },
+    {
+      "km": 3.1,
+      "elev": 1768
+    },
+    {
+      "km": 3.5,
+      "elev": 1706
+    },
+    {
+      "km": 4,
+      "elev": 1471
+    },
+    {
+      "km": 4.4,
+      "elev": 1366
+    },
+    {
+      "km": 4.9,
+      "elev": 1286
+    },
+    {
+      "km": 5.3,
+      "elev": 1145
+    },
+    {
+      "km": 5.7,
+      "elev": 1072
+    },
+    {
+      "km": 5.8,
+      "elev": 1043
+    },
+    {
+      "km": 5.9,
+      "elev": 1049
+    }
+  ]
+}

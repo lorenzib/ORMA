@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-planaval-bonalex",
+  "distanceKm": 10.1,
+  "ascentM": 670,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1772
+    },
+    {
+      "km": 0.8,
+      "elev": 1882
+    },
+    {
+      "km": 1.5,
+      "elev": 2019
+    },
+    {
+      "km": 2.3,
+      "elev": 2164
+    },
+    {
+      "km": 3.1,
+      "elev": 2308
+    },
+    {
+      "km": 3.8,
+      "elev": 2369
+    },
+    {
+      "km": 4.6,
+      "elev": 2353
+    },
+    {
+      "km": 5.2,
+      "elev": 2342
+    },
+    {
+      "km": 6,
+      "elev": 2347
+    },
+    {
+      "km": 6.3,
+      "elev": 2370
+    },
+    {
+      "km": 6.8,
+      "elev": 2330
+    },
+    {
+      "km": 7.6,
+      "elev": 2215
+    },
+    {
+      "km": 8.3,
+      "elev": 2069
+    },
+    {
+      "km": 9.1,
+      "elev": 1916
+    },
+    {
+      "km": 9.9,
+      "elev": 1789
+    },
+    {
+      "km": 10.1,
+      "elev": 1772
+    }
+  ]
+}

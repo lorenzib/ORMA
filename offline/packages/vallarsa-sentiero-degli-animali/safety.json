@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallarsa-sentiero-degli-animali",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 79,
+    "highestPointM": 892,
+    "expectedDuration": "40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.777162,
+    "lng": 11.124263,
+    "label": "Opposite the Albergo Ristorante Aurora in Parrocchia, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "OSM marks about 510 m of the loop as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Animal Trail above Parrocchia": "Sentiero degli Animali",
+    "Opposite the Albergo Ristorante Aurora in Parrocchia, the published start": "Di fronte all’Albergo Ristorante Aurora a Parrocchia, la partenza ufficiale",
+    "OSM marks about 510 m of the loop as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "OSM segna circa 510 m dell’anello come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane."
+  }
+}

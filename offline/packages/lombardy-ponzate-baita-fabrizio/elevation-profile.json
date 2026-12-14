@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponzate-baita-fabrizio",
+  "distanceKm": 12.5,
+  "ascentM": 692,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 529
+    },
+    {
+      "km": 1,
+      "elev": 568
+    },
+    {
+      "km": 1.9,
+      "elev": 615
+    },
+    {
+      "km": 2.9,
+      "elev": 755
+    },
+    {
+      "km": 3.8,
+      "elev": 892
+    },
+    {
+      "km": 4.7,
+      "elev": 963
+    },
+    {
+      "km": 5.7,
+      "elev": 1022
+    },
+    {
+      "km": 6.2,
+      "elev": 1137
+    },
+    {
+      "km": 6.5,
+      "elev": 1060
+    },
+    {
+      "km": 7.4,
+      "elev": 972
+    },
+    {
+      "km": 8.4,
+      "elev": 897
+    },
+    {
+      "km": 9.3,
+      "elev": 795
+    },
+    {
+      "km": 10.3,
+      "elev": 645
+    },
+    {
+      "km": 11.2,
+      "elev": 577
+    },
+    {
+      "km": 12.2,
+      "elev": 536
+    },
+    {
+      "km": 12.5,
+      "elev": 529
+    }
+  ]
+}

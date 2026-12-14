@@ -129,12 +129,14 @@
         ? label('appYou.pendingDog', 'Log in to keep this profile')
         : (dog.breed ? `${dog.breed} · ` : '') + label('appYou.scored', 'every trail scored for {name}', { name:dog.name || label('appYou.yourDog', 'your dog') })));
       action.textContent = label('appYou.edit', 'Edit');
-      action.href = uid ? '/account.html?next=account.html' : '/onboarding.html';
+      action.href = uid ? '/account.html?next=account.html' : '/?dog=1';
     } else {
       words.appendChild(el('div', 'app-you-dogname', label('appYou.addDogTitle', 'Add your dog')));
       words.appendChild(el('div', 'app-you-dogline', label('appYou.addDogLine', 'ORMA scores every trail for your dog')));
       action.textContent = label('appYou.add', 'Add');
-      action.href = uid ? '/account.html?mode=add&next=account.html' : '/onboarding.html';
+      // The dog questions on the app's first screen (app-welcome.js); the three
+      // intro slides that used to come first are retired (owner, 14 Dec 2026).
+      action.href = uid ? '/account.html?mode=add&next=account.html' : '/?dog=1';
     }
     card.appendChild(words);
     card.appendChild(action);

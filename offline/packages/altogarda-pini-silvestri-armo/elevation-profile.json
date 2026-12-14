@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "altogarda-pini-silvestri-armo",
+  "distanceKm": 7.7,
+  "ascentM": 379,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 868
+    },
+    {
+      "km": 0.6,
+      "elev": 793
+    },
+    {
+      "km": 1.2,
+      "elev": 787
+    },
+    {
+      "km": 1.4,
+      "elev": 774
+    },
+    {
+      "km": 1.8,
+      "elev": 817
+    },
+    {
+      "km": 2.4,
+      "elev": 867
+    },
+    {
+      "km": 2.9,
+      "elev": 927
+    },
+    {
+      "km": 3.5,
+      "elev": 1055
+    },
+    {
+      "km": 4.2,
+      "elev": 1048
+    },
+    {
+      "km": 4.7,
+      "elev": 1082
+    },
+    {
+      "km": 5.3,
+      "elev": 1105
+    },
+    {
+      "km": 5.9,
+      "elev": 1113
+    },
+    {
+      "km": 6.5,
+      "elev": 1145
+    },
+    {
+      "km": 7,
+      "elev": 977
+    },
+    {
+      "km": 7.6,
+      "elev": 850
+    },
+    {
+      "km": 7.7,
+      "elev": 868
+    }
+  ]
+}
