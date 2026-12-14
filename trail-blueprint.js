@@ -202,15 +202,24 @@
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
-    if (style === 'verified') {
+    if (style === 'verified' || style === 'neutral') {
       // Verified is a green seal right after the title, its words on hover or
       // tap (owner, 10 Dec). It follows the name if the name is written again.
-      el.className = 'td-title-seal';
+      // "Reviewed by ORMA" is the same kind of mark, grey with an eye, so it
+      // no longer takes a line of its own (owner, 14 Dec); the sentence under
+      // "About this page" still says it in full.
+      el.className = style === 'verified' ? 'td-title-seal' : 'td-title-seal td-title-seal--reviewed';
       el.setAttribute('role', 'img');
       el.setAttribute('tabindex', '0');
       el.setAttribute('aria-label', label);
       el.setAttribute('data-tip', label);
-      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>';
+      el.innerHTML = style === 'verified'
+        ? '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>'
+        : '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.6"/></svg>';
+      // A tap shows the words too: a phone has no hover, and not every phone
+      // focuses a mark that is not a button.
+      el.addEventListener('click', () => el.classList.toggle('is-open'));
+      el.addEventListener('blur', () => el.classList.remove('is-open'));
       const title = $('trailName');
       const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
       place();
@@ -458,8 +467,13 @@
     const chip = seasonWords && seasonWords.seasonChip ? seasonWords.seasonChip(t.season, new Date().getMonth() + 1) : null;
     if (chip && tags && !tags.querySelector('.trail-season-tag')) {
       // Seasonal risks to dogs, only in the months they apply.
+      // Two words did not say what the tag is about (owner, 14 Dec: "Salted
+      // roads, what is this?"), so here the tag also says what to do, and a
+      // tap goes to the sentence that explains it under "For your dog". The
+      // short name stays as that sentence's heading and on the walk cards.
+      const DOG_TAG_WORDS = { salt: 'Salted roads in winter: rinse paws' };
       const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
-        .map(risk => `<span class="dp-badge trail-season-tag trail-season-tag--dog"><span>${esc(risk.label)}</span></span>`).join('');
+        .map(risk => `<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#td2SafetyCard" data-dog-season="${esc(risk.kind)}"><span>${esc(DOG_TAG_WORDS[risk.kind] ? tx(DOG_TAG_WORDS[risk.kind]) : risk.label)}</span></a>`).join('');
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';

@@ -1948,6 +1948,7 @@ window.ORMA_PHRASES_IT = {
   "Cows on the pastures": "Mucche al pascolo",
   "Hot months": "Mesi caldi",
   "Salted roads": "Strade con sale",
+  "Salted roads in winter: rinse paws": "Strade con sale d’inverno: sciacqua le zampe",
   "For your dog": "Per il tuo cane",
   "{range}: pine processionary caterpillars come down from the pines below about {alt} m, and they are a danger to dogs. Keep your dog away from pines and from the caterpillars.": "{range}: sotto i {alt} m circa i bruchi della processionaria scendono dai pini e sono un pericolo per i cani. Tieni il cane lontano dai pini e dai bruchi.",
   "{range}: ticks in the woods below about {alt} m, most of all from late May to mid-June. Check your dog after the walk.": "{range}: zecche nei boschi sotto i {alt} m circa, soprattutto da fine maggio a metà giugno. Controlla il cane dopo la camminata.",
