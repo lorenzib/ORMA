@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bocenago-cascata-masanel",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 116,
+    "highestPointM": 831,
+    "expectedDuration": "55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.117155,
+    "lng": 10.757999,
+    "label": "The town hall of Bocenago, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1164973,
+      "lng": 10.7586464,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1163379,
+      "lng": 10.7570465,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.11669,
+      "lng": 10.7571962,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The way back follows the SP236 for about 100 m into Bocenago: keep your dog on a short lead there.",
+    "At the Masanel waterfall the path crosses a small wooden bridge and drops in hairpins: keep your dog close.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Masanel waterfall above Bocenago": "La cascata del Masanel sopra Bocenago",
+    "The town hall of Bocenago, the published start": "Il municipio di Bocenago, la partenza ufficiale",
+    "The way back follows the SP236 for about 100 m into Bocenago: keep your dog on a short lead there.": "Il ritorno segue la SP236 per circa 100 m fino a Bocenago: lì tieni il cane al guinzaglio corto.",
+    "At the Masanel waterfall the path crosses a small wooden bridge and drops in hairpins: keep your dog close.": "Alla cascata del Masanel il sentiero attraversa un ponticello in legno e scende a tornanti: tieni il cane vicino."
+  }
+}

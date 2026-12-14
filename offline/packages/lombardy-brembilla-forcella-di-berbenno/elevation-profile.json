@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-brembilla-forcella-di-berbenno",
+  "distanceKm": 4.8,
+  "ascentM": 331,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 427
+    },
+    {
+      "km": 0.4,
+      "elev": 475
+    },
+    {
+      "km": 0.7,
+      "elev": 551
+    },
+    {
+      "km": 1.1,
+      "elev": 610
+    },
+    {
+      "km": 1.5,
+      "elev": 675
+    },
+    {
+      "km": 1.8,
+      "elev": 735
+    },
+    {
+      "km": 2.2,
+      "elev": 755
+    },
+    {
+      "km": 2.4,
+      "elev": 764
+    },
+    {
+      "km": 2.5,
+      "elev": 759
+    },
+    {
+      "km": 2.8,
+      "elev": 736
+    },
+    {
+      "km": 3.2,
+      "elev": 686
+    },
+    {
+      "km": 3.6,
+      "elev": 636
+    },
+    {
+      "km": 3.9,
+      "elev": 555
+    },
+    {
+      "km": 4.3,
+      "elev": 505
+    },
+    {
+      "km": 4.6,
+      "elev": 442
+    },
+    {
+      "km": 4.8,
+      "elev": 427
+    }
+  ]
+}

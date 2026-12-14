@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-cascina-crotte",
+  "distanceKm": 4.9,
+  "ascentM": 285,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1249
+    },
+    {
+      "km": 0.4,
+      "elev": 1245
+    },
+    {
+      "km": 0.8,
+      "elev": 1249
+    },
+    {
+      "km": 1.1,
+      "elev": 1222
+    },
+    {
+      "km": 1.5,
+      "elev": 1153
+    },
+    {
+      "km": 1.9,
+      "elev": 1112
+    },
+    {
+      "km": 2.2,
+      "elev": 1043
+    },
+    {
+      "km": 2.4,
+      "elev": 1009
+    },
+    {
+      "km": 2.6,
+      "elev": 1032
+    },
+    {
+      "km": 3,
+      "elev": 1107
+    },
+    {
+      "km": 3.3,
+      "elev": 1143
+    },
+    {
+      "km": 3.7,
+      "elev": 1217
+    },
+    {
+      "km": 4.1,
+      "elev": 1249
+    },
+    {
+      "km": 4.3,
+      "elev": 1262
+    },
+    {
+      "km": 4.4,
+      "elev": 1250
+    },
+    {
+      "km": 4.8,
+      "elev": 1248
+    },
+    {
+      "km": 4.9,
+      "elev": 1249
+    }
+  ]
+}

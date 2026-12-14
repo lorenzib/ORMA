@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-salbertrand-cappella-di-san-pancrazio",
+  "distanceKm": 4.3,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1038
+    },
+    {
+      "km": 0.3,
+      "elev": 1060
+    },
+    {
+      "km": 0.7,
+      "elev": 1127
+    },
+    {
+      "km": 1,
+      "elev": 1165
+    },
+    {
+      "km": 1.3,
+      "elev": 1251
+    },
+    {
+      "km": 1.6,
+      "elev": 1280
+    },
+    {
+      "km": 2,
+      "elev": 1340
+    },
+    {
+      "km": 2.1,
+      "elev": 1391
+    },
+    {
+      "km": 2.2,
+      "elev": 1372
+    },
+    {
+      "km": 2.6,
+      "elev": 1297
+    },
+    {
+      "km": 2.9,
+      "elev": 1270
+    },
+    {
+      "km": 3.2,
+      "elev": 1204
+    },
+    {
+      "km": 3.6,
+      "elev": 1141
+    },
+    {
+      "km": 3.9,
+      "elev": 1071
+    },
+    {
+      "km": 4.2,
+      "elev": 1039
+    },
+    {
+      "km": 4.3,
+      "elev": 1038
+    }
+  ]
+}

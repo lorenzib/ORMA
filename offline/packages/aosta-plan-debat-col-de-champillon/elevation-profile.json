@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plan-debat-col-de-champillon",
+  "distanceKm": 6.7,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2082
+    },
+    {
+      "km": 0.5,
+      "elev": 2131
+    },
+    {
+      "km": 1,
+      "elev": 2229
+    },
+    {
+      "km": 1.5,
+      "elev": 2306
+    },
+    {
+      "km": 2,
+      "elev": 2400
+    },
+    {
+      "km": 2.5,
+      "elev": 2535
+    },
+    {
+      "km": 3,
+      "elev": 2669
+    },
+    {
+      "km": 3.3,
+      "elev": 2703
+    },
+    {
+      "km": 3.5,
+      "elev": 2696
+    },
+    {
+      "km": 4,
+      "elev": 2575
+    },
+    {
+      "km": 4.5,
+      "elev": 2431
+    },
+    {
+      "km": 5,
+      "elev": 2338
+    },
+    {
+      "km": 5.5,
+      "elev": 2258
+    },
+    {
+      "km": 6,
+      "elev": 2156
+    },
+    {
+      "km": 6.5,
+      "elev": 2083
+    },
+    {
+      "km": 6.6,
+      "elev": 2082
+    },
+    {
+      "km": 6.7,
+      "elev": 2082
+    }
+  ]
+}

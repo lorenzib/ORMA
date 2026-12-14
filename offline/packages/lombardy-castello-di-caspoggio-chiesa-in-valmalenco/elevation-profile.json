@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
+  "distanceKm": 9.9,
+  "ascentM": 562,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1056
+    },
+    {
+      "km": 0.8,
+      "elev": 1154
+    },
+    {
+      "km": 1.5,
+      "elev": 1207
+    },
+    {
+      "km": 2.3,
+      "elev": 1330
+    },
+    {
+      "km": 3,
+      "elev": 1428
+    },
+    {
+      "km": 3.8,
+      "elev": 1488
+    },
+    {
+      "km": 4.5,
+      "elev": 1568
+    },
+    {
+      "km": 4.8,
+      "elev": 1598
+    },
+    {
+      "km": 5.2,
+      "elev": 1597
+    },
+    {
+      "km": 5.9,
+      "elev": 1528
+    },
+    {
+      "km": 6.6,
+      "elev": 1451
+    },
+    {
+      "km": 7.4,
+      "elev": 1367
+    },
+    {
+      "km": 8.1,
+      "elev": 1261
+    },
+    {
+      "km": 8.9,
+      "elev": 1157
+    },
+    {
+      "km": 9.6,
+      "elev": 1091
+    },
+    {
+      "km": 9.9,
+      "elev": 1056
+    }
+  ]
+}
