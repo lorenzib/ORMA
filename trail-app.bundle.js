@@ -22023,12 +22023,12 @@ if(document.querySelector('.td2')){
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : '',
-      ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
+      words.line && !(snowNow && nowNote) ? `<p>${esc(words.line)}</p>` : '',
+      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
-      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
+      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p>` : '',
       words.dogSeasons.length ? `<h3 class="sp-season-dog" id="tdSeasonDog" style="scroll-margin-top:110px">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
-        `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
+        `<p>${esc(risk.line)}</p>`).join('')}${dogSourcesHtml(words.dogSeasons)}` : '',
     ].filter(Boolean).join('');
   }
   // What moved here from the dog card (owner's Your dog layout A, 10 Dec
@@ -22055,16 +22055,25 @@ if(document.querySelector('.td2')){
     }
     return out.join('');
   }
-  // A sentence with its source as a quiet link: the text reads as text, the
-  // link shows on hover, and the source and date sit in its title (4 Dec).
-  function quietHtml(line, sources) {
+  // No hidden links (owner, 14 Dec 2026): the sentences are plain text. The
+  // season text and the directions name no source on the page; the dog
+  // sentences, which give health advice, cite theirs openly in one small
+  // line: "Sources: Name · Name", each name once, the short publisher name
+  // (up to the first comma) as the link and the full name and date in its
+  // title. The sources themselves stay in the data.
+  function dogSourcesHtml(risks) {
     const seasonWords = window.DoloPawsTrailSeasonWords;
-    if (!seasonWords || !seasonWords.quietLinks) return esc(line);
-    return seasonWords.quietLinks(line, sources).map(part => {
-      if (!part.url) return esc(part.text);
-      const body = part.text.replace(/\s+$/, '');
-      return `<a class="q-src" href="${esc(part.url)}" title="${esc(part.title)}" target="_blank" rel="noopener">${esc(body)}</a>${esc(part.text.slice(body.length))}`;
-    }).join('');
+    const seen = new Set();
+    const links = [];
+    (risks || []).forEach(risk => (risk.sources || []).forEach(source => {
+      if (!source || !/^https?:\/\//.test(source.url || '')) return;
+      const name = String(source.label || '').split(',')[0].trim();
+      if (!name || seen.has(name)) return;
+      seen.add(name);
+      const title = seasonWords && seasonWords.sourceTitle ? seasonWords.sourceTitle(source) : '';
+      links.push(`<a href="${esc(source.url)}"${title ? ` title="${esc(title)}"` : ''} target="_blank" rel="noopener">${esc(name)}</a>`);
+    }));
+    return links.length ? `<p class="sp-sources">${esc(tx('Sources:'))} ${links.join(' · ')}</p>` : '';
   }
   // Where ORMA got a route is not something a walker asked. 123 of 162 trails
   // still described themselves as "imported from the OpenStreetMap hiking
@@ -22996,9 +23005,7 @@ if(document.querySelector('.td2')){
       // where they begin (owner's option A, 9 Dec): no chip.
       steps = t.walkSteps.map(step => esc(trailWords(typeof step === 'string' ? step : step.text)));
     } else if (guidanceSteps) {
-      steps = guidanceSteps.steps.map(step => step.source
-        ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
-        : esc(trailWords(step.text)));
+      steps = guidanceSteps.steps.map(step => esc(trailWords(step.text)));
     } else if (guidance) {
       steps = [guidanceLine('Route'), guidanceLine('Turns')].filter(Boolean).map(esc);
     } else if (routeSwitches.length) {

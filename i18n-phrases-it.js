@@ -1131,6 +1131,7 @@ window.ORMA_PHRASES_IT = {
   "Something went wrong, please try again.": "Qualcosa è andato storto, riprova.",
   "Source listed, not reviewed": "Fonte indicata, non controllata",
   "Source:": "Fonte:",
+  "Sources:": "Fonti:",
   "Spring": "Primavera",
   "Staff confirmed the policy": "Il personale ha confermato le regole",
   "Start": "Partenza",

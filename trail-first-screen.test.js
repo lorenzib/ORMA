@@ -65,6 +65,29 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     expect(appTrail).toContain('new ResizeObserver(fitFacts).observe(copy)');
   });
 
+  test('no hidden source links: plain sentences, one small Sources line under For your dog', () => {
+    const generator = read('scripts/generate-trail-pages.js');
+    for (const source of [blueprint, generator]) {
+      expect(source).not.toContain('quietHtml');
+      expect(source).toContain('function dogSourcesHtml(risks)');
+      expect(source).toContain("String(source.label || '').split(',')[0].trim()");
+      expect(source).toContain('<p class="sp-sources">');
+    }
+    // Photo credits keep their visible links (licences require them).
+    expect(generator).toContain('const quiet=(href,text,rel)=>`<a class="q-src"');
+    expect(blueprint).not.toContain('q-src');
+    expect(read('trail-page.css')).toContain('.td2 .sp-sources{margin:2px 0 0;font-size:11.5px;line-height:1.35;color:#6B786F;}');
+    const context = { window: {} };
+    vm.createContext(context);
+    vm.runInContext(read('i18n-phrases-it.js'), context);
+    expect(context.window.ORMA_PHRASES_IT['Sources:']).toBe('Fonti:');
+    // On a generated page: the dog sentence is text, its sources are named once.
+    const html = require('./test-support/trail-summary-page')('alpe-di-siusi-meadow-loop');
+    const dog = html.slice(html.indexOf('<h3 class="sp-season-dog">'));
+    expect(dog).toContain('<p>December to February: the roads and lanes on this walk may be salted when they ice over.');
+    expect(dog).toMatch(/<p class="sp-sources">Sources: <a href="https:[^"]+" title="Source: Province of Bolzano weather service, Bozen station temperatures, read on [^"]+" rel="noopener">Province of Bolzano weather service<\/a> · <a [^>]+>German Federal Chamber of Veterinarians<\/a><\/p>/);
+  });
+
   test('one Directions button: the blue map button is gone, the others stay', () => {
     const html = read('trail.html');
     expect(html).toContain('id="getDirectionsBtn"');
