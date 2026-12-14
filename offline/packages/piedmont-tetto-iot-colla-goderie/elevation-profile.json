@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-iot-colla-goderie",
+  "distanceKm": 7.2,
+  "ascentM": 501,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 762
+    },
+    {
+      "km": 0.5,
+      "elev": 786
+    },
+    {
+      "km": 1.1,
+      "elev": 862
+    },
+    {
+      "km": 1.6,
+      "elev": 902
+    },
+    {
+      "km": 2.2,
+      "elev": 1065
+    },
+    {
+      "km": 2.7,
+      "elev": 1141
+    },
+    {
+      "km": 3.3,
+      "elev": 1234
+    },
+    {
+      "km": 3.5,
+      "elev": 1260
+    },
+    {
+      "km": 3.8,
+      "elev": 1259
+    },
+    {
+      "km": 4.3,
+      "elev": 1168
+    },
+    {
+      "km": 4.8,
+      "elev": 1077
+    },
+    {
+      "km": 5.4,
+      "elev": 942
+    },
+    {
+      "km": 5.9,
+      "elev": 877
+    },
+    {
+      "km": 6.5,
+      "elev": 808
+    },
+    {
+      "km": 7,
+      "elev": 785
+    },
+    {
+      "km": 7.2,
+      "elev": 762
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-mezzegra-sasso-di-piazzo",
+  "distanceKm": 4.1,
+  "ascentM": 710,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 274
+    },
+    {
+      "km": 0.3,
+      "elev": 332
+    },
+    {
+      "km": 0.6,
+      "elev": 418
+    },
+    {
+      "km": 0.9,
+      "elev": 548
+    },
+    {
+      "km": 1.3,
+      "elev": 709
+    },
+    {
+      "km": 1.6,
+      "elev": 817
+    },
+    {
+      "km": 1.9,
+      "elev": 928
+    },
+    {
+      "km": 2,
+      "elev": 984
+    },
+    {
+      "km": 2.2,
+      "elev": 950
+    },
+    {
+      "km": 2.5,
+      "elev": 841
+    },
+    {
+      "km": 2.8,
+      "elev": 702
+    },
+    {
+      "km": 3.2,
+      "elev": 565
+    },
+    {
+      "km": 3.5,
+      "elev": 438
+    },
+    {
+      "km": 3.8,
+      "elev": 344
+    },
+    {
+      "km": 4.1,
+      "elev": 283
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-senons",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 393,
+    "highestPointM": 1325,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.34491,
+    "lng": 12.591436,
+    "label": "The crossroads sign board at the foot of Casera Pussa, just before the Rifugio Pussa, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "There is no water on the way except run-off, as the board warns: carry enough for you and your dog, above all in the warm season.",
+    "The malga basin may have grazing cattle in summer: keep your dog on a short lead near the herd.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Senons from the Rifugio Pussa": "Casera Senons dal Rifugio Pussa",
+    "The crossroads sign board at the foot of Casera Pussa, just before the Rifugio Pussa, the published start": "Il grande pannello crocevia alla base di Casera Pussa, poco prima del Rifugio Pussa, la partenza indicata",
+    "There is no water on the way except run-off, as the board warns: carry enough for you and your dog, above all in the warm season.": "Lungo il percorso non c’è acqua, se non di ruscellamento, come avverte l’ente: portane abbastanza per te e per il cane, soprattutto nella stagione calda.",
+    "The malga basin may have grazing cattle in summer: keep your dog on a short lead near the herd.": "D’estate nella conca della malga può pascolare il bestiame: tieni il cane al guinzaglio corto vicino alla mandria."
+  }
+}
