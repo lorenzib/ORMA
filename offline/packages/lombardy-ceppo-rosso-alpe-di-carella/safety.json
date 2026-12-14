@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ceppo-rosso-alpe-di-carella",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 494,
+    "highestPointM": 753,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.847958,
+    "lng": 9.281774,
+    "label": "Ceppo Rosso, Canzo, where waymarked path 328 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe di Carella from Ceppo Rosso": "Da Ceppo Rosso all’Alpe di Carella",
+    "Ceppo Rosso, Canzo, where waymarked path 328 starts": "Ceppo Rosso, Canzo, dove parte il sentiero 328",
+    "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "avio-patriarca-del-baldo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 276,
+    "highestPointM": 1292,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.728301,
+    "lng": 10.884341,
+    "label": "The small car park by the picnic area at Malga Pian della Cenere, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.727878,
+      "lng": 10.8845612,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks almost all the path (about 475 m each way) as a mountain path (T2), and the board calls the last stretch fairly demanding: wear proper shoes and take it slowly with your dog.",
+    "Marmots, foxes and deer come down to the Pian della Cenere to drink: keep your dog on its lead in the meadows.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Pian della Cenere to the Patriarca del Baldo": "Dal Pian della Cenere al Patriarca del Baldo",
+    "The small car park by the picnic area at Malga Pian della Cenere, the published start": "Il piccolo parcheggio presso l’area picnic di Malga Pian della Cenere, la partenza ufficiale",
+    "OSM marks almost all the path (about 475 m each way) as a mountain path (T2), and the board calls the last stretch fairly demanding: wear proper shoes and take it slowly with your dog.": "OSM segna quasi tutto il sentiero (circa 475 m a ogni passaggio) come sentiero di montagna (T2) e l’APT descrive l’ultimo tratto come abbastanza impegnativo: porta scarpe adatte e procedi con calma insieme al cane.",
+    "Marmots, foxes and deer come down to the Pian della Cenere to drink: keep your dog on its lead in the meadows.": "Al Pian della Cenere scendono a bere marmotte, volpi e ungulati: nei prati tieni il cane al guinzaglio."
+  }
+}

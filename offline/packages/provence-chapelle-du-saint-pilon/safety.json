@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-du-saint-pilon",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 315,
+    "highestPointM": 969,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 43.335276,
+    "lng": 5.758666,
+    "label": "The Hostellerie Est car park, the board’s « Trois chênes » car park (Plan-d’Aups-Sainte-Baume), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The end of the climb is a mountain crest: the Département advises checking the weather first and avoiding the walk in rain, fog or wind.",
+    "On the crest the path crosses limestone pavement (lapiaz) to the chapel: watch your footing and your dog’s paws in the cracks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle du Saint-Pilon from the Hostellerie car park": "Chapelle du Saint-Pilon dal parcheggio dell’Hostellerie",
+    "The Hostellerie Est car park, the board’s « Trois chênes » car park (Plan-d’Aups-Sainte-Baume), the published start": "Il parcheggio Hostellerie Est, il parcheggio « Trois chênes » indicato dal Département (Plan-d’Aups-Sainte-Baume), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The end of the climb is a mountain crest: the Département advises checking the weather first and avoiding the walk in rain, fog or wind.": "La parte finale della salita è una cresta di montagna: il Département consiglia di controllare il meteo e di evitare il giro con pioggia, nebbia o vento.",
+    "On the crest the path crosses limestone pavement (lapiaz) to the chapel: watch your footing and your dog’s paws in the cracks.": "Sulla cresta il sentiero attraversa rocce calcaree fessurate (lapiaz) fino alla cappella: guarda dove metti i piedi e fai attenzione alle zampe del cane nelle fessure."
+  }
+}

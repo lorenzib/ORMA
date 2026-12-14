@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-monno-sambucc",
+  "distanceKm": 6.4,
+  "ascentM": 406,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1068
+    },
+    {
+      "km": 0.5,
+      "elev": 1150
+    },
+    {
+      "km": 1,
+      "elev": 1183
+    },
+    {
+      "km": 1.5,
+      "elev": 1267
+    },
+    {
+      "km": 1.7,
+      "elev": 1281
+    },
+    {
+      "km": 1.9,
+      "elev": 1232
+    },
+    {
+      "km": 2.4,
+      "elev": 1123
+    },
+    {
+      "km": 2.8,
+      "elev": 1074
+    },
+    {
+      "km": 3.3,
+      "elev": 971
+    },
+    {
+      "km": 3.8,
+      "elev": 937
+    },
+    {
+      "km": 4.1,
+      "elev": 915
+    },
+    {
+      "km": 4.3,
+      "elev": 929
+    },
+    {
+      "km": 4.8,
+      "elev": 1036
+    },
+    {
+      "km": 5.3,
+      "elev": 1039
+    },
+    {
+      "km": 5.7,
+      "elev": 1024
+    },
+    {
+      "km": 6.2,
+      "elev": 1050
+    },
+    {
+      "km": 6.4,
+      "elev": 1076
+    }
+  ]
+}

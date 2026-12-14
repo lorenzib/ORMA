@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-neukirchen-siggen-hopffeldboden",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 202,
+    "highestPointM": 1119,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 47.230524,
+    "lng": 12.247177,
+    "label": "The Gasthof Siggen at the mouth of the Obersulzbachtal, Neukirchen am Großvenediger, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path runs beside a sled run: keep your dog on a short lead and off the run, as sledges come down fast.",
+    "In winter the path can be icy in places: wear shoes with good grip and keep your dog close on the steeper bits.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Obersulzbach winter path from the Gasthof Siggen to the Hopffeldboden": "Il sentiero invernale dell’Obersulzbach dal Gasthof Siggen all’Hopffeldboden",
+    "The Gasthof Siggen at the mouth of the Obersulzbachtal, Neukirchen am Großvenediger, the published start": "Il Gasthof Siggen all’imbocco della Obersulzbachtal, Neukirchen am Großvenediger, la partenza ufficiale",
+    "The path runs beside a sled run: keep your dog on a short lead and off the run, as sledges come down fast.": "Il sentiero corre accanto a una pista da slittino: tieni il cane al guinzaglio corto e fuori dalla pista, perché gli slittini scendono veloci.",
+    "In winter the path can be icy in places: wear shoes with good grip and keep your dog close on the steeper bits.": "D’inverno il sentiero può essere ghiacciato in alcuni punti: porta scarpe che tengano bene e tieni il cane vicino nei tratti più ripidi."
+  }
+}

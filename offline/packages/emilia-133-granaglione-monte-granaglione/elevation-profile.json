@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-133-granaglione-monte-granaglione",
+  "distanceKm": 4.7,
+  "ascentM": 447,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 755
+    },
+    {
+      "km": 0.4,
+      "elev": 833
+    },
+    {
+      "km": 0.7,
+      "elev": 875
+    },
+    {
+      "km": 1.1,
+      "elev": 895
+    },
+    {
+      "km": 1.4,
+      "elev": 966
+    },
+    {
+      "km": 1.8,
+      "elev": 1060
+    },
+    {
+      "km": 2.1,
+      "elev": 1089
+    },
+    {
+      "km": 2.3,
+      "elev": 1122
+    },
+    {
+      "km": 2.4,
+      "elev": 1106
+    },
+    {
+      "km": 2.8,
+      "elev": 1070
+    },
+    {
+      "km": 3.1,
+      "elev": 993
+    },
+    {
+      "km": 3.5,
+      "elev": 903
+    },
+    {
+      "km": 3.9,
+      "elev": 865
+    },
+    {
+      "km": 4.2,
+      "elev": 846
+    },
+    {
+      "km": 4.6,
+      "elev": 790
+    },
+    {
+      "km": 4.7,
+      "elev": 755
+    }
+  ]
+}

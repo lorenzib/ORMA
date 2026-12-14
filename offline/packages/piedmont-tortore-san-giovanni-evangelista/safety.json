@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tortore-san-giovanni-evangelista",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.5,
+    "ascentM": 444,
+    "highestPointM": 1151,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 27
+  },
+  "trailhead": {
+    "lat": 45.281148,
+    "lng": 7.44344,
+    "label": "Tortore, Pessinetto, where CAI path 350A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Giovanni Evangelista from Tortore": "Da Tortore a San Giovanni Evangelista",
+    "Tortore, Pessinetto, where CAI path 350A starts": "Tortore, Pessinetto, dove parte il sentiero CAI 350A",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

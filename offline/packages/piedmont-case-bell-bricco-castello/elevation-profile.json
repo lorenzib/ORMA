@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-bell-bricco-castello",
+  "distanceKm": 4.9,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 942
+    },
+    {
+      "km": 0.4,
+      "elev": 1033
+    },
+    {
+      "km": 0.8,
+      "elev": 1049
+    },
+    {
+      "km": 1.1,
+      "elev": 1086
+    },
+    {
+      "km": 1.5,
+      "elev": 1171
+    },
+    {
+      "km": 1.9,
+      "elev": 1246
+    },
+    {
+      "km": 2.2,
+      "elev": 1375
+    },
+    {
+      "km": 2.5,
+      "elev": 1436
+    },
+    {
+      "km": 2.6,
+      "elev": 1410
+    },
+    {
+      "km": 2.9,
+      "elev": 1283
+    },
+    {
+      "km": 3.3,
+      "elev": 1196
+    },
+    {
+      "km": 3.7,
+      "elev": 1094
+    },
+    {
+      "km": 4.1,
+      "elev": 1051
+    },
+    {
+      "km": 4.4,
+      "elev": 1032
+    },
+    {
+      "km": 4.8,
+      "elev": 974
+    },
+    {
+      "km": 4.9,
+      "elev": 942
+    }
+  ]
+}
