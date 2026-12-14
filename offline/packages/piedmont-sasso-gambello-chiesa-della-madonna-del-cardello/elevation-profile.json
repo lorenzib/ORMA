@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sasso-gambello-chiesa-della-madonna-del-cardello",
+  "distanceKm": 6,
+  "ascentM": 526,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 378
+    },
+    {
+      "km": 0.5,
+      "elev": 481
+    },
+    {
+      "km": 0.9,
+      "elev": 607
+    },
+    {
+      "km": 1.4,
+      "elev": 683
+    },
+    {
+      "km": 1.9,
+      "elev": 705
+    },
+    {
+      "km": 2.3,
+      "elev": 770
+    },
+    {
+      "km": 2.8,
+      "elev": 850
+    },
+    {
+      "km": 3,
+      "elev": 864
+    },
+    {
+      "km": 3.1,
+      "elev": 851
+    },
+    {
+      "km": 3.6,
+      "elev": 780
+    },
+    {
+      "km": 4.1,
+      "elev": 706
+    },
+    {
+      "km": 4.5,
+      "elev": 706
+    },
+    {
+      "km": 5,
+      "elev": 627
+    },
+    {
+      "km": 5.5,
+      "elev": 509
+    },
+    {
+      "km": 5.9,
+      "elev": 423
+    },
+    {
+      "km": 6,
+      "elev": 378
+    }
+  ]
+}

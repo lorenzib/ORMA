@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-asten-runde-going",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 560,
+    "highestPointM": 1296,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 42
+  },
+  "trailhead": {
+    "lat": 47.514557,
+    "lng": 12.326977,
+    "label": "The Going Zentrum car park and Wanderstartplatz, by the fire station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start and the end are on village lanes in Going, and the walk crosses the lane at the Hollenauer Kreuz: keep your dog on a short lead there.",
+    "Cattle graze the pastures round the Astberg and the jezz AlmResort in summer: keep your dog on a short lead and give the herd room.",
+    "About 50 m on the loop round the Astberg is a steeper mountain path (graded T2): keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Astberg and the Astbergsee from Going": "Su all’Astberg e al lago Astbergsee da Going",
+    "The Going Zentrum car park and Wanderstartplatz, by the fire station": "Il parcheggio Zentrum di Going e il Wanderstartplatz, presso i vigili del fuoco",
+    "The start and the end are on village lanes in Going, and the walk crosses the lane at the Hollenauer Kreuz: keep your dog on a short lead there.": "L’inizio e la fine sono su stradine di paese a Going, e il giro attraversa la stradina all’Hollenauer Kreuz: tieni il cane al guinzaglio corto.",
+    "Cattle graze the pastures round the Astberg and the jezz AlmResort in summer: keep your dog on a short lead and give the herd room.": "D’estate le mucche pascolano attorno all’Astberg e al jezz AlmResort: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "About 50 m on the loop round the Astberg is a steeper mountain path (graded T2): keep your dog close.": "Circa 50 m dell’anello attorno all’Astberg sono un sentiero di montagna più ripido (T2): tieni il cane vicino."
+  }
+}

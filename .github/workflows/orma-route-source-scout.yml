@@ -38,6 +38,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: write
+  issues: write          # the helper opens one reminder issue when it cannot open the PR
 
 concurrency:
   group: orma-route-source-scout
@@ -90,6 +91,7 @@ jobs:
         if: ${{ inputs.apply }}
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
         shell: bash
         run: |
           set -o pipefail
@@ -111,12 +113,13 @@ jobs:
           count="$(node -e "const d=require('./data/route-sources.json');console.log(Object.keys(d.sources||{}).length)")"
           git commit -m "Record official route pages found for ${count} trail(s)"
           git push --force origin "$branch"
-          pr="$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')"
+          # Actions may not open pull requests in this repository (owner, 30 Nov
+          # 2026): the shared helper opens it with ORMA_PR_TOKEN, or leaves one
+          # reminder issue when it cannot.
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "Record the official route pages the scout confirmed" "Found by the ORMA route source scout. Each page was fetched and the agent's verbatim quote confirmed to be on it, so none of these is a remembered or paraphrased source. Merges itself once the quality gate passes.")"
           if [ -z "$pr" ]; then
-            pr="$(gh pr create --base main --head "$branch" \
-              --title "Record the official route pages the scout confirmed" \
-              --body "Found by the ORMA route source scout. Each page was fetched and the agent's verbatim quote confirmed to be on it, so none of these is a remembered or paraphrased source. Merges itself once the quality gate passes." \
-              | grep -oE '[0-9]+$')"
+            echo "The branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
+            exit 0
           fi
           approve_pending() {
             gh run list --workflow validate.yml --branch "$branch" --event pull_request --limit 5 \

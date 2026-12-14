@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fontana-d-minigin-passo-della-croce",
+  "distanceKm": 6.4,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 602
+    },
+    {
+      "km": 0.5,
+      "elev": 689
+    },
+    {
+      "km": 1,
+      "elev": 772
+    },
+    {
+      "km": 1.5,
+      "elev": 879
+    },
+    {
+      "km": 2,
+      "elev": 990
+    },
+    {
+      "km": 2.4,
+      "elev": 1091
+    },
+    {
+      "km": 2.9,
+      "elev": 1203
+    },
+    {
+      "km": 3.3,
+      "elev": 1244
+    },
+    {
+      "km": 3.8,
+      "elev": 1140
+    },
+    {
+      "km": 4.3,
+      "elev": 1021
+    },
+    {
+      "km": 4.8,
+      "elev": 903
+    },
+    {
+      "km": 5.3,
+      "elev": 804
+    },
+    {
+      "km": 5.8,
+      "elev": 719
+    },
+    {
+      "km": 6.3,
+      "elev": 614
+    },
+    {
+      "km": 6.4,
+      "elev": 602
+    }
+  ]
+}

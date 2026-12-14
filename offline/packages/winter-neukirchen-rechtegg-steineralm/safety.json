@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "winter-neukirchen-rechtegg-steineralm",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 292,
+    "highestPointM": 1617,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 47.259479,
+    "lng": 12.228315,
+    "label": "The car park at the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest road can be icy in places in winter: wear shoes with good grip.",
+    "The Steineralm opens daily only from 25 December to 6 January, then Thursday to Sunday (11:00–17:00): bring water and a snack on other days.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Winter walk from the Rechtegg to the Steineralm": "Escursione invernale dal Rechtegg alla Steineralm",
+    "The car park at the fork above the Alpengasthof Rechtegg on the Neukirchner Rossberg, the published start": "Il parcheggio al bivio sopra l’Alpengasthof Rechtegg sul Rossberg di Neukirchen, la partenza ufficiale",
+    "The forest road can be icy in places in winter: wear shoes with good grip.": "D’inverno la strada forestale può essere ghiacciata in alcuni punti: porta scarpe che tengano bene.",
+    "The Steineralm opens daily only from 25 December to 6 January, then Thursday to Sunday (11:00–17:00): bring water and a snack on other days.": "La Steineralm è aperta tutti i giorni solo dal 25 dicembre al 6 gennaio, poi da giovedì a domenica (11:00–17:00): negli altri giorni porta acqua e qualcosa da mangiare."
+  }
+}

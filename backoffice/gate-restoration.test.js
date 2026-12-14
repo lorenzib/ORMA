@@ -95,7 +95,7 @@ describe('a trail parked at a gate is always visible',()=>{
   });
 });
 
-describe('the review queue cannot outgrow its Firestore document',()=>{
+describe('one pass restores a bounded amount, and the queue itself is not the bound',()=>{
   const {restoreMissingGateReviews,REVIEW_QUEUE_SAFE_BYTES}=require('./workflows/advance-trail-orchestration');
 
   test('restores only as many trails as fit, and never overflows',async()=>{
@@ -115,6 +115,23 @@ describe('the review queue cannot outgrow its Firestore document',()=>{
     expect(restored.length).toBeGreaterThan(0);
     expect(restored.length).toBeLessThan(15);
     expect(Buffer.byteLength(JSON.stringify(queue),'utf8')).toBeLessThanOrEqual(REVIEW_QUEUE_SAFE_BYTES);
+  });
+
+  // The allowance is per pass, not for the whole queue. Measured against the
+  // whole queue, a catalogue with more than about 350 reviews waiting could
+  // never restore a stranded trail again.
+  test('a queue already far past the allowance still restores a stranded trail',async()=>{
+    const small={agentId:'redTeam',recommendation:'advance',openQuestions:[],claims:[]};
+    const waiting=Array.from({length:3000},(_,i)=>({reviewId:`r${i}`,candidateId:`w${i}`,trailId:`w${i}`,
+      state:'awaiting-human',notes:'x'.repeat(1200)}));
+    const queue={contractVersion:'1.0.0',items:waiting};
+    expect(Buffer.byteLength(JSON.stringify(queue),'utf8')).toBeGreaterThan(REVIEW_QUEUE_SAFE_BYTES*3);
+    const restored=await restoreMissingGateReviews(store({'trail-specialist-output-job-z':small}),
+      {trails:[{candidateId:'cz',trailId:'z',state:'dossier-human-gate',currentJobId:'job-z',jobIds:['job-z'],
+        attempts:{},blockers:[],gate:{id:'dossier-approval'}}]},queue,AT,
+      [{id:'job-z',candidateId:'cz',agentId:'redTeam',status:'completed'}]);
+    expect(restored).toEqual(['z']);
+    expect(queue.items).toHaveLength(3001);
   });
 
   test('a later pass restores the ones that did not fit',async()=>{

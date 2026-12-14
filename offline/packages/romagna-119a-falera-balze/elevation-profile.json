@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-119a-falera-balze",
+  "distanceKm": 7.3,
+  "ascentM": 377,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1037
+    },
+    {
+      "km": 0.6,
+      "elev": 995
+    },
+    {
+      "km": 1.1,
+      "elev": 907
+    },
+    {
+      "km": 1.7,
+      "elev": 879
+    },
+    {
+      "km": 2.2,
+      "elev": 770
+    },
+    {
+      "km": 2.8,
+      "elev": 806
+    },
+    {
+      "km": 3.3,
+      "elev": 772
+    },
+    {
+      "km": 3.5,
+      "elev": 727
+    },
+    {
+      "km": 3.8,
+      "elev": 727
+    },
+    {
+      "km": 4.4,
+      "elev": 778
+    },
+    {
+      "km": 4.9,
+      "elev": 783
+    },
+    {
+      "km": 5.5,
+      "elev": 839
+    },
+    {
+      "km": 6,
+      "elev": 910
+    },
+    {
+      "km": 6.6,
+      "elev": 978
+    },
+    {
+      "km": 7.1,
+      "elev": 1012
+    },
+    {
+      "km": 7.3,
+      "elev": 1037
+    }
+  ]
+}

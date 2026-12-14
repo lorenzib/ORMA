@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bagni-santuario-di-graglia",
+  "distanceKm": 4.1,
+  "ascentM": 122,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 774
+    },
+    {
+      "km": 0.3,
+      "elev": 807
+    },
+    {
+      "km": 0.6,
+      "elev": 837
+    },
+    {
+      "km": 0.7,
+      "elev": 845
+    },
+    {
+      "km": 0.9,
+      "elev": 829
+    },
+    {
+      "km": 1.2,
+      "elev": 836
+    },
+    {
+      "km": 1.6,
+      "elev": 824
+    },
+    {
+      "km": 1.9,
+      "elev": 834
+    },
+    {
+      "km": 2.1,
+      "elev": 833
+    },
+    {
+      "km": 2.4,
+      "elev": 827
+    },
+    {
+      "km": 2.7,
+      "elev": 824
+    },
+    {
+      "km": 3,
+      "elev": 834
+    },
+    {
+      "km": 3.3,
+      "elev": 839
+    },
+    {
+      "km": 3.6,
+      "elev": 815
+    },
+    {
+      "km": 4,
+      "elev": 784
+    },
+    {
+      "km": 4.1,
+      "elev": 774
+    }
+  ]
+}

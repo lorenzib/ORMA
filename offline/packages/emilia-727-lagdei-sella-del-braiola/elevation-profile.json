@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-727-lagdei-sella-del-braiola",
+  "distanceKm": 4.6,
+  "ascentM": 526,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1250
+    },
+    {
+      "km": 0.4,
+      "elev": 1312
+    },
+    {
+      "km": 0.7,
+      "elev": 1415
+    },
+    {
+      "km": 1.1,
+      "elev": 1479
+    },
+    {
+      "km": 1.4,
+      "elev": 1535
+    },
+    {
+      "km": 1.8,
+      "elev": 1597
+    },
+    {
+      "km": 2.1,
+      "elev": 1651
+    },
+    {
+      "km": 2.3,
+      "elev": 1700
+    },
+    {
+      "km": 2.4,
+      "elev": 1673
+    },
+    {
+      "km": 2.7,
+      "elev": 1597
+    },
+    {
+      "km": 3.1,
+      "elev": 1553
+    },
+    {
+      "km": 3.4,
+      "elev": 1494
+    },
+    {
+      "km": 3.8,
+      "elev": 1423
+    },
+    {
+      "km": 4.1,
+      "elev": 1355
+    },
+    {
+      "km": 4.5,
+      "elev": 1270
+    },
+    {
+      "km": 4.6,
+      "elev": 1250
+    }
+  ]
+}

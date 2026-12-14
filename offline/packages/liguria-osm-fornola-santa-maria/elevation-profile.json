@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-fornola-santa-maria",
+  "distanceKm": 1.8,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 31
+    },
+    {
+      "km": 0.2,
+      "elev": 41
+    },
+    {
+      "km": 0.3,
+      "elev": 60
+    },
+    {
+      "km": 0.4,
+      "elev": 85
+    },
+    {
+      "km": 0.6,
+      "elev": 106
+    },
+    {
+      "km": 0.7,
+      "elev": 120
+    },
+    {
+      "km": 0.8,
+      "elev": 143
+    },
+    {
+      "km": 0.9,
+      "elev": 157
+    },
+    {
+      "km": 1,
+      "elev": 146
+    },
+    {
+      "km": 1.1,
+      "elev": 122
+    },
+    {
+      "km": 1.2,
+      "elev": 106
+    },
+    {
+      "km": 1.4,
+      "elev": 85
+    },
+    {
+      "km": 1.5,
+      "elev": 60
+    },
+    {
+      "km": 1.6,
+      "elev": 41
+    },
+    {
+      "km": 1.8,
+      "elev": 33
+    }
+  ]
+}

@@ -2,16 +2,19 @@
 
 const fs=require('fs');
 const path=require('path');
-const {DECIDING_FIELDS,BOUNDED_FIELDS,MAX_PREVIEW_POINTS,QUEUE_BUDGET,summariseOutput}
-  =require('./workflows/review-queue-compaction');
-const {MAX_ARTIFACT_BYTES}=require('./services/firestore-backoffice-store');
+const {DECIDING_FIELDS,BOUNDED_FIELDS,MAX_PREVIEW_POINTS,ITEM_BUDGET,summariseOutput,
+  compactDecidedItem,fitReviewQueue}=require('./workflows/review-queue-compaction');
+const {PAGE_BYTES,SHARD_BYTES,COMMIT_BYTES,planItemPages}=require('./services/firestore-backoffice-store');
 const {rehydrateItem}=require('./workflows/rehydrate-review-detail');
 const {dossierBlockingReasons,compileVerifiedDossier}=require('./workflows/compile-verified-dossier');
 const {singleRelationGuidance}=require('./workflows/route-guidance-from-map');
-const {loadProductionTrails}=require('../scripts/load-production-trails');
+const {loadProductionTrails:loadTrails}=require('../scripts/load-production-trails');
 
 const ROOT=path.resolve(__dirname,'..');
 const AT='2026-10-18T10:00:00Z';
+// Read once: the catalogue takes seconds to load and nothing here changes it.
+let catalogue=null;
+const loadProductionTrails=()=>catalogue||(catalogue=loadTrails(ROOT));
 
 /**
  * Compaction keeps the queue under Firestore's 1 MB property ceiling. It was
@@ -137,22 +140,44 @@ describe('a summarised survey reaches the same verdict as the record',()=>{
   // The ceiling is the reason compaction exists, and keeping the deciding
   // fields costs about a kilobyte an item. This is the headroom that buys:
   // every trail in the catalogue waiting at the gate at once, which has never
-  // happened. Each item costs about 2.6 KB at worst. Until 30 October 2026 the
-  // queue was one Firestore property and held about 400 of them; the catalogue
-  // passed that at 406 trails, and the queue was split instead of the test
-  // loosened: the store now writes it in pieces across documents, and the
-  // queue's own budget is the bound. When this fails again, raise the budget
-  // only if the store still has room for it; otherwise the queue needs a
-  // different shape, not a looser test.
-  test('the whole catalogue could wait at the gate at once',()=>{
+  // happened. Until 30 October 2026 the queue was one Firestore property and
+  // held about 400 reviews; then it was split into shards under a 3.5 MB budget,
+  // about 2,570 lined trails, and that was the last raise the store allowed.
+  // Since 14 December 2026 the store keeps the queue's items in pages, so there
+  // is no whole-queue budget to hold: what has to hold is that one review fits
+  // a page, that ten thousand of them lay out in pages the store can write, and
+  // that not one of them is degraded to get there -- a degraded review is a
+  // verdict at risk.
+  test('the whole catalogue could wait at the gate at once, at 10,000 trails',()=>{
     const trails=loadProductionTrails(ROOT).filter(record=>Array.isArray(record.path));
     const longest=[...trails].sort((a,b)=>b.path.length-a.path.length)[0];
     const result={...surveys().shapes['its own number'],
       geometry:{type:'LineString',coordinates:longest.path.map(point=>[point[1],point[0]])}};
-    const worst=JSON.stringify(summariseOutput({agentId:'cartographer',jobId:'c1',result})).length;
-    expect(worst*trails.length).toBeLessThan(QUEUE_BUDGET);
-    // And the budget itself fits the store with room to spare.
-    expect(QUEUE_BUDGET).toBeLessThan(MAX_ARTIFACT_BYTES/2);
+    const count=Math.max(10_000,trails.length);
+    const waiting=index=>({reviewId:`dossier-approval-osm-${index}-job-${index}`,candidateId:`osm-${index}`,
+      trailId:`osm-${index}`,gateType:'dossier-approval',state:'awaiting-human',
+      openedAt:new Date(Date.UTC(2026,0,1)+index*60000).toISOString(),approvalAllowed:true,blockingReasons:[],
+      specialistOutputs:[{agentId:'cartographer',jobId:`c${index}`,result}]});
+    const worst=Buffer.byteLength(JSON.stringify(compactDecidedItem(waiting(0))),'utf8');
+    // One review is the only size with a ceiling, and it is far from it.
+    expect(worst*50).toBeLessThan(ITEM_BUDGET);
+    expect(ITEM_BUDGET).toBeLessThan(PAGE_BYTES);
+
+    const queue={contractVersion:'1.0.0',items:Array.from({length:count},(unused,index)=>waiting(index))};
+    const fitted=fitReviewQueue(queue);
+    // Nobody gave anything up: every review is exactly its compacted self.
+    expect(fitted.detailWithheldFor).toBeUndefined();
+    expect(fitted.items).toHaveLength(count);
+    expect(fitted.items.some(item=>item.blockingReasonsAbridged||item.detailWithheld)).toBe(false);
+    expect(fitted.items[count-1]).toEqual(compactDecidedItem(queue.items[count-1]));
+
+    // And the store can write it: every page is one document, the index is one
+    // document, and any page fits a commit on its own.
+    const plan=planItemPages('dossier-review-queue',fitted,'items',null);
+    expect(plan.pages.reduce((sum,page)=>sum+JSON.parse(page.text).length,0)).toBe(count);
+    expect(Math.max(...plan.pages.map(page=>page.bytes))).toBeLessThanOrEqual(PAGE_BYTES);
+    expect(Buffer.byteLength(JSON.stringify(plan.head),'utf8')).toBeLessThan(SHARD_BYTES/4);
+    expect(PAGE_BYTES).toBeLessThan(COMMIT_BYTES);
   });
 
   // The ceiling is the reason compaction exists, so the saving has to survive.
