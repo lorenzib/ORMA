@@ -19,13 +19,8 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     for(const hostile of ['https://evil.example/trail.html', '//evil.example/trail.html', '/trail.html', 'javascript:alert(1)', 'account.html']){
       expect(next(hostile)).toBe('');
     }
-    // Both finish buttons use it, and say where they go when it is a trail.
-    expect(controller).toContain("openSignup({ next: wizardReturn() || 'browse-trails.html' })");
-    expect(controller).toContain("window.location.href = wizardReturn() || 'browse-trails.html';");
-    const dictionary = read('i18n.js');
-    for(const key of ['hp.wizard.done.saveTrail', 'hp.wizard.done.backTrail']){
-      expect(dictionary.split(`'${key}':`).length).toBe(3);
-    }
+    // Finishing goes back there, or to the dog's walks.
+    expect(controller).toContain("window.location.href = wizardReturn() || './?view=explore';");
   });
 
   test('the quick wizard picks the device dog back up on load', () => {
@@ -34,13 +29,11 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(controller).toContain("state.dog = 'custom';");
   });
 
-  test('a small dog is asked about open chairlifts and the answer is stored on the profile', () => {
-    expect(controller).toContain("function asksChairlift(w) { return w.size === 'small'; }");
-    expect(controller).toContain("{ label: t('hp.wizard.chairlift.never', 'Not for us, or never tried'), v: 'never' }");
-    expect(controller).toContain("{ label: t('hp.wizard.chairlift.ok', 'Yes, held on my lap with harness and lead'), v: 'ok' }");
-    expect(controller).toContain("optBtns(chairliftOpts(), w.chairlift, 'chairlift', true)");
-    expect(controller).toContain("behaviour.chairlift = w.chairlift;");
-    expect(controller).toContain('behaviour: behaviour,');
+  // The two-step card (14 Dec 2026) asks no chairlift question, like the
+  // homepage photo: chairlift routes stay out unless the profile says otherwise,
+  // and an answer already on the device dog is kept.
+  test('an earlier chairlift answer on the device dog is kept', () => {
+    expect(controller).toContain("behaviour: base.behaviour && typeof base.behaviour === 'object' ? base.behaviour : {},");
   });
 
   test('the chairlift chip and wizard question carry Italian copy', () => {
@@ -54,15 +47,14 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the whole quick wizard carries Italian copy', () => {
     const dictionary = read('i18n.js');
-    for(const key of ['hp.wizard.title','hp.wizard.step','hp.wizard.next','hp.wizard.seeTrails','hp.wizard.name','hp.wizard.size','hp.wizard.energy','hp.wizard.terrain','hp.wizard.heat','hp.wizard.summary','hp.wizard.done.title','hp.wizard.done.lead','hp.wizard.done.save','hp.wizard.done.note']){
+    for(const key of ['hp.wizard.step2','hp.wizard.next','hp.wizard.back','hp.df.title','hp.df.sub','hp.df.namePh','hp.df.hello','hp.df.sizeQ','hp.df.ageQ','hp.df.show','hp.df.later','hp.df.smallSub','hp.df.seniorSub']){
       expect(dictionary.split(`'${key}':`).length - 1).toBe(2);
     }
-    expect(dictionary).toContain("'hp.wizard.title': 'Parlaci del tuo cane'");
-    expect(dictionary).toContain("'hp.wizard.done.title': 'Il profilo di {name} è pronto'");
-    // No English literal is written straight into the wizard markup any more.
+    expect(dictionary).toContain("'hp.wizard.step2': 'Passo {n} di 2'");
+    // No English literal is written straight into the wizard markup.
     expect(controller).not.toMatch(/'<div class="hp-wiz-q">[A-Z]/);
-    expect(controller).toContain("optBtns(sizeOpts(), w.size, 'size', false)");
-    expect(controller).toContain("optBtns(heatOpts(), w.heat, 'heat', true)");
+    expect(controller).toContain("].map(function (o) { return subOpt(o, w.size, 'size'); })");
+    expect(controller).toContain("].map(function (o) { return subOpt(o, w.age, 'age'); })");
   });
 
   test('the guest bar carries Italian copy', () => {
@@ -137,7 +129,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261211-1');
+    expect(html).toContain('homepage-search.js?v=20261214-3');
     expect(html).toContain('guest-context.js?v=20261208-2');
   });
 });

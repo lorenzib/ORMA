@@ -45,12 +45,10 @@ describe('the homepage wizard\'s steepness answer counts', () => {
   const adapters = require('./scoring/recommendation-adapters-v1.js');
   const wizard = read('homepage-search.js');
 
-  test('asks about steepness and saves the answer on the profile', () => {
-    expect(wizard).toContain("t('hp.wizard.terrain', 'How steep can they go?')");
-    expect(wizard).toContain("var STEEPNESS_LIMIT = { soft: 0, gravel: 1 };");
-    expect(wizard).toMatch(/steepnessLimit: STEEPNESS_LIMIT\.hasOwnProperty\(w\.terrainTol\)/);
-    // No answer yet means no cap, as before the question counted.
-    expect(wizard).toContain("terrainTol: 'any', heat: false");
+  // Add your dog asks only name, size and age since 14 Dec 2026 (owner); a
+  // steepness answer given before, on the profile or the full wizard, is kept.
+  test('keeps a steepness answer the device dog already has', () => {
+    expect(wizard).toContain("steepnessLimit: typeof base.steepnessLimit === 'number' ? base.steepnessLimit : null,");
     expect(wizard).not.toMatch(/paws handle|Soft ground only|including rock/);
   });
 

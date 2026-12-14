@@ -57,7 +57,7 @@
     duration: 'day', dist: 'any', diff: 'any', terrain: 'any', shade: 'any', minMatch: 0, hasWater: false,
     theme: '', searched: false, focused: false, menu: null, custom: null, activeSuggest: -1,
     wizOpen: false, wizStep: 0,
-    wiz: { name: '', size: 'medium', energy: 'medium', terrainTol: 'any', heat: false, chairlift: '' },
+    wiz: { name: '', size: 'medium', age: 'adult', energy: 'medium', terrainTol: 'any', heat: false, chairlift: '' },
   };
 
   // Shared discovery vocabulary: these labels and thresholds match Browse All
@@ -117,7 +117,7 @@
     wizBody: document.getElementById('hpWizBody'),
     wizStepLabel: document.getElementById('hpWizStepLabel'),
     wizTitle: document.getElementById('hpWizTitle'),
-    wizBars: [document.getElementById('hpWizBar1'), document.getElementById('hpWizBar2'), document.getElementById('hpWizBar3')],
+    wizBars: [document.getElementById('hpWizBar1'), document.getElementById('hpWizBar2')],
     wizFoot: document.querySelector('#hpWizard .hp-wiz-foot'),
     wizBack: document.getElementById('hpWizBack'),
     wizNext: document.getElementById('hpWizNext'),
@@ -1288,67 +1288,54 @@
     }).join('') + '</div>';
   }
 
+  // Add your dog (owner, 14 Dec 2026): the same two steps as the homepage
+  // photo (homepage-dog-first.js), in a floating card: the name, then size
+  // and age. Energy, steep ground and heat are added later from the profile.
+  function subOpt(o, cur, field) {
+    var sel = String(cur) === String(o.v);
+    return '<button type="button" class="hp-wiz-opt' + (sel ? ' sel' : '') + '" aria-pressed="' + (sel ? 'true' : 'false') + '" data-wfield="' + field + '" data-wval="' + o.v + '"><b>' + esc(o.label) + '</b><small>' + esc(o.sub) + '</small></button>';
+  }
+  function dfLine(key, fallback, anonFallback, name) {
+    return name ? t(key, fallback, { name: name }) : t(key + '.anon', anonFallback);
+  }
   function renderWizard() {
     var w = state.wiz;
-    if (state.wizStep === 3) {
-      var matches = trails.map(function (t) { return { t: t, score: scoreOf(t) }; })
-        .sort(function (a, b) { return b.score - a.score; });
-      var dogName = state.custom ? state.custom.meta.name : ((w.name || '').trim() || yourDog());
-      var backToTrail = /^(?:trail\.html|trails\/)/.test(wizardReturn());
-      var backToPage = !backToTrail && !!wizardReturn() && !/^browse-trails\.html/.test(wizardReturn());
-      el.wizStepLabel.textContent = t('hp.wizard.done.step', 'Your matches');
-      el.wizTitle.textContent = t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName });
-      el.wizBars.forEach(function (b) { if (b) b.className = 'on'; });
-      if (el.wizFoot) el.wizFoot.hidden = true;
-      el.wizBody.innerHTML = '<div class="hp-wiz-payoff">' +
-        '<p class="hp-wiz-payoff-lead">' + t('hp.wizard.done.lead', 'We ranked {count} trails using {name}’s size, energy and sensitivities. Here are the strongest matches.', { count: matches.length, name: esc(dogName) }) + '</p>' +
-        '<div class="hp-wiz-matches">' + matches.slice(0, 3).map(function (entry) {
-          var t = entry.t, ti = tier(entry.score);
-          return '<a class="hp-wiz-match" href="' + esc(trailHref(t)) + '">' +
-            '<span><b>' + esc(trailDisplayName(t)) + '</b><small>' + esc(num(t.distance)) + ' km · ' + esc(valleyOf(t)) + '</small></span>' +
-            '<strong style="color:' + ti.color + '">' + entry.score + '%</strong></a>';
-        }).join('') + '</div>' +
-        '<div class="hp-wiz-payoff-actions">' +
-          '<button type="button" id="hpSaveAndBrowseBtn" class="hp-search-btn">' + esc(backToTrail ? t('hp.wizard.done.saveTrail', 'Save profile and go back to the trail') : backToPage ? t('hp.wizard.done.savePage', 'Save profile and go back') : t('hp.wizard.done.save', 'Save profile and see all matches')) + '</button>' +
-          '<button type="button" id="hpBrowseWithoutSavingBtn" class="hp-wiz-secondary">' + esc(backToTrail ? t('hp.wizard.done.backTrail', 'Back to the trail without saving') : backToPage ? t('hp.wizard.done.backPage', 'Go back without saving') : t('hp.wizard.done.browse', 'See all matches without saving')) + '</button>' +
-        '</div>' +
-        '<p class="hp-wiz-device-note">' + esc(t('hp.wizard.done.note', 'Without an account, this profile stays only on this device.')) + '</p>' +
-      '</div>';
-      return;
-    }
-    el.wizTitle.textContent = t('hp.wizard.title', 'Tell us about your dog');
-    if (el.wizFoot) el.wizFoot.hidden = false;
-    el.wizStepLabel.textContent = t('hp.wizard.step', 'Step {n} of 3', { n: state.wizStep + 1 });
+    var name = (w.name || '').trim();
+    el.wizStepLabel.textContent = t('hp.wizard.step2', 'Step {n} of 2', { n: state.wizStep + 1 });
     el.wizBars.forEach(function (b, i) { if (b) b.className = i <= state.wizStep ? 'on' : ''; });
-    el.wizBack.textContent = state.wizStep === 0 ? t('hp.wizard.cancel', 'Cancel') : t('hp.wizard.back', '← Back');
-    el.wizNext.textContent = state.wizStep === 2 ? t('hp.wizard.seeTrails', 'See my trails →') : t('hp.wizard.next', 'Next →');
-    var body = '';
+    if (el.wizFoot) el.wizFoot.hidden = false;
+    var body;
     if (state.wizStep === 0) {
-      body = '<label class="hp-wiz-q" for="hpWizName">' + esc(t('hp.wizard.name', 'Your dog’s name')) + '</label>' +
-        '<input class="hp-wiz-input" id="hpWizName" type="text" placeholder="' + esc(t('hp.wizard.namePh', 'e.g. Rufus')) + '" value="' + esc(w.name) + '">' +
-        '<div class="hp-wiz-q">' + esc(t('hp.wizard.size', 'How big are they?')) + '</div>' + optBtns(sizeOpts(), w.size, 'size', false);
-    } else if (state.wizStep === 1) {
-      body = '<div class="hp-wiz-q">' + esc(t('hp.wizard.energy', 'Energy level')) + '</div>' + optBtns(energyOpts(), w.energy, 'energy', false) +
-        '<div class="hp-wiz-q">' + esc(t('hp.wizard.terrain', 'How steep can they go?')) + '</div>' + optBtns(terrainOpts(), w.terrainTol, 'terrainTol', true);
+      el.wizTitle.textContent = t('hp.df.title', 'Who’s coming on the walk today?');
+      el.wizBack.hidden = true;
+      el.wizNext.textContent = t('hp.wizard.next', 'Next →');
+      body = '<p class="hp-wiz-sub">' + esc(t('hp.df.sub', 'Tell us your dog’s name and we’ll show you their best walks.')) + '</p>' +
+        '<input class="hp-wiz-input" id="hpWizName" type="text" maxlength="40" autocomplete="off" autocapitalize="words" enterkeyhint="next" aria-label="' + esc(t('hp.df.nameAria', 'Your dog’s name')) + '" placeholder="' + esc(t('hp.df.namePh', 'e.g. Luna')) + '" value="' + esc(w.name) + '">';
     } else {
-      body = '<div class="hp-wiz-q">' + esc(t('hp.wizard.heat', 'Do they struggle in the heat?')) + '</div>' + optBtns(heatOpts(), w.heat, 'heat', true) +
-        (asksChairlift(w)
-          ? '<div class="hp-wiz-q">' + esc(t('hp.wizard.chairlift.question', 'Do they ride an open chairlift calmly on your lap?')) + '</div>' +
-            '<p class="hp-wiz-device-note">' + t('hp.wizard.chairlift.note', 'Some routes depend on an open chairlift. Unless you say otherwise, ORMA keeps those routes out of {name}’s matches.', { name: esc((w.name || '').trim() || t('hp.wizard.yourDog', 'your dog')) }) + '</p>' +
-            optBtns(chairliftOpts(), w.chairlift, 'chairlift', true)
-          : '') +
-        '<div class="hp-wiz-summary"><div class="hp-wiz-summary-h">' + esc(t('hp.wizard.summary', 'Profile summary')) + '</div>' +
-        summaryRow(t('hp.wizard.summary.name', 'Name'), (w.name || '').trim() || yourDog()) +
-        summaryRow(t('hp.wizard.summary.size', 'Size'), sizeLabel(w.size)) +
-        summaryRow(t('hp.wizard.summary.energy', 'Energy'), energySummary(w.energy)) +
-        summaryRow(t('hp.wizard.summary.terrain', 'Steepness'), terrainSummary(w.terrainTol)) +
-        summaryRow(t('hp.wizard.summary.heat', 'Heat'), w.heat ? t('hp.wizard.summary.heat.yes', 'Heat-sensitive') : t('hp.wizard.summary.heat.no', 'Handles heat fine')) +
-        (asksChairlift(w) ? summaryRow(t('hp.wizard.chairlift.summary', 'Chairlifts'), { ok: t('hp.wizard.chairlift.ridesOk', 'Rides calmly on a lap'), never: t('hp.wizard.chairlift.notForUs', 'Not for us') }[w.chairlift] || t('hp.wizard.chairlift.unanswered', 'Not answered')) : '') +
-        '</div>';
+      el.wizTitle.textContent = name ? t('hp.df.hello', 'Great, {name}’s coming!', { name: name }) : t('hp.df.hello.anon', 'Great, let’s go!');
+      el.wizBack.hidden = false;
+      el.wizBack.textContent = t('hp.wizard.back', '← Back');
+      el.wizNext.textContent = dfLine('hp.df.show', 'Show {name}’s walks', 'Show your dog’s walks', name);
+      body = '<div class="hp-wiz-q">' + esc(dfLine('hp.df.sizeQ', 'What size is {name}?', 'What size is your dog?', name)) + '</div>' +
+        '<div class="hp-wiz-opts">' + [
+          { v: 'small', label: t('hp.df.small', 'Small'), sub: t('hp.df.smallSub', 'up to 10 kg') },
+          { v: 'medium', label: t('hp.df.medium', 'Medium'), sub: t('hp.df.mediumSub', '10 to 30 kg') },
+          { v: 'large', label: t('hp.df.large', 'Large'), sub: t('hp.df.largeSub', 'over 30 kg') },
+        ].map(function (o) { return subOpt(o, w.size, 'size'); }).join('') + '</div>' +
+        '<div class="hp-wiz-q">' + esc(dfLine('hp.df.ageQ', 'And {name}’s age?', 'And your dog’s age?', name)) + '</div>' +
+        '<div class="hp-wiz-opts">' + [
+          { v: 'puppy', label: t('hp.df.puppy', 'Puppy'), sub: t('hp.df.puppySub', 'under 1') },
+          { v: 'adult', label: t('hp.df.adult', 'Adult'), sub: t('hp.df.adultSub', '1 to 8') },
+          { v: 'senior', label: t('hp.df.senior', 'Senior'), sub: t('hp.df.seniorSub', '9 and up') },
+        ].map(function (o) { return subOpt(o, w.age, 'age'); }).join('') + '</div>' +
+        '<p class="hp-wiz-later">' + esc(dfLine('hp.df.later', 'Add more about {name} any time.', 'Add more about your dog any time.', name)) + '</p>';
     }
     el.wizBody.innerHTML = body;
     var nameInput = document.getElementById('hpWizName');
-    if (nameInput) nameInput.addEventListener('input', function (e) { state.wiz.name = e.target.value; });
+    if (nameInput) {
+      nameInput.addEventListener('input', function (e) { state.wiz.name = e.target.value; });
+      nameInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); el.wizNext.click(); } });
+    }
   }
   // The page the reader opened the wizard from (mobile-nav.js adds it as
   // ?next=), so finishing returns them to the trail they were reading instead
@@ -1363,7 +1350,7 @@
 
   function focusWizardStep() {
     requestAnimationFrame(function(){
-      var target = el.wizBody.querySelector('#hpWizName,.hp-wiz-opt.sel,.hp-wiz-opt');
+      var target = el.wizBody.querySelector('#hpWizName') || el.wizBody.querySelector('.hp-wiz-opt.sel') || el.wizBody.querySelector('.hp-wiz-opt');
       if(target) target.focus();
     });
   }
@@ -1412,49 +1399,39 @@
     var energy = profile.fitness === 'low' ? 'low' : profile.fitness === 'high' ? 'high' : 'medium';
     var heat = (Array.isArray(profile.conditions) && profile.conditions.indexOf('heat') !== -1) || !!profile.heatIssues;
     var chairlift = profile.behaviour && (profile.behaviour.chairlift === 'ok' || profile.behaviour.chairlift === 'never') ? profile.behaviour.chairlift : '';
-    state.wiz = { name: name, size: size, energy: energy, terrainTol: profile.steepnessLimit === 0 ? 'soft' : profile.steepnessLimit === 1 ? 'gravel' : 'any', heat: heat, chairlift: chairlift };
+    var age = profile.ageBand === 'u1' ? 'puppy' : /^(?:9-10|11-12|13plus)$/.test(profile.ageBand || '') ? 'senior' : 'adult';
+    state.wiz = { name: name, size: size, age: age, energy: energy, terrainTol: profile.steepnessLimit === 0 ? 'soft' : profile.steepnessLimit === 1 ? 'gravel' : 'any', heat: heat, chairlift: chairlift };
     state.custom = { profile: profile, meta: customMeta(name, size, energy, heat) };
     state.dog = 'custom';
     return true;
   }
 
-  function buildCustomProfile() {
-    var w = state.wiz;
-    var conditions = w.heat ? ['heat'] : [];
-    var behaviour = {};
-    if (asksChairlift(w) && (w.chairlift === 'ok' || w.chairlift === 'never')) behaviour.chairlift = w.chairlift;
-    return {
-      name: (w.name || '').trim() || yourDog(),
-      breed: '',
-      fitness: ENERGY_FITNESS[w.energy] || 'moderate',
-      dob: null, ageBand: null,
-      weightBand: SIZE_WEIGHT[w.size] || '15-20',
-      conditions: conditions,
-      healthNotes: '',
-      jointIssues: false,
-      heatIssues: w.heat,
-      behaviour: behaviour,
-      steepnessLimit: STEEPNESS_LIMIT.hasOwnProperty(w.terrainTol) ? STEEPNESS_LIMIT[w.terrainTol] : null,
-    };
-  }
-
+  // Same profile the homepage photo writes: name, size and age from here,
+  // everything else kept from the dog already on this device.
+  var AGE_BAND = { puppy: 'u1', adult: '3-4', senior: '9-10' };
   function finishWizard() {
-    var profile = buildCustomProfile();
-    try { localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify(profile)); } catch (e) {}
-    state.custom = {
-      profile: profile,
-      meta: customMeta(profile.name, state.wiz.size, state.wiz.energy, state.wiz.heat),
+    var w = state.wiz;
+    var name = (w.name || '').trim().slice(0, 40);
+    var base = null;
+    try { base = JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile') || 'null'); } catch (e) {}
+    if (!base || typeof base !== 'object' || (name && base.name !== name)) base = {};
+    var profile = {
+      name: name || base.name || yourDog(),
+      breed: base.breed || '',
+      fitness: base.fitness || (w.age === 'senior' ? 'low' : 'moderate'),
+      dob: null,
+      ageBand: AGE_BAND[w.age] || '3-4',
+      weightBand: SIZE_WEIGHT[w.size] || '15-20',
+      conditions: Array.isArray(base.conditions) ? base.conditions : [],
+      healthNotes: base.healthNotes || '',
+      jointIssues: !!base.jointIssues,
+      heatIssues: !!base.heatIssues,
+      behaviour: base.behaviour && typeof base.behaviour === 'object' ? base.behaviour : {},
+      steepnessLimit: typeof base.steepnessLimit === 'number' ? base.steepnessLimit : null,
     };
-    state.dog = 'custom';
-    routeDog = '';
-    // Reset the browse view to the personalised collection.
-    state.searched = false; state.focused = false; state.query = '';
-    resetFilters();
-    if (el.search) el.search.value = '';
-    renderAll();
-    state.wizStep = 3;
-    renderWizard();
-    focusWizardStep();
+    try { localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify(profile)); } catch (e) {}
+    closeWizard();
+    window.location.href = wizardReturn() || './?view=explore';
   }
 
   // ---- events ----
@@ -1594,17 +1571,8 @@
     el.wizClose.addEventListener('click', closeWizard);
     el.wizard.addEventListener('click', function (e) { if (e.target === el.wizard) closeWizard(); });
     el.wizBack.addEventListener('click', function () { if (state.wizStep === 0) closeWizard(); else { state.wizStep--; renderWizard(); focusWizardStep(); } });
-    el.wizNext.addEventListener('click', function () { if (state.wizStep < 2) { state.wizStep++; renderWizard(); focusWizardStep(); } else finishWizard(); });
+    el.wizNext.addEventListener('click', function () { if (state.wizStep < 1) { state.wizStep++; renderWizard(); focusWizardStep(); } else finishWizard(); });
     el.wizBody.addEventListener('click', function (e) {
-      if (e.target.closest('#hpSaveAndBrowseBtn')) {
-        closeWizard();
-        if (window.DoloPawsAuthUI) window.DoloPawsAuthUI.openSignup({ next: wizardReturn() || 'browse-trails.html' });
-        return;
-      }
-      if (e.target.closest('#hpBrowseWithoutSavingBtn')) {
-        window.location.href = wizardReturn() || 'browse-trails.html';
-        return;
-      }
       var b = e.target.closest('[data-wfield]'); if (!b) return;
       var field = b.getAttribute('data-wfield'), val = b.getAttribute('data-wval');
       if (field === 'heat') state.wiz.heat = (val === 'true');

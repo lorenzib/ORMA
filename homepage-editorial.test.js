@@ -46,14 +46,22 @@ describe('guest homepage editorial structure', () => {
     expect(css).toContain('min-height:42px;');
   });
 
-  test('shows the value of a dog profile before asking the guest to register', () => {
+  // Add your dog (owner, 14 Dec 2026): a floating card with the homepage's
+  // two steps, then straight to the dog's walks; saving comes from the guest bar.
+  test('Add your dog is a floating two-step card, like the homepage', () => {
     const controller = read('homepage-search.js');
-
-    expect(controller).toContain("t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName })");
-    expect(controller).toContain("matches.slice(0, 3)");
-    expect(controller).toContain('Save profile and see all matches');
-    expect(controller).toContain('See all matches without saving');
-    expect(controller).toContain("openSignup({ next: wizardReturn() || 'browse-trails.html' })");
+    const css = read('styles.css');
+    expect(controller).toContain("t('hp.df.title', 'Who’s coming on the walk today?')");
+    expect(controller).toContain("dfLine('hp.df.show', 'Show {name}’s walks', 'Show your dog’s walks', name)");
+    expect(controller).toContain("if (state.wizStep < 1) { state.wizStep++;");
+    expect(controller).toContain("window.location.href = wizardReturn() || './?view=explore';");
+    expect(read('index.html')).toContain('<div class="hp-wiz-bars"><span id="hpWizBar1"></span><span id="hpWizBar2"></span></div>');
+    // The overlay rule must parse: a stray brace before it left the card in the page flow.
+    expect(css).toMatch(/\}\n\n\/\* =+ DOG MINI-WIZARD =+ \*\/\n\.hp-wiz-overlay\{position:fixed;/);
+    let depth = 0, low = 0;
+    for (const ch of css) { if (ch === '{') depth++; else if (ch === '}') { depth--; low = Math.min(low, depth); } }
+    expect(low).toBe(0);
+    expect(depth).toBe(0);
   });
 
   // Audit finding 6: the featured collection follows the month.
@@ -121,7 +129,7 @@ describe('guest homepage editorial structure', () => {
     const css = read('homepage-editorial.css');
     expect(css).toContain('.hp-content{max-width:1440px;padding:50px clamp(28px,4vw,52px) 44px;}');
     expect(read('index.html')).toContain('homepage-editorial.css?v=20261214-1');
-    expect(read('index.html')).toContain('homepage-search.js?v=20261211-1');
+    expect(read('index.html')).toContain('homepage-search.js?v=20261214-3');
   });
   test('opens the phone filters as a full panel along the bottom, not a squashed drop-down', () => {
     const css = read('homepage-editorial.css');
