@@ -856,6 +856,39 @@ adds a review is still never the pass that fails. The tiers that degrade the
 queue over budget are unchanged. A queue over 900 KB costs one read per piece,
 which only happens when that many reviews are waiting.
 
+### The queue is kept in pages, and has no whole-catalogue budget
+
+The budget rose to 3.5 MB on 12 December 2026, half the store's 7.2 MB, and
+that was the last raise possible: a Firestore commit tops out near 10 MiB. With
+the route sketch cut to 32 points it held about 2,570 lined trails, and the
+catalogue is aiming at 10,000.
+
+**The store keeps the queue's items in pages** (`item-pages-v1`). Each review
+goes to a page chosen by a hash of its review id; the page count is a power of
+two that grows with the list (pages average about 450 KB, at most 900 KB, one
+property); each page is its own document named by a hash of its content. The
+queue's own document keeps everything else plus an index: the page ids and,
+for each review in order, which page it is on. A write sends only the pages
+whose content changed, then the index, then deletes the pages nothing names,
+so a decision on one review rewrites one page. A reader that meets a missing
+page reads again and refuses rather than return a short queue.
+
+Why pages and not literally one document per review: Firestore bills per
+document read, the project is on the free tier, and the desk re-reads the
+queue every minute. Because a page's id is a hash of its content, a page read
+once is never read again, by the worker's store or by the desk's browser
+reader: a refresh reads the index and the pages that changed.
+
+**The only ceiling left is one review's** (`ITEM_BUDGET`, 600 KB). A review
+over it gives up its summaries, then the tail of its ballot, and says so, as
+before; its neighbours are untouched. How many reviews are waiting no longer
+degrades any of them, so the whole-queue tiers that used to strip the oldest
+reviews (and could abridge their ballots) no longer fire in the worker.
+`fitReviewQueue` still honours a whole-queue budget when a caller passes one.
+The test that held the headroom now lays out 10,000 waiting reviews and checks
+that none is degraded and every page fits a document. Gate restoration's
+800 KB allowance now counts only what one pass restores, not the whole queue.
+
 ## One badge rule for the page and the app
 
 The crawlable trail page and the app both answer "how well is this trail
