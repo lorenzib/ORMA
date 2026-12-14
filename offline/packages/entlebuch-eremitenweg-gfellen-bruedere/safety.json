@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-eremitenweg-gfellen-bruedere",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.7,
+    "ascentM": 93,
+    "highestPointM": 1087,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Easy",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 46.956052,
+    "lng": 8.127359,
+    "label": "The Restaurant Gfellen"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first stretch out of Gfellen follows the Glaubenberg road: keep your dog on a short lead there.",
+    "The Grosse Entle can run fast after rain: keep your dog out of the river.",
+    "On the third weekend of August the hunters’ shooting contest is held at Gfellen: the path stays open, but the gunfire may upset a nervous dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The hermits’ path from Gfellen along the Grosse Entle to the Brüedere alp": "Il sentiero degli eremiti da Gfellen lungo la Grosse Entle all’alpe Brüedere",
+    "The Restaurant Gfellen": "Il ristorante Gfellen",
+    "The first stretch out of Gfellen follows the Glaubenberg road: keep your dog on a short lead there.": "Il primo tratto da Gfellen segue la strada del Glaubenberg: lì tieni il cane al guinzaglio corto.",
+    "The Grosse Entle can run fast after rain: keep your dog out of the river.": "Dopo la pioggia la Grosse Entle può scorrere impetuosa: tieni il cane fuori dal fiume.",
+    "On the third weekend of August the hunters’ shooting contest is held at Gfellen: the path stays open, but the gunfire may upset a nervous dog.": "Nel terzo fine settimana di agosto a Gfellen si tiene la gara di tiro dei cacciatori: il sentiero resta aperto, ma gli spari possono spaventare un cane ansioso."
+  }
+}

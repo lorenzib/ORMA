@@ -1074,5 +1074,7 @@ module.exports = {
   at: '2026-12-11T15:00:00.000Z',
   source: { ...UMP, header: () => 'Photo-held walks, holds-veneto-2: UM.PASUBIO, CAI Vicenza, Val di Zoldo Turismo, Consorzio Turistico Marmolada and Arabba Fodom Turismo walks, built with their route map' },
   countNote: 'with 14 photo-held Veneto and Dolomites walks built with their route map (holds-veneto-2): four in the Vicenza prealps, two on the Asiago plateau, one in the Catena delle Tre Croci, two in Val di Zoldo, four under the Marmolada and one at Arabba.',
+  // Drinking-water points named on OSM: fountain names stay as they are in Italian.
+  itMore: { 'Fontana Albi di Pastorile': 'Fontana Albi di Pastorile', 'Fontana de Duèl': 'Fontana de Duèl' },
   walks,
 };

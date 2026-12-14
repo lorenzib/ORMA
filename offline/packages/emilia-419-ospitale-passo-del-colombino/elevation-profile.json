@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-419-ospitale-passo-del-colombino",
+  "distanceKm": 6.6,
+  "ascentM": 603,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 938
+    },
+    {
+      "km": 0.5,
+      "elev": 1032
+    },
+    {
+      "km": 1,
+      "elev": 1060
+    },
+    {
+      "km": 1.5,
+      "elev": 1154
+    },
+    {
+      "km": 2,
+      "elev": 1258
+    },
+    {
+      "km": 2.5,
+      "elev": 1419
+    },
+    {
+      "km": 2.9,
+      "elev": 1509
+    },
+    {
+      "km": 3.1,
+      "elev": 1544
+    },
+    {
+      "km": 3.4,
+      "elev": 1544
+    },
+    {
+      "km": 3.9,
+      "elev": 1459
+    },
+    {
+      "km": 4.4,
+      "elev": 1279
+    },
+    {
+      "km": 4.9,
+      "elev": 1167
+    },
+    {
+      "km": 5.4,
+      "elev": 1092
+    },
+    {
+      "km": 5.9,
+      "elev": 1042
+    },
+    {
+      "km": 6.5,
+      "elev": 973
+    },
+    {
+      "km": 6.6,
+      "elev": 938
+    }
+  ]
+}
