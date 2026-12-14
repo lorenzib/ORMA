@@ -2106,11 +2106,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-campo-moro-rifugio-poschiavino": {
-      "hours": 6.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-miragolo-san-marco-chiesa-di-san-marco": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -3585,11 +3580,6 @@
       "hours": 6.3,
       "noSunShare": 0,
       "points": 20
-    },
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 19
     },
     "piedmont-garessio-2000-gias-del-roccassone": {
       "hours": 1.6,

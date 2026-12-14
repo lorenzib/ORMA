@@ -6967,22 +6967,6 @@
         "highPoint": 213
       }
     },
-    "lombardy-campo-moro-rifugio-poschiavino": {
-      "highPoint": 2326,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2326
-      }
-    },
     "lombardy-miragolo-san-marco-chiesa-di-san-marco": {
       "highPoint": 1032,
       "snow": {
@@ -11664,18 +11648,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1244
-      }
-    },
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
-      "highPoint": 661,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 661
       }
     },
     "piedmont-garessio-2000-gias-del-roccassone": {

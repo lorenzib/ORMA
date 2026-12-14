@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:05:27.591Z",
+  "generatedAt": "2026-12-14T10:25:38.507Z",
   "regions": {
     "dolomites": {
       "trailCount": 571,
@@ -700,8 +700,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 58,
-      "trails": "data/regions/lombardy-trails.js?v=3e4f234c9da7",
+      "trailCount": 57,
+      "trails": "data/regions/lombardy-trails.js?v=78de68138d71",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=d1c25e423324",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=54bbab5636a2",
@@ -759,8 +759,7 @@
         "lombardy-piazza-del-santuario-chiesa-del-sassello": "data/trail-details/lombardy-piazza-del-santuario-chiesa-del-sassello.js?v=38867d27c20d",
         "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto": "data/trail-details/lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto.js?v=436449748e1d",
         "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire": "data/trail-details/lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire.js?v=fc0580d0b425",
-        "lombardy-miragolo-san-marco-chiesa-di-san-marco": "data/trail-details/lombardy-miragolo-san-marco-chiesa-di-san-marco.js?v=5d394db23453",
-        "lombardy-campo-moro-rifugio-poschiavino": "data/trail-details/lombardy-campo-moro-rifugio-poschiavino.js?v=acf9b5af3f24"
+        "lombardy-miragolo-san-marco-chiesa-di-san-marco": "data/trail-details/lombardy-miragolo-san-marco-chiesa-di-san-marco.js?v=5d394db23453"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -858,8 +857,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 191,
-      "trails": "data/regions/piedmont-trails.js?v=29928c0494f1",
+      "trailCount": 190,
+      "trails": "data/regions/piedmont-trails.js?v=64040ea3a677",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -1019,7 +1018,6 @@
         "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": "data/trail-details/piedmont-borgo-di-valcasotto-cappella-di-san-rocco.js?v=7c134ec116c2",
         "piedmont-staffa-macugnaga": "data/trail-details/piedmont-staffa-macugnaga.js?v=7cfaf514ed63",
         "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": "data/trail-details/piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo.js?v=efe5e98fea20",
-        "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": "data/trail-details/piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista.js?v=dcc054c729f9",
         "piedmont-prese-damon-prese-di-mezzo": "data/trail-details/piedmont-prese-damon-prese-di-mezzo.js?v=dc52d27f0042",
         "piedmont-piaro-oratorio-di-sant-antonio-abate": "data/trail-details/piedmont-piaro-oratorio-di-sant-antonio-abate.js?v=5ada77e94c5e",
         "piedmont-calcinere-parrocchiale-di-sant-antonio-abate": "data/trail-details/piedmont-calcinere-parrocchiale-di-sant-antonio-abate.js?v=c8cfc1f63050",
@@ -2063,7 +2061,6 @@
     "lombardy-vilmorone-santuario-maria-santissima-assunta-in-monte-oliveto": "lombardy",
     "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire": "lombardy",
     "lombardy-miragolo-san-marco-chiesa-di-san-marco": "lombardy",
-    "lombardy-campo-moro-rifugio-poschiavino": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -2292,7 +2289,6 @@
     "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": "piedmont",
     "piedmont-staffa-macugnaga": "piedmont",
     "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": "piedmont",
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": "piedmont",
     "piedmont-prese-damon-prese-di-mezzo": "piedmont",
     "piedmont-piaro-oratorio-di-sant-antonio-abate": "piedmont",
     "piedmont-calcinere-parrocchiale-di-sant-antonio-abate": "piedmont",
@@ -3690,7 +3686,6 @@
     "piedmont-borgo-di-valcasotto-cappella-di-san-rocco": "cappella-di-san-rocco-from-borgo-di-valcasotto",
     "piedmont-staffa-macugnaga": "macugnaga-from-staffa",
     "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo": "chiesa-parrocchiale-di-san-tommaso-apostolo-from-montebuglio",
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": "chiesa-parrocchiale-di-san-giovanni-battista-from-foresto",
     "aosta-arcesaz-cappella-di-san-giacomo": "cappella-di-san-giacomo-from-arcesaz",
     "piedmont-prese-damon-prese-di-mezzo": "prese-di-mezzo-from-prese-damon",
     "piedmont-piaro-oratorio-di-sant-antonio-abate": "oratorio-di-sant-antonio-abate-from-piaro",
@@ -3719,7 +3714,6 @@
     "piedmont-case-forcola-sant-antonio-di-padova": "sant-antonio-di-padova-from-case-forcola",
     "piedmont-pian-della-valle-madonna-degli-alpini": "madonna-degli-alpini-from-pian-della-valle",
     "piedmont-pioi-oratorio-di-san-rocco": "oratorio-di-san-rocco-from-pioi",
-    "lombardy-campo-moro-rifugio-poschiavino": "rifugio-poschiavino-from-campo-moro",
     "piedmont-nova-cappella-san-bernardo": "cappella-san-bernardo-from-nova",
     "piedmont-chialvetta-sant-anna": "sant-anna-from-chialvetta",
     "piedmont-falletti-guelpa": "guelpa-from-falletti",
@@ -4887,7 +4881,6 @@
     "cappella-di-san-rocco-from-borgo-di-valcasotto": "piedmont-borgo-di-valcasotto-cappella-di-san-rocco",
     "macugnaga-from-staffa": "piedmont-staffa-macugnaga",
     "chiesa-parrocchiale-di-san-tommaso-apostolo-from-montebuglio": "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
-    "chiesa-parrocchiale-di-san-giovanni-battista-from-foresto": "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista",
     "cappella-di-san-giacomo-from-arcesaz": "aosta-arcesaz-cappella-di-san-giacomo",
     "prese-di-mezzo-from-prese-damon": "piedmont-prese-damon-prese-di-mezzo",
     "oratorio-di-sant-antonio-abate-from-piaro": "piedmont-piaro-oratorio-di-sant-antonio-abate",
@@ -4916,7 +4909,6 @@
     "sant-antonio-di-padova-from-case-forcola": "piedmont-case-forcola-sant-antonio-di-padova",
     "madonna-degli-alpini-from-pian-della-valle": "piedmont-pian-della-valle-madonna-degli-alpini",
     "oratorio-di-san-rocco-from-pioi": "piedmont-pioi-oratorio-di-san-rocco",
-    "rifugio-poschiavino-from-campo-moro": "lombardy-campo-moro-rifugio-poschiavino",
     "cappella-san-bernardo-from-nova": "piedmont-nova-cappella-san-bernardo",
     "sant-anna-from-chialvetta": "piedmont-chialvetta-sant-anna",
     "guelpa-from-falletti": "piedmont-falletti-guelpa",

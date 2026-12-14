@@ -9050,14 +9050,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
-      "url": "https://www.openstreetmap.org/relation/7631956",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Foresto – Chiesa Parrocchiale di San Giovanni Battista",
-      "quote": "OpenStreetMap hiking route 7631956 · ref 536B · to Bivio 536-536B · source survey:CAI · RPE/REI code ETOS536B · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "aosta-arcesaz-cappella-di-san-giacomo": {
       "url": "https://www.openstreetmap.org/relation/14687271",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
@@ -9279,14 +9271,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
       "name": "D07 - Bei - Pioi",
       "quote": "OpenStreetMap hiking route 12943990 · name D07 - Bei - Pioi · ref D07 · to Pioi · operator Comune di Bognanco · source survey:CAI · RPE/REI code EVBAD070 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-campo-moro-rifugio-poschiavino": {
-      "url": "https://www.openstreetmap.org/relation/14563211",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Campo Moro – Rifugio Poschiavino",
-      "quote": "OpenStreetMap hiking route 14563211 · ref 346 · to Innesto Sentiero 301 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },

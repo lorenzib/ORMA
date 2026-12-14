@@ -712,8 +712,10 @@ describe('the existing-site verification boundary',()=>{
     // comes).
     // Then 1195 and 1193 with 50 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 16).
-    expect(catalogue).toHaveLength(1195);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1193);
+    // Then 1193 and 1191 with 48 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 16).
+    expect(catalogue).toHaveLength(1193);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1191);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -7483,21 +7483,6 @@
       }
     },
     {
-      "id": "lombardy-campo-moro-rifugio-poschiavino",
-      "approvedReviewId": "orma-route-map-lombardy-campo-moro-rifugio-poschiavino",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-campo-moro-rifugio-poschiavino-route-map.jpg",
-        "heroImage": "images/trails/lombardy-campo-moro-rifugio-poschiavino-route-map.jpg",
-        "imageAlt": "Route map of Rifugio Poschiavino from Campo Moro: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-miragolo-san-marco-chiesa-di-san-marco",
       "approvedReviewId": "orma-route-map-lombardy-miragolo-san-marco-chiesa-di-san-marco",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -12450,21 +12435,6 @@
         "imageIcon": "images/trails/piedmont-fontana-d-minigin-passo-della-croce-route-map.jpg",
         "heroImage": "images/trails/piedmont-fontana-d-minigin-passo-della-croce-route-map.jpg",
         "imageAlt": "Route map of Passo della Croce from Fontana 'd Minigin: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista",
-      "approvedReviewId": "orma-route-map-piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista-route-map.jpg",
-        "heroImage": "images/trails/piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista-route-map.jpg",
-        "imageAlt": "Route map of Chiesa Parrocchiale di San Giovanni Battista from Foresto: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -5189,11 +5189,6 @@
       "slug": "chiesa-parrocchiale-di-san-tommaso-apostolo-from-montebuglio",
       "gloss": "waymarked path T14 from Montebuglio up through the woods to Chiesa parrocchiale di San Tommaso Apostolo, and back the same way"
     },
-    "piedmont-foresto-chiesa-parrocchiale-di-san-giovanni-battista": {
-      "name": "Chiesa Parrocchiale di San Giovanni Battista from Foresto",
-      "slug": "chiesa-parrocchiale-di-san-giovanni-battista-from-foresto",
-      "gloss": "waymarked path 536B from Foresto up through woods and clearings past Costa to Chiesa Parrocchiale di San Giovanni Battista, and back the same way"
-    },
     "aosta-arcesaz-cappella-di-san-giacomo": {
       "name": "Cappella di San Giacomo from Arcésaz",
       "slug": "cappella-di-san-giacomo-from-arcesaz",
@@ -5333,11 +5328,6 @@
       "name": "Oratorio di San Rocco from Pioi",
       "slug": "oratorio-di-san-rocco-from-pioi",
       "gloss": "waymarked path D07 from Pioi along across open slopes and pastures past Oratorio di San Rocco, Crestapiana, Pontasca and Alpe Baulina to Oratorio di San Rocco, and back the same way"
-    },
-    "lombardy-campo-moro-rifugio-poschiavino": {
-      "name": "Rifugio Poschiavino from Campo Moro",
-      "slug": "rifugio-poschiavino-from-campo-moro",
-      "gloss": "waymarked path 346 from Campo Moro up across open slopes and pastures past Rifugio Poschiavino and Rifugio Zoia to Rifugio Poschiavino, and back the same way"
     },
     "piedmont-nova-cappella-san-bernardo": {
       "name": "Cappella San Bernardo from Nova",
