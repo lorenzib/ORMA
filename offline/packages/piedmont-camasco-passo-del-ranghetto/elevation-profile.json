@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-camasco-passo-del-ranghetto",
+  "distanceKm": 7.3,
+  "ascentM": 541,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 763
+    },
+    {
+      "km": 0.6,
+      "elev": 815
+    },
+    {
+      "km": 1.1,
+      "elev": 856
+    },
+    {
+      "km": 1.7,
+      "elev": 957
+    },
+    {
+      "km": 2.2,
+      "elev": 1046
+    },
+    {
+      "km": 2.8,
+      "elev": 1137
+    },
+    {
+      "km": 3.4,
+      "elev": 1215
+    },
+    {
+      "km": 3.6,
+      "elev": 1254
+    },
+    {
+      "km": 3.8,
+      "elev": 1248
+    },
+    {
+      "km": 4.4,
+      "elev": 1166
+    },
+    {
+      "km": 4.9,
+      "elev": 1044
+    },
+    {
+      "km": 5.5,
+      "elev": 999
+    },
+    {
+      "km": 6,
+      "elev": 878
+    },
+    {
+      "km": 6.6,
+      "elev": 810
+    },
+    {
+      "km": 7.2,
+      "elev": 780
+    },
+    {
+      "km": 7.3,
+      "elev": 763
+    }
+  ]
+}

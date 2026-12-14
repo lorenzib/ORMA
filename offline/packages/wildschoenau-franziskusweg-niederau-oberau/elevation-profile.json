@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-franziskusweg-niederau-oberau",
+  "distanceKm": 3.6,
+  "ascentM": 76,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 835
+    },
+    {
+      "km": 0.3,
+      "elev": 863
+    },
+    {
+      "km": 0.6,
+      "elev": 881
+    },
+    {
+      "km": 0.8,
+      "elev": 881
+    },
+    {
+      "km": 1.1,
+      "elev": 878
+    },
+    {
+      "km": 1.4,
+      "elev": 888
+    },
+    {
+      "km": 1.6,
+      "elev": 899
+    },
+    {
+      "km": 1.7,
+      "elev": 905
+    },
+    {
+      "km": 1.9,
+      "elev": 901
+    },
+    {
+      "km": 2.1,
+      "elev": 895
+    },
+    {
+      "km": 2.4,
+      "elev": 881
+    },
+    {
+      "km": 2.7,
+      "elev": 875
+    },
+    {
+      "km": 3,
+      "elev": 884
+    },
+    {
+      "km": 3.3,
+      "elev": 868
+    },
+    {
+      "km": 3.5,
+      "elev": 851
+    },
+    {
+      "km": 3.6,
+      "elev": 835
+    }
+  ]
+}

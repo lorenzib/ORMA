@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fosseno-giogo-del-cornaggia",
+  "distanceKm": 3.8,
+  "ascentM": 146,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 698
+    },
+    {
+      "km": 0.3,
+      "elev": 746
+    },
+    {
+      "km": 0.6,
+      "elev": 759
+    },
+    {
+      "km": 0.9,
+      "elev": 786
+    },
+    {
+      "km": 1.2,
+      "elev": 815
+    },
+    {
+      "km": 1.4,
+      "elev": 813
+    },
+    {
+      "km": 1.7,
+      "elev": 817
+    },
+    {
+      "km": 1.9,
+      "elev": 827
+    },
+    {
+      "km": 2,
+      "elev": 820
+    },
+    {
+      "km": 2.3,
+      "elev": 811
+    },
+    {
+      "km": 2.5,
+      "elev": 808
+    },
+    {
+      "km": 2.8,
+      "elev": 793
+    },
+    {
+      "km": 3.1,
+      "elev": 765
+    },
+    {
+      "km": 3.4,
+      "elev": 740
+    },
+    {
+      "km": 3.7,
+      "elev": 704
+    },
+    {
+      "km": 3.8,
+      "elev": 698
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-favella-colle-arponetto",
+  "distanceKm": 7.9,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 946
+    },
+    {
+      "km": 0.6,
+      "elev": 1001
+    },
+    {
+      "km": 1.2,
+      "elev": 1106
+    },
+    {
+      "km": 1.8,
+      "elev": 1160
+    },
+    {
+      "km": 2.4,
+      "elev": 1171
+    },
+    {
+      "km": 3,
+      "elev": 1218
+    },
+    {
+      "km": 3.6,
+      "elev": 1344
+    },
+    {
+      "km": 4,
+      "elev": 1394
+    },
+    {
+      "km": 4.1,
+      "elev": 1387
+    },
+    {
+      "km": 4.7,
+      "elev": 1277
+    },
+    {
+      "km": 5.3,
+      "elev": 1168
+    },
+    {
+      "km": 5.9,
+      "elev": 1158
+    },
+    {
+      "km": 6.5,
+      "elev": 1118
+    },
+    {
+      "km": 7.1,
+      "elev": 1053
+    },
+    {
+      "km": 7.7,
+      "elev": 962
+    },
+    {
+      "km": 7.9,
+      "elev": 946
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hintersteiner-see-walleralm",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 360,
+    "highestPointM": 1167,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 47.542555,
+    "lng": 12.223821,
+    "label": "The Seestüberl car park on the east shore of the Hintersteiner See"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of the climb is the steep path 45a through the wood (graded T2): wear proper shoes and keep your dog close.",
+    "Cattle graze round the Walleralm in summer and the alm huts are busy: keep your dog on a short lead there.",
+    "Near the Maier inn the walk uses the Hinterstein farm lanes and the south-shore path runs close to the water: keep your dog on a short lead and mind swimmers at the bathing spots.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Hintersteiner See up to the Walleralm": "Dal lago Hintersteiner See su fino alla Walleralm",
+    "The Seestüberl car park on the east shore of the Hintersteiner See": "Il parcheggio del Seestüberl sulla sponda est del lago Hintersteiner See",
+    "About 1.1 km of the climb is the steep path 45a through the wood (graded T2): wear proper shoes and keep your dog close.": "Circa 1,1 km della salita è il ripido sentiero 45a nel bosco (T2): porta scarpe adatte e tieni il cane vicino.",
+    "Cattle graze round the Walleralm in summer and the alm huts are busy: keep your dog on a short lead there.": "D’estate le mucche pascolano attorno alla Walleralm e le baite sono molto frequentate: tieni il cane al guinzaglio corto.",
+    "Near the Maier inn the walk uses the Hinterstein farm lanes and the south-shore path runs close to the water: keep your dog on a short lead and mind swimmers at the bathing spots.": "Vicino alla pensione Maier il giro usa le stradine dei masi di Hinterstein e il sentiero della sponda sud passa vicino all’acqua: tieni il cane al guinzaglio corto e fai attenzione ai bagnanti nei punti di balneazione."
+  }
+}

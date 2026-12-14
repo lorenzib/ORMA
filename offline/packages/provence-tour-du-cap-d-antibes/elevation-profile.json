@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-du-cap-d-antibes",
+  "distanceKm": 4.8,
+  "ascentM": 90,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 5
+    },
+    {
+      "km": 0.4,
+      "elev": -1
+    },
+    {
+      "km": 0.7,
+      "elev": -1
+    },
+    {
+      "km": 1.1,
+      "elev": 13
+    },
+    {
+      "km": 1.5,
+      "elev": 12
+    },
+    {
+      "km": 1.8,
+      "elev": 2
+    },
+    {
+      "km": 2.2,
+      "elev": 6
+    },
+    {
+      "km": 2.5,
+      "elev": 8
+    },
+    {
+      "km": 2.9,
+      "elev": 1
+    },
+    {
+      "km": 3.3,
+      "elev": 31
+    },
+    {
+      "km": 3.5,
+      "elev": 37
+    },
+    {
+      "km": 3.6,
+      "elev": 37
+    },
+    {
+      "km": 4,
+      "elev": 33
+    },
+    {
+      "km": 4.3,
+      "elev": 31
+    },
+    {
+      "km": 4.7,
+      "elev": 6
+    },
+    {
+      "km": 4.8,
+      "elev": 5
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bertagnina-sorzano",
+  "distanceKm": 3.6,
+  "ascentM": 205,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 686
+    },
+    {
+      "km": 0.3,
+      "elev": 686
+    },
+    {
+      "km": 0.6,
+      "elev": 649
+    },
+    {
+      "km": 0.8,
+      "elev": 627
+    },
+    {
+      "km": 1.1,
+      "elev": 704
+    },
+    {
+      "km": 1.4,
+      "elev": 728
+    },
+    {
+      "km": 1.6,
+      "elev": 765
+    },
+    {
+      "km": 1.8,
+      "elev": 777
+    },
+    {
+      "km": 1.9,
+      "elev": 773
+    },
+    {
+      "km": 2.1,
+      "elev": 737
+    },
+    {
+      "km": 2.4,
+      "elev": 711
+    },
+    {
+      "km": 2.7,
+      "elev": 648
+    },
+    {
+      "km": 2.8,
+      "elev": 623
+    },
+    {
+      "km": 2.9,
+      "elev": 633
+    },
+    {
+      "km": 3.2,
+      "elev": 684
+    },
+    {
+      "km": 3.5,
+      "elev": 687
+    },
+    {
+      "km": 3.6,
+      "elev": 686
+    }
+  ]
+}

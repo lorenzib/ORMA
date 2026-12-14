@@ -120,9 +120,12 @@ describe('the ballot a gate shows and the list it checks',()=>{
 });
 
 describe('when the queue genuinely has to shorten a ballot',()=>{
-  // The budget is real and takes precedence -- a trail waiting on a person must
-  // never vanish from the queue to save bytes. What must not happen is an
-  // abridged ballot presented as a decidable one.
+  // Since 14 December 2026 the store pages the queue, so the budget that can
+  // force this is one review's (ITEM_BUDGET), or a whole-queue budget a caller
+  // passes for a copy with one ceiling. Either is real and takes precedence --
+  // a trail waiting on a person must never vanish from the queue to save
+  // bytes. What must not happen is an abridged ballot presented as a decidable
+  // one.
   const heavy=index=>({
     reviewId:`r${index}`,candidateId:`osm-${index}`,state:'awaiting-human',
     openedAt:new Date(Date.UTC(2026,0,1)+index*86400000).toISOString(),
@@ -133,7 +136,7 @@ describe('when the queue genuinely has to shorten a ballot',()=>{
   });
 
   test('it says so, rather than offering boxes that cannot add up',()=>{
-    const fitted=fitReviewQueue({items:Array.from({length:60},(unused,index)=>heavy(index))});
+    const fitted=fitReviewQueue({items:Array.from({length:60},(unused,index)=>heavy(index))},{budget:2_700_000});
     const abridged=fitted.items.filter(entry=>entry.blockingReasonsAbridged===true);
     expect(abridged.length).toBeGreaterThan(0);
     // Abridged means cut, and cut means short of the full list by construction.
@@ -142,6 +145,20 @@ describe('when the queue genuinely has to shorten a ballot',()=>{
     });
     // And every waiting review is still in the queue.
     expect(fitted.items.filter(entry=>entry.state==='awaiting-human')).toHaveLength(60);
+  });
+
+  test('a single review over its own budget says so too, and its neighbours are untouched',()=>{
+    const fitted=fitReviewQueue({items:[heavy(0),compactDecidedItem(waiting([terrainOutput(48)]))]},{itemBudget:20_000});
+    expect(fitted.items[0].blockingReasonsAbridged).toBe(true);
+    expect(fitted.items[0].blockingReasons.length).toBeLessThanOrEqual(BUDGET_REASONS+1);
+    expect(fitted.items[1].blockingReasonsAbridged).toBeUndefined();
+    expect(unclearable(fitted.items[1])).toEqual([]);
+  });
+
+  test('without a budget passed, how many reviews wait never abridges a ballot',()=>{
+    const fitted=fitReviewQueue({items:Array.from({length:60},(unused,index)=>heavy(index))});
+    expect(fitted.items.filter(entry=>entry.blockingReasonsAbridged)).toEqual([]);
+    expect(fitted.items.every(entry=>entry.blockingReasons.length===60)).toBe(true);
   });
 
   test('a ballot that fits is never marked abridged',()=>{

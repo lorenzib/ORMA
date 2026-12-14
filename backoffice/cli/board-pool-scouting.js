@@ -87,6 +87,8 @@ function mergePacket(previous,review,screening,at){
 async function main(argv=process.argv.slice(2),env=process.env){
   const root=path.resolve(__dirname,'..','..');const at=new Date().toISOString();const dryRun=argv.includes('--dry-run');
   const work=arg(argv,'--work')||fs.mkdtempSync(path.join(os.tmpdir(),'orma-board-scout-'));
+  // The report is written even when no pool is open, so the folder has to exist then too.
+  fs.mkdirSync(work,{recursive:true});
   const perRun=Number(arg(argv,'--per-run',env.ORMA_BOARD_SCOUT_PER_RUN||lane.DEFAULT_PER_RUN));
   const store=dryRun?null:new (require('../services/firestore-backoffice-store').FirestoreBackofficeStore)();
   const stateFile=path.join(work,'state.json');

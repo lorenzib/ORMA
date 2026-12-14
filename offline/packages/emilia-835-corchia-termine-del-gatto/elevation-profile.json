@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-835-corchia-termine-del-gatto",
+  "distanceKm": 9.6,
+  "ascentM": 769,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 647
+    },
+    {
+      "km": 0.7,
+      "elev": 704
+    },
+    {
+      "km": 1.5,
+      "elev": 829
+    },
+    {
+      "km": 2.2,
+      "elev": 963
+    },
+    {
+      "km": 3,
+      "elev": 1111
+    },
+    {
+      "km": 3.6,
+      "elev": 1125
+    },
+    {
+      "km": 4.4,
+      "elev": 1203
+    },
+    {
+      "km": 4.8,
+      "elev": 1307
+    },
+    {
+      "km": 5,
+      "elev": 1275
+    },
+    {
+      "km": 5.7,
+      "elev": 1127
+    },
+    {
+      "km": 6.4,
+      "elev": 1103
+    },
+    {
+      "km": 7.2,
+      "elev": 981
+    },
+    {
+      "km": 7.9,
+      "elev": 836
+    },
+    {
+      "km": 8.6,
+      "elev": 742
+    },
+    {
+      "km": 9.3,
+      "elev": 669
+    },
+    {
+      "km": 9.6,
+      "elev": 647
+    }
+  ]
+}

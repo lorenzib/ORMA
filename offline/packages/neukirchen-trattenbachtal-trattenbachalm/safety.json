@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "neukirchen-trattenbachtal-trattenbachalm",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.9,
+    "ascentM": 525,
+    "highestPointM": 1759,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 47.257072,
+    "lng": 12.232814,
+    "label": "The car park by the Gasthof Rechtegg at the Dürnbachtal fork above Neukirchen am Großvenediger, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first 400 m from the car park are on the Rossberg road and the Trattenbachweg is an alp road used by farm and hut traffic: keep your dog on a short lead where cars come.",
+    "Cattle graze the alms of the Trattenbachtal in summer: keep your dog on a short lead, give the herd room and close gates behind you.",
+    "The upper valley has no shop: the Sonntagalm and the Gasthof Rechtegg are the places to eat and drink.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up the Trattenbachtal to the Trattenbachalm from the Gasthof Rechtegg": "Su per la Trattenbachtal fino alla Trattenbachalm dal Gasthof Rechtegg",
+    "The car park by the Gasthof Rechtegg at the Dürnbachtal fork above Neukirchen am Großvenediger, the published start": "Il parcheggio presso il Gasthof Rechtegg al bivio della Dürnbachtal sopra Neukirchen am Großvenediger, la partenza ufficiale",
+    "The first 400 m from the car park are on the Rossberg road and the Trattenbachweg is an alp road used by farm and hut traffic: keep your dog on a short lead where cars come.": "I primi 400 m dal parcheggio sono sulla strada del Rossberg, e il Trattenbachweg è una strada d’alpeggio percorsa dai mezzi delle malghe: tieni il cane al guinzaglio corto dove passano le auto.",
+    "Cattle graze the alms of the Trattenbachtal in summer: keep your dog on a short lead, give the herd room and close gates behind you.": "D’estate le mucche pascolano sulle malghe della Trattenbachtal: tieni il cane al guinzaglio corto, lascia spazio alla mandria e chiudi i cancelli dietro di te.",
+    "The upper valley has no shop: the Sonntagalm and the Gasthof Rechtegg are the places to eat and drink.": "L’alta valle non ha negozi: la Sonntagalm e il Gasthof Rechtegg sono i posti dove mangiare e bere."
+  }
+}
