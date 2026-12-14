@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cappella-del-crocifisso-colma-galmanna",
+  "distanceKm": 9.5,
+  "ascentM": 767,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 681
+    },
+    {
+      "km": 0.7,
+      "elev": 813
+    },
+    {
+      "km": 1.5,
+      "elev": 920
+    },
+    {
+      "km": 2.2,
+      "elev": 1020
+    },
+    {
+      "km": 2.9,
+      "elev": 1120
+    },
+    {
+      "km": 3.6,
+      "elev": 1288
+    },
+    {
+      "km": 4.2,
+      "elev": 1348
+    },
+    {
+      "km": 4.7,
+      "elev": 1445
+    },
+    {
+      "km": 4.9,
+      "elev": 1407
+    },
+    {
+      "km": 5.7,
+      "elev": 1328
+    },
+    {
+      "km": 6.4,
+      "elev": 1140
+    },
+    {
+      "km": 7.1,
+      "elev": 1039
+    },
+    {
+      "km": 7.8,
+      "elev": 944
+    },
+    {
+      "km": 8.5,
+      "elev": 863
+    },
+    {
+      "km": 9.3,
+      "elev": 709
+    },
+    {
+      "km": 9.5,
+      "elev": 681
+    }
+  ]
+}

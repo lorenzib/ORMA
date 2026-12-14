@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-119a-falera-balze",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 377,
+    "highestPointM": 1037,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 43.773545,
+    "lng": 12.081061,
+    "label": "The hamlet of Falera by the old convent square, where path 119A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The way out is downhill and the way back climbs about 340 m: keep some energy for the return.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Falera down path 119A through the woods under Monte Fumaiolo to path 119": "Da Falera nei boschi sotto il Monte Fumaiolo, sentiero 119A",
+    "The hamlet of Falera by the old convent square, where path 119A starts": "La frazione di Falera presso la piazzetta dell’antico convento, dove parte il sentiero 119A",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "The way out is downhill and the way back climbs about 340 m: keep some energy for the return.": "L’andata è in discesa e il ritorno sale di circa 340 m: tieni energie per il rientro."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fogliano-redipuglia-cai-80-sella-monte-cosici-e-monte-debeli",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 146,
+    "highestPointM": 105,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 45.849613,
+    "lng": 13.50026,
+    "label": "Redipuglia, where CAI path 80 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Fogliano Redipuglia asks for dogs on a lead always, in public places.",
+    "Ronchi dei Legionari asks for dogs on a lead in public places, and a muzzle on medium and large dogs.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella Monte Cosici e Monte Debeli from Redipuglia": "Sella Monte Cosici e Monte Debeli da Redipuglia",
+    "Redipuglia, where CAI path 80 begins": "Redipuglia, dove inizia il sentiero CAI 80",
+    "Fogliano Redipuglia asks for dogs on a lead always, in public places.": "Fogliano Redipuglia chiede i cani al guinzaglio sempre, nei luoghi pubblici.",
+    "Ronchi dei Legionari asks for dogs on a lead in public places, and a muzzle on medium and large dogs.": "Ronchi dei Legionari chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

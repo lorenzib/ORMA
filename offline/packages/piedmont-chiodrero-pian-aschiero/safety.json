@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chiodrero-pian-aschiero",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 248,
+    "highestPointM": 1066,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 45.074888,
+    "lng": 7.342266,
+    "label": "Chiodrero, Valgioie, where waymarked path 438 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian Aschiero from Chiodrero": "Da Chiodrero al Pian Aschiero",
+    "Chiodrero, Valgioie, where waymarked path 438 starts": "Chiodrero, Valgioie, dove parte il sentiero 438",
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 43% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

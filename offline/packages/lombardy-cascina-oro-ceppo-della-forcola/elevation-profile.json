@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cascina-oro-ceppo-della-forcola",
+  "distanceKm": 2.7,
+  "ascentM": 309,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 390
+    },
+    {
+      "km": 0.1,
+      "elev": 389
+    },
+    {
+      "km": 0.2,
+      "elev": 409
+    },
+    {
+      "km": 0.4,
+      "elev": 493
+    },
+    {
+      "km": 0.6,
+      "elev": 582
+    },
+    {
+      "km": 0.8,
+      "elev": 650
+    },
+    {
+      "km": 1,
+      "elev": 638
+    },
+    {
+      "km": 1.2,
+      "elev": 681
+    },
+    {
+      "km": 1.3,
+      "elev": 705
+    },
+    {
+      "km": 1.4,
+      "elev": 685
+    },
+    {
+      "km": 1.7,
+      "elev": 638
+    },
+    {
+      "km": 1.9,
+      "elev": 650
+    },
+    {
+      "km": 2.1,
+      "elev": 595
+    },
+    {
+      "km": 2.3,
+      "elev": 504
+    },
+    {
+      "km": 2.5,
+      "elev": 413
+    },
+    {
+      "km": 2.7,
+      "elev": 389
+    }
+  ]
+}

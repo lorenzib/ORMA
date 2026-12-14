@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-forcola-sant-antonio-di-padova",
+  "distanceKm": 14.1,
+  "ascentM": 542,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 786
+    },
+    {
+      "km": 1.1,
+      "elev": 871
+    },
+    {
+      "km": 2.1,
+      "elev": 833
+    },
+    {
+      "km": 3.2,
+      "elev": 891
+    },
+    {
+      "km": 4.3,
+      "elev": 965
+    },
+    {
+      "km": 5.4,
+      "elev": 927
+    },
+    {
+      "km": 5.9,
+      "elev": 993
+    },
+    {
+      "km": 6.4,
+      "elev": 969
+    },
+    {
+      "km": 7.3,
+      "elev": 939
+    },
+    {
+      "km": 8.4,
+      "elev": 967
+    },
+    {
+      "km": 9.5,
+      "elev": 939
+    },
+    {
+      "km": 10.5,
+      "elev": 894
+    },
+    {
+      "km": 11.6,
+      "elev": 850
+    },
+    {
+      "km": 12.7,
+      "elev": 866
+    },
+    {
+      "km": 13.7,
+      "elev": 826
+    },
+    {
+      "km": 14.1,
+      "elev": 786
+    }
+  ]
+}

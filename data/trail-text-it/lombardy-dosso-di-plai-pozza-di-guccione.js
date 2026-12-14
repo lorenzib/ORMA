@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 114 from Dosso di Plai up across open slopes and pastures past Pradazzo and Fontana di Pradazzo to Pozza di Guccione, and back the same way: 3.4 km there and back with 131 m of climb, about 1 h 10.": "Il sentiero 114 dal Dosso di Plai su pendii aperti e pascoli passando per Pradazzo e Fontana di Pradazzo fino alla Pozza di Guccione, e ritorno per la stessa via: 3,4 km andata e ritorno con 131 m di dislivello, circa 1 h 10.",
   "Start at Dosso di Plai: 1.7 km and about 131 m up to Pozza di Guccione, then the same way back, about 1 h 10 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Dosso di Plai: 1,7 km e circa 131 m di salita fino alla Pozza di Guccione, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Dosso di Plai, Piancogno, where waymarked path 114 starts": "Dosso di Plai, Piancogno, dove parte il sentiero 114",
   "Route map of Pozza di Guccione from Dosso di Plai: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Dosso di Plai alla Pozza di Guccione: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

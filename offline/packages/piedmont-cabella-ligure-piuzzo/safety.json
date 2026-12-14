@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cabella-ligure-piuzzo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 472,
+    "highestPointM": 949,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 44.673985,
+    "lng": 9.094419,
+    "label": "Cabella Ligure, where waymarked path 224 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piuzzo from Cabella Ligure": "Da Cabella Ligure a Piuzzo",
+    "Cabella Ligure, where waymarked path 224 starts": "Cabella Ligure, dove parte il sentiero 224",
+    "About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 44% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

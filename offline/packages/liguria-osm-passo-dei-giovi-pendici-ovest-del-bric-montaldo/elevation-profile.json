@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo",
+  "distanceKm": 4.6,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 504
+    },
+    {
+      "km": 0.4,
+      "elev": 542
+    },
+    {
+      "km": 0.7,
+      "elev": 591
+    },
+    {
+      "km": 1,
+      "elev": 582
+    },
+    {
+      "km": 1.4,
+      "elev": 591
+    },
+    {
+      "km": 1.6,
+      "elev": 621
+    },
+    {
+      "km": 1.7,
+      "elev": 605
+    },
+    {
+      "km": 2.1,
+      "elev": 603
+    },
+    {
+      "km": 2.4,
+      "elev": 601
+    },
+    {
+      "km": 2.8,
+      "elev": 605
+    },
+    {
+      "km": 3.1,
+      "elev": 604
+    },
+    {
+      "km": 3.5,
+      "elev": 588
+    },
+    {
+      "km": 3.8,
+      "elev": 594
+    },
+    {
+      "km": 4.2,
+      "elev": 552
+    },
+    {
+      "km": 4.5,
+      "elev": 512
+    },
+    {
+      "km": 4.6,
+      "elev": 504
+    }
+  ]
+}

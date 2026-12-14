@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-sant-eusebio-forte-ratti",
+  "distanceKm": 11.6,
+  "ascentM": 459,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 225
+    },
+    {
+      "km": 0.9,
+      "elev": 229
+    },
+    {
+      "km": 1.8,
+      "elev": 262
+    },
+    {
+      "km": 2.7,
+      "elev": 353
+    },
+    {
+      "km": 3.5,
+      "elev": 397
+    },
+    {
+      "km": 4.4,
+      "elev": 409
+    },
+    {
+      "km": 5.3,
+      "elev": 495
+    },
+    {
+      "km": 5.7,
+      "elev": 528
+    },
+    {
+      "km": 6,
+      "elev": 512
+    },
+    {
+      "km": 6.9,
+      "elev": 447
+    },
+    {
+      "km": 7.8,
+      "elev": 368
+    },
+    {
+      "km": 8.7,
+      "elev": 389
+    },
+    {
+      "km": 9.5,
+      "elev": 297
+    },
+    {
+      "km": 10.5,
+      "elev": 259
+    },
+    {
+      "km": 10.7,
+      "elev": 223
+    },
+    {
+      "km": 11.3,
+      "elev": 227
+    },
+    {
+      "km": 11.6,
+      "elev": 225
+    }
+  ]
+}

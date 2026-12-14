@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-barnassa-sorgenti-della-lera",
+  "distanceKm": 4.1,
+  "ascentM": 454,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1547
+    },
+    {
+      "km": 0.3,
+      "elev": 1574
+    },
+    {
+      "km": 0.6,
+      "elev": 1621
+    },
+    {
+      "km": 0.9,
+      "elev": 1687
+    },
+    {
+      "km": 1.3,
+      "elev": 1766
+    },
+    {
+      "km": 1.6,
+      "elev": 1819
+    },
+    {
+      "km": 1.9,
+      "elev": 1921
+    },
+    {
+      "km": 2.1,
+      "elev": 1985
+    },
+    {
+      "km": 2.5,
+      "elev": 1857
+    },
+    {
+      "km": 2.8,
+      "elev": 1789
+    },
+    {
+      "km": 3.1,
+      "elev": 1709
+    },
+    {
+      "km": 3.4,
+      "elev": 1624
+    },
+    {
+      "km": 3.7,
+      "elev": 1597
+    },
+    {
+      "km": 4,
+      "elev": 1539
+    },
+    {
+      "km": 4.1,
+      "elev": 1547
+    }
+  ]
+}

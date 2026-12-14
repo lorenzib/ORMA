@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-mazzola-turlago",
+  "distanceKm": 7.7,
+  "ascentM": 287,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.6,
+      "elev": 481
+    },
+    {
+      "km": 1.2,
+      "elev": 559
+    },
+    {
+      "km": 1.8,
+      "elev": 591
+    },
+    {
+      "km": 2.4,
+      "elev": 654
+    },
+    {
+      "km": 3,
+      "elev": 662
+    },
+    {
+      "km": 3.5,
+      "elev": 683
+    },
+    {
+      "km": 3.9,
+      "elev": 689
+    },
+    {
+      "km": 4,
+      "elev": 674
+    },
+    {
+      "km": 4.6,
+      "elev": 668
+    },
+    {
+      "km": 5.2,
+      "elev": 639
+    },
+    {
+      "km": 5.8,
+      "elev": 621
+    },
+    {
+      "km": 6.4,
+      "elev": 579
+    },
+    {
+      "km": 7,
+      "elev": 498
+    },
+    {
+      "km": 7.6,
+      "elev": 443
+    },
+    {
+      "km": 7.7,
+      "elev": 439
+    }
+  ]
+}

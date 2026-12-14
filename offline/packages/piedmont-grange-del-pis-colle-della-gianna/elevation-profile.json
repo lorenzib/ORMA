@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-del-pis-colle-della-gianna",
+  "distanceKm": 7.5,
+  "ascentM": 652,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1772
+    },
+    {
+      "km": 0.6,
+      "elev": 1848
+    },
+    {
+      "km": 1.1,
+      "elev": 1987
+    },
+    {
+      "km": 1.7,
+      "elev": 2095
+    },
+    {
+      "km": 2.3,
+      "elev": 2225
+    },
+    {
+      "km": 2.9,
+      "elev": 2369
+    },
+    {
+      "km": 3.4,
+      "elev": 2414
+    },
+    {
+      "km": 3.9,
+      "elev": 2410
+    },
+    {
+      "km": 4.5,
+      "elev": 2399
+    },
+    {
+      "km": 5,
+      "elev": 2270
+    },
+    {
+      "km": 5.6,
+      "elev": 2128
+    },
+    {
+      "km": 6.2,
+      "elev": 2020
+    },
+    {
+      "km": 6.7,
+      "elev": 1885
+    },
+    {
+      "km": 7.3,
+      "elev": 1778
+    },
+    {
+      "km": 7.5,
+      "elev": 1772
+    }
+  ]
+}

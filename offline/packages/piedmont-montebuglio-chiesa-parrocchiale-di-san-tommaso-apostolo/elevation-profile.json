@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
+  "distanceKm": 3.2,
+  "ascentM": 405,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 495
+    },
+    {
+      "km": 0.2,
+      "elev": 552
+    },
+    {
+      "km": 0.5,
+      "elev": 615
+    },
+    {
+      "km": 0.7,
+      "elev": 681
+    },
+    {
+      "km": 1,
+      "elev": 726
+    },
+    {
+      "km": 1.2,
+      "elev": 803
+    },
+    {
+      "km": 1.5,
+      "elev": 871
+    },
+    {
+      "km": 1.6,
+      "elev": 900
+    },
+    {
+      "km": 1.7,
+      "elev": 880
+    },
+    {
+      "km": 1.9,
+      "elev": 808
+    },
+    {
+      "km": 2.2,
+      "elev": 739
+    },
+    {
+      "km": 2.4,
+      "elev": 685
+    },
+    {
+      "km": 2.7,
+      "elev": 622
+    },
+    {
+      "km": 2.9,
+      "elev": 569
+    },
+    {
+      "km": 3.2,
+      "elev": 509
+    }
+  ]
+}

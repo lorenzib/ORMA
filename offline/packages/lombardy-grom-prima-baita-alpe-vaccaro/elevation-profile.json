@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-grom-prima-baita-alpe-vaccaro",
+  "distanceKm": 4.1,
+  "ascentM": 341,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1394
+    },
+    {
+      "km": 0.3,
+      "elev": 1423
+    },
+    {
+      "km": 0.6,
+      "elev": 1348
+    },
+    {
+      "km": 0.9,
+      "elev": 1261
+    },
+    {
+      "km": 1.2,
+      "elev": 1277
+    },
+    {
+      "km": 1.6,
+      "elev": 1221
+    },
+    {
+      "km": 1.9,
+      "elev": 1155
+    },
+    {
+      "km": 2.1,
+      "elev": 1161
+    },
+    {
+      "km": 2.2,
+      "elev": 1149
+    },
+    {
+      "km": 2.4,
+      "elev": 1188
+    },
+    {
+      "km": 2.8,
+      "elev": 1259
+    },
+    {
+      "km": 3.1,
+      "elev": 1269
+    },
+    {
+      "km": 3.4,
+      "elev": 1331
+    },
+    {
+      "km": 3.7,
+      "elev": 1417
+    },
+    {
+      "km": 4,
+      "elev": 1385
+    },
+    {
+      "km": 4.1,
+      "elev": 1394
+    }
+  ]
+}

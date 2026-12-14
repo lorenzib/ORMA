@@ -45,6 +45,7 @@
     ['Falcade / Val Biois', 46.3576, 11.8712, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Arabba', 46.4977, 11.8747, 'Val Badia', 'dolomites', 'belluno'],
     ['Alleghe', 46.4066, 12.0209, 'Belluno – Agordino', 'dolomites', 'belluno'],
+    ['Rocca Pietore / Marmolada', 46.4330, 11.9500, 'Marmolada – Rocca Pietore', 'dolomites', 'belluno'],
     ['Agordo', 46.2820, 12.0330, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Zoppè di Cadore', 46.3865, 12.1707, 'Cadore – Zoppè di Cadore', 'dolomites', 'belluno'],
     ['Pecol (Val di Zoldo)', 46.3933, 12.0974, 'Val di Zoldo', 'dolomites', 'belluno'],
@@ -176,6 +177,18 @@
     ['Rifugio Erterle (Roncegno Terme)', 46.0526, 11.3593, 'Valsugana', 'dolomites', 'trentino'],
     ['Val Campelle – Ponte Rio Caserine (Scurelle)', 46.1488, 11.5195, 'Valsugana', 'dolomites', 'trentino'],
     ['Monte Casale – Le Quadre (Comano Terme)', 46.0290, 10.9150, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Arlanch (Vallarsa)', 45.7900, 11.1044, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Parrocchia (Vallarsa)', 45.7771, 11.1242, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Lago di Cei (Villa Lagarina)', 45.9475, 11.0149, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Madonna della Neve (Avio)', 45.7240, 10.8950, 'Vallagarina', 'dolomites', 'trentino'],
+    ['Castel Condino', 45.9163, 10.6019, 'Giudicarie', 'dolomites', 'trentino'],
+    ['Bocenago', 46.1172, 10.7580, 'Val Rendena', 'dolomites', 'trentino'],
+    ['Baselga di Bresimo (Bresimo)', 46.4153, 10.9857, 'Val di Non', 'dolomites', 'trentino'],
+    ['Dambel', 46.4040, 11.0920, 'Val di Non', 'dolomites', 'trentino'],
+    ['Castello Tesino', 46.0630, 11.6310, 'Valsugana', 'dolomites', 'trentino'],
+    ['Folgaria', 45.9160, 11.1720, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Serrada (Folgaria)', 45.8904, 11.1537, 'Alpe Cimbra', 'dolomites', 'trentino'],
+    ['Guardia (Folgaria)', 45.9030, 11.1300, 'Alpe Cimbra', 'dolomites', 'trentino'],
 
     // ---- Savoy ----
     ['Chamonix-Mont-Blanc', 45.9237, 6.8694, 'Chamonix – Mont Blanc', 'savoy', 'haute-savoie'],
@@ -277,6 +290,23 @@
     ['Sulzano / Lake Iseo', 45.6890, 10.1000, 'Lake Iseo', 'lombardy', 'brescia'],
     ['Zone / Lake Iseo', 45.7630, 10.1160, 'Lake Iseo', 'lombardy', 'brescia'],
     ['Riva di Solto / Lake Iseo', 45.7710, 10.0400, 'Lake Iseo', 'lombardy', 'bergamo'],
+    // Val Seriana and the Varese pre-Alps (coast + pre-Alps lane, 10 Dec 2026): without them the Seriana CAI
+    // paths were labelled Lake Iseo and the Campo dei Fiori and Valganna paths Mendrisiotto (Switzerland).
+    ['Albino / Val Seriana', 45.7600, 9.7970, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Nembro / Val Seriana', 45.7450, 9.7600, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Selvino / Val Seriana', 45.7830, 9.7520, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Vertova / Val Seriana', 45.8100, 9.8500, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Gandino / Val Seriana', 45.8110, 9.8990, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Gorno / Val Seriana', 45.8650, 9.8400, 'Val Seriana', 'lombardy', 'bergamo'],
+    ['Varese', 45.8206, 8.8251, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Brinzio / Campo dei Fiori', 45.8890, 8.7880, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Ganna / Valganna', 45.8860, 8.8290, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Orino / Campo dei Fiori', 45.8840, 8.7170, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Cittiglio', 45.8950, 8.6630, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Bedero Valcuvia', 45.9110, 8.7960, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Besano', 45.8890, 8.8880, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Viggiù', 45.8720, 8.9080, 'Varese pre-Alps', 'lombardy', 'varese'],
+    ['Induno Olona', 45.8520, 8.8370, 'Varese pre-Alps', 'lombardy', 'varese'],
     ['Tignale', 45.7390, 10.7180, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Tremosine sul Garda', 45.7730, 10.7560, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
     ['Limone sul Garda', 45.8130, 10.7930, 'Alto Garda Bresciano', 'lombardy', 'brescia'],
@@ -313,9 +343,15 @@
     ['Resia / Val Resia', 46.3741, 13.3050, 'Canal del Ferro – Val Resia', 'friuli', 'udine'],
     ['Venzone', 46.3326, 13.1383, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
     ['Gemona del Friuli', 46.2757, 13.1385, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
+    ['Savogna / Valli del Natisone', 46.1600, 13.5330, 'Valli del Natisone', 'friuli', 'udine'],
     ['Claut / Valcellina', 46.2690, 12.5140, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Cimolais', 46.2884, 12.4382, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Erto e Casso', 46.2755, 12.3713, 'Dolomiti Friulane', 'friuli', 'pordenone'],
+    // Carso (Trieste karst): Duino cliffs, the Opicina plateau, Basovizza and Val Rosandra.
+    ['Duino-Aurisina', 45.7730, 13.6040, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Opicina / Banne', 45.6830, 13.8000, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Basovizza', 45.6400, 13.8610, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['San Dorligo / Val Rosandra', 45.6150, 13.8600, 'Carso – Trieste', 'friuli', 'trieste'],
     // Piancavallo stays in the Dolomites region: its curated loop is part of the
     // Dolomites lake-loops collection, and a collection holds one region.
     ['Barcis', 46.1908, 12.5605, 'Valcellina – Piancavallo', 'dolomites', 'pordenone'],
@@ -377,6 +413,10 @@
     ['Scheffau am Wilden Kaiser', 47.5294, 12.2468, 'Wilder Kaiser – Scheffau', 'tyrol', 'kufstein'],
     ['Söll', 47.5043, 12.1919, 'Wilder Kaiser – Söll', 'tyrol', 'kufstein'],
     ['Rattenberg', 47.4394, 11.8976, 'Alpbachtal – Rattenberg', 'tyrol', 'kufstein'],
+    ['Niederau (Wildschönau)', 47.4499, 12.0791, 'Wildschönau – Niederau', 'tyrol', 'kufstein'],
+    ['Oberau (Wildschönau)', 47.4440, 12.0485, 'Wildschönau – Oberau', 'tyrol', 'kufstein'],
+    ['Hinterthierbach (Wildschönau)', 47.4230, 11.9702, 'Wildschönau – Thierbach', 'tyrol', 'kufstein'],
+    ['Kitzbühel', 47.4451, 12.3887, 'Kitzbühel', 'tyrol', 'kitzbuehel'],
     ['Khünburg', 46.6312, 13.4080, 'Gailtal – Khünburg', 'tyrol', 'hermagor'],
     // Ötztal (queue row 14, owner "Yes, queue Ötztal", 8 Dec 2026): village
     // centres from the OSM place nodes.
@@ -387,6 +427,18 @@
     // Katschberghöhe straddles the Carinthia–Salzburg border; the pass village is
     // in Rennweg am Katschberg (Carinthia), the slopes north of it in the Lungau.
     ['Katschberghöhe', 47.0581, 13.6144, 'Katschberg', 'tyrol', 'spittal'],
+    // Pinzgau batch 1 (11 Dec 2026): the first Land Salzburg places in the Pinzgau, Hohe Tauern National Park region.
+    // No Salzburg Pinzgau row exists yet (the only Salzburg-border row, Katschberghöhe, uses sub-key 'spittal', the
+    // Carinthian district of its pass village). These use the Salzburg district, Bezirk Zell am See. Commune centres
+    // from Nominatim (admin centre), Bucheben and the Finkau car park from their OSM nodes. Go under the Austrian Alps
+    // block of regions-config.js, after the Katschberghöhe row.
+    ['Neukirchen am Großvenediger', 47.2516, 12.2762, 'Oberpinzgau – Neukirchen', 'tyrol', 'zell-am-see'],
+    ['Wald im Pinzgau', 47.2461, 12.2282, 'Oberpinzgau – Wald', 'tyrol', 'zell-am-see'],
+    ['Bramberg am Wildkogel', 47.2728, 12.3474, 'Oberpinzgau – Bramberg', 'tyrol', 'zell-am-see'],
+    ['Krimml', 47.2219, 12.1755, 'Oberpinzgau – Krimml', 'tyrol', 'zell-am-see'],
+    ['Finkau (Wildgerlostal)', 47.2040, 12.1058, 'Wildgerlostal – Finkau', 'tyrol', 'zell-am-see'],
+    ['Rauris', 47.2286, 12.9941, 'Raurisertal – Rauris', 'tyrol', 'zell-am-see'],
+    ['Bucheben (Rauris)', 47.1598, 12.9725, 'Raurisertal – Bucheben', 'tyrol', 'zell-am-see'],
 
     // ---- Bavarian Alps (Germany) ----
     // In scope from 4 Dec 2026 (owner: "Yes, Bavarian Alps"). The places of the
@@ -427,7 +479,7 @@
     // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
     // the Apennine national parks (Sibillini, Gran Sasso–Laga, Majella, Abruzzo Lazio e Molise,
     // Tosco-Emiliano, Foreste Casentinesi) plus Monte Amiata and Monte Cucco. Village centres are
-    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are the tuscany region's.
+    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are listed after Monte Cucco.
     ['Norcia', 42.7924, 13.0929, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Castelluccio', 42.8288, 13.2077, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Preci', 42.8792, 13.0387, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
@@ -499,6 +551,13 @@
     ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
     ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
     ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Porretta Terme', 44.1530, 10.9750, 'Alto Reno', 'apennines', 'bologna'],
+    ['Lizzano in Belvedere', 44.1620, 10.8930, 'Corno alle Scale', 'apennines', 'bologna'],
+    ['Verghereto', 43.7937, 12.0063, 'Monte Fumaiolo', 'apennines', 'forli-cesena'],
+    ['Premilcuore', 43.9787, 11.7787, 'Valle del Rabbi', 'apennines', 'forli-cesena'],
+    ['Borgo Val di Taro', 44.4880, 9.7680, 'Appennino Parmense – Val Taro', 'apennines', 'parma'],
+    ['Morfasso', 44.7228, 9.7031, 'Appennino Piacentino – Val d’Arda', 'apennines', 'piacenza'],
+    ['Bardi', 44.6317, 9.7317, 'Appennino Parmense – Val Ceno', 'apennines', 'parma'],
     ['Berceto', 44.5100, 10.0130, 'Appennino Parmense – Val Taro', 'apennines', 'parma'],
     ['Pellegrino Parmense', 44.7300, 9.9330, 'Appennino Parmense – Val Ceno', 'apennines', 'parma'],
     ['Santa Maria del Taro', 44.4960, 9.5390, 'Appennino Parmense – Val Taro', 'apennines', 'parma'],
@@ -531,6 +590,31 @@
     ['Sigillo', 43.3313, 12.7423, 'Monte Cucco', 'apennines', 'perugia'],
     ['Scheggia', 43.4039, 12.6661, 'Monte Cucco', 'apennines', 'perugia'],
     ['Pian delle Macinare', 43.3762, 12.7393, 'Monte Cucco', 'apennines', 'perugia'],
+    // Apuan Alps, Garfagnana and inner Lunigiana (coast + pre-Alps lane, 10 Dec 2026): the Apuan Alps are the
+    // northern Apennines' marble chain, so they join the apennines region; village centres from OSM place nodes.
+    ['Stazzema', 43.9937, 10.3112, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Seravezza', 43.9947, 10.2283, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Camaiore', 43.9417, 10.3036, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Palagnana (Stazzema)', 44.0030, 10.3560, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Arni (Stazzema)', 44.0597, 10.2333, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Massa', 44.0354, 10.1396, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Resceto (Massa)', 44.0710, 10.1760, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Montignoso', 44.0186, 10.1717, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Carrara', 44.0793, 10.0977, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Campocecina (Carrara)', 44.1000, 10.1080, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Vagli Sotto', 44.1086, 10.2895, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Careggine', 44.1199, 10.3245, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Isola Santa (Careggine)', 44.0656, 10.3073, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Fornovolasco (Fabbriche di Vergemoli)', 44.0394, 10.3537, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Molazzana', 44.0717, 10.4172, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Gorfigliano (Minucciano)', 44.1636, 10.2591, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Castelnuovo di Garfagnana', 44.1101, 10.4103, 'Garfagnana', 'apennines', 'lucca'],
+    ['Gallicano', 44.0603, 10.4362, 'Garfagnana', 'apennines', 'lucca'],
+    ['Barga', 44.0750, 10.4810, 'Garfagnana', 'apennines', 'lucca'],
+    ['Piazza al Serchio', 44.1847, 10.2985, 'Garfagnana', 'apennines', 'lucca'],
+    ['Equi Terme (Fivizzano)', 44.1665, 10.1561, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fivizzano', 44.2380, 10.1250, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fosdinovo', 44.1336, 10.0180, 'Lunigiana', 'apennines', 'massa-carrara'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -617,6 +701,9 @@
     ['Saint-Luc', 46.2205, 7.5975, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Chandolin', 46.2522, 7.5973, 'Val d’Anniviers', 'switzerland', 'valais'],
     ['Grimentz', 46.1805, 7.5763, 'Val d’Anniviers', 'switzerland', 'valais'],
+    ['Bellwald', 46.4268, 8.1597, 'Bellwald – Fieschertal', 'switzerland', 'valais'],
+    ['Fieschertal', 46.4210, 8.1440, 'Bellwald – Fieschertal', 'switzerland', 'valais'],
+    ['Blitzingen', 46.4425, 8.2018, 'Goms', 'switzerland', 'valais'],
     ['Visp', 46.2913, 7.8812, 'Visp – Stalden', 'switzerland', 'valais'],
     ['Stalden', 46.2326, 7.8704, 'Visp – Stalden', 'switzerland', 'valais'],
     ['Unterbäch', 46.2853, 7.7999, 'Unterbäch – Bürchen', 'switzerland', 'valais'],
@@ -655,6 +742,8 @@
     ['Hohfluh (Hasliberg)', 46.7520, 8.1717, 'Hasliberg – Brünig', 'switzerland', 'bern'],
     ['Meiringen', 46.7275, 8.1872, 'Meiringen – Innertkirchen', 'switzerland', 'bern'],
     ['Innertkirchen', 46.7055, 8.2290, 'Meiringen – Innertkirchen', 'switzerland', 'bern'],
+    ['Glaubenbielen', 46.8184, 8.0859, 'Giswil – Glaubenbielen', 'switzerland', 'obwalden'],
+    ['Giswil', 46.8336, 8.1806, 'Giswil – Glaubenbielen', 'switzerland', 'obwalden'],
     ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
     ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
     ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
@@ -775,6 +864,13 @@
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Monte Summano and the Asiago plateau (holds-veneto-2, 11 Dec 2026).
+    ['Piovene Rocchette', 45.7570, 11.4330, 'Monte Summano', 'veneto', 'vicenza'],
+    ['Asiago', 45.8760, 11.5090, 'Altopiano di Asiago', 'veneto', 'vicenza'],
+    // Canale di Brenta and the west flank of Monte Grappa (Valbrenta, Bassano).
+    ['Valstagna', 45.8550, 11.6600, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Campese', 45.7880, 11.7030, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Foza', 45.8970, 11.6300, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
@@ -1024,6 +1120,9 @@
     ['La Roquebrussanne', 43.3384, 5.9787, 'Sainte-Baume', 'provence', 'var'],
     ['La Celle', 43.3843, 6.0016, 'Sainte-Baume', 'provence', 'var'],
     ['Tourves', 43.4108, 5.9281, 'Sainte-Baume', 'provence', 'var'],
+    ['Carry-le-Rouet', 43.3317, 5.1520, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
+    ['Sausset-les-Pins', 43.3314, 5.1097, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
+    ['Ensuès-la-Redonne', 43.3550, 5.2030, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
     ['Pourcieux', 43.4626, 5.7894, 'Sainte-Baume', 'provence', 'var'],
     ['Pourrières', 43.4870, 5.7432, 'Sainte-Baume', 'provence', 'var'],
     ['Rians', 43.6026, 5.7340, 'Sainte-Baume', 'provence', 'var'],

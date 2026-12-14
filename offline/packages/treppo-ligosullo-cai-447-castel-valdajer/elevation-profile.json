@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "treppo-ligosullo-cai-447-castel-valdajer",
+  "distanceKm": 12.4,
+  "ascentM": 719,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 986
+    },
+    {
+      "km": 0.2,
+      "elev": 976
+    },
+    {
+      "km": 0.9,
+      "elev": 1084
+    },
+    {
+      "km": 1.9,
+      "elev": 1188
+    },
+    {
+      "km": 2.8,
+      "elev": 1268
+    },
+    {
+      "km": 3.8,
+      "elev": 1341
+    },
+    {
+      "km": 4.7,
+      "elev": 1441
+    },
+    {
+      "km": 5.7,
+      "elev": 1393
+    },
+    {
+      "km": 6.5,
+      "elev": 1407
+    },
+    {
+      "km": 7.4,
+      "elev": 1419
+    },
+    {
+      "km": 7.7,
+      "elev": 1443
+    },
+    {
+      "km": 8.3,
+      "elev": 1372
+    },
+    {
+      "km": 9.3,
+      "elev": 1305
+    },
+    {
+      "km": 10.2,
+      "elev": 1222
+    },
+    {
+      "km": 11.2,
+      "elev": 1143
+    },
+    {
+      "km": 12.1,
+      "elev": 979
+    },
+    {
+      "km": 12.4,
+      "elev": 986
+    }
+  ]
+}

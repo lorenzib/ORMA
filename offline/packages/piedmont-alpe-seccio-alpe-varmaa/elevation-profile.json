@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-seccio-alpe-varmaa",
+  "distanceKm": 3.4,
+  "ascentM": 118,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1372
+    },
+    {
+      "km": 0.3,
+      "elev": 1371
+    },
+    {
+      "km": 0.5,
+      "elev": 1379
+    },
+    {
+      "km": 0.8,
+      "elev": 1397
+    },
+    {
+      "km": 1,
+      "elev": 1390
+    },
+    {
+      "km": 1.3,
+      "elev": 1381
+    },
+    {
+      "km": 1.5,
+      "elev": 1363
+    },
+    {
+      "km": 1.6,
+      "elev": 1356
+    },
+    {
+      "km": 1.8,
+      "elev": 1358
+    },
+    {
+      "km": 2,
+      "elev": 1385
+    },
+    {
+      "km": 2.3,
+      "elev": 1390
+    },
+    {
+      "km": 2.5,
+      "elev": 1401
+    },
+    {
+      "km": 2.8,
+      "elev": 1385
+    },
+    {
+      "km": 3.1,
+      "elev": 1374
+    },
+    {
+      "km": 3.3,
+      "elev": 1373
+    },
+    {
+      "km": 3.4,
+      "elev": 1372
+    }
+  ]
+}
