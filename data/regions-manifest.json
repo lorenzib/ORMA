@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T20:04:06.037Z",
+  "generatedAt": "2026-12-14T11:24:02.036Z",
   "regions": {
     "dolomites": {
       "trailCount": 573,
@@ -703,8 +703,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 112,
-      "trails": "data/regions/lombardy-trails.js?v=1dc6185b53f3",
+      "trailCount": 111,
+      "trails": "data/regions/lombardy-trails.js?v=03d22acc0078",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=d1c25e423324",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=54bbab5636a2",
@@ -806,7 +806,6 @@
         "lombardy-calchera-sochele": "data/trail-details/lombardy-calchera-sochele.js?v=139629fef64e",
         "lombardy-algua-pradai": "data/trail-details/lombardy-algua-pradai.js?v=87b3b4376599",
         "lombardy-crocetta-baita-altissimo": "data/trail-details/lombardy-crocetta-baita-altissimo.js?v=2b1297fe65d5",
-        "lombardy-baite-paluetta-rifugio-federico-valgoi": "data/trail-details/lombardy-baite-paluetta-rifugio-federico-valgoi.js?v=54d748ff6d02",
         "lombardy-rucca-forcella-di-gasso": "data/trail-details/lombardy-rucca-forcella-di-gasso.js?v=7bdde9280a44",
         "lombardy-casco-ca-muratori": "data/trail-details/lombardy-casco-ca-muratori.js?v=929f19de567d",
         "lombardy-campsirago-monte-di-san-genesio": "data/trail-details/lombardy-campsirago-monte-di-san-genesio.js?v=e15ccd608a29",
@@ -936,8 +935,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 313,
-      "trails": "data/regions/piedmont-trails.js?v=b4e8f8cd379e",
+      "trailCount": 311,
+      "trails": "data/regions/piedmont-trails.js?v=c7afe138c21c",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -1239,8 +1238,6 @@
         "piedmont-caldirola-anello-delle-fontane-di-caldirola": "data/trail-details/piedmont-caldirola-anello-delle-fontane-di-caldirola.js?v=a992dce2e4ee",
         "piedmont-castella-alpe-marona": "data/trail-details/piedmont-castella-alpe-marona.js?v=d58ca14c5456",
         "piedmont-castagnola-cappella-del-crocefisso": "data/trail-details/piedmont-castagnola-cappella-del-crocefisso.js?v=ee79c3daded5",
-        "piedmont-case-furno-santissima-annunziata": "data/trail-details/piedmont-case-furno-santissima-annunziata.js?v=a0c454dc84cd",
-        "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": "data/trail-details/piedmont-alpe-lasas-cappella-di-san-giovanni-battista.js?v=bf13e635b714",
         "piedmont-marzano-periere": "data/trail-details/piedmont-marzano-periere.js?v=507e1c41a512",
         "piedmont-sonvilla-colle-valloriate": "data/trail-details/piedmont-sonvilla-colle-valloriate.js?v=dd82b669d0ae",
         "piedmont-picco-banchette": "data/trail-details/piedmont-picco-banchette.js?v=5f663bcf6276",
@@ -2428,7 +2425,6 @@
     "lombardy-calchera-sochele": "lombardy",
     "lombardy-algua-pradai": "lombardy",
     "lombardy-crocetta-baita-altissimo": "lombardy",
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": "lombardy",
     "lombardy-rucca-forcella-di-gasso": "lombardy",
     "lombardy-casco-ca-muratori": "lombardy",
     "lombardy-campsirago-monte-di-san-genesio": "lombardy",
@@ -2831,8 +2827,6 @@
     "piedmont-caldirola-anello-delle-fontane-di-caldirola": "piedmont",
     "piedmont-castella-alpe-marona": "piedmont",
     "piedmont-castagnola-cappella-del-crocefisso": "piedmont",
-    "piedmont-case-furno-santissima-annunziata": "piedmont",
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": "piedmont",
     "piedmont-marzano-periere": "piedmont",
     "piedmont-sonvilla-colle-valloriate": "piedmont",
     "piedmont-picco-banchette": "piedmont",
@@ -4654,7 +4648,6 @@
     "piedmont-tapone-chiesa-vecchia": "chiesa-vecchia-from-tapone",
     "piedmont-maneggio-maire-della-valletta": "maire-della-valletta-from-maneggio",
     "lombardy-crocetta-baita-altissimo": "baita-altissimo-from-crocetta",
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": "rifugio-federico-valgoi-from-baite-paluetta",
     "lombardy-rucca-forcella-di-gasso": "forcella-di-gasso-from-rucca",
     "lombardy-casco-ca-muratori": "ca-muratori-from-casco",
     "piedmont-cadarafagno-rifugio-primatesta": "rifugio-primatesta-from-cadarafagno",
@@ -4670,9 +4663,7 @@
     "lombardy-lanzada-cima-sassa": "cima-sassa-from-lanzada",
     "piedmont-castella-alpe-marona": "alpe-marona-from-castella",
     "piedmont-castagnola-cappella-del-crocefisso": "cappella-del-crocefisso-from-castagnola",
-    "piedmont-case-furno-santissima-annunziata": "santissima-annunziata-from-case-furno",
     "lombardy-rasega-percorso-dei-frutti-di-bosco": "percorso-dei-frutti-di-bosco",
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": "cappella-di-san-giovanni-battista-from-alpe-lasas",
     "piedmont-marzano-periere": "periere-from-marzano",
     "piedmont-sonvilla-colle-valloriate": "colle-valloriate-from-sonvilla",
     "piedmont-picco-banchette": "banchette-from-picco",
@@ -6170,7 +6161,6 @@
     "chiesa-vecchia-from-tapone": "piedmont-tapone-chiesa-vecchia",
     "maire-della-valletta-from-maneggio": "piedmont-maneggio-maire-della-valletta",
     "baita-altissimo-from-crocetta": "lombardy-crocetta-baita-altissimo",
-    "rifugio-federico-valgoi-from-baite-paluetta": "lombardy-baite-paluetta-rifugio-federico-valgoi",
     "forcella-di-gasso-from-rucca": "lombardy-rucca-forcella-di-gasso",
     "ca-muratori-from-casco": "lombardy-casco-ca-muratori",
     "rifugio-primatesta-from-cadarafagno": "piedmont-cadarafagno-rifugio-primatesta",
@@ -6186,9 +6176,7 @@
     "cima-sassa-from-lanzada": "lombardy-lanzada-cima-sassa",
     "alpe-marona-from-castella": "piedmont-castella-alpe-marona",
     "cappella-del-crocefisso-from-castagnola": "piedmont-castagnola-cappella-del-crocefisso",
-    "santissima-annunziata-from-case-furno": "piedmont-case-furno-santissima-annunziata",
     "percorso-dei-frutti-di-bosco": "lombardy-rasega-percorso-dei-frutti-di-bosco",
-    "cappella-di-san-giovanni-battista-from-alpe-lasas": "piedmont-alpe-lasas-cappella-di-san-giovanni-battista",
     "periere-from-marzano": "piedmont-marzano-periere",
     "colle-valloriate-from-sonvilla": "piedmont-sonvilla-colle-valloriate",
     "banchette-from-picco": "piedmont-picco-banchette",

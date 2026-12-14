@@ -8376,22 +8376,6 @@
         "highPoint": 2009
       }
     },
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": {
-      "highPoint": 2131,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2131
-      }
-    },
     "lombardy-bondo-petello-cantul": {
       "highPoint": 1018,
       "snow": {
@@ -13212,18 +13196,6 @@
         "highPoint": 1690
       }
     },
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": {
-      "highPoint": 1247,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1247
-      }
-    },
     "piedmont-alpe-paione-passo-di-variola": {
       "highPoint": 2226,
       "snow": {
@@ -13885,18 +13857,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1271
-      }
-    },
-    "piedmont-case-furno-santissima-annunziata": {
-      "highPoint": 838,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 838
       }
     },
     "piedmont-case-meccio-grange-foieri": {

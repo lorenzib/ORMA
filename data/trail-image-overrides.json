@@ -9013,21 +9013,6 @@
       }
     },
     {
-      "id": "lombardy-baite-paluetta-rifugio-federico-valgoi",
-      "approvedReviewId": "orma-route-map-lombardy-baite-paluetta-rifugio-federico-valgoi",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-baite-paluetta-rifugio-federico-valgoi-route-map.jpg",
-        "heroImage": "images/trails/lombardy-baite-paluetta-rifugio-federico-valgoi-route-map.jpg",
-        "imageAlt": "Route map of Rifugio Federico Valgoi from Baite Paluetta: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-bondo-petello-cantul",
       "approvedReviewId": "orma-route-map-lombardy-bondo-petello-cantul",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -14138,21 +14123,6 @@
       }
     },
     {
-      "id": "piedmont-alpe-lasas-cappella-di-san-giovanni-battista",
-      "approvedReviewId": "orma-route-map-piedmont-alpe-lasas-cappella-di-san-giovanni-battista",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-alpe-lasas-cappella-di-san-giovanni-battista-route-map.jpg",
-        "heroImage": "images/trails/piedmont-alpe-lasas-cappella-di-san-giovanni-battista-route-map.jpg",
-        "imageAlt": "Route map of Cappella di San Giovanni Battista from Alpe Lasas: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "piedmont-alpe-paione-passo-di-variola",
       "approvedReviewId": "orma-route-map-piedmont-alpe-paione-passo-di-variola",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -14940,21 +14910,6 @@
         "imageIcon": "images/trails/piedmont-case-d-aggiorgio-fraschei-route-map.jpg",
         "heroImage": "images/trails/piedmont-case-d-aggiorgio-fraschei-route-map.jpg",
         "imageAlt": "Route map of Fraschei from Case d'Aggiorgio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "piedmont-case-furno-santissima-annunziata",
-      "approvedReviewId": "orma-route-map-piedmont-case-furno-santissima-annunziata",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-case-furno-santissima-annunziata-route-map.jpg",
-        "heroImage": "images/trails/piedmont-case-furno-santissima-annunziata-route-map.jpg",
-        "imageAlt": "Route map of Santissima Annunziata from Case Furno: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

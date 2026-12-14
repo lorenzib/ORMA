@@ -11658,14 +11658,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": {
-      "url": "https://www.openstreetmap.org/relation/14522914",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Baite Paluetta – Rifugio Federico Valgoi",
-      "quote": "OpenStreetMap hiking route 14522914 · ref 291 · to Innesto 294 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-rucca-forcella-di-gasso": {
       "url": "https://www.openstreetmap.org/relation/15063550",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
@@ -11786,27 +11778,11 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "piedmont-case-furno-santissima-annunziata": {
-      "url": "https://www.openstreetmap.org/relation/7575986",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Case Furno – Santissima Annunziata",
-      "quote": "OpenStreetMap hiking route 7575986 · ref 420 · to 419-420, Vietti · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON4200 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-rasega-percorso-dei-frutti-di-bosco": {
       "url": "https://www.openstreetmap.org/relation/7567796",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Percorso dei frutti di bosco",
       "quote": "OpenStreetMap hiking route 7567796 · name Percorso dei frutti di bosco · to Borno · operator Comune di Borno · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": {
-      "url": "https://www.openstreetmap.org/relation/3095126",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Alpe Lasas – Cappella di San Giovanni Battista",
-      "quote": "OpenStreetMap hiking route 3095126 · ref 730 · to Piani di Cappia · source survey:CAI · RPE/REI code ETON7300 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },

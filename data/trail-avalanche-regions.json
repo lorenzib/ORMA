@@ -2814,12 +2814,6 @@
       ],
       "highPoint": 2009
     },
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": {
-      "regions": [
-        "IT-25-SO-03"
-      ],
-      "highPoint": 2131
-    },
     "lombardy-bondo-petello-cantul": {
       "regions": [
         "IT-25-BG-02"
@@ -4480,13 +4474,6 @@
       ],
       "highPoint": 1690
     },
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1247
-    },
     "piedmont-alpe-paione-passo-di-variola": {
       "regions": [
         "IT-21-VB-01"
@@ -4812,13 +4799,6 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1271
-    },
-    "piedmont-case-furno-santissima-annunziata": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 838
     },
     "piedmont-case-meccio-grange-foieri": {
       "regions": [

@@ -2781,11 +2781,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": {
-      "hours": 2.3,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "lombardy-bondo-petello-cantul": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -4351,11 +4346,6 @@
       "noSunShare": 0,
       "points": 15
     },
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-alpe-paione-passo-di-variola": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -4617,11 +4607,6 @@
       "points": 18
     },
     "piedmont-case-d-aggiorgio-fraschei": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-case-furno-santissima-annunziata": {
       "hours": 7.1,
       "noSunShare": 0,
       "points": 20

@@ -6819,11 +6819,6 @@
       "slug": "baita-altissimo-from-crocetta",
       "gloss": "waymarked path 113 from Crocetta up across open slopes and pastures past Chiesetta della Madonna Addolorata, Dosso di Plai, Capanna Plai and Pozza di Paghera to Baita Altissimo, and back the same way"
     },
-    "lombardy-baite-paluetta-rifugio-federico-valgoi": {
-      "name": "Rifugio Federico Valgoi from Baite Paluetta",
-      "slug": "rifugio-federico-valgoi-from-baite-paluetta",
-      "gloss": "waymarked path 291 from Baite Paluetta up across open slopes and pastures past Baite Orsa and Cascata Dosde' to Rifugio Federico Valgoi, and back the same way"
-    },
     "lombardy-rucca-forcella-di-gasso": {
       "name": "Forcella di Gasso from Rucca",
       "slug": "forcella-di-gasso-from-rucca",
@@ -6899,20 +6894,10 @@
       "slug": "cappella-del-crocefisso-from-castagnola",
       "gloss": "waymarked path 795 from Castagnola along across open slopes and pastures past Oratorio di San Grato, Soliva, Oratorio di San Giuseppe and Campiano to Cappella del Crocefisso, and back the same way"
     },
-    "piedmont-case-furno-santissima-annunziata": {
-      "name": "Santissima Annunziata from Case Furno",
-      "slug": "santissima-annunziata-from-case-furno",
-      "gloss": "CAI path 420 from Case Furno up through the woods to Santissima Annunziata, and back the same way"
-    },
     "lombardy-rasega-percorso-dei-frutti-di-bosco": {
       "name": "Percorso dei frutti di bosco",
       "slug": "percorso-dei-frutti-di-bosco",
       "gloss": "a waymarked loop from Rasega across open slopes and pastures past Dosso Maione, back to the start"
-    },
-    "piedmont-alpe-lasas-cappella-di-san-giovanni-battista": {
-      "name": "Cappella di San Giovanni Battista from Alpe Lasas",
-      "slug": "cappella-di-san-giovanni-battista-from-alpe-lasas",
-      "gloss": "waymarked path 730 from Alpe Lasas up through the woods past Cappia to Cappella di San Giovanni Battista, and back the same way"
     },
     "piedmont-marzano-periere": {
       "name": "Periere from Marzano",
