@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-plagna-cima-di-grom",
+  "distanceKm": 5.4,
+  "ascentM": 750,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1994
+    },
+    {
+      "km": 0.4,
+      "elev": 2065
+    },
+    {
+      "km": 0.8,
+      "elev": 2153
+    },
+    {
+      "km": 1.2,
+      "elev": 2271
+    },
+    {
+      "km": 1.6,
+      "elev": 2367
+    },
+    {
+      "km": 2,
+      "elev": 2535
+    },
+    {
+      "km": 2.5,
+      "elev": 2712
+    },
+    {
+      "km": 2.7,
+      "elev": 2745
+    },
+    {
+      "km": 2.8,
+      "elev": 2735
+    },
+    {
+      "km": 3.2,
+      "elev": 2576
+    },
+    {
+      "km": 3.6,
+      "elev": 2420
+    },
+    {
+      "km": 4,
+      "elev": 2291
+    },
+    {
+      "km": 4.4,
+      "elev": 2184
+    },
+    {
+      "km": 4.8,
+      "elev": 2090
+    },
+    {
+      "km": 5.3,
+      "elev": 2010
+    },
+    {
+      "km": 5.4,
+      "elev": 1994
+    }
+  ]
+}

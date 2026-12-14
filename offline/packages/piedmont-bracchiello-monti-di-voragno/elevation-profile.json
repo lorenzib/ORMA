@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bracchiello-monti-di-voragno",
+  "distanceKm": 2.9,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 891
+    },
+    {
+      "km": 0.2,
+      "elev": 905
+    },
+    {
+      "km": 0.4,
+      "elev": 949
+    },
+    {
+      "km": 0.7,
+      "elev": 957
+    },
+    {
+      "km": 0.9,
+      "elev": 964
+    },
+    {
+      "km": 1.1,
+      "elev": 951
+    },
+    {
+      "km": 1.3,
+      "elev": 987
+    },
+    {
+      "km": 1.4,
+      "elev": 994
+    },
+    {
+      "km": 1.5,
+      "elev": 989
+    },
+    {
+      "km": 1.8,
+      "elev": 955
+    },
+    {
+      "km": 2,
+      "elev": 970
+    },
+    {
+      "km": 2.2,
+      "elev": 965
+    },
+    {
+      "km": 2.4,
+      "elev": 943
+    },
+    {
+      "km": 2.6,
+      "elev": 906
+    },
+    {
+      "km": 2.8,
+      "elev": 888
+    },
+    {
+      "km": 2.9,
+      "elev": 891
+    }
+  ]
+}

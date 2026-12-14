@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lanvario-monte-locala",
+  "distanceKm": 3.9,
+  "ascentM": 223,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 426
+    },
+    {
+      "km": 0.3,
+      "elev": 474
+    },
+    {
+      "km": 0.6,
+      "elev": 512
+    },
+    {
+      "km": 0.9,
+      "elev": 524
+    },
+    {
+      "km": 1.2,
+      "elev": 540
+    },
+    {
+      "km": 1.5,
+      "elev": 584
+    },
+    {
+      "km": 1.8,
+      "elev": 627
+    },
+    {
+      "km": 1.9,
+      "elev": 652
+    },
+    {
+      "km": 2,
+      "elev": 636
+    },
+    {
+      "km": 2.3,
+      "elev": 591
+    },
+    {
+      "km": 2.6,
+      "elev": 548
+    },
+    {
+      "km": 2.9,
+      "elev": 532
+    },
+    {
+      "km": 3.2,
+      "elev": 505
+    },
+    {
+      "km": 3.5,
+      "elev": 494
+    },
+    {
+      "km": 3.8,
+      "elev": 429
+    },
+    {
+      "km": 3.9,
+      "elev": 426
+    }
+  ]
+}

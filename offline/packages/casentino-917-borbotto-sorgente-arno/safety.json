@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-917-borbotto-sorgente-arno",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 290,
+    "highestPointM": 1455,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 43.882784,
+    "lng": 11.687053,
+    "label": "The Fonte del Borbotto picnic area and car park under Monte Falterona, where CAI path 917 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The start is by the road at the Borbotto car park: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Fonte del Borbotto along CAI path 917 to the spring of the Arno under Monte Falterona": "Dalla Fonte del Borbotto alla sorgente dell’Arno, sentiero CAI 917",
+    "The Fonte del Borbotto picnic area and car park under Monte Falterona, where CAI path 917 starts": "L’area picnic e il parcheggio della Fonte del Borbotto sotto il Monte Falterona, dove parte il sentiero CAI 917",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "The start is by the road at the Borbotto car park: keep your dog close there.": "La partenza è sulla strada presso il parcheggio del Borbotto: lì tieni il cane vicino."
+  }
+}

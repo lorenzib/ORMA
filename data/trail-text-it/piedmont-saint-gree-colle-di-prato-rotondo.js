@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Saint Gréé: 6.2 km and about 547 m up to Colle di Prato Rotondo, then the same way back, about 4 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Saint Gréé: 6,2 km e circa 547 m di salita fino al Colle di Prato Rotondo, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Saint Gréé, Viola, where waymarked path B02 starts": "Saint Gréé, Viola, dove parte il sentiero B02",
   "Route map of Colle di Prato Rotondo from Saint Gréé: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint Gréé al Colle di Prato Rotondo: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

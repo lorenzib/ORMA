@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 113 from Stalle di Salogni along across open slopes and pastures to Rifugio Ezio Orsi, and back the same way: 3.1 km there and back with 127 m of climb, about 1 h 05.": "Il sentiero 113 da Stalle di Salogni su pendii aperti e pascoli fino al Rifugio Ezio Orsi, e ritorno per la stessa via: 3,1 km andata e ritorno con 127 m di dislivello, circa 1 h 05.",
   "Start at Stalle di Salogni: 1.5 km and about 81 m up to Rifugio Ezio Orsi, then the same way back, about 1 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Stalle di Salogni: 1,5 km e circa 81 m di salita fino al Rifugio Ezio Orsi, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Stalle di Salogni, Fabbrica Curone, where waymarked path 113 starts": "Stalle di Salogni, Fabbrica Curone, dove parte il sentiero 113",
   "Route map of Rifugio Ezio Orsi from Stalle di Salogni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stalle di Salogni al Rifugio Ezio Orsi: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

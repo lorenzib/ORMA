@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kitzbuehel-lebenberg-runde",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.4,
+    "ascentM": 558,
+    "highestPointM": 923,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 47.445111,
+    "lng": 12.388677,
+    "label": "The walkers’ information point in Kitzbühel, by the old town"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start and the end are in the streets of Kitzbühel and the round crosses lanes and roads: keep your dog on a short lead there.",
+    "About 130 m is a steeper mountain path (graded T2): wear proper shoes and keep your dog close.",
+    "The Schwarzsee and the ponds are busy with bathers in summer: keep your dog on a short lead along the shore.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Lebenberg round from Kitzbühel by the Schwarzsee": "Il giro del Lebenberg da Kitzbühel per lo Schwarzsee",
+    "The walkers’ information point in Kitzbühel, by the old town": "Il punto informativo escursionistico di Kitzbühel, vicino al centro storico",
+    "The start and the end are in the streets of Kitzbühel and the round crosses lanes and roads: keep your dog on a short lead there.": "La partenza e l’arrivo sono nelle vie di Kitzbühel e il giro attraversa stradine e strade: lì tieni il cane al guinzaglio corto.",
+    "About 130 m is a steeper mountain path (graded T2): wear proper shoes and keep your dog close.": "Circa 130 m sono un sentiero di montagna più ripido (T2): porta scarpe adatte e tieni il cane vicino.",
+    "The Schwarzsee and the ponds are busy with bathers in summer: keep your dog on a short lead along the shore.": "D’estate lo Schwarzsee e gli stagni sono frequentati dai bagnanti: lungo la riva tieni il cane al guinzaglio corto."
+  }
+}

@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Most of the walk is on mountain paths (T2), with steady climbs and uneven ground: for fit dogs used to mountain paths": "Gran parte del giro è su sentieri di montagna (T2), con salite costanti e fondo irregolare: per cani in forma e abituati ai sentieri di montagna",
   "A short stretch with handholds where the path crosses the Rio di Chiara: keep your dog on a short lead and help it across": "Un breve tratto con protezioni dove il sentiero attraversa il rio di Chiara: tieni il cane al guinzaglio corto e aiutalo a passare",
   "Climbing crags around the Rifugio Piazza: watch for falling stones and climbers’ gear": "Pareti di arrampicata intorno al Rifugio Piazza: attenzione a sassi che cadono e all’attrezzatura degli arrampicatori",
-  "Mountain paths and village lanes": "Sentieri di montagna e vie del paese",
+  "Mountain paths and village lanes": "Sentieri di montagna e stradine di paese",
   "The mines car park, Traversella, the board’s start": "Il parcheggio delle miniere, Traversella, la partenza ufficiale",
   "A giant smiling troll statue in green dungarees sitting in front of a stone mountain hut with red shutters, on a grassy terrace by a dry-stone wall": "Una gigantesca statua di troll sorridente con la salopette verde seduta davanti a un rifugio di montagna in pietra con le persiane rosse, su un terrazzo erboso accanto a un muretto a secco",
   "About two thirds in chestnut and birch woods; the Piani di Cappia pastures are open.": "Circa due terzi nei boschi di castagni e betulle; gli alpeggi dei Piani di Cappia sono aperti.",
