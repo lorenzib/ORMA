@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-gravella-case-beal",
+  "distanceKm": 6.1,
+  "ascentM": 666,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 665
+    },
+    {
+      "km": 0.5,
+      "elev": 720
+    },
+    {
+      "km": 0.9,
+      "elev": 747
+    },
+    {
+      "km": 1.4,
+      "elev": 846
+    },
+    {
+      "km": 1.9,
+      "elev": 941
+    },
+    {
+      "km": 2.3,
+      "elev": 1082
+    },
+    {
+      "km": 2.8,
+      "elev": 1228
+    },
+    {
+      "km": 3,
+      "elev": 1332
+    },
+    {
+      "km": 3.2,
+      "elev": 1284
+    },
+    {
+      "km": 3.6,
+      "elev": 1126
+    },
+    {
+      "km": 4.1,
+      "elev": 984
+    },
+    {
+      "km": 4.6,
+      "elev": 864
+    },
+    {
+      "km": 5,
+      "elev": 759
+    },
+    {
+      "km": 5.5,
+      "elev": 724
+    },
+    {
+      "km": 6,
+      "elev": 677
+    },
+    {
+      "km": 6.1,
+      "elev": 665
+    }
+  ]
+}

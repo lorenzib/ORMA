@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-ronce-somazea",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 628,
+    "highestPointM": 1493,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 46.547802,
+    "lng": 12.454238,
+    "label": "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5462153,
+      "lng": 12.4550605,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5483652,
+      "lng": 12.4646933,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.5512179,
+      "lng": 12.4696957,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.7 km is a T2 mountain path: between the turns for paths 14b and 14a the climb is very steep and slippery in places, so wear proper shoes and come down slowly with your dog.",
+    "The hay meadows at Ronce, Somazea and Prà Gran may be mown or grazed in summer: keep your dog on the path.",
+    "Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 14 by Ronce and Somazea to Passo Sant’Antonio": "14 - Ronce-Somazea (Auronzo)",
+    "The old public slaughterhouse in the De Filippo quarter of Villapiccola, the published start": "L’ex macello pubblico nella borgata De Filippo di Villapiccola, la partenza indicata",
+    "About 2.7 km is a T2 mountain path: between the turns for paths 14b and 14a the climb is very steep and slippery in places, so wear proper shoes and come down slowly with your dog.": "Circa 2,7 km è un sentiero di montagna T2: tra le deviazioni per i sentieri 14b e 14a la salita è molto ripida e a tratti scivolosa, quindi indossa scarpe adatte e scendi con calma con il cane.",
+    "The hay meadows at Ronce, Somazea and Prà Gran may be mown or grazed in summer: keep your dog on the path.": "I prati da fieno di Ronce, Somazea e Prà Gran possono essere falciati o pascolati d’estate: tieni il cane sul sentiero.",
+    "Passo Sant’Antonio has a road (SP532): keep your dog on the lead at the pass and turn back there.": "Al Passo Sant’Antonio passa una strada (SP532): al passo tieni il cane al guinzaglio e torna indietro da lì."
+  }
+}

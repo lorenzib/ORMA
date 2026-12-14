@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallarsa-sat-e117-passo-buole",
+  "distanceKm": 8,
+  "ascentM": 756,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.6,
+      "elev": 769
+    },
+    {
+      "km": 1.2,
+      "elev": 913
+    },
+    {
+      "km": 1.8,
+      "elev": 1116
+    },
+    {
+      "km": 2.4,
+      "elev": 1234
+    },
+    {
+      "km": 3,
+      "elev": 1321
+    },
+    {
+      "km": 3.6,
+      "elev": 1421
+    },
+    {
+      "km": 4,
+      "elev": 1449
+    },
+    {
+      "km": 4.1,
+      "elev": 1441
+    },
+    {
+      "km": 4.8,
+      "elev": 1365
+    },
+    {
+      "km": 5.4,
+      "elev": 1252
+    },
+    {
+      "km": 6,
+      "elev": 1146
+    },
+    {
+      "km": 6.6,
+      "elev": 976
+    },
+    {
+      "km": 7.2,
+      "elev": 790
+    },
+    {
+      "km": 7.8,
+      "elev": 734
+    },
+    {
+      "km": 8,
+      "elev": 719
+    }
+  ]
+}

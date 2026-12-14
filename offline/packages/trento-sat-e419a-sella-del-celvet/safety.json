@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e419a-sella-del-celvet",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.9,
+    "ascentM": 167,
+    "highestPointM": 673,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 46.071765,
+    "lng": 11.176757,
+    "label": "Celva, where SAT path 419A begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0718338,
+      "lng": 11.1749382,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0718837,
+      "lng": 11.1747494,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Trento asks for dogs on a lead in places open to the public.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella del Celvet from Celva": "Sella del Celvet da Celva",
+    "Celva, where SAT path 419A begins": "Celva, dove inizia il sentiero SAT 419A",
+    "Trento asks for dogs on a lead in places open to the public.": "Trento chiede i cani al guinzaglio nei luoghi aperti al pubblico."
+  }
+}

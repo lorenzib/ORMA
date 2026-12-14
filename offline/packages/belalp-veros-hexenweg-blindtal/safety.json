@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-veros-hexenweg-blindtal",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 268,
+    "highestPointM": 1335,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 46.358411,
+    "lng": 7.984145,
+    "label": "Blatten bei Naters, by the tourist office"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The way back climbs 268 m: give your dog a rest and a drink at the stream first.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Down into the Blindtal on Vero’s witch path from Blatten": "Giù nel Blindtal sul sentiero della strega Vero da Blatten",
+    "Blatten bei Naters, by the tourist office": "Blatten bei Naters, presso l’ufficio turistico",
+    "The way back climbs 268 m: give your dog a rest and a drink at the stream first.": "Il ritorno sale di 268 m: fai riposare e bere il cane al torrente prima di risalire."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-barmasc-col-pillonet",
+  "distanceKm": 7.4,
+  "ascentM": 787,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1900
+    },
+    {
+      "km": 0.6,
+      "elev": 1949
+    },
+    {
+      "km": 1.1,
+      "elev": 2014
+    },
+    {
+      "km": 1.7,
+      "elev": 2101
+    },
+    {
+      "km": 2.3,
+      "elev": 2249
+    },
+    {
+      "km": 2.8,
+      "elev": 2407
+    },
+    {
+      "km": 3.4,
+      "elev": 2591
+    },
+    {
+      "km": 3.7,
+      "elev": 2707
+    },
+    {
+      "km": 3.8,
+      "elev": 2659
+    },
+    {
+      "km": 4.4,
+      "elev": 2470
+    },
+    {
+      "km": 5,
+      "elev": 2290
+    },
+    {
+      "km": 5.5,
+      "elev": 2120
+    },
+    {
+      "km": 6.1,
+      "elev": 2032
+    },
+    {
+      "km": 6.7,
+      "elev": 1978
+    },
+    {
+      "km": 7.2,
+      "elev": 1910
+    },
+    {
+      "km": 7.4,
+      "elev": 1900
+    }
+  ]
+}

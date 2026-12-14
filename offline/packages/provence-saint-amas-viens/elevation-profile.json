@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-saint-amas-viens",
+  "distanceKm": 13,
+  "ascentM": 377,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 623
+    },
+    {
+      "km": 1,
+      "elev": 670
+    },
+    {
+      "km": 2,
+      "elev": 684
+    },
+    {
+      "km": 3,
+      "elev": 660
+    },
+    {
+      "km": 4,
+      "elev": 573
+    },
+    {
+      "km": 5,
+      "elev": 523
+    },
+    {
+      "km": 5.9,
+      "elev": 525
+    },
+    {
+      "km": 6.6,
+      "elev": 466
+    },
+    {
+      "km": 6.8,
+      "elev": 469
+    },
+    {
+      "km": 7.8,
+      "elev": 495
+    },
+    {
+      "km": 8.8,
+      "elev": 552
+    },
+    {
+      "km": 9.7,
+      "elev": 596
+    },
+    {
+      "km": 10.7,
+      "elev": 645
+    },
+    {
+      "km": 11.7,
+      "elev": 688
+    },
+    {
+      "km": 12.7,
+      "elev": 640
+    },
+    {
+      "km": 13,
+      "elev": 623
+    }
+  ]
+}

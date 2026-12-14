@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-q7-ponte-del-nibbio-valle-lattara",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.5,
+    "ascentM": 563,
+    "highestPointM": 1567,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 27
+  },
+  "trailhead": {
+    "lat": 41.73596,
+    "lng": 13.746074,
+    "label": "The Ponte del Nibbio on the SR666 above Alvito, where park path Q7 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The start is on the SR666, a fast main road over the mountains: keep your dog on a short lead by the bridge.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Ponte del Nibbio up park path Q7 to the Valle Lattara": "Dal Ponte del Nibbio alla Valle Lattara, sentiero Q7",
+    "The Ponte del Nibbio on the SR666 above Alvito, where park path Q7 starts": "Il Ponte del Nibbio sulla SR666 sopra Alvito, dove parte il sentiero Q7 del Parco",
+    "This is Marsican brown bear and wolf country: keep your dog on a short lead, never let it chase wildlife, and if you meet a bear keep your distance and walk back calmly the way you came.": "Qui vivono l’orso bruno marsicano e il lupo: tieni il cane al guinzaglio corto, non lasciarlo mai inseguire gli animali selvatici e, se incontri un orso, mantieni la distanza e torna indietro con calma per la strada da cui sei venuto.",
+    "Sheep and cattle graze the open pastures from late spring to autumn, often guarded by Maremma sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, spesso sorvegliati da cani da pastore maremmani: tieni il cane vicino e gira largo intorno alle greggi.",
+    "The start is on the SR666, a fast main road over the mountains: keep your dog on a short lead by the bridge.": "La partenza è sulla SR666, una strada di valico veloce: tieni il cane al guinzaglio corto vicino al ponte."
+  }
+}

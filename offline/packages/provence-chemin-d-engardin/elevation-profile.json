@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chemin-d-engardin",
+  "distanceKm": 4.5,
+  "ascentM": 192,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 243
+    },
+    {
+      "km": 0.2,
+      "elev": 238
+    },
+    {
+      "km": 0.3,
+      "elev": 246
+    },
+    {
+      "km": 0.7,
+      "elev": 276
+    },
+    {
+      "km": 1.1,
+      "elev": 299
+    },
+    {
+      "km": 1.4,
+      "elev": 309
+    },
+    {
+      "km": 1.7,
+      "elev": 335
+    },
+    {
+      "km": 2.1,
+      "elev": 379
+    },
+    {
+      "km": 2.4,
+      "elev": 427
+    },
+    {
+      "km": 2.5,
+      "elev": 430
+    },
+    {
+      "km": 2.7,
+      "elev": 421
+    },
+    {
+      "km": 3.1,
+      "elev": 395
+    },
+    {
+      "km": 3.4,
+      "elev": 331
+    },
+    {
+      "km": 3.8,
+      "elev": 305
+    },
+    {
+      "km": 4.1,
+      "elev": 273
+    },
+    {
+      "km": 4.4,
+      "elev": 252
+    },
+    {
+      "km": 4.5,
+      "elev": 243
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-trasquera-ponte-campo",
+  "distanceKm": 15.3,
+  "ascentM": 519,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1089
+    },
+    {
+      "km": 1.2,
+      "elev": 1160
+    },
+    {
+      "km": 2.3,
+      "elev": 1175
+    },
+    {
+      "km": 3.5,
+      "elev": 1180
+    },
+    {
+      "km": 4.6,
+      "elev": 1191
+    },
+    {
+      "km": 5.8,
+      "elev": 1270
+    },
+    {
+      "km": 7,
+      "elev": 1302
+    },
+    {
+      "km": 7.9,
+      "elev": 1313
+    },
+    {
+      "km": 9.1,
+      "elev": 1306
+    },
+    {
+      "km": 9.3,
+      "elev": 1325
+    },
+    {
+      "km": 10.2,
+      "elev": 1177
+    },
+    {
+      "km": 11.4,
+      "elev": 1169
+    },
+    {
+      "km": 12.6,
+      "elev": 1162
+    },
+    {
+      "km": 13.7,
+      "elev": 1177
+    },
+    {
+      "km": 14.9,
+      "elev": 1131
+    },
+    {
+      "km": 15.3,
+      "elev": 1089
+    }
+  ]
+}
