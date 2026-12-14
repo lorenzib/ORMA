@@ -31,7 +31,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="/styles.css?v=20261211-2">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261210-1">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261214-1">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -316,6 +316,16 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="18" r="2.2"></circle><circle cx="19" cy="6" r="2.2"></circle><path d="M7 17c4-1 2-6 6-7s4-2 4-2"></path></svg>
           <span data-i18n="page.index.drawARoute">Disegna<span class="li-new-label-rest"> un percorso</span></span>
         </a>
+        <!-- On a computer nobody records a walk: the button there says so and
+             points to the phone (owner, 11 and 14 Dec 2026). script.js fills
+             the panel. Put the App Store address in data-app-store-url when
+             the app is public; until then the panel sends people to the
+             phone website. -->
+        <button type="button" class="li-new li-new-main li-getapp" id="liGetAppBtn" aria-haspopup="true" aria-expanded="false" data-app-store-url="">
+          <span class="li-rec-dot" aria-hidden="true"></span>
+          <span class="li-new-label" id="liGetAppLabel">Registra nell’app</span>
+        </button>
+        <div class="li-menu li-getapp-menu" id="liGetAppMenu" hidden></div>
         <a class="li-new li-new-main" id="liRecordBtn" href="/walk.html">
           <span class="li-rec-dot" aria-hidden="true"></span>
           <span class="li-new-label" data-i18n="page.index.recordAWalk">Registra<span class="li-new-label-rest"> una passeggiata</span></span>
@@ -656,7 +666,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/trail-access-directions.js?v=20260815-4" defer></script>
 <script src="/trail-route-refs.js?v=20261119-5" defer></script>
 <script src="/area-dropdown.js" defer></script>
-<script src="/script.js?v=20261211-1" defer></script>
+<script src="/script.js?v=20261214-1" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261210-1" defer></script>
 <script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261211-1" defer></script><script src="/homepage-dog-first.js?v=20261211-1" defer></script>

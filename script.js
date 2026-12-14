@@ -2348,11 +2348,11 @@ function liToggleHeadMenu(button){
 
 
 function liCloseMenus(){
-  ['liFiltersMenu', 'liNewMenu', 'liAccountMenu', 'liGreetSwitchMenu', 'liBellMenu', 'liAreaMenu', 'liDayMenu', 'liSortMenu'].forEach(id => {
+  ['liFiltersMenu', 'liNewMenu', 'liGetAppMenu', 'liAccountMenu', 'liGreetSwitchMenu', 'liBellMenu', 'liAreaMenu', 'liDayMenu', 'liSortMenu'].forEach(id => {
     const menu = document.getElementById(id);
     if(menu) menu.hidden = true;
   });
-  ['liFiltersBtn', 'liNewBtn', 'liAccountBtn', 'liGreetSwitchBtn', 'liBellBtn', 'liSortBtn'].forEach(id => {
+  ['liFiltersBtn', 'liNewBtn', 'liGetAppBtn', 'liAccountBtn', 'liGreetSwitchBtn', 'liBellBtn', 'liSortBtn'].forEach(id => {
     const btn = document.getElementById(id);
     if(btn) btn.setAttribute('aria-expanded', 'false');
   });
@@ -3209,6 +3209,14 @@ function initLoggedInShell(){
   const newBtn = document.getElementById('liNewBtn');
   const newMenu = document.getElementById('liNewMenu');
   if(newBtn && newMenu) wireMenu(newBtn, newMenu);
+  // "Record in the app", on a computer only (styles hide it on a phone and
+  // in the app, where Record is a tab).
+  const getAppBtn = document.getElementById('liGetAppBtn');
+  const getAppMenu = document.getElementById('liGetAppMenu');
+  if(getAppBtn && getAppMenu){
+    liFillGetAppPanel(getAppBtn, getAppMenu);
+    wireMenu(getAppBtn, getAppMenu);
+  }
   // Recently viewed moved under the dog pill, so it is filled when that opens.
   const accountBtn = document.getElementById('liAccountBtn');
   wireMenu(accountBtn, document.getElementById('liAccountMenu'));
@@ -3967,6 +3975,40 @@ function liEmptyStateHtml(buttonId){
       </div>`,
     action: nearHere ? liResetLocationContext : liResetAllFilters,
   };
+}
+
+// ---- Get the app, on a computer (owner, 11 and 14 Dec 2026: no "Record a
+// walk" on a computer, a prompt to use the app instead). There is no App
+// Store address yet, so the panel sends people to the phone website, which
+// can be added to the home screen; once index.html carries the address in
+// data-app-store-url the panel shows the store button as well.
+function liFillGetAppPanel(button, panel){
+  const label = document.getElementById('liGetAppLabel');
+  if(label) label.textContent = tx('Record in the app');
+  const store = String(button.dataset.appStoreUrl || '').trim();
+  const safeStore = /^https:\/\/apps\.apple\.com\//.test(store) ? store : '';
+  panel.innerHTML = '';
+  const kick = document.createElement('div');
+  kick.className = 'li-menu-kick';
+  kick.textContent = tx('On your phone');
+  const title = document.createElement('p');
+  title.className = 'li-getapp-title';
+  title.textContent = tx('Record your walks with ORMA on your phone');
+  const text = document.createElement('p');
+  text.className = 'li-getapp-text';
+  text.textContent = safeStore
+    ? tx('Recording follows you on the trail, so it works in the ORMA app, not on a computer.')
+    : tx('Recording follows you on the trail, so it works on a phone, not on a computer. Open app-orma.com on your phone and add ORMA to your home screen.');
+  panel.append(kick, title, text);
+  if(safeStore){
+    const link = document.createElement('a');
+    link.className = 'li-getapp-store';
+    link.href = safeStore;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = tx('Download on the App Store');
+    panel.appendChild(link);
+  }
 }
 
 // ---- Compare (owner, 11 Dec 2026). The tick and tray lived on the Trails
