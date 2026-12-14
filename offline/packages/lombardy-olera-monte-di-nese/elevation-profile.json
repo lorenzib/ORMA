@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-olera-monte-di-nese",
+  "distanceKm": 3.4,
+  "ascentM": 311,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 534
+    },
+    {
+      "km": 0.3,
+      "elev": 602
+    },
+    {
+      "km": 0.5,
+      "elev": 690
+    },
+    {
+      "km": 0.8,
+      "elev": 749
+    },
+    {
+      "km": 1.1,
+      "elev": 795
+    },
+    {
+      "km": 1.2,
+      "elev": 816
+    },
+    {
+      "km": 1.3,
+      "elev": 815
+    },
+    {
+      "km": 1.6,
+      "elev": 796
+    },
+    {
+      "km": 1.8,
+      "elev": 796
+    },
+    {
+      "km": 2.1,
+      "elev": 813
+    },
+    {
+      "km": 2.4,
+      "elev": 795
+    },
+    {
+      "km": 2.6,
+      "elev": 759
+    },
+    {
+      "km": 2.9,
+      "elev": 699
+    },
+    {
+      "km": 3.1,
+      "elev": 615
+    },
+    {
+      "km": 3.4,
+      "elev": 544
+    }
+  ]
+}

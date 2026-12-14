@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "altogarda-pini-silvestri-armo",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 379,
+    "highestPointM": 1145,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.770653,
+    "lng": 10.593967,
+    "label": "The small car park at the entrance to Armo, in the Valvestino, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The loop crosses the Armarolo stream several times on small bridges and needs a sure step in the woods, slippery after rain.",
+    "Cows may graze at the Messane malga in summer: keep your dog on the lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Scots pines of Armo and the Messane meadows": "I pini silvestri di Armo e i prati di Messane",
+    "The small car park at the entrance to Armo, in the Valvestino, the published start": "Il piccolo parcheggio all’ingresso di Armo, in Valvestino, la partenza indicata",
+    "The loop crosses the Armarolo stream several times on small bridges and needs a sure step in the woods, slippery after rain.": "L’anello attraversa più volte il torrente Armarolo su ponticelli e richiede passo sicuro nei boschi, scivolosi dopo la pioggia.",
+    "Cows may graze at the Messane malga in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche possono pascolare alla malga di Messane: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

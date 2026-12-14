@@ -1,0 +1,15 @@
+// piedmont-borgo-dell-era-chiesa-di-san-marco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Borgo dell'Era up across open slopes and pastures past Alcone, Castagnolo, Traversagno and Simbo to Chiesa di San Marco, and back the same way": "il sentiero segnato dal Borgo dell'Era su pendii aperti e pascoli passando per Alcone, Castagnolo, Traversagno e Simbo fino alla Chiesa di San Marco, e ritorno per la stessa via",
+  "The waymarked path from Borgo dell'Era up across open slopes and pastures past Alcone, Castagnolo, Traversagno and Simbo to Chiesa di San Marco, and back the same way: 3.0 km there and back with 189 m of climb, about 1 h 25.": "Il sentiero segnato dal Borgo dell'Era su pendii aperti e pascoli passando per Alcone, Castagnolo, Traversagno e Simbo fino alla Chiesa di San Marco, e ritorno per la stessa via: 3,0 km andata e ritorno con 189 m di dislivello, circa 1 h 25.",
+  "Start at Borgo dell'Era: 1.5 km and about 175 m up to Chiesa di San Marco, then the same way back, about 1 h 25 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Borgo dell'Era: 1,5 km e circa 175 m di salita fino alla Chiesa di San Marco, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Borgo dell'Era, Crevoladossola, where the waymarked path starts": "Borgo dell'Era, Crevoladossola, dove parte il sentiero segnato",
+  "Route map of Chiesa di San Marco from Borgo dell'Era: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Borgo dell'Era alla Chiesa di San Marco: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Borgo dell'Era (Crevoladossola), at about 493 m. The red and white signs for the waymarked path start here.": "Parti dal Borgo dell'Era (Crevoladossola), a circa 493 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Alcone, Castagnolo, Traversagno and Simbo to Chiesa di San Marco. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alcone, Castagnolo, Traversagno e Simbo fino alla Chiesa di San Marco. Torna per la stessa via.",
+  "The waymarked path signs at Borgo dell'Era; Alcone; Castagnolo; Traversagno; Simbo; Chiesa di San Marco; back the same way.": "Segnavia del sentiero segnato al Borgo dell'Era; Alcone; Castagnolo; Traversagno; Simbo; Chiesa di San Marco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

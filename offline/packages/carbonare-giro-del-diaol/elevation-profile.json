@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carbonare-giro-del-diaol",
+  "distanceKm": 4.6,
+  "ascentM": 170,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1072
+    },
+    {
+      "km": 0.4,
+      "elev": 1104
+    },
+    {
+      "km": 0.7,
+      "elev": 1117
+    },
+    {
+      "km": 1.1,
+      "elev": 1113
+    },
+    {
+      "km": 1.4,
+      "elev": 1159
+    },
+    {
+      "km": 1.8,
+      "elev": 1171
+    },
+    {
+      "km": 2.1,
+      "elev": 1142
+    },
+    {
+      "km": 2.4,
+      "elev": 1121
+    },
+    {
+      "km": 2.7,
+      "elev": 1075
+    },
+    {
+      "km": 3.1,
+      "elev": 1074
+    },
+    {
+      "km": 3.5,
+      "elev": 1121
+    },
+    {
+      "km": 3.8,
+      "elev": 1121
+    },
+    {
+      "km": 4.1,
+      "elev": 1104
+    },
+    {
+      "km": 4.5,
+      "elev": 1082
+    },
+    {
+      "km": 4.6,
+      "elev": 1072
+    }
+  ]
+}
