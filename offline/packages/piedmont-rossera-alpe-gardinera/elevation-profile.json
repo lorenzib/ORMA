@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rossera-alpe-gardinera",
+  "distanceKm": 8,
+  "ascentM": 736,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 995
+    },
+    {
+      "km": 0.6,
+      "elev": 1071
+    },
+    {
+      "km": 1.2,
+      "elev": 1131
+    },
+    {
+      "km": 1.8,
+      "elev": 1183
+    },
+    {
+      "km": 2.5,
+      "elev": 1281
+    },
+    {
+      "km": 3.1,
+      "elev": 1432
+    },
+    {
+      "km": 3.7,
+      "elev": 1566
+    },
+    {
+      "km": 4,
+      "elev": 1667
+    },
+    {
+      "km": 4.2,
+      "elev": 1620
+    },
+    {
+      "km": 4.8,
+      "elev": 1467
+    },
+    {
+      "km": 5.4,
+      "elev": 1318
+    },
+    {
+      "km": 6,
+      "elev": 1205
+    },
+    {
+      "km": 6.6,
+      "elev": 1148
+    },
+    {
+      "km": 7.2,
+      "elev": 1121
+    },
+    {
+      "km": 7.8,
+      "elev": 1011
+    },
+    {
+      "km": 8,
+      "elev": 995
+    }
+  ]
+}

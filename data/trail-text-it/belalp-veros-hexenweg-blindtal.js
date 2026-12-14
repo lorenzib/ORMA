@@ -1,0 +1,15 @@
+// belalp-veros-hexenweg-blindtal in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a there-and-back walk from Blatten bei Naters down a themed forest path into the wild little Blindtal valley, with puzzles for children and picnic spots by the Bruchji stream": "un’andata e ritorno da Blatten bei Naters giù per un sentiero a tema nel bosco fino alla piccola valle selvaggia del Blindtal, con enigmi per i bambini e posti da picnic presso il torrente Bruchji",
+  "A forest path from Blatten down into the wild little Blindtal, with puzzles for children and a stream at the bottom, and back up. 4.4 km, about 2 h.": "Un sentiero nel bosco da Blatten giù nella piccola e selvaggia Blindtal, con enigmi per i bambini e un torrente in fondo, e ritorno. 4,4 km, circa 2 h.",
+  "Start in Blatten bei Naters: about 4.4 km there and back with 268 m of climb on the way back, about 2 h. The puzzle sheets are at the Blatten tourist office.": "Parti da Blatten bei Naters: circa 4,4 km andata e ritorno con 268 m di salita al ritorno, circa 2 h. I fogli degli enigmi sono all’ufficio turistico di Blatten.",
+  "The way back climbs 268 m: give your dog a rest and a drink at the stream first": "Il ritorno sale di 268 m: fai riposare e bere il cane al torrente prima di risalire",
+  "Forest path": "Sentiero nel bosco",
+  "Blatten bei Naters, by the tourist office": "Blatten bei Naters, presso l’ufficio turistico",
+  "Route map of Down into the Blindtal on Vero’s witch path from Blatten: its line and its climb, drawn by ORMA": "Mappa del percorso Giù nel Blindtal sul sentiero della strega Vero da Blatten: il tracciato e la salita, disegnati da ORMA",
+  "Almost all shaded by the forest.": "Quasi tutto all’ombra del bosco.",
+  "Start in Blatten bei Naters, by the tourist office (PostBus from Brig; car park at the Belalp cable car).": "Parti a Blatten bei Naters, presso l’ufficio turistico (AutoPostale da Briga; parcheggio alla funivia del Belalp).",
+  "From Blatten find the first clue with the telescope, then follow the witch path down through the forest into the Blindtal, a wild little valley between Naters and Blatten, solving puzzles along the way. Cool your feet in the Bruchji stream at the bottom, then climb back up the same path to Blatten.": "Da Blatten trova il primo indizio con il cannocchiale, poi segui il sentiero della strega giù nel bosco fino al Blindtal, una piccola valle selvaggia tra Naters e Blatten, risolvendo enigmi lungo la via. Rinfresca i piedi nel torrente Bruchji in fondo, poi risali per lo stesso sentiero fino a Blatten.",
+  "From Blatten down the witch path into the Blindtal; the Bruchji stream at the bottom; back up the same way.": "Da Blatten giù per il sentiero della strega nel Blindtal; il torrente Bruchji in fondo; risalita per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

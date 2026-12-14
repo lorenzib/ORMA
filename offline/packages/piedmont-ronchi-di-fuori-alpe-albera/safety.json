@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ronchi-di-fuori-alpe-albera",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 407,
+    "highestPointM": 1076,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 45.985394,
+    "lng": 8.121989,
+    "label": "Ronchi di Fuori, Vanzone con San Carlo, where waymarked path B16B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpe Albera from Ronchi di Fuori": "Da Ronchi di Fuori all’Alpe Albera",
+    "Ronchi di Fuori, Vanzone con San Carlo, where waymarked path B16B starts": "Ronchi di Fuori, Vanzone con San Carlo, dove parte il sentiero B16B",
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-pratone-varasc-san-grato",
+  "distanceKm": 4.2,
+  "ascentM": 322,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1550
+    },
+    {
+      "km": 0.3,
+      "elev": 1591
+    },
+    {
+      "km": 0.6,
+      "elev": 1697
+    },
+    {
+      "km": 1,
+      "elev": 1750
+    },
+    {
+      "km": 1.3,
+      "elev": 1817
+    },
+    {
+      "km": 1.6,
+      "elev": 1851
+    },
+    {
+      "km": 1.8,
+      "elev": 1853
+    },
+    {
+      "km": 1.9,
+      "elev": 1846
+    },
+    {
+      "km": 2.2,
+      "elev": 1850
+    },
+    {
+      "km": 2.5,
+      "elev": 1851
+    },
+    {
+      "km": 2.8,
+      "elev": 1827
+    },
+    {
+      "km": 3.2,
+      "elev": 1770
+    },
+    {
+      "km": 3.5,
+      "elev": 1713
+    },
+    {
+      "km": 3.8,
+      "elev": 1630
+    },
+    {
+      "km": 4.1,
+      "elev": 1563
+    },
+    {
+      "km": 4.2,
+      "elev": 1550
+    }
+  ]
+}

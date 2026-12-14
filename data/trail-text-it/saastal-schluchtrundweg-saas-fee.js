@@ -1,0 +1,16 @@
+// saastal-schluchtrundweg-saas-fee in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a short loop from Saas-Fee down the Kapellenweg to the gorge of the Feevispa, past Bodmen and back over the Panoramabrücke suspension bridge": "un breve anello da Saas-Fee giù per il Kapellenweg fino alla gola della Feevispa, oltre Bodmen e ritorno sul ponte sospeso Panoramabrücke",
+  "A short loop from Saas-Fee down to the gorge, past the chapel of the Hohe Stiege and Bodmen, and back over a suspension bridge high above the gorge. 2.6 km, about 1 h.": "Un breve anello da Saas-Fee giù fino alla gola, oltre la cappella della Hohe Stiege e Bodmen, e ritorno su un ponte sospeso alto sopra la gola. 2,6 km, circa 1 h.",
+  "Start at the Saas-Fee bus terminal: a 2.6 km loop with 134 m of climb, about 1 h. It can be walked either way round.": "Parti dal terminal degli autobus di Saas-Fee: un anello di 2,6 km con 134 m di dislivello, circa 1 h. Si può percorrere nei due sensi.",
+  "The Panoramabrücke is a long suspension bridge high over the gorge: some dogs dislike its movement, so keep yours on a short lead and close": "Il Panoramabrücke è un lungo ponte sospeso alto sopra la gola: ad alcuni cani non piace il suo movimento, quindi tieni il tuo al guinzaglio corto e vicino",
+  "The stone path down to the gorge is steep in places (graded T2 by the board): keep your dog close": "Il sentiero lastricato verso la gola è ripido in alcuni tratti (T2 secondo l’ente turistico): tieni il cane vicino",
+  "Stone path, forest track and a suspension bridge": "Sentiero lastricato, strada nel bosco e un ponte sospeso",
+  "The bus terminal of Saas-Fee": "Il terminal degli autobus di Saas-Fee",
+  "Route map of The gorge round below Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro della gola sotto Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: larch forest in and above the gorge.": "Per lo più all’ombra: bosco di larici nella gola e sopra di essa.",
+  "Start at the bus terminal of Saas-Fee.": "Parti dal terminal degli autobus di Saas-Fee.",
+  "From the bus terminal go down the Kapellenweg to the chapel of the Hohe Stiege and on down to the stream. Continue past the entrance to the Gorge Alpine to the hamlet of Bodmen and its forest restaurant, then cross the Panoramabrücke, the suspension bridge high over the gorge, and walk back up to the bus terminal.": "Dal terminal degli autobus scendi per il Kapellenweg fino alla cappella della Hohe Stiege e poi giù fino al torrente. Prosegui oltre l’ingresso della Gorge Alpine fino alla frazione di Bodmen e al suo ristorante nel bosco, poi attraversa il Panoramabrücke, il ponte sospeso alto sopra la gola, e risali al terminal degli autobus.",
+  "Down the Kapellenweg to the Hohe Stiege; down to the stream past the Gorge Alpine entrance; to Bodmen; over the Panoramabrücke; back up to the terminal.": "Giù per il Kapellenweg fino alla Hohe Stiege; giù fino al torrente oltre l’ingresso della Gorge Alpine; fino a Bodmen; sul Panoramabrücke; ritorno al terminal.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

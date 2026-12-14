@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-sebastiano-giro-del-mulpoch",
+  "distanceKm": 2.3,
+  "ascentM": 95,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1309
+    },
+    {
+      "km": 0.2,
+      "elev": 1339
+    },
+    {
+      "km": 0.4,
+      "elev": 1353
+    },
+    {
+      "km": 0.6,
+      "elev": 1373
+    },
+    {
+      "km": 0.7,
+      "elev": 1373
+    },
+    {
+      "km": 0.9,
+      "elev": 1376
+    },
+    {
+      "km": 1.1,
+      "elev": 1382
+    },
+    {
+      "km": 1.3,
+      "elev": 1349
+    },
+    {
+      "km": 1.4,
+      "elev": 1315
+    },
+    {
+      "km": 1.6,
+      "elev": 1306
+    },
+    {
+      "km": 1.7,
+      "elev": 1264
+    },
+    {
+      "km": 1.9,
+      "elev": 1296
+    },
+    {
+      "km": 2.1,
+      "elev": 1309
+    },
+    {
+      "km": 2.3,
+      "elev": 1291
+    }
+  ]
+}

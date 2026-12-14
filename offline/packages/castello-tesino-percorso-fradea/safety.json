@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castello-tesino-percorso-fradea",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 337,
+    "highestPointM": 1379,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.079727,
+    "lng": 11.639924,
+    "label": "The square of the Hotel Kapriol or the Chalet Abete Rosso at Fradea, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The loop crosses pastures where cattle may graze in summer: keep your dog on a lead and away from the herds.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Fradea loop above Castello Tesino": "Il percorso di Fradea sopra Castello Tesino",
+    "The square of the Hotel Kapriol or the Chalet Abete Rosso at Fradea, the published start": "Il piazzale dell’Hotel Kapriol o dello Chalet Abete Rosso a Fradea, la partenza ufficiale",
+    "The loop crosses pastures where cattle may graze in summer: keep your dog on a lead and away from the herds.": "L’anello attraversa pascoli dove d’estate può pascolare il bestiame: tieni il cane al guinzaglio e lontano dalle mandrie."
+  }
+}
