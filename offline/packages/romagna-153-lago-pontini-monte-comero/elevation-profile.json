@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-153-lago-pontini-monte-comero",
+  "distanceKm": 10.6,
+  "ascentM": 609,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 756
+    },
+    {
+      "km": 0.8,
+      "elev": 824
+    },
+    {
+      "km": 1.6,
+      "elev": 905
+    },
+    {
+      "km": 2.4,
+      "elev": 1060
+    },
+    {
+      "km": 3.2,
+      "elev": 1141
+    },
+    {
+      "km": 4,
+      "elev": 1288
+    },
+    {
+      "km": 4.8,
+      "elev": 1356
+    },
+    {
+      "km": 5.2,
+      "elev": 1370
+    },
+    {
+      "km": 5.5,
+      "elev": 1350
+    },
+    {
+      "km": 6.3,
+      "elev": 1302
+    },
+    {
+      "km": 7.1,
+      "elev": 1228
+    },
+    {
+      "km": 7.9,
+      "elev": 1063
+    },
+    {
+      "km": 8.7,
+      "elev": 929
+    },
+    {
+      "km": 9.5,
+      "elev": 840
+    },
+    {
+      "km": 10.3,
+      "elev": 788
+    },
+    {
+      "km": 10.6,
+      "elev": 756
+    }
+  ]
+}

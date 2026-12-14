@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-dolceacqua-cima-tramontina",
+  "distanceKm": 12.2,
+  "ascentM": 782,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 61
+    },
+    {
+      "km": 0.9,
+      "elev": 224
+    },
+    {
+      "km": 1.9,
+      "elev": 419
+    },
+    {
+      "km": 2.8,
+      "elev": 497
+    },
+    {
+      "km": 3.7,
+      "elev": 584
+    },
+    {
+      "km": 4.6,
+      "elev": 586
+    },
+    {
+      "km": 5.6,
+      "elev": 657
+    },
+    {
+      "km": 6.1,
+      "elev": 734
+    },
+    {
+      "km": 6.4,
+      "elev": 701
+    },
+    {
+      "km": 7.3,
+      "elev": 623
+    },
+    {
+      "km": 8.2,
+      "elev": 619
+    },
+    {
+      "km": 9.1,
+      "elev": 530
+    },
+    {
+      "km": 10.1,
+      "elev": 457
+    },
+    {
+      "km": 11,
+      "elev": 305
+    },
+    {
+      "km": 11.9,
+      "elev": 92
+    },
+    {
+      "km": 12.2,
+      "elev": 61
+    }
+  ]
+}

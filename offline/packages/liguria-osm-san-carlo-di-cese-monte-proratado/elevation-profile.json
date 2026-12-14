@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-carlo-di-cese-monte-proratado",
+  "distanceKm": 6.6,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 325
+    },
+    {
+      "km": 0.5,
+      "elev": 386
+    },
+    {
+      "km": 1,
+      "elev": 482
+    },
+    {
+      "km": 1.5,
+      "elev": 603
+    },
+    {
+      "km": 2,
+      "elev": 694
+    },
+    {
+      "km": 2.5,
+      "elev": 769
+    },
+    {
+      "km": 3,
+      "elev": 854
+    },
+    {
+      "km": 3.3,
+      "elev": 899
+    },
+    {
+      "km": 3.5,
+      "elev": 886
+    },
+    {
+      "km": 4,
+      "elev": 792
+    },
+    {
+      "km": 4.5,
+      "elev": 725
+    },
+    {
+      "km": 5,
+      "elev": 640
+    },
+    {
+      "km": 5.5,
+      "elev": 505
+    },
+    {
+      "km": 6,
+      "elev": 420
+    },
+    {
+      "km": 6.5,
+      "elev": 344
+    },
+    {
+      "km": 6.6,
+      "elev": 325
+    }
+  ]
+}

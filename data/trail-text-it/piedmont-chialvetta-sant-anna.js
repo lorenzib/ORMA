@@ -1,0 +1,15 @@
+// piedmont-chialvetta-sant-anna in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path S09A from Chialvetta up across open slopes and pastures past Sant'Anna, Capanna Sociale Unerzio, Pratorotondo and Viviere to Sant'Anna, and back the same way": "il sentiero S09A da Chialvetta su pendii aperti e pascoli passando per Sant'Anna, Capanna Sociale Unerzio, Pratorotondo e Viviere fino a Sant'Anna, e ritorno per la stessa via",
+  "Waymarked path S09A from Chialvetta up across open slopes and pastures past Sant'Anna, Capanna Sociale Unerzio, Pratorotondo and Viviere to Sant'Anna, and back the same way: 5.0 km there and back with 297 m of climb, about 2 h 15.": "Il sentiero S09A da Chialvetta su pendii aperti e pascoli passando per Sant'Anna, Capanna Sociale Unerzio, Pratorotondo e Viviere fino a Sant'Anna, e ritorno per la stessa via: 5,0 km andata e ritorno con 297 m di dislivello, circa 2 h 15.",
+  "Start at Chialvetta: 2.5 km and about 297 m up to Sant'Anna, then the same way back, about 2 h 15 in all, measured by ORMA. The top is at about 1,792 m, where snow lies late: a walk for summer and early autumn.": "Parti da Chialvetta: 2,5 km e circa 297 m di salita fino a Sant'Anna, poi ritorno per la stessa via, circa 2 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.792 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Chialvetta, Acceglio, where waymarked path S09A starts": "Chialvetta, Acceglio, dove parte il sentiero S09A",
+  "Route map of Sant'Anna from Chialvetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chialvetta a Sant'Anna: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Chialvetta (Acceglio), at about 1,494 m. The red and white signs for waymarked path S09A start here.": "Parti da Chialvetta (Acceglio), a circa 1.494 m. Qui partono i segnavia bianco-rossi del sentiero S09A.",
+  "Follow the signs for waymarked path S09A past Sant'Anna, Capanna Sociale Unerzio, Pratorotondo and Viviere to Sant'Anna. Come back the same way.": "Segui i segnavia del sentiero S09A passando per Sant'Anna, Capanna Sociale Unerzio, Pratorotondo e Viviere fino a Sant'Anna. Torna per la stessa via.",
+  "Waymarked path S09A signs at Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; Sant'Anna; back the same way.": "Segnavia del sentiero S09A a Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; Sant'Anna; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

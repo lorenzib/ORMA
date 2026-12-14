@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-prazzo-san-michele",
+  "distanceKm": 6.9,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1046
+    },
+    {
+      "km": 0.6,
+      "elev": 1124
+    },
+    {
+      "km": 1.1,
+      "elev": 1170
+    },
+    {
+      "km": 1.6,
+      "elev": 1229
+    },
+    {
+      "km": 2.1,
+      "elev": 1317
+    },
+    {
+      "km": 2.6,
+      "elev": 1259
+    },
+    {
+      "km": 3.1,
+      "elev": 1265
+    },
+    {
+      "km": 3.4,
+      "elev": 1339
+    },
+    {
+      "km": 3.6,
+      "elev": 1300
+    },
+    {
+      "km": 4.1,
+      "elev": 1248
+    },
+    {
+      "km": 4.6,
+      "elev": 1293
+    },
+    {
+      "km": 5.1,
+      "elev": 1244
+    },
+    {
+      "km": 5.7,
+      "elev": 1190
+    },
+    {
+      "km": 6.2,
+      "elev": 1132
+    },
+    {
+      "km": 6.7,
+      "elev": 1061
+    },
+    {
+      "km": 6.9,
+      "elev": 1046
+    }
+  ]
+}

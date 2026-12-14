@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-plagna-vivazzo",
+  "distanceKm": 9.9,
+  "ascentM": 762,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 606
+    },
+    {
+      "km": 0.8,
+      "elev": 644
+    },
+    {
+      "km": 1.5,
+      "elev": 688
+    },
+    {
+      "km": 2.3,
+      "elev": 772
+    },
+    {
+      "km": 3,
+      "elev": 897
+    },
+    {
+      "km": 3.8,
+      "elev": 1011
+    },
+    {
+      "km": 4.5,
+      "elev": 1157
+    },
+    {
+      "km": 4.9,
+      "elev": 1238
+    },
+    {
+      "km": 5.2,
+      "elev": 1202
+    },
+    {
+      "km": 5.9,
+      "elev": 1049
+    },
+    {
+      "km": 6.7,
+      "elev": 980
+    },
+    {
+      "km": 7.4,
+      "elev": 806
+    },
+    {
+      "km": 8.2,
+      "elev": 719
+    },
+    {
+      "km": 8.9,
+      "elev": 657
+    },
+    {
+      "km": 9.6,
+      "elev": 620
+    },
+    {
+      "km": 9.9,
+      "elev": 606
+    }
+  ]
+}

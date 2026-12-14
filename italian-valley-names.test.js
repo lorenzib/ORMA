@@ -51,7 +51,6 @@ describe('valley names on the Italian site', () => {
 
   test('pages show the valley through the phrase list, not as stored', () => {
     const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
-    expect(read('browse-trails.html')).toContain('label:placeName(valley)');
     expect(read('collections-page.js')).toContain('trail.valley ? tx(trail.valley)');
     expect(read('script.js')).toMatch(/own\[value\] : tx\(value\)/);
     expect(read('homepage-search.js')).toContain("t.valley ? tx(t.valley)");

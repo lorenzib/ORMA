@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-carozzo-la-pieve",
+  "distanceKm": 2.9,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 150
+    },
+    {
+      "km": 0.2,
+      "elev": 125
+    },
+    {
+      "km": 0.4,
+      "elev": 126
+    },
+    {
+      "km": 0.7,
+      "elev": 79
+    },
+    {
+      "km": 0.9,
+      "elev": 55
+    },
+    {
+      "km": 1.1,
+      "elev": 44
+    },
+    {
+      "km": 1.3,
+      "elev": 34
+    },
+    {
+      "km": 1.4,
+      "elev": 24
+    },
+    {
+      "km": 1.5,
+      "elev": 34
+    },
+    {
+      "km": 1.7,
+      "elev": 44
+    },
+    {
+      "km": 2,
+      "elev": 61
+    },
+    {
+      "km": 2.2,
+      "elev": 79
+    },
+    {
+      "km": 2.4,
+      "elev": 126
+    },
+    {
+      "km": 2.6,
+      "elev": 127
+    },
+    {
+      "km": 2.8,
+      "elev": 147
+    },
+    {
+      "km": 2.9,
+      "elev": 150
+    }
+  ]
+}

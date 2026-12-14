@@ -259,6 +259,11 @@
         "bus-rifugio-auronzo"
       ]
     },
+    "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena": {
+      "roads": [
+        "tre-cime-toll-road"
+      ]
+    },
     "cadini": {
       "roads": [
         "tre-cime-toll-road"
@@ -419,6 +424,41 @@
     "provence-elephant-de-pierre-siou-blanc": {
       "roads": [
         "siou-blanc-forest-road"
+      ]
+    },
+    "camonica-val-grande-vezza": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "provence-grand-cap-siou-blanc": {
+      "roads": [
+        "siou-blanc-forest-road"
+      ]
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-cane-corni-della-torre": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "dogRules": [
+        "stelvio-zones-a-b"
       ]
     }
   },

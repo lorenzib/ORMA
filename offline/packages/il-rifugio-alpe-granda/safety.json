@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "il-rifugio-alpe-granda",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 300,
+    "highestPointM": 1682,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.193389,
+    "lng": 9.673181,
+    "label": "The maggenghi of Our di Fondo on the farm road above Buglio in Monte, where the portal’s line starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first kilometre is a paved farm road open to cars: keep your dog close there.",
+    "Cows may graze on the Alpe Granda in summer: keep your dog on the lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Our di Fondo to the Rifugio Alpe Granda": "Da Our di Fondo al Rifugio Alpe Granda",
+    "The maggenghi of Our di Fondo on the farm road above Buglio in Monte, where the portal’s line starts": "I maggenghi di Our di Fondo sulla strada agricola sopra Buglio in Monte, dove inizia la traccia del portale",
+    "The first kilometre is a paved farm road open to cars: keep your dog close there.": "Il primo chilometro è una strada agricola asfaltata aperta alle auto: lì tieni il cane vicino.",
+    "Cows may graze on the Alpe Granda in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche possono pascolare all’Alpe Granda: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

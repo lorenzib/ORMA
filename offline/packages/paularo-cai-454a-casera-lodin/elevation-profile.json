@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-cai-454a-casera-lodin",
+  "distanceKm": 7.5,
+  "ascentM": 549,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1052
+    },
+    {
+      "km": 0.6,
+      "elev": 1111
+    },
+    {
+      "km": 1.2,
+      "elev": 1145
+    },
+    {
+      "km": 1.7,
+      "elev": 1136
+    },
+    {
+      "km": 2.3,
+      "elev": 1147
+    },
+    {
+      "km": 2.8,
+      "elev": 1222
+    },
+    {
+      "km": 3.3,
+      "elev": 1394
+    },
+    {
+      "km": 3.7,
+      "elev": 1446
+    },
+    {
+      "km": 3.9,
+      "elev": 1432
+    },
+    {
+      "km": 4.5,
+      "elev": 1304
+    },
+    {
+      "km": 5.1,
+      "elev": 1152
+    },
+    {
+      "km": 5.6,
+      "elev": 1140
+    },
+    {
+      "km": 6.2,
+      "elev": 1150
+    },
+    {
+      "km": 6.8,
+      "elev": 1137
+    },
+    {
+      "km": 7.3,
+      "elev": 1081
+    },
+    {
+      "km": 7.5,
+      "elev": 1052
+    }
+  ]
+}

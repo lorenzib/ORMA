@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-barchi-garei-torre-dei-saraceni",
+  "distanceKm": 2.6,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 666
+    },
+    {
+      "km": 0.2,
+      "elev": 700
+    },
+    {
+      "km": 0.4,
+      "elev": 718
+    },
+    {
+      "km": 0.6,
+      "elev": 748
+    },
+    {
+      "km": 0.8,
+      "elev": 808
+    },
+    {
+      "km": 1,
+      "elev": 835
+    },
+    {
+      "km": 1.2,
+      "elev": 850
+    },
+    {
+      "km": 1.3,
+      "elev": 856
+    },
+    {
+      "km": 1.4,
+      "elev": 854
+    },
+    {
+      "km": 1.6,
+      "elev": 850
+    },
+    {
+      "km": 1.8,
+      "elev": 812
+    },
+    {
+      "km": 2,
+      "elev": 757
+    },
+    {
+      "km": 2.2,
+      "elev": 726
+    },
+    {
+      "km": 2.4,
+      "elev": 704
+    },
+    {
+      "km": 2.5,
+      "elev": 676
+    },
+    {
+      "km": 2.6,
+      "elev": 666
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crivella-cappella-di-santa-caterina",
+  "distanceKm": 3.6,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1015
+    },
+    {
+      "km": 0.3,
+      "elev": 1067
+    },
+    {
+      "km": 0.5,
+      "elev": 1104
+    },
+    {
+      "km": 0.8,
+      "elev": 1138
+    },
+    {
+      "km": 1.1,
+      "elev": 1170
+    },
+    {
+      "km": 1.4,
+      "elev": 1221
+    },
+    {
+      "km": 1.6,
+      "elev": 1260
+    },
+    {
+      "km": 1.7,
+      "elev": 1270
+    },
+    {
+      "km": 1.9,
+      "elev": 1266
+    },
+    {
+      "km": 2.2,
+      "elev": 1221
+    },
+    {
+      "km": 2.4,
+      "elev": 1176
+    },
+    {
+      "km": 2.7,
+      "elev": 1137
+    },
+    {
+      "km": 3,
+      "elev": 1096
+    },
+    {
+      "km": 3.3,
+      "elev": 1075
+    },
+    {
+      "km": 3.5,
+      "elev": 1020
+    },
+    {
+      "km": 3.6,
+      "elev": 1015
+    }
+  ]
+}

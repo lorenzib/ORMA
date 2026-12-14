@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-isaia-meira-pilone",
+  "distanceKm": 4,
+  "ascentM": 56,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1034
+    },
+    {
+      "km": 0.3,
+      "elev": 1037
+    },
+    {
+      "km": 0.6,
+      "elev": 1029
+    },
+    {
+      "km": 0.9,
+      "elev": 1042
+    },
+    {
+      "km": 1.2,
+      "elev": 1036
+    },
+    {
+      "km": 1.6,
+      "elev": 1014
+    },
+    {
+      "km": 1.8,
+      "elev": 1008
+    },
+    {
+      "km": 2,
+      "elev": 975
+    },
+    {
+      "km": 2.2,
+      "elev": 1002
+    },
+    {
+      "km": 2.5,
+      "elev": 1014
+    },
+    {
+      "km": 2.8,
+      "elev": 1040
+    },
+    {
+      "km": 3.1,
+      "elev": 1043
+    },
+    {
+      "km": 3.4,
+      "elev": 1032
+    },
+    {
+      "km": 3.7,
+      "elev": 1037
+    },
+    {
+      "km": 4,
+      "elev": 1034
+    }
+  ]
+}
