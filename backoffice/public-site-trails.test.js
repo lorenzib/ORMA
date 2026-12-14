@@ -755,13 +755,17 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    // Then 1460 and 1458 with the first walks in the Parma and Reggio
+    // Then 1461 and 1459 with more Apennines walks on paths of the Abruzzo,
+    // Lazio and Molise National Park open to dogs on a lead: Civitella
+    // Alfedena, Aschi Alto, Villavallelonga, Gioia dei Marsi, Barrea and
+    // Scanno.
+    // Then 1467 and 1465 with the first walks in the Parma and Reggio
     // Apennines, six paths of the Emilia-Romagna path register: Lagdei to
     // the Sella del Braiola, the Lago Santo, Schia to Monte Nocellara,
     // Capriglio to Monte di Botta, Ramiseto to Monte Segalari and the Lago
     // Calamone.
-    expect(catalogue).toHaveLength(1460);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1458);
+    expect(catalogue).toHaveLength(1467);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1465);
   });
 
   test('requires the artwork the public trail page needs',()=>{

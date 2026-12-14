@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T16:42:55.283Z",
+  "generatedAt": "2026-12-12T19:44:58.342Z",
   "regions": {
     "dolomites": {
       "trailCount": 573,
@@ -1396,8 +1396,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 34,
-      "trails": "data/regions/apennines-trails.js?v=cb320720d9f2",
+      "trailCount": 28,
+      "trails": "data/regions/apennines-trails.js?v=127d5dbe3e2b",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -1426,13 +1426,7 @@
         "emilia-725-lagdei-bocchetta-del-tavola": "data/trail-details/emilia-725-lagdei-bocchetta-del-tavola.js?v=d5f1eca838b2",
         "emilia-831-passo-del-chiodo-sella-del-penna": "data/trail-details/emilia-831-passo-del-chiodo-sella-del-penna.js?v=4e236502f2c0",
         "emilia-804a-careno-monte-santa-cristina": "data/trail-details/emilia-804a-careno-monte-santa-cristina.js?v=10e0c9e06f41",
-        "emilia-835-corchia-termine-del-gatto": "data/trail-details/emilia-835-corchia-termine-del-gatto.js?v=aa1485f816e4",
-        "emilia-727-lagdei-sella-del-braiola": "data/trail-details/emilia-727-lagdei-sella-del-braiola.js?v=5a803085f1e8",
-        "emilia-723b-cancelli-lago-santo": "data/trail-details/emilia-723b-cancelli-lago-santo.js?v=4f5bd080563e",
-        "emilia-730-schia-monte-nocellara": "data/trail-details/emilia-730-schia-monte-nocellara.js?v=0edd6822f6cf",
-        "emilia-736-capriglio-monte-di-botta": "data/trail-details/emilia-736-capriglio-monte-di-botta.js?v=baeeec6ce6ac",
-        "emilia-677a-ramiseto-monte-segalari": "data/trail-details/emilia-677a-ramiseto-monte-segalari.js?v=3b09c493d83e",
-        "emilia-667a-borra-scura-lago-calamone": "data/trail-details/emilia-667a-borra-scura-lago-calamone.js?v=e29200906059"
+        "emilia-835-corchia-termine-del-gatto": "data/trail-details/emilia-835-corchia-termine-del-gatto.js?v=aa1485f816e4"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2915,12 +2909,6 @@
     "emilia-831-passo-del-chiodo-sella-del-penna": "apennines",
     "emilia-804a-careno-monte-santa-cristina": "apennines",
     "emilia-835-corchia-termine-del-gatto": "apennines",
-    "emilia-727-lagdei-sella-del-braiola": "apennines",
-    "emilia-723b-cancelli-lago-santo": "apennines",
-    "emilia-730-schia-monte-nocellara": "apennines",
-    "emilia-736-capriglio-monte-di-botta": "apennines",
-    "emilia-677a-ramiseto-monte-segalari": "apennines",
-    "emilia-667a-borra-scura-lago-calamone": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -4519,12 +4507,6 @@
     "gantrisch-guerbequelle-wasserscheide": "guerbe-source-loop-from-gurnigel-wasserscheide",
     "gantrisch-ochsen-schwefelbergbad": "ochsen-summit-from-schwefelbergbad",
     "gantrisch-guggersbach-senseauen-duetschbachfall": "guggersbach-sense-floodplain-and-duetschbach-falls",
-    "emilia-727-lagdei-sella-del-braiola": "corniglio-lagdei-sentiero-727-sella-del-braiola",
-    "emilia-723b-cancelli-lago-santo": "corniglio-cancelli-sentiero-723b-lago-santo-parmense",
-    "emilia-730-schia-monte-nocellara": "tizzano-schia-sentiero-730-monte-nocellara",
-    "emilia-736-capriglio-monte-di-botta": "tizzano-capriglio-sentiero-736-monte-di-botta",
-    "emilia-677a-ramiseto-monte-segalari": "ventasso-ramiseto-sentiero-677a-monte-segalari",
-    "emilia-667a-borra-scura-lago-calamone": "ventasso-borra-scura-sentiero-667a-lago-calamone",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -5981,12 +5963,6 @@
     "guerbe-source-loop-from-gurnigel-wasserscheide": "gantrisch-guerbequelle-wasserscheide",
     "ochsen-summit-from-schwefelbergbad": "gantrisch-ochsen-schwefelbergbad",
     "guggersbach-sense-floodplain-and-duetschbach-falls": "gantrisch-guggersbach-senseauen-duetschbachfall",
-    "corniglio-lagdei-sentiero-727-sella-del-braiola": "emilia-727-lagdei-sella-del-braiola",
-    "corniglio-cancelli-sentiero-723b-lago-santo-parmense": "emilia-723b-cancelli-lago-santo",
-    "tizzano-schia-sentiero-730-monte-nocellara": "emilia-730-schia-monte-nocellara",
-    "tizzano-capriglio-sentiero-736-monte-di-botta": "emilia-736-capriglio-monte-di-botta",
-    "ventasso-ramiseto-sentiero-677a-monte-segalari": "emilia-677a-ramiseto-monte-segalari",
-    "ventasso-borra-scura-sentiero-667a-lago-calamone": "emilia-667a-borra-scura-lago-calamone",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
