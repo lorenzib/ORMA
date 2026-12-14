@@ -9879,9 +9879,15 @@ function effectiveOverrides(profile, adjustOverride){
     ['Resia / Val Resia', 46.3741, 13.3050, 'Canal del Ferro – Val Resia', 'friuli', 'udine'],
     ['Venzone', 46.3326, 13.1383, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
     ['Gemona del Friuli', 46.2757, 13.1385, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
+    ['Savogna / Valli del Natisone', 46.1600, 13.5330, 'Valli del Natisone', 'friuli', 'udine'],
     ['Claut / Valcellina', 46.2690, 12.5140, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Cimolais', 46.2884, 12.4382, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Erto e Casso', 46.2755, 12.3713, 'Dolomiti Friulane', 'friuli', 'pordenone'],
+    // Carso (Trieste karst): Duino cliffs, the Opicina plateau, Basovizza and Val Rosandra.
+    ['Duino-Aurisina', 45.7730, 13.6040, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Opicina / Banne', 45.6830, 13.8000, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['Basovizza', 45.6400, 13.8610, 'Carso – Trieste', 'friuli', 'trieste'],
+    ['San Dorligo / Val Rosandra', 45.6150, 13.8600, 'Carso – Trieste', 'friuli', 'trieste'],
     // Piancavallo stays in the Dolomites region: its curated loop is part of the
     // Dolomites lake-loops collection, and a collection holds one region.
     ['Barcis', 46.1908, 12.5605, 'Valcellina – Piancavallo', 'dolomites', 'pordenone'],
@@ -10361,6 +10367,10 @@ function effectiveOverrides(profile, adjustOverride){
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Canale di Brenta and the west flank of Monte Grappa (Valbrenta, Bassano).
+    ['Valstagna', 45.8550, 11.6600, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Campese', 45.7880, 11.7030, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
+    ['Foza', 45.8970, 11.6300, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
