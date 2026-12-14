@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ca-di-janzo-cambiaveto",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 375,
+    "highestPointM": 1550,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 45.82225,
+    "lng": 7.939541,
+    "label": "Cà di Janzo, Alagna Valsesia, where waymarked path 201D starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A short steep pitch of about 50 m is graded T3 in OSM: take it slowly and keep your dog close.",
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cambiaveto from Cà di Janzo": "Da Cà di Janzo a Cambiaveto",
+    "Cà di Janzo, Alagna Valsesia, where waymarked path 201D starts": "Cà di Janzo, Alagna Valsesia, dove parte il sentiero 201D",
+    "A short steep pitch of about 50 m is graded T3 in OSM: take it slowly and keep your dog close.": "Un breve tratto ripido di circa 50 m è classificato T3 in OSM: affrontalo con calma e tieni il cane vicino.",
+    "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}
