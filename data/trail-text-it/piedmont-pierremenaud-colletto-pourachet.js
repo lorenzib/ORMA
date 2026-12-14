@@ -1,0 +1,16 @@
+// piedmont-pierremenaud-colletto-pourachet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 716 from Pierremenaud up through the woods past Vazon, Cotolivier and Madonna del Cotolivier to Colletto Pourachet, and back the same way": "il sentiero 716 da Pierremenaud nel bosco passando per Vazon, Cotolivier e Madonna del Cotolivier fino al Colletto Pourachet, e ritorno per la stessa via",
+  "Waymarked path 716 from Pierremenaud up through the woods past Vazon, Cotolivier and Madonna del Cotolivier to Colletto Pourachet, and back the same way: 7.7 km there and back with 597 m of climb, about 4 h 10.": "Il sentiero 716 da Pierremenaud nel bosco passando per Vazon, Cotolivier e Madonna del Cotolivier fino al Colletto Pourachet, e ritorno per la stessa via: 7,7 km andata e ritorno con 597 m di dislivello, circa 4 h 10.",
+  "Start at Pierremenaud: 3.9 km and about 555 m up to Colletto Pourachet, then the same way back, about 4 h 10 in all, measured by ORMA. The top is at about 2,092 m, where snow lies late: a walk for summer and early autumn.": "Parti da Pierremenaud: 3,9 km e circa 555 m di salita fino al Colletto Pourachet, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. Il punto più alto è a circa 2.092 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Pierremenaud, Oulx, where waymarked path 716 starts": "Pierremenaud, Oulx, dove parte il sentiero 716",
+  "Route map of Colletto Pourachet from Pierremenaud: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pierremenaud al Colletto Pourachet: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Pierremenaud (Oulx), at about 1,537 m. The red and white signs for waymarked path 716 start here.": "Parti da Pierremenaud (Oulx), a circa 1.537 m. Qui partono i segnavia bianco-rossi del sentiero 716.",
+  "Follow the signs for waymarked path 716 past Vazon, Cotolivier and Madonna del Cotolivier to Colletto Pourachet. Come back the same way.": "Segui i segnavia del sentiero 716 passando per Vazon, Cotolivier e Madonna del Cotolivier fino al Colletto Pourachet. Torna per la stessa via.",
+  "Waymarked path 716 signs at Pierremenaud; Vazon; Cotolivier; Madonna del Cotolivier; Colletto Pourachet; back the same way.": "Segnavia del sentiero 716 a Pierremenaud; Vazon; Cotolivier; Madonna del Cotolivier; Colletto Pourachet; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
