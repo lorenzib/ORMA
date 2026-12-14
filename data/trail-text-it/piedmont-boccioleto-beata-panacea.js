@@ -1,0 +1,16 @@
+// piedmont-boccioleto-beata-panacea in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 372 from Boccioleto up through the woods past San Quirico e Iulitta, Trà dell'Asino, Colma and Fontana di Cavurgo to Beata Panacea, and back the same way": "il sentiero 372 da Boccioleto nel bosco passando per San Quirico e Iulitta, Trà dell'Asino, Colma e Fontana di Cavurgo fino a Beata Panacea, e ritorno per la stessa via",
+  "Waymarked path 372 from Boccioleto up through the woods past San Quirico e Iulitta, Trà dell'Asino, Colma and Fontana di Cavurgo to Beata Panacea, and back the same way: 6.5 km there and back with 714 m of climb, about 4 h 35.": "Il sentiero 372 da Boccioleto nel bosco passando per San Quirico e Iulitta, Trà dell'Asino, Colma e Fontana di Cavurgo fino a Beata Panacea, e ritorno per la stessa via: 6,5 km andata e ritorno con 714 m di dislivello, circa 4 h 35.",
+  "Start at Boccioleto: 3.3 km and about 701 m up to Beata Panacea, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Boccioleto: 3,3 km e circa 701 m di salita fino a Beata Panacea, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 6.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Boccioleto, where waymarked path 372 starts": "Boccioleto, dove parte il sentiero 372",
+  "Route map of Beata Panacea from Boccioleto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boccioleto a Beata Panacea: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Boccioleto, at about 642 m; there is a car park. The red and white signs for waymarked path 372 start here.": "Parti da Boccioleto, a circa 642 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 372.",
+  "Follow the signs for waymarked path 372 past San Quirico e Iulitta, Trà dell'Asino, Colma and Fontana di Cavurgo to Beata Panacea. Come back the same way.": "Segui i segnavia del sentiero 372 passando per San Quirico e Iulitta, Trà dell'Asino, Colma e Fontana di Cavurgo fino a Beata Panacea. Torna per la stessa via.",
+  "Waymarked path 372 signs at Boccioleto; San Quirico e Iulitta; Trà dell'Asino; Colma; Fontana di Cavurgo; Beata Panacea; back the same way.": "Segnavia del sentiero 372 a Boccioleto; San Quirico e Iulitta; Trà dell'Asino; Colma; Fontana di Cavurgo; Beata Panacea; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

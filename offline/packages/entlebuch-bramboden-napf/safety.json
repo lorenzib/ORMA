@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-bramboden-napf",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14,
+    "ascentM": 414,
+    "highestPointM": 1395,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 46.979258,
+    "lng": 7.985108,
+    "label": "The church square of Bramboden"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A long walk with many short climbs and no water on the ridges: carry enough for your dog.",
+    "The ridges drop steeply into deep ravines such as the Änziloch: keep your dog close at the viewpoints.",
+    "The first 1.2 km out of Bramboden is a quiet asphalt lane with farm traffic: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the ridges from Bramboden up to the Napf": "Lungo le creste da Bramboden al Napf",
+    "The church square of Bramboden": "La piazza della chiesa di Bramboden",
+    "A long walk with many short climbs and no water on the ridges: carry enough for your dog.": "Un percorso lungo con molte brevi salite e senz’acqua sulle creste: porta abbastanza acqua per il cane.",
+    "The ridges drop steeply into deep ravines such as the Änziloch: keep your dog close at the viewpoints.": "Le creste scendono ripide in profondi burroni come l’Änziloch: ai punti panoramici tieni il cane vicino.",
+    "The first 1.2 km out of Bramboden is a quiet asphalt lane with farm traffic: keep your dog close.": "Il primo 1,2 km da Bramboden è una stradina asfaltata tranquilla con traffico agricolo: tieni il cane vicino."
+  }
+}

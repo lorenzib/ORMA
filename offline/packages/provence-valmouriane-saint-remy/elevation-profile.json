@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-valmouriane-saint-remy",
+  "distanceKm": 15.4,
+  "ascentM": 392,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 143
+    },
+    {
+      "km": 1.2,
+      "elev": 100
+    },
+    {
+      "km": 2,
+      "elev": 73
+    },
+    {
+      "km": 2.4,
+      "elev": 83
+    },
+    {
+      "km": 3.5,
+      "elev": 114
+    },
+    {
+      "km": 4.7,
+      "elev": 101
+    },
+    {
+      "km": 5.9,
+      "elev": 150
+    },
+    {
+      "km": 7,
+      "elev": 224
+    },
+    {
+      "km": 8,
+      "elev": 239
+    },
+    {
+      "km": 9.2,
+      "elev": 258
+    },
+    {
+      "km": 10.4,
+      "elev": 255
+    },
+    {
+      "km": 11.3,
+      "elev": 285
+    },
+    {
+      "km": 11.5,
+      "elev": 279
+    },
+    {
+      "km": 12.7,
+      "elev": 265
+    },
+    {
+      "km": 13.9,
+      "elev": 224
+    },
+    {
+      "km": 15.1,
+      "elev": 160
+    },
+    {
+      "km": 15.4,
+      "elev": 143
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-moulin-de-gournie-le-muy",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 275,
+    "highestPointM": 256,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 43.504829,
+    "lng": 6.590295,
+    "label": "The Vallée de l’Endre car park (Le Muy), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "About 0.3 km of the walk is a mountain path (T2): wear walking shoes and watch your footing on the narrow paths by the Roche de Gournié.",
+    "The walk crosses a stream at a ford: after rain check the water level before you cross with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Moulin de Gournié loop from the Vallée de l’Endre car park": "Anello del Moulin de Gournié dal parcheggio della Vallée de l’Endre",
+    "The Vallée de l’Endre car park (Le Muy), the published start": "Il parcheggio della Vallée de l’Endre (Le Muy), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "About 0.3 km of the walk is a mountain path (T2): wear walking shoes and watch your footing on the narrow paths by the Roche de Gournié.": "Circa 0,3 km del percorso sono un sentiero di montagna (T2): porta scarpe da escursionismo e fai attenzione a dove metti i piedi sui sentieri stretti vicino alla Roche de Gournié.",
+    "The walk crosses a stream at a ford: after rain check the water level before you cross with your dog.": "Il percorso attraversa un ruscello a guado: dopo la pioggia controlla il livello dell’acqua prima di passare con il cane."
+  }
+}

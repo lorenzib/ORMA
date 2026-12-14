@@ -1,0 +1,16 @@
+// saastal-familienweg-hannig in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a there-and-back walk from Saas-Fee on the wide family track of the Hannig sledge run, up through the larch forest past Bärufalla and Mälchbodu to the Hannig at 2,336 m": "un’andata e ritorno da Saas-Fee sull’ampia strada per famiglie della pista da slittino dell’Hannig, su nel bosco di larici oltre Bärufalla e Mälchbodu fino all’Hannig a 2.336 m",
+  "A steady climb from Saas-Fee on the wide sledge-run track through the larch forest to the Hannig, facing the glaciers, and back down. 11.2 km, about 4 h 10.": "Una salita regolare da Saas-Fee sull’ampia strada della pista da slittino nel bosco di larici fino all’Hannig, di fronte ai ghiacciai, e ritorno. 11,2 km, circa 4 h 10.",
+  "Start at the Wildi in Saas-Fee: about 11.2 km there and back with 516 m of climb, about 4 h 10. The board lists it from June to October.": "Parti dalla Wildi a Saas-Fee: circa 11,2 km andata e ritorno con 516 m di dislivello, circa 4 h 10. L’ente turistico lo indica da giugno a ottobre.",
+  "Mountain bikes and the gondola service vehicles use the track: keep your dog close": "Mountain bike e mezzi di servizio della cabinovia usano la strada: tieni il cane vicino",
+  "Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there": "D’estate mucche o pecore possono pascolare sui prati vicino all’Hannig: tieni il cane al guinzaglio",
+  "Wide track through the larch forest and alpine meadows": "Ampia strada nel bosco di larici e sui prati alpini",
+  "The Wildi on the north edge of Saas-Fee": "La Wildi al margine nord di Saas-Fee",
+  "Route map of Up to the Hannig on the family path from Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Su all’Hannig per il sentiero delle famiglie da Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: larch forest for most of the climb, open meadows near the Hannig.": "Per lo più all’ombra: bosco di larici per gran parte della salita, prati aperti vicino all’Hannig.",
+  "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal.": "Parti dalla Wildi al margine nord di Saas-Fee, a pochi minuti a piedi dal terminal degli autobus.",
+  "From the Wildi follow the track of the sledge run up past Bärufalla and Mälchbodu, in wide bends through the larch forest and over alpine meadows, to the Hannig at 2,336 m, with the Mischabel peaks and glaciers opposite. Come back down the same track.": "Dalla Wildi segui la strada della pista da slittino su oltre Bärufalla e Mälchbodu, con ampie curve nel bosco di larici e sui prati alpini, fino all’Hannig a 2.336 m, con le cime e i ghiacciai del Mischabel di fronte. Torna giù per la stessa strada.",
+  "Wildi; up the sledge-run track past Bärufalla and Mälchbodu; to the Hannig and back the same way.": "Wildi; su per la strada della pista da slittino oltre Bärufalla e Mälchbodu; fino all’Hannig e ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

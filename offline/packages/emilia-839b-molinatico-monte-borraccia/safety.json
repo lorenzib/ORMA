@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-839b-molinatico-monte-borraccia",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 247,
+    "highestPointM": 1268,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 16
+  },
+  "trailhead": {
+    "lat": 44.478657,
+    "lng": 9.859496,
+    "label": "The car park by the Chalet Molinatico above Borgo Val di Taro, where CAI path 839B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The start is by the road at the chalet: keep your dog close at the car park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Chalet Molinatico along CAI path 839B on forest tracks to Monte Borraccia": "Dallo Chalet Molinatico al Monte Borraccia, sentiero CAI 839B",
+    "The car park by the Chalet Molinatico above Borgo Val di Taro, where CAI path 839B starts": "Il parcheggio dello Chalet Molinatico sopra Borgo Val di Taro, dove parte il sentiero CAI 839B",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "The start is by the road at the chalet: keep your dog close at the car park.": "La partenza è sulla strada presso lo chalet: al parcheggio tieni il cane vicino."
+  }
+}
