@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-priosa-monte-pagliaro",
+  "distanceKm": 6.1,
+  "ascentM": 359,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 852
+    },
+    {
+      "km": 0.2,
+      "elev": 843
+    },
+    {
+      "km": 0.5,
+      "elev": 877
+    },
+    {
+      "km": 0.9,
+      "elev": 927
+    },
+    {
+      "km": 1.4,
+      "elev": 1005
+    },
+    {
+      "km": 1.9,
+      "elev": 1021
+    },
+    {
+      "km": 2.3,
+      "elev": 1022
+    },
+    {
+      "km": 2.8,
+      "elev": 1105
+    },
+    {
+      "km": 3,
+      "elev": 1167
+    },
+    {
+      "km": 3.2,
+      "elev": 1144
+    },
+    {
+      "km": 3.6,
+      "elev": 1029
+    },
+    {
+      "km": 4.1,
+      "elev": 1036
+    },
+    {
+      "km": 4.5,
+      "elev": 1023
+    },
+    {
+      "km": 5,
+      "elev": 960
+    },
+    {
+      "km": 5.5,
+      "elev": 898
+    },
+    {
+      "km": 5.9,
+      "elev": 845
+    },
+    {
+      "km": 6.1,
+      "elev": 852
+    }
+  ]
+}

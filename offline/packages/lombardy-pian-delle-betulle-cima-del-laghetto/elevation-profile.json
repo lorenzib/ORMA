@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pian-delle-betulle-cima-del-laghetto",
+  "distanceKm": 2.9,
+  "ascentM": 233,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1479
+    },
+    {
+      "km": 0.2,
+      "elev": 1492
+    },
+    {
+      "km": 0.5,
+      "elev": 1554
+    },
+    {
+      "km": 0.7,
+      "elev": 1612
+    },
+    {
+      "km": 0.9,
+      "elev": 1654
+    },
+    {
+      "km": 1.1,
+      "elev": 1696
+    },
+    {
+      "km": 1.3,
+      "elev": 1705
+    },
+    {
+      "km": 1.4,
+      "elev": 1711
+    },
+    {
+      "km": 1.5,
+      "elev": 1705
+    },
+    {
+      "km": 1.8,
+      "elev": 1700
+    },
+    {
+      "km": 2,
+      "elev": 1654
+    },
+    {
+      "km": 2.2,
+      "elev": 1613
+    },
+    {
+      "km": 2.4,
+      "elev": 1556
+    },
+    {
+      "km": 2.6,
+      "elev": 1496
+    },
+    {
+      "km": 2.8,
+      "elev": 1480
+    },
+    {
+      "km": 2.9,
+      "elev": 1479
+    }
+  ]
+}

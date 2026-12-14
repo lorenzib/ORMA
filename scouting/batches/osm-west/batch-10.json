@@ -1,0 +1,4524 @@
+[
+ {
+  "rel": 8447817,
+  "ref": "F38",
+  "osmName": "F38 - Trasquera - Agro Dentro",
+  "from_": null,
+  "to": "Alpe Agro di Dentro",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVBAF380",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lavanallo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Agro dentro",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Agro fuori",
+    "it": null,
+    "kind": "place=locality",
+    "at": 215
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 8,
+  "t2m": 2255,
+  "t3m": 0,
+  "communes": [
+   "Trasquera"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.23,
+  "km1": 3.62,
+  "up": 713,
+  "up1": 657,
+  "timeMin": 282,
+  "emin": 1144,
+  "emax": 1808,
+  "e0": 1144,
+  "e1": 1744,
+  "src": "survey:CAI",
+  "id": "piedmont-lavanallo-agro-dentro",
+  "slug": "agro-dentro-from-lavanallo",
+  "area": "Lavanallo – Agro dentro (Trasquera)",
+  "valley": "Ossola",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11287046,
+  "ref": "H01A",
+  "osmName": "H01a - Fraccio - Alpe Deccia",
+  "from_": null,
+  "to": "Alpe Deccia inferiore bivio H01x",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVBAH01A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Alpe Deccia inferiore",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cristo in croce",
+   "kind": "historic=wayside_shrine",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Compolo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 132
+   },
+   {
+    "name": "Oratorio della Madonna di Salera",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 171
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 80,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 1005,
+  "t3m": 0,
+  "communes": [
+   "Crodo",
+   "Baceno"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.4,
+  "km1": 2.2,
+  "up": 507,
+  "up1": 0,
+  "timeMin": 195,
+  "emin": 1110,
+  "emax": 1617,
+  "e0": 1617,
+  "e1": 1110,
+  "src": "survey:CAI",
+  "id": "piedmont-alpe-deccia-inferiore-cristo-in-croce",
+  "slug": "cristo-in-croce-from-alpe-deccia-inferiore",
+  "area": "Alpe Deccia inferiore – Cristo in croce (Crodo)",
+  "valley": "Val Formazza – Antigorio",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7593279,
+  "ref": "135",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 135-254-256-256A, Colle Pralorenzo",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON1350",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fubina",
+   "parking": false
+  },
+  "dest": {
+   "name": "Colle Pra Lorenzo",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 46,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2770,
+  "t3m": 0,
+  "communes": [
+   "Viù",
+   "Traves"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 8.02,
+  "km1": 4.01,
+  "up": 777,
+  "up1": 717,
+  "timeMin": 309,
+  "emin": 728,
+  "emax": 1385,
+  "e0": 728,
+  "e1": 1385,
+  "src": "survey:CAI",
+  "id": "piedmont-fubina-colle-pra-lorenzo",
+  "slug": "colle-pra-lorenzo-from-fubina",
+  "area": "Fubina – Colle Pra Lorenzo (Viù)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15863730,
+  "ref": "235A",
+  "osmName": null,
+  "from_": null,
+  "to": "Scopello, Madonna di Mera, bivio VCA235A-VCA235",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA235A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montagna di Mera",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bocchetta della Boscarola",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 76,
+  "lanePct": 23,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 960,
+  "t3m": 0,
+  "communes": [
+   "Scopello"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.49,
+  "km1": 1.25,
+  "up": 181,
+  "up1": 52,
+  "timeMin": 77,
+  "emin": 1442,
+  "emax": 1559,
+  "e0": 1520,
+  "e1": 1442,
+  "src": "survey:CAI",
+  "id": "piedmont-montagna-di-mera-bocchetta-della-boscarola",
+  "slug": "bocchetta-della-boscarola-from-montagna-di-mera",
+  "area": "Montagna di Mera – Bocchetta della Boscarola (Scopello)",
+  "valley": "Biella valleys",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14987601,
+  "ref": "R45A",
+  "osmName": null,
+  "from_": null,
+  "to": "Caraglio, presso pilone di Bergù, bivio CNAR45-CNAR45A",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAR45A",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Filatoio di Caraglio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pilon dei bërgé",
+   "kind": "building=chapel",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "lanePct": 23,
+  "mainm": 0,
+  "trackPct": 59,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Caraglio"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.7,
+  "km1": 1.35,
+  "up": 96,
+  "up1": 84,
+  "timeMin": 56,
+  "emin": 563,
+  "emax": 648,
+  "e0": 563,
+  "e1": 635,
+  "src": "survey:CAI",
+  "id": "piedmont-filatoio-di-caraglio-pilon-dei-berge",
+  "slug": "pilon-dei-berge-from-filatoio-di-caraglio",
+  "area": "Filatoio di Caraglio – Pilon dei bërgé (Caraglio)",
+  "valley": "Valle Maira",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 4635457,
+  "ref": "820A",
+  "osmName": null,
+  "from_": null,
+  "to": "Venaus, località Pian Suffi, bivio TOS582B-TOS820D",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS820A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Tsan Routso’",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pian Suffi",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sépita",
+    "it": null,
+    "kind": "place=locality",
+    "at": 36
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 91,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 50,
+  "t2m": 1215,
+  "t3m": 0,
+  "communes": [
+   "Giaglione",
+   "Venaus"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.89,
+  "km1": 2.44,
+  "up": 271,
+  "up1": 107,
+  "timeMin": 123,
+  "emin": 1470,
+  "emax": 1570,
+  "e0": 1527,
+  "e1": 1470,
+  "src": "survey:CAI",
+  "id": "piedmont-tsan-routso-pian-suffi",
+  "slug": "pian-suffi-from-tsan-routso",
+  "area": "Tsan Routso’ – Pian Suffi (Giaglione)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7656459,
+  "ref": "095",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 095-101A, Grange Foieri",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON0950",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Case Meccio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Grange Foieri",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cà Bianca",
+    "it": null,
+    "kind": "place=locality",
+    "at": 87
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 54,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 7,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Cafasse",
+   "Lanzo Torinese"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.21,
+  "km1": 2.6,
+  "up": 474,
+  "up1": 420,
+  "timeMin": 191,
+  "emin": 508,
+  "emax": 928,
+  "e0": 508,
+  "e1": 874,
+  "src": "survey:CAI",
+  "id": "piedmont-case-meccio-grange-foieri",
+  "slug": "grange-foieri-from-case-meccio",
+  "area": "Case Meccio – Grange Foieri (Cafasse)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 13767503,
+  "ref": "201D",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio VCA201D-VCA211 presso Le Piane",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA201D",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cà di Janzo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cambiaveto",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Oratorio di Sant'Antonio Abate",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Oro",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 75
+   },
+   {
+    "name": "Madonna della Neve",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 225
+   },
+   {
+    "name": "Alpe Selletto",
+    "it": null,
+    "kind": "place=locality",
+    "at": 285
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 61,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1210,
+  "t3m": 50,
+  "communes": [
+   "Alagna Valsesia"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.75,
+  "km1": 3.38,
+  "up": 375,
+  "up1": 286,
+  "timeMin": 171,
+  "emin": 1333,
+  "emax": 1550,
+  "e0": 1333,
+  "e1": 1521,
+  "src": "survey:CAI",
+  "id": "piedmont-ca-di-janzo-cambiaveto",
+  "slug": "cambiaveto-from-ca-di-janzo",
+  "area": "Cà di Janzo – Cambiaveto (Alagna Valsesia)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15854140,
+  "ref": "228",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio VCA228-VCA324 presso A. Cavurgo inf.",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA2280",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Balmuccia",
+   "parking": true
+  },
+  "dest": {
+   "name": "Colma",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella di San Rocco",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Ciresi Nigreri",
+    "it": null,
+    "kind": "place=locality",
+    "at": 145
+   },
+   {
+    "name": "Alpe Piovai",
+    "it": null,
+    "kind": "place=locality",
+    "at": 240
+   },
+   {
+    "name": "Forcella",
+    "it": null,
+    "kind": "place=locality",
+    "at": 270
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 98,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2830,
+  "t3m": 0,
+  "communes": [
+   "Balmuccia"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.66,
+  "km1": 2.83,
+  "up": 668,
+  "up1": 668,
+  "timeMin": 256,
+  "emin": 589,
+  "emax": 1257,
+  "e0": 589,
+  "e1": 1253,
+  "src": "survey:CAI",
+  "id": "piedmont-balmuccia-colma",
+  "slug": "colma-from-balmuccia",
+  "area": "Balmuccia – Colma (Balmuccia)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15051707,
+  "ref": "U89A",
+  "osmName": null,
+  "from_": null,
+  "to": "Venasca, località Quaglia, bivio CNAU89, CNAU89A",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAU89A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Venasca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Quaglia",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Maria Vergine Assunta",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "lanePct": 32,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Venasca"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.31,
+  "km1": 2.15,
+  "up": 254,
+  "up1": 254,
+  "timeMin": 114,
+  "emin": 560,
+  "emax": 815,
+  "e0": 560,
+  "e1": 815,
+  "src": "survey:CAI",
+  "id": "piedmont-venasca-quaglia",
+  "slug": "quaglia-from-venasca",
+  "area": "Venasca – Quaglia (Venasca)",
+  "valley": "Valle Maira",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 20768774,
+  "ref": "30",
+  "osmName": null,
+  "from_": null,
+  "to": "Lechey Damon",
+  "op": "Comune di Courmayeur",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Neyron",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lechey Damon",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 24,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 13,
+  "t2m": 3305,
+  "t3m": 0,
+  "communes": [
+   "Courmayeur"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.6,
+  "km1": 3.8,
+  "up": 418,
+  "up1": 372,
+  "timeMin": 191,
+  "emin": 1614,
+  "emax": 1986,
+  "e0": 1614,
+  "e1": 1937,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-neyron-lechey-damon",
+  "slug": "lechey-damon-from-neyron",
+  "area": "Neyron – Lechey Damon (Courmayeur)",
+  "valley": "Courmayeur – Mont Blanc",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 13329613,
+  "ref": "B02",
+  "osmName": null,
+  "from_": null,
+  "to": "Garessio, Colle di Prato Rotondo, bivio A40-B02-B03",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAB020",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Saint Gréé",
+   "parking": false
+  },
+  "dest": {
+   "name": "Colle di Prato Rotondo",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Colla di San Grato",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Viola",
+   "Garessio"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 12.38,
+  "km1": 6.19,
+  "up": 604,
+  "up1": 547,
+  "timeMin": 286,
+  "emin": 1017,
+  "emax": 1557,
+  "e0": 1017,
+  "e1": 1502,
+  "src": "survey:CAI",
+  "id": "piedmont-saint-gree-colle-di-prato-rotondo",
+  "slug": "colle-di-prato-rotondo-from-saint-gree",
+  "area": "Saint Gréé – Colle di Prato Rotondo (Viola)",
+  "valley": "Val Tanaro",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12246192,
+  "ref": "510",
+  "osmName": null,
+  "from_": null,
+  "to": "Forcella di Pradalunga",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA5100",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Albino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Forcella di Pradalunga",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Stalla di Cura",
+    "it": null,
+    "kind": "place=locality",
+    "at": 160
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 1280,
+  "t3m": 0,
+  "communes": [
+   "Albino",
+   "Pradalunga"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.52,
+  "km1": 4.76,
+  "up": 708,
+  "up1": 500,
+  "timeMin": 298,
+  "emin": 338,
+  "emax": 848,
+  "e0": 338,
+  "e1": 626,
+  "src": "survey:CAI",
+  "id": "lombardy-albino-forcella-di-pradalunga",
+  "slug": "forcella-di-pradalunga-from-albino",
+  "area": "Albino – Forcella di Pradalunga (Albino)",
+  "valley": "Val Cavallina",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 6580903,
+  "ref": "13",
+  "osmName": null,
+  "from_": null,
+  "to": "Rifugio Benevolo",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Thumel",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Gian Federico Benevolo",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Barmaverein",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 114
+   },
+   {
+    "name": "Lavassey",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 342
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 4,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 14,
+  "t2m": 2805,
+  "t3m": 70,
+  "communes": [
+   "Rhêmes-Notre-Dame"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.56,
+  "km1": 3.78,
+  "up": 363,
+  "up1": 363,
+  "timeMin": 173,
+  "emin": 1902,
+  "emax": 2275,
+  "e0": 1902,
+  "e1": 2275,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-le-thumel-rifugio-gian-federico-benevolo",
+  "slug": "rifugio-gian-federico-benevolo-from-le-thumel",
+  "area": "Le Thumel – Rifugio Gian Federico Benevolo (Rhêmes-Notre-Dame)",
+  "valley": "Valgrisenche – Rhêmes",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 19260939,
+  "ref": "D22",
+  "osmName": null,
+  "from_": null,
+  "to": "Pizzanco - Bivio D20",
+  "op": "Comune di Bognanco",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Camisanca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Oratorio di Sant' Uguccione",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cugnoli",
+    "it": null,
+    "kind": "place=locality",
+    "at": 30
+   },
+   {
+    "name": "San Martino",
+    "it": null,
+    "kind": "place=locality",
+    "at": 81
+   },
+   {
+    "name": "Oratorio di San Martino",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 81
+   },
+   {
+    "name": "Casa di Rambolone",
+    "it": null,
+    "kind": "place=locality",
+    "at": 108
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 23,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Bognanco"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.68,
+  "km1": 2.34,
+  "up": 464,
+  "up1": 327,
+  "timeMin": 183,
+  "emin": 847,
+  "emax": 1115,
+  "e0": 918,
+  "e1": 1115,
+  "src": "survey:CAI",
+  "id": "piedmont-camisanca-oratorio-di-sant-uguccione",
+  "slug": "oratorio-di-sant-uguccione-from-camisanca",
+  "area": "Camisanca – Oratorio di Sant' Uguccione (Bognanco)",
+  "valley": "Ossola",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 16682010,
+  "ref": "U85A",
+  "osmName": null,
+  "from_": null,
+  "to": "Valmala, Madonna Ervatti, bivio CNAU85-CNAU 85A",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAU85A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Madonna degli Arvatti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valmala",
+   "kind": "to-tag"
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 82,
+  "t2m": 335,
+  "t3m": 0,
+  "communes": [
+   "Busca",
+   "Melle"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.78,
+  "km1": 1.89,
+  "up": 132,
+  "up1": 100,
+  "timeMin": 78,
+  "emin": 1083,
+  "emax": 1191,
+  "e0": 1083,
+  "e1": 1148,
+  "src": "survey:CAI",
+  "id": "piedmont-madonna-degli-arvatti-valmala",
+  "slug": "valmala-from-madonna-degli-arvatti",
+  "area": "Madonna degli Arvatti – Valmala (Busca)",
+  "valley": "Valle Maira",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7554738,
+  "ref": "242",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 242-301, Santa Cristina",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON2420",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molino",
+   "parking": true
+  },
+  "dest": {
+   "name": "Monte di Santa Cristina",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pian di Céres",
+    "it": null,
+    "kind": "place=locality",
+    "at": 80
+   },
+   {
+    "name": "Cappella della Peste",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 90
+   },
+   {
+    "name": "Ladant",
+    "it": null,
+    "kind": "place=locality",
+    "at": 145
+   },
+   {
+    "name": "Colle Balance",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 275
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 2190,
+  "t3m": 0,
+  "communes": [
+   "Ceres"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.09,
+  "km1": 2.54,
+  "up": 593,
+  "up1": 573,
+  "timeMin": 228,
+  "emin": 725,
+  "emax": 1283,
+  "e0": 725,
+  "e1": 1283,
+  "src": "survey:CAI",
+  "id": "piedmont-molino-monte-di-santa-cristina",
+  "slug": "monte-di-santa-cristina-from-molino",
+  "area": "Molino – Monte di Santa Cristina (Ceres)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9077078,
+  "ref": "753",
+  "osmName": null,
+  "from_": null,
+  "to": "San Marco di Cellio",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA7530",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cereto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Oratorio di San Marco",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cerchiera",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 52
+   },
+   {
+    "name": "Casa Resegotti",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 134
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 89,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 14,
+  "t2m": 1440,
+  "t3m": 0,
+  "communes": [
+   "Valduggia",
+   "Cellio con Breia"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.29,
+  "km1": 2.15,
+  "up": 243,
+  "up1": 231,
+  "timeMin": 110,
+  "emin": 453,
+  "emax": 675,
+  "e0": 453,
+  "e1": 675,
+  "src": "survey:CAI",
+  "id": "piedmont-cereto-oratorio-di-san-marco",
+  "slug": "oratorio-di-san-marco-from-cereto",
+  "area": "Cereto – Oratorio di San Marco (Valduggia)",
+  "valley": "Lago d'Orta",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14910362,
+  "ref": "325",
+  "osmName": null,
+  "from_": null,
+  "to": "Monte Pesora",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ceppo Rosso",
+   "parking": false
+  },
+  "dest": {
+   "name": "Savino Giordano",
+   "kind": "historic=memorial",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella di San Michele",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 8,
+  "t2m": 2170,
+  "t3m": 0,
+  "communes": [
+   "Canzo",
+   "Pusiano"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.79,
+  "km1": 2.4,
+  "up": 661,
+  "up1": 661,
+  "timeMin": 248,
+  "emin": 446,
+  "emax": 1107,
+  "e0": 446,
+  "e1": 1107,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-ceppo-rosso-savino-giordano",
+  "slug": "savino-giordano-from-ceppo-rosso",
+  "area": "Ceppo Rosso – Savino Giordano (Canzo)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020010",
+    "name": "LAGO DEL SEGRINO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 17490077,
+  "ref": "419A",
+  "osmName": null,
+  "from_": null,
+  "to": "Pian di Rossa bivio 419",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETON419A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Case Roseto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piandirossa",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 37,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Corio"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.73,
+  "km1": 1.36,
+  "up": 335,
+  "up1": 335,
+  "timeMin": 128,
+  "emin": 939,
+  "emax": 1283,
+  "e0": 939,
+  "e1": 1283,
+  "src": "survey:CAI",
+  "id": "piedmont-case-roseto-piandirossa",
+  "slug": "piandirossa-from-case-roseto",
+  "area": "Case Roseto – Piandirossa (Corio)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14601218,
+  "ref": "14C",
+  "osmName": null,
+  "from_": null,
+  "to": "Lago di San Grato",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bois de Grillet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chapelle de Saint-Grat",
+   "kind": "historic=wayside_shrine",
+   "it": "Cappella di Saint-Grat"
+  },
+  "via": [
+   {
+    "name": "Revera Alta",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 104
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 4,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 3040,
+  "t3m": 0,
+  "communes": [
+   "Valgrisenche"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.57,
+  "km1": 4.79,
+  "up": 571,
+  "up1": 524,
+  "timeMin": 254,
+  "emin": 1980,
+  "emax": 2493,
+  "e0": 1980,
+  "e1": 2462,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-bois-de-grillet-chapelle-de-saint-grat",
+  "slug": "chapelle-de-saint-grat-from-bois-de-grillet",
+  "area": "Bois de Grillet – Chapelle de Saint-Grat (Valgrisenche)",
+  "valley": "Valgrisenche – Rhêmes",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15098537,
+  "ref": "Q01",
+  "osmName": "Castinic",
+  "from_": null,
+  "to": "Bossico",
+  "op": "Comune di Bossico",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sovere",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bossico",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 6,
+  "mainm": 140,
+  "trackPct": 43,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Sovere",
+   "Bossico"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.14,
+  "km1": 2.07,
+  "up": 358,
+  "up1": 358,
+  "timeMin": 146,
+  "emin": 453,
+  "emax": 811,
+  "e0": 453,
+  "e1": 811,
+  "src": "survey:CAI",
+  "id": "lombardy-sovere-bossico",
+  "slug": "bossico-from-sovere",
+  "area": "Sovere – Bossico (Sovere)",
+  "valley": "Lake Iseo",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14591570,
+  "ref": "T02",
+  "osmName": null,
+  "from_": null,
+  "to": "Colle del Birrone, bivio CNAT02, CNST23, CNAU02, CNAU35",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAT020",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pagliero",
+   "parking": true
+  },
+  "dest": {
+   "name": "Colle Birrone",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "San Giovanni Battista",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Paschero",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 15
+   },
+   {
+    "name": "Sasia",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 21
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 56,
+  "t2m": 1750,
+  "t3m": 0,
+  "communes": [
+   "San Damiano Macra"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 10.73,
+  "km1": 5.37,
+  "up": 763,
+  "up1": 722,
+  "timeMin": 325,
+  "emin": 1017,
+  "emax": 1727,
+  "e0": 1017,
+  "e1": 1693,
+  "src": "survey:CAI",
+  "id": "piedmont-pagliero-colle-birrone",
+  "slug": "colle-birrone-from-pagliero",
+  "area": "Pagliero – Colle Birrone (San Damiano Macra)",
+  "valley": "Valle Po – Varaita",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7541644,
+  "ref": "304",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 303-304, Cuccetta",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON3040",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mottera",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Mulere",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "San Bartolomeo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Il Crest",
+    "it": null,
+    "kind": "place=locality",
+    "at": 100
+   },
+   {
+    "name": "Cappella della Consolata",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 160
+   },
+   {
+    "name": "Missirola",
+    "it": null,
+    "kind": "place=locality",
+    "at": 160
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 83,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 2815,
+  "t3m": 0,
+  "communes": [
+   "Chialamberto"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.88,
+  "km1": 2.94,
+  "up": 613,
+  "up1": 541,
+  "timeMin": 240,
+  "emin": 922,
+  "emax": 1467,
+  "e0": 925,
+  "e1": 1388,
+  "src": "survey:CAI",
+  "id": "piedmont-mottera-le-mulere",
+  "slug": "le-mulere-from-mottera",
+  "area": "Mottera – Le Mulere (Chialamberto)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9485351,
+  "ref": "B23A",
+  "osmName": "B23a - Borgone - Alpe Laveggio",
+  "from_": null,
+  "to": "Alpe Laveggio bivio B23",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVBAB23A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Borgone",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alpe Laveggio",
+   "kind": "building",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Piana di Borgone",
+    "it": null,
+    "kind": "place=locality",
+    "at": 100
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 6,
+  "t2m": 1910,
+  "t3m": 0,
+  "communes": [
+   "Ceppo Morelli"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.52,
+  "km1": 2.26,
+  "up": 669,
+  "up1": 648,
+  "timeMin": 248,
+  "emin": 718,
+  "emax": 1370,
+  "e0": 739,
+  "e1": 1370,
+  "src": "survey:CAI",
+  "id": "piedmont-borgone-alpe-laveggio",
+  "slug": "alpe-laveggio-from-borgone",
+  "area": "Borgone – Alpe Laveggio (Ceppo Morelli)",
+  "valley": "Macugnaga – Valle Anzasca",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15921990,
+  "ref": "628",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 628-629, Alpe Taponi",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Camasco",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alpe Taponi",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 86,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2975,
+  "t3m": 0,
+  "communes": [
+   "Varallo"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.22,
+  "km1": 3.61,
+  "up": 629,
+  "up1": 324,
+  "timeMin": 255,
+  "emin": 755,
+  "emax": 1079,
+  "e0": 755,
+  "e1": 773,
+  "src": "survey:CAI",
+  "id": "piedmont-camasco-alpe-taponi",
+  "slug": "alpe-taponi-from-camasco",
+  "area": "Camasco – Alpe Taponi (Varallo)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 16663414,
+  "ref": "P42B",
+  "osmName": null,
+  "from_": null,
+  "to": "Argentera, Gias delle Lose",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAP42B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Argentera",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gias delle Lose",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 78,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 68,
+  "t2m": 1105,
+  "t3m": 0,
+  "communes": [
+   "Argentera"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.4,
+  "km1": 3.7,
+  "up": 592,
+  "up1": 573,
+  "timeMin": 245,
+  "emin": 1702,
+  "emax": 2278,
+  "e0": 1705,
+  "e1": 2259,
+  "src": "survey:CAI",
+  "id": "piedmont-argentera-gias-delle-lose",
+  "slug": "gias-delle-lose-from-argentera",
+  "area": "Argentera – Gias delle Lose (Argentera)",
+  "valley": "Valle Stura",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11221393,
+  "ref": "XF2",
+  "osmName": null,
+  "from_": null,
+  "to": "Cioina di fuori strada provinciale quota 1000 mt",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lor dul vin",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cioina di Fuori",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1620,
+  "t3m": 0,
+  "communes": [
+   "Trasquera"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.24,
+  "km1": 1.62,
+  "up": 279,
+  "up1": 279,
+  "timeMin": 113,
+  "emin": 720,
+  "emax": 998,
+  "e0": 720,
+  "e1": 998,
+  "src": "survey:CAI",
+  "id": "piedmont-lor-dul-vin-cioina-di-fuori",
+  "slug": "cioina-di-fuori-from-lor-dul-vin",
+  "area": "Lor dul vin – Cioina di Fuori (Trasquera)",
+  "valley": "Ossola",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11124594,
+  "ref": "S09",
+  "osmName": "S09 Bivio S11 sopra Socraggio - Bocchetta del Tondone",
+  "from_": null,
+  "to": "Bocchetta del Tondone bivio R36 (m 1182)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVBAS090",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazzola",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bocchetta del Tondone",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Il Mottone",
+    "it": null,
+    "kind": "place=locality",
+    "at": 30
+   },
+   {
+    "name": "Aurasco/Voiasc",
+    "it": null,
+    "kind": "place=locality",
+    "at": 40
+   },
+   {
+    "name": "Voja",
+    "it": null,
+    "kind": "place=locality",
+    "at": 52
+   },
+   {
+    "name": "Monti Sommalemna",
+    "it": null,
+    "kind": "place=locality",
+    "at": 70
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 87,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2185,
+  "t3m": 0,
+  "communes": [
+   "Cannobio"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 8.11,
+  "km1": 4.05,
+  "up": 713,
+  "up1": 672,
+  "timeMin": 289,
+  "emin": 550,
+  "emax": 1188,
+  "e0": 550,
+  "e1": 1188,
+  "src": "survey:CAI",
+  "id": "piedmont-piazzola-bocchetta-del-tondone",
+  "slug": "bocchetta-del-tondone-from-piazzola",
+  "area": "Piazzola – Bocchetta del Tondone (Cannobio)",
+  "valley": "Valle Vigezzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14615830,
+  "ref": "L32B",
+  "osmName": null,
+  "from_": null,
+  "to": "Robilante, bivio CNAL32, CNAL32B",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAL32B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Tetto Sales",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pilone Arnostia",
+   "kind": "historic=wayside_shrine",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Tetto Codinet",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 15
+   },
+   {
+    "name": "Tetto Ghigo",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 20
+   },
+   {
+    "name": "Tetto Giulia Soprano",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 57
+   },
+   {
+    "name": "Tetto Patacina",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 61
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 59,
+  "lanePct": 32,
+  "mainm": 0,
+  "trackPct": 30,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Roccavione"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.48,
+  "km1": 1.74,
+  "up": 176,
+  "up1": 176,
+  "timeMin": 82,
+  "emin": 650,
+  "emax": 827,
+  "e0": 650,
+  "e1": 827,
+  "src": "survey:CAI",
+  "id": "piedmont-tetto-sales-pilone-arnostia",
+  "slug": "pilone-arnostia-from-tetto-sales",
+  "area": "Tetto Sales – Pilone Arnostia (Roccavione)",
+  "valley": "Valle Vermenagna",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7630197,
+  "ref": "539",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 539-565, Molè",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETOS5390",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Case Comba",
+   "parking": false
+  },
+  "dest": {
+   "name": "Molè",
+   "kind": "to-tag"
+  },
+  "via": [
+   {
+    "name": "Lorano",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 50
+   },
+   {
+    "name": "Falcemagna",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 260
+   },
+   {
+    "name": "Case Trucco",
+    "it": null,
+    "kind": "place=locality",
+    "at": 370
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 61,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 2775,
+  "t3m": 0,
+  "communes": [
+   "Chianocco",
+   "Bussoleno"
+  ],
+  "region": "Piemonte",
+  "parks": [
+   "Oasi xerotermiche della Val di Susa - Orrido di Chianocco",
+   "Riserva Naturale dell'Orrido di Foresto"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 14.39,
+  "km1": 7.2,
+  "up": 790,
+  "up1": 292,
+  "timeMin": 361,
+  "emin": 713,
+  "emax": 964,
+  "e0": 938,
+  "e1": 737,
+  "src": "survey:CAI",
+  "id": "piedmont-case-comba-mole",
+  "slug": "mole-from-case-comba",
+  "area": "Case Comba – Molè (Chianocco)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [
+   "orrido-chianocco",
+   "orrido-foresto"
+  ],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 13649928,
+  "ref": "422",
+  "osmName": null,
+  "from_": null,
+  "to": "Colle Bione, bivio TOS435-TOS422-TOS505",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS4220",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Grangetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col Bione",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Merlo",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 34
+   },
+   {
+    "name": "Girodera",
+    "it": null,
+    "kind": "place=locality",
+    "at": 98
+   },
+   {
+    "name": "Prese Merlo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 106
+   },
+   {
+    "name": "Cappella Madonna della Neve",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 138
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 22,
+  "mainm": 0,
+  "trackPct": 5,
+  "t2m": 1255,
+  "t3m": 0,
+  "communes": [
+   "Coazze"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.36,
+  "km1": 2.18,
+  "up": 296,
+  "up1": 283,
+  "timeMin": 127,
+  "emin": 1153,
+  "emax": 1433,
+  "e0": 1162,
+  "e1": 1426,
+  "src": "survey:CAI",
+  "id": "piedmont-grangetta-col-bione",
+  "slug": "col-bione-from-grangetta",
+  "area": "Grangetta – Col Bione (Coazze)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 13703789,
+  "ref": "815",
+  "osmName": null,
+  "from_": null,
+  "to": "Exilles, Alpe Margheria inferiore, bivio TOS815-TOS821",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS8150",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Deveys",
+   "parking": false
+  },
+  "dest": {
+   "name": "Margheria Inferiore",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella dei Santi Biagio e Pietro",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 18
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 61,
+  "lanePct": 42,
+  "mainm": 0,
+  "trackPct": 2,
+  "t2m": 395,
+  "t3m": 0,
+  "communes": [
+   "Exilles"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.53,
+  "km1": 1.26,
+  "up": 231,
+  "up1": 231,
+  "timeMin": 93,
+  "emin": 1003,
+  "emax": 1234,
+  "e0": 1003,
+  "e1": 1234,
+  "src": "survey:CAI",
+  "id": "piedmont-deveys-margheria-inferiore",
+  "slug": "margheria-inferiore-from-deveys",
+  "area": "Deveys – Margheria Inferiore (Exilles)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14606089,
+  "ref": "1",
+  "osmName": "Oyace - Valpelline",
+  "from_": null,
+  "to": "Thoules",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Toules-Dessous",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Treysou",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 61,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 36,
+  "t2m": 435,
+  "t3m": 0,
+  "communes": [
+   "Valpelline",
+   "Oyace"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.06,
+  "km1": 3.03,
+  "up": 528,
+  "up1": 384,
+  "timeMin": 214,
+  "emin": 1063,
+  "emax": 1449,
+  "e0": 1063,
+  "e1": 1300,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-toules-dessous-le-treysou",
+  "slug": "le-treysou-from-toules-dessous",
+  "area": "Toules-Dessous – Le Treysou (Valpelline)",
+  "valley": "Valpelline – Ollomont",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15901825,
+  "ref": "382",
+  "osmName": null,
+  "from_": null,
+  "to": "Le Teste",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA3820",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fervento di Sopra",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alpe le Teste",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Addolorata",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 16
+   },
+   {
+    "name": "Madonna di Oropa",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 16
+   },
+   {
+    "name": "Alpe Pisse",
+    "it": null,
+    "kind": "place=locality",
+    "at": 108
+   },
+   {
+    "name": "Alpe Becco",
+    "it": null,
+    "kind": "place=locality",
+    "at": 176
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2935,
+  "t3m": 0,
+  "communes": [
+   "Boccioleto"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.06,
+  "km1": 3.03,
+  "up": 642,
+  "up1": 614,
+  "timeMin": 251,
+  "emin": 828,
+  "emax": 1417,
+  "e0": 828,
+  "e1": 1417,
+  "src": "survey:CAI",
+  "id": "piedmont-fervento-di-sopra-alpe-le-teste",
+  "slug": "alpe-le-teste-from-fervento-di-sopra",
+  "area": "Fervento di Sopra – Alpe le Teste (Boccioleto)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 1554624,
+  "ref": "526",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo di Pradaccio",
+  "op": "Club Alpino Italiano Bergamo",
+  "off": "cai/rei",
+  "rei": "DBGA5260",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chignolo d'Oneta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Pradaccio",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Bartolomeo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Botta",
+    "it": null,
+    "kind": "place=locality",
+    "at": 12
+   },
+   {
+    "name": "Bivacco Plana",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 204
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 31,
+  "t2m": 2085,
+  "t3m": 0,
+  "communes": [
+   "Oneta"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.7,
+  "km1": 3.85,
+  "up": 724,
+  "up1": 684,
+  "timeMin": 289,
+  "emin": 830,
+  "emax": 1485,
+  "e0": 830,
+  "e1": 1485,
+  "src": "survey:CAI",
+  "id": "lombardy-chignolo-d-oneta-passo-di-pradaccio",
+  "slug": "passo-di-pradaccio-from-chignolo-d-oneta",
+  "area": "Chignolo d'Oneta – Passo di Pradaccio (Oneta)",
+  "valley": "Val Serina",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15907508,
+  "ref": "507",
+  "osmName": null,
+  "from_": null,
+  "to": "Madonna del Balmone",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA5070",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cadiano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Madonna del Balmone",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sant'Antonio Abate",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Scarpioi",
+    "it": null,
+    "kind": "place=locality",
+    "at": 28
+   },
+   {
+    "name": "Alpe Giavinai",
+    "it": null,
+    "kind": "place=locality",
+    "at": 100
+   },
+   {
+    "name": "Sassello",
+    "it": null,
+    "kind": "place=locality",
+    "at": 180
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 68,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1795,
+  "t3m": 0,
+  "communes": [
+   "Cervatto"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.61,
+  "km1": 2.31,
+  "up": 381,
+  "up1": 362,
+  "timeMin": 157,
+  "emin": 1027,
+  "emax": 1371,
+  "e0": 1027,
+  "e1": 1371,
+  "src": "survey:CAI",
+  "id": "piedmont-cadiano-madonna-del-balmone",
+  "slug": "madonna-del-balmone-from-cadiano",
+  "area": "Cadiano – Madonna del Balmone (Cervatto)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7565136,
+  "ref": "204C",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 201-204C, Laghi di Sumiana",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON204C",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bogliano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago di Sumiana superiore",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Villa",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 90
+   },
+   {
+    "name": "Lago di Sumiana inferiore",
+    "it": null,
+    "kind": "natural=water",
+    "at": 402
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 77,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Mezzenile"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.85,
+  "km1": 4.92,
+  "up": 495,
+  "up1": 429,
+  "timeMin": 232,
+  "emin": 821,
+  "emax": 1250,
+  "e0": 821,
+  "e1": 1184,
+  "src": "survey:CAI",
+  "id": "piedmont-bogliano-lago-di-sumiana-superiore",
+  "slug": "lago-di-sumiana-superiore-from-bogliano",
+  "area": "Bogliano – Lago di Sumiana superiore (Mezzenile)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15883401,
+  "ref": "285",
+  "osmName": null,
+  "from_": null,
+  "to": "Alpe Vallé",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA2850",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Grampa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Alpe Vallè",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Santa Margherita",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 18
+   },
+   {
+    "name": "Maria Vergine",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 42
+   },
+   {
+    "name": "Grande Madre",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 64
+   },
+   {
+    "name": "Casera Nuova",
+    "it": null,
+    "kind": "place=locality",
+    "at": 130
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 69,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1915,
+  "t3m": 0,
+  "communes": [
+   "Mollia"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.41,
+  "km1": 2.21,
+  "up": 762,
+  "up1": 762,
+  "timeMin": 277,
+  "emin": 961,
+  "emax": 1723,
+  "e0": 961,
+  "e1": 1723,
+  "src": "survey:CAI",
+  "id": "piedmont-grampa-alpe-valle",
+  "slug": "alpe-valle-from-grampa",
+  "area": "Grampa – Alpe Vallè (Mollia)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15902161,
+  "ref": "378",
+  "osmName": null,
+  "from_": null,
+  "to": "Alpe Selletto",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA3780",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fervento di Sopra",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alpe Selletto",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Alpe Rogo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 244
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 84,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 2105,
+  "t3m": 0,
+  "communes": [
+   "Boccioleto"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.74,
+  "km1": 2.37,
+  "up": 581,
+  "up1": 581,
+  "timeMin": 222,
+  "emin": 785,
+  "emax": 1371,
+  "e0": 790,
+  "e1": 1371,
+  "src": "survey:CAI",
+  "id": "piedmont-fervento-di-sopra-alpe-selletto",
+  "slug": "alpe-selletto-from-fervento-di-sopra",
+  "area": "Fervento di Sopra – Alpe Selletto (Boccioleto)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14575726,
+  "ref": "14A",
+  "osmName": null,
+  "from_": null,
+  "to": "Arpy",
+  "op": "Comune di Morgex",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Kiriaz",
+   "parking": false
+  },
+  "dest": {
+   "name": "Arpy",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 78,
+  "lanePct": 17,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Morgex"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.17,
+  "km1": 2.08,
+  "up": 277,
+  "up1": 267,
+  "timeMin": 120,
+  "emin": 1433,
+  "emax": 1694,
+  "e0": 1433,
+  "e1": 1692,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-kiriaz-arpy",
+  "slug": "arpy-from-kiriaz",
+  "area": "Kiriaz – Arpy (Morgex)",
+  "valley": "Courmayeur – Mont Blanc",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 16569627,
+  "ref": "765",
+  "osmName": null,
+  "from_": null,
+  "to": "Eclause, bivio TOS765-TOS740",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS7650",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Salbertrand",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cappella di San Pancrazio",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella di San Luigi",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 9
+   },
+   {
+    "name": "lou Turi",
+    "it": null,
+    "kind": "place=locality",
+    "at": 57
+   },
+   {
+    "name": "lou Shán 'd l'Arshë",
+    "it": null,
+    "kind": "place=locality",
+    "at": 138
+   },
+   {
+    "name": "Eclause",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 189
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 28,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1535,
+  "t3m": 0,
+  "communes": [
+   "Salbertrand"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.28,
+  "km1": 2.14,
+  "up": 347,
+  "up1": 347,
+  "timeMin": 143,
+  "emin": 1037,
+  "emax": 1391,
+  "e0": 1038,
+  "e1": 1391,
+  "src": "survey:CAI",
+  "id": "piedmont-salbertrand-cappella-di-san-pancrazio",
+  "slug": "cappella-di-san-pancrazio-from-salbertrand",
+  "area": "Salbertrand – Cappella di San Pancrazio (Salbertrand)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 3872815,
+  "ref": "228",
+  "osmName": "Sentiero di Bombolone - Aguina",
+  "from_": null,
+  "to": "Malga Aguina",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Nembre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Malga Aguina",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pozza del Prefond",
+    "it": null,
+    "kind": "natural=water",
+    "at": 192
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 62,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Zone"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.69,
+  "km1": 3.85,
+  "up": 491,
+  "up1": 478,
+  "timeMin": 215,
+  "emin": 707,
+  "emax": 1179,
+  "e0": 707,
+  "e1": 1174,
+  "src": "survey:CAI;REL",
+  "id": "lombardy-nembre-malga-aguina",
+  "slug": "malga-aguina-from-nembre",
+  "area": "Nembre – Malga Aguina (Zone)",
+  "valley": "Lake Iseo",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11252193,
+  "ref": "E09A",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio E09-E09A, Molinetto",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EBIAE09A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Andorno Micca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Molinetto",
+   "kind": "to-tag"
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Andorno Micca"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.61,
+  "km1": 1.3,
+  "up": 35,
+  "up1": 35,
+  "timeMin": 45,
+  "emin": 568,
+  "emax": 608,
+  "e0": 568,
+  "e1": 608,
+  "src": "survey:CAI",
+  "id": "piedmont-andorno-micca-molinetto",
+  "slug": "molinetto-from-andorno-micca",
+  "area": "Andorno Micca – Molinetto (Andorno Micca)",
+  "valley": "Biella valleys",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11250213,
+  "ref": "E04",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio E04-E05-E07, Oneglie",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EBIAE040",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sagliano Micca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Oratorio di Sant'Andrea",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Oratorio della Trinità",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Oneglie",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 102
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 23,
+  "mainm": 0,
+  "trackPct": 71,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Miagliano",
+   "Sagliano Micca"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.92,
+  "km1": 1.46,
+  "up": 225,
+  "up1": 225,
+  "timeMin": 94,
+  "emin": 555,
+  "emax": 780,
+  "e0": 555,
+  "e1": 780,
+  "src": "survey:CAI",
+  "id": "piedmont-sagliano-micca-oratorio-di-sant-andrea",
+  "slug": "oratorio-di-sant-andrea-from-sagliano-micca",
+  "area": "Sagliano Micca – Oratorio di Sant'Andrea (Miagliano)",
+  "valley": "Biella valleys",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15421363,
+  "ref": "P02B",
+  "osmName": null,
+  "from_": null,
+  "to": "Demonte, borgata Saret, bivio CNAP02, CNAP02B",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAP02B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cornaletto Sottano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Saret",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "San Giuseppe",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 42
+   },
+   {
+    "name": "Cornaletto Soprano",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 44
+   },
+   {
+    "name": "Cascata del Piscias",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 104
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 66,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 10,
+  "t3m": 0,
+  "communes": [
+   "Demonte"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.84,
+  "km1": 2.42,
+  "up": 291,
+  "up1": 223,
+  "timeMin": 129,
+  "emin": 828,
+  "emax": 1013,
+  "e0": 828,
+  "e1": 983,
+  "src": "survey:CAI",
+  "id": "piedmont-cornaletto-sottano-saret",
+  "slug": "saret-from-cornaletto-sottano",
+  "area": "Cornaletto Sottano – Saret (Demonte)",
+  "valley": "Valle Gesso – Marittime",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 18667012,
+  "ref": "887",
+  "osmName": null,
+  "from_": null,
+  "to": "Ossino",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DCOA8870",
+  "sc": "E",
+  "network": null,
+  "loop": false,
+  "start": {
+   "name": "Mugnano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ossino",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Eremo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 130
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 15,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Tremezzina"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.45,
+  "km1": 2.23,
+  "up": 675,
+  "up1": 675,
+  "timeMin": 250,
+  "emin": 296,
+  "emax": 973,
+  "e0": 296,
+  "e1": 973,
+  "src": "survey:CAI",
+  "id": "lombardy-mugnano-ossino",
+  "slug": "ossino-from-mugnano",
+  "area": "Mugnano – Ossino (Tremezzina)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7563076,
+  "ref": "206",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 205-206, Orgeri",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "ETON2060",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Goletto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Orgeri",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella di Giardino",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 135
+   },
+   {
+    "name": "Sart",
+    "it": null,
+    "kind": "place=locality",
+    "at": 195
+   },
+   {
+    "name": "Baudé",
+    "it": null,
+    "kind": "place=locality",
+    "at": 235
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 18,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 80,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Mezzenile"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.35,
+  "km1": 3.17,
+  "up": 492,
+  "up1": 492,
+  "timeMin": 205,
+  "emin": 885,
+  "emax": 1384,
+  "e0": 885,
+  "e1": 1384,
+  "src": "survey:CAI",
+  "id": "piedmont-goletto-orgeri",
+  "slug": "orgeri-from-goletto",
+  "area": "Goletto – Orgeri (Mezzenile)",
+  "valley": "Valli di Lanzo",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15919613,
+  "ref": "617",
+  "osmName": null,
+  "from_": null,
+  "to": "Pozzallo",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA6170",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pozzallo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Case Sparse sopra il Sacro Monte",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Verzimo",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 104
+   },
+   {
+    "name": "Madonna",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 108
+   },
+   {
+    "name": "Oratorio di San Rocco",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 216
+   },
+   {
+    "name": "Cappella \"Dal Bun Port\"",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 264
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 75,
+  "lanePct": 37,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1460,
+  "t3m": 0,
+  "communes": [
+   "Varallo"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.7,
+  "km1": 3.35,
+  "up": 334,
+  "up1": 191,
+  "timeMin": 157,
+  "emin": 637,
+  "emax": 799,
+  "e0": 637,
+  "e1": 685,
+  "src": "survey:CAI",
+  "id": "piedmont-pozzallo-case-sparse-sopra-il-sacro-monte",
+  "slug": "case-sparse-sopra-il-sacro-monte-from-pozzallo",
+  "area": "Pozzallo – Case Sparse sopra il Sacro Monte (Varallo)",
+  "valley": "Valsesia",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14553053,
+  "ref": "12",
+  "osmName": null,
+  "from_": null,
+  "to": "Alpe Loe (Or)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vetan Dessous",
+   "parking": true
+  },
+  "dest": {
+   "name": "Loé",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Granzettaz",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 39
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 3,
+  "mainm": 45,
+  "trackPct": 38,
+  "t2m": 2245,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pierre"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.68,
+  "km1": 3.84,
+  "up": 326,
+  "up1": 307,
+  "timeMin": 167,
+  "emin": 1695,
+  "emax": 1986,
+  "e0": 1695,
+  "e1": 1986,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-vetan-dessous-loe",
+  "slug": "loe-from-vetan-dessous",
+  "area": "Vetan Dessous – Loé (Saint-Pierre)",
+  "valley": "Aosta – Plaine",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12714927,
+  "ref": "538",
+  "osmName": null,
+  "from_": null,
+  "to": "Fobello, Alpe La Res, bivio VCA538-VCA52",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EVCA5380",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Magneronco",
+   "parking": false
+  },
+  "dest": {
+   "name": "Madre della divina Grazia",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cappella della Regina degli Angeli",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 0
+   },
+   {
+    "name": "Roncaccio Inferiore",
+    "it": "Roncaccio Inferiore",
+    "kind": "place=locality",
+    "at": 40
+   },
+   {
+    "name": "Rifugio Obru Huusch",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 88
+   },
+   {
+    "name": "Alpe Res",
+    "it": null,
+    "kind": "place=locality",
+    "at": 256
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 87,
+  "lanePct": 0,
+  "mainm": 20,
+  "trackPct": 0,
+  "t2m": 2760,
+  "t3m": 0,
+  "communes": [
+   "Rimella",
+   "Fobello"
+  ],
+  "region": "Piemonte",
+  "parks": [
+   "Parco naturale dell'Alta Val Sesia e dell'Alta Val Strona"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.55,
+  "km1": 2.77,
+  "up": 510,
+  "up1": 419,
+  "timeMin": 205,
+  "emin": 1045,
+  "emax": 1427,
+  "e0": 1099,
+  "e1": 1419,
+  "src": "survey:CAI",
+  "id": "piedmont-magneronco-madre-della-divina-grazia",
+  "slug": "madre-della-divina-grazia-from-magneronco",
+  "area": "Magneronco – Madre della divina Grazia (Rimella)",
+  "valley": "Valsesia",
+  "parkKeys": [
+   "alta-valsesia"
+  ],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14598012,
+  "ref": "17",
+  "osmName": null,
+  "from_": null,
+  "to": "Mont Paglietta",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Éternod-Dessus",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Paglietta",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Alpe Barasson",
+    "it": null,
+    "kind": "building",
+    "at": 96
+   },
+   {
+    "name": "Barasson",
+    "it": null,
+    "kind": "place=locality",
+    "at": 102
+   },
+   {
+    "name": "Le Crétoux",
+    "it": null,
+    "kind": "place=locality",
+    "at": 174
+   },
+   {
+    "name": "Paglietta",
+    "it": null,
+    "kind": "place=locality",
+    "at": 300
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 17,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 19,
+  "t2m": 3430,
+  "t3m": 0,
+  "communes": [
+   "Étroubles"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.77,
+  "km1": 4.88,
+  "up": 794,
+  "up1": 794,
+  "timeMin": 327,
+  "emin": 1653,
+  "emax": 2451,
+  "e0": 1653,
+  "e1": 2445,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-eternod-dessus-monte-paglietta",
+  "slug": "monte-paglietta-from-eternod-dessus",
+  "area": "Éternod-Dessus – Monte Paglietta (Étroubles)",
+  "valley": "Valpelline – Ollomont",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14597830,
+  "ref": "38",
+  "osmName": null,
+  "from_": null,
+  "to": "Trou des Romains",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Villair Damon",
+   "parking": false
+  },
+  "dest": {
+   "name": "Trou des Romains",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Raffort",
+    "it": null,
+    "kind": "place=locality",
+    "at": 44
+   },
+   {
+    "name": "Trappa",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 140
+   },
+   {
+    "name": "Val Sapin",
+    "it": null,
+    "kind": "place=locality",
+    "at": 192
+   },
+   {
+    "name": "Tsapy",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 208
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 56,
+  "t2m": 415,
+  "t3m": 0,
+  "communes": [
+   "Courmayeur"
+  ],
+  "region": "Valle d'Aosta / Vallée d'Aoste",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.59,
+  "km1": 2.79,
+  "up": 385,
+  "up1": 385,
+  "timeMin": 165,
+  "emin": 1312,
+  "emax": 1697,
+  "e0": 1312,
+  "e1": 1697,
+  "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
+  "id": "aosta-villair-damon-trou-des-romains",
+  "slug": "trou-des-romains-from-villair-damon",
+  "area": "Villair Damon – Trou des Romains (Courmayeur)",
+  "valley": "Courmayeur – Mont Blanc",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 13653518,
+  "ref": "505A",
+  "osmName": null,
+  "from_": null,
+  "to": "Località Couloumbata, bivio TOS505-TOS505A",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS505A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Maisonetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Couloumbata",
+   "kind": "to-tag"
+  },
+  "via": [
+   {
+    "name": "Case Mattone",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 65
+   },
+   {
+    "name": "Case Rossetto",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 79
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 84,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 7,
+  "t2m": 1305,
+  "t3m": 0,
+  "communes": [
+   "Sant'Antonino di Susa"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.18,
+  "km1": 1.59,
+  "up": 299,
+  "up1": 288,
+  "timeMin": 120,
+  "emin": 404,
+  "emax": 693,
+  "e0": 404,
+  "e1": 682,
+  "src": "survey:CAI",
+  "id": "piedmont-maisonetta-couloumbata",
+  "slug": "couloumbata-from-maisonetta",
+  "area": "Maisonetta – Couloumbata (Sant'Antonino di Susa)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11653713,
+  "ref": null,
+  "osmName": "Sentiero dei Pascoli",
+  "from_": null,
+  "to": "Panoramico",
+  "op": "Comune di Roncola",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Baita Curtafe",
+   "parking": false
+  },
+  "dest": {
+   "name": "Roncola Alta",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Curtafè",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 84
+   },
+   {
+    "name": "Ruch",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 126
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 46,
+  "t2m": 375,
+  "t3m": 0,
+  "communes": [
+   "Roncola"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.21,
+  "km1": 2.6,
+  "up": 272,
+  "up1": 160,
+  "timeMin": 126,
+  "emin": 925,
+  "emax": 1085,
+  "e0": 925,
+  "e1": 964,
+  "src": null,
+  "id": "lombardy-baita-curtafe-roncola-alta",
+  "slug": "roncola-alta-from-baita-curtafe",
+  "area": "Baita Curtafe – Roncola Alta (Roncola)",
+  "valley": "Valle Imagna",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12304164,
+  "ref": "733",
+  "osmName": "Sentiero dei Fiori",
+  "from_": null,
+  "to": "Case del Monte (incrocio 707)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA7330",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Gregorio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Case del Monte",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 2,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Predore",
+   "Tavernola Bergamasca"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.33,
+  "km1": 2.67,
+  "up": 417,
+  "up1": 342,
+  "timeMin": 173,
+  "emin": 343,
+  "emax": 669,
+  "e0": 343,
+  "e1": 603,
+  "src": "survey:CAI",
+  "id": "lombardy-san-gregorio-case-del-monte",
+  "slug": "case-del-monte-from-san-gregorio",
+  "area": "San Gregorio – Case del Monte (Predore)",
+  "valley": "Lake Iseo",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 4651599,
+  "ref": "716",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio 601-713-716, Colletto Pourachet",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ETOS7160",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pierremenaud",
+   "parking": false
+  },
+  "dest": {
+   "name": "Colletto Pourachet",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Vazon",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 50
+   },
+   {
+    "name": "Cotolivier",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 190
+   },
+   {
+    "name": "Madonna del Cotolivier",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 190
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 59,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 1340,
+  "t3m": 0,
+  "communes": [
+   "Oulx",
+   "Cesana Torinese"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.72,
+  "km1": 3.86,
+  "up": 597,
+  "up1": 555,
+  "timeMin": 249,
+  "emin": 1537,
+  "emax": 2092,
+  "e0": 1537,
+  "e1": 2049,
+  "src": "survey:CAI",
+  "id": "piedmont-pierremenaud-colletto-pourachet",
+  "slug": "colletto-pourachet-from-pierremenaud",
+  "area": "Pierremenaud – Colletto Pourachet (Oulx)",
+  "valley": "Val di Susa",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14987524,
+  "ref": "R45",
+  "osmName": null,
+  "from_": null,
+  "to": "Montemale di Cuneo, bivio CNAR36-CNAR37-CNAR45-CNAR45B",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "ECNAR450",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Caraglio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di Santa Caterina",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Giovanni",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Pilon dei bërgé",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 75
+   },
+   {
+    "name": "Borgata Paniale",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 170
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 72,
+  "lanePct": 21,
+  "mainm": 0,
+  "trackPct": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Caraglio",
+   "Montemale di Cuneo"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 13.71,
+  "km1": 6.86,
+  "up": 511,
+  "up1": 418,
+  "timeMin": 287,
+  "emin": 567,
+  "emax": 913,
+  "e0": 586,
+  "e1": 913,
+  "src": "survey:CAI",
+  "id": "piedmont-caraglio-chiesa-di-santa-caterina",
+  "slug": "chiesa-di-santa-caterina-from-caraglio",
+  "area": "Caraglio – Chiesa di Santa Caterina (Caraglio)",
+  "valley": "Valle Maira",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11730763,
+  "ref": "822",
+  "osmName": null,
+  "from_": null,
+  "to": "Sopracornola",
+  "op": "Comune di Torre de Busi",
+  "off": "cai/rei",
+  "rei": "DBGA8220",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Michele",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sopracornola",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 13,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Torre de' Busi",
+   "Calolziocorte"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.44,
+  "km1": 3.22,
+  "up": 454,
+  "up1": 305,
+  "timeMin": 194,
+  "emin": 449,
+  "emax": 763,
+  "e0": 449,
+  "e1": 605,
+  "src": "survey:CAI",
+  "id": "lombardy-san-michele-sopracornola",
+  "slug": "sopracornola-from-san-michele",
+  "area": "San Michele – Sopracornola (Torre de' Busi)",
+  "valley": "Brianza hills",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11109854,
+  "ref": "E21",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivio E21-E26-E29, cappella di Santa Maria",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "EBIAE210",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Asmara",
+   "parking": false
+  },
+  "dest": {
+   "name": "Santuario di San Giovanni d'Andorno",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Oretto",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 48
+   },
+   {
+    "name": "Oratorio di Oretto",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 52
+   },
+   {
+    "name": "Chiesa di Santa Maria di Pediclosso",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 92
+   },
+   {
+    "name": "Santa Maria",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 94
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 32,
+  "lanePct": 12,
+  "mainm": 40,
+  "trackPct": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Campiglia Cervo"
+  ],
+  "region": "Piemonte",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.17,
+  "km1": 1.58,
+  "up": 246,
+  "up1": 246,
+  "timeMin": 102,
+  "emin": 758,
+  "emax": 1014,
+  "e0": 758,
+  "e1": 1014,
+  "src": "survey:CAI",
+  "id": "piedmont-asmara-santuario-di-san-giovanni-d-andorno",
+  "slug": "santuario-di-san-giovanni-d-andorno-from-asmara",
+  "area": "Asmara – Santuario di San Giovanni d'Andorno (Campiglia Cervo)",
+  "valley": "Biella valleys",
+  "parkKeys": [],
+  "n2k": null,
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ }
+]

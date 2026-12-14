@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-eternod-dessus-monte-paglietta",
+  "distanceKm": 9.8,
+  "ascentM": 794,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1652
+    },
+    {
+      "km": 0.8,
+      "elev": 1800
+    },
+    {
+      "km": 1.5,
+      "elev": 1874
+    },
+    {
+      "km": 2.2,
+      "elev": 1966
+    },
+    {
+      "km": 3,
+      "elev": 2072
+    },
+    {
+      "km": 3.6,
+      "elev": 2190
+    },
+    {
+      "km": 4.3,
+      "elev": 2378
+    },
+    {
+      "km": 5,
+      "elev": 2450
+    },
+    {
+      "km": 5.1,
+      "elev": 2446
+    },
+    {
+      "km": 5.8,
+      "elev": 2291
+    },
+    {
+      "km": 6.6,
+      "elev": 2105
+    },
+    {
+      "km": 7.3,
+      "elev": 1994
+    },
+    {
+      "km": 8.1,
+      "elev": 1912
+    },
+    {
+      "km": 8.8,
+      "elev": 1820
+    },
+    {
+      "km": 9.6,
+      "elev": 1690
+    },
+    {
+      "km": 9.8,
+      "elev": 1652
+    }
+  ]
+}

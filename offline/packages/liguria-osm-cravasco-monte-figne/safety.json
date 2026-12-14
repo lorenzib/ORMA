@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cravasco-monte-figne",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 649,
+    "highestPointM": 1162,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 44.549551,
+    "lng": 8.860625,
+    "label": "Cravasco, where path 255C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.8 km of path 255C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cravasco to Monte Figne": "Da Cravasco al Monte Figne",
+    "Cravasco, where path 255C starts": "Cravasco, dove parte il sentiero 255C",
+    "About 3.8 km of path 255C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,8 km del sentiero 255C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
+  }
+}

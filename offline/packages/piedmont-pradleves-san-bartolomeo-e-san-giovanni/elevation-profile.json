@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pradleves-san-bartolomeo-e-san-giovanni",
+  "distanceKm": 8.8,
+  "ascentM": 731,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 812
+    },
+    {
+      "km": 0.7,
+      "elev": 1003
+    },
+    {
+      "km": 1.4,
+      "elev": 1137
+    },
+    {
+      "km": 2,
+      "elev": 1267
+    },
+    {
+      "km": 2.7,
+      "elev": 1269
+    },
+    {
+      "km": 3.2,
+      "elev": 1377
+    },
+    {
+      "km": 3.3,
+      "elev": 1372
+    },
+    {
+      "km": 3.9,
+      "elev": 1292
+    },
+    {
+      "km": 4.6,
+      "elev": 1253
+    },
+    {
+      "km": 5.2,
+      "elev": 1324
+    },
+    {
+      "km": 5.9,
+      "elev": 1309
+    },
+    {
+      "km": 6.6,
+      "elev": 1268
+    },
+    {
+      "km": 7.2,
+      "elev": 1179
+    },
+    {
+      "km": 7.9,
+      "elev": 1069
+    },
+    {
+      "km": 8.5,
+      "elev": 886
+    },
+    {
+      "km": 8.8,
+      "elev": 812
+    }
+  ]
+}

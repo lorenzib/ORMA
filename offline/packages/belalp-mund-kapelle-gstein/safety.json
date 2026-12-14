@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "belalp-mund-kapelle-gstein",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 404,
+    "highestPointM": 1206,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 22
+  },
+  "trailhead": {
+    "lat": 46.314634,
+    "lng": 7.941562,
+    "label": "The village centre of Mund"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The slopes face south and are hot in summer: walk early or in spring and autumn, and carry water for your dog.",
+    "About 840 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Mund down to the rock chapel of Gstein": "Da Mund giù alla cappella nella roccia di Gstein",
+    "The village centre of Mund": "Il centro di Mund",
+    "The slopes face south and are hot in summer: walk early or in spring and autumn, and carry water for your dog.": "I pendii sono esposti a sud e caldi d’estate: parti presto o vai in primavera e autunno, e porta acqua per il cane.",
+    "About 840 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close.": "Circa 840 m sono un sentiero di montagna più stretto (T2): porta scarpe adatte e tieni il cane vicino."
+  }
+}

@@ -1,0 +1,18 @@
+// aosta-la-ville-dortoir-alpe-baravex in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 24 from La Ville up through woods and clearings past s. Stefano, Bruson, Fontaines-Desot and Alpeggio Baravex to Dortoir Alpe Baravex, and back the same way": "il sentiero 24 da La Ville tra boschi e radure passando per s. Stefano, Bruson, Fontaines-Desot e Alpeggio Baravex fino a Dortoir Alpe Baravex, e ritorno per la stessa via",
+  "Waymarked path 24 from La Ville up through woods and clearings past s. Stefano, Bruson, Fontaines-Desot and Alpeggio Baravex to Dortoir Alpe Baravex, and back the same way: 8.9 km there and back with 596 m of climb, about 4 h 15.": "Il sentiero 24 da La Ville tra boschi e radure passando per s. Stefano, Bruson, Fontaines-Desot e Alpeggio Baravex fino a Dortoir Alpe Baravex, e ritorno per la stessa via: 8,9 km andata e ritorno con 596 m di dislivello, circa 4 h 15.",
+  "Start at La Ville: 4.4 km and about 562 m up to Dortoir Alpe Baravex, then the same way back, about 4 h 15 in all, measured by ORMA. The top is at about 1,941 m, where snow lies late: a walk for summer and early autumn.": "Parti da La Ville: 4,4 km e circa 562 m di salita fino a Dortoir Alpe Baravex, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.941 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "La Ville, Allein, where waymarked path 24 starts": "La Ville, Allein, dove parte il sentiero 24",
+  "Route map of Dortoir Alpe Baravex from La Ville: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Ville a Dortoir Alpe Baravex: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at La Ville (Allein), at about 1,405 m; there is a car park. The red and white signs for waymarked path 24 start here.": "Parti da La Ville (Allein), a circa 1.405 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 24.",
+  "Follow the signs for waymarked path 24 past s. Stefano, Bruson, Fontaines-Desot and Alpeggio Baravex to Dortoir Alpe Baravex. Come back the same way.": "Segui i segnavia del sentiero 24 passando per s. Stefano, Bruson, Fontaines-Desot e Alpeggio Baravex fino a Dortoir Alpe Baravex. Torna per la stessa via.",
+  "Waymarked path 24 signs at La Ville; s. Stefano; Bruson; Fontaines-Desot; Alpeggio Baravex; Dortoir Alpe Baravex; back the same way.": "Segnavia del sentiero 24 a La Ville; s. Stefano; Bruson; Fontaines-Desot; Alpeggio Baravex; Dortoir Alpe Baravex; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
