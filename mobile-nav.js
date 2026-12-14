@@ -13,7 +13,7 @@
   const navigationScript=document.currentScript;
   if(!window.ORMADeviceHandoff&&navigationScript&&navigationScript.src&&!document.querySelector('script[data-orma-device-handoff]')){
     const handoffScript=document.createElement('script');
-    handoffScript.src=new URL('device-handoff.js?v=20261208-2',navigationScript.src).href;
+    handoffScript.src=new URL('device-handoff.js?v=20261214-1',navigationScript.src).href;
     handoffScript.defer=true;
     handoffScript.dataset.ormaDeviceHandoff='true';
     document.head.appendChild(handoffScript);
@@ -111,7 +111,9 @@
   }
 
   function addDogAccountHref(){
-    return '/account.html?mode=add&next=' + encodeURIComponent(currentReturnTarget());
+    // The Italian home page is a folder; the account page returns to pages.
+    const target = currentReturnTarget().replace(/^it\/(?=$|[?#])/, 'it/index.html');
+    return '/account.html?mode=add&next=' + encodeURIComponent(target);
   }
 
   // The guest wizard lives on the homepage. Without a way back, adding a dog
@@ -120,17 +122,22 @@
   // action is left behind: it asked for a login the reader did not give.
   function guestWizardHref(){
     const target = currentReturnTarget();
-    if(target === '/') return '/?wizard=1';
+    // An Italian page asks the questions on the Italian home page and comes
+    // back to the Italian page (its address keeps the it/ in front: Italian
+    // pages resolve links from the site root).
+    const italian = /^it(?:\/|$)/.test(target);
+    const home = italian ? '/it/' : '/';
+    if(target === '/' || /^it\/?(?:index\.html)?(?:[?#]|$)/.test(target)) return home + '?wizard=1';
     // String surgery, not new URL(): the native app and framed pages report an
     // origin of "null", and a throw here would take the whole banner with it.
     const hashAt = target.indexOf('#');
     const hash = hashAt >= 0 ? target.slice(hashAt) : '';
     const [page, query = ''] = (hashAt >= 0 ? target.slice(0, hashAt) : target).split('?');
-    if(!/\.html$/.test(page)) return '/?wizard=1';
+    if(!/\.html$/.test(page)) return home + '?wizard=1';
     const params = new URLSearchParams(query);
     params.delete('action');
     const search = params.toString();
-    return '/?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : '') + hash);
+    return home + '?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : '') + hash);
   }
 
   function installDogProfileBanner(){
@@ -387,7 +394,7 @@
         el.textContent = member ? copy('footer.yourWalks', 'My walks') : copy('footer.guestWalks', 'On the trail');
       });
       footer.querySelectorAll('[data-downloads-link]').forEach(el => {
-        el.textContent = member ? copy('footer.downloads', 'Downloaded trails') : copy('footer.offlineMaps', 'Offline maps');
+        el.textContent = copy('footer.offlineMaps', 'Offline maps');
       });
     });
     document.querySelectorAll('.site-tabbar .site-tab--saved').forEach(el => show(el, member));
@@ -873,7 +880,7 @@
       // Built since 2026-09-01 and never appended: a one-line deletion in an
       // unrelated commit took Saved trails off the phone menu entirely.
       menu.appendChild(savedItem);
-      menu.appendChild(menuItem(copy('mobile.downloads', 'Downloaded trails'), 'downloads.html', 'mobile.downloads'));
+      menu.appendChild(menuItem(copy('mobile.downloads', 'Offline maps'), 'downloads.html', 'mobile.downloads'));
       menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
       menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
@@ -984,12 +991,40 @@
       item('saved.nav.safety', 'Dog safety', 'safety-guide.html', key === 'safety');
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved');
       item('saved.nav.journal', 'My walks', 'journal.html', pageFile.toLowerCase() === 'journal.html');
+      item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
+      // The app's own "You" screen (the dog, this month, settings) had no
+      // way in from any menu.
+      if(inApp) item('appTabs.you', 'You', 'account.html', pageFile.toLowerCase() === 'account.html' && !window.location.hash && !window.location.search);
       if(loggedIn){
         rule();
         item('mobile.notifications', 'Notifications', 'account.html#notifications', false);
         item('mobile.settings', 'Account settings', 'account.html#details', false);
         rule();
         item('mobile.logout', 'Log out', 'account.html?logout=1', false);
+        // Phones have no bell: the unread count sits on the menu button and
+        // beside Notifications (same cached count as the computer's bell).
+        const row = menu.querySelector('a[href$="account.html#notifications"]');
+        const renderCount = count => {
+          let dot = btn.querySelector('.nav-menubtn-badge');
+          let tag = row && row.querySelector('.nav-menu-count');
+          if(count > 0){
+            if(!dot){ dot = document.createElement('span'); dot.className = 'nav-menubtn-badge'; dot.setAttribute('aria-hidden', 'true'); btn.appendChild(dot); }
+            if(row && !tag){ tag = document.createElement('span'); tag.className = 'nav-menu-count'; row.appendChild(tag); }
+            if(tag) tag.textContent = String(count);
+          } else {
+            if(dot) dot.remove();
+            if(tag) tag.remove();
+          }
+        };
+        let unseen = 0;
+        try {
+          const cached = parseInt(localStorage.getItem('dolopaws-notif-unread'), 10);
+          if(!isNaN(cached)) unseen = cached;
+        } catch(e){}
+        renderCount(unseen);
+        window.addEventListener('dolopaws-notifications-changed', event => {
+          renderCount(Number(event.detail && event.detail.unread) || 0);
+        });
       }
       wrap.append(btn, menu);
       function setOpen(open){

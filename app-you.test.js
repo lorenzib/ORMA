@@ -34,7 +34,7 @@ describe('the app You tab', () => {
     expect(hub.querySelector('.app-you-edit').getAttribute('href')).toBe('/?dog=1');
     expect(hub.querySelector('.app-you-tiles')).toBeNull();
     expect(hub.querySelector('.app-you-walk')).toBeNull();
-    const signIn = [...hub.querySelectorAll('.app-you-link')].pop();
+    const signIn = [...hub.querySelector('.app-you-links').querySelectorAll('.app-you-link')].pop();
     expect(signIn.getAttribute('href')).toBe('/?login=1&next=account.html');
   });
 
@@ -62,7 +62,7 @@ describe('the app You tab', () => {
     expect(braies.getAttribute('href')).toBe('/trail.html?id=lago-di-braies-seeweg-circuit');
     expect(braies.querySelector('.app-you-walkline').textContent).toBe('Today · 3.6 km · 1:04');
     expect(hub.querySelector('.app-you-all').getAttribute('href')).toBe('/journal.html');
-    const last = [...hub.querySelectorAll('.app-you-link')].pop();
+    const last = [...hub.querySelector('.app-you-links').querySelectorAll('.app-you-link')].pop();
     expect(last.getAttribute('href')).toBe('/settings.html');
   });
 

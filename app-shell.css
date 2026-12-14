@@ -249,6 +249,12 @@ html.orma-app body.app-you-hub .site-footer{display:none !important;}
 .app-you-links{padding:0 14px;border:1px solid #DEDDD0;border-radius:16px;background:#fff;}
 .app-you-link{display:flex;align-items:center;gap:10px;min-height:50px;color:#2E4034;text-decoration:none;font:600 15px 'Inter',sans-serif;}
 .app-you-link + .app-you-link{border-top:1px solid #E6E3D8;}
+.app-you-about{margin-top:18px;}
+.app-you-about .app-you-kicker{margin:0 4px 8px;font:700 11px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#59695D;}
+/* About, Contact, Privacy and Terms are rows on You: the website's footer,
+   written for browsers, is not shown under the account page in the app. */
+html.orma-app body:has(.acct-wrap) .ep-mfooter,
+html.orma-app body:has(.acct-wrap) .site-footer{display:none !important;}
 .app-you-link > svg:last-child{color:#59695D;}
 .app-you-linktext{flex:1;min-width:0;}
 .app-you-linkmeta{color:#59695D;font-weight:500;}

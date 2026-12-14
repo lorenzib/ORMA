@@ -429,11 +429,11 @@
       heroPhoto.style.backgroundImage = `url("${background.replace(/["')]/g, '')}")`;
     }
 
-    // Breadcrumb: "← Trails · {region} · {valley}"
+    // Breadcrumb: "← Explore · {region} · {valley}" (one name per place)
     const crumb = $('tdBreadcrumb');
     if (crumb && /^browse-trails\.html(?:[?#]|$)/.test(crumb.getAttribute('href') || '')) {
       const regionName = t.region === 'savoy' ? tx('Savoy') : t.region === 'frenchalps' ? tx('French Alps') : t.region === 'provence' ? tx('Provence & Côte d’Azur') : t.region === 'lombardy' ? tx('Lombardy') : t.region === 'friuli' ? 'Friuli Venezia Giulia' : t.region === 'aosta' ? 'Valle d\'Aosta' : t.region === 'piedmont' ? tx('Piedmont') : t.region === 'veneto' ? 'Veneto' : t.region === 'liguria' ? 'Liguria' : t.region === 'tyrol' ? tx('Austrian Alps') : t.region === 'switzerland' ? tx('Switzerland') : t.region === 'bavaria' ? tx('Bavarian Alps') : t.region === 'apennines' ? tx('Apennines') : tx('Dolomites');
-      crumb.textContent = '← ' + tx('Trails') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
+      crumb.textContent = '← ' + tx('Explore') + ' · ' + regionName + (t.valley ? ' · ' + t.valley : '');
     }
 
     // The trail level is not shown in the header (owner, 10 Dec): it had no

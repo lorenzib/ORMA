@@ -221,7 +221,7 @@
     if(uid){
       account.href = '/settings.html';
       account.appendChild(icon(GEAR));
-      account.appendChild(el('span', 'app-you-linktext', label('appYou.settings', 'Settings')));
+      account.appendChild(el('span', 'app-you-linktext', label('mobile.settings', 'Account settings')));
       account.appendChild(icon(CHEVRON, 16));
     } else {
       account.href = '/?login=1&next=account.html';
@@ -231,6 +231,29 @@
     }
     box.appendChild(account);
     return box;
+  }
+
+  // The website keeps these in its footer; the app has no footer, so they
+  // sit at the bottom of You.
+  function about(){
+    const wrap = el('section', 'app-you-about');
+    wrap.appendChild(el('h2', 'app-you-kicker', label('dog.row.about', 'About ORMA')));
+    const box = el('nav', 'app-you-links');
+    box.setAttribute('aria-label', label('dog.row.about', 'About ORMA'));
+    [
+      ['/about.html', 'footer.about', 'About us'],
+      ['/contact.html', 'footer.contact', 'Contact'],
+      ['/privacy.html', 'footer.privacy', 'Privacy'],
+      ['/terms.html', 'footer.terms', 'Terms'],
+    ].forEach(([href, key, fallback]) => {
+      const row = el('a', 'app-you-link');
+      row.href = href;
+      row.appendChild(el('span', 'app-you-linktext', label(key, fallback)));
+      row.appendChild(icon(CHEVRON, 16));
+      box.appendChild(row);
+    });
+    wrap.appendChild(box);
+    return wrap;
   }
 
   // Only trails whose map is fully on the phone count.
@@ -260,6 +283,7 @@
     if(uid) body.appendChild(month(list));
     body.appendChild(recent(list, uid));
     body.appendChild(links(uid));
+    body.appendChild(about());
     next.appendChild(body);
     if(hub) hub.replaceWith(next);
     else {

@@ -28,7 +28,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
    Firebase resolves. The homepage controller clears the class once real
    auth answers. */
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
-<link rel="stylesheet" href="styles.css?v=20261211-2">
+<link rel="stylesheet" href="styles.css?v=20261214-1">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
   <link rel="stylesheet" href="homepage-editorial.css?v=20261214-1">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
@@ -214,12 +214,12 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
     <div class="li-top-actions">
       <!-- What's-new bell (design TopNav notifications) -->
       <div class="li-menuwrap" id="liBellWrap">
-        <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="What's new" data-i18n-aria-label="page.index.whatsNew">
+        <button type="button" id="liBellBtn" class="li-bell" aria-haspopup="true" aria-expanded="false" aria-label="Notifications" data-i18n-aria-label="page.index.whatsNew">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10.5a6 6 0 1 1 12 0c0 3 1 4.8 2 6H4c1-1.2 2-3 2-6Z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg>
           <span class="li-bell-dot" id="liBellDot" hidden></span>
         </button>
         <div class="li-menu" id="liBellMenu" hidden>
-          <div class="li-menu-kick" data-i18n="page.index.whatsNew2">What’s new</div>
+          <div class="li-menu-kick" data-i18n="page.index.whatsNew2">Notifications</div>
         </div>
       </div>
       <!-- Dog pill, the shared switcher pattern (TopNav dog pill): avatar +
@@ -238,7 +238,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <a class="li-menu-item" id="liManageLink" href="account.html?next=%2F" hidden data-i18n="page.index.setUpYourDogsProfile">Set up your dog's profile</a>
           <div class="li-menu-div" role="separator"></div>
           <a class="li-menu-item" href="saved.html" data-i18n="mobile.savedTrails">Saved trails</a>
-          <a class="li-menu-item" href="downloads.html" data-i18n="mobile.downloads">Downloaded trails</a>
+          <a class="li-menu-item" href="downloads.html" data-i18n="mobile.downloads">Offline maps</a>
           <!-- The last trails opened, where the rest of this dog's things are.
                Empty until one is, and it says so rather than showing nothing. -->
           <div class="li-menu-kick" data-i18n="mobile.recentlyViewed">Recently viewed</div>
@@ -316,8 +316,8 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <span data-i18n="page.index.drawARoute">Draw<span class="li-new-label-rest"> a route</span></span>
         </a>
         <!-- On a computer nobody records a walk: the button there says so and
-             points to the phone (owner, 11 and 14 Dec 2026). script.js fills
-             the panel. Put the App Store address in data-app-store-url when
+             points to the phone (owner, 11 and 14 Dec 2026). The list's own
+             code fills the panel. Put the App Store address in data-app-store-url when
              the app is public; until then the panel sends people to the
              phone website. -->
         <button type="button" class="li-new li-new-main li-getapp" id="liGetAppBtn" aria-haspopup="true" aria-expanded="false" data-app-store-url="">
@@ -594,7 +594,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
       <div class="hp-footer-links">
         <a href="journal.html">My walks</a>
         <a href="saved.html">Saved trails</a>
-        <a href="downloads.html">Downloaded trails</a>
+        <a href="downloads.html">Offline maps</a>
         <a href="walk.html">Record a walk</a>
       </div>
     </div>
@@ -621,9 +621,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261211-2"></script>
+<script src="mobile-nav.js?v=20261214-1"></script>
 <script src="accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="i18n.js?v=20261210-2"></script>
+<script src="i18n.js?v=20261214-1"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="icon-system.js?v=20260901-1" defer></script>
 <script src="orma-icons.js?v=20261204-1" defer></script>
@@ -668,7 +668,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="script.js?v=20261214-1" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20261210-1" defer></script>
-<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261211-1" defer></script><script src="homepage-dog-first.js?v=20261211-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261214-1" defer></script><script src="homepage-dog-first.js?v=20261211-1" defer></script>
 <script src="homepage-mobile.js?v=20261120-om1" defer></script>
 </body>
 </html>

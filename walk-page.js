@@ -91,6 +91,50 @@
     els.discard.hidden = s === 'idle';
     if(els.plan) els.plan.hidden = s !== 'idle';
     if(els.follow) els.follow.hidden = s !== 'idle';
+    // The tabs stay until a recording starts, then make room for it.
+    document.body.classList.toggle('wr-tabs', s === 'idle');
+  }
+
+  // ---- Ways out: the four tabs, and a back arrow -----------------------
+  // This screen has no top bar, so a phone keeps the same four tabs every
+  // other screen has (mobile-nav.js), until Start is pressed.
+  var inApp = document.documentElement.classList.contains('orma-app');
+  var exploreHref = inApp ? 'index.html' : './?view=explore';
+  var savedTab = null;
+  (function(){
+    var icon = function(paths){
+      return '<svg class="topbar-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + paths + '</svg>';
+    };
+    var bar = document.createElement('nav');
+    bar.className = 'site-tabbar wr-tabbar';
+    bar.setAttribute('aria-label', 'Sections');
+    bar.setAttribute('data-i18n-aria-label', 'topbar.tabs.label');
+    [
+      ['trails', exploreHref, '<path d="m3 19 6-11 4 6 3-4 5 9Z"/>', 'Explore', 'topbar.tab.explore'],
+      ['saved', 'saved.html', '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>', 'Saved', 'saved.nav.saved'],
+      ['record', 'walk.html', '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>', 'Record', 'appTabs.record'],
+      ['dog', 'dog.html', '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6Z"/>', 'Journal', 'topbar.tab.journalTab'],
+    ].forEach(function(tab){
+      var link = document.createElement('a');
+      link.className = 'site-tab site-tab--' + tab[0];
+      link.href = tab[1];
+      if(tab[0] === 'record') link.setAttribute('aria-current', 'page');
+      link.innerHTML = '<span class="site-tab-icon">' + icon(tab[2]) + '</span><span class="site-tab-text"></span>';
+      link.lastChild.textContent = tab[3];
+      // i18n.js fills the reader's language in, as it does on every tab bar.
+      link.lastChild.setAttribute('data-i18n', tab[4]);
+      if(tab[0] === 'saved') savedTab = link;
+      bar.appendChild(link);
+    });
+    document.body.appendChild(bar);
+  })();
+
+  // Visitors without an account have no Saved (owner, 10 Dec 2026): the tab
+  // is not offered, and "Follow a saved walk" asks them to log in first.
+  function syncGuestSaved(){
+    var guest = !uid || uid === GUEST_UID;
+    if(savedTab) savedTab.style.display = guest ? 'none' : '';
+    if(els.follow) els.follow.href = guest ? '/?view=login&next=saved.html' : 'saved.html';
   }
 
   // Draw a route opens the planner where Explore's map was last looking
@@ -784,15 +828,29 @@
   document.addEventListener('visibilitychange', function(){
     if(document.visibilityState === 'visible' && recorder.status === 'recording') requestWakeLock();
   });
-  // "← Trails" used to leave a live recording without a word.
+  // The back arrow returns to the screen this one was opened from; opened
+  // on its own, it goes to Explore (the app's map, the website's list).
+  // It used to leave a live recording without a word.
   var backLink = document.getElementById('wrBack');
+  if(backLink) backLink.href = exploreHref;
+  function cameFromOrma(){
+    try {
+      return !!document.referrer && new URL(document.referrer).origin === window.location.origin
+        && !/(^|\/)walk\.html$/.test(new URL(document.referrer).pathname) && window.history.length > 1;
+    } catch(e){ return false; }
+  }
   if(backLink) backLink.addEventListener('click', function(event){
-    if(recorder.status !== 'recording' && recorder.status !== 'paused') return;
-    if(window.confirm(tx('Leave this recording? It stops counting while you are away. It is kept on this phone and you can continue it when you come back.'))){
+    if(recorder.status === 'recording' || recorder.status === 'paused'){
+      if(!window.confirm(tx('Leave this recording? It stops counting while you are away. It is kept on this phone and you can continue it when you come back.'))){
+        event.preventDefault();
+        return;
+      }
       saveDraft();
-      return;
     }
-    event.preventDefault();
+    if(cameFromOrma()){
+      event.preventDefault();
+      window.history.back();
+    }
   });
   window.addEventListener('beforeunload', function(){
     if(recorder.status === 'recording' || recorder.status === 'paused') saveDraft();
@@ -811,7 +869,9 @@
     els.gate.hidden = true;
     // Mid-walk sign-in keeps recording; the walk is saved to the account.
     uid = memberUid;
-    if(memberUid === GUEST_UID) els.dog.textContent = tx('Recording on this phone');
+    syncGuestSaved();
+    if(memberUid === GUEST_UID) els.dog.textContent = !window.ORMADeviceHandoff || window.ORMADeviceHandoff.isHandheld()
+      ? tx('Recording on this phone') : tx('Recording on this device');
     else if(summary && summary.name) els.dog.textContent = tx('Walking with {name}', { name: summary.name });
     if(bootedUid === memberUid) return true;
     bootedUid = memberUid;

@@ -1321,7 +1321,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261211-2">
+<link rel="stylesheet" href="${up}styles.css?v=20261214-1">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1530,7 +1530,7 @@ ${reviewRecord}
       <div class="hp-footer-links">
         <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
         <a href="${sitePageHref('saved.html')}">${L('Saved trails')}</a>
-        <a href="${sitePageHref('downloads.html')}">${L('Downloaded trails')}</a>
+        <a href="${sitePageHref('downloads.html')}">${L('Offline maps')}</a>
         <a href="${sitePageHref('walk.html')}">${L('Record a walk')}</a>
       </div>
     </div>
@@ -1559,7 +1559,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261211-2"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261214-1"></script>
 </body>
 </html>
 `;

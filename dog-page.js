@@ -224,10 +224,10 @@
     // The rest of what the dog menu held.
     html += '<div class="dg-head"><h2>' + esc(tr('dog.more', 'More')) + '</h2></div><nav class="dg-rows">';
     if(member){
-      html += row('downloads.html', ICONS.offline, tr('dog.row.offline', 'Offline trails'));
+      html += row('downloads.html', ICONS.offline, tr('dog.row.offline', 'Offline maps'));
       html += row('safety-guide.html', ICONS.safety, tr('saved.nav.safety', 'Dog safety'));
       html += row('account.html#notifications', ICONS.bell, tr('dog.row.notifications', 'Notifications'));
-      html += row('settings.html', ICONS.settings, tr('dog.row.settings', 'Account and settings'));
+      html += row('settings.html', ICONS.settings, tr('dog.row.settings', 'Account settings'));
     } else {
       html += row('safety-guide.html', ICONS.safety, tr('saved.nav.safety', 'Dog safety'));
       html += row('settings.html', ICONS.settings, tr('dog.row.settingsGuest', 'Settings'));

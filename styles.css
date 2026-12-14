@@ -1184,6 +1184,9 @@ body[data-homepage-view="new"]:has(#newCustomerHomepage:not(.hp--dogfirst) #hpSe
   .nav-menuwrap{display:block;position:relative;flex:none;margin-left:4px;}
   .nav-menubtn{display:grid;place-items:center;width:42px;height:42px;padding:0;border:0;border-radius:10px;background:none;color:#F5F2E8;cursor:pointer;}
   .nav-menubtn:focus-visible{outline:3px solid rgba(241,227,184,.85);}
+  .nav-menubtn{position:relative;}
+  .nav-menubtn-badge{position:absolute;top:8px;right:7px;width:9px;height:9px;border-radius:50%;background:#C4652F;box-shadow:0 0 0 2px var(--forest,#3D5445);}
+  .nav-menu-count{display:inline-block;min-width:18px;margin-left:8px;padding:0 5px;border-radius:999px;background:#9C3A25;color:#fff;font:800 11px/18px 'Inter',sans-serif;text-align:center;vertical-align:1px;}
   .nav-menubtn[aria-expanded="true"]{background:rgba(255,255,255,.14);}
   .topnav .links .nav-phonemenu a.nav-dogmenu-item[aria-current="page"],.li-top .nav-phonemenu a.nav-dogmenu-item[aria-current="page"]{font-weight:700;}
   .site-tabbar{
