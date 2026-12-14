@@ -139518,7 +139518,7 @@
       terrainType: "Woodland path and a short farm lane",
       shadeDescription: "Mostly shaded in the mountain wood above the Riedler farms; the start by the farms is open.",
       terrainDescription: "A short but steady climb above Olang, from the Panorama area with its view of the village and the Dolomites, past the Riedler farms and up through a quiet, shaded mountain wood to the Angerer Alm, a rustic hut at about 1,400 m.",
-      waterDescription: "No drinking water is mapped on the line (OSM). The Angerer Alm serves food and drink in its season. Carry water for your dog.",
+      waterDescription: "OSM maps two water points by the Angerer Alm, at the top of the climb (km 1.1 and 1.3), and the hut serves food and drink in its season. There is none on the way up: carry water for your dog.",
       dogNotes: "Olang asks for every dog to be kept on a lead of at most 1.5 m on all public ground, with a muzzle carried, and keeps dogs off farmed meadows in the growing season: keep your dog on the lead for the whole walk.",
       tips: "Park in the Panorama area above Mitterolang: 3 km there and back with 302 m of climb, about 1 h 45 by ORMA’s estimate. Short but steep above the farms; good shoes help on the way down.",
       sourceLinks: [
@@ -139586,7 +139586,7 @@
       terrainType: "Mountain path, track and a short valley lane",
       shadeDescription: "Partly shaded in the gorge of the Valser Bach; the basin of the Fane Alm is open.",
       terrainDescription: "A steady climb from the head of the Valser Tal beside the wild, romantic gorge of the Valser Bach, on the Milk Path with its boards on dairy farming, to the Fane Alm: a village of alpine huts, barns and a small church in a wide pasture basin, often called one of the finest alps in South Tyrol.",
-      waterDescription: "The Valser Bach runs beside the path; no drinking fountain is mapped (OSM). The Kurzkofel hut and the huts at the Fane Alm serve food and drink in their season. Carry water for your dog.",
+      waterDescription: "The Valser Bach runs beside the path, and OSM maps drinking water at km 2.6, near the Fane Alm. The Kurzkofel hut and the huts at the Fane Alm serve food and drink in their season.",
       dogNotes: "Mühlbach asks for every dog to be kept on a lead of at most 1.5 m on all public land, in the village and outside it, with a muzzle carried, and keeps dogs off meadows in the growing season: keep your dog on the lead and on the path for the whole walk.",
       tips: "Park at Berg am Boden at the head of the Valser Tal: 5.6 km there and back with 334 m of climb, about 2 h 25 by ORMA’s estimate. Pick up the Adventure Book in Vals to stamp it on the way, and go on a weekday in high summer, when the car park fills early.",
       sourceLinks: [
@@ -139654,7 +139654,7 @@
       terrainType: "Woodland path and forest track",
       shadeDescription: "Mostly shaded in the wood; open along the wood’s edge.",
       terrainDescription: "An easy, almost level loop through the woods above Gais, one of the seven theme paths of the four elements. Boards on earth, water, air and fire, fitness stations and a Kneipp pool make it a relaxed walk for families, and a good short outing for a young or older dog.",
-      waterDescription: "The Kneipp pool on the loop is fed with fresh water but is for people; no drinking fountain is mapped (OSM). Carry water for your dog.",
+      waterDescription: "OSM maps a drinking-water point at km 0.7; the Kneipp pool on the loop is for people. Carry water for your dog on warm days.",
       dogNotes: "Gais publishes no dog rule of its own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in public places. The recreation area is busy with families: keep your dog on the lead.",
       tips: "An easy 2.7 km loop with 107 m of climb, 50 minutes as the board lists it; buggy-friendly and good in the heat of summer, as it stays in the wood.",
       sourceLinks: [
@@ -139721,7 +139721,7 @@
       terrainType: "Meadow and forest paths, farm tracks and quiet lanes",
       shadeDescription: "Mostly shaded: about four fifths runs under trees as OSM maps them; the meadows around the farms are open and sunny.",
       terrainDescription: "A gentle loop at 780–1,040 m on the sunny slopes above the Pustertal, through meadows, light woods and old mountain farms whose names tell of crafts and families, by way of Kiens and the Issinger Weiher, a small bathing lake.",
-      waterDescription: "OSM maps drinking fountains in Kiens (km 2.7) and by the Grünbach (km 3.1), and one near the Issinger Weiher; the lake has an inn.",
+      waterDescription: "OSM maps several drinking fountains in Kiens and by the Grünbach, between km 2.4 and 3.3; the inn at the Issinger Weiher is the halfway stop.",
       dogNotes: "Kiens and Pfalzen publish no dog rule of their own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in villages and public places. Keep your dog on the lead in the villages, by the lake and past the farms.",
       tips: "Start at the Gisser Eck in St. Sigmund, by the bus stop: an 8.2 km loop with 354 m of climb, about 3 h. The board recommends it in every month; in winter the paths are not said to be cleared, so check for snow and ice before you go. The inn at the Issinger Weiher is the halfway stop.",
       sourceLinks: [
@@ -139789,7 +139789,7 @@
       terrainType: "Level gravel track beside a stream",
       shadeDescription: "Mostly open, across the meadows of the valley floor, with a few trees along the stream.",
       terrainDescription: "A relaxing, almost level walk in the Antholz valley, on a gravel track beside the Rio Anterselva. The stream runs alongside, the meadows open on either side and the mountains rise all round, until the walk reaches the small, quiet spa of Bagni di Salomone, an old bathing place just before Anterselva di Sotto. Best early in the morning or late in the afternoon, the board says.",
-      waterDescription: "The Rio Anterselva runs beside the track the whole way; no drinking fountain is mapped (OSM). Bagni di Salomone serves food and drink, and Anterselva di Sotto is about 500 m further on. Bring water for your dog on warm days.",
+      waterDescription: "OSM maps drinking water at the start in Rasun di Sopra, and the Rio Anterselva runs beside the track the whole way. Bagni di Salomone serves food and drink. Fill up for your dog before you set off on warm days.",
       dogNotes: "Rasen-Antholz asks for a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs off farmed meadows: keep your dog on the lead and on the track.",
       tips: "Park by the House of Culture in Rasun di Sopra, or come by bus 431: 8.4 km there and back on the level, about 2 hours by ORMA’s estimate. If you only want to walk one way, bus 431 runs back along the valley from near Bagni di Salomone.",
       sourceLinks: [
@@ -139929,7 +139929,7 @@
       terrainType: "Mountain paths, a grassy ridge and forest roads",
       shadeDescription: "Shaded in the woods below the Mudlerhof and on the way up; open on the ridge between the Lutterkopf and the Durakopf and on the pastures of the Malga di Tesido.",
       terrainDescription: "A varied, panoramic loop above the Antholz valley. The path climbs through shady woods to the Mudler mountain inn and on to the Lutterkopf, where the ground opens onto a wide view; then a panoramic ridge runs to the Durakopf, with the Antholz valley, the Val Pusteria and the Dolomites spread out below. The descent passes the Malga di Tesido before a pleasant forest road leads back. Best on a clear day, the board says.",
-      waterDescription: "No drinking water is mapped on the paths (OSM). The Mudler mountain inn and the Malga di Tesido serve food and drink in season. Carry water for you and your dog, above all for the open ridge.",
+      waterDescription: "OSM maps drinking water at km 8.8 and 9.0, on the way back down; there is none on the climb or on the open ridge. The Mudler mountain inn and the Malga di Tesido serve food and drink in season. Carry water for you and your dog.",
       dogNotes: "Welsberg-Taisten and Rasen-Antholz both ask for a lead of at most 1.5 m on all public land and a muzzle carried, and keep dogs off farmed meadows: keep your dog on the lead for the whole loop, and on a short one near the cattle at the Malga di Tesido.",
       tips: "Drive up from the church at Rasun di Sopra to the car park below the Oberstallerhof: an 11.2 km loop with 652 m of climb, 4 h 10 as the board lists it. Go on a clear day for the view from the ridge, and stop at the Mudler or the Malga di Tesido on the way.",
       sourceLinks: [
@@ -139998,7 +139998,7 @@
       terrainType: "Woodland paths, farm tracks and a short lane",
       shadeDescription: "Mostly shaded in the wood up to the ruin; open among the Obergoste farms and the meadows on the way down.",
       terrainDescription: "A short but steady loop above Rasun di Sotto that brings together woods, views and history. A narrow path climbs through the forest to the ruin of Altrasen castle, once the seat of justice of the Val Pusteria, worth a short stop; the way then climbs on to the farms of Obergoste and comes back down through the rural landscape to the village.",
-      waterDescription: "No drinking water is mapped on the loop (OSM). Rasun di Sotto has fountains and inns. Bring water for your dog for the climb.",
+      waterDescription: "OSM maps drinking water at the start in Rasun di Sotto; there is none on the loop itself. Rasun di Sotto has inns. Bring water for your dog for the climb.",
       dogNotes: "Rasen-Antholz asks for a lead of at most 1.5 m on all public land and a muzzle carried, keeps dogs out of cemeteries and off farmed meadows: keep your dog on the lead for the whole loop, and stay outside the cemetery at the start.",
       tips: "Park by the cemetery at Rasun di Sotto: a 4.4 km loop with 390 m of climb, 2 hours as the board lists it. Take a short break at the Altrasen ruin, as the board suggests.",
       sourceLinks: [
@@ -140066,7 +140066,7 @@
       terrainType: "Woodland and meadow paths, forest tracks and quiet lanes",
       shadeDescription: "Partly shaded in the woods of the Spitzköfele and the Pstosser Bühl; the lanes and meadows around the village are open and sunny.",
       terrainDescription: "A varied family loop around Steinegg with some special viewpoints. Early on the Spitzköfele, a quiet lookout with a bench, looks over the village, the Schlern and the Ritten plateau. Further on the Steineggerhof mountain cinema sets wooden chairs in a stylised film frame facing the Schlern and the Rosengarten, with the Steinegg earth pyramids in sight, before an open-air astronomy exhibition and a forest playground on the Pstosser Bühl.",
-      waterDescription: "No drinking water is mapped on the paths (OSM); Steinegg has cafés and a shop at the start. Bring water for your dog.",
+      waterDescription: "OSM maps drinking water at the start in the village square of Steinegg; there is none on the paths. Steinegg has cafés and a shop. Bring water for your dog.",
       dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground, in the village and outside it, and a muzzle carried; dogs are not allowed on farmed meadows and fields: keep your dog on the path.",
       tips: "Park on the village square of Steinegg, opposite the Café Christl: a 5 km loop with 221 m of climb, about 1 h 30 as the board lists it. Go on a clear day for the view from the mountain cinema; the board recommends March to October.",
       sourceLinks: [
@@ -140204,7 +140204,7 @@
       terrainType: "A prepared winter path on a forest road",
       shadeDescription: "Mostly in the woods above San Valentino, with open stretches and views across the winter mountains.",
       terrainDescription: "A long, easy-to-moderate winter walk from the quiet hamlet of San Valentino di Sopra, at 1,400 m, on a well-prepared forest road through a peaceful snowy landscape. Gentle climbs alternate with level stretches, with fine views of the winter mountains, as far as the Schillerhof at about 1,570 m. Good for families and walkers of all ages who like a long, unhurried day.",
-      waterDescription: "No drinking water is mapped on the way (OSM), and the Schillerhof is closed for good: bring water and food for you and your dog. The Lärchenwald inn is at the start.",
+      waterDescription: "OSM maps one drinking-water point on the way, at km 4.8, which may be shut off in winter, and the Schillerhof is closed for good: bring water and food for you and your dog. The Lärchenwald inn is at the start.",
       dogNotes: "Karneid and Welschnofen require a lead of at most 1.5 m on all public ground and a muzzle carried, and keep dogs off farmed meadows and fields: keep your dog on the path.",
       tips: "Park by the Lärchenwald inn at San Valentino di Sopra: 11.9 km there and back with 360 m of climb, 3 h 30 as the board lists it. The Schillerhof at the end is closed for good, so take a picnic and water; wear winter boots with spikes, as some stretches can be very icy.",
       sourceLinks: [
@@ -140273,7 +140273,7 @@
       terrainType: "Forest track and a quiet farm lane",
       shadeDescription: "Partly shaded where the Kreuzweg climbs through the woods; the fields and the Riedl lane near the chapel are open.",
       terrainDescription: "A steady climb on the old Stations of the Cross path above Steinegg, a forest track lined with wayside crosses that rises through woods and fields above the village, then a quiet farm lane to the little Kaserer Bild chapel, a meeting point of the area’s paths with views over the Eggental hills.",
-      waterDescription: "No drinking water is mapped on the path (OSM): carry water for you and your dog. Steinegg has cafés and a shop.",
+      waterDescription: "OSM maps one drinking-water point near the top of the path (km 1.9); there is none lower down. Steinegg has cafés and a shop. Carry water for your dog.",
       dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground, in the village and outside it, and a muzzle carried; dogs are not allowed on farmed meadows and fields: keep your dog on the path.",
       tips: "Park in Steinegg and walk up to where the Kreuzweg leaves the Steinegg road: 4.1 km there and back with 294 m of climb, about 2 h by ORMA’s estimate. The climb is steady all the way to the Kaserer Bild chapel; the way back is all downhill.",
       sourceLinks: [
@@ -140288,7 +140288,7 @@
     'valdisole-malga-tremenesca': {
       // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
       // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Tremenesca”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Rabbi for the whole line (no dog rule found: national rule). Stelvio National Park: the earlier screen found the line outside the park on both the park plan map and the Provincia di Trento perimeter, although the page says it runs inside; no park dog rule applies. Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 5.7 km, 451 m up and down, 2:19 h, Facile, out and back (the drawn line returns the same way); ORMA uses the board’s figures. Start: the Fontanon car park above Rabbi Bagni, which the Val di Rabbi road reaches by car outside the summer; from late June to early September the valley road is closed to traffic (APT Valli di Sole, Peio e Rabbi), so the start is reached by the Stelviobus Rabbi shuttle (line 3, Fontanon stop) or on foot from Rabbi Bagni in about 1 h, not in the figures (owner call, 14 December 2026: build, with a road-seasons access entry for the closure; data/road-seasons.json, rabbi-fontanon-car-park). Roads: none; dirt road 3.4 km, path 1.6 km and track 0.6 km (OSM). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line (Malga Stableti, from the Terme, has no shared stretch). Between 1,556 m and 2,007 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // Commune: Rabbi for the whole line (no dog rule found: national rule). Stelvio National Park: the earlier screen found the line outside the park on both the park plan map and the Provincia di Trento perimeter, although the page says it runs inside; no park dog rule applies. Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 5.7 km, 451 m up and down, 2:19 h, Facile, out and back (the drawn line returns the same way); ORMA uses the board’s figures. Start: the Fontanon car park above Rabbi Bagni, which the Val di Rabbi road reaches by car outside the summer; from late June to early September the valley road is closed to traffic (APT Valli di Sole, Peio e Rabbi), so the start is reached by the Stelviobus Rabbi shuttle (line 3, Fontanon stop) or on foot from Rabbi Bagni in about 1 h, not in the figures (the owner’s call of 14 December 2026: “Keep Malga Tremenesca with the closure note”; built with a road-seasons access entry for the closure, data/road-seasons.json, rabbi-fontanon-car-park). Roads: none; dirt road 3.4 km, path 1.6 km and track 0.6 km (OSM). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line (Malga Stableti, from the Terme, has no shared stretch). Between 1,556 m and 2,007 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Fontanon car park – Malga Tremenesca Bassa – Malga Tremenesca Alta, Val di Rabbi",
       distance: 5.7,
@@ -140342,7 +140342,7 @@
       terrainType: "Dirt road, grassy lane and woodland path",
       shadeDescription: "Shaded in the wood between the two malghe; the pastures around Malga Tremenesca are open.",
       terrainDescription: "A steady climb on the quiet south side of the Val di Rabbi, past typical malghe and green pastures, to Malga Tremenesca at about 2,000 m. From the malga the view takes in the whole valley and Malga Monte Sole on the slope opposite, and the cows of the summer alp graze around it.",
-      waterDescription: "No drinking water is mapped on the way (OSM): carry water for you and your dog.",
+      waterDescription: "OSM maps drinking water at the Fontanon car park at the start and at km 2.4 on the way up. Carry water for you and your dog for the open pastures.",
       dogNotes: "Rabbi has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Cows graze around the malghe in summer: keep your dog on a short lead near them.",
       tips: "Start at the Fontanon car park above Rabbi Bagni: 5.7 km there and back with 451 m of climb, 2 h 20 as the board lists it. From late June to early September the valley road is closed to cars: take the Stelviobus Rabbi shuttle to the Fontanon stop, or add about an hour’s walk each way from Rabbi Bagni.",
       sourceLinks: [
@@ -140411,7 +140411,7 @@
       terrainType: "Farm tracks, meadow and woodland paths and short lanes",
       shadeDescription: "Partly shaded: woods alternate with open meadows on the slope above the village.",
       terrainDescription: "A quiet loop on the sunny slopes above Lüsen, a farming village in a side valley of the Eisacktal. The waymarked stations-of-the-cross path climbs out of the village on old farm tracks, passes the Rungg farms and runs across the slope through meadows and patches of wood before dropping back on the Joseph-Gargitter-Weg.",
-      waterDescription: "No drinking water is mapped on the loop (OSM); Lüsen has fountains and inns at the start. Carry water for your dog.",
+      waterDescription: "OSM maps drinking water at the start in Lüsen and at km 2.6 on the loop. Lüsen has inns. Carry water for your dog on warm days.",
       dogNotes: "Lüsen publishes no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog on the lead in the village, on the lanes and past the farms.",
       tips: "Start in Lüsen by the Rosental hotel: a 5.3 km loop with 136 m of climb, about 1 h 40 by ORMA’s estimate. The provincial register gives the line only, so the figures are ORMA’s own.",
       sourceLinks: [
@@ -140621,7 +140621,7 @@
       terrainType: "Streamside path with a few steps",
       shadeDescription: "Shaded almost all the way in the wood along the Rio Cavallo.",
       terrainDescription: "A pleasant short walk up the wooded valley of the Rio Cavallo at Calliano, in the Vallagarina, following the adventures of Lila on story panels and eight small land-art pieces of wood, iron and glass, made by the children of the village school, which invite a fresh look at the woods and at the problem of litter. The path ends at the Zambel waterfall.",
-      waterDescription: "The Rio Cavallo runs beside the path all the way, but no drinking water is mapped (OSM). Bring water for your dog.",
+      waterDescription: "OSM maps drinking water at the start in Calliano and near the end of the path (km 1.2), and the Rio Cavallo runs beside the path all the way. Bring water for your dog on warm days.",
       dogNotes: "Calliano has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in places open to the public and a muzzle carried. Keep your dog on the lead by the playground at the start and close on the narrow streamside path.",
       tips: "Park by the covered tennis courts at the playground in Calliano: 2.6 km there and back with 47 m of climb, about 45 minutes by ORMA’s estimate. Good for children, and a cool, shaded walk on hot days.",
       sourceLinks: [
