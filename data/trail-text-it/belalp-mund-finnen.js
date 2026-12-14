@@ -1,0 +1,16 @@
+// belalp-mund-finnen in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a loop from the saffron village of Mund through meadows and old hamlets up to the Chastler and down to the larch pastures of Finnen, out to an old gallows viewpoint and back lower down": "un anello dal paese dello zafferano di Mund tra prati e vecchie frazioni su fino al Chastler e giù fino ai pascoli di larici di Finnen, fino a un vecchio patibolo panoramico e ritorno più in basso",
+  "A loop from Mund through meadows and old hamlets to the larch pastures of Finnen and an old gallows viewpoint over the Rhône valley, and back. 9.3 km, about 3 h 15.": "Un anello da Mund tra prati e vecchie frazioni fino ai pascoli di larici di Finnen e a un vecchio patibolo panoramico sulla valle del Rodano, e ritorno. 9,3 km, circa 3 h 15.",
+  "Start in Mund: a 9.3 km loop with 435 m of climb, about 3 h 15. Most beautiful in autumn, when the larches turn gold.": "Parti da Mund: un anello di 9,3 km con 435 m di dislivello, circa 3 h 15. Il più bello in autunno, quando i larici diventano d’oro.",
+  "About 570 m is a narrower mountain path (graded T2): keep your dog close": "Circa 570 m sono un sentiero di montagna più stretto (T2): tieni il cane vicino",
+  "Cattle may graze round Finnen in summer: Valais law asks for a lead near livestock": "D’estate le mucche possono pascolare attorno a Finnen: la legge vallesana chiede il guinzaglio vicino al bestiame",
+  "Paths, larch pastures and hamlet lanes": "Sentieri, pascoli di larici e stradine di frazione",
+  "The village centre of Mund": "Il centro di Mund",
+  "Route map of From Mund over the Chastler to Finnen: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mund per il Chastler fino a Finnen: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: larch woods round Finnen, open meadows near Mund.": "In parte all’ombra: lariceti attorno a Finnen, prati aperti vicino a Mund.",
+  "Start in the village centre of Mund (PostBus from Brig or Visp).": "Parti dal centro di Mund (AutoPostale da Briga o Visp).",
+  "From Mund climb through meadows and old hamlets to the Chastler, with views over the Rhône valley and the Valais peaks. Go down a little to Finnen, an alpine pasture of Eggerberg recorded since 1275, and walk out to the cross and the old gallows for a rest above the Rhône valley and the Mischabel. Come back below the way you came, by Oberi Brich and Färchu, to Mund.": "Da Mund sali tra prati e vecchie frazioni fino al Chastler, con viste sulla valle del Rodano e sulle cime vallesane. Scendi un poco fino a Finnen, un alpeggio di Eggerberg documentato dal 1275, e vai fino alla croce e al vecchio patibolo per una sosta sopra la valle del Rodano e il Mischabel. Torna più in basso della via d’andata, per Oberi Brich e Färchu, fino a Mund.",
+  "Up from Mund to the Chastler; down to Finnen; out to the cross and gallows viewpoint; back by Oberi Brich and Färchu to Mund.": "Su da Mund fino al Chastler; giù fino a Finnen; fino al punto panoramico della croce e del patibolo; ritorno per Oberi Brich e Färchu fino a Mund.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

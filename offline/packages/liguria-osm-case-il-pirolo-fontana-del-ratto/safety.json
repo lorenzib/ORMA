@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-case-il-pirolo-fontana-del-ratto",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.12,
+    "ascentM": 399,
+    "highestPointM": 965,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 44.281815,
+    "lng": 9.781309,
+    "label": "Case il Pirolo, where path 153C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case il Pirolo to Fontana del Ratto": "Da Case il Pirolo a Fontana del Ratto",
+    "Case il Pirolo, where path 153C starts": "Case il Pirolo, dove parte il sentiero 153C",
+    "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 80 m): lì tieni il cane al guinzaglio corto."
+  }
+}

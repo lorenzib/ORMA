@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-millaures-san-luigi",
+  "distanceKm": 5.5,
+  "ascentM": 97,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1380
+    },
+    {
+      "km": 0.4,
+      "elev": 1407
+    },
+    {
+      "km": 0.8,
+      "elev": 1411
+    },
+    {
+      "km": 1.2,
+      "elev": 1417
+    },
+    {
+      "km": 1.7,
+      "elev": 1396
+    },
+    {
+      "km": 2.1,
+      "elev": 1414
+    },
+    {
+      "km": 2.4,
+      "elev": 1448
+    },
+    {
+      "km": 2.5,
+      "elev": 1431
+    },
+    {
+      "km": 2.9,
+      "elev": 1435
+    },
+    {
+      "km": 3.3,
+      "elev": 1419
+    },
+    {
+      "km": 3.7,
+      "elev": 1410
+    },
+    {
+      "km": 4.1,
+      "elev": 1417
+    },
+    {
+      "km": 4.5,
+      "elev": 1409
+    },
+    {
+      "km": 4.9,
+      "elev": 1396
+    },
+    {
+      "km": 5.3,
+      "elev": 1388
+    },
+    {
+      "km": 5.5,
+      "elev": 1380
+    }
+  ]
+}
