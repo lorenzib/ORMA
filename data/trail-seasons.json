@@ -8895,18 +8895,6 @@
         "highPoint": 819
       }
     },
-    "lombardy-paradiso-monte-molinasco": {
-      "highPoint": 1148,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1148
-      }
-    },
     "lombardy-piani-d-erna-palazzetto": {
       "highPoint": 1315,
       "snow": {
@@ -9037,35 +9025,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 2311
-      }
-    },
-    "lombardy-quindicina-bocchetta-di-regadur": {
-      "highPoint": 1840,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1840
-      }
-    },
-    "lombardy-reggetto-piani-di-artavaggio": {
-      "highPoint": 1637,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1637
       }
     },
     "lombardy-roccolo-di-san-zeno-rifugio-enzo-aldo-in-pontogna": {

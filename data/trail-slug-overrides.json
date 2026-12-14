@@ -6774,16 +6774,6 @@
       "slug": "mont-colombo-from-baulin",
       "gloss": "waymarked path 20A from Baulin along across open slopes and pastures past Milliéry to Mont-Colombo, and back the same way"
     },
-    "lombardy-quindicina-bocchetta-di-regadur": {
-      "name": "Bocchetta di Regadur from Quindicina",
-      "slug": "bocchetta-di-regadur-from-quindicina",
-      "gloss": "CAI path 120 from Quindicina up across open slopes and pastures past Foppalunga and Rifugio Gherardi to Bocchetta di Regadur, and back the same way"
-    },
-    "lombardy-paradiso-monte-molinasco": {
-      "name": "Monte Molinasco from Paradiso",
-      "slug": "monte-molinasco-from-paradiso",
-      "gloss": "waymarked path 506C from Paradiso up across open slopes and pastures past Chiesa dei Santi Bernardino e Lino, Alino and Ca' Boffelli to Monte Molinasco, and back the same way"
-    },
     "lombardy-tavernole-sul-mella-monte-pergua": {
       "name": "Monte Pergua from Tavernole sul Mella",
       "slug": "monte-pergua-from-tavernole-sul-mella",
@@ -6808,11 +6798,6 @@
       "name": "Chiesa di San Giacomo from Olda",
       "slug": "chiesa-di-san-giacomo-from-olda",
       "gloss": "waymarked path 570B from Olda along across open slopes and pastures past Olda Centro and Chiesa dei Santi Pietro e Paolo to Chiesa di San Giacomo, and back the same way"
-    },
-    "lombardy-reggetto-piani-di-artavaggio": {
-      "name": "Piani di Artavaggio from Reggetto",
-      "slug": "piani-di-artavaggio-from-reggetto",
-      "gloss": "CAI path 150 from Reggetto up across open slopes and pastures past Cantoldo and Traversino to Piani di Artavaggio, and back the same way"
     },
     "lombardy-piani-di-caregno-dos-de-macc": {
       "name": "Dos de Macc from Piani di Caregno",

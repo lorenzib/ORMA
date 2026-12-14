@@ -2981,11 +2981,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "lombardy-paradiso-monte-molinasco": {
-      "hours": 5.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "lombardy-piani-d-erna-palazzetto": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -3034,16 +3029,6 @@
     "lombardy-prescedont-bivacco-p-ferrario": {
       "hours": 1.2,
       "noSunShare": 0.5,
-      "points": 20
-    },
-    "lombardy-quindicina-bocchetta-di-regadur": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-reggetto-piani-di-artavaggio": {
-      "hours": 6.9,
-      "noSunShare": 0,
       "points": 20
     },
     "lombardy-roccolo-di-san-zeno-rifugio-enzo-aldo-in-pontogna": {

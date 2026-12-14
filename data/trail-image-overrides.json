@@ -9613,21 +9613,6 @@
       }
     },
     {
-      "id": "lombardy-paradiso-monte-molinasco",
-      "approvedReviewId": "orma-route-map-lombardy-paradiso-monte-molinasco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-paradiso-monte-molinasco-route-map.jpg",
-        "heroImage": "images/trails/lombardy-paradiso-monte-molinasco-route-map.jpg",
-        "imageAlt": "Route map of Monte Molinasco from Paradiso: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-piani-d-erna-palazzetto",
       "approvedReviewId": "orma-route-map-lombardy-piani-d-erna-palazzetto",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -9770,36 +9755,6 @@
         "imageIcon": "images/trails/lombardy-prescedont-bivacco-p-ferrario-route-map.jpg",
         "heroImage": "images/trails/lombardy-prescedont-bivacco-p-ferrario-route-map.jpg",
         "imageAlt": "Route map of Bivacco P. Ferrario from Prescedont: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "lombardy-quindicina-bocchetta-di-regadur",
-      "approvedReviewId": "orma-route-map-lombardy-quindicina-bocchetta-di-regadur",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-quindicina-bocchetta-di-regadur-route-map.jpg",
-        "heroImage": "images/trails/lombardy-quindicina-bocchetta-di-regadur-route-map.jpg",
-        "imageAlt": "Route map of Bocchetta di Regadur from Quindicina: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "lombardy-reggetto-piani-di-artavaggio",
-      "approvedReviewId": "orma-route-map-lombardy-reggetto-piani-di-artavaggio",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-reggetto-piani-di-artavaggio-route-map.jpg",
-        "heroImage": "images/trails/lombardy-reggetto-piani-di-artavaggio-route-map.jpg",
-        "imageAlt": "Route map of Piani di Artavaggio from Reggetto: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

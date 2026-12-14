@@ -11586,22 +11586,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "lombardy-quindicina-bocchetta-di-regadur": {
-      "url": "https://www.openstreetmap.org/relation/1124059",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Quindicina – Bocchetta di Regadur",
-      "quote": "OpenStreetMap hiking route 1124059 · ref 120 · to Bocchetta Regadur · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1200 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-paradiso-monte-molinasco": {
-      "url": "https://www.openstreetmap.org/relation/11784578",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Paradiso – Monte Molinasco",
-      "quote": "OpenStreetMap hiking route 11784578 · ref 506C · to Monte Molinasco · operator Gruppo Escursionisti San Pellegrino · source survey:CAI · RPE/REI code DBGA506C · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-tavernole-sul-mella-monte-pergua": {
       "url": "https://www.openstreetmap.org/relation/7829494",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
@@ -11639,14 +11623,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Olda – Chiesa di San Giacomo",
       "quote": "OpenStreetMap hiking route 14664155 · ref 570B · to Peghera · source survey:CAI · RPE/REI code DBGA570B · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-reggetto-piani-di-artavaggio": {
-      "url": "https://www.openstreetmap.org/relation/12222179",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Reggetto – Piani di Artavaggio",
-      "quote": "OpenStreetMap hiking route 12222179 · ref 150 · to Piani di Artavaggio · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1500 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
