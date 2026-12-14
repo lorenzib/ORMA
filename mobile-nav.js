@@ -990,17 +990,26 @@
       item('saved.nav.collections', 'Collections', 'collections.html', key === 'collections');
       item('saved.nav.safety', 'Dog safety', 'safety-guide.html', key === 'safety');
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved');
-      item('saved.nav.journal', 'My walks', 'journal.html', pageFile.toLowerCase() === 'journal.html');
+      item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog' && pageFile.toLowerCase() !== 'downloads.html');
       item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
-      // The app's own "You" screen (the dog, this month, settings) had no
-      // way in from any menu.
-      if(inApp) item('appTabs.you', 'You', 'account.html', pageFile.toLowerCase() === 'account.html' && !window.location.hash && !window.location.search);
+      // The app has no footer: its menu ends with what the website keeps
+      // there (they were rows on the app's You screen until 14 Dec 2026).
+      const aboutRows = () => {
+        if(!inApp) return;
+        rule();
+        item('footer.about', 'About us', 'about.html', key === 'about');
+        item('footer.contact', 'Contact', 'contact.html', pageFile.toLowerCase() === 'contact.html');
+        item('footer.privacy', 'Privacy', 'privacy.html', pageFile.toLowerCase() === 'privacy.html');
+        item('footer.terms', 'Terms', 'terms.html', pageFile.toLowerCase() === 'terms.html');
+      };
+      if(!loggedIn) aboutRows();
       if(loggedIn){
         rule();
         item('mobile.notifications', 'Notifications', 'account.html#notifications', false);
         item('mobile.settings', 'Account settings', 'account.html#details', false);
         rule();
         item('mobile.logout', 'Log out', 'account.html?logout=1', false);
+        aboutRows();
         // Phones have no bell: the unread count sits on the menu button and
         // beside Notifications (same cached count as the computer's bell).
         const row = menu.querySelector('a[href$="account.html#notifications"]');
@@ -1060,7 +1069,7 @@
       if(loggedIn) linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
       // activeKey() files the journal under the dog's tab ('dog'): asking for
       // 'journal' here never lit My walks up (found 11 Dec 2026).
-      linksEl.appendChild(navItem('My walks', 'journal.html', key === 'dog', 'saved.nav.journal'));
+      linksEl.appendChild(navItem('Journal', 'journal.html', key === 'dog', 'saved.nav.journal'));
       if(loggedIn){
         // No Record a walk here (owner, 11 Dec 2026): a walk is recorded on
         // the phone you carry, so a computer's bar does not offer it. Phones
@@ -1202,7 +1211,7 @@
         ['trails', EXPLORE_HREF, 'trails', 'topbar.tab.explore', 'Explore'],
         ['saved', 'saved.html', 'heart', 'saved.nav.saved', 'Saved'],
         ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
-        ['dog', 'dog.html', 'book', 'topbar.tab.journalTab', 'Journal'],
+        ['dog', 'journal.html', 'book', 'topbar.tab.journalTab', 'Journal'],
       ].forEach(([key, href, iconName, i18nKey, fallback]) => {
         const link = document.createElement('a');
         link.className = 'site-tab site-tab--' + key;

@@ -1417,7 +1417,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
     <a href="${sitePageHref('browse-trails.html')}" class="active">${L('Trails')}</a>
     <a href="${sitePageHref('browse-trails.html')}#collections">${L('Collections')}</a>
     <a href="../safety-guide.html">${L('Dog safety')}</a>
-    <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
+    <a href="${sitePageHref('journal.html')}">${L('Journal')}</a>
     <a class="account-btn" href="/?view=login&amp;next=${it ? `${IT_DIR}/` : ''}trails/${slug}.html" data-i18n="nav.login">${L('Log in')}</a>
   </div>
 </div>
@@ -1528,7 +1528,7 @@ ${reviewRecord}
     <div>
       <div class="hp-footer-h">${L('My walks')}</div>
       <div class="hp-footer-links">
-        <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
+        <a href="${sitePageHref('journal.html')}">${L('Journal')}</a>
         <a href="${sitePageHref('saved.html')}">${L('Saved trails')}</a>
         <a href="${sitePageHref('downloads.html')}">${L('Offline maps')}</a>
         <a href="${sitePageHref('walk.html')}">${L('Record a walk')}</a>
@@ -1559,7 +1559,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261214-1"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261214-2"></script>
 </body>
 </html>
 `;

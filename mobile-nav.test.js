@@ -51,7 +51,7 @@ describe('shared navigation hardening', () => {
       ['Explore', './?view=explore'],
       ['Saved', 'saved.html'],
       ['Record', 'walk.html'],
-      ['Journal', 'dog.html'],
+      ['Journal', 'journal.html'],
     ]);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
     // Owner, 10 Dec 2026: Saved is a member's tab, so a guest sees three.
@@ -107,7 +107,7 @@ describe('shared navigation hardening', () => {
   test('a guest sees four sections and Log in, with no Saved, Record button or dog pill', () => {
     const links = document.querySelector('.topnav .links');
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Explore','Collections','Dog safety','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','Journal']);
     const explore = links.querySelector(':scope > a');
     expect(explore.getAttribute('href')).toBe('./?view=explore');
     expect(explore.getAttribute('data-i18n')).toBe('topbar.tab.explore');
@@ -336,7 +336,7 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a:not(.topnav-record)')].map(a => a.textContent))
-      .toEqual(['Explore','Collections','Dog safety','Saved','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','Saved','Journal']);
 
     // Record a walk and Draw a route are reachable from the menu, and log
     // out goes through the one dialog on the Account page.
@@ -455,7 +455,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261214-1|20261211-[12]|20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261214-[12]|20261211-[12]|20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
       );
     });
   });
@@ -709,7 +709,7 @@ describe('shared navigation hardening', () => {
     const bar = isolated.document.querySelector('.site-tabbar');
     expect(bar).not.toBeNull();
     expect([...bar.querySelectorAll('a')].map(link => link.getAttribute('href').replace(/^.*\//, '')))
-      .toEqual(['index.html', 'saved.html', 'walk.html', 'dog.html']);
+      .toEqual(['index.html', 'saved.html', 'walk.html', 'journal.html']);
     expect(isolated.document.body.classList.contains('app-tabs')).toBe(true);
   });
 

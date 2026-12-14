@@ -86,9 +86,8 @@ describe('Adding a dog from an Italian page (B11)', () => {
 
 describe('Phone menu (B8, M6)', () => {
   const nav = read('mobile-nav.js');
-  test('Offline maps is in the menu, and the app reaches its You screen', () => {
+  test('Offline maps is in the menu', () => {
     expect(nav).toContain("item('mobile.offlineMaps', 'Offline maps', 'downloads.html'");
-    expect(nav).toContain("if(inApp) item('appTabs.you', 'You', 'account.html'");
   });
   test('unread notifications show on the menu button and beside Notifications', () => {
     expect(nav).toContain("dot.className = 'nav-menubtn-badge'");
@@ -120,14 +119,13 @@ describe('One name per place (M1, M4, M5)', () => {
   });
 });
 
-describe('App: About ORMA lives on You (M7)', () => {
-  test('About, Contact, Privacy and Terms are rows on the You screen', () => {
-    const you = read('app-you.js');
-    for(const href of ['/about.html', '/contact.html', '/privacy.html', '/terms.html']) expect(you).toContain(`['${href}'`);
-    expect(you).toContain('body.appendChild(about());');
-  });
-  test('from You, the menu\'s Notifications and Account settings open the account page', () => {
-    expect(read('app-you.js')).toContain("window.addEventListener('hashchange', () => { if(window.location.hash) window.location.reload(); });");
+// The You screen went on 14 Dec 2026 (one Journal page); the rows moved to
+// the app's menu, see journal-saved-one-page.test.js.
+describe('App: About ORMA is in the menu (M7)', () => {
+  test('About, Contact, Privacy and Terms are rows of the app\'s menu', () => {
+    const nav = read('mobile-nav.js');
+    for(const href of ['about.html', 'contact.html', 'privacy.html', 'terms.html']) expect(nav).toContain(`'${href}', `);
+    expect(nav).toContain('const aboutRows = () => {');
   });
   test('the website footer is not shown under the account page in the app', () => {
     expect(read('app-shell.css')).toContain('html.orma-app body:has(.acct-wrap) .site-footer{display:none !important;}');

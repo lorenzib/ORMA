@@ -113,7 +113,7 @@
       ['trails', exploreHref, '<path d="m3 19 6-11 4 6 3-4 5 9Z"/>', 'Explore', 'topbar.tab.explore'],
       ['saved', 'saved.html', '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>', 'Saved', 'saved.nav.saved'],
       ['record', 'walk.html', '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>', 'Record', 'appTabs.record'],
-      ['dog', 'dog.html', '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6Z"/>', 'Journal', 'topbar.tab.journalTab'],
+      ['dog', 'journal.html', '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4Zm16 0h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6Z"/>', 'Journal', 'topbar.tab.journalTab'],
     ].forEach(function(tab){
       var link = document.createElement('a');
       link.className = 'site-tab site-tab--' + tab[0];
@@ -237,7 +237,7 @@
       }else if(!account){
         note.textContent = tx('Looking for your drawn route…');
       }else if(account.guest){
-        note.textContent = tx('This route is not saved on this phone. Log in on both devices and your drafts follow you, or download its GPX from Saved → Drafts on the device where you drew it.');
+        note.textContent = tx('This route is not saved on this phone. Log in on both devices and your drafts follow you, or download its GPX from Saved → My routes on the device where you drew it.');
       }else if(account.ok){
         note.textContent = tx('This route is not in your account. It may have been deleted, or drawn on another device while logged out.');
       }else{

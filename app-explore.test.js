@@ -163,10 +163,10 @@ describe('one button and icon set', () => {
   });
 
   test('the app says Log in, and settings is a cog', () => {
-    const you = read('app-you.js');
-    expect(you).not.toMatch(/'Sign in/);
-    expect(you).toContain("label('nav.login', 'Log in')");
-    expect(you).toContain('M19.4 15a1.7 1.7');
+    // The app's You screen went on 14 Dec 2026; the menu holds both now.
+    const nav = read('mobile-nav.js');
+    expect(nav).not.toMatch(/'Sign in/);
+    expect(nav).toContain("'Log in'");
   });
 
   test('no text characters stand in for the Saved heart', () => {

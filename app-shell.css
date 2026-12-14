@@ -274,6 +274,9 @@ html.orma-app body.app-saved-hub .site-footer{display:none !important;}
 .app-saved-count{font:500 13.5px 'Inter',sans-serif;color:rgba(245,242,232,.75);}
 .app-saved-body{max-width:560px;margin:0 auto;padding:6px 16px 24px;box-sizing:border-box;}
 .app-saved-sub{margin:10px 2px 0;font:400 13.5px 'Inter',sans-serif;color:#59695D;}
+.app-saved-tabs{display:flex;gap:4px;margin:0 0 6px;border-bottom:1px solid #DEDDD0;}
+.app-saved-tab{padding:9px 10px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:#59695D;font:700 13.5px 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
+.app-saved-tab[aria-current="page"]{color:#2E4034;border-bottom-color:#3E7A91;}
 .app-saved-label{margin:18px 2px 9px;font:700 11.5px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#59695D;}
 .app-saved-card{display:flex;align-items:center;gap:8px;margin-bottom:9px;padding:9px;border:1px solid #DEDDD0;border-radius:14px;background:#fff;}
 .app-saved-card.is-dim{background:#FAF8F2;}

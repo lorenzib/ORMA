@@ -34,7 +34,9 @@ describe('the Saved trails page', () => {
 
   test('names the walks back in season and lists the out-of-season ones last', () => {
     expect(html).toContain('id="savedSeason"');
-    expect(html).toContain("words.inSeasonFirst(saved");
+    // Since 14 Dec 2026 they are last as the "Not today" group, as in the app.
+    expect(html).toContain("saved.filter(function(tr){ return !tr.notToday; }).concat(saved.filter(function(tr){ return tr.notToday; }))");
+    expect(html).toContain("words.outOfSeason(tr.season, month)");
     expect(html).toContain("tx('Back in season this month: {walks}.'");
     expect(html).toContain("words.cameBackThisMonth(tr.season, month)");
   });
