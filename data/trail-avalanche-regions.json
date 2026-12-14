@@ -2060,6 +2060,12 @@
       ],
       "highPoint": 1311
     },
+    "il-rifugio-alpe-granda": {
+      "regions": [
+        "IT-25-SO-02"
+      ],
+      "highPoint": 1682
+    },
     "imagna-la-passata-brumano": {
       "regions": [
         "IT-25-BG-02"
@@ -2806,6 +2812,12 @@
       ],
       "highPoint": 1720
     },
+    "orobie-bortolotti-baita-nedulo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1472
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "regions": [
         "IT-25-BG-01",
@@ -2825,6 +2837,24 @@
       ],
       "highPoint": 2183
     },
+    "orobie-nona-passo-della-manina": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1798
+    },
+    "orobie-novazza-rifugio-gianpace": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1344
+    },
+    "orobie-olmo-al-brembo-redivo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 752
+    },
     "orobie-passo-branchino-mezzeno": {
       "regions": [
         "IT-25-BG-01",
@@ -2837,6 +2867,18 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1831
+    },
+    "orobie-segherie-le-some": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1459
+    },
+    "orobie-valle-falghera-valtorta": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1363
     },
     "osm-10220399": {
       "regions": [
@@ -5864,6 +5906,13 @@
       ],
       "highPoint": 430
     },
+    "vallesabbia-vaiale-passo-della-berga": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-BS-02"
+      ],
+      "highPoint": 1594
+    },
     "valley-view": {
       "regions": [
         "IT-32-BZ-18",
@@ -6063,6 +6112,12 @@
         "IT-25-SO-03"
       ],
       "highPoint": 2219
+    },
+    "valtellina-bocheta-de-valecia": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2609
     },
     "valtellina-lach-da-la-forcola": {
       "regions": [

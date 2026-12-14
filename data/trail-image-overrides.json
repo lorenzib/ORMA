@@ -5821,6 +5821,21 @@
       }
     },
     {
+      "id": "il-rifugio-alpe-granda",
+      "approvedReviewId": "orma-route-map-il-rifugio-alpe-granda",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/il-rifugio-alpe-granda-route-map.jpg",
+        "heroImage": "images/trails/il-rifugio-alpe-granda-route-map.jpg",
+        "imageAlt": "Route map of Our di Fondo to the Rifugio Alpe Granda: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "imagna-la-passata-brumano",
       "approvedReviewId": "commons-imagna-la-passata-brumano-on-route",
       "approvedAt": "2026-12-07T21:00:00.000Z",
@@ -8327,6 +8342,21 @@
       }
     },
     {
+      "id": "orobie-bortolotti-baita-nedulo",
+      "approvedReviewId": "orma-route-map-orobie-bortolotti-baita-nedulo",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-bortolotti-baita-nedulo-route-map.jpg",
+        "heroImage": "images/trails/orobie-bortolotti-baita-nedulo-route-map.jpg",
+        "imageAlt": "Route map of Bortolotti to the Baita Nedulo (CAI 281): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "orobie-cima-di-grem-plassa-zambla",
       "approvedReviewId": "commons-orobie-cima-di-grem-plassa-zambla-on-route",
       "approvedAt": "2026-12-07T13:00:00.000Z",
@@ -8378,6 +8408,51 @@
       }
     },
     {
+      "id": "orobie-nona-passo-della-manina",
+      "approvedReviewId": "orma-route-map-orobie-nona-passo-della-manina",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-nona-passo-della-manina-route-map.jpg",
+        "heroImage": "images/trails/orobie-nona-passo-della-manina-route-map.jpg",
+        "imageAlt": "Route map of Nona to the Passo della Manina chapel (CAI 408): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "orobie-novazza-rifugio-gianpace",
+      "approvedReviewId": "orma-route-map-orobie-novazza-rifugio-gianpace",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-novazza-rifugio-gianpace-route-map.jpg",
+        "heroImage": "images/trails/orobie-novazza-rifugio-gianpace-route-map.jpg",
+        "imageAlt": "Route map of Novazza to the Rifugio Gianpace (CAI 232A): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "orobie-olmo-al-brembo-redivo",
+      "approvedReviewId": "orma-route-map-orobie-olmo-al-brembo-redivo",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-olmo-al-brembo-redivo-route-map.jpg",
+        "heroImage": "images/trails/orobie-olmo-al-brembo-redivo-route-map.jpg",
+        "imageAlt": "Route map of Olmo al Brembo to Redivo by the Pizzarèla arch (CAI 105B): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "orobie-passo-branchino-mezzeno",
       "approvedReviewId": "commons-orobie-passo-branchino-mezzeno-on-route",
       "approvedAt": "2026-12-07T13:00:00.000Z",
@@ -8409,6 +8484,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20221002-corno_zuccone_sud-050.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "orobie-segherie-le-some",
+      "approvedReviewId": "orma-route-map-orobie-segherie-le-some",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-segherie-le-some-route-map.jpg",
+        "heroImage": "images/trails/orobie-segherie-le-some-route-map.jpg",
+        "imageAlt": "Route map of Segherie to the Le Some pastures (CAI 425A): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "orobie-valle-falghera-valtorta",
+      "approvedReviewId": "orma-route-map-orobie-valle-falghera-valtorta",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/orobie-valle-falghera-valtorta-route-map.jpg",
+        "heroImage": "images/trails/orobie-valle-falghera-valtorta-route-map.jpg",
+        "imageAlt": "Route map of The old iron road up the Valle Falghera (CAI 104A): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -17283,6 +17388,21 @@
       }
     },
     {
+      "id": "vallesabbia-vaiale-passo-della-berga",
+      "approvedReviewId": "orma-route-map-vallesabbia-vaiale-passo-della-berga",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vallesabbia-vaiale-passo-della-berga-route-map.jpg",
+        "heroImage": "images/trails/vallesabbia-vaiale-passo-della-berga-route-map.jpg",
+        "imageAlt": "Route map of Vaiale to the Passo della Berga (CAI 439): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "valley-view",
       "approvedReviewId": "commons-valley-view",
       "approvedAt": "2026-09-07T16:37:15.690Z",
@@ -17805,6 +17925,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Federiatal-S.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valtellina-bocheta-de-valecia",
+      "approvedReviewId": "orma-route-map-valtellina-bocheta-de-valecia",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valtellina-bocheta-de-valecia-route-map.jpg",
+        "heroImage": "images/trails/valtellina-bocheta-de-valecia-route-map.jpg",
+        "imageAlt": "Route map of Up the Vallaccia to the Bocheta de Valecia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

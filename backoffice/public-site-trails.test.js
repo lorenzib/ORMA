@@ -710,8 +710,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1145 and 1143 with six walks from Absam, Gnadenwald and Wattens
     // at the foot of the Karwendel (all with the map picture until a photo
     // comes).
-    expect(catalogue).toHaveLength(1145);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1143);
+    // Then 1154 and 1152 with nine photo-held Lombardy walks built with
+    // their route map (holds-lombardy-2)
+    expect(catalogue).toHaveLength(1154);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1152);
   });
 
   test('requires the artwork the public trail page needs',()=>{

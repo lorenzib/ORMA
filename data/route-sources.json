@@ -8969,6 +8969,78 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "il-rifugio-alpe-granda": {
+      "url": "https://www.in-lombardia.it/itinerari/verso-il-rifugio-alpe-granda",
+      "publisher": "Regione Lombardia, in-Lombardia",
+      "name": "Verso il Rifugio Alpe Granda",
+      "quote": "Durata/Lunghezza 1 ora 3km · Dislivello Salita: 300m · Difficoltà Facile · Primavera / Estate · “ci incamminiamo sulla pista sterrata che, dopo pochi tornanti, porta all’Alpe Granda”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "vallesabbia-vaiale-passo-della-berga": {
+      "url": "https://www.outdooractive.com/it/r/801341385",
+      "publisher": "Turismo Valle Sabbia e Lago d’Idro (Comunità Montana di Valle Sabbia) (Outdooractive)",
+      "name": "Vaiale-P.sso della Berga",
+      "quote": "Media · Distanza 4,6 km · Durata 2:10 h · Salita 713 m · Discesa 9 m · Punto più alto 1.532 m · “Per il ritorno bisogna percorrere a ritroso il sentiero di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-segherie-le-some": {
+      "url": "https://caibergamo.it/geoportale/sentieri/425a",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 425A: Segherie (Azzone) - Le Some",
+      "quote": "Sentiero 425A: Segherie (Azzone) - Le Some · Zona Val di Scalve · Difficoltà T: Turistico · Esposizione Ovest · Periodo consigliato tutto l’anno · Tempi Andata 1:15 Ritorno 0:45 · Dislivelli Salita ca. 400 m Discesa ca. 0 m · Lunghezza circa 2000 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-nona-passo-della-manina": {
+      "url": "https://caibergamo.it/geoportale/sentieri/408",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 408: Nona - Manina (Chiesetta)",
+      "quote": "Sentiero 408: Nona - Manina (Chiesetta) · Zona Val di Scalve · Difficoltà E: Escursionistico · Esposizione Nord-est · Periodo consigliato aprile-ottobre · Tempi Andata 1:30 Ritorno 1:10 · Dislivelli Salita ca. 530 m Discesa ca. 100 m · Lunghezza circa 3500 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-valle-falghera-valtorta": {
+      "url": "https://caibergamo.it/geoportale/sentieri/104a",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 104A: loc. Gualtieri (Valtorta) - incrocio sentiero 104",
+      "quote": "Sentiero 104A: loc. Gualtieri (Valtorta) - incrocio sentiero 104 · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Tempi Andata 1:00 Ritorno 0:45 · Dislivelli Salita ca. 358 m Discesa ca. 120 m · Lunghezza circa 2240 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-olmo-al-brembo-redivo": {
+      "url": "https://caibergamo.it/geoportale/sentieri/105b",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 105B: Olmo al Brembo - località Redivo (Averara)",
+      "quote": "Sentiero 105B: Olmo al Brembo - località Redivo (Averara) · Zona Alta Valle Brembana · Difficoltà E: Escursionistico · Tempi Andata 1:10 Ritorno 1:00 · Dislivelli Salita ca. 211 m Discesa ca. 112 m · Lunghezza circa 2240 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-novazza-rifugio-gianpace": {
+      "url": "https://caibergamo.it/geoportale/sentieri/232a",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 232A: Novazza - Rifugio Gianpace",
+      "quote": "Sentiero 232A: Novazza - Rifugio Gianpace · Zona Alta Val Seriana · Difficoltà E: Escursionistico · Esposizione Nord · Periodo consigliato maggio-ottobre · Tempi Andata 1:00 Ritorno 0:50 · Dislivelli Salita ca. 465 m Discesa ca. 20 m · Lunghezza circa 3600 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "orobie-bortolotti-baita-nedulo": {
+      "url": "https://caibergamo.it/geoportale/sentieri/281",
+      "publisher": "CAI Sezione di Bergamo, Geoportale dei sentieri (caibergamo.it/geoportale), data released under the Italian Open Data Licence 2.0 (caibergamo.it/iodl)",
+      "name": "Sentiero 281: Bortolotti - B.ta Nedulo (incr. sentiero 233)",
+      "quote": "Sentiero 281: Bortolotti - B.ta Nedulo (incr. sentiero 233) · Zona Alta Val Seriana · Difficoltà E: Escursionistico · Esposizione Sud-est · Periodo consigliato maggio-ottobre · Tempi Andata 1:50 Ritorno 1:20 · Dislivelli Salita ca. 370 m Discesa ca. 40 m · Lunghezza circa 4600 metri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "valtellina-bocheta-de-valecia": {
+      "url": "https://www.outdooractive.com/it/r/804596576",
+      "publisher": "Valtellina Outdoor (the Province of Sondrio and its Comunità Montane, on Outdooractive; these tours are written by the Ufficio Turistico Livigno)",
+      "name": "Bocheta de Valecia",
+      "quote": "Media · Distanza 7,1 km · Durata 2:39 h · Salita 624 m · Discesa 33 m · Punto più alto 2.614 m · “Arrivati ai piedi de La Fo’pa, il sentiero si fa più impegnativo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
     }
   }
 }

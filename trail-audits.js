@@ -117898,6 +117898,632 @@
       ],
       startPoint: { lat: 47.288076, lng: 11.591923, label: "The foot of the Piepmatzweg, Vögelsbergweg in Wattens" },
       desc: "A family theme trail up the Vögelsberg above Wattens, along a forest sledge run past twelve play stations, and back down. 4.2 km, about 2 h 05."
+    },
+    'il-rifugio-alpe-granda': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // in-Lombardia, the official tourism portal of Regione Lombardia: “Verso il Rifugio Alpe Granda”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the portal’s one-way GPX, which runs from Our di Fondo to the hut: 6 km, 300 m up and down by the published figures, about 2 h 20 measured by ORMA (DIN 33466 on the published figures); drawn 5.74 km. EU-DEM reads about 400 m from the start (about 1,270 m) to the high point (about 1,670 m), more than the portal’s 300 m. Communes: Buglio in Monte and, for the last 0.5 km, Ardenno (neither publishes a dog rule online: national rule). No park, reserve or Natura 2000 site. Roads: the first 1 km is the paved farm road (unclassified) from Our di Fondo to the hairpin where the track leaves, 2.1 km both ways (36%); the rest dirt track and path. OSM sac_scale none except 66 m T2. The portal lists it for spring and summer. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Our di Fondo – Alpe Granda – Rifugio Alpe Granda (Buglio in Monte and Ardenno, Valtellina)",
+      distance: 6,
+      elevation: 300,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "in-Lombardia publishes this walk one way, from Our di Fondo to the Rifugio Alpe Granda (3 km, 300 m up, 1 h). ORMA draws it there and back on the same way: 6 km with 300 m up and 300 m down. The time, about 2 h 20, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Buglio in Monte, following the signs for the maggenghi, on the farm road towards Our di Fondo (at the fork after Nansegolo keep left on the narrow, unprotected road). Start at the Baite di Our di Fondo, where the portal’s line begins.",
+        "sequence": "Leave the huts of Our di Fondo behind and follow the farm road along its long traverse to the next hairpin to the right, where a dirt track leaves on the left (the portal suggests parking here). Take the dirt track, which climbs in a few hairpins to the pastures of the Alpe Granda. At the alp turn right, drop into a hollow with a lone hut and, a little higher on the right, you reach the Rifugio Alpe Granda, where the published walk ends. Come back the same way.",
+        "switches": "Along the farm road from Our di Fondo to the hairpin; left on the dirt track up to the Alpe Granda; right at the alp, through the hollow, to the Rifugio Alpe Granda; back the same way.",
+        "sources": [
+          {
+            "label": "in-Lombardia, Verso il Rifugio Alpe Granda",
+            "url": "https://www.in-lombardia.it/itinerari/verso-il-rifugio-alpe-granda",
+            "authority": "Regione Lombardia (in-Lombardia)",
+            "tag": "regional tourism portal",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a spring or summer photo of the track to the Alpe Granda or the Rifugio Alpe Granda): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from The maggenghi of Our di Fondo on the farm road above Buglio in Monte, where the portal’s line starts, as in-Lombardia, the official tourism portal of Regione Lombardia publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The portal gives no path number: from Our di Fondo follow the farm road to the hairpin, the dirt track to the Alpe Granda and the path to the hut, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3 km, 300 m up, 1 h (in-Lombardia); EU-DEM reads about 400 m between about 1,270 m at Our di Fondo and 1,670 m. There and back on the same way: 6 km, 300 m up and 300 m down by the published figures; about 2 h 20 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "in-Lombardia, “Verso il Rifugio Alpe Granda”",
+          "Comuni di Buglio in Monte and Ardenno: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Buglio in Monte for most of the line, Ardenno for the last 0.5 km; no park, reserve or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first kilometre is a paved farm road open to cars: keep your dog close there","Cows may graze on the Alpe Granda in summer: keep your dog on the lead and give the herd room"],
+      terrainType: "Paved farm road, dirt track and pasture path",
+      shadeDescription: "Partly in larch and spruce wood on the track; the alp and the hut are open.",
+      terrainDescription: "A short climb on the sunny side of the lower Valtellina above Buglio in Monte: from the old maggenghi of Our di Fondo along a farm road and up a dirt track in hairpins to the wide pastures of the Alpe Granda and its hut, with the Orobie across the valley.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Drive up from Buglio in Monte to Our di Fondo: 3 km one way with 300 m up, 1 h as the portal lists, and the same way back, about 2 h 20 in all by ORMA’s estimate. Come in late spring or summer, when the alp is green.",
+      sourceLinks: [
+        { label: "in-Lombardia, Verso il Rifugio Alpe Granda", url: "https://www.in-lombardia.it/itinerari/verso-il-rifugio-alpe-granda" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.193389, lng: 9.673181, label: "The maggenghi of Our di Fondo on the farm road above Buglio in Monte, where the portal’s line starts" },
+      desc: "A farm road and a dirt track from Our di Fondo above Buglio in Monte up to the pastures of the Alpe Granda and its hut, and back the same way. 6 km, about 2 h 20."
+    },
+    'vallesabbia-vaiale-passo-della-berga': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // Turismo Valle Sabbia e Lago d’Idro on Outdooractive: “Vaiale-P.sso della Berga”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, as the page asks (“percorrere a ritroso il sentiero di salita”): 9.2 km, 722 m up and down (713 + 9), about 5 h measured by ORMA (DIN 33466 on the published figures); drawn 9.55 km. At km 1.91 the board’s own line goes about 37 m along a side path and back, declared as a side trip. Commune: Lavenone (no dog rule found online: national rule; its transparency portal answers 403 to reads from here). No park, reserve or Natura 2000 site. Roads: none; the board counts the first 1.1 km as asphalt, which OSM maps as a gravel and concrete farm track; the rest path. OSM marks the whole path, about 3.7 km each way, mountain_hiking (T2): caution line. Board grade Media; board months March to September. Between 819 m and 1,532 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Vaiale – crest of the Piccole Dolomiti – Passo della Berga (Lavenone, Valle Sabbia)",
+      distance: 9.2,
+      elevation: 722,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Turismo Valle Sabbia e Lago d’Idro publishes this walk one way, from Vaiale to the Passo della Berga (4.6 km, 713 m up and 9 m down, 2 h 10), and says to come back on the same path. ORMA draws it there and back: 9.2 km with 722 m up and 722 m down. The time, about 5 h, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive from Lavenone on Via Presegno towards Presegno and Bisenzio; after about 7.2 km turn right for Vaiale and park near the Agriturismo Piccole Dolomiti, the start the board gives.",
+        "sequence": "Walk on along a pleasant lane for about 15 minutes to the first junction, well marked with the Resistance waymark, CAI 439 and the Ippovia Adamello–Garda. Turn right there for the Passo della Berga (1 h 20). Climb the whole crest on a well-trodden path to the Passo della Berga, on the road from the Baremone, where the published walk ends. Come back the same way, as the page asks.",
+        "switches": "Along the lane from Vaiale; right at the first junction (Resistance waymark, CAI 439) for the Passo della Berga; up the crest to the pass; back the same way.",
+        "sources": [
+          {
+            "label": "Turismo Valle Sabbia e Lago d’Idro, Vaiale-P.sso della Berga (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/801341385",
+            "authority": "Turismo Valle Sabbia e Lago d’Idro (Comunità Montana di Valle Sabbia)",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the crest path (CAI 439, Resistance waymarks) or the Passo della Berga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from Vaiale, by the Agriturismo Piccole Dolomiti, 8 km up the road from Lavenone towards Presegno, as Turismo Valle Sabbia e Lago d’Idro on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 9.6 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From Vaiale, follow the Resistance waymarks and CAI path 439 for the Passo della Berga, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.6 km, 713 m up and 9 m down, 2 h 10, between 819 m and 1,532 m (Turismo Valle Sabbia e Lago d’Idro on Outdooractive). There and back on the same path: 9.2 km, 722 m up and 722 m down; about 5 h measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Turismo Valle Sabbia e Lago d’Idro on Outdooractive, “Vaiale-P.sso della Berga” (its tour page, with figures and line)",
+          "Comune di Lavenone: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Lavenone for the whole line; no park, reserve or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Almost the whole path, about 3.7 km each way, is mountain path (T2 on OSM) on a steep crest: keep your dog close, above all on the way down","A long climb: more than 700 m up and down in all; take it slowly with an older dog","Cattle and horses may use the same crest: keep your dog on the lead near them"],
+      terrainType: "Farm track and mountain path on a crest",
+      shadeDescription: "Patchy: wood on the lower crest, open meadows and rock towards the pass.",
+      terrainDescription: "A panoramic ridge walk in the Piccole Dolomiti of the Valle Sabbia, the limestone towers between Lavenone and the Val Trompia: from the hamlet of Vaiale along a lane, then up the long crest on a path marked in memory of the partisan brigades Perlasca and Margheriti, who fought here, to the Passo della Berga.",
+      waterDescription: "No water on the crest. Bring plenty for you and your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Drive up from Lavenone to Vaiale: 4.6 km one way with 713 m up, 2 h 10 as the board lists, and the same way back, about 5 h in all by ORMA’s estimate. The board recommends March to September; avoid hot afternoons on the open crest.",
+      sourceLinks: [
+        { label: "Turismo Valle Sabbia e Lago d’Idro on Outdooractive, Vaiale-P.sso della Berga", url: "https://www.outdooractive.com/it/r/801341385" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.91,"note":"The board’s own line goes about 37 m along a side path at the junction and back."}],
+      startPoint: { lat: 45.78485, lng: 10.415639, label: "Vaiale, by the Agriturismo Piccole Dolomiti, 8 km up the road from Lavenone towards Presegno, the published start" },
+      desc: "A ridge path from Vaiale above Lavenone up the crest of the Piccole Dolomiti to the Passo della Berga, on the path marked in memory of the Resistance, and back the same way. 9.2 km, about 5 h."
+    },
+    'orobie-segherie-le-some': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 425A: Segherie (Azzone) - Le Some”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 425A, built there and back on the register’s GPX, which runs from the Segherie bridge to Le Some: 4 km, 400 m up and down, 2 h (the register’s 1 h 15 out and 45 min back); drawn 3.83 km. Commune: Azzone (Comunità Montana di Scalve animal regulation, art. 6: lead or muzzle on public ground; art. 7: lead or close control in the park and Natura 2000 sites). The whole line is in the Parco delle Orobie Bergamasche, the ZPS IT2060401 and the ZSC IT2060004 Alta Val di Scalve: no walkers’ dog rule. The Riserva Boschi del Giovetto di Palline, which bans dogs, lies south of the Segherie bridge: the line starts at the bridge and climbs north, outside it (geoportal, every point). Roads: none; the whole line is forest road (OSM track), partly concrete. OSM sac_scale none; register grade T. Register period all year. Between about 1,036 m and 1,427 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Segherie bridge – Val Giogna – Le Some (Azzone, Val di Scalve, Parco delle Orobie Bergamasche)",
+      distance: 4,
+      elevation: 400,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Segherie bridge to Le Some (about 2 km, about 400 m up, 1 h 15 out and 45 min back). ORMA walks it there and back on the same forest road: 4 km with 400 m of climb, about 2 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Azzone (parking near the sports field, as the register suggests) follow the Via Decia towards the Giovetto di Paline for about 2 km to the Segherie, with the restored Furfì sawmill. Start just before the Segherie bridge, where path 425A leaves on the left.",
+        "sequence": "Do not cross the bridge: path 425A leaves on the left just before it and follows the steep forest road the whole way, climbing near the Val Giogna. In hairpins through the spruce wood, on stretches of concrete and of gravel, it reaches the pastures of Le Some (1,430 m) and the Cascina Bois, where paths 419 and 425 meet and the published path ends. Come back the same way.",
+        "switches": "Left just before the Segherie bridge on path 425A; the forest road in hairpins through the spruce wood by the Val Giogna; the pastures of Le Some; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 425A (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/425a",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo on the forest road north of the Segherie bridge: the bridge or the Le Some pastures (not the Giovetto reserve south of the bridge)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from The Segherie bridge on the Via Decia, 2 km beyond Azzone, where path 425A leaves, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 425A from the Segherie bridge to Le Some, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2 km, about 400 m up, T, from about 1,020 m at the Segherie to about 1,420 m at Le Some, 1 h 15 out and 45 min back (CAI Bergamo, Geoportale, path 425A). There and back on the same way: 4 km with 400 m of climb, about 2 h."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 425A: Segherie (Azzone) - Le Some” (path sheet, IODL 2.0)",
+          "Comunità Montana di Scalve, Regolamento per la tutela del benessere degli animali (Assemblea n. 16 of 29 July 2016, amended n. 6 of 11 March 2026), covering Azzone, Colere, Schilpario and Vilminore di Scalve: art. 6 c. 2, dogs of any breed and size “non potranno circolare in area pubblica e/o privata ad uso pubblico senza essere tenuti al guinzaglio o essere dotati di museruola”, extendable leads at most 3 m; art. 7 c. 1, in the Parco delle Orobie and the Natura 2000 sites dogs on a lead or under the handler’s direct and constant control",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "ZSC IT2060004 Alta Val di Scalve: its conservation measures (DGR X/1029 of 5 December 2013, annexes) and plan have no clause on walkers’ dogs",
+          "Riserva naturale Boschi del Giovetto di Palline: dogs banned (DGR XI/1757 of 17 June 2019, Norme art. 1 c. 1 n. 13); the reserve lies south of the Segherie bridge and the line stays outside it",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Azzone for the whole line; Parco delle Orobie Bergamasche, ZPS IT2060401 and ZSC IT2060004 throughout; no reserve on the line",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Riserva dei Boschi del Giovetto di Palline, south of the Segherie bridge, does not admit dogs: do not cross the bridge, and keep to path 425A","The forest road is steep and open to forestry and farm vehicles: keep your dog close when one passes"],
+      terrainType: "Steep forest road, concrete and gravel",
+      shadeDescription: "Almost all in spruce wood; the pastures of Le Some are open.",
+      terrainDescription: "A short, steady climb in the Val di Scalve: from the old sawmills on the Via Decia, where the restored Furfì sawmill is now a museum, up a steep forest road in hairpins through the spruce woods beside the Val Giogna to the open pastures of Le Some and the Cascina Bois.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead, or muzzled, as the Comunità Montana di Scalve asks on public ground, and on a lead or under close control in the Orobie park. Do not cross the Segherie bridge into the Giovetto reserve, which does not admit dogs.",
+      tips: "Park in Azzone and drive or walk the Via Decia to the Segherie: 2 km one way with 400 m up, 1 h 15 up and 45 min down as the register gives. The register recommends it all year; in winter check for snow and ice on the forest road.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 425A: Segherie (Azzone) - Le Some", url: "https://caibergamo.it/geoportale/sentieri/425a" },
+        { label: "Comunità Montana di Scalve, Regolamento per la tutela del benessere degli animali (2016, amended 2026)", url: "https://www.cmscalve.bg.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_8.html" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.973245, lng: 10.129887, label: "The Segherie bridge on the Via Decia, 2 km beyond Azzone, where path 425A leaves" },
+      desc: "A steep forest road from the Segherie bridge above Azzone through spruce woods up to the pastures of Le Some in the Val di Scalve, and back the same way. 4 km, about 2 h."
+    },
+    'orobie-nona-passo-della-manina': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 408: Nona - Manina (Chiesetta)”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 408, built there and back on the register’s GPX, which runs from Nona to the notch below the Manina chapel: 7 km, 630 m up and down (530 + 100), 2 h 40 (the register’s 1 h 30 out and 1 h 10 back); drawn 6.78 km. Commune: Vilminore di Scalve: Polizia Urbana art. 45, all dogs on a lead or muzzled and medium and large dogs on a lead and muzzled in public areas (owner, 11 Dec 2026: built with the lead-and-muzzle line); the Comunità Montana di Scalve regulation adds lead or close control in the park and Natura 2000 sites. Parco delle Orobie Bergamasche and ZPS IT2060401 from km 0.25, ZSC IT2060005 Val Sedornia – Val Zurio – Pizzo della Presolana from km 0.5: no walkers’ dog rule. Roads: 22 m of Via Manina; then 5.4 km of dirt and forest road (OSM track) and 1.35 km of path. OSM sac_scale hiking or none; register grade E. Since July 2019 the path no longer passes the Case Rosse huts but crosses the valley floor just below them, as the register says and the line follows. Register period April to October. Between about 1,356 m and 1,782 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nona – valley of the Nembo – Case Rosse – Passo della Manina (Vilminore di Scalve, Val di Scalve, Parco delle Orobie Bergamasche)",
+      distance: 7,
+      elevation: 630,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Nona to the notch below the Manina chapel (about 3.5 km, about 530 m up and 100 m down, 1 h 30 out and 1 h 10 back). ORMA walks it there and back on the same way: 7 km with 630 m of climb, about 2 h 40.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start beside the church of Nona (1,341 m), a hamlet of Vilminore di Scalve, where path 408 begins on Via Manina. Park in the centre of Nona or at the west end of the hamlet on Via S. Fermo; in summer parking in Nona is paid (tickets at the Osteria della Nona).",
+        "sequence": "From the church follow Via Manina onto the strada vicinale di Elli, and on along the dirt road up the left side of the valley of the Nembo stream. It climbs at a steady gradient and leaves the wood for the area of the old miners’ huts (1,637 m), with the private Case Rosse hut of the G.A.C. Near the huts take the forest road on the left, which drops a little to cross the valley floor, then climb the other side past a hut. Gain height on the slopes of the Monte Pizzul to the notch just below the chapel of the Passo della Manina (1,793 m), where path 408 ends, meeting paths 401 and 407. Come back the same way.",
+        "switches": "Via Manina and the strada vicinale di Elli from Nona; the dirt road up the valley of the Nembo; left at the Case Rosse on the forest road across the valley floor; up past a hut and across the slopes of the Monte Pizzul to the notch below the Manina chapel; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 408 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/408",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo of the Case Rosse hut, the dirt road up the Nembo valley or the Manina chapel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from The church of Nona, a hamlet of Vilminore di Scalve, where path 408 starts on Via Manina, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 408 from Nona to the Passo della Manina, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 3.5 km, about 530 m up and 100 m down, E, from about 1,350 m at Nona to about 1,780 m below the chapel, 1 h 30 out and 1 h 10 back (CAI Bergamo, Geoportale, path 408). There and back on the same way: 7 km with 630 m of climb, about 2 h 40."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 408: Nona - Manina (Chiesetta)” (path sheet, IODL 2.0)",
+          "Comune di Vilminore di Scalve, Regolamento di Polizia Urbana (C.C. n. 49 of 30 November 2007, amended C.C. n. 5 of 27 January 2017), art. 45: c. 2, all dogs on a lead or muzzled in public areas and private areas open to the public; c. 3, medium and large dogs “tenuti al guinzaglio e muniti di museruola” (on a lead and muzzled) there (owner, 11 December 2026: build with the muzzle line)",
+          "Comunità Montana di Scalve, Regolamento per la tutela del benessere degli animali (Assemblea n. 16 of 29 July 2016, amended n. 6 of 11 March 2026), covering Azzone, Colere, Schilpario and Vilminore di Scalve: art. 6 c. 2, dogs of any breed and size “non potranno circolare in area pubblica e/o privata ad uso pubblico senza essere tenuti al guinzaglio o essere dotati di museruola”, extendable leads at most 3 m; art. 7 c. 1, in the Parco delle Orobie and the Natura 2000 sites dogs on a lead or under the handler’s direct and constant control",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "ZSC IT2060005 Val Sedornia – Val Zurio – Pizzo della Presolana: its conservation measures (DGR X/1029 of 5 December 2013, annexes) and plan have no clause on walkers’ dogs",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Vilminore di Scalve for the whole line; Parco delle Orobie Bergamasche and ZPS IT2060401 from km 0.25, ZSC IT2060005 from km 0.5",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Vilminore di Scalve requires medium and large dogs to be on a lead and muzzled on public ground, and every dog on a lead or muzzled","The dirt road is open to farm and authorised vehicles: keep your dog close when one passes","Cows graze on the pastures below the pass in summer: keep your dog on the lead near the herds"],
+      terrainType: "Dirt and forest road, then mountain path",
+      shadeDescription: "The first stretch is in wood; above the Case Rosse the way is open pasture.",
+      terrainDescription: "A steady climb in the Val di Scalve: from the hamlet of Nona up the dirt road of the Nembo valley, out of the wood to the old miners’ huts of the Case Rosse, below the green tops of the Punta delle Oche and the Pizzul, and across the slopes to the little Alpini chapel at the Passo della Manina, looking over to the Val Seriana.",
+      waterDescription: "No drinking water is mapped on the line (OSM); the Case Rosse hut is private. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle if your dog is medium-sized or large: Vilminore di Scalve’s regulation (art. 45) requires both for medium and large dogs on public ground, and a lead or a muzzle for every dog.",
+      tips: "Park in Nona (paid in summer): 3.5 km one way with 530 m up and 100 m down, 1 h 30 up and 1 h 10 down as the register gives. The register recommends April to October; early in the season check for snow below the pass.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 408: Nona - Manina (Chiesetta)", url: "https://caibergamo.it/geoportale/sentieri/408" },
+        { label: "Comune di Vilminore di Scalve, Regolamento di Polizia Urbana (2007, amended 2017), art. 45", url: "https://www.comune.vilminore.bg.it/amministrazione/documenti_e_dati/atti_normativi/documento_59.html" },
+        { label: "Comunità Montana di Scalve, Regolamento per la tutela del benessere degli animali (2016, amended 2026)", url: "https://www.cmscalve.bg.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_8.html" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.003386, lng: 10.055551, label: "The church of Nona, a hamlet of Vilminore di Scalve, where path 408 starts on Via Manina" },
+      desc: "A dirt road from Nona above Vilminore up the Nembo valley past the old miners’ huts of the Case Rosse, and a path across the Monte Pizzul to the chapel at the Passo della Manina, and back the same way. 7 km, about 2 h 40."
+    },
+    'orobie-valle-falghera-valtorta': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 104A: loc. Gualtieri (Valtorta) - incrocio sentiero 104”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 104A, built there and back on the register’s GPX, which runs from the road to the Piani di Ceresola up to the junction with path 104: 4.48 km, 478 m up and down (358 + 120), 1 h 45 (the register’s 1 h out and 45 min back); drawn 4.62 km. Commune: Valtorta (no dog rule found online: national rule). Parco delle Orobie Bergamasche and ZPS IT2060401 on the upper half: no walkers’ dog rule. Roads: none; the whole line is path. OSM marks 4.2 km mountain_hiking (T2): caution line; register grade E. The path crosses the streams on two small concrete bridges and three fords. The register gives no period: season from the snow estimate. Between about 1,074 m and 1,345 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 98% and 97%.
+      area: "Gualtieri – Valle Falghera – Foppa di Ross – junction with path 104 (Valtorta, Alta Valle Brembana, Parco delle Orobie Bergamasche)",
+      distance: 4.48,
+      elevation: 478,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from the Ceresola road to the junction with path 104 (about 2.24 km, about 358 m up and 120 m down, 1 h out and 45 min back). ORMA walks it there and back on the same path: 4.48 km with 478 m of climb, about 1 h 45.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the entrance of Valtorta, with its clock tower, drive about 1.5 km up the road to the Piani di Ceresola. Just past a wide left-hand hairpin, path 104A starts on the right, signed for the Falghera.",
+        "sequence": "The path follows the Valle Falghera, a stretch of the old Via del Ferro, where iron ore was mined and carried down to Valtorta. Through fine tall beech wood, with gentle climbs and level stretches, you pass a first mine entrance and go on towards the huts of Foppa di Ross. Just below them cross the lively Caravino stream on a small concrete bridge with a green rail and, after a short stretch beside it, reach a clearing where the Caravino meets the stream of the Valle del Borae. Cross the second small concrete bridge, with a steel-cable rail, to the right bank of the Borae. The path climbs steeply for a moment, then goes on more gently north-east above the stream; after about 500 m ford the stream, and ford it twice more higher up, past small level charcoal-burners’ hearths, to the junction with path 104 at about 1,330 m, where the published path ends. Come back the same way.",
+        "switches": "Right off the Ceresola road on path 104A; the beech woods of the Valle Falghera past the mine entrance; over the Caravino on the concrete bridge below Foppa di Ross; over the Borae on the second bridge; up beside the Borae with three fords to the junction with path 104; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 104A (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/104a",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo of the path or the beech woods of the Valle Falghera): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.24 km from The start of path 104A on the road from Valtorta to the Piani di Ceresola, about 1.5 km above the village, just past a wide left-hand hairpin, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.6 km, with 98% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 104A from the Ceresola road to the junction with path 104, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.24 km, about 358 m up and 120 m down, E, between about 1,042 m and 1,322 m, 1 h out and 45 min back (CAI Bergamo, Geoportale, path 104A). There and back on the same path: 4.48 km with 478 m of climb, about 1 h 45."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 104A: loc. Gualtieri (Valtorta) - incrocio sentiero 104” (path sheet, IODL 2.0)",
+          "Comune di Valtorta: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Valtorta for the whole line; Parco delle Orobie Bergamasche and ZPS IT2060401 on the upper half",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Almost the whole path, about 2.1 km each way, is mountain path (T2 on OSM): keep your dog close on the way down","The path fords the Borae stream three times: after heavy rain the fords can be deep and fast, so turn back if in doubt"],
+      terrainType: "Mountain path through beech wood, with fords",
+      shadeDescription: "Almost all in tall beech wood.",
+      terrainDescription: "A quiet path in the Alta Valle Brembana above Valtorta, once a village of iron and nails: up the Valle Falghera on a stretch of the old Via del Ferro, past an old iron-mine entrance and the level hearths where charcoal was burnt, through tall beech woods and across the Caravino and Borae streams.",
+      waterDescription: "The Caravino and Borae streams run beside and across the path: fill a bowl at a calm spot. No drinking water is mapped.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Drive 1.5 km up the Ceresola road from Valtorta to the start: 2.24 km one way with 358 m up and 120 m down, 1 h up and 45 min back as the register gives. Lovely in autumn among the beeches; skip it after heavy rain, when the fords run high.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 104A: loc. Gualtieri (Valtorta) - incrocio sentiero 104", url: "https://caibergamo.it/geoportale/sentieri/104a" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.982016, lng: 9.526049, label: "The start of path 104A on the road from Valtorta to the Piani di Ceresola, about 1.5 km above the village, just past a wide left-hand hairpin" },
+      desc: "A path through tall beech woods above Valtorta up the Valle Falghera, on the old iron road past a mine entrance, across the Caravino and Borae streams to the junction with path 104, and back the same way. 4.48 km, about 1 h 45."
+    },
+    'orobie-olmo-al-brembo-redivo': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 105B: Olmo al Brembo - località Redivo (Averara)”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 105B, built there and back on the register’s GPX, which runs from Olmo al Brembo to Redivo: 4.48 km, 323 m up and down (211 + 112), 2 h 10 (the register’s 1 h 10 out and 1 h back); drawn 4.53 km. The register’s note suggests another way back from Redivo by Averara and path 105 (a suggested other way back, fine: owner, 11 Dec 2026); ORMA walks the same path back. Communes: Olmo al Brembo and Averara (neither publishes a dog rule online: national rule). No park, reserve or Natura 2000 site. Roads: 83 m on the SP8 in all, as the register says (“un breve tratto”); 590 m of lanes in Olmo and at Redivo (13%), where a lane has replaced the old path; the rest path and track. OSM marks about 3 km mountain_hiking (T2): caution line; register grade E. The register gives no period: season from the snow estimate. Between about 591 m and 736 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Olmo al Brembo – Baite Roncale – Corna della Pizzarèla – Ronchi – Lavaggio – Redivo (Olmo al Brembo and Averara, Alta Valle Brembana)",
+      distance: 4.48,
+      elevation: 323,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Olmo al Brembo to Redivo (about 2.24 km, about 211 m up and 112 m down, 1 h 10 out and 1 h back), and suggests coming back by Averara and path 105. ORMA walks it there and back on the same path: 4.48 km with 323 m of climb, about 2 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park in Olmo al Brembo near the fork of the road to Cusio, as the register suggests; path 105B starts just outside the village on the provincial road to Averara.",
+        "sequence": "Cross the bridge of the provincial road, turn left by the little church of San Rocco and follow Via Portici along the right bank of the Brembo to the west end of the village. At a clear fork keep right, soon onto a clear path along the left bank of the Acqua Nera stream; at a small bridge keep right without crossing it. The path brings you up to the provincial road, which you follow for a short stretch before taking the waymarked path 105B. Five minutes on you reach the farmsteads of the Baite Roncale, one of them, “la Stala”, finely restored. Gradients stay moderate and waymarks are frequent where minor tracks cross. After about 30 minutes the path goes through a rock arch, the Corna or Büsa della Pizzarèla, with the big Baita della Pizzarèla against the rock beyond it. About 30 minutes more bring you to Ronchi, with the restored Runchel hut, and to the old houses of Lavaggio; follow the lane that has replaced the path to the hamlet of Valle and to Redivo, with the arcaded Bottagisi house and the church of San Pantaleone, where the path ends. Come back the same way.",
+        "switches": "Over the provincial road bridge, left by San Rocco along Via Portici; right at the fork onto the path by the Acqua Nera, right at the small bridge; a short stretch on the provincial road, then path 105B past the Baite Roncale; through the Pizzarèla arch to Ronchi and Lavaggio; the lane to Valle and Redivo; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 105B (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/105b",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo of the path, the Pizzarèla rock arch or Redivo): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.24 km from Olmo al Brembo, near the fork of the road to Cusio, where the register suggests parking, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 105B from Olmo al Brembo to Redivo, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 2.24 km, about 211 m up and 112 m down, E, between about 571 m and 720 m, 1 h 10 out and 1 h back (CAI Bergamo, Geoportale, path 105B). There and back on the same path: 4.48 km with 323 m of climb, about 2 h 10."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 105B: Olmo al Brembo - località Redivo (Averara)” (path sheet, IODL 2.0)",
+          "Comuni di Olmo al Brembo and Averara: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Olmo al Brembo for the first 0.8 km, Averara for the rest; no park, reserve or Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk follows the SP8 provincial road for about 40 m each way and crosses it in Olmo: keep your dog on a short lead there","About 1.5 km each way is mountain path (T2 on OSM): keep your dog close on the steeper bits"],
+      terrainType: "Old path, lanes and hamlet streets",
+      shadeDescription: "Mostly in wood along the hillside; the hamlets are open.",
+      terrainDescription: "A short walk through the history of the Alta Valle Brembana: from Olmo al Brembo along the Acqua Nera stream and up the hillside past old stone farmsteads and through the natural rock arch of the Pizzarèla, to the hamlets of Lavaggio, Valle and Redivo above Averara, with its arcaded old house and fifteenth-century bell tower.",
+      waterDescription: "The Acqua Nera stream runs beside the first stretch. No drinking water is mapped on the path; there are fountains in the villages. Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Park in Olmo al Brembo: 2.24 km one way with 211 m up and 112 m down, 1 h 10 out and 1 h back as the register gives. It is low, so good in most seasons; from Lavaggio a short detour up a stair leads to the church of San Rocco on its knoll.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 105B: Olmo al Brembo - località Redivo (Averara)", url: "https://caibergamo.it/geoportale/sentieri/105b" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.974156, lng: 9.645944, label: "Olmo al Brembo, near the fork of the road to Cusio, where the register suggests parking" },
+      desc: "An old path from Olmo al Brembo along the Acqua Nera and through the rock arch of the Pizzarèla to the hamlets of Lavaggio, Valle and Redivo above Averara, and back the same way. 4.48 km, about 2 h 10."
+    },
+    'orobie-novazza-rifugio-gianpace': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 232A: Novazza - Rifugio Gianpace”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 232A, built there and back on the register’s GPX reversed to start at Novazza (the file runs from the hut down; the reversed copy is in the batch folder): 7.2 km, 485 m up and down (465 + 20), 1 h 50 (the register’s 1 h out and 50 min back); drawn 7.10 km. It keeps to the left (orographic right) side of the Goglio and Sanguigno valleys; the in-Lombardia Val Sanguigno walk to the same hut (holds-lombardy-1) climbs path 232 on the other bank, with 10–15% of the lines close together. Commune: Valgoglio (no dog rule found online: national rule; the Valle Seriana cycle-path regulation it publishes covers only that path). Parco delle Orobie Bergamasche and ZPS IT2060401 on the upper part: no walkers’ dog rule. Roads: none; 1.4 km of concrete mine road (OSM track) at the start, the rest path. OSM marks about 5.7 km mountain_hiking (T2): caution line; register grade E. Register period May to October. Between about 883 m and 1,357 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Novazza – mines – Goglio valley – Val Sanguigno – Rifugio Gianpace (Valgoglio, Alta Val Seriana, Parco delle Orobie Bergamasche)",
+      distance: 7.2,
+      elevation: 485,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Novazza to the Rifugio Gianpace (about 3.6 km, about 465 m up and 20 m down, 1 h out and 50 min back). ORMA walks it there and back on the same path: 7.2 km with 485 m of climb, about 1 h 50.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Novazza, a hamlet of Valgoglio, follow the road up to the mines (Via Miniera), where you can park, as the register suggests.",
+        "sequence": "Drop slightly as a sign shows and go on along a comfortable path. After about 10 minutes the lower branch of path 232A, which leaves the road just outside Novazza, joins from the left. Go on along an easy, almost level path through the wood as far as the Goglio stream. From here the path climbs to the Rifugio Gianpace (1,331 m), and almost all the climb is on this stretch; the path stays on the left side (orographic right) of the Goglio valley and then of the Val Sanguigno. At the stone Rifugio Gianpace, where path 232 from the Aviasco power station comes in across a footbridge, the published path ends. Come back the same way.",
+        "switches": "From the mines car park, slightly down on the path; the level path through the wood to the Goglio stream; the climb up the left side of the Val Sanguigno to the Rifugio Gianpace; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 232A (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/232a",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo on the path in the Val Sanguigno or at the Rifugio Gianpace): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from The car park at the mines above Novazza (Valgoglio), on Via Miniera, as the register suggests, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 232A from Novazza to the Rifugio Gianpace, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 3.6 km, about 465 m up and 20 m down, E, from about 880 m at Novazza to 1,331 m at the hut, 1 h out and 50 min back (CAI Bergamo, Geoportale, path 232A). There and back on the same path: 7.2 km with 485 m of climb, about 1 h 50."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 232A: Novazza - Rifugio Gianpace” (path sheet, IODL 2.0)",
+          "Comune di Valgoglio: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Valgoglio for the whole line; Parco delle Orobie Bergamasche and ZPS IT2060401 on the upper part",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the path, about 2.9 km each way, is mountain path (T2 on OSM), steep on the climb to the hut: keep your dog close on the way down","Near the hut the path runs above the fast Sanguigno stream: keep your dog away from the water"],
+      terrainType: "Concrete mine road and mountain path through wood",
+      shadeDescription: "Almost all in wood.",
+      terrainDescription: "A quiet path in the Alta Val Seriana: from the old mines above Novazza, almost level through the wood along the Goglio valley, then a steady climb up the wild Val Sanguigno, known for its red autumn colours, to the stone Rifugio Gianpace in the Orobie park.",
+      waterDescription: "The Goglio and Sanguigno streams are close to the path, but fast: fill a bowl at a calm spot. The Rifugio Gianpace has no guaranteed service: bring water.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Park at the mines above Novazza: 3.6 km one way with 465 m up, 1 h up and 50 min down as the register gives. The register recommends May to October; come in October for the red leaves of the Val Sanguigno.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 232A: Novazza - Rifugio Gianpace", url: "https://caibergamo.it/geoportale/sentieri/232a" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.965541, lng: 9.917054, label: "The car park at the mines above Novazza (Valgoglio), on Via Miniera, as the register suggests" },
+      desc: "A woodland path from the mines above Novazza along the Goglio valley and up the Val Sanguigno to the stone Rifugio Gianpace in the Orobie park, and back the same way. 7.2 km, about 1 h 50."
+    },
+    'orobie-bortolotti-baita-nedulo': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // the CAI Bergamo path register (Geoportale): “Sentiero 281: Bortolotti - B.ta Nedulo (incr. sentiero 233)”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), though the register gives the time back as well, so the time is the register’s time out and time back added, and the climb is the register’s climb and descent added.
+      // CAI Bergamo path 281, built there and back on the register’s GPX, which runs from Bortolotti to the junction with path 233 below the Baita Nedulo: 9.2 km, 410 m up and down (370 + 40), 3 h 10 (the register’s 1 h 50 out and 1 h 20 back); drawn 9.09 km. Communes: Valgoglio, Gromo and Gandellino (none publishes a dog rule online: national rule; the Valle Seriana cycle-path regulation covers only that path). Parco delle Orobie Bergamasche on the first half: no walkers’ dog rule; no Natura 2000 site. Roads: about 1.6 km each way on the lanes linking the hamlets above Valgoglio (service and unclassified, 3.2 km in all, 35%), no tertiary road; the rest path and track. OSM marks about 0.5 km mountain_hiking (T2): caution line; register grade E. Register period May to October. Between about 1,151 m and 1,431 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bortolotti – Foppa – Masone – Baita Nedulo (Valgoglio, Gromo and Gandellino, Alta Val Seriana, Parco delle Orobie Bergamasche)",
+      distance: 9.2,
+      elevation: 410,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The register publishes this path one way, from Bortolotti to the junction with path 233 below the Baita Nedulo (about 4.6 km, about 370 m up and 40 m down, 1 h 50 out and 1 h 20 back). ORMA walks it there and back on the same way: 9.2 km with 410 m of climb, about 3 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up from Valgoglio by Via San Rocco (where the register suggests parking) to the hamlet of Bortolotti (1,140 m), where path 281 starts.",
+        "sequence": "Follow the narrow asphalt lane that links the hamlets above Valgoglio, past Foppa with its views across the Val Seriana to the Cima di Bani and the Monte Redondo. Just past the hamlet of Masone the path leaves the lane and goes on into the thick wood. It climbs steadily, with no steep pulls, and joins path 233, which comes up from Ripa in Gromo to the Alpe di Cardeto and the Passo Portula, just before that path leaves the wood near the Baita Nedulo (about 1,475 m), where the published path ends. Come back the same way.",
+        "switches": "The lane from Bortolotti past Foppa to Masone; into the wood on path 281; up through the wood to the junction with path 233 below the Baita Nedulo; back the same way.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Bergamo, Geoportale: GPX track of path 281 (IODL 2.0)",
+            "url": "https://caibergamo.it/geoportale/sentieri/281",
+            "authority": "CAI Sezione di Bergamo",
+            "tag": "CAI path register",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo on the path in the woods or at the Baita Nedulo): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from The hamlet of Bortolotti above Valgoglio, reached from Via San Rocco, where path 281 starts, as the CAI Bergamo path register (Geoportale) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red-and-white CAI signs for path 281 from Bortolotti to the junction with path 233 below the Baita Nedulo, as the CAI Bergamo register numbers it; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: about 4.6 km, about 370 m up and 40 m down, E, from about 1,140 m at Bortolotti to about 1,470 m, 1 h 50 out and 1 h 20 back (CAI Bergamo, Geoportale, path 281). There and back on the same way: 9.2 km with 410 m of climb, about 3 h 10."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Bergamo, Geoportale, “Sentiero 281: Bortolotti - B.ta Nedulo (incr. sentiero 233)” (path sheet, IODL 2.0)",
+          "Comuni di Valgoglio, Gromo and Gandellino: no police or animal regulation with a lead or ban rule was found online, so the Italian national rule applies (Ministero della Salute dog ordinance, extended on 16 July 2026: a lead of at most 1.5 m in places open to the public and a muzzle carried)",
+          "The Parco delle Orobie Bergamasche publishes no visitor rule on dogs, and the plan of its ZPS IT2060401 and the regional ZPS measures (DGR 8/9275 of 8 April 2009) only regulate the training of hunting dogs",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Valgoglio, then Gromo and, at the top, Gandellino; Parco delle Orobie Bergamasche on the first half; no Natura 2000 site",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About a third of the walk is on narrow asphalt lanes between the hamlets, open to residents’ cars: keep your dog close there","Cows may graze near the Baita Nedulo in summer: keep your dog on the lead near the herd"],
+      terrainType: "Hamlet lane and woodland path",
+      shadeDescription: "The lane is open; the path above Masone is in thick wood.",
+      terrainDescription: "A gentle climb in the Alta Val Seriana: along the lane that links the high hamlets above Valgoglio, with wide views across the valley, then a steady path through thick woods to the edge of the open pastures of Cardeto at the Baita Nedulo, on the way to the Cardeto lakes.",
+      waterDescription: "No drinking water is mapped on the line (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Carry a lead and a muzzle, as the national rule asks in places open to the public, and keep your dog on the lead near houses, livestock and other walkers.",
+      tips: "Drive up from Valgoglio to Bortolotti: 4.6 km one way with 370 m up, 1 h 50 out and 1 h 20 back as the register gives. The register recommends May to October; the lane gives the views, the wood gives the shade.",
+      sourceLinks: [
+        { label: "CAI Bergamo, Geoportale: Sentiero 281: Bortolotti - B.ta Nedulo (incr. sentiero 233)", url: "https://caibergamo.it/geoportale/sentieri/281" },
+        { label: "Parco delle Orobie Bergamasche: institutional documents (no visitor rule on dogs)", url: "https://www.parcorobie.it/documenti-istituzionali/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.980698, lng: 9.894451, label: "The hamlet of Bortolotti above Valgoglio, reached from Via San Rocco, where path 281 starts" },
+      desc: "A lane past the high hamlets above Valgoglio and a steady path through thick woods to the edge of the Cardeto pastures at the Baita Nedulo, and back the same way. 9.2 km, about 3 h 10."
+    },
+    'valtellina-bocheta-de-valecia': {
+      // Hand audit: 12 December 2026, verified on arrival (Photo-held walks, holds-lombardy-2 (in-Lombardia, Valle Sabbia, Valtellina Outdoor, CAI Bergamo register)).
+      // Valtellina Outdoor on Outdooractive: “Bocheta de Valecia”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Built as a there-and-back on the board’s one-way line, which stops at the pass: 14.2 km, 657 m up and down (624 + 33), about 5 h 20 measured by ORMA (DIN 33466 on the published figures); drawn 14.14 km. Commune: Livigno (Regolamento di Polizia Urbana 2023, Art. 55: lead of at most 1.5 m on paths, woods and pastures, muzzle carried for medium and large dogs; Art. 48: no dogs on the meadows from 25 April to the first hay cut, beside the track, not on it). From km 0.26 the line is in the ZSC IT2040006 La Vallaccia – Pizzo Filone, whose measures (DGR X/1029/2013, Art. 3) ask for dogs on a lead and visitors on the paths; no park or reserve. Roads: about 0.9 km each way on the paved service road at the start (1.8 km in all, 13%); the rest gravel track and path. OSM marks about 380 m mountain_hiking (T2) below the pass: caution line; board grade Media. Board months June to October. Between about 2,023 m and 2,614 m. Photo: none on the line that meets the photo rules; built with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pont de Rez – Bait de Valecia – Cheseira de Valecia – Bocheta de Valecia (Livigno, Vallaccia)",
+      distance: 14.2,
+      elevation: 657,
+      hours: '5.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Valtellina Outdoor publishes this walk one way, from P12 Pont de Rez to the Bocheta de Valecia (7.1 km, 624 m up and 33 m down, 2 h 39). ORMA draws it there and back on the same way: 14.2 km with 657 m up and 657 m down. The time, about 5 h 20, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the P12 Pont de Rez car park near Trepalle, on the road between Livigno and the Passo d’Eira, the start the board gives.",
+        "sequence": "Follow the Vallaccia (Valecia) up a gravel track open to vehicles, and soon reach the huts of the Bait de Valecia. Go on, without effort, to the Cheseira de Valecia, then on along the footpath. The first part is easy, among gentle pasture slopes. At the foot of La Fopa the path becomes more demanding, with a steady climb up to the pass of the Bocheta de Valecia at 2,614 m, which leads on the right to the Bocheta da li Mina and down towards the Val Minestra and the Val Viola, where the published walk ends. Come back the same way.",
+        "switches": "Up the Vallaccia from P12 Pont de Rez on the gravel track; the Bait de Valecia and the Cheseira de Valecia; the footpath through the pastures; the steeper climb from La Fopa to the Bocheta de Valecia; back the same way.",
+        "sources": [
+          {
+            "label": "Valtellina Outdoor, Bocheta de Valecia (Outdooractive, directions to follow)",
+            "url": "https://www.outdooractive.com/it/r/804596576",
+            "authority": "Valtellina Outdoor",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-12"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-12',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free colour photo of the Vallaccia track, the Cheseira de Valecia or the pass): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.1 km from The P12 Pont de Rez car park near Trepalle (Livigno), as Valtellina Outdoor on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 14.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From P12 Pont de Rez, follow the Vallaccia track and path past the Bait and the Cheseira de Valecia to the Bocheta de Valecia, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.1 km, 624 m up and 33 m down, 2 h 39, between 2,023 m and 2,614 m (Valtellina Outdoor on Outdooractive). There and back on the same way: 14.2 km, 657 m up and 657 m down; about 5 h 20 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Valtellina Outdoor, “Bocheta de Valecia” (its Outdooractive tour, by the Ufficio Turistico Livigno)",
+          "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (approved by C.C. n. 26 of 31 May 2023), Art. 55 c. 2: on foot and cycle paths, in woodland and rural areas, on grazing land and wherever the public has free access, “è obbligatorio condurre l’animale al guinzaglio ad una misura non superiore a metri 1,50 e portando con sé una museruola, rigida o morbida” (the muzzle for medium and large dogs); dogs may not go on downhill ski pistes, cross-country tracks or paths reserved for bikes. Art. 48 c. 1 d: no walking or running dogs on meadows, public or private, from 25 April until the first hay cut",
+          "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes, measures for the Province of Sondrio sites (among them IT2040006 La Vallaccia – Pizzo Filone), Art. 3 c. 1 (p. 18): visitors must “seguire e rispettare la sentieristica” and “i cani dovranno essere condotti al guinzaglio ed essere strettamente sorvegliati”",
+          "Regione Lombardia geoportal (COMUNI, AreeProtette and Rete Natura 2000 layers, sampled every 250 m along the line): Livigno for the whole line; ZSC IT2040006 La Vallaccia – Pizzo Filone from km 0.26; no park or reserve",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-12'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A long, high walk, 14.2 km to 2,614 m and back, with no shade: check the weather, carry water and turn back if storms build","The last climb from La Fopa to the pass is steep, with about 380 m of mountain path (T2 on OSM): keep your dog close on the way down","The gravel track is open to vehicles and cows graze in the valley in summer: keep your dog on the lead"],
+      terrainType: "Paved road, gravel track and high mountain path",
+      shadeDescription: "No shade: open pastures and high mountain slopes all the way.",
+      terrainDescription: "A long climb up the Vallaccia, an unspoilt side valley of Livigno near Trepalle, known to off-piste skiers in winter: up a gravel track past the old huts of the Bait and the Cheseira de Valecia through gentle pastures, then a steeper path up to the high pass of the Bocheta de Valecia, looking down towards the Val Viola.",
+      waterDescription: "Streams run down the Vallaccia beside the track. No drinking water is mapped: bring plenty for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m and carry a muzzle for a medium or large dog: Livigno requires both on paths and pastures, and the Natura 2000 site of the Vallaccia asks for dogs on a lead and walkers on the paths. Livigno also keeps dogs off the meadows from 25 April until the first hay cut.",
+      tips: "Start at P12 Pont de Rez: 7.1 km one way with 624 m up, 2 h 39 as the board lists, and the same way back, about 5 h 20 in all by ORMA’s estimate. Come between June and October; the Cheseira de Valecia makes a shorter goal.",
+      sourceLinks: [
+        { label: "Outdooractive, Bocheta de Valecia (Valtellina Outdoor)", url: "https://www.outdooractive.com/it/r/804596576" },
+        { label: "Comune di Livigno, Regolamento di Polizia Urbana e Tutela dell’Ambiente (2023), Art. 48 and 55", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3608/allegati/regolamenti/regolamento-polizia-urbana.pdf" },
+        { label: "Regione Lombardia, DGR X/1029 of 5 December 2013, annexes: conservation measures for the SIC and ZSC sites (Art. 3, p. 18)", url: "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/06-ambiente-e-territorio/05-biodiversita/misure-di-conservazione-zsc-e-sic/allegati/allegati-dgr-1029-2013-misure-di-conservazione-dei-sic.pdf" },
+        { label: "Regione Lombardia geoportal: protected areas and Rete Natura 2000 map services", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.516262, lng: 10.179753, label: "The P12 Pont de Rez car park near Trepalle (Livigno), the published start" },
+      desc: "A gravel track from Pont de Rez near Trepalle up the unspoilt Vallaccia, past the Bait and the Cheseira de Valecia, and a path to the high pass of the Bocheta de Valecia, and back the same way. 14.2 km, about 5 h 20."
     }
   };
 

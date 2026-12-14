@@ -1646,6 +1646,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "il-rifugio-alpe-granda": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "imagna-la-passata-brumano": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -2326,6 +2331,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "orobie-bortolotti-baita-nedulo": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "hours": 7,
       "noSunShare": 0,
@@ -2341,6 +2351,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "orobie-nona-passo-della-manina": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "orobie-novazza-rifugio-gianpace": {
+      "hours": 0.9,
+      "noSunShare": 0.7,
+      "points": 20
+    },
+    "orobie-olmo-al-brembo-redivo": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "orobie-passo-branchino-mezzeno": {
       "hours": 2.9,
       "noSunShare": 0,
@@ -2348,6 +2373,16 @@
     },
     "orobie-rifugio-gherardi-regadur-pizzino": {
       "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "orobie-segherie-le-some": {
+      "hours": 3.1,
+      "noSunShare": 0.24,
+      "points": 17
+    },
+    "orobie-valle-falghera-valtorta": {
+      "hours": 4.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -4821,6 +4856,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "vallesabbia-vaiale-passo-della-berga": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "valley-view": {
       "hours": 5,
       "noSunShare": 0,
@@ -4969,6 +5009,11 @@
     "valtellina-alpe-federia": {
       "hours": 2.1,
       "noSunShare": 0.4,
+      "points": 20
+    },
+    "valtellina-bocheta-de-valecia": {
+      "hours": 3,
+      "noSunShare": 0,
       "points": 20
     },
     "valtellina-lach-da-la-forcola": {

@@ -5692,6 +5692,20 @@
         }
       }
     },
+    "il-rifugio-alpe-granda": {
+      "highPoint": 1682,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1682
+      }
+    },
     "imagna-la-passata-brumano": {
       "highPoint": 1224,
       "snow": {
@@ -7799,6 +7813,24 @@
         }
       }
     },
+    "orobie-bortolotti-baita-nedulo": {
+      "highPoint": 1472,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 281: periodo consigliato maggio-ottobre",
+          "url": "https://caibergamo.it/geoportale/sentieri/281",
+          "accessedAt": "2026-12-12"
+        }
+      }
+    },
     "orobie-cima-di-grem-plassa-zambla": {
       "highPoint": 1957,
       "recommended": {
@@ -7853,6 +7885,55 @@
         }
       }
     },
+    "orobie-nona-passo-della-manina": {
+      "highPoint": 1798,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 408: periodo consigliato aprile-ottobre",
+          "url": "https://caibergamo.it/geoportale/sentieri/408",
+          "accessedAt": "2026-12-12"
+        }
+      }
+    },
+    "orobie-novazza-rifugio-gianpace": {
+      "highPoint": 1344,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 232a: periodo consigliato maggio-ottobre",
+          "url": "https://caibergamo.it/geoportale/sentieri/232a",
+          "accessedAt": "2026-12-12"
+        }
+      }
+    },
+    "orobie-olmo-al-brembo-redivo": {
+      "highPoint": 752,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 752
+      }
+    },
     "orobie-passo-branchino-mezzeno": {
       "highPoint": 1782,
       "recommended": {
@@ -7888,6 +7969,42 @@
           "url": "https://caibergamo.it/geoportale/sentieri/120",
           "accessedAt": "2026-12-07"
         }
+      }
+    },
+    "orobie-segherie-le-some": {
+      "highPoint": 1459,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "CAI Bergamo, Geoportale, path 425a: periodo consigliato tutto l’anno",
+          "url": "https://caibergamo.it/geoportale/sentieri/425a",
+          "accessedAt": "2026-12-12"
+        }
+      }
+    },
+    "orobie-valle-falghera-valtorta": {
+      "highPoint": 1363,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1363
       }
     },
     "osm-10116283": {
@@ -16556,6 +16673,25 @@
         "highPoint": 430
       }
     },
+    "vallesabbia-vaiale-passo-della-berga": {
+      "highPoint": 1594,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Turismo Valle Sabbia e Lago d’Idro on Outdooractive, Vaiale-P.sso della Berga: periodo consigliato da marzo a settembre",
+          "url": "https://www.outdooractive.com/it/r/801341385",
+          "accessedAt": "2026-12-12"
+        }
+      }
+    },
     "valley-view": {
       "highPoint": 1426,
       "snow": {
@@ -17053,6 +17189,23 @@
           "label": "Valtellina Outdoor, Cheseira da Fedaria (Outdooractive, recommended months)",
           "url": "https://www.outdooractive.com/it/r/804595705",
           "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "valtellina-bocheta-de-valecia": {
+      "highPoint": 2609,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Valtellina Outdoor on Outdooractive, Bocheta de Valecia: periodo consigliato da giugno a ottobre",
+          "url": "https://www.outdooractive.com/it/r/804596576",
+          "accessedAt": "2026-12-12"
         }
       }
     },

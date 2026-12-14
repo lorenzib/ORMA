@@ -5138,6 +5138,51 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "il-rifugio-alpe-granda": {
+      "name": "Our di Fondo to the Rifugio Alpe Granda",
+      "slug": "our-di-fondo-rifugio-alpe-granda",
+      "gloss": "a farm road and dirt track from the maggenghi of Our di Fondo above Buglio in Monte up to the pastures of the Alpe Granda and its hut, high above the Valtellina, and back"
+    },
+    "vallesabbia-vaiale-passo-della-berga": {
+      "name": "Vaiale to the Passo della Berga (CAI 439)",
+      "slug": "vaiale-passo-della-berga",
+      "gloss": "a ridge path from the hamlet of Vaiale above Lavenone, marked with the colours of the Resistance, up the crest between the Valle Sabbia and the Val Trompia among the limestone towers of the Piccole Dolomiti to the Passo della Berga, and back"
+    },
+    "orobie-segherie-le-some": {
+      "name": "Segherie to the Le Some pastures (CAI 425A)",
+      "slug": "segherie-le-some-azzone",
+      "gloss": "a steep forest road from the old sawmill bridge of the Segherie above Azzone, through spruce woods beside the Val Giogna, up to the pastures and the Cascina Bois at Le Some in the Val di Scalve, and back"
+    },
+    "orobie-nona-passo-della-manina": {
+      "name": "Nona to the Passo della Manina chapel (CAI 408)",
+      "slug": "nona-passo-della-manina",
+      "gloss": "a steady dirt road from the hamlet of Nona above Vilminore up the valley of the Nembo stream, past the old miners’ huts of the Case Rosse, and a path across the slopes of the Monte Pizzul to the Alpini chapel at the Passo della Manina, and back"
+    },
+    "orobie-valle-falghera-valtorta": {
+      "name": "The old iron road up the Valle Falghera (CAI 104A)",
+      "slug": "valle-falghera-valtorta",
+      "gloss": "a path through tall beech woods above Valtorta up the Valle Falghera, on a stretch of the old Via del Ferro past an iron-mine entrance and charcoal-burners’ hearths, across the Caravino and Borae streams to the junction with path 104, and back"
+    },
+    "orobie-olmo-al-brembo-redivo": {
+      "name": "Olmo al Brembo to Redivo by the Pizzarèla arch (CAI 105B)",
+      "slug": "olmo-al-brembo-redivo",
+      "gloss": "an old path from Olmo al Brembo along the Acqua Nera stream and up the hillside past old farmsteads, through the rock arch of the Corna della Pizzarèla, to the hamlets of Lavaggio, Valle and Redivo above Averara, and back"
+    },
+    "orobie-novazza-rifugio-gianpace": {
+      "name": "Novazza to the Rifugio Gianpace (CAI 232A)",
+      "slug": "novazza-rifugio-gianpace",
+      "gloss": "a woodland path from the old mines above Novazza, level along the Goglio valley and then climbing up the right bank of the Val Sanguigno to the stone Rifugio Gianpace in the Orobie park, and back"
+    },
+    "orobie-bortolotti-baita-nedulo": {
+      "name": "Bortolotti to the Baita Nedulo (CAI 281)",
+      "slug": "bortolotti-baita-nedulo",
+      "gloss": "a lane past the high hamlets above Valgoglio and a steady path through thick woods to the edge of the Cardeto pastures at the Baita Nedulo, with views across the Val Seriana, and back"
+    },
+    "valtellina-bocheta-de-valecia": {
+      "name": "Up the Vallaccia to the Bocheta de Valecia",
+      "slug": "vallaccia-bocheta-de-valecia",
+      "gloss": "a gravel track from Pont de Rez near Trepalle up the unspoilt Vallaccia, past the Bait and the Cheseira de Valecia among soft pastures, then a path climbing to the pass of the Bocheta de Valecia at 2,614 m, and back"
     }
   }
 }

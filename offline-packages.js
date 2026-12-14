@@ -510,6 +510,7 @@
     'orobie-lago-moro-foppolo': "Lago Moro from Foppolo",
     'orobie-passo-branchino-mezzeno': "Passo Branchino from the Baite di Mezzeno (Sentiero delle Farfalle)",
     'orobie-rifugio-gherardi-regadur-pizzino': "Rifugio Gherardi and the Bocchetta di Regadur from Pizzino (Val Taleggio)",
+    'orobie-segherie-le-some': "Segherie to the Le Some pastures (CAI 425A)",
     'osm-10116283': "Itinéraire de découverte historique",
     'osm-10116380': "Itinéraire découverte de la nature",
     'osm-10220399': "Martinsweg",
