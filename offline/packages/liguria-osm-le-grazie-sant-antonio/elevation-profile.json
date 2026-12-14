@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-le-grazie-sant-antonio",
+  "distanceKm": 2.5,
+  "ascentM": 57,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 10
+    },
+    {
+      "km": 0.2,
+      "elev": 9
+    },
+    {
+      "km": 0.4,
+      "elev": 6
+    },
+    {
+      "km": 0.6,
+      "elev": 16
+    },
+    {
+      "km": 0.8,
+      "elev": 31
+    },
+    {
+      "km": 1,
+      "elev": 70
+    },
+    {
+      "km": 1.1,
+      "elev": 74
+    },
+    {
+      "km": 1.2,
+      "elev": 74
+    },
+    {
+      "km": 1.4,
+      "elev": 72
+    },
+    {
+      "km": 1.5,
+      "elev": 70
+    },
+    {
+      "km": 1.7,
+      "elev": 35
+    },
+    {
+      "km": 1.9,
+      "elev": 16
+    },
+    {
+      "km": 2.1,
+      "elev": 8
+    },
+    {
+      "km": 2.2,
+      "elev": 3
+    },
+    {
+      "km": 2.3,
+      "elev": 8
+    },
+    {
+      "km": 2.5,
+      "elev": 11
+    }
+  ]
+}

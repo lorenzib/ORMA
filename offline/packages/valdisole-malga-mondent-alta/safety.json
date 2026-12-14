@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-mondent-alta",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 520,
+    "highestPointM": 1902,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.379554,
+    "lng": 10.901137,
+    "label": "The large car park at the Masi di Zora above Pracorno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the Mondent pastures in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "The white road is used by the malga’s vehicles: keep your dog close when one comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Mondent Alta from the Masi di Zora": "Malga Mondent Alta dai Masi di Zora",
+    "The large car park at the Masi di Zora above Pracorno, the published start": "L’ampio parcheggio ai Masi di Zora sopra Pracorno, la partenza indicata",
+    "Cows graze the Mondent pastures in summer: keep your dog on a short lead near the herd and give the animals room.": "D’estate le vacche pascolano a Mondent: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali.",
+    "The white road is used by the malga’s vehicles: keep your dog close when one comes.": "La strada bianca è percorsa dai mezzi della malga: tieni il cane vicino quando ne arriva uno."
+  }
+}

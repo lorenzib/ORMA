@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-moia-sasso-della-vecchia",
+  "distanceKm": 9.3,
+  "ascentM": 792,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 405
+    },
+    {
+      "km": 0.7,
+      "elev": 485
+    },
+    {
+      "km": 1.4,
+      "elev": 550
+    },
+    {
+      "km": 2.1,
+      "elev": 649
+    },
+    {
+      "km": 2.8,
+      "elev": 633
+    },
+    {
+      "km": 3.5,
+      "elev": 637
+    },
+    {
+      "km": 4.2,
+      "elev": 477
+    },
+    {
+      "km": 4.8,
+      "elev": 467
+    },
+    {
+      "km": 5.5,
+      "elev": 630
+    },
+    {
+      "km": 6.2,
+      "elev": 627
+    },
+    {
+      "km": 6.9,
+      "elev": 670
+    },
+    {
+      "km": 7.6,
+      "elev": 588
+    },
+    {
+      "km": 8.3,
+      "elev": 509
+    },
+    {
+      "km": 9,
+      "elev": 438
+    },
+    {
+      "km": 9.3,
+      "elev": 405
+    }
+  ]
+}

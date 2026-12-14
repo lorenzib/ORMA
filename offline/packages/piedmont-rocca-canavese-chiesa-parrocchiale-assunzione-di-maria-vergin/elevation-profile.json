@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rocca-canavese-chiesa-parrocchiale-assunzione-di-maria-vergin",
+  "distanceKm": 7.3,
+  "ascentM": 463,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 422
+    },
+    {
+      "km": 0.6,
+      "elev": 481
+    },
+    {
+      "km": 1.1,
+      "elev": 540
+    },
+    {
+      "km": 1.7,
+      "elev": 590
+    },
+    {
+      "km": 2.2,
+      "elev": 676
+    },
+    {
+      "km": 2.8,
+      "elev": 753
+    },
+    {
+      "km": 3.3,
+      "elev": 787
+    },
+    {
+      "km": 3.6,
+      "elev": 858
+    },
+    {
+      "km": 3.8,
+      "elev": 815
+    },
+    {
+      "km": 4.3,
+      "elev": 756
+    },
+    {
+      "km": 4.9,
+      "elev": 711
+    },
+    {
+      "km": 5.4,
+      "elev": 628
+    },
+    {
+      "km": 6,
+      "elev": 569
+    },
+    {
+      "km": 6.6,
+      "elev": 489
+    },
+    {
+      "km": 7.1,
+      "elev": 436
+    },
+    {
+      "km": 7.3,
+      "elev": 422
+    }
+  ]
+}

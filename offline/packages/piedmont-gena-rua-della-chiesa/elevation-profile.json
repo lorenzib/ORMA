@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gena-rua-della-chiesa",
+  "distanceKm": 3.5,
+  "ascentM": 423,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 865
+    },
+    {
+      "km": 0.3,
+      "elev": 935
+    },
+    {
+      "km": 0.5,
+      "elev": 976
+    },
+    {
+      "km": 0.8,
+      "elev": 1051
+    },
+    {
+      "km": 1.1,
+      "elev": 1127
+    },
+    {
+      "km": 1.3,
+      "elev": 1209
+    },
+    {
+      "km": 1.6,
+      "elev": 1271
+    },
+    {
+      "km": 1.7,
+      "elev": 1288
+    },
+    {
+      "km": 1.9,
+      "elev": 1271
+    },
+    {
+      "km": 2.1,
+      "elev": 1209
+    },
+    {
+      "km": 2.4,
+      "elev": 1135
+    },
+    {
+      "km": 2.6,
+      "elev": 1054
+    },
+    {
+      "km": 2.9,
+      "elev": 976
+    },
+    {
+      "km": 3.2,
+      "elev": 935
+    },
+    {
+      "km": 3.4,
+      "elev": 872
+    },
+    {
+      "km": 3.5,
+      "elev": 865
+    }
+  ]
+}

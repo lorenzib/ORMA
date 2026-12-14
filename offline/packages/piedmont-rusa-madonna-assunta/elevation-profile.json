@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rusa-madonna-assunta",
+  "distanceKm": 7.6,
+  "ascentM": 408,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 875
+    },
+    {
+      "km": 0.6,
+      "elev": 901
+    },
+    {
+      "km": 1.2,
+      "elev": 942
+    },
+    {
+      "km": 1.7,
+      "elev": 971
+    },
+    {
+      "km": 2.3,
+      "elev": 1009
+    },
+    {
+      "km": 2.9,
+      "elev": 1051
+    },
+    {
+      "km": 3.5,
+      "elev": 1017
+    },
+    {
+      "km": 4,
+      "elev": 984
+    },
+    {
+      "km": 4.5,
+      "elev": 1034
+    },
+    {
+      "km": 5,
+      "elev": 1064
+    },
+    {
+      "km": 5.1,
+      "elev": 1054
+    },
+    {
+      "km": 5.7,
+      "elev": 1002
+    },
+    {
+      "km": 6.3,
+      "elev": 968
+    },
+    {
+      "km": 6.9,
+      "elev": 920
+    },
+    {
+      "km": 7.4,
+      "elev": 881
+    },
+    {
+      "km": 7.6,
+      "elev": 875
+    }
+  ]
+}

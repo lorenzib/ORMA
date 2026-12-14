@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bolim-coate",
+  "distanceKm": 8,
+  "ascentM": 442,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1438
+    },
+    {
+      "km": 0.6,
+      "elev": 1459
+    },
+    {
+      "km": 1.2,
+      "elev": 1520
+    },
+    {
+      "km": 1.8,
+      "elev": 1633
+    },
+    {
+      "km": 2.4,
+      "elev": 1670
+    },
+    {
+      "km": 3,
+      "elev": 1762
+    },
+    {
+      "km": 3.4,
+      "elev": 1810
+    },
+    {
+      "km": 3.6,
+      "elev": 1806
+    },
+    {
+      "km": 4.1,
+      "elev": 1791
+    },
+    {
+      "km": 4.8,
+      "elev": 1772
+    },
+    {
+      "km": 5.3,
+      "elev": 1727
+    },
+    {
+      "km": 5.9,
+      "elev": 1656
+    },
+    {
+      "km": 6.5,
+      "elev": 1551
+    },
+    {
+      "km": 7.2,
+      "elev": 1473
+    },
+    {
+      "km": 7.8,
+      "elev": 1436
+    },
+    {
+      "km": 8,
+      "elev": 1438
+    }
+  ]
+}

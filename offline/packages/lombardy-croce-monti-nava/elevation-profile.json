@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-croce-monti-nava",
+  "distanceKm": 7,
+  "ascentM": 491,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 392
+    },
+    {
+      "km": 0.5,
+      "elev": 501
+    },
+    {
+      "km": 1.1,
+      "elev": 559
+    },
+    {
+      "km": 1.7,
+      "elev": 660
+    },
+    {
+      "km": 2.1,
+      "elev": 738
+    },
+    {
+      "km": 2.7,
+      "elev": 854
+    },
+    {
+      "km": 3.2,
+      "elev": 849
+    },
+    {
+      "km": 3.6,
+      "elev": 841
+    },
+    {
+      "km": 4.2,
+      "elev": 858
+    },
+    {
+      "km": 4.3,
+      "elev": 861
+    },
+    {
+      "km": 4.7,
+      "elev": 770
+    },
+    {
+      "km": 5.2,
+      "elev": 692
+    },
+    {
+      "km": 5.8,
+      "elev": 583
+    },
+    {
+      "km": 6.3,
+      "elev": 527
+    },
+    {
+      "km": 6.8,
+      "elev": 420
+    },
+    {
+      "km": 7,
+      "elev": 392
+    }
+  ]
+}

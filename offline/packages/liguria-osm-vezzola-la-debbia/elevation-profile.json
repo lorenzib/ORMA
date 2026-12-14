@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-vezzola-la-debbia",
+  "distanceKm": 2.5,
+  "ascentM": 63,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 514
+    },
+    {
+      "km": 0.2,
+      "elev": 495
+    },
+    {
+      "km": 0.4,
+      "elev": 480
+    },
+    {
+      "km": 0.6,
+      "elev": 486
+    },
+    {
+      "km": 0.8,
+      "elev": 467
+    },
+    {
+      "km": 0.9,
+      "elev": 461
+    },
+    {
+      "km": 1,
+      "elev": 475
+    },
+    {
+      "km": 1.1,
+      "elev": 474
+    },
+    {
+      "km": 1.3,
+      "elev": 478
+    },
+    {
+      "km": 1.5,
+      "elev": 471
+    },
+    {
+      "km": 1.7,
+      "elev": 473
+    },
+    {
+      "km": 1.9,
+      "elev": 476
+    },
+    {
+      "km": 2.1,
+      "elev": 484
+    },
+    {
+      "km": 2.3,
+      "elev": 489
+    },
+    {
+      "km": 2.5,
+      "elev": 506
+    }
+  ]
+}

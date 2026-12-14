@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-balma-raschera",
+  "distanceKm": 14,
+  "ascentM": 792,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1874
+    },
+    {
+      "km": 1.1,
+      "elev": 1861
+    },
+    {
+      "km": 2.1,
+      "elev": 1812
+    },
+    {
+      "km": 3.2,
+      "elev": 1831
+    },
+    {
+      "km": 4.3,
+      "elev": 1989
+    },
+    {
+      "km": 5.3,
+      "elev": 2111
+    },
+    {
+      "km": 6.4,
+      "elev": 2190
+    },
+    {
+      "km": 7.3,
+      "elev": 2151
+    },
+    {
+      "km": 7.8,
+      "elev": 2238
+    },
+    {
+      "km": 8.4,
+      "elev": 2148
+    },
+    {
+      "km": 9.4,
+      "elev": 2049
+    },
+    {
+      "km": 10.5,
+      "elev": 1881
+    },
+    {
+      "km": 11.5,
+      "elev": 1762
+    },
+    {
+      "km": 12.6,
+      "elev": 1851
+    },
+    {
+      "km": 13.7,
+      "elev": 1877
+    },
+    {
+      "km": 14,
+      "elev": 1874
+    }
+  ]
+}

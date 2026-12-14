@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-pompiod-grosse-thule",
+  "distanceKm": 6.2,
+  "ascentM": 798,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 656
+    },
+    {
+      "km": 0.5,
+      "elev": 779
+    },
+    {
+      "km": 0.9,
+      "elev": 904
+    },
+    {
+      "km": 1.4,
+      "elev": 1034
+    },
+    {
+      "km": 1.9,
+      "elev": 1197
+    },
+    {
+      "km": 2.3,
+      "elev": 1308
+    },
+    {
+      "km": 2.8,
+      "elev": 1398
+    },
+    {
+      "km": 3.1,
+      "elev": 1454
+    },
+    {
+      "km": 3.2,
+      "elev": 1427
+    },
+    {
+      "km": 3.7,
+      "elev": 1332
+    },
+    {
+      "km": 4.1,
+      "elev": 1211
+    },
+    {
+      "km": 4.6,
+      "elev": 1078
+    },
+    {
+      "km": 5.1,
+      "elev": 958
+    },
+    {
+      "km": 5.5,
+      "elev": 829
+    },
+    {
+      "km": 6,
+      "elev": 686
+    },
+    {
+      "km": 6.2,
+      "elev": 656
+    }
+  ]
+}

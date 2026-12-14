@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malborghetto-valbruna-cai-608-malga-stechizza",
+  "distanceKm": 7.4,
+  "ascentM": 684,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 788
+    },
+    {
+      "km": 0.6,
+      "elev": 870
+    },
+    {
+      "km": 1.1,
+      "elev": 956
+    },
+    {
+      "km": 1.7,
+      "elev": 965
+    },
+    {
+      "km": 2.2,
+      "elev": 1067
+    },
+    {
+      "km": 2.8,
+      "elev": 1272
+    },
+    {
+      "km": 3.4,
+      "elev": 1388
+    },
+    {
+      "km": 3.8,
+      "elev": 1386
+    },
+    {
+      "km": 3.9,
+      "elev": 1397
+    },
+    {
+      "km": 4.4,
+      "elev": 1326
+    },
+    {
+      "km": 5,
+      "elev": 1128
+    },
+    {
+      "km": 5.5,
+      "elev": 1004
+    },
+    {
+      "km": 6.1,
+      "elev": 956
+    },
+    {
+      "km": 6.6,
+      "elev": 905
+    },
+    {
+      "km": 7.2,
+      "elev": 815
+    },
+    {
+      "km": 7.4,
+      "elev": 788
+    }
+  ]
+}

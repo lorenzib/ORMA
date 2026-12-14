@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-teglio-chiesa-parrocchiale-di-sant-eufemia-martire",
+  "distanceKm": 6.9,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 857
+    },
+    {
+      "km": 0.5,
+      "elev": 844
+    },
+    {
+      "km": 1.1,
+      "elev": 823
+    },
+    {
+      "km": 1.6,
+      "elev": 805
+    },
+    {
+      "km": 2,
+      "elev": 791
+    },
+    {
+      "km": 2.5,
+      "elev": 907
+    },
+    {
+      "km": 3.1,
+      "elev": 928
+    },
+    {
+      "km": 3.6,
+      "elev": 923
+    },
+    {
+      "km": 3.8,
+      "elev": 929
+    },
+    {
+      "km": 4.1,
+      "elev": 920
+    },
+    {
+      "km": 4.6,
+      "elev": 861
+    },
+    {
+      "km": 5.2,
+      "elev": 796
+    },
+    {
+      "km": 5.7,
+      "elev": 822
+    },
+    {
+      "km": 6.3,
+      "elev": 841
+    },
+    {
+      "km": 6.7,
+      "elev": 855
+    },
+    {
+      "km": 6.9,
+      "elev": 857
+    }
+  ]
+}

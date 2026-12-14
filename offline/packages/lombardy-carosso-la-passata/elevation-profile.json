@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-carosso-la-passata",
+  "distanceKm": 9.6,
+  "ascentM": 625,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.7,
+      "elev": 769
+    },
+    {
+      "km": 1.5,
+      "elev": 885
+    },
+    {
+      "km": 2.2,
+      "elev": 1003
+    },
+    {
+      "km": 2.9,
+      "elev": 1060
+    },
+    {
+      "km": 3.6,
+      "elev": 1152
+    },
+    {
+      "km": 4.4,
+      "elev": 1165
+    },
+    {
+      "km": 4.8,
+      "elev": 1244
+    },
+    {
+      "km": 5,
+      "elev": 1228
+    },
+    {
+      "km": 5.7,
+      "elev": 1189
+    },
+    {
+      "km": 6.4,
+      "elev": 1090
+    },
+    {
+      "km": 7.1,
+      "elev": 1039
+    },
+    {
+      "km": 7.9,
+      "elev": 901
+    },
+    {
+      "km": 8.6,
+      "elev": 812
+    },
+    {
+      "km": 9.3,
+      "elev": 732
+    },
+    {
+      "km": 9.6,
+      "elev": 677
+    }
+  ]
+}

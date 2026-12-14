@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-monte-dei-frati-faee-alto",
+  "distanceKm": 2.9,
+  "ascentM": 358,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 243
+    },
+    {
+      "km": 0.2,
+      "elev": 300
+    },
+    {
+      "km": 0.5,
+      "elev": 332
+    },
+    {
+      "km": 0.7,
+      "elev": 399
+    },
+    {
+      "km": 0.9,
+      "elev": 462
+    },
+    {
+      "km": 1.2,
+      "elev": 494
+    },
+    {
+      "km": 1.3,
+      "elev": 554
+    },
+    {
+      "km": 1.5,
+      "elev": 600
+    },
+    {
+      "km": 1.8,
+      "elev": 501
+    },
+    {
+      "km": 2,
+      "elev": 473
+    },
+    {
+      "km": 2.2,
+      "elev": 411
+    },
+    {
+      "km": 2.4,
+      "elev": 343
+    },
+    {
+      "km": 2.6,
+      "elev": 314
+    },
+    {
+      "km": 2.9,
+      "elev": 245
+    }
+  ]
+}

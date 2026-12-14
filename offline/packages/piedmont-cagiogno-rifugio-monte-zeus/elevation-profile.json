@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cagiogno-rifugio-monte-zeus",
+  "distanceKm": 5,
+  "ascentM": 195,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 738
+    },
+    {
+      "km": 0.4,
+      "elev": 738
+    },
+    {
+      "km": 0.8,
+      "elev": 734
+    },
+    {
+      "km": 1,
+      "elev": 701
+    },
+    {
+      "km": 1.1,
+      "elev": 707
+    },
+    {
+      "km": 1.5,
+      "elev": 718
+    },
+    {
+      "km": 1.9,
+      "elev": 715
+    },
+    {
+      "km": 2.3,
+      "elev": 738
+    },
+    {
+      "km": 2.5,
+      "elev": 779
+    },
+    {
+      "km": 2.6,
+      "elev": 756
+    },
+    {
+      "km": 3,
+      "elev": 719
+    },
+    {
+      "km": 3.4,
+      "elev": 715
+    },
+    {
+      "km": 3.7,
+      "elev": 704
+    },
+    {
+      "km": 4.1,
+      "elev": 716
+    },
+    {
+      "km": 4.5,
+      "elev": 747
+    },
+    {
+      "km": 4.9,
+      "elev": 747
+    },
+    {
+      "km": 5,
+      "elev": 738
+    }
+  ]
+}

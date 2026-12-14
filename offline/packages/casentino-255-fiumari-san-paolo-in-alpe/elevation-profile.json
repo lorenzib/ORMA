@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-255-fiumari-san-paolo-in-alpe",
+  "distanceKm": 5.4,
+  "ascentM": 409,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 697
+    },
+    {
+      "km": 0.4,
+      "elev": 710
+    },
+    {
+      "km": 0.8,
+      "elev": 778
+    },
+    {
+      "km": 1.2,
+      "elev": 898
+    },
+    {
+      "km": 1.6,
+      "elev": 902
+    },
+    {
+      "km": 2,
+      "elev": 925
+    },
+    {
+      "km": 2.4,
+      "elev": 1012
+    },
+    {
+      "km": 2.7,
+      "elev": 1023
+    },
+    {
+      "km": 2.8,
+      "elev": 1017
+    },
+    {
+      "km": 3.2,
+      "elev": 948
+    },
+    {
+      "km": 3.6,
+      "elev": 891
+    },
+    {
+      "km": 4,
+      "elev": 895
+    },
+    {
+      "km": 4.4,
+      "elev": 824
+    },
+    {
+      "km": 4.9,
+      "elev": 713
+    },
+    {
+      "km": 5.2,
+      "elev": 705
+    },
+    {
+      "km": 5.4,
+      "elev": 697
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "resia-cai-741-monte-guarda",
+  "distanceKm": 4.1,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1176
+    },
+    {
+      "km": 0.3,
+      "elev": 1231
+    },
+    {
+      "km": 0.6,
+      "elev": 1307
+    },
+    {
+      "km": 0.9,
+      "elev": 1369
+    },
+    {
+      "km": 1.2,
+      "elev": 1441
+    },
+    {
+      "km": 1.6,
+      "elev": 1511
+    },
+    {
+      "km": 1.9,
+      "elev": 1598
+    },
+    {
+      "km": 2,
+      "elev": 1626
+    },
+    {
+      "km": 2.1,
+      "elev": 1618
+    },
+    {
+      "km": 2.4,
+      "elev": 1546
+    },
+    {
+      "km": 2.8,
+      "elev": 1464
+    },
+    {
+      "km": 3.1,
+      "elev": 1402
+    },
+    {
+      "km": 3.4,
+      "elev": 1327
+    },
+    {
+      "km": 3.7,
+      "elev": 1247
+    },
+    {
+      "km": 4,
+      "elev": 1187
+    },
+    {
+      "km": 4.1,
+      "elev": 1176
+    }
+  ]
+}

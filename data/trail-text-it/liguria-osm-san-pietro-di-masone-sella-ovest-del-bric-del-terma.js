@@ -1,0 +1,16 @@
+// liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 209C from San Pietro di Masone up through the woods and open slopes of the hills to Sella ovest del Bric del Terma, and back the same way": "il sentiero 209C da San Pietro di Masone sale tra i boschi e i pendii aperti delle colline alla Sella ovest del Bric del Terma, e ritorno per la stessa via",
+  "Path 209C from San Pietro di Masone to Sella ovest del Bric del Terma, through the woods and open slopes of the hills: 5.9 km there and back with 218 m of climb, about 2 h 05.": "Il sentiero 209C da San Pietro di Masone alla Sella ovest del Bric del Terma, tra i boschi e i pendii aperti delle colline: 5,9 km andata e ritorno con 218 m di dislivello, circa 2 h 05.",
+  "Start at San Pietro di Masone: 2.9 km and about 220 m up to Sella ovest del Bric del Terma, then the same way back, about 2 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da San Pietro di Masone: 2,9 km e circa 220 m di salita fino alla Sella ovest del Bric del Terma, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
+  "About 1.1 km of path 209C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,1 km del sentiero 209C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
+  "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
+  "Path and quiet lanes": "Sentiero e stradine tranquille",
+  "San Pietro di Masone, where path 209C starts": "San Pietro di Masone, dove parte il sentiero 209C",
+  "Route map of San Pietro di Masone to Sella ovest del Bric del Terma: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro di Masone alla Sella ovest del Bric del Terma: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Start at San Pietro di Masone. Path 209C starts here: follow its red and white waymarks.": "Parti da San Pietro di Masone. Il sentiero 209C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 209C to Sella ovest del Bric del Terma. Come back the same way.": "Segui i segnavia del sentiero 209C fino alla Sella ovest del Bric del Terma. Torna per la stessa via.",
+  "Path 209C waymarks from San Pietro di Masone; Sella ovest del Bric del Terma; back the same way.": "Segnavia del sentiero 209C da San Pietro di Masone; Sella ovest del Bric del Terma; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pian-della-valle-madonna-degli-alpini",
+  "distanceKm": 2.4,
+  "ascentM": 152,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 746
+    },
+    {
+      "km": 0.2,
+      "elev": 804
+    },
+    {
+      "km": 0.4,
+      "elev": 821
+    },
+    {
+      "km": 0.6,
+      "elev": 859
+    },
+    {
+      "km": 0.7,
+      "elev": 873
+    },
+    {
+      "km": 0.9,
+      "elev": 854
+    },
+    {
+      "km": 1.1,
+      "elev": 851
+    },
+    {
+      "km": 1.3,
+      "elev": 853
+    },
+    {
+      "km": 1.5,
+      "elev": 860
+    },
+    {
+      "km": 1.6,
+      "elev": 870
+    },
+    {
+      "km": 1.8,
+      "elev": 859
+    },
+    {
+      "km": 2,
+      "elev": 822
+    },
+    {
+      "km": 2.2,
+      "elev": 806
+    },
+    {
+      "km": 2.4,
+      "elev": 753
+    }
+  ]
+}

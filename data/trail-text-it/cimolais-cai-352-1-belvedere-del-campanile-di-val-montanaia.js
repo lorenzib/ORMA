@@ -1,0 +1,17 @@
+// cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 352 from Parcheggio Rifugio Pordenone in the Dolomiti Friulane, up through the woods to 1° Belvedere del Campanile di Val Montanaia, and back the same way": "il sentiero CAI 352 da Parcheggio Rifugio Pordenone nelle Dolomiti Friulane, su nel bosco fino a 1° Belvedere del Campanile di Val Montanaia, e ritorno per la stessa via",
+  "CAI path 352 from Parcheggio Rifugio Pordenone through the woods to 1° Belvedere del Campanile di Val Montanaia at about 1,459 m: 1.7 km there and back with 232 m of climb, about 1 h 25.": "Il sentiero CAI 352 da Parcheggio Rifugio Pordenone nel bosco fino a 1° Belvedere del Campanile di Val Montanaia a circa 1.459 m: 1,7 km andata e ritorno con 232 m di dislivello, circa 1 h 25.",
+  "Start at Parcheggio Rifugio Pordenone: 0.8 km and about 232 m of climbing to 1° Belvedere del Campanile di Val Montanaia, then the same way back, about 1 h 25 in all, measured by ORMA.": "Parti da Parcheggio Rifugio Pordenone: 0,8 km e circa 232 m di salita fino a 1° Belvedere del Campanile di Val Montanaia, poi ritorno per la stessa via, circa 1 h 25 in tutto, misurate da ORMA.",
+  "Cimolais asks for dogs on a lead or muzzled in public places": "Cimolais chiede i cani al guinzaglio o con la museruola nei luoghi pubblici",
+  "The Dolomiti Friulane park asks for dogs on a lead in its nature-reserve (RN) zones": "Il Parco delle Dolomiti Friulane chiede i cani al guinzaglio nelle sue zone di riserva naturale (RN)",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path": "Sentiero nel bosco",
+  "The car park at Parcheggio Rifugio Pordenone": "Il parcheggio di Parcheggio Rifugio Pordenone",
+  "Route map of 1° Belvedere del Campanile di Val Montanaia from Parcheggio Rifugio Pordenone: its line and its climb, drawn by ORMA": "Mappa del percorso 1° Belvedere del Campanile di Val Montanaia da Parcheggio Rifugio Pordenone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Parcheggio Rifugio Pordenone (about 1,227 m), where CAI path 352 begins.": "Parti dal parcheggio di Parcheggio Rifugio Pordenone (circa 1.227 m), dove inizia il sentiero CAI 352.",
+  "Follow the red and white signs for CAI path 352 towards 1° Belvedere del Campanile di Val Montanaia. It reaches 1° Belvedere del Campanile di Val Montanaia (about 1,459 m) after 0.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 352 in direzione 1° Belvedere del Campanile di Val Montanaia. Arriva a 1° Belvedere del Campanile di Val Montanaia (circa 1.459 m) dopo 0,8 km. Torna per la stessa via.",
+  "CAI 352 signs from Parcheggio Rifugio Pordenone; on to 1° Belvedere del Campanile di Val Montanaia; back the same way.": "Segnavia CAI 352 da Parcheggio Rifugio Pordenone; fino a 1° Belvedere del Campanile di Val Montanaia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
