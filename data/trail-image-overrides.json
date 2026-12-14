@@ -6193,21 +6193,6 @@
       }
     },
     {
-      "id": "lombardy-castel-merlino-rifugio-santa-maria-di-misma",
-      "approvedReviewId": "orma-route-map-lombardy-castel-merlino-rifugio-santa-maria-di-misma",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/lombardy-castel-merlino-rifugio-santa-maria-di-misma-route-map.jpg",
-        "heroImage": "images/trails/lombardy-castel-merlino-rifugio-santa-maria-di-misma-route-map.jpg",
-        "imageAlt": "Route map of Rifugio Santa Maria di Misma from Castel Merlino: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lombardy-castellana-roccolo-delle-pozzette",
       "approvedReviewId": "orma-route-map-lombardy-castellana-roccolo-delle-pozzette",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -10504,21 +10489,6 @@
       }
     },
     {
-      "id": "piedmont-arnodera-meana-biochiasse",
-      "approvedReviewId": "orma-route-map-piedmont-arnodera-meana-biochiasse",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-arnodera-meana-biochiasse-route-map.jpg",
-        "heroImage": "images/trails/piedmont-arnodera-meana-biochiasse-route-map.jpg",
-        "imageAlt": "Route map of Meana Biochiasse from Arnodera: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "piedmont-balmela-chiesa-di-san-bernardo-e-santa-marta",
       "approvedReviewId": "orma-route-map-piedmont-balmela-chiesa-di-san-bernardo-e-santa-marta",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -10841,21 +10811,6 @@
         "imageIcon": "images/trails/piedmont-prinardo-borgata-murenz-route-map.jpg",
         "heroImage": "images/trails/piedmont-prinardo-borgata-murenz-route-map.jpg",
         "imageAlt": "Route map of Borgata Murenz from Prinardo: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "piedmont-roccaforte-pavaglione",
-      "approvedReviewId": "orma-route-map-piedmont-roccaforte-pavaglione",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-roccaforte-pavaglione-route-map.jpg",
-        "heroImage": "images/trails/piedmont-roccaforte-pavaglione-route-map.jpg",
-        "imageAlt": "Route map of Pavaglione from Roccaforte: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -6914,14 +6914,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "piedmont-arnodera-meana-biochiasse": {
-      "url": "https://www.openstreetmap.org/relation/13658218",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Arnodera – Meana Biochiasse",
-      "quote": "OpenStreetMap hiking route 13658218 · ref 515B · to Meana loc. Biochiasse, bivio TOS515B-TOS515 · source survey:CAI · RPE/REI code ETOS515B · cai_scale T · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-pilzone-punta-dell-orto": {
       "url": "https://www.openstreetmap.org/relation/6845144",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
@@ -7015,14 +7007,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
       "name": "Laorca – Monte Melma",
       "quote": "OpenStreetMap hiking route 14598892 · ref 941 · to Monte Melma · source survey:CAI;REL · RPE/REI code DLCA9410 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-castel-merlino-rifugio-santa-maria-di-misma": {
-      "url": "https://www.openstreetmap.org/relation/12252789",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Castel Merlino – Rifugio Santa Maria di Misma",
-      "quote": "OpenStreetMap hiking route 12252789 · ref 607 · to S. Maria del Misma · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA6070 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
@@ -7143,14 +7127,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
       "name": "Borgo dell'Era – Chiesa di San Marco",
       "quote": "OpenStreetMap hiking route 12665885 · to Simbo · source survey:CAI · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "piedmont-roccaforte-pavaglione": {
-      "url": "https://www.openstreetmap.org/relation/7624778",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Roccaforte – Pavaglione",
-      "quote": "OpenStreetMap hiking route 7624778 · ref 541 · to Bivio 541-542, Pavaglione · source survey:CAI · RPE/REI code ETOS5410 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },

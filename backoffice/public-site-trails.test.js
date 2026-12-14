@@ -680,8 +680,10 @@ describe('the existing-site verification boundary',()=>{
     // and Lombardy (OSM west lane, batch 4).
     // Then 935 and 933 with 59 walks on waymarked OSM/CAI paths in Piedmont
     // and Lombardy (OSM west lane, batch 4).
-    expect(catalogue).toHaveLength(935);
-    expect(currentSiteTrails(catalogue)).toHaveLength(933);
+    // Then 932 and 930 with 56 walks on waymarked OSM/CAI paths in Piedmont
+    // and Lombardy (OSM west lane, batch 4).
+    expect(catalogue).toHaveLength(932);
+    expect(currentSiteTrails(catalogue)).toHaveLength(930);
   });
 
   test('requires the artwork the public trail page needs',()=>{

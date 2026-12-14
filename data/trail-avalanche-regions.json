@@ -1977,12 +1977,6 @@
       ],
       "highPoint": 705
     },
-    "lombardy-castel-merlino-rifugio-santa-maria-di-misma": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 837
-    },
     "lombardy-castellana-roccolo-delle-pozzette": {
       "regions": [
         "IT-25-BG-02"
@@ -3342,13 +3336,6 @@
       ],
       "highPoint": 729
     },
-    "piedmont-arnodera-meana-biochiasse": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 733
-    },
     "piedmont-borgata-isaia-meira-pilone": {
       "regions": [
         "IT-21-CN-03",
@@ -3468,13 +3455,6 @@
         "IT-21-CN-03"
       ],
       "highPoint": 1585
-    },
-    "piedmont-roccaforte-pavaglione": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1041
     },
     "piedmont-tino-aime-carboneri-frais": {
       "regions": [

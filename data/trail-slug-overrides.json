@@ -3854,11 +3854,6 @@
       "slug": "ceppo-della-forcola-from-cascina-oro",
       "gloss": "waymarked path 8 from Cascina Oro up across open slopes and pastures past Tre Casott to Ceppo della Forcola, and back the same way"
     },
-    "piedmont-arnodera-meana-biochiasse": {
-      "name": "Meana Biochiasse from Arnodera",
-      "slug": "meana-biochiasse-from-arnodera",
-      "gloss": "waymarked path 515B from Arnodera along through the woods past Sant'Andrea and Traverse to Meana Biochiasse, and back the same way"
-    },
     "lombardy-pilzone-punta-dell-orto": {
       "name": "Punta dell'Orto from Pilzone",
       "slug": "punta-dell-orto-from-pilzone",
@@ -3918,11 +3913,6 @@
       "name": "Monte Melma from Laorca",
       "slug": "monte-melma-from-laorca",
       "gloss": "waymarked path 941 from Laorca up through the woods to Monte Melma, and back the same way"
-    },
-    "lombardy-castel-merlino-rifugio-santa-maria-di-misma": {
-      "name": "Rifugio Santa Maria di Misma from Castel Merlino",
-      "slug": "rifugio-santa-maria-di-misma-from-castel-merlino",
-      "gloss": "CAI path 607 from Castel Merlino up across open slopes and pastures past Chiesa Sant'Ambrogio, Plasso and Santa Maria di Misma to Rifugio Santa Maria di Misma, and back the same way"
     },
     "piedmont-varalletto-castellaccio-vallaccia": {
       "name": "Vallaccia from Varalletto Castellaccio",
@@ -3998,11 +3988,6 @@
       "name": "Chiesa di San Marco from Borgo dell'Era",
       "slug": "chiesa-di-san-marco-from-borgo-dell-era",
       "gloss": "the waymarked path from Borgo dell'Era up across open slopes and pastures past Alcone, Castagnolo, Traversagno and Simbo to Chiesa di San Marco, and back the same way"
-    },
-    "piedmont-roccaforte-pavaglione": {
-      "name": "Pavaglione from Roccaforte",
-      "slug": "pavaglione-from-roccaforte",
-      "gloss": "waymarked path 541 from Roccaforte up through woods and clearings past San Pietro and Belvedere dell'Orrido to Pavaglione, and back the same way"
     },
     "lombardy-bracca-fenii": {
       "name": "Fenii from Bracca",
