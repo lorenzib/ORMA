@@ -2857,9 +2857,12 @@
   let returnFocus = null;
   // A sign-up asked for in the middle of something (save a dog's profile, a
   // walk, a review) opens as a pop-up over the page: a card on computers, a
-  // sheet from the bottom on phones (owner, 10 Dec 2026). The header's
-  // Log in stays the full page with the slim bar.
-  let popup = false;
+  // sheet from the bottom on phones (owner, 10 Dec 2026). Log in is the same
+  // pop-up (owner, 14 Dec 2026: "create your account and log in have two very
+  // different UI experiences... they should all be pop ups and one can exit
+  // from it by clicking outside"). The full page is left only for a caller
+  // that asks for it with popup:false.
+  let popup = true;
   const focusableSelector = 'button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 
   function resultMessage(result){
@@ -3190,7 +3193,7 @@
     if(emailStartBtn) emailStartBtn.hidden = !quick;
   }
 
-  if(accountBtn) accountBtn.addEventListener('click', () => { signupWords = null; emailFormOpen = false; popup = false; openModal(); });
+  if(accountBtn) accountBtn.addEventListener('click', () => { signupWords = null; emailFormOpen = false; popup = true; openModal(); });
 
   // Everything below only exists on pages that include the auth modal
   // (index, browse). Wiring it unguarded crashed this whole script on the
@@ -3199,7 +3202,7 @@
   if(modal){
 
   closeBtn.addEventListener('click', closeModal);
-  // The full page has no outside; the pop-up closes on a click beside it.
+  // The pop-up closes on a click beside it.
   modal.addEventListener('click', (e) => { if(popup && e.target === modal) closeModal(); });
   modal.addEventListener('keydown', (e) => {
     if(e.key === 'Escape'){
@@ -3365,7 +3368,7 @@
       if(options && options.next) activeReturnTarget = safeReturnTarget(options.next);
       signupWords = null;
       emailFormOpen = false;
-      popup = !!(options && options.popup);
+      popup = !(options && options.popup === false);
       setMode('login');
       openModal();
     },
@@ -24762,7 +24765,7 @@ if(document.querySelector('.td2')){
       top.className = 'mtrail-top';
       top.id = 'mtrailTop';
       top.innerHTML =
-        '<a class="back" href="browse-trails.html">← <span>' + tx('Trails') + '</span></a>' +
+        '<a class="back" href="./?view=explore">← <span>' + tx('Explore') + '</span></a>' +
         '<a class="brand" href="/"><img src="logo.svg" alt="">ORMA</a>' +
         '<a class="avlink" href="account.html" aria-label="' + tx('Your account') + '">' + dogAvatarHtml() + '</a>' +
         '<div class="mtrail-progress" aria-hidden="true"><span id="mtrailProgress"></span></div>';
