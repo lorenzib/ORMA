@@ -2096,6 +2096,201 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-avolasio-piani-di-artavaggio": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-baite-barresi-passo-del-gandazzo": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lombardy-bruga-ca-verina": {
+      "hours": 0.7,
+      "noSunShare": 0.63,
+      "points": 16
+    },
+    "lombardy-ca-della-selva-piani-di-barra": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cambrembo-passo-di-tartano": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-campelli-baita-del-meriggio": {
+      "hours": 0.8,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "lombardy-caprile-inferiore-alpe-cantedoldo": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-carona-passo-della-croce": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-carosso-la-passata": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-colderol-rifugio-monte-vaccaro": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cornelli-giro-delle-contrade-di-fondra": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cusio-giro-del-pizzo-di-cusio": {
+      "hours": 5.2,
+      "noSunShare": 0.11,
+      "points": 18
+    },
+    "lombardy-fraccia-bivacco-zamboni": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lombardy-grom-prima-baita-alpe-vaccaro": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "lombardy-maisi-campelli": {
+      "hours": 1.2,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "lombardy-moia-sasso-della-vecchia": {
+      "hours": 5.2,
+      "noSunShare": 0.25,
+      "points": 20
+    },
+    "lombardy-monte-dei-frati-faee-alto": {
+      "hours": 0.7,
+      "noSunShare": 0.69,
+      "points": 13
+    },
+    "lombardy-narozz-culcinera": {
+      "hours": 2.4,
+      "noSunShare": 0.4,
+      "points": 15
+    },
+    "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "lombardy-piani-d-erna-rifugio-luigi-azzoni": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-piazza-brembana-chiesa-di-san-rocco": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-piazza-brembana-olmo-al-brembo": {
+      "hours": 2.1,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "lombardy-piazza-brembana-roccolo-di-calche": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-piazzatorre-torcola-vaga": {
+      "hours": 2.5,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-piazzolo-roccolo-di-calche": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
+    "lombardy-ponte-dell-acqua-ca-san-marco": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-portici-roccolo-di-calche": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-rifugio-saba-cima-di-grem": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-roccolo-del-tino-passo-del-branchino": {
+      "hours": 2.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-ronchellino-passo-della-croce": {
+      "hours": 2.5,
+      "noSunShare": 0.33,
+      "points": 18
+    },
+    "lombardy-rovera-baitone-saline": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-rovera-lago-dordona": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-sala-al-barro-piani-di-barra": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-santissima-trinita-posa-spi": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-valmoresca-tegge-di-mezzo": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "lombardy-valsecca-capanna-alpinisti-monzesi": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "luesen-panoramaweg": {
       "hours": 3.2,
       "noSunShare": 0.1,

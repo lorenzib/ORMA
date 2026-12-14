@@ -1,0 +1,3283 @@
+[
+ {
+  "rel": 12255257,
+  "ref": "237",
+  "osmName": null,
+  "from_": null,
+  "to": "Cima di Grem",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA2370",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio SABA",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cima di Grem",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "acqua per abbeverata",
+    "it": null,
+    "kind": "natural=water",
+    "at": 0
+   },
+   {
+    "name": "Cascina Coppi",
+    "it": null,
+    "kind": "building",
+    "at": 45
+   },
+   {
+    "name": "Bocchetta di Grem",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 477
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 38,
+  "t2m": 3465,
+  "t3m": 0,
+  "communes": [
+   "Oltre il Colle",
+   "Premolo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 11.11,
+  "km1": 5.55,
+  "up": 551,
+  "up1": 482,
+  "timeMin": 260,
+  "emin": 1594,
+  "emax": 2010,
+  "e0": 1594,
+  "e1": 2010,
+  "src": "survey:CAI",
+  "id": "lombardy-rifugio-saba-cima-di-grem",
+  "slug": "cima-di-grem-from-rifugio-saba",
+  "area": "Rifugio SABA – Cima di Grem (Oltre il Colle)",
+  "valley": "Val Serina",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060009",
+    "name": "VAL NOSSANA - CIMA DI GREM"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12271964,
+  "ref": "249",
+  "osmName": null,
+  "from_": null,
+  "to": "Rifugio Baita Grem",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA2490",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santissima Trinità",
+   "parking": false
+  },
+  "dest": {
+   "name": "Posa Spì",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa della Santissima Trinità",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Plicosa",
+    "it": null,
+    "kind": "place=locality",
+    "at": 60
+   },
+   {
+    "name": "Cambrès",
+    "it": null,
+    "kind": "place=locality",
+    "at": 164
+   },
+   {
+    "name": "Spini",
+    "it": null,
+    "kind": "place=locality",
+    "at": 228
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontana alpini",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 18,
+  "lanePct": 35,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 150,
+  "t3m": 0,
+  "communes": [
+   "Gorno",
+   "Oneta"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.31,
+  "km1": 3.65,
+  "up": 429,
+  "up1": 417,
+  "timeMin": 192,
+  "emin": 728,
+  "emax": 1145,
+  "e0": 728,
+  "e1": 1140,
+  "src": "survey:CAI",
+  "id": "lombardy-santissima-trinita-posa-spi",
+  "slug": "posa-spi-from-santissima-trinita",
+  "area": "Santissima Trinità – Posa Spì (Gorno)",
+  "valley": "Val Serina",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 3413902,
+  "ref": "219",
+  "osmName": "Sentiero delle Farfalle",
+  "from_": null,
+  "to": "Passo Branchino",
+  "op": "Club Alpino Italiano Bergamo",
+  "off": "cai/rei",
+  "rei": "DBGA2190",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Roccolo del Tino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Branchino",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 13,
+  "t2m": 1770,
+  "t3m": 0,
+  "communes": [
+   "Roncobello",
+   "Oltre il Colle"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.07,
+  "km1": 2.54,
+  "up": 289,
+  "up1": 236,
+  "timeMin": 130,
+  "emin": 1563,
+  "emax": 1802,
+  "e0": 1616,
+  "e1": 1802,
+  "src": "survey:CAI",
+  "id": "lombardy-roccolo-del-tino-passo-del-branchino",
+  "slug": "passo-del-branchino-from-roccolo-del-tino",
+  "area": "Roccolo del Tino – Passo del Branchino (Roncobello)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 19280791,
+  "ref": "112",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo di Tartano",
+  "op": null,
+  "off": "cai_scale",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cambrembo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Tartano",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Forno",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 18
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 27,
+  "t2m": 1725,
+  "t3m": 0,
+  "communes": [
+   "Valleve"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.7,
+  "km1": 2.35,
+  "up": 402,
+  "up1": 402,
+  "timeMin": 164,
+  "emin": 1466,
+  "emax": 1876,
+  "e0": 1466,
+  "e1": 1876,
+  "src": null,
+  "id": "lombardy-cambrembo-passo-di-tartano",
+  "slug": "passo-di-tartano-from-cambrembo",
+  "area": "Cambrembo – Passo di Tartano (Valleve)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 18756557,
+  "ref": "201B",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo di Tartano",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA201B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rovera",
+   "parking": true
+  },
+  "dest": {
+   "name": "Baitone Saline",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pezzolo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 30
+   },
+   {
+    "name": "Tegge",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 96
+   },
+   {
+    "name": "Pezza",
+    "it": null,
+    "kind": "place=locality",
+    "at": 120
+   },
+   {
+    "name": "Baita Nuova",
+    "it": null,
+    "kind": "building",
+    "at": 246
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 7,
+  "t2m": 3945,
+  "t3m": 0,
+  "communes": [
+   "Foppolo",
+   "Valleve"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 10.24,
+  "km1": 5.12,
+  "up": 575,
+  "up1": 428,
+  "timeMin": 261,
+  "emin": 1526,
+  "emax": 1946,
+  "e0": 1657,
+  "e1": 1946,
+  "src": "survey:CAI",
+  "id": "lombardy-rovera-baitone-saline",
+  "slug": "baitone-saline-from-rovera",
+  "area": "Rovera – Baitone Saline (Foppolo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2348246,
+  "ref": "202",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo di Dordona",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA2020",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rovera",
+   "parking": true
+  },
+  "dest": {
+   "name": "Lago Dordona",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Ronchello",
+    "it": null,
+    "kind": "place=locality",
+    "at": 30
+   },
+   {
+    "name": "Passo Dordona",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 335
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 13,
+  "t2m": 2050,
+  "t3m": 0,
+  "communes": [
+   "Foppolo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.79,
+  "km1": 2.4,
+  "up": 378,
+  "up1": 378,
+  "timeMin": 157,
+  "emin": 1675,
+  "emax": 2060,
+  "e0": 1675,
+  "e1": 2057,
+  "src": "survey:CAI",
+  "id": "lombardy-rovera-lago-dordona",
+  "slug": "lago-dordona-from-rovera",
+  "area": "Rovera – Lago Dordona (Foppolo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2132583,
+  "ref": "109",
+  "osmName": null,
+  "from_": null,
+  "to": "Laghi Ponteranica",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA1090",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piani dell'Avaro",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago di Ponteranica superiore",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio albergo Monte Avaro",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 0
+   },
+   {
+    "name": "Baitel",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 72
+   },
+   {
+    "name": "Lago di Ponteranica inferiore",
+    "it": null,
+    "kind": "natural=water",
+    "at": 212
+   }
+  ],
+  "water": [],
+  "lakeEnd": true,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 26,
+  "t2m": 2155,
+  "t3m": 0,
+  "communes": [
+   "Cusio"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.78,
+  "km1": 2.89,
+  "up": 448,
+  "up1": 435,
+  "timeMin": 187,
+  "emin": 1693,
+  "emax": 2118,
+  "e0": 1696,
+  "e1": 2118,
+  "src": "survey:CAI",
+  "id": "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore",
+  "slug": "lago-di-ponteranica-superiore-from-piani-dell-avaro",
+  "area": "Piani dell'Avaro – Lago di Ponteranica superiore (Cusio)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060001",
+    "name": "VALTORTA E VALMORESCA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11180547,
+  "ref": "127A",
+  "osmName": null,
+  "from_": null,
+  "to": "Olmo al Brembo (Cugno)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA127A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazza Brembana",
+   "parking": false
+  },
+  "dest": {
+   "name": "Olmo al Brembo",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 12,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 42,
+  "t2m": 1540,
+  "t3m": 0,
+  "communes": [
+   "Piazza Brembana",
+   "Olmo al Brembo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.98,
+  "km1": 2.99,
+  "up": 279,
+  "up1": 158,
+  "timeMin": 134,
+  "emin": 504,
+  "emax": 670,
+  "e0": 512,
+  "e1": 549,
+  "src": "survey:CAI",
+  "id": "lombardy-piazza-brembana-olmo-al-brembo",
+  "slug": "olmo-al-brembo-from-piazza-brembana",
+  "area": "Piazza Brembana – Olmo al Brembo (Piazza Brembana)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11638296,
+  "ref": "121",
+  "osmName": null,
+  "from_": null,
+  "to": "Torcola Vaga (incrocio 119)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA1210",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazzatorre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torcola Vaga",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 73,
+  "t2m": 880,
+  "t3m": 0,
+  "communes": [
+   "Piazzatorre"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.49,
+  "km1": 3.25,
+  "up": 590,
+  "up1": 590,
+  "timeMin": 237,
+  "emin": 1123,
+  "emax": 1712,
+  "e0": 1123,
+  "e1": 1712,
+  "src": "survey:CAI",
+  "id": "lombardy-piazzatorre-torcola-vaga",
+  "slug": "torcola-vaga-from-piazzatorre",
+  "area": "Piazzatorre – Torcola Vaga (Piazzatorre)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 10741020,
+  "ref": "586",
+  "osmName": null,
+  "from_": null,
+  "to": "La Passata",
+  "op": "CAI Valle Imagna",
+  "off": "cai/rei",
+  "rei": "DBGA5860",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Carosso",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Passata",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Ca Bertaglio",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 35
+   },
+   {
+    "name": "Ca Piatone",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 56
+   },
+   {
+    "name": "Passo La Porta",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 252
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 4100,
+  "t3m": 0,
+  "communes": [
+   "Rota d'Imagna",
+   "Lecco"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.54,
+  "km1": 4.77,
+  "up": 625,
+  "up1": 594,
+  "timeMin": 272,
+  "emin": 679,
+  "emax": 1246,
+  "e0": 679,
+  "e1": 1246,
+  "src": "survey:CAI",
+  "id": "lombardy-carosso-la-passata",
+  "slug": "la-passata-from-carosso",
+  "area": "Carosso – La Passata (Rota d'Imagna)",
+  "valley": "Valle Imagna",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060301",
+    "name": "Monte Resegone"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7116900,
+  "ref": "124A",
+  "osmName": null,
+  "from_": null,
+  "to": "Bivacco Zamboni",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA124A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fraccia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bivacco Zamboni",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1810,
+  "t3m": 0,
+  "communes": [
+   "Mezzoldo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.61,
+  "km1": 1.8,
+  "up": 247,
+  "up1": 204,
+  "timeMin": 106,
+  "emin": 1564,
+  "emax": 1771,
+  "e0": 1606,
+  "e1": 1771,
+  "src": "survey:CAI",
+  "id": "lombardy-fraccia-bivacco-zamboni",
+  "slug": "bivacco-zamboni-from-fraccia",
+  "area": "Fraccia – Bivacco Zamboni (Mezzoldo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2522149,
+  "ref": "311",
+  "osmName": null,
+  "from_": null,
+  "to": "Parco archeologico Monte Barro",
+  "op": "Parco Monte Barro",
+  "off": "cai/rei",
+  "rei": "DLCA3110",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sala al Barro",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piani di Barra",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cologna",
+    "it": null,
+    "kind": "place=locality",
+    "at": 65
+   },
+   {
+    "name": "Coera",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 80
+   },
+   {
+    "name": "Vinargino",
+    "it": null,
+    "kind": "place=locality",
+    "at": 220
+   },
+   {
+    "name": "Scalögia",
+    "it": null,
+    "kind": "place=locality",
+    "at": 220
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 20,
+  "mainm": 0,
+  "trackPct": 29,
+  "t2m": 5,
+  "t3m": 0,
+  "communes": [
+   "Galbiate"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco naturale del Monte Barro"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 7.05,
+  "km1": 3.52,
+  "up": 421,
+  "up1": 399,
+  "timeMin": 188,
+  "emin": 233,
+  "emax": 616,
+  "e0": 233,
+  "e1": 615,
+  "src": null,
+  "id": "lombardy-sala-al-barro-piani-di-barra",
+  "slug": "piani-di-barra-from-sala-al-barro",
+  "area": "Sala al Barro – Piani di Barra (Galbiate)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "monte-barro"
+  ],
+  "n2k": [
+   {
+    "code": "IT2030301",
+    "name": "Monte Barro"
+   },
+   {
+    "code": "IT2030003",
+    "name": "MONTE BARRO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11638213,
+  "ref": "114",
+  "osmName": null,
+  "from_": null,
+  "to": "Ca' San Marco (Via Priula)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA1140",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ponte dell'Acqua",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca' San Marco",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Alpe Ancogno Soliva",
+    "it": null,
+    "kind": "building",
+    "at": 144
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2720,
+  "t3m": 0,
+  "communes": [
+   "Mezzoldo",
+   "Averara"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.78,
+  "km1": 2.89,
+  "up": 449,
+  "up1": 449,
+  "timeMin": 187,
+  "emin": 1298,
+  "emax": 1759,
+  "e0": 1303,
+  "e1": 1759,
+  "src": "survey:CAI",
+  "id": "lombardy-ponte-dell-acqua-ca-san-marco",
+  "slug": "ca-san-marco-from-ponte-dell-acqua",
+  "area": "Ponte dell'Acqua – Ca' San Marco (Mezzoldo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060001",
+    "name": "VALTORTA E VALMORESCA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2522148,
+  "ref": "309",
+  "osmName": null,
+  "from_": null,
+  "to": "Culcinera",
+  "op": "Parco Monte Barro",
+  "off": "cai/rei",
+  "rei": "DLCA3090",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Naròzz",
+   "parking": false
+  },
+  "dest": {
+   "name": "Culcinera",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Scalögia",
+    "it": null,
+    "kind": "place=locality",
+    "at": 99
+   },
+   {
+    "name": "Vinargino",
+    "it": null,
+    "kind": "place=locality",
+    "at": 99
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1650,
+  "t3m": 0,
+  "communes": [
+   "Valmadrera",
+   "Galbiate"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco naturale del Monte Barro"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.4,
+  "km1": 1.7,
+  "up": 378,
+  "up1": 378,
+  "timeMin": 146,
+  "emin": 249,
+  "emax": 627,
+  "e0": 249,
+  "e1": 627,
+  "src": null,
+  "id": "lombardy-narozz-culcinera",
+  "slug": "culcinera-from-narozz",
+  "area": "Naròzz – Culcinera (Valmadrera)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "monte-barro"
+  ],
+  "n2k": [
+   {
+    "code": "IT2030301",
+    "name": "Monte Barro"
+   },
+   {
+    "code": "IT2030003",
+    "name": "MONTE BARRO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12498413,
+  "ref": "240B",
+  "osmName": null,
+  "from_": null,
+  "to": "Rifugio Monte Vaccaro (incrocio 241)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA240B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Colderöl",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Monte Vaccaro",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Vaccaro",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 20
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 10,
+  "t2m": 2210,
+  "t3m": 0,
+  "communes": [
+   "Parre"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.91,
+  "km1": 2.46,
+  "up": 273,
+  "up1": 127,
+  "timeMin": 124,
+  "emin": 1471,
+  "emax": 1577,
+  "e0": 1494,
+  "e1": 1471,
+  "src": "survey:CAI",
+  "id": "lombardy-colderol-rifugio-monte-vaccaro",
+  "slug": "rifugio-monte-vaccaro-from-colderol",
+  "area": "Colderöl – Rifugio Monte Vaccaro (Parre)",
+  "valley": "Val Serina",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060009",
+    "name": "VAL NOSSANA - CIMA DI GREM"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2397128,
+  "ref": "301",
+  "osmName": "Sentiero di mezzo",
+  "from_": null,
+  "to": "Pian Sciresa",
+  "op": "Parco Monte Barro",
+  "off": "cai/rei",
+  "rei": "DLCA3010",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Moia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sasso della Vecchia",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Piani di Barra",
+    "it": null,
+    "kind": "place=locality",
+    "at": 138
+   },
+   {
+    "name": "Località Cappello dell'Alpino",
+    "it": null,
+    "kind": "place=locality",
+    "at": 150
+   },
+   {
+    "name": "Culcinera",
+    "it": null,
+    "kind": "place=locality",
+    "at": 198
+   },
+   {
+    "name": "Faée Alto",
+    "it": null,
+    "kind": "place=locality",
+    "at": 252
+   }
+  ],
+  "water": [
+   {
+    "name": "Lavatoio",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 3195,
+  "t3m": 0,
+  "communes": [
+   "Galbiate",
+   "Malgrate"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco naturale del Monte Barro"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 9.99,
+  "km1": 5.0,
+  "up": 792,
+  "up1": 459,
+  "timeMin": 328,
+  "emin": 407,
+  "emax": 673,
+  "e0": 407,
+  "e1": 533,
+  "src": null,
+  "id": "lombardy-moia-sasso-della-vecchia",
+  "slug": "sasso-della-vecchia-from-moia",
+  "area": "Moia – Sasso della Vecchia (Galbiate)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "monte-barro"
+  ],
+  "n2k": [
+   {
+    "code": "IT2030003",
+    "name": "MONTE BARRO"
+   },
+   {
+    "code": "IT2030301",
+    "name": "Monte Barro"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2522147,
+  "ref": "308",
+  "osmName": null,
+  "from_": null,
+  "to": "Faée Alto",
+  "op": "Parco Monte Barro",
+  "off": "cai/rei",
+  "rei": "DLCA3080",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Monte dei Frati",
+   "parking": false
+  },
+  "dest": {
+   "name": "Faée Alto",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Faée Basso",
+    "it": null,
+    "kind": "place=locality",
+    "at": 68
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1470,
+  "t3m": 0,
+  "communes": [
+   "Valmadrera",
+   "Galbiate"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco naturale del Monte Barro"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.93,
+  "km1": 1.47,
+  "up": 358,
+  "up1": 358,
+  "timeMin": 136,
+  "emin": 245,
+  "emax": 603,
+  "e0": 245,
+  "e1": 603,
+  "src": null,
+  "id": "lombardy-monte-dei-frati-faee-alto",
+  "slug": "faee-alto-from-monte-dei-frati",
+  "area": "Monte dei Frati – Faée Alto (Valmadrera)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "monte-barro"
+  ],
+  "n2k": [
+   {
+    "code": "IT2030301",
+    "name": "Monte Barro"
+   },
+   {
+    "code": "IT2030003",
+    "name": "MONTE BARRO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15009027,
+  "ref": "271A",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 266",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "271.1",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bruga",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca'Verina",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 98,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Castello dell'Acqua"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.49,
+  "km1": 1.75,
+  "up": 139,
+  "up1": 139,
+  "timeMin": 75,
+  "emin": 456,
+  "emax": 602,
+  "e0": 460,
+  "e1": 602,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-bruga-ca-verina",
+  "slug": "ca-verina-from-bruga",
+  "area": "Bruga – Ca'Verina (Castello dell'Acqua)",
+  "valley": "Valtellina",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040034",
+    "name": "VALLE D'ARIGNA E GHIACCIAIO DI PIZZO DI COCA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11205839,
+  "ref": "129",
+  "osmName": "Olmo al Brembo – Roccolo di Calche",
+  "from_": null,
+  "to": "Roccolo di Calche (1230)",
+  "op": "Club Alpino Italiano (sezioni di Bergamo)",
+  "off": "cai/rei",
+  "rei": "DBGA1290",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Portici",
+   "parking": false
+  },
+  "dest": {
+   "name": "Roccolo di Calche",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Rocco",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Corna Rossa",
+    "it": null,
+    "kind": "place=locality",
+    "at": 150
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2930,
+  "t3m": 0,
+  "communes": [
+   "Olmo al Brembo",
+   "Piazzolo",
+   "Valnegra"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.37,
+  "km1": 3.19,
+  "up": 669,
+  "up1": 669,
+  "timeMin": 262,
+  "emin": 572,
+  "emax": 1245,
+  "e0": 572,
+  "e1": 1238,
+  "src": "survey:CAI",
+  "id": "lombardy-portici-roccolo-di-calche",
+  "slug": "roccolo-di-calche-from-portici",
+  "area": "Portici – Roccolo di Calche (Olmo al Brembo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   },
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 2432053,
+  "ref": "307",
+  "osmName": null,
+  "from_": null,
+  "to": "Parco archeologico Monte Barro",
+  "op": "Parco Monte Barro",
+  "off": "cai/rei",
+  "rei": "DLCA3070",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ca' della Selva",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piani di Barra",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Località Cappello dell'Alpino",
+    "it": null,
+    "kind": "place=locality",
+    "at": 264
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1695,
+  "t3m": 0,
+  "communes": [
+   "Galbiate"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco naturale del Monte Barro"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.72,
+  "km1": 2.86,
+  "up": 407,
+  "up1": 297,
+  "timeMin": 173,
+  "emin": 430,
+  "emax": 705,
+  "e0": 434,
+  "e1": 617,
+  "src": null,
+  "id": "lombardy-ca-della-selva-piani-di-barra",
+  "slug": "piani-di-barra-from-ca-della-selva",
+  "area": "Ca' della Selva – Piani di Barra (Galbiate)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "monte-barro"
+  ],
+  "n2k": [
+   {
+    "code": "IT2030003",
+    "name": "MONTE BARRO"
+   },
+   {
+    "code": "IT2030301",
+    "name": "Monte Barro"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15969459,
+  "ref": "H27",
+  "osmName": null,
+  "from_": null,
+  "to": "S. Bartolomeo",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Oltre il Colle",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chiesa di Santa Maria Nascente",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 36,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Oltre il Colle"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.01,
+  "km1": 2.0,
+  "up": 221,
+  "up1": 125,
+  "timeMin": 101,
+  "emin": 988,
+  "emax": 1087,
+  "e0": 1018,
+  "e1": 1043,
+  "src": "survey:CAI",
+  "id": "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente",
+  "slug": "chiesa-di-santa-maria-nascente-from-oltre-il-colle",
+  "area": "Oltre il Colle – Chiesa di Santa Maria Nascente (Oltre il Colle)",
+  "valley": "Val Serina",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11573056,
+  "ref": "129A",
+  "osmName": "Olmo al Brembo – Piazza Brembana",
+  "from_": null,
+  "to": "Piazza Brembana (518)",
+  "op": "Club Alpino Italiano (sezioni di Bergamo)",
+  "off": "cai/rei",
+  "rei": "DBGA129A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazza Brembana",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Rocco",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Bernardo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 4395,
+  "t3m": 0,
+  "communes": [
+   "Piazza Brembana",
+   "Piazzolo",
+   "Olmo al Brembo"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.24,
+  "km1": 4.62,
+  "up": 744,
+  "up1": 390,
+  "timeMin": 307,
+  "emin": 544,
+  "emax": 864,
+  "e0": 544,
+  "e1": 574,
+  "src": "survey:CAI",
+  "id": "lombardy-piazza-brembana-chiesa-di-san-rocco",
+  "slug": "chiesa-di-san-rocco-from-piazza-brembana",
+  "area": "Piazza Brembana – Chiesa di San Rocco (Piazza Brembana)",
+  "valley": "Val Brembana",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11206106,
+  "ref": "123",
+  "osmName": "Piazza Brembana – Roccolo di Calche",
+  "from_": null,
+  "to": "Roccolo di Calche (1230)",
+  "op": "Club Alpino Italiano (sezioni di Bergamo)",
+  "off": "cai/rei",
+  "rei": "DBGA1230",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazza Brembana",
+   "parking": false
+  },
+  "dest": {
+   "name": "Roccolo di Calche",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Bernardo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 3225,
+  "t3m": 0,
+  "communes": [
+   "Piazza Brembana",
+   "Valnegra"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.68,
+  "km1": 3.34,
+  "up": 711,
+  "up1": 711,
+  "timeMin": 278,
+  "emin": 534,
+  "emax": 1245,
+  "e0": 534,
+  "e1": 1240,
+  "src": "survey:CAI",
+  "id": "lombardy-piazza-brembana-roccolo-di-calche",
+  "slug": "roccolo-di-calche-from-piazza-brembana",
+  "area": "Piazza Brembana – Roccolo di Calche (Piazza Brembana)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   },
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12222247,
+  "ref": "151",
+  "osmName": null,
+  "from_": null,
+  "to": "Piani di Artavaggio",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA1510",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Avolasio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piani di Artavaggio",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Madonna della neve",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 9
+   },
+   {
+    "name": "Cantel ólt",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 171
+   },
+   {
+    "name": "portico",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 234
+   },
+   {
+    "name": "Passo della Sella",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 243
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "Sorgente San Carlo",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "Fontanella di Gianni",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 16,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vedeseta",
+   "Moggio"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 14.93,
+  "km1": 7.46,
+  "up": 725,
+  "up1": 657,
+  "timeMin": 344,
+  "emin": 1046,
+  "emax": 1636,
+  "e0": 1046,
+  "e1": 1636,
+  "src": "survey:CAI",
+  "id": "lombardy-avolasio-piani-di-artavaggio",
+  "slug": "piani-di-artavaggio-from-avolasio",
+  "area": "Avolasio – Piani di Artavaggio (Vedeseta)",
+  "valley": "Val Taleggio",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15047738,
+  "ref": "133B",
+  "osmName": null,
+  "from_": null,
+  "to": "Tegge di Mezzo (incrocio 133A)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA133B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valmoresca",
+   "parking": true
+  },
+  "dest": {
+   "name": "Tegge di Mezzo",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Piazza Selva",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 72
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 10,
+  "t2m": 1145,
+  "t3m": 0,
+  "communes": [
+   "Averara"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.39,
+  "km1": 1.7,
+  "up": 272,
+  "up1": 272,
+  "timeMin": 113,
+  "emin": 863,
+  "emax": 1135,
+  "e0": 863,
+  "e1": 1135,
+  "src": "survey:CAI",
+  "id": "lombardy-valmoresca-tegge-di-mezzo",
+  "slug": "tegge-di-mezzo-from-valmoresca",
+  "area": "Valmoresca – Tegge di Mezzo (Averara)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060001",
+    "name": "VALTORTA E VALMORESCA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 8550419,
+  "ref": "205",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo della Croce",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA2050",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ronchellino",
+   "parking": true
+  },
+  "dest": {
+   "name": "Passo della Croce",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Foppolo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.13,
+  "km1": 2.06,
+  "up": 295,
+  "up1": 295,
+  "timeMin": 126,
+  "emin": 1645,
+  "emax": 1941,
+  "e0": 1645,
+  "e1": 1941,
+  "src": "survey:CAI",
+  "id": "lombardy-ronchellino-passo-della-croce",
+  "slug": "passo-della-croce-from-ronchellino",
+  "area": "Ronchellino – Passo della Croce (Foppolo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12498407,
+  "ref": "240A",
+  "osmName": null,
+  "from_": null,
+  "to": "Prima Baita Alpe Vaccaro (incrocio 241)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA240A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Grom",
+   "parking": false
+  },
+  "dest": {
+   "name": "Prima Baita Alpe Vaccaro",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Parre"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.07,
+  "km1": 2.04,
+  "up": 341,
+  "up1": 44,
+  "timeMin": 140,
+  "emin": 1133,
+  "emax": 1420,
+  "e0": 1397,
+  "e1": 1144,
+  "src": "survey:CAI",
+  "id": "lombardy-grom-prima-baita-alpe-vaccaro",
+  "slug": "prima-baita-alpe-vaccaro-from-grom",
+  "area": "Grom – Prima Baita Alpe Vaccaro (Parre)",
+  "valley": "Val Serina",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060009",
+    "name": "VAL NOSSANA - CIMA DI GREM"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11205863,
+  "ref": "122",
+  "osmName": null,
+  "from_": null,
+  "to": "Roccolo di Calche",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA1220",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piazzolo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Roccolo di Calche",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Ol Funtanì",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2300,
+  "t3m": 0,
+  "communes": [
+   "Piazzolo",
+   "Valnegra"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.59,
+  "km1": 2.29,
+  "up": 514,
+  "up1": 514,
+  "timeMin": 199,
+  "emin": 721,
+  "emax": 1236,
+  "e0": 721,
+  "e1": 1236,
+  "src": "survey:CAI",
+  "id": "lombardy-piazzolo-roccolo-di-calche",
+  "slug": "roccolo-di-calche-from-piazzolo",
+  "area": "Piazzolo – Roccolo di Calche (Piazzolo)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   },
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15047729,
+  "ref": "133",
+  "osmName": null,
+  "from_": null,
+  "to": "Alpe Cantedoldo (incrocio 113)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA1330",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Caprile Inferiore",
+   "parking": false
+  },
+  "dest": {
+   "name": "Alpe Cantedoldo",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa della Madonna della Neve",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 15
+   },
+   {
+    "name": "Valmoresca",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 24
+   },
+   {
+    "name": "Rifugio Alpe Cantedoldo",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 171
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 45,
+  "t2m": 1730,
+  "t3m": 0,
+  "communes": [
+   "Averara"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 7.7,
+  "km1": 3.85,
+  "up": 754,
+  "up1": 754,
+  "timeMin": 299,
+  "emin": 814,
+  "emax": 1577,
+  "e0": 814,
+  "e1": 1577,
+  "src": "survey:CAI",
+  "id": "lombardy-caprile-inferiore-alpe-cantedoldo",
+  "slug": "alpe-cantedoldo-from-caprile-inferiore",
+  "area": "Caprile Inferiore – Alpe Cantedoldo (Averara)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060001",
+    "name": "VALTORTA E VALMORESCA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 8550449,
+  "ref": "207",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo della Croce",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA2070",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Carona",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo della Croce",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Alpe Soliva",
+    "it": null,
+    "kind": "building",
+    "at": 0
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 85,
+  "t2m": 685,
+  "t3m": 0,
+  "communes": [
+   "Carona",
+   "Foppolo"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 9.1,
+  "km1": 4.55,
+  "up": 793,
+  "up1": 776,
+  "timeMin": 322,
+  "emin": 1180,
+  "emax": 1944,
+  "e0": 1180,
+  "e1": 1944,
+  "src": "survey:CAI",
+  "id": "lombardy-carona-passo-della-croce",
+  "slug": "passo-della-croce-from-carona",
+  "area": "Carona – Passo della Croce (Carona)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12219444,
+  "ref": "137",
+  "osmName": "Giro delle contrade di Fondra",
+  "from_": null,
+  "to": "Fondra",
+  "op": "Club Alpino Italiano (sezioni di Bergamo)",
+  "off": "cai/rei",
+  "rei": "DBGA1370",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Cornelli",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Chiesetta di Pusdosso",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 224
+   },
+   {
+    "name": "Pusdosso",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 224
+   },
+   {
+    "name": "Fondra",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 399
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 10,
+  "mainm": 40,
+  "trackPct": 5,
+  "t2m": 4190,
+  "t3m": 0,
+  "communes": [
+   "Isola di Fondra"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.85,
+  "km1": 5.85,
+  "up": 426,
+  "up1": 426,
+  "timeMin": 180,
+  "emin": 702,
+  "emax": 1066,
+  "e0": 836,
+  "e1": 836,
+  "src": "survey:CAI",
+  "id": "lombardy-cornelli-giro-delle-contrade-di-fondra",
+  "slug": "giro-delle-contrade-di-fondra",
+  "area": "Cornelli (Isola di Fondra)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060002",
+    "name": "VALLE DI PIAZZATORRE - ISOLA DI FONDRA"
+   },
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": "Giro delle contrade di Fondra",
+  "nameEn": "Giro delle contrade di Fondra",
+  "nameIt": "Giro delle contrade di Fondra",
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12215294,
+  "ref": "105A",
+  "osmName": "Giro del Pizzo di Cusio",
+  "from_": null,
+  "to": "Cusio",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA105A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Cusio",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Oratorio di San Giovanni Battista",
+    "it": null,
+    "kind": "building=church",
+    "at": 72
+   },
+   {
+    "name": "Colle di Santa Maria Maddalena",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 432
+   },
+   {
+    "name": "Chiesa della Maddalena",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 432
+   },
+   {
+    "name": "Oratorio di Santa Maria Maddalena",
+    "it": null,
+    "kind": "place=locality",
+    "at": 432
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 17,
+  "t2m": 2360,
+  "t3m": 0,
+  "communes": [
+   "Cusio",
+   "Ornica"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.18,
+  "km1": 4.18,
+  "up": 298,
+  "up1": 298,
+  "timeMin": 127,
+  "emin": 1048,
+  "emax": 1327,
+  "e0": 1055,
+  "e1": 1054,
+  "src": "survey:CAI",
+  "id": "lombardy-cusio-giro-del-pizzo-di-cusio",
+  "slug": "giro-del-pizzo-di-cusio",
+  "area": "Cusio (Cusio)",
+  "valley": "Val Brembana",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": "Giro del Pizzo di Cusio",
+  "nameEn": "Giro del Pizzo di Cusio",
+  "nameIt": "Giro del Pizzo di Cusio",
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9807796,
+  "ref": "270A",
+  "osmName": null,
+  "from_": null,
+  "to": "Rifugio Alpe Corte",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA270A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Roccolo del Tino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Alpe Corte",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo della Marogella",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 81
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 6,
+  "t2m": 3090,
+  "t3m": 0,
+  "communes": [
+   "Roncobello",
+   "Ardesio"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.53,
+  "km1": 3.27,
+  "up": 699,
+  "up1": 253,
+  "timeMin": 273,
+  "emin": 1421,
+  "emax": 1846,
+  "e0": 1616,
+  "e1": 1421,
+  "src": "survey:CAI",
+  "id": "lombardy-roccolo-del-tino-rifugio-alpe-corte",
+  "slug": "rifugio-alpe-corte-from-roccolo-del-tino",
+  "area": "Roccolo del Tino – Rifugio Alpe Corte (Roncobello)",
+  "valley": "Val Brembana",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 1662303,
+  "ref": "575",
+  "osmName": null,
+  "from_": null,
+  "to": "Capanna Alpinisti Monzesi",
+  "op": "CAI Valle Imagna",
+  "off": "cai/rei",
+  "rei": "DBGA5750",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valsecca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Capanna Alpinisti Monzesi",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Carevi Alti",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 100
+   },
+   {
+    "name": "La Passata",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 420
+   },
+   {
+    "name": "Rolla",
+    "it": null,
+    "kind": "place=locality",
+    "at": 500
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 2,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 2830,
+  "t3m": 10,
+  "communes": [
+   "Sant'Omobono Terme",
+   "Lecco"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.89,
+  "km1": 4.95,
+  "up": 809,
+  "up1": 659,
+  "timeMin": 333,
+  "emin": 642,
+  "emax": 1266,
+  "e0": 656,
+  "e1": 1166,
+  "src": "survey:CAI",
+  "id": "lombardy-valsecca-capanna-alpinisti-monzesi",
+  "slug": "capanna-alpinisti-monzesi-from-valsecca",
+  "area": "Valsecca – Capanna Alpinisti Monzesi (Sant'Omobono Terme)",
+  "valley": "Valle Imagna",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060301",
+    "name": "Monte Resegone"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14910260,
+  "ref": "322",
+  "osmName": null,
+  "from_": null,
+  "to": "Sentiero Geologico (San Miro)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ceppo Rosso",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Miro al Monte",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Belvedere del sass de la prea",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 156
+   },
+   {
+    "name": "Prim'Alpe",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 232
+   },
+   {
+    "name": "Casa di Prim’Alpe",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 232
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 2,
+  "t2m": 665,
+  "t3m": 0,
+  "communes": [
+   "Canzo"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.26,
+  "km1": 3.63,
+  "up": 646,
+  "up1": 427,
+  "timeMin": 261,
+  "emin": 416,
+  "emax": 797,
+  "e0": 416,
+  "e1": 634,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte",
+  "slug": "chiesa-di-san-miro-al-monte-from-ceppo-rosso",
+  "area": "Ceppo Rosso – Chiesa di San Miro al Monte (Canzo)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020301",
+    "name": "Triangolo Lariano"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 19690312,
+  "ref": "919",
+  "osmName": null,
+  "from_": null,
+  "to": "Rif. Azzoni",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piani d'Erna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Luigi Azzoni",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Bocca d'Erna",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 20
+   },
+   {
+    "name": "Passo del Giuff",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 200
+   },
+   {
+    "name": "Colletto di Brumano",
+    "it": null,
+    "kind": "place=locality",
+    "at": 360
+   },
+   {
+    "name": "Bivacco Città di Lecco",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 630
+   }
+  ],
+  "water": [
+   {
+    "name": "Sorgente Pesciola",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Sorgente Forbesette",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 7,
+  "t2m": 2625,
+  "t3m": 0,
+  "communes": [
+   "Lecco"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 10.04,
+  "km1": 5.02,
+  "up": 789,
+  "up1": 647,
+  "timeMin": 328,
+  "emin": 1293,
+  "emax": 1821,
+  "e0": 1312,
+  "e1": 1821,
+  "src": "survey:CAI",
+  "id": "lombardy-piani-d-erna-rifugio-luigi-azzoni",
+  "slug": "rifugio-luigi-azzoni-from-piani-d-erna",
+  "area": "Piani d'Erna – Rifugio Luigi Azzoni (Lecco)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060301",
+    "name": "Monte Resegone"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14682323,
+  "ref": "233",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 216",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Maisi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Campelli",
+   "kind": "landuse=meadow",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "San Giacomo",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 36
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Faedo Valtellino",
+   "Albosaggia"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Valtellinesi"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 7.24,
+  "km1": 3.62,
+  "up": 457,
+  "up1": 393,
+  "timeMin": 201,
+  "emin": 1089,
+  "emax": 1460,
+  "e0": 1101,
+  "e1": 1430,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-maisi-campelli",
+  "slug": "campelli-from-maisi",
+  "area": "Maisi – Campelli (Faedo Valtellino)",
+  "valley": "Valtellina",
+  "parkKeys": [
+   "orobie-valtellinesi"
+  ],
+  "n2k": [
+   {
+    "code": "IT2040401",
+    "name": "Parco Regionale Orobie Valtellinesi"
+   },
+   {
+    "code": "IT2040032",
+    "name": "VALLE DEL LIVRIO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14677640,
+  "ref": "217",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 221",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Campelli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Baita del Meriggio",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Baita Salinu m.1918 (SO)",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 300
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 41,
+  "t2m": 2285,
+  "t3m": 0,
+  "communes": [
+   "Albosaggia"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Valtellinesi"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 8.17,
+  "km1": 4.08,
+  "up": 673,
+  "up1": 673,
+  "timeMin": 277,
+  "emin": 1328,
+  "emax": 2001,
+  "e0": 1328,
+  "e1": 2001,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-campelli-baita-del-meriggio",
+  "slug": "baita-del-meriggio-from-campelli",
+  "area": "Campelli – Baita del Meriggio (Albosaggia)",
+  "valley": "Valtellina",
+  "parkKeys": [
+   "orobie-valtellinesi"
+  ],
+  "n2k": [
+   {
+    "code": "IT2040401",
+    "name": "Parco Regionale Orobie Valtellinesi"
+   },
+   {
+    "code": "IT2040032",
+    "name": "VALLE DEL LIVRIO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12255690,
+  "ref": "104B",
+  "osmName": null,
+  "from_": null,
+  "to": "Passo del Gandazzo (incrocio 101)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBGA104B",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Baite Barresi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Gandazzo",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 19,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 43,
+  "t2m": 1130,
+  "t3m": 0,
+  "communes": [
+   "Valtorta",
+   "Introbio"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.95,
+  "km1": 1.98,
+  "up": 342,
+  "up1": 325,
+  "timeMin": 139,
+  "emin": 1343,
+  "emax": 1652,
+  "e0": 1343,
+  "e1": 1652,
+  "src": "survey:CAI",
+  "id": "lombardy-baite-barresi-passo-del-gandazzo",
+  "slug": "passo-del-gandazzo-from-baite-barresi",
+  "area": "Baite Barresi – Passo del Gandazzo (Valtorta)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ }
+]

@@ -8969,6 +8969,318 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "lombardy-rifugio-saba-cima-di-grem": {
+      "url": "https://www.openstreetmap.org/relation/12255257",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Rifugio SABA – Cima di Grem",
+      "quote": "OpenStreetMap hiking route 12255257 · ref 237 · to Cima di Grem · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2370 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-santissima-trinita-posa-spi": {
+      "url": "https://www.openstreetmap.org/relation/12271964",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Santissima Trinità – Posa Spì",
+      "quote": "OpenStreetMap hiking route 12271964 · ref 249 · to Rifugio Baita Grem · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2490 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-roccolo-del-tino-passo-del-branchino": {
+      "url": "https://www.openstreetmap.org/relation/3413902",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero delle Farfalle",
+      "quote": "OpenStreetMap hiking route 3413902 · name Sentiero delle Farfalle · ref 219 · to Passo Branchino · operator Club Alpino Italiano Bergamo · source survey:CAI · RPE/REI code DBGA2190 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cambrembo-passo-di-tartano": {
+      "url": "https://www.openstreetmap.org/relation/19280791",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Cambrembo – Passo di Tartano",
+      "quote": "OpenStreetMap hiking route 19280791 · ref 112 · to Passo di Tartano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-rovera-baitone-saline": {
+      "url": "https://www.openstreetmap.org/relation/18756557",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Rovera – Baitone Saline",
+      "quote": "OpenStreetMap hiking route 18756557 · ref 201B · to Passo di Tartano · source survey:CAI · RPE/REI code DBGA201B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-rovera-lago-dordona": {
+      "url": "https://www.openstreetmap.org/relation/2348246",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Rovera – Lago Dordona",
+      "quote": "OpenStreetMap hiking route 2348246 · ref 202 · to Passo di Dordona · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
+      "url": "https://www.openstreetmap.org/relation/2132583",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piani dell'Avaro – Lago di Ponteranica superiore",
+      "quote": "OpenStreetMap hiking route 2132583 · ref 109 · to Laghi Ponteranica · source survey:CAI · RPE/REI code DBGA1090 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazza-brembana-olmo-al-brembo": {
+      "url": "https://www.openstreetmap.org/relation/11180547",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piazza Brembana – Olmo al Brembo",
+      "quote": "OpenStreetMap hiking route 11180547 · ref 127A · to Olmo al Brembo (Cugno) · source survey:CAI · RPE/REI code DBGA127A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazzatorre-torcola-vaga": {
+      "url": "https://www.openstreetmap.org/relation/11638296",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piazzatorre – Torcola Vaga",
+      "quote": "OpenStreetMap hiking route 11638296 · ref 121 · to Torcola Vaga (incrocio 119) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1210 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-carosso-la-passata": {
+      "url": "https://www.openstreetmap.org/relation/10741020",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Carosso – La Passata",
+      "quote": "OpenStreetMap hiking route 10741020 · ref 586 · to La Passata · operator CAI Valle Imagna · source survey:CAI · RPE/REI code DBGA5860 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-fraccia-bivacco-zamboni": {
+      "url": "https://www.openstreetmap.org/relation/7116900",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Fraccia – Bivacco Zamboni",
+      "quote": "OpenStreetMap hiking route 7116900 · ref 124A · to Bivacco Zamboni · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA124A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-sala-al-barro-piani-di-barra": {
+      "url": "https://www.openstreetmap.org/relation/2522149",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sala al Barro – Piani di Barra",
+      "quote": "OpenStreetMap hiking route 2522149 · ref 311 · to Parco archeologico Monte Barro · operator Parco Monte Barro · RPE/REI code DLCA3110 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-ponte-dell-acqua-ca-san-marco": {
+      "url": "https://www.openstreetmap.org/relation/11638213",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Ponte dell'Acqua – Ca' San Marco",
+      "quote": "OpenStreetMap hiking route 11638213 · ref 114 · to Ca' San Marco (Via Priula) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-narozz-culcinera": {
+      "url": "https://www.openstreetmap.org/relation/2522148",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Naròzz – Culcinera",
+      "quote": "OpenStreetMap hiking route 2522148 · ref 309 · to Culcinera · operator Parco Monte Barro · RPE/REI code DLCA3090 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-colderol-rifugio-monte-vaccaro": {
+      "url": "https://www.openstreetmap.org/relation/12498413",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Colderöl – Rifugio Monte Vaccaro",
+      "quote": "OpenStreetMap hiking route 12498413 · ref 240B · to Rifugio Monte Vaccaro (incrocio 241) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA240B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-moia-sasso-della-vecchia": {
+      "url": "https://www.openstreetmap.org/relation/2397128",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero di mezzo",
+      "quote": "OpenStreetMap hiking route 2397128 · name Sentiero di mezzo · ref 301 · to Pian Sciresa · operator Parco Monte Barro · RPE/REI code DLCA3010 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-monte-dei-frati-faee-alto": {
+      "url": "https://www.openstreetmap.org/relation/2522147",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Monte dei Frati – Faée Alto",
+      "quote": "OpenStreetMap hiking route 2522147 · ref 308 · to Faée Alto · operator Parco Monte Barro · RPE/REI code DLCA3080 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-bruga-ca-verina": {
+      "url": "https://www.openstreetmap.org/relation/15009027",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Bruga – Ca'Verina",
+      "quote": "OpenStreetMap hiking route 15009027 · ref 271A · to Innesto Sentiero 266 · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 271.1 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-portici-roccolo-di-calche": {
+      "url": "https://www.openstreetmap.org/relation/11205839",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Olmo al Brembo – Roccolo di Calche",
+      "quote": "OpenStreetMap hiking route 11205839 · name Olmo al Brembo – Roccolo di Calche · ref 129 · to Roccolo di Calche (1230) · operator Club Alpino Italiano (sezioni di Bergamo) · source survey:CAI · RPE/REI code DBGA1290 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-ca-della-selva-piani-di-barra": {
+      "url": "https://www.openstreetmap.org/relation/2432053",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Ca' della Selva – Piani di Barra",
+      "quote": "OpenStreetMap hiking route 2432053 · ref 307 · to Parco archeologico Monte Barro · operator Parco Monte Barro · RPE/REI code DLCA3070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente": {
+      "url": "https://www.openstreetmap.org/relation/15969459",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Oltre il Colle – Chiesa di Santa Maria Nascente",
+      "quote": "OpenStreetMap hiking route 15969459 · ref H27 · to S. Bartolomeo · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazza-brembana-chiesa-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/11573056",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Olmo al Brembo – Piazza Brembana",
+      "quote": "OpenStreetMap hiking route 11573056 · name Olmo al Brembo – Piazza Brembana · ref 129A · to Piazza Brembana (518) · operator Club Alpino Italiano (sezioni di Bergamo) · source survey:CAI · RPE/REI code DBGA129A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazza-brembana-roccolo-di-calche": {
+      "url": "https://www.openstreetmap.org/relation/11206106",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piazza Brembana – Roccolo di Calche",
+      "quote": "OpenStreetMap hiking route 11206106 · name Piazza Brembana – Roccolo di Calche · ref 123 · to Roccolo di Calche (1230) · operator Club Alpino Italiano (sezioni di Bergamo) · source survey:CAI · RPE/REI code DBGA1230 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-avolasio-piani-di-artavaggio": {
+      "url": "https://www.openstreetmap.org/relation/12222247",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Avolasio – Piani di Artavaggio",
+      "quote": "OpenStreetMap hiking route 12222247 · ref 151 · to Piani di Artavaggio · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA1510 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-valmoresca-tegge-di-mezzo": {
+      "url": "https://www.openstreetmap.org/relation/15047738",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Valmoresca – Tegge di Mezzo",
+      "quote": "OpenStreetMap hiking route 15047738 · ref 133B · to Tegge di Mezzo (incrocio 133A) · source survey:CAI · RPE/REI code DBGA133B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-ronchellino-passo-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/8550419",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Ronchellino – Passo della Croce",
+      "quote": "OpenStreetMap hiking route 8550419 · ref 205 · to Passo della Croce · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA2050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-grom-prima-baita-alpe-vaccaro": {
+      "url": "https://www.openstreetmap.org/relation/12498407",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Grom – Prima Baita Alpe Vaccaro",
+      "quote": "OpenStreetMap hiking route 12498407 · ref 240A · to Prima Baita Alpe Vaccaro (incrocio 241) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA240A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piazzolo-roccolo-di-calche": {
+      "url": "https://www.openstreetmap.org/relation/11205863",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piazzolo – Roccolo di Calche",
+      "quote": "OpenStreetMap hiking route 11205863 · ref 122 · to Roccolo di Calche · source survey:CAI · RPE/REI code DBGA1220 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-caprile-inferiore-alpe-cantedoldo": {
+      "url": "https://www.openstreetmap.org/relation/15047729",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Caprile Inferiore – Alpe Cantedoldo",
+      "quote": "OpenStreetMap hiking route 15047729 · ref 133 · to Alpe Cantedoldo (incrocio 113) · source survey:CAI · RPE/REI code DBGA1330 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-carona-passo-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/8550449",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Carona – Passo della Croce",
+      "quote": "OpenStreetMap hiking route 8550449 · ref 207 · to Passo della Croce · source survey:CAI · RPE/REI code DBGA2070 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cornelli-giro-delle-contrade-di-fondra": {
+      "url": "https://www.openstreetmap.org/relation/12219444",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Giro delle contrade di Fondra",
+      "quote": "OpenStreetMap hiking route 12219444 · name Giro delle contrade di Fondra · ref 137 · to Fondra · operator Club Alpino Italiano (sezioni di Bergamo) · source survey:CAI · RPE/REI code DBGA1370 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cusio-giro-del-pizzo-di-cusio": {
+      "url": "https://www.openstreetmap.org/relation/12215294",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Giro del Pizzo di Cusio",
+      "quote": "OpenStreetMap hiking route 12215294 · name Giro del Pizzo di Cusio · ref 105A · to Cusio · source survey:CAI · RPE/REI code DBGA105A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
+      "url": "https://www.openstreetmap.org/relation/9807796",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Roccolo del Tino – Rifugio Alpe Corte",
+      "quote": "OpenStreetMap hiking route 9807796 · ref 270A · to Rifugio Alpe Corte · source survey:CAI · RPE/REI code DBGA270A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-valsecca-capanna-alpinisti-monzesi": {
+      "url": "https://www.openstreetmap.org/relation/1662303",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Valsecca – Capanna Alpinisti Monzesi",
+      "quote": "OpenStreetMap hiking route 1662303 · ref 575 · to Capanna Alpinisti Monzesi · operator CAI Valle Imagna · source survey:CAI · RPE/REI code DBGA5750 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte": {
+      "url": "https://www.openstreetmap.org/relation/14910260",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Ceppo Rosso – Chiesa di San Miro al Monte",
+      "quote": "OpenStreetMap hiking route 14910260 · ref 322 · to Sentiero Geologico (San Miro) · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-piani-d-erna-rifugio-luigi-azzoni": {
+      "url": "https://www.openstreetmap.org/relation/19690312",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Piani d'Erna – Rifugio Luigi Azzoni",
+      "quote": "OpenStreetMap hiking route 19690312 · ref 919 · to Rif. Azzoni · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-maisi-campelli": {
+      "url": "https://www.openstreetmap.org/relation/14682323",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Maisi – Campelli",
+      "quote": "OpenStreetMap hiking route 14682323 · ref 233 · to Innesto Sentiero 216 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-campelli-baita-del-meriggio": {
+      "url": "https://www.openstreetmap.org/relation/14677640",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Campelli – Baita del Meriggio",
+      "quote": "OpenStreetMap hiking route 14677640 · ref 217 · to Innesto Sentiero 221 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-baite-barresi-passo-del-gandazzo": {
+      "url": "https://www.openstreetmap.org/relation/12255690",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Baite Barresi – Passo del Gandazzo",
+      "quote": "OpenStreetMap hiking route 12255690 · ref 104B · to Passo del Gandazzo (incrocio 101) · source survey:CAI · RPE/REI code DBGA104B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

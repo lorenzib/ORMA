@@ -5138,6 +5138,201 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "lombardy-rifugio-saba-cima-di-grem": {
+      "name": "Cima di Grem from Rifugio SABA",
+      "slug": "cima-di-grem-from-rifugio-saba",
+      "gloss": "CAI path 237 from Rifugio SABA up across open slopes and pastures past acqua per abbeverata, Cascina Coppi and Bocchetta di Grem to Cima di Grem, and back the same way"
+    },
+    "lombardy-santissima-trinita-posa-spi": {
+      "name": "Posa Spì from Santissima Trinità",
+      "slug": "posa-spi-from-santissima-trinita",
+      "gloss": "CAI path 249 from Santissima Trinità up across open slopes and pastures past Chiesa della Santissima Trinità, Plicosa, Cambrès and Spini to Posa Spì, and back the same way"
+    },
+    "lombardy-roccolo-del-tino-passo-del-branchino": {
+      "name": "Passo del Branchino from Roccolo del Tino",
+      "slug": "passo-del-branchino-from-roccolo-del-tino",
+      "gloss": "CAI path 219 from Roccolo del Tino up across open slopes and pastures to Passo del Branchino, and back the same way"
+    },
+    "lombardy-cambrembo-passo-di-tartano": {
+      "name": "Passo di Tartano from Cambrembo",
+      "slug": "passo-di-tartano-from-cambrembo",
+      "gloss": "waymarked path 112 from Cambrembo up across open slopes and pastures past Forno to Passo di Tartano, and back the same way"
+    },
+    "lombardy-rovera-baitone-saline": {
+      "name": "Baitone Saline from Rovera",
+      "slug": "baitone-saline-from-rovera",
+      "gloss": "waymarked path 201B from Rovera up across open slopes and pastures past Pezzolo, Tegge, Pezza and Baita Nuova to Baitone Saline, and back the same way"
+    },
+    "lombardy-rovera-lago-dordona": {
+      "name": "Lago Dordona from Rovera",
+      "slug": "lago-dordona-from-rovera",
+      "gloss": "CAI path 202 from Rovera up across open slopes and pastures past Ronchello and Passo Dordona to Lago Dordona, and back the same way"
+    },
+    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
+      "name": "Lago di Ponteranica superiore from Piani dell'Avaro",
+      "slug": "lago-di-ponteranica-superiore-from-piani-dell-avaro",
+      "gloss": "waymarked path 109 from Piani dell'Avaro up across open slopes and pastures past Rifugio albergo Monte Avaro, Baitel and Lago di Ponteranica inferiore to Lago di Ponteranica superiore, and back the same way"
+    },
+    "lombardy-piazza-brembana-olmo-al-brembo": {
+      "name": "Olmo al Brembo from Piazza Brembana",
+      "slug": "olmo-al-brembo-from-piazza-brembana",
+      "gloss": "waymarked path 127A from Piazza Brembana along across open slopes and pastures to Olmo al Brembo, and back the same way"
+    },
+    "lombardy-piazzatorre-torcola-vaga": {
+      "name": "Torcola Vaga from Piazzatorre",
+      "slug": "torcola-vaga-from-piazzatorre",
+      "gloss": "CAI path 121 from Piazzatorre up across open slopes and pastures to Torcola Vaga, and back the same way"
+    },
+    "lombardy-carosso-la-passata": {
+      "name": "La Passata from Carosso",
+      "slug": "la-passata-from-carosso",
+      "gloss": "CAI path 586 from Carosso up across open slopes and pastures past Ca Bertaglio, Ca Piatone and Passo La Porta to La Passata, and back the same way"
+    },
+    "lombardy-fraccia-bivacco-zamboni": {
+      "name": "Bivacco Zamboni from Fraccia",
+      "slug": "bivacco-zamboni-from-fraccia",
+      "gloss": "CAI path 124A from Fraccia up across open slopes and pastures to Bivacco Zamboni, and back the same way"
+    },
+    "lombardy-sala-al-barro-piani-di-barra": {
+      "name": "Piani di Barra from Sala al Barro",
+      "slug": "piani-di-barra-from-sala-al-barro",
+      "gloss": "waymarked path 311 from Sala al Barro up across open slopes and pastures past Cologna, Coera, Vinargino and Scalögia to Piani di Barra, and back the same way"
+    },
+    "lombardy-ponte-dell-acqua-ca-san-marco": {
+      "name": "Ca' San Marco from Ponte dell'Acqua",
+      "slug": "ca-san-marco-from-ponte-dell-acqua",
+      "gloss": "CAI path 114 from Ponte dell'Acqua up across open slopes and pastures past Alpe Ancogno Soliva to Ca' San Marco, and back the same way"
+    },
+    "lombardy-narozz-culcinera": {
+      "name": "Culcinera from Naròzz",
+      "slug": "culcinera-from-narozz",
+      "gloss": "waymarked path 309 from Naròzz up across open slopes and pastures past Scalögia and Vinargino to Culcinera, and back the same way"
+    },
+    "lombardy-colderol-rifugio-monte-vaccaro": {
+      "name": "Rifugio Monte Vaccaro from Colderöl",
+      "slug": "rifugio-monte-vaccaro-from-colderol",
+      "gloss": "CAI path 240B from Colderöl along across open slopes and pastures past Rifugio Vaccaro to Rifugio Monte Vaccaro, and back the same way"
+    },
+    "lombardy-moia-sasso-della-vecchia": {
+      "name": "Sasso della Vecchia from Moia",
+      "slug": "sasso-della-vecchia-from-moia",
+      "gloss": "waymarked path 301 from Moia up across open slopes and pastures past Piani di Barra, Località Cappello dell'Alpino, Culcinera and Faée Alto to Sasso della Vecchia, and back the same way"
+    },
+    "lombardy-monte-dei-frati-faee-alto": {
+      "name": "Faée Alto from Monte dei Frati",
+      "slug": "faee-alto-from-monte-dei-frati",
+      "gloss": "waymarked path 308 from Monte dei Frati up across open slopes and pastures past Faée Basso to Faée Alto, and back the same way"
+    },
+    "lombardy-bruga-ca-verina": {
+      "name": "Ca'Verina from Bruga",
+      "slug": "ca-verina-from-bruga",
+      "gloss": "waymarked path 271A from Bruga up across open slopes and pastures to Ca'Verina, and back the same way"
+    },
+    "lombardy-portici-roccolo-di-calche": {
+      "name": "Roccolo di Calche from Portici",
+      "slug": "roccolo-di-calche-from-portici",
+      "gloss": "CAI path 129 from Portici up across open slopes and pastures past Chiesa di San Rocco and Corna Rossa to Roccolo di Calche, and back the same way"
+    },
+    "lombardy-ca-della-selva-piani-di-barra": {
+      "name": "Piani di Barra from Ca' della Selva",
+      "slug": "piani-di-barra-from-ca-della-selva",
+      "gloss": "waymarked path 307 from Ca' della Selva up across open slopes and pastures past Località Cappello dell'Alpino to Piani di Barra, and back the same way"
+    },
+    "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente": {
+      "name": "Chiesa di Santa Maria Nascente from Oltre il Colle",
+      "slug": "chiesa-di-santa-maria-nascente-from-oltre-il-colle",
+      "gloss": "waymarked path H27 from Oltre il Colle along across open slopes and pastures to Chiesa di Santa Maria Nascente, and back the same way"
+    },
+    "lombardy-piazza-brembana-chiesa-di-san-rocco": {
+      "name": "Chiesa di San Rocco from Piazza Brembana",
+      "slug": "chiesa-di-san-rocco-from-piazza-brembana",
+      "gloss": "CAI path 129A from Piazza Brembana along across open slopes and pastures past Chiesa di San Bernardo to Chiesa di San Rocco, and back the same way"
+    },
+    "lombardy-piazza-brembana-roccolo-di-calche": {
+      "name": "Roccolo di Calche from Piazza Brembana",
+      "slug": "roccolo-di-calche-from-piazza-brembana",
+      "gloss": "CAI path 123 from Piazza Brembana up across open slopes and pastures past Chiesa di San Bernardo to Roccolo di Calche, and back the same way"
+    },
+    "lombardy-avolasio-piani-di-artavaggio": {
+      "name": "Piani di Artavaggio from Avolasio",
+      "slug": "piani-di-artavaggio-from-avolasio",
+      "gloss": "CAI path 151 from Avolasio up across open slopes and pastures past Madonna della neve, Cantel ólt, portico and Passo della Sella to Piani di Artavaggio, and back the same way"
+    },
+    "lombardy-valmoresca-tegge-di-mezzo": {
+      "name": "Tegge di Mezzo from Valmoresca",
+      "slug": "tegge-di-mezzo-from-valmoresca",
+      "gloss": "waymarked path 133B from Valmoresca up across open slopes and pastures past Piazza Selva to Tegge di Mezzo, and back the same way"
+    },
+    "lombardy-ronchellino-passo-della-croce": {
+      "name": "Passo della Croce from Ronchellino",
+      "slug": "passo-della-croce-from-ronchellino",
+      "gloss": "CAI path 205 from Ronchellino up across open slopes and pastures to Passo della Croce, and back the same way"
+    },
+    "lombardy-grom-prima-baita-alpe-vaccaro": {
+      "name": "Prima Baita Alpe Vaccaro from Grom",
+      "slug": "prima-baita-alpe-vaccaro-from-grom",
+      "gloss": "CAI path 240A from Grom down across open slopes and pastures to Prima Baita Alpe Vaccaro, and back the same way"
+    },
+    "lombardy-piazzolo-roccolo-di-calche": {
+      "name": "Roccolo di Calche from Piazzolo",
+      "slug": "roccolo-di-calche-from-piazzolo",
+      "gloss": "waymarked path 122 from Piazzolo up across open slopes and pastures to Roccolo di Calche, and back the same way"
+    },
+    "lombardy-caprile-inferiore-alpe-cantedoldo": {
+      "name": "Alpe Cantedoldo from Caprile Inferiore",
+      "slug": "alpe-cantedoldo-from-caprile-inferiore",
+      "gloss": "waymarked path 133 from Caprile Inferiore up across open slopes and pastures past Chiesa della Madonna della Neve, Valmoresca and Rifugio Alpe Cantedoldo to Alpe Cantedoldo, and back the same way"
+    },
+    "lombardy-carona-passo-della-croce": {
+      "name": "Passo della Croce from Carona",
+      "slug": "passo-della-croce-from-carona",
+      "gloss": "waymarked path 207 from Carona up across open slopes and pastures past Alpe Soliva to Passo della Croce, and back the same way"
+    },
+    "lombardy-cornelli-giro-delle-contrade-di-fondra": {
+      "name": "Giro delle contrade di Fondra",
+      "slug": "giro-delle-contrade-di-fondra",
+      "gloss": "CAI path 137, a waymarked loop from Cornelli across open slopes and pastures past Chiesetta di Pusdosso, Pusdosso and Fondra, back to the start"
+    },
+    "lombardy-cusio-giro-del-pizzo-di-cusio": {
+      "name": "Giro del Pizzo di Cusio",
+      "slug": "giro-del-pizzo-di-cusio",
+      "gloss": "waymarked path 105A, a waymarked loop from Cusio across open slopes and pastures past Oratorio di San Giovanni Battista, Colle di Santa Maria Maddalena, Chiesa della Maddalena and Oratorio di Santa Maria Maddalena, back to the start"
+    },
+    "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
+      "name": "Rifugio Alpe Corte from Roccolo del Tino",
+      "slug": "rifugio-alpe-corte-from-roccolo-del-tino",
+      "gloss": "waymarked path 270A from Roccolo del Tino down across open slopes and pastures past Passo della Marogella to Rifugio Alpe Corte, and back the same way"
+    },
+    "lombardy-valsecca-capanna-alpinisti-monzesi": {
+      "name": "Capanna Alpinisti Monzesi from Valsecca",
+      "slug": "capanna-alpinisti-monzesi-from-valsecca",
+      "gloss": "CAI path 575 from Valsecca up across open slopes and pastures past Carevi Alti, La Passata and Rolla to Capanna Alpinisti Monzesi, and back the same way"
+    },
+    "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte": {
+      "name": "Chiesa di San Miro al Monte from Ceppo Rosso",
+      "slug": "chiesa-di-san-miro-al-monte-from-ceppo-rosso",
+      "gloss": "waymarked path 322 from Ceppo Rosso up across open slopes and pastures past Belvedere del sass de la prea, Prim'Alpe and Casa di Prim’Alpe to Chiesa di San Miro al Monte, and back the same way"
+    },
+    "lombardy-piani-d-erna-rifugio-luigi-azzoni": {
+      "name": "Rifugio Luigi Azzoni from Piani d'Erna",
+      "slug": "rifugio-luigi-azzoni-from-piani-d-erna",
+      "gloss": "waymarked path 919 from Piani d'Erna up across open slopes and pastures past Bocca d'Erna, Passo del Giuff, Colletto di Brumano and Bivacco Città di Lecco to Rifugio Luigi Azzoni, and back the same way"
+    },
+    "lombardy-maisi-campelli": {
+      "name": "Campelli from Maisi",
+      "slug": "campelli-from-maisi",
+      "gloss": "waymarked path 233 from Maisi up across open slopes and pastures past San Giacomo to Campelli, and back the same way"
+    },
+    "lombardy-campelli-baita-del-meriggio": {
+      "name": "Baita del Meriggio from Campelli",
+      "slug": "baita-del-meriggio-from-campelli",
+      "gloss": "waymarked path 217 from Campelli up across open slopes and pastures past Baita Salinu m.1918 (SO) to Baita del Meriggio, and back the same way"
+    },
+    "lombardy-baite-barresi-passo-del-gandazzo": {
+      "name": "Passo del Gandazzo from Baite Barresi",
+      "slug": "passo-del-gandazzo-from-baite-barresi",
+      "gloss": "waymarked path 104B from Baite Barresi up across open slopes and pastures to Passo del Gandazzo, and back the same way"
     }
   }
 }

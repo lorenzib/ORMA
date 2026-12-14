@@ -2500,6 +2500,234 @@
       ],
       "highPoint": 1585
     },
+    "lombardy-avolasio-piani-di-artavaggio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1634
+    },
+    "lombardy-baite-barresi-passo-del-gandazzo": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1650
+    },
+    "lombardy-bruga-ca-verina": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 596
+    },
+    "lombardy-cambrembo-passo-di-tartano": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1874
+    },
+    "lombardy-campelli-baita-del-meriggio": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-SO-04"
+      ],
+      "highPoint": 1998
+    },
+    "lombardy-caprile-inferiore-alpe-cantedoldo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1574
+    },
+    "lombardy-carona-passo-della-croce": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1937
+    },
+    "lombardy-carosso-la-passata": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1244
+    },
+    "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 795
+    },
+    "lombardy-colderol-rifugio-monte-vaccaro": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1582
+    },
+    "lombardy-cornelli-giro-delle-contrade-di-fondra": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1065
+    },
+    "lombardy-cusio-giro-del-pizzo-di-cusio": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1333
+    },
+    "lombardy-fraccia-bivacco-zamboni": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1768
+    },
+    "lombardy-grom-prima-baita-alpe-vaccaro": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1423
+    },
+    "lombardy-maisi-campelli": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-SO-04"
+      ],
+      "highPoint": 1461
+    },
+    "lombardy-monte-dei-frati-faee-alto": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 600
+    },
+    "lombardy-narozz-culcinera": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 625
+    },
+    "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1087
+    },
+    "lombardy-piani-d-erna-rifugio-luigi-azzoni": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1810
+    },
+    "lombardy-piani-dell-avaro-lago-di-ponteranica-superiore": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2116
+    },
+    "lombardy-piazza-brembana-chiesa-di-san-rocco": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 872
+    },
+    "lombardy-piazza-brembana-olmo-al-brembo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 670
+    },
+    "lombardy-piazza-brembana-roccolo-di-calche": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1245
+    },
+    "lombardy-piazzatorre-torcola-vaga": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1709
+    },
+    "lombardy-piazzolo-roccolo-di-calche": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1233
+    },
+    "lombardy-ponte-dell-acqua-ca-san-marco": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1756
+    },
+    "lombardy-portici-roccolo-di-calche": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1245
+    },
+    "lombardy-rifugio-saba-cima-di-grem": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 2002
+    },
+    "lombardy-roccolo-del-tino-passo-del-branchino": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1851
+    },
+    "lombardy-roccolo-del-tino-rifugio-alpe-corte": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1846
+    },
+    "lombardy-ronchellino-passo-della-croce": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1938
+    },
+    "lombardy-rovera-baitone-saline": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1944
+    },
+    "lombardy-rovera-lago-dordona": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 2057
+    },
+    "lombardy-santissima-trinita-posa-spi": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1144
+    },
+    "lombardy-valmoresca-tegge-di-mezzo": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1132
+    },
+    "lombardy-valsecca-capanna-alpinisti-monzesi": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1265
+    },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
       "regions": [
         "IT-32-TN-15"
