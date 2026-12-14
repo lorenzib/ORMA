@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bonassola-montaretto",
+  "distanceKm": 6.2,
+  "ascentM": 363,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 13
+    },
+    {
+      "km": 0.5,
+      "elev": 52
+    },
+    {
+      "km": 1,
+      "elev": 130
+    },
+    {
+      "km": 1.4,
+      "elev": 106
+    },
+    {
+      "km": 1.9,
+      "elev": 140
+    },
+    {
+      "km": 2.3,
+      "elev": 199
+    },
+    {
+      "km": 2.8,
+      "elev": 257
+    },
+    {
+      "km": 3.2,
+      "elev": 265
+    },
+    {
+      "km": 3.5,
+      "elev": 282
+    },
+    {
+      "km": 3.7,
+      "elev": 232
+    },
+    {
+      "km": 4.1,
+      "elev": 128
+    },
+    {
+      "km": 4.6,
+      "elev": 128
+    },
+    {
+      "km": 5.1,
+      "elev": 128
+    },
+    {
+      "km": 5.5,
+      "elev": 68
+    },
+    {
+      "km": 6,
+      "elev": 15
+    },
+    {
+      "km": 6.1,
+      "elev": 11
+    },
+    {
+      "km": 6.2,
+      "elev": 13
+    }
+  ]
+}

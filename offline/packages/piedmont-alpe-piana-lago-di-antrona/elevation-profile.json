@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-piana-lago-di-antrona",
+  "distanceKm": 2.8,
+  "ascentM": 188,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1089
+    },
+    {
+      "km": 0.2,
+      "elev": 1094
+    },
+    {
+      "km": 0.4,
+      "elev": 1083
+    },
+    {
+      "km": 0.6,
+      "elev": 1081
+    },
+    {
+      "km": 0.8,
+      "elev": 1160
+    },
+    {
+      "km": 1.1,
+      "elev": 1122
+    },
+    {
+      "km": 1.3,
+      "elev": 1113
+    },
+    {
+      "km": 1.4,
+      "elev": 1123
+    },
+    {
+      "km": 1.7,
+      "elev": 1129
+    },
+    {
+      "km": 1.9,
+      "elev": 1152
+    },
+    {
+      "km": 2.1,
+      "elev": 1091
+    },
+    {
+      "km": 2.3,
+      "elev": 1092
+    },
+    {
+      "km": 2.5,
+      "elev": 1111
+    },
+    {
+      "km": 2.6,
+      "elev": 1063
+    },
+    {
+      "km": 2.7,
+      "elev": 1077
+    },
+    {
+      "km": 2.8,
+      "elev": 1089
+    }
+  ]
+}

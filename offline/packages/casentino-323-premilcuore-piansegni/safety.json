@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-323-premilcuore-piansegni",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 539,
+    "highestPointM": 888,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 43.978971,
+    "lng": 11.778661,
+    "label": "Via Valbura in Premilcuore, where park path 323 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "A steady climb of about 450 m: go at your dog’s pace.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Premilcuore up park path 323 through the woods of the Rabbi valley to Piansegni": "Da Premilcuore a Piansegni nei boschi della valle del Rabbi, sentiero 323",
+    "Via Valbura in Premilcuore, where park path 323 starts": "Via Valbura a Premilcuore, dove parte il sentiero 323 del Parco",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steady climb of about 450 m: go at your dog’s pace.": "Una salita costante di circa 450 m: segui il ritmo del cane."
+  }
+}

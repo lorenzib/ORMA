@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path VML1 from Capanna Bruno up across open slopes and pastures past Alpeggio delle coccole and Orimento to Bocchetta d'Orimento, and back the same way: 8.9 km there and back with 330 m of climb, about 3 h 05.": "Il sentiero VML1 dalla Capanna Bruno su pendii aperti e pascoli passando per Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento, e ritorno per la stessa via: 8,9 km andata e ritorno con 330 m di dislivello, circa 3 h 05.",
   "Start at Capanna Bruno: 4.5 km and about 226 m up to Bocchetta d'Orimento, then the same way back, about 3 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Capanna Bruno: 4,5 km e circa 226 m di salita fino alla Bocchetta d'Orimento, poi ritorno per la stessa via, circa 3 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Capanna Bruno, Centro Valle Intelvi, where waymarked path VML1 starts": "Capanna Bruno, Centro Valle Intelvi, dove parte il sentiero VML1",
   "Route map of Bocchetta d'Orimento from Capanna Bruno: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Capanna Bruno alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

@@ -1,0 +1,15 @@
+// piedmont-masseranga-santuario-della-novareia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path G14 from Masseranga up through the woods past Cascine all' Oro and Santuario Beata Vergine della Novareia to Santuario della Novareia, and back the same way": "il sentiero G14 da Masseranga nel bosco passando per Cascine all' Oro e Santuario Beata Vergine della Novareia fino al Santuario della Novareia, e ritorno per la stessa via",
+  "Waymarked path G14 from Masseranga up through the woods past Cascine all' Oro and Santuario Beata Vergine della Novareia to Santuario della Novareia, and back the same way: 3.3 km there and back with 245 m of climb, about 1 h 45.": "Il sentiero G14 da Masseranga nel bosco passando per Cascine all' Oro e Santuario Beata Vergine della Novareia fino al Santuario della Novareia, e ritorno per la stessa via: 3,3 km andata e ritorno con 245 m di dislivello, circa 1 h 45.",
+  "Start at Masseranga: 1.7 km and about 245 m up to Santuario della Novareia, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Masseranga: 1,7 km e circa 245 m di salita fino al Santuario della Novareia, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 26% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 26% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Masseranga, Portula, where waymarked path G14 starts": "Masseranga, Portula, dove parte il sentiero G14",
+  "Route map of Santuario della Novareia from Masseranga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Masseranga al Santuario della Novareia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Masseranga (Portula), at about 509 m. The red and white signs for waymarked path G14 start here.": "Parti da Masseranga (Portula), a circa 509 m. Qui partono i segnavia bianco-rossi del sentiero G14.",
+  "Follow the signs for waymarked path G14 past Cascine all' Oro and Santuario Beata Vergine della Novareia to Santuario della Novareia. Come back the same way.": "Segui i segnavia del sentiero G14 passando per Cascine all' Oro e Santuario Beata Vergine della Novareia fino al Santuario della Novareia. Torna per la stessa via.",
+  "Waymarked path G14 signs at Masseranga; Cascine all' Oro; Santuario Beata Vergine della Novareia; Santuario della Novareia; back the same way.": "Segnavia del sentiero G14 a Masseranga; Cascine all' Oro; Santuario Beata Vergine della Novareia; Santuario della Novareia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

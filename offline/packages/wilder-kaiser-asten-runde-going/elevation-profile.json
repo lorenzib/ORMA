@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-asten-runde-going",
+  "distanceKm": 8.9,
+  "ascentM": 560,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 769
+    },
+    {
+      "km": 0.5,
+      "elev": 763
+    },
+    {
+      "km": 0.7,
+      "elev": 769
+    },
+    {
+      "km": 1.4,
+      "elev": 936
+    },
+    {
+      "km": 2,
+      "elev": 1022
+    },
+    {
+      "km": 2.7,
+      "elev": 1121
+    },
+    {
+      "km": 3.4,
+      "elev": 1261
+    },
+    {
+      "km": 4,
+      "elev": 1242
+    },
+    {
+      "km": 4.6,
+      "elev": 1257
+    },
+    {
+      "km": 5.2,
+      "elev": 1296
+    },
+    {
+      "km": 5.3,
+      "elev": 1276
+    },
+    {
+      "km": 5.9,
+      "elev": 1121
+    },
+    {
+      "km": 6.6,
+      "elev": 1022
+    },
+    {
+      "km": 7.3,
+      "elev": 967
+    },
+    {
+      "km": 8,
+      "elev": 858
+    },
+    {
+      "km": 8.6,
+      "elev": 769
+    },
+    {
+      "km": 8.9,
+      "elev": 769
+    }
+  ]
+}

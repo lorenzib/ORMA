@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-de-pelicier-manosque",
+  "distanceKm": 3.4,
+  "ascentM": 97,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 564
+    },
+    {
+      "km": 0.3,
+      "elev": 582
+    },
+    {
+      "km": 0.5,
+      "elev": 593
+    },
+    {
+      "km": 0.8,
+      "elev": 581
+    },
+    {
+      "km": 1,
+      "elev": 560
+    },
+    {
+      "km": 1.3,
+      "elev": 546
+    },
+    {
+      "km": 1.5,
+      "elev": 531
+    },
+    {
+      "km": 1.8,
+      "elev": 513
+    },
+    {
+      "km": 2.1,
+      "elev": 516
+    },
+    {
+      "km": 2.3,
+      "elev": 537
+    },
+    {
+      "km": 2.5,
+      "elev": 555
+    },
+    {
+      "km": 2.8,
+      "elev": 559
+    },
+    {
+      "km": 3.1,
+      "elev": 568
+    },
+    {
+      "km": 3.3,
+      "elev": 562
+    },
+    {
+      "km": 3.4,
+      "elev": 564
+    }
+  ]
+}

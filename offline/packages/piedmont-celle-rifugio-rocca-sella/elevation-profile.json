@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-celle-rifugio-rocca-sella",
+  "distanceKm": 11.7,
+  "ascentM": 545,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1001
+    },
+    {
+      "km": 0.9,
+      "elev": 1008
+    },
+    {
+      "km": 1.8,
+      "elev": 1057
+    },
+    {
+      "km": 2.7,
+      "elev": 1069
+    },
+    {
+      "km": 2.8,
+      "elev": 1109
+    },
+    {
+      "km": 3.6,
+      "elev": 1026
+    },
+    {
+      "km": 4.5,
+      "elev": 1083
+    },
+    {
+      "km": 5.3,
+      "elev": 1052
+    },
+    {
+      "km": 5.8,
+      "elev": 978
+    },
+    {
+      "km": 6.2,
+      "elev": 1053
+    },
+    {
+      "km": 7.1,
+      "elev": 1093
+    },
+    {
+      "km": 8,
+      "elev": 989
+    },
+    {
+      "km": 8.9,
+      "elev": 1107
+    },
+    {
+      "km": 9.8,
+      "elev": 1051
+    },
+    {
+      "km": 10.7,
+      "elev": 1020
+    },
+    {
+      "km": 11.6,
+      "elev": 1020
+    },
+    {
+      "km": 11.7,
+      "elev": 1001
+    }
+  ]
+}

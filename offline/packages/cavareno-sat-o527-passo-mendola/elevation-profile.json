@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cavareno-sat-o527-passo-mendola",
+  "distanceKm": 12,
+  "ascentM": 489,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1038
+    },
+    {
+      "km": 0.9,
+      "elev": 1117
+    },
+    {
+      "km": 1.8,
+      "elev": 1115
+    },
+    {
+      "km": 2.7,
+      "elev": 1122
+    },
+    {
+      "km": 3.6,
+      "elev": 1173
+    },
+    {
+      "km": 4.6,
+      "elev": 1260
+    },
+    {
+      "km": 5.5,
+      "elev": 1340
+    },
+    {
+      "km": 6,
+      "elev": 1371
+    },
+    {
+      "km": 6.2,
+      "elev": 1365
+    },
+    {
+      "km": 7.1,
+      "elev": 1279
+    },
+    {
+      "km": 8,
+      "elev": 1203
+    },
+    {
+      "km": 9,
+      "elev": 1139
+    },
+    {
+      "km": 9.9,
+      "elev": 1120
+    },
+    {
+      "km": 10.8,
+      "elev": 1126
+    },
+    {
+      "km": 11.7,
+      "elev": 1091
+    },
+    {
+      "km": 12,
+      "elev": 1038
+    }
+  ]
+}

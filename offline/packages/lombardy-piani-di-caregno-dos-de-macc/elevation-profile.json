@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piani-di-caregno-dos-de-macc",
+  "distanceKm": 11,
+  "ascentM": 496,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1007
+    },
+    {
+      "km": 0.8,
+      "elev": 1036
+    },
+    {
+      "km": 1.7,
+      "elev": 1092
+    },
+    {
+      "km": 2.5,
+      "elev": 1106
+    },
+    {
+      "km": 3.4,
+      "elev": 1152
+    },
+    {
+      "km": 4.2,
+      "elev": 1195
+    },
+    {
+      "km": 5,
+      "elev": 1340
+    },
+    {
+      "km": 5.7,
+      "elev": 1323
+    },
+    {
+      "km": 6.5,
+      "elev": 1224
+    },
+    {
+      "km": 7.4,
+      "elev": 1173
+    },
+    {
+      "km": 8.3,
+      "elev": 1116
+    },
+    {
+      "km": 9.1,
+      "elev": 1073
+    },
+    {
+      "km": 9.9,
+      "elev": 1059
+    },
+    {
+      "km": 10.7,
+      "elev": 1025
+    },
+    {
+      "km": 11,
+      "elev": 1007
+    }
+  ]
+}

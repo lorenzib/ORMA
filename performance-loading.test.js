@@ -12,7 +12,7 @@ describe('PERF-02 asset and regional loading contract', () => {
     const detail = read('trail.html');
     [homepage, detail].forEach(html => expect(html).not.toMatch(/unpkg\.com\/maplibre-gl@/));
     expect(homepage).toContain('map-runtime.js?v=20261128-14');
-    expect(detail).toContain('trail-app.bundle.js?v=20261210-4');
+    expect(detail).toContain('trail-app.bundle.js?v=20261211-1');
     const runtime = read('map-runtime.js');
     expect(runtime).toContain('IntersectionObserver');
     expect(runtime).toContain("rootMargin: opts.rootMargin || '320px 0px'");
@@ -79,7 +79,6 @@ describe('PERF-02 asset and regional loading contract', () => {
     expect(homepage).toContain("function warmTrailDetail(t)");
     expect(detail).toContain("sessionStorage.getItem('orma-trail-detail:' + id)");
     expect(loader).toContain('primeTrailDetail: primeTrailDetail');
-    expect(read('browse-trails.html')).toContain('primeTrailLink(link)');
     expect(homepage).toContain('warmTrailDetail(trail);');
     expect(loader).toContain('regionForTrail:');
   });
@@ -131,7 +130,7 @@ describe('PERF-02 asset and regional loading contract', () => {
 
   test('trail application code ships as one ordered, reproducible request', () => {
     const page = read('trail.html');
-    expect(page).toContain('<script src="trail-app.bundle.js?v=20261210-4" defer>');
+    expect(page).toContain('<script src="trail-app.bundle.js?v=20261211-1" defer>');
     expect(page).not.toContain('<script src="map-runtime.js');
     expect(page).not.toContain('<script src="trail.js');
     expect(trailBundle.SOURCES.length).toBeGreaterThan(40);

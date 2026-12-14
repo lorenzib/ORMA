@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-fezzano-case-villano",
+  "distanceKm": 2.4,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 20
+    },
+    {
+      "km": 0.2,
+      "elev": 45
+    },
+    {
+      "km": 0.4,
+      "elev": 79
+    },
+    {
+      "km": 0.5,
+      "elev": 116
+    },
+    {
+      "km": 0.7,
+      "elev": 126
+    },
+    {
+      "km": 0.9,
+      "elev": 175
+    },
+    {
+      "km": 1.1,
+      "elev": 214
+    },
+    {
+      "km": 1.2,
+      "elev": 237
+    },
+    {
+      "km": 1.4,
+      "elev": 185
+    },
+    {
+      "km": 1.6,
+      "elev": 137
+    },
+    {
+      "km": 1.8,
+      "elev": 130
+    },
+    {
+      "km": 1.9,
+      "elev": 83
+    },
+    {
+      "km": 2.1,
+      "elev": 55
+    },
+    {
+      "km": 2.3,
+      "elev": 24
+    },
+    {
+      "km": 2.4,
+      "elev": 20
+    }
+  ]
+}

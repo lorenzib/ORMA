@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-casera-la-grava-spiz-zuel",
+  "distanceKm": 5.7,
+  "ascentM": 394,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1632
+    },
+    {
+      "km": 0.4,
+      "elev": 1703
+    },
+    {
+      "km": 0.9,
+      "elev": 1791
+    },
+    {
+      "km": 1.3,
+      "elev": 1801
+    },
+    {
+      "km": 1.7,
+      "elev": 1844
+    },
+    {
+      "km": 2.2,
+      "elev": 1940
+    },
+    {
+      "km": 2.6,
+      "elev": 2003
+    },
+    {
+      "km": 2.9,
+      "elev": 2014
+    },
+    {
+      "km": 3.4,
+      "elev": 1966
+    },
+    {
+      "km": 3.8,
+      "elev": 1872
+    },
+    {
+      "km": 4.2,
+      "elev": 1820
+    },
+    {
+      "km": 4.7,
+      "elev": 1769
+    },
+    {
+      "km": 5.1,
+      "elev": 1740
+    },
+    {
+      "km": 5.5,
+      "elev": 1637
+    },
+    {
+      "km": 5.7,
+      "elev": 1632
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-deviscio-chiesa-di-san-giovanni-battista",
+  "distanceKm": 5.5,
+  "ascentM": 168,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 592
+    },
+    {
+      "km": 0.4,
+      "elev": 579
+    },
+    {
+      "km": 0.9,
+      "elev": 603
+    },
+    {
+      "km": 1.3,
+      "elev": 638
+    },
+    {
+      "km": 1.7,
+      "elev": 657
+    },
+    {
+      "km": 2,
+      "elev": 683
+    },
+    {
+      "km": 2.5,
+      "elev": 692
+    },
+    {
+      "km": 2.9,
+      "elev": 684
+    },
+    {
+      "km": 3.3,
+      "elev": 679
+    },
+    {
+      "km": 3.5,
+      "elev": 697
+    },
+    {
+      "km": 3.7,
+      "elev": 675
+    },
+    {
+      "km": 4.1,
+      "elev": 633
+    },
+    {
+      "km": 4.5,
+      "elev": 622
+    },
+    {
+      "km": 4.8,
+      "elev": 576
+    },
+    {
+      "km": 5,
+      "elev": 576
+    },
+    {
+      "km": 5.4,
+      "elev": 587
+    },
+    {
+      "km": 5.5,
+      "elev": 592
+    }
+  ]
+}

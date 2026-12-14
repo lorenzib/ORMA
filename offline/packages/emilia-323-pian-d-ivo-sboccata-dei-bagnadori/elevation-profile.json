@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-323-pian-d-ivo-sboccata-dei-bagnadori",
+  "distanceKm": 7.1,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1190
+    },
+    {
+      "km": 0.5,
+      "elev": 1266
+    },
+    {
+      "km": 1.1,
+      "elev": 1354
+    },
+    {
+      "km": 1.5,
+      "elev": 1387
+    },
+    {
+      "km": 1.6,
+      "elev": 1360
+    },
+    {
+      "km": 2.2,
+      "elev": 1387
+    },
+    {
+      "km": 2.7,
+      "elev": 1333
+    },
+    {
+      "km": 3.3,
+      "elev": 1296
+    },
+    {
+      "km": 3.7,
+      "elev": 1278
+    },
+    {
+      "km": 4.3,
+      "elev": 1287
+    },
+    {
+      "km": 4.8,
+      "elev": 1377
+    },
+    {
+      "km": 5.3,
+      "elev": 1362
+    },
+    {
+      "km": 5.9,
+      "elev": 1334
+    },
+    {
+      "km": 6.4,
+      "elev": 1271
+    },
+    {
+      "km": 7,
+      "elev": 1209
+    },
+    {
+      "km": 7.1,
+      "elev": 1190
+    }
+  ]
+}

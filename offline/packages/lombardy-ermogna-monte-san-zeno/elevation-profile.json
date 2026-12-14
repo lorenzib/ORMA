@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ermogna-monte-san-zeno",
+  "distanceKm": 4.4,
+  "ascentM": 147,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 933
+    },
+    {
+      "km": 0.4,
+      "elev": 928
+    },
+    {
+      "km": 0.7,
+      "elev": 909
+    },
+    {
+      "km": 1,
+      "elev": 889
+    },
+    {
+      "km": 1.4,
+      "elev": 900
+    },
+    {
+      "km": 1.7,
+      "elev": 902
+    },
+    {
+      "km": 2,
+      "elev": 976
+    },
+    {
+      "km": 2.2,
+      "elev": 996
+    },
+    {
+      "km": 2.3,
+      "elev": 990
+    },
+    {
+      "km": 2.6,
+      "elev": 911
+    },
+    {
+      "km": 3,
+      "elev": 901
+    },
+    {
+      "km": 3.3,
+      "elev": 889
+    },
+    {
+      "km": 3.6,
+      "elev": 908
+    },
+    {
+      "km": 4,
+      "elev": 928
+    },
+    {
+      "km": 4.2,
+      "elev": 925
+    },
+    {
+      "km": 4.4,
+      "elev": 933
+    }
+  ]
+}

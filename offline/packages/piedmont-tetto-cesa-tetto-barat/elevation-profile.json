@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-cesa-tetto-barat",
+  "distanceKm": 4.3,
+  "ascentM": 335,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 811
+    },
+    {
+      "km": 0.3,
+      "elev": 885
+    },
+    {
+      "km": 0.7,
+      "elev": 987
+    },
+    {
+      "km": 1,
+      "elev": 1027
+    },
+    {
+      "km": 1.2,
+      "elev": 1038
+    },
+    {
+      "km": 1.3,
+      "elev": 1024
+    },
+    {
+      "km": 1.6,
+      "elev": 997
+    },
+    {
+      "km": 2,
+      "elev": 985
+    },
+    {
+      "km": 2.2,
+      "elev": 1010
+    },
+    {
+      "km": 2.5,
+      "elev": 983
+    },
+    {
+      "km": 2.9,
+      "elev": 1032
+    },
+    {
+      "km": 3.2,
+      "elev": 1024
+    },
+    {
+      "km": 3.5,
+      "elev": 993
+    },
+    {
+      "km": 3.8,
+      "elev": 925
+    },
+    {
+      "km": 4.2,
+      "elev": 835
+    },
+    {
+      "km": 4.3,
+      "elev": 811
+    }
+  ]
+}
