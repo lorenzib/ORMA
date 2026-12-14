@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e365-malga-ravetta-di-sotto",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.1,
+    "ascentM": 661,
+    "highestPointM": 1837,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 82
+  },
+  "trailhead": {
+    "lat": 46.095904,
+    "lng": 11.602859,
+    "label": "Spiado, where SAT path 365 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0980493,
+      "lng": 11.5778089,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1024657,
+      "lng": 11.5614794,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Bieno asks for dogs on a lead in public places, with a muzzle.",
+    "Castel Ivano asks for dogs on a lead on all public land, at most 2 m.",
+    "About 5.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Ravetta di Sotto from Spiado": "Malga Ravetta di Sotto da Spiado",
+    "Spiado, where SAT path 365 begins": "Spiado, dove inizia il sentiero SAT 365",
+    "Bieno asks for dogs on a lead in public places, with a muzzle.": "Bieno chiede i cani al guinzaglio nei luoghi pubblici, con la museruola.",
+    "Castel Ivano asks for dogs on a lead on all public land, at most 2 m.": "Castel Ivano chiede i cani al guinzaglio su tutto il suolo pubblico, lungo al massimo 2 m.",
+    "About 5.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

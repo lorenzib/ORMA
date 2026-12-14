@@ -1,0 +1,15 @@
+// piedmont-tetto-sales-pilone-arnostia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L32B from Tetto Sales up through the woods past Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano and Tetto Patacina to Pilone Arnostia, and back the same way": "il sentiero L32B dal Tetto Sales nel bosco passando per Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano e Tetto Patacina fino al Pilone Arnostia, e ritorno per la stessa via",
+  "Waymarked path L32B from Tetto Sales up through the woods past Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano and Tetto Patacina to Pilone Arnostia, and back the same way: 3.5 km there and back with 176 m of climb, about 1 h 20.": "Il sentiero L32B dal Tetto Sales nel bosco passando per Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano e Tetto Patacina fino al Pilone Arnostia, e ritorno per la stessa via: 3,5 km andata e ritorno con 176 m di dislivello, circa 1 h 20.",
+  "Start at Tetto Sales: 1.7 km and about 176 m up to Pilone Arnostia, then the same way back, about 1 h 20 in all, measured by ORMA. Part shaded, part open.": "Parti dal Tetto Sales: 1,7 km e circa 176 m di salita fino al Pilone Arnostia, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Tetto Sales, Roccavione, where waymarked path L32B starts": "Tetto Sales, Roccavione, dove parte il sentiero L32B",
+  "Route map of Pilone Arnostia from Tetto Sales: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Sales al Pilone Arnostia: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Tetto Sales (Roccavione), at about 650 m. The red and white signs for waymarked path L32B start here.": "Parti dal Tetto Sales (Roccavione), a circa 650 m. Qui partono i segnavia bianco-rossi del sentiero L32B.",
+  "Follow the signs for waymarked path L32B past Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano and Tetto Patacina to Pilone Arnostia. Come back the same way.": "Segui i segnavia del sentiero L32B passando per Tetto Codinet, Tetto Ghigo, Tetto Giulia Soprano e Tetto Patacina fino al Pilone Arnostia. Torna per la stessa via.",
+  "Waymarked path L32B signs at Tetto Sales; Tetto Codinet; Tetto Ghigo; Tetto Giulia Soprano; Tetto Patacina; Pilone Arnostia; back the same way.": "Segnavia del sentiero L32B al Tetto Sales; Tetto Codinet; Tetto Ghigo; Tetto Giulia Soprano; Tetto Patacina; Pilone Arnostia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

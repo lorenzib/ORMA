@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-fluehli-chessiloch",
+  "distanceKm": 8.5,
+  "ascentM": 259,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 884
+    },
+    {
+      "km": 0.3,
+      "elev": 879
+    },
+    {
+      "km": 0.6,
+      "elev": 934
+    },
+    {
+      "km": 1.3,
+      "elev": 974
+    },
+    {
+      "km": 1.9,
+      "elev": 966
+    },
+    {
+      "km": 2.6,
+      "elev": 1013
+    },
+    {
+      "km": 3.2,
+      "elev": 1030
+    },
+    {
+      "km": 3.9,
+      "elev": 1046
+    },
+    {
+      "km": 4.5,
+      "elev": 1149
+    },
+    {
+      "km": 5.1,
+      "elev": 1131
+    },
+    {
+      "km": 5.7,
+      "elev": 1009
+    },
+    {
+      "km": 6.4,
+      "elev": 970
+    },
+    {
+      "km": 7,
+      "elev": 929
+    },
+    {
+      "km": 7.6,
+      "elev": 899
+    },
+    {
+      "km": 8.3,
+      "elev": 885
+    },
+    {
+      "km": 8.5,
+      "elev": 884
+    }
+  ]
+}

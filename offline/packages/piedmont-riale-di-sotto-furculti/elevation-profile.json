@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-riale-di-sotto-furculti",
+  "distanceKm": 2.6,
+  "ascentM": 190,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1729
+    },
+    {
+      "km": 0.2,
+      "elev": 1738
+    },
+    {
+      "km": 0.4,
+      "elev": 1802
+    },
+    {
+      "km": 0.6,
+      "elev": 1821
+    },
+    {
+      "km": 0.8,
+      "elev": 1858
+    },
+    {
+      "km": 1,
+      "elev": 1879
+    },
+    {
+      "km": 1.2,
+      "elev": 1897
+    },
+    {
+      "km": 1.3,
+      "elev": 1919
+    },
+    {
+      "km": 1.4,
+      "elev": 1897
+    },
+    {
+      "km": 1.6,
+      "elev": 1878
+    },
+    {
+      "km": 1.8,
+      "elev": 1866
+    },
+    {
+      "km": 2,
+      "elev": 1828
+    },
+    {
+      "km": 2.2,
+      "elev": 1805
+    },
+    {
+      "km": 2.4,
+      "elev": 1738
+    },
+    {
+      "km": 2.6,
+      "elev": 1730
+    }
+  ]
+}
