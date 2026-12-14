@@ -2024,6 +2024,666 @@
         "highPoint": 1663
       }
     },
+    "apennines-balzette-bivacco-ragu-249": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
+      }
+    },
+    "apennines-belvedere-speranza-r7": {
+      "highPoint": 636,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 636
+      }
+    },
+    "apennines-besozzola-chiesa-la-pasqualina-822": {
+      "highPoint": 481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 481
+      }
+    },
+    "apennines-besozzola-chiesa-valico-di-sant-antonio-806": {
+      "highPoint": 828,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 828
+      }
+    },
+    "apennines-ca-petriccio-bivacco-fratta-311": {
+      "highPoint": 1117,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1117
+      }
+    },
+    "apennines-campitello-round-185": {
+      "highPoint": 1062,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1062
+      }
+    },
+    "apennines-capanne-mandrioli-di-sopra-267": {
+      "highPoint": 1039,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1039
+      }
+    },
+    "apennines-casa-donnini-valbona-835b": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
+    "apennines-casa-valogna-valogna-171a": {
+      "highPoint": 1107,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1107
+      }
+    },
+    "apennines-cascata-della-brusia-bocconi-423": {
+      "highPoint": 805,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 805
+      }
+    },
+    "apennines-casetta-san-benedetto-in-alpe-417": {
+      "highPoint": 1004,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1004
+      }
+    },
+    "apennines-castello-di-castelcorniglio-round-810c": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
+    "apennines-castello-di-larciano-larciano-167b": {
+      "highPoint": 713,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 713
+      }
+    },
+    "apennines-chiesa-della-madonna-dell-umilta-ca-telluccio-222": {
+      "highPoint": 545,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 545
+      }
+    },
+    "apennines-chiesa-di-sant-eufemia-in-pietrapazza-passo-di-monte-carpano-209": {
+      "highPoint": 1010,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1010
+      }
+    },
+    "apennines-chiesa-di-santa-maria-ad-nives-in-fiumicello-passo-della-bra-309": {
+      "highPoint": 950,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 950
+      }
+    },
+    "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i": {
+      "highPoint": 661,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 661
+      }
+    },
+    "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231": {
+      "highPoint": 1005,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1005
+      }
+    },
+    "apennines-chiesa-di-santa-maria-del-carmine-chiesa-di-sant-eufemia-in-221": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
+      }
+    },
+    "apennines-chiesa-di-sopra-san-paolo-in-alpe-233": {
+      "highPoint": 1021,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1021
+      }
+    },
+    "apennines-chiesa-parrocchiale-di-molino-round-415": {
+      "highPoint": 1045,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1045
+      }
+    },
+    "apennines-cicogni-costa-della-rasa-203": {
+      "highPoint": 963,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 963
+      }
+    },
+    "apennines-fiumana-mandrioli-di-sopra-269": {
+      "highPoint": 1053,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1053
+      }
+    },
+    "apennines-fiumari-poggio-squilla-283": {
+      "highPoint": 1065,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1065
+      }
+    },
+    "apennines-il-pittore-rivoloni-10351432": {
+      "highPoint": 813,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 813
+      }
+    },
+    "apennines-la-cammina-madonnina-del-moro-845a": {
+      "highPoint": 1144,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1144
+      }
+    },
+    "apennines-la-casella-maesta-valbonesi-b7": {
+      "highPoint": 850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 850
+      }
+    },
+    "apennines-le-valli-i-poggioli-339": {
+      "highPoint": 731,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 731
+      }
+    },
+    "apennines-maesta-di-varone-ca-pittori-822a": {
+      "highPoint": 569,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 569
+      }
+    },
+    "apennines-molinaccio-monte-piano-213": {
+      "highPoint": 1043,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1043
+      }
+    },
+    "apennines-molino-di-sopra-pratalino-239": {
+      "highPoint": 916,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 916
+      }
+    },
+    "apennines-molino-pratovecchio-ca-di-veroli-203": {
+      "highPoint": 830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 830
+      }
+    },
+    "apennines-palazzo-saitta-premilcuore-313": {
+      "highPoint": 1050,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1050
+      }
+    },
+    "apennines-pellegrino-parmense-monte-santa-cristina-804": {
+      "highPoint": 922,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 922
+      }
+    },
+    "apennines-poggiolino-corniolo-257": {
+      "highPoint": 1083,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1083
+      }
+    },
+    "apennines-prati-di-sopra-round-vbt14": {
+      "highPoint": 515,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 515
+      }
+    },
+    "apennines-premilcuore-ca-petriccio-gorgolaio-317": {
+      "highPoint": 572,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 572
+      }
+    },
+    "apennines-rifugio-prato-bovi-casa-valdanda-433": {
+      "highPoint": 945,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 945
+      }
+    },
+    "apennines-riti-di-sotto-round-vbt12": {
+      "highPoint": 929,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 929
+      }
+    },
+    "apennines-roccaccia-poggio-pian-delle-riti-10351437": {
+      "highPoint": 910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 910
+      }
+    },
+    "apennines-rullato-monte-mescolino-113": {
+      "highPoint": 948,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 948
+      }
+    },
+    "apennines-san-lorenzo-round-181": {
+      "highPoint": 1287,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1287
+      }
+    },
+    "apennines-san-piero-in-bagno-macchia-del-cacio-193": {
+      "highPoint": 1033,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1033
+      }
+    },
+    "apennines-sant-agata-in-montalto-monte-tiravento-331": {
+      "highPoint": 1015,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1015
+      }
+    },
+    "apennines-sant-agata-in-montalto-paretaio-baldella-333": {
+      "highPoint": 767,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 767
+      }
+    },
+    "apennines-santa-maria-del-taro-la-rocchetta-alta-via-dei-monti-liguri-867": {
+      "highPoint": 1204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1204
+      }
+    },
+    "apennines-santa-maria-in-fantella-fantella-335": {
+      "highPoint": 572,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 572
+      }
+    },
+    "apennines-santa-sofia-chiesa-di-san-giovanni-battista-in-camposonaldo-277": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
+    "apennines-santa-sofia-settegalli-208": {
+      "highPoint": 320,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 320
+      }
+    },
+    "apennines-savini-round-vbt13": {
+      "highPoint": 755,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 755
+      }
+    },
+    "apennines-seggio-round-b20": {
+      "highPoint": 758,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 758
+      }
+    },
+    "apennines-torre-piezometrica-campeggi-865b": {
+      "highPoint": 1102,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1102
+      }
+    },
+    "apennines-tosini-il-canarino-853": {
+      "highPoint": 1305,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1305
+      }
+    },
+    "apennines-tugo-monte-valoria-733": {
+      "highPoint": 1212,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1212
+      }
+    },
+    "apennines-vallombraia-baracca-costa-di-malanotte-859": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
+      }
+    },
     "arco-sat-o609-monte-velo": {
       "highPoint": 1059,
       "snow": {

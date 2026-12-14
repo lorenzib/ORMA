@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-besozzola-chiesa-la-pasqualina-822",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 162,
+    "highestPointM": 481,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 44.75571,
+    "lng": 9.893232,
+    "label": "Besozzola Chiesa, Pellegrino Parmense, where CAI path 822 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Pasqualina from Besozzola Chiesa": "Da Besozzola Chiesa a La Pasqualina",
+    "Besozzola Chiesa, Pellegrino Parmense, where CAI path 822 starts": "Besozzola Chiesa, Pellegrino Parmense, dove parte il sentiero CAI 822",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

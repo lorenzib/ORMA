@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-torre-piezometrica-campeggi-865b",
+  "distanceKm": 7.7,
+  "ascentM": 359,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1034
+    },
+    {
+      "km": 0.6,
+      "elev": 1058
+    },
+    {
+      "km": 1.2,
+      "elev": 1078
+    },
+    {
+      "km": 1.8,
+      "elev": 1072
+    },
+    {
+      "km": 2.3,
+      "elev": 1101
+    },
+    {
+      "km": 2.9,
+      "elev": 1027
+    },
+    {
+      "km": 3.5,
+      "elev": 1052
+    },
+    {
+      "km": 3.8,
+      "elev": 1005
+    },
+    {
+      "km": 4,
+      "elev": 1016
+    },
+    {
+      "km": 4.6,
+      "elev": 1030
+    },
+    {
+      "km": 5.2,
+      "elev": 1075
+    },
+    {
+      "km": 5.4,
+      "elev": 1102
+    },
+    {
+      "km": 5.7,
+      "elev": 1048
+    },
+    {
+      "km": 6.3,
+      "elev": 1089
+    },
+    {
+      "km": 6.9,
+      "elev": 1080
+    },
+    {
+      "km": 7.5,
+      "elev": 1052
+    },
+    {
+      "km": 7.7,
+      "elev": 1034
+    }
+  ]
+}

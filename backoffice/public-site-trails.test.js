@@ -827,8 +827,10 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1818 and 1816 with 55 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 1).
+    expect(catalogue).toHaveLength(1818);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1816);
   });
 
   test('requires the artwork the public trail page needs',()=>{

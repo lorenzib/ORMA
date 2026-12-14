@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Falera: 3.7 km down through the woods to the 119 junction, then back up the same way, about 3 h in all, measured by ORMA. The climb comes at the end.": "Parti da Falera: 3,7 km in discesa nel bosco fino al bivio con il 119, poi risali per la stessa via, circa 3 h in tutto, misurate da ORMA. La salita è alla fine.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "The way out is downhill and the way back climbs about 340 m: keep some energy for the return": "L’andata è in discesa e il ritorno sale di circa 340 m: tieni energie per il rientro",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "The hamlet of Falera by the old convent square, where path 119A starts": "La frazione di Falera presso la piazzetta dell’antico convento, dove parte il sentiero 119A",
   "Route map of From Falera down path 119A through the woods under Monte Fumaiolo to path 119: its line and its climb, drawn by ORMA": "Mappa del percorso Da Falera nei boschi sotto il Monte Fumaiolo, sentiero 119A: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
