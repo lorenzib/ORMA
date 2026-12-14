@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grampa-alpe-valle",
+  "distanceKm": 4.4,
+  "ascentM": 762,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 959
+    },
+    {
+      "km": 0.3,
+      "elev": 1022
+    },
+    {
+      "km": 0.7,
+      "elev": 1171
+    },
+    {
+      "km": 1,
+      "elev": 1296
+    },
+    {
+      "km": 1.3,
+      "elev": 1441
+    },
+    {
+      "km": 1.7,
+      "elev": 1544
+    },
+    {
+      "km": 2,
+      "elev": 1682
+    },
+    {
+      "km": 2.2,
+      "elev": 1723
+    },
+    {
+      "km": 2.4,
+      "elev": 1697
+    },
+    {
+      "km": 2.7,
+      "elev": 1551
+    },
+    {
+      "km": 3,
+      "elev": 1454
+    },
+    {
+      "km": 3.4,
+      "elev": 1313
+    },
+    {
+      "km": 3.7,
+      "elev": 1209
+    },
+    {
+      "km": 4,
+      "elev": 1045
+    },
+    {
+      "km": 4.4,
+      "elev": 967
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-caraglio-chiesa-di-santa-caterina",
+  "distanceKm": 13.7,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 586
+    },
+    {
+      "km": 1.1,
+      "elev": 629
+    },
+    {
+      "km": 2.1,
+      "elev": 606
+    },
+    {
+      "km": 3.1,
+      "elev": 612
+    },
+    {
+      "km": 4.2,
+      "elev": 680
+    },
+    {
+      "km": 5.2,
+      "elev": 835
+    },
+    {
+      "km": 6.3,
+      "elev": 872
+    },
+    {
+      "km": 6.9,
+      "elev": 913
+    },
+    {
+      "km": 7.1,
+      "elev": 898
+    },
+    {
+      "km": 8.2,
+      "elev": 833
+    },
+    {
+      "km": 9.2,
+      "elev": 717
+    },
+    {
+      "km": 10.3,
+      "elev": 634
+    },
+    {
+      "km": 11.2,
+      "elev": 564
+    },
+    {
+      "km": 11.4,
+      "elev": 581
+    },
+    {
+      "km": 12.4,
+      "elev": 623
+    },
+    {
+      "km": 13.4,
+      "elev": 628
+    },
+    {
+      "km": 13.7,
+      "elev": 586
+    }
+  ]
+}

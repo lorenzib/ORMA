@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-caricatore-crusal",
+  "distanceKm": 6.9,
+  "ascentM": 736,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 303
+    },
+    {
+      "km": 0.6,
+      "elev": 418
+    },
+    {
+      "km": 1.1,
+      "elev": 526
+    },
+    {
+      "km": 1.6,
+      "elev": 574
+    },
+    {
+      "km": 2.1,
+      "elev": 712
+    },
+    {
+      "km": 2.6,
+      "elev": 835
+    },
+    {
+      "km": 3,
+      "elev": 914
+    },
+    {
+      "km": 3.1,
+      "elev": 889
+    },
+    {
+      "km": 3.6,
+      "elev": 841
+    },
+    {
+      "km": 4.1,
+      "elev": 869
+    },
+    {
+      "km": 4.6,
+      "elev": 741
+    },
+    {
+      "km": 5.1,
+      "elev": 626
+    },
+    {
+      "km": 5.7,
+      "elev": 559
+    },
+    {
+      "km": 6.2,
+      "elev": 414
+    },
+    {
+      "km": 6.7,
+      "elev": 327
+    },
+    {
+      "km": 6.9,
+      "elev": 303
+    }
+  ]
+}

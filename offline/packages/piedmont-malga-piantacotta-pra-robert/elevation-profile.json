@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-malga-piantacotta-pra-robert",
+  "distanceKm": 3.1,
+  "ascentM": 395,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1096
+    },
+    {
+      "km": 0.2,
+      "elev": 1125
+    },
+    {
+      "km": 0.5,
+      "elev": 1176
+    },
+    {
+      "km": 0.8,
+      "elev": 1202
+    },
+    {
+      "km": 0.9,
+      "elev": 1229
+    },
+    {
+      "km": 1.2,
+      "elev": 1289
+    },
+    {
+      "km": 1.4,
+      "elev": 1356
+    },
+    {
+      "km": 1.6,
+      "elev": 1391
+    },
+    {
+      "km": 1.7,
+      "elev": 1363
+    },
+    {
+      "km": 1.9,
+      "elev": 1300
+    },
+    {
+      "km": 2.1,
+      "elev": 1238
+    },
+    {
+      "km": 2.4,
+      "elev": 1189
+    },
+    {
+      "km": 2.6,
+      "elev": 1181
+    },
+    {
+      "km": 2.8,
+      "elev": 1112
+    },
+    {
+      "km": 3.1,
+      "elev": 1098
+    }
+  ]
+}

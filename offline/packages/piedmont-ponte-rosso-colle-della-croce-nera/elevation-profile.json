@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-rosso-colle-della-croce-nera",
+  "distanceKm": 7.9,
+  "ascentM": 507,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 368
+    },
+    {
+      "km": 0.7,
+      "elev": 366
+    },
+    {
+      "km": 0.9,
+      "elev": 365
+    },
+    {
+      "km": 1.2,
+      "elev": 368
+    },
+    {
+      "km": 1.8,
+      "elev": 401
+    },
+    {
+      "km": 2.4,
+      "elev": 530
+    },
+    {
+      "km": 3,
+      "elev": 688
+    },
+    {
+      "km": 3.6,
+      "elev": 826
+    },
+    {
+      "km": 3.9,
+      "elev": 859
+    },
+    {
+      "km": 4.1,
+      "elev": 853
+    },
+    {
+      "km": 4.7,
+      "elev": 737
+    },
+    {
+      "km": 5.3,
+      "elev": 576
+    },
+    {
+      "km": 5.9,
+      "elev": 430
+    },
+    {
+      "km": 6.5,
+      "elev": 377
+    },
+    {
+      "km": 7.2,
+      "elev": 366
+    },
+    {
+      "km": 7.7,
+      "elev": 367
+    },
+    {
+      "km": 7.9,
+      "elev": 368
+    }
+  ]
+}

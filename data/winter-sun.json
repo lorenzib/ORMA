@@ -161,6 +161,21 @@
       "noSunShare": 0,
       "points": 18
     },
+    "altopiano-della-vigolana-sat-e429-rifugio-maranza": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "altopiano-della-vigolana-sat-e437-piani-di-vigo": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "altopiano-della-vigolana-sat-e438-pra-grant": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -186,6 +201,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "aosta-ampaillan-sainte-colombe": {
+      "hours": 1.8,
+      "noSunShare": 0.09,
+      "points": 11
+    },
     "aosta-ayez-genevrey": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -205,6 +225,21 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "aosta-bois-de-grillet-chapelle-de-saint-grat": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-brengon-lago-pilaz": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-brusson-fontaines-de-goillaz": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 11
     },
     "aosta-buillet-colle-della-croce": {
       "hours": 4.5,
@@ -231,6 +266,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "aosta-eternod-dessus-monte-paglietta": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-etroubles-ru-cerisey": {
       "hours": 0.7,
       "noSunShare": 0.74,
@@ -238,6 +278,11 @@
     },
     "aosta-faucille-san-grato": {
       "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-fontarin-anticima-del-monte-meabe": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -261,6 +306,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "aosta-kiriaz-arpy": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 18
+    },
     "aosta-la-barmaz-santuario-di-clavalite": {
       "hours": 4.2,
       "noSunShare": 0,
@@ -273,6 +323,11 @@
     },
     "aosta-la-servaz-valtournenche": {
       "hours": 3.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-la-ville-dortoir-alpe-baravex": {
+      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -296,10 +351,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "aosta-le-thumel-rifugio-gian-federico-benevolo": {
+      "hours": 2.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-les-mondanges-col-de-cussunaz": {
       "hours": 3.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "aosta-liarey-morgex": {
+      "hours": 0.7,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "aosta-lyveroulaz-chaillod": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 19
     },
     "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
       "hours": 6.2,
@@ -319,6 +389,11 @@
     "aosta-moulin-granges": {
       "hours": 4.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-neyron-lechey-damon": {
+      "hours": 0.5,
+      "noSunShare": 0.6,
       "points": 20
     },
     "aosta-neyron-rifugio-bertone": {
@@ -351,15 +426,35 @@
       "noSunShare": 0,
       "points": 14
     },
+    "aosta-plan-prorion-becca-d-aver": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-plante-verconey-dessus": {
       "hours": 4.4,
       "noSunShare": 0,
       "points": 12
     },
+    "aosta-pont-pailler-lechey-desot": {
+      "hours": 1.6,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "aosta-praitou-colle-ranzola": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-praz-becca-d-aver": {
       "hours": 4.1,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "aosta-praz-col-fenetre": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 17
     },
     "aosta-rognettaz-desot-chapelle-de-saint-grat": {
       "hours": 4.3,
@@ -368,6 +463,11 @@
     },
     "aosta-ru-courtaud": {
       "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-saint-oyen-chiesa-di-san-leonardo": {
+      "hours": 1.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -401,8 +501,23 @@
       "noSunShare": 0,
       "points": 16
     },
+    "aosta-toules-dessous-le-treysou": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-triatel-oratorio-di-gilliarey": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-verrogne-vetan-dessous": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "aosta-vetan-dessous-loe": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -416,10 +531,25 @@
       "noSunShare": 0,
       "points": 13
     },
+    "aosta-villair-damon-trou-des-romains": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "aosta-vollon-salomon": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 13
+    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 10
+    },
+    "arco-sat-o609-monte-velo": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "arco-sentiero-dell-olivo": {
       "hours": 5.8,
@@ -546,6 +676,41 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bedollo-sat-e443b-malga-stramaiolo-bassa": {
+      "hours": 4.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "belalp-kugelbahnenweg-rischinerwald": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "belalp-mund-finnen": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "belalp-mund-kapelle-gstein": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "belalp-salwald-brischeru": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "belalp-veronikas-urwald": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "belalp-veros-hexenweg-blindtal": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 19
+    },
     "berg-drautal-17-kraeuter-rundweg": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -608,6 +773,16 @@
     },
     "borca-di-cadore-cai-bl476-malga-ciauta": {
       "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "borgo-valsugana-sat-e208a-baite-lanzola": {
+      "hours": 0.4,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "borgo-valsugana-sat-e210-eremo-di-san-lorenzo-al-monte": {
+      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -694,6 +869,11 @@
     "cadore-zoppe-cai-471-rifugio-venezia": {
       "hours": 6.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "caldonazzo-sat-e220-monte-cimone": {
+      "hours": 5.4,
+      "noSunShare": 0.1,
       "points": 20
     },
     "camonica-rifugio-bozzi": {
@@ -789,6 +969,26 @@
     "campodenno-dercolo-castel-belasi": {
       "hours": 6.1,
       "noSunShare": 0,
+      "points": 20
+    },
+    "canavese-oa-305312972": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "capriana-sat-e482-malga-monte-corno": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "capriana-sat-e483-monte-corno": {
+      "hours": 6.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
+      "hours": 1.8,
+      "noSunShare": 0.5,
       "points": 20
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
@@ -906,10 +1106,25 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "civezzano-sat-e471-montepiano": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "colle-passeggiata-intorno-al-colle": {
       "hours": 5.5,
       "noSunShare": 0,
       "points": 6
+    },
+    "comano-terme-sat-o333-passo-del-gotro": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comano-terme-sat-o410-ex-malga-lomasone": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "comelico-superiore-cai-bl150-casera-ciampobon": {
       "hours": 6.3,
@@ -1116,6 +1331,51 @@
       "noSunShare": 0,
       "points": 10
     },
+    "emilia-017-selva-cascate-pertuso": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-045-gambaro-monte-carevolo": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-413-ospitale-croce-arcana": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-419-ospitale-passo-del-colombino": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-583-barigazzo-monte-cantiere": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-725-lagdei-bocchetta-del-tavola": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-804a-careno-monte-santa-cristina": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-831-passo-del-chiodo-sella-del-penna": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "emilia-835-corchia-termine-del-gatto": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "engadin-around-lake-st-moritz": {
       "hours": 4,
       "noSunShare": 0,
@@ -1169,6 +1429,41 @@
     "engadin-surlej-waterfall-lake-silvaplana-surlej": {
       "hours": 5.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "entlebuch-bramboden-napf": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "entlebuch-chaes-chessi-weg-tannigsboden": {
+      "hours": 3.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "entlebuch-eremitenweg-gfellen-bruedere": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "entlebuch-fluehli-chessiloch": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "entlebuch-heiligkreuz-farneren-first": {
+      "hours": 4.7,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "entlebuch-hirsegg-bodenhuetten": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "entlebuch-soerenberg-rossweid": {
+      "hours": 3.2,
+      "noSunShare": 0.05,
       "points": 20
     },
     "erterle-malga-masi-fravort": {
@@ -1321,6 +1616,21 @@
       "noSunShare": 0,
       "points": 12
     },
+    "feltre-cai-resistenza": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "feltre-castelli-perduti": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fiave-sat-o406-rifugio-monte-san-pietro": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "hours": 3.2,
       "noSunShare": 0.15,
@@ -1403,6 +1713,16 @@
     },
     "fiemme-varena-spianez": {
       "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "folgaria-sat-e104-rifugio-finonchio-fratelli-filzi": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "folgaria-sat-e136-bus-de-la-nef-de-la-coe": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -1531,6 +1851,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "gantrisch-alp-selibuehl-stierenhuette": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "gantrisch-guerbequelle-wasserscheide": {
+      "hours": 3,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "gantrisch-guggersbach-senseauen-duetschbachfall": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "gantrisch-ochsen-schwefelbergbad": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "garniga-terme-sat-o692-sella-del-monte-parolet": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "gemona-piana-silans-scluses": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -1584,6 +1929,36 @@
     "hall-wattens-baumkirchner-tal": {
       "hours": 5.7,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "hall-wattens-besinnungsweg-absam-gnadenwald": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hall-wattens-gnadenwald-baumpfad": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "hall-wattens-piepmatzweg-wattens": {
+      "hours": 2.5,
+      "noSunShare": 0.11,
+      "points": 18
+    },
+    "hall-wattens-runstboden-runde": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hall-wattens-st-magdalena-halltal": {
+      "hours": 3.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "hall-wattens-walderalm-krokus": {
+      "hours": 7.7,
+      "noSunShare": 0,
       "points": 20
     },
     "hausham-huberspitz-gindelalm": {
@@ -1741,6 +2116,11 @@
       "noSunShare": 0.21,
       "points": 19
     },
+    "imer-sat-e346-chiesa-di-san-gottardo": {
+      "hours": 1.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "interlaken-axalp-woodcarvers-trail": {
       "hours": 0.8,
       "noSunShare": 0.6,
@@ -1783,6 +2163,11 @@
     },
     "iseo-riva-di-solto": {
       "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isera-sat-o642-malga-somator": {
+      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -2016,6 +2401,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lavarone-sat-e298-sella-del-cavallo": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 13
+    },
     "lavaux-cully-epesses-rivaz": {
       "hours": 8,
       "noSunShare": 0,
@@ -2040,6 +2430,26 @@
       "hours": 0,
       "noSunShare": 1,
       "points": 11
+    },
+    "ledro-sat-o403-bocca-di-trat": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ledro-sat-o435-bocca-di-saval": {
+      "hours": 4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "ledro-sat-o452b-baita-vesi": {
+      "hours": 3.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ledro-sat-o459b-bochet-de-zori": {
+      "hours": 3.4,
+      "noSunShare": 0.12,
+      "points": 17
     },
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
@@ -2070,6 +2480,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 19
+    },
+    "levico-terme-sat-e235-busa-delle-scandole": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "lienz-ederplan-runde-stronach": {
       "hours": 5.6,
@@ -2156,6 +2571,231 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-bardineto-bric-agnellino": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-bric-schenasso": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-casa-forestale": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-giogo-di-giustenice-pianfieno": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bardineto-pianfieno": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bavastrelli-monte-antola": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-bavastri-passo-del-colletto": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-caffarena-cappella-di-san-rocco": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-osm-caffarena-lago-del-brugneto": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "liguria-osm-campori-monte-bregaceto": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-camposilvano-monte-penello": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-carpasio-passo-del-maro": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-carpeneto-rondanina": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "liguria-osm-casanova-di-rovegno-monte-montarlone": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-case-il-pirolo-fontana-del-ratto": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-chiappa-colletta-delle-cianazze": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-corsiglia-passo-di-stre-biurche": {
+      "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-cravasco-monte-figne": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-due-ponti-passo-della-rocca": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-fascia-pian-della-cavalla": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "liguria-osm-fontanigorda-monte-roccabruna": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "liguria-osm-lorsica-passo-ventarola-nord": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-parazzuolo-monte-ramaceto": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-dell-incisa-monte-buio": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-della-cappelletta-monte-gottero": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-priosa-monte-pagliaro": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-rondanina-cassingheno": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-rondanina-fascia": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-bernardo-di-mendatica-mendatica": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-carlo-di-cese-monte-penello": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-suvero-casoni": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-tonno-piancassina": {
+      "hours": 5.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-osm-torpiana-costa-cavallara-loop": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "liguria-osm-torpiana-foce-di-cavagina": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-torriglia-cappella-di-garaventa": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-traso-monte-croce-dei-fo": {
+      "hours": 4.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "liguria-osm-tre-fontane-monte-bano": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-upega-colla-bassa": {
+      "hours": 3.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-ventarola-sella-nord-del-monte-roncazi": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-villanoce-re-di-coppe": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-vobbietta-bric-delle-camere": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
       "noSunShare": 0.05,
@@ -2183,6 +2823,241 @@
     },
     "lombardia-reggetto-piani-di-artavaggio": {
       "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-albino-forcella-di-pradalunga": {
+      "hours": 2.9,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-alpe-boggioni-rifugio-alp-de-volt": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "lombardy-alpe-piazza-alpe-di-mezzo": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-avigeer-porsciil": {
+      "hours": 1.5,
+      "noSunShare": 0.27,
+      "points": 15
+    },
+    "lombardy-baita-curtafe-roncola-alta": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-baite-paluetta-baita-caricc": {
+      "hours": 2.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-bondo-petello-cantul": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-brunate-santuario-di-santa-rita": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lombardy-ca-donzelli-rifugio-lupi-di-brembilla": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-campaccio-passo-foscagno": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-capanna-bruno-bocchetta-d-orimento": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-caricatore-crusal": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-casone-giardino-alpino-valcava": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-cavallaro-piazz": {
+      "hours": 0.8,
+      "noSunShare": 0.35,
+      "points": 17
+    },
+    "lombardy-ceppo-rosso-savino-giordano": {
+      "hours": 2.5,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-chignolo-d-oneta-passo-di-pradaccio": {
+      "hours": 1.2,
+      "noSunShare": 0.8,
+      "points": 20
+    },
+    "lombardy-comia-bocchetta-d-orimento": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cortivazzo-gatera": {
+      "hours": 2.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-crandola-valsassina-chiesa-della-madonna-degli-alpini": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-dosso-di-plai-pozza-di-guccione": {
+      "hours": 3.3,
+      "noSunShare": 0.27,
+      "points": 15
+    },
+    "lombardy-el-dryz-del-lyn-chiesa-di-san-benedetto-in-val-perlana": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-erbanno-prat-de-sura": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-fontane-i-puzz": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-gotrosio-trosc": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lombardy-monte-alpe-zandila-passo-zandila": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "lombardy-mornico-alpe-set": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lombardy-mugnano-ossino": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "lombardy-negrigniana-colle-del-giogo": {
+      "hours": 1.2,
+      "noSunShare": 0.67,
+      "points": 12
+    },
+    "lombardy-nembre-malga-aguina": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-piani-d-erna-palazzetto": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "lombardy-pila-sette-colli": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "lombardy-ponte-frera-lago-verde": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-prescedont-bivacco-p-ferrario": {
+      "hours": 1.2,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "lombardy-rucca-cornella": {
+      "hours": 0.2,
+      "noSunShare": 0.95,
+      "points": 19
+    },
+    "lombardy-san-gregorio-case-del-monte": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-san-michele-sopracornola": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-san-michele-torre-de-busi": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-sopravilla-chiesa-di-san-maurizio": {
+      "hours": 1.3,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "lombardy-sovere-bossico": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "lombardy-tagliata-passo-barbata": {
+      "hours": 4,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "lombardy-ua-cima-franscia": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "lombardy-val-palot-malghe-in-rete-anello-5-val-palot": {
+      "hours": 4.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lona-lases-sat-e470-ponte-dei-vasoni": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lona-lases-sat-e474a-pian-del-gacc": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "lotschental-alte-suon-buerchen-brandalp": {
+      "hours": 1,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lotschental-haengebruecke-haltsuon-unterbaech": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lotschental-planetenweg-visp-stalden": {
+      "hours": 3.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -2230,6 +3105,21 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 17
+    },
+    "majella-a3-bolognano-musellaro": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "majella-c2-macchia-metola-majelletta": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "majella-o2-rifugio-il-majo-bosco-di-sant-antonio": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "malcesine-faigo-san-michele": {
       "hours": 5,
@@ -2321,10 +3211,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "mezzano-sat-e358b-capitello-di-sant-antonio": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 15
+    },
     "mezzolombardo-giro-dei-ponti": {
       "hours": 5.4,
       "noSunShare": 0,
       "points": 14
+    },
+    "mezzolombardo-sat-o602c-al-monte-val-del-ri": {
+      "hours": 2.5,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "mezzolombardo-val-del-ri": {
       "hours": 4,
@@ -2371,6 +3271,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "nago-torbole-sat-o601b-ex-cimitero-di-guerra": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "nassfeld-ruine-khuenburg": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -2404,6 +3309,11 @@
     "oetztal-stallwiesalm-winter": {
       "hours": 4.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "oetztal-waalweg-mooserstegle-soelden": {
+      "hours": 3.8,
+      "noSunShare": 0.1,
       "points": 20
     },
     "oetztal-zwoelferkoepfl-issbruecke": {
@@ -3216,6 +4126,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "ossana-sat-o204-lago-di-barco": {
+      "hours": 2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "osttirol-berghaus-aussergschloess": {
       "hours": 2.1,
       "noSunShare": 0.1,
@@ -3341,6 +4256,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "palu-del-fersina-palai-en-bersntol-sat-e325a-maso-lenzi": {
+      "hours": 0.2,
+      "noSunShare": 0.75,
+      "points": 16
+    },
     "palu-del-fersina-rifugio-sette-selle": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -3371,18 +4291,78 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-airetta-alboni": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-albera-ligure-costa-vendersi": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "piedmont-albertazzi-alpe-fontane": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-alleve-rif": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "piedmont-alpe-camasca-alpe-scopello": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-alpe-colletto-rifugio-camparient": {
       "hours": 3.7,
       "noSunShare": 0,
       "points": 16
+    },
+    "piedmont-alpe-deccia-inferiore-cristo-in-croce": {
+      "hours": 3.9,
+      "noSunShare": 0.11,
+      "points": 19
     },
     "piedmont-alpe-deccia-inferiore-deccia": {
       "hours": 4.8,
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-alpe-fluh-alpe-bill": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 15
+    },
     "piedmont-alpe-paione-passo-di-variola": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-alpe-verzasco-bocchetta-di-muino": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-alpetto-alpe-di-garda": {
+      "hours": 2.5,
+      "noSunShare": 0.43,
+      "points": 14
+    },
+    "piedmont-ambruna-coste": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-andorno-micca-molinetto": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "piedmont-angrogna-rifugio-vaccera": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -3391,6 +4371,16 @@
       "noSunShare": 0,
       "points": 15
     },
+    "piedmont-argentera-gias-delle-lose": {
+      "hours": 2.3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-asmara-santuario-di-san-giovanni-d-andorno": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 14
+    },
     "piedmont-avale-agro-dentro": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -3398,6 +4388,11 @@
     },
     "piedmont-baita-airetta-sart": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-balmuccia-colma": {
+      "hours": 5.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -3416,6 +4411,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "piedmont-belvedere-santuario-di-santa-libera": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 16
+    },
     "piedmont-besse-barma-d-aut": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -3423,6 +4423,16 @@
     },
     "piedmont-bodreri-giusiani": {
       "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-bogliano-lago-di-sumiana-superiore": {
+      "hours": 4.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-bonnet-monte-castlus": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -3441,9 +4451,19 @@
       "noSunShare": 0,
       "points": 11
     },
+    "piedmont-borgata-ruata-rifugio-mario-bergeretti": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 17
+    },
     "piedmont-borgata-superiore-grance-chiot": {
       "hours": 6.1,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-borgone-alpe-laveggio": {
+      "hours": 0,
+      "noSunShare": 1,
       "points": 20
     },
     "piedmont-botta-santuario-di-valmala": {
@@ -3451,10 +4471,55 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "piedmont-braida-sant-anna": {
+      "hours": 4.3,
+      "noSunShare": 0.12,
+      "points": 17
+    },
     "piedmont-bugliaga-alpe-balma": {
       "hours": 5.3,
       "noSunShare": 0,
       "points": 18
+    },
+    "piedmont-ca-di-janzo-cambiaveto": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-ca-giordano-gesu-misericordioso": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-cadiano-madonna-del-balmone": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-calcinere-meire": {
+      "hours": 0.1,
+      "noSunShare": 0.94,
+      "points": 17
+    },
+    "piedmont-calma-casa-alpina-sergio-pagliero": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-camasco-alpe-taponi": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-camisanca-oratorio-di-sant-uguccione": {
+      "hours": 1.3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "piedmont-caraglio-chiesa-di-santa-caterina": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "piedmont-carello-santuario-della-madonna-della-bassa": {
       "hours": 6.9,
@@ -3463,6 +4528,11 @@
     },
     "piedmont-casal-colletto-la-peira": {
       "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-casate-cappella-del-vago": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -3476,6 +4546,16 @@
       "noSunShare": 0,
       "points": 13
     },
+    "piedmont-cascina-san-rocco-san-costanzo": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "piedmont-case-comba-mole": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-case-cota-pilone-del-merlo": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -3486,15 +4566,35 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-case-meccio-grange-foieri": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-case-preus-pugnetto": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 15
+    },
     "piedmont-case-roccreus-colle-matteo": {
       "hours": 7,
       "noSunShare": 0,
       "points": 11
     },
+    "piedmont-case-roseto-piandirossa": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 12
+    },
     "piedmont-castello-di-pontechianale-lago-artificiale-di-castello": {
       "hours": 1.5,
       "noSunShare": 0.4,
       "points": 20
+    },
+    "piedmont-cereto-oratorio-di-san-marco": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 19
     },
     "piedmont-chialamberto-cappella-di-san-filippo-neri": {
       "hours": 0.7,
@@ -3521,8 +4621,48 @@
       "noSunShare": 0,
       "points": 14
     },
+    "piedmont-cornaletto-sottano-saret": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-cottarone-colletto-souiran": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-cravegna-alpe-agaru": {
+      "hours": 3.6,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-croso-del-pe-alpe-selletto": {
+      "hours": 3.4,
+      "noSunShare": 0.15,
+      "points": 13
+    },
     "piedmont-curdumpero-colle-san-giacomo": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-deveys-margheria-inferiore": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "piedmont-dreuza-alpe-dai": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-eremo-colle-della-maddalena": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-essimonte-piccolo-pian-gelassa": {
+      "hours": 2.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3531,9 +4671,64 @@
       "noSunShare": 0,
       "points": 13
     },
+    "piedmont-fau-sea-di-torre": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "piedmont-favella-colle-arponetto": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-ferrere-bassa-di-colombart": {
+      "hours": 3.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-fervento-di-sopra-alpe-le-teste": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-fervento-di-sopra-alpe-selletto": {
+      "hours": 1.7,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "piedmont-filatoio-di-caraglio-pilon-dei-berge": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "piedmont-fondo-li-gabbi-le-fornaci": {
+      "hours": 2.5,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "piedmont-frabosa-sottana-biglietteria-delle-grotte-del-caudano": {
+      "hours": 2.6,
+      "noSunShare": 0.13,
+      "points": 15
+    },
+    "piedmont-fubina-colle-pra-lorenzo": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-gabi-monte-casto": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-garessio-2000-gias-del-roccassone": {
       "hours": 1.6,
       "noSunShare": 0.5,
+      "points": 20
+    },
+    "piedmont-garessio-2000-monte-berlino": {
+      "hours": 6.4,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-genzana-colletto-della-battagliola": {
@@ -3551,6 +4746,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "piedmont-goletto-orgeri": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-grampa-alpe-valle": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 19
+    },
     "piedmont-gran-villard-souberaine": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -3564,6 +4769,16 @@
     "piedmont-grange-mouchecuite-madonna-degli-angeli": {
       "hours": 3.1,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-grangetta-col-bione": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "piedmont-grangia-pratolungo-gias-della-margherina": {
+      "hours": 3.7,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-i-buscaje-passo-ceresole": {
@@ -3591,9 +4806,29 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-la-piana-chiesa-di-sant-agostino": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "piedmont-lanciano-tre-fontane": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 16
+    },
     "piedmont-langer-colle-dell-arpione": {
       "hours": 2.6,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-lavanallo-agro-dentro": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-limonetto-colle-arpiola": {
+      "hours": 4.6,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-localita-resga-alpe-colmetto": {
@@ -3601,25 +4836,90 @@
       "noSunShare": 0,
       "points": 18
     },
+    "piedmont-lor-dul-vin-cioina-di-fuori": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-macra-sentiero-dei-ciclamini": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-madonna-degli-arvatti-valmala": {
+      "hours": 4.6,
+      "noSunShare": 0.12,
+      "points": 17
+    },
     "piedmont-madonna-della-neve-san-bernardo-di-mares": {
       "hours": 6.9,
       "noSunShare": 0,
       "points": 20
+    },
+    "piedmont-magneronco-madre-della-divina-grazia": {
+      "hours": 4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-maisonetta-couloumbata": {
+      "hours": 0.8,
+      "noSunShare": 0.14,
+      "points": 14
+    },
+    "piedmont-malga-piantacotta-pra-robert": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "piedmont-meira-cru-san-bernardo-delle-sottole": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 13
     },
     "piedmont-meschie-colletto-artoundu": {
       "hours": 5.7,
       "noSunShare": 0,
       "points": 19
     },
+    "piedmont-miasino-cappella-del-vago": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-michiardi-colle-rivalsa": {
       "hours": 2.9,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-millaures-san-luigi": {
+      "hours": 5.2,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-moglia-sella-del-riale-d-acqua": {
       "hours": 6.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "piedmont-molar-del-lupo-colle-lunella": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-molino-monte-di-santa-cristina": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-mollieres-solomiac": {
+      "hours": 4.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-montagna-di-mera-bocchetta-della-boscarola": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 12
     },
     "piedmont-montata-il-palazzo": {
       "hours": 5.3,
@@ -3628,6 +4928,86 @@
     },
     "piedmont-montemale-di-cuneo-passo-della-piatta": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-mottera-le-mulere": {
+      "hours": 0.2,
+      "noSunShare": 0.9,
+      "points": 20
+    },
+    "piedmont-nocco-alpe-martin": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-803866943": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "piedmont-oa-804380804": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-oa-804474832": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-oa-804474838": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804474855": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804506000": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-804949059": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-805363206": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-806631087": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-808939455": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-809202167": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-809848066": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oa-811967766": {
+      "hours": 2.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-pagliero-colle-birrone": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -3641,9 +5021,24 @@
       "noSunShare": 0,
       "points": 19
     },
+    "piedmont-perini-colle-lunelle": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-perini-colle-pra-lorenzo": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-pessinea-tornetti": {
       "hours": 5.1,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-pestarena-bivacco-amici-della-val-moriana": {
+      "hours": 0,
+      "noSunShare": 1,
       "points": 20
     },
     "piedmont-pian-della-regina-gias-del-piz": {
@@ -3656,15 +5051,35 @@
       "noSunShare": 0,
       "points": 12
     },
+    "piedmont-piancone-alpe-boscosa": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-piano-dei-morti-grangia-d-etiache": {
       "hours": 4.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-piazzola-bocchetta-del-tondone": {
+      "hours": 1,
+      "noSunShare": 0.4,
       "points": 20
     },
     "piedmont-piedilago-la-colla": {
       "hours": 4.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "piedmont-pierremenaud-colletto-pourachet": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-pioda-chiesa-di-santa-marta": {
+      "hours": 2.1,
+      "noSunShare": 0.31,
+      "points": 13
     },
     "piedmont-ponte-dei-baulei-sella-vaneccio": {
       "hours": 6,
@@ -3676,6 +5091,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "piedmont-ponte-rosso-colle-della-croce-nera": {
+      "hours": 1.3,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "piedmont-ponte-terribile-cima-del-bosco": {
       "hours": 2,
       "noSunShare": 0.2,
@@ -3685,6 +5105,26 @@
       "hours": 4.4,
       "noSunShare": 0,
       "points": 11
+    },
+    "piedmont-pozzallo-case-sparse-sopra-il-sacro-monte": {
+      "hours": 4.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-pra-palet-cappella-della-maddalena": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "piedmont-prese-damon-colle-del-besso": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-quarti-sella-del-gavo": {
+      "hours": 2.4,
+      "noSunShare": 0.4,
+      "points": 20
     },
     "piedmont-rimasco-alpe-le-teste": {
       "hours": 4.1,
@@ -3701,13 +5141,33 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-roccapietra-rifugio-primatesta": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-rochemolles-grange-garnier": {
       "hours": 4.5,
       "noSunShare": 0.1,
       "points": 20
     },
+    "piedmont-ronchi-di-fuori-alpe-albera": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 12
+    },
     "piedmont-rosazza-alpe-brengola": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-rovegro-erfo": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-rua-meire-del-pian": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -3715,6 +5175,26 @@
       "hours": 8,
       "noSunShare": 0,
       "points": 14
+    },
+    "piedmont-sagliano-micca-cascina-san-martino": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-sagliano-micca-oratorio-di-sant-andrea": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "piedmont-saint-gree-colle-di-prato-rotondo": {
+      "hours": 4.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-salbertrand-cappella-di-san-pancrazio": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 19
     },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "hours": 8,
@@ -3726,14 +5206,29 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-mauro-torinese-superga": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-san-michele-tuffald-alpe-matli": {
       "hours": 3.4,
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-san-pietro-alpe-cavallo": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "piedmont-sant-antonio-raso": {
       "hours": 6.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-scandosio-alpe-fontana": {
+      "hours": 2,
+      "noSunShare": 0.3,
       "points": 20
     },
     "piedmont-serre-shafaou-cappella-di-san-clemente": {
@@ -3746,10 +5241,55 @@
       "noSunShare": 0,
       "points": 16
     },
+    "piedmont-stalle-di-salogni-rifugio-ezio-orsi": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "piedmont-stramba-trabbia": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tetti-pra-del-soglio-tetto-luchinet": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "piedmont-tetti-spa-col-del-bal": {
+      "hours": 6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-tetto-croce-passo-ceresole": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-tetto-frere-parrocchiale-sant-antonio-abate": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 14
+    },
     "piedmont-tetto-rivoira-tetto-fustin": {
       "hours": 4.6,
       "noSunShare": 0,
       "points": 17
+    },
+    "piedmont-tetto-sales-pilone-arnostia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "piedmont-tetto-san-giovanni-pilone-arnostia": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "piedmont-tetto-toni-dla-sopa-cappella-del-montasso": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 18
     },
     "piedmont-thures-cima-del-bosco": {
       "hours": 5.8,
@@ -3786,10 +5326,25 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "piedmont-tsan-routso-pian-suffi": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-usseglio-cava-di-lose": {
       "hours": 1.2,
       "noSunShare": 0.4,
       "points": 20
+    },
+    "piedmont-venasca-quaglia": {
+      "hours": 4.1,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "piedmont-vigino-oratorio-della-madonna-del-carmine": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 17
     },
     "piedmont-villaggio-albaron-chios": {
       "hours": 1.2,
@@ -3801,6 +5356,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "piedmont-viu-colle-cialmetta": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-vocogno-cappella-della-piana": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-vru-san-grato": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -3809,6 +5374,36 @@
     "pieve-di-cadore-cai-bl254-forcella-antracisa": {
       "hours": 5.9,
       "noSunShare": 0,
+      "points": 20
+    },
+    "pieve-tesino-sat-e330-monte-lefre": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pieve-tesino-sat-e365-malga-ravetta-di-sotto": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pieve-tesino-sat-e367-malga-val-del-lago": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pieve-tesino-sat-e397b-pra-castellana": {
+      "hours": 2,
+      "noSunShare": 0.53,
+      "points": 19
+    },
+    "pinzolo-sat-o277-lago-ritort": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pinzolo-sat-o355-malga-scale-ruderi": {
+      "hours": 4,
+      "noSunShare": 0.1,
       "points": 20
     },
     "piovene-rocchette-cai-vi460-santuario-madonna": {
@@ -3875,6 +5470,11 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 18
+    },
+    "predaia-sat-o533-sella-di-favogna": {
+      "hours": 4,
+      "noSunShare": 0.2,
+      "points": 20
     },
     "pregasina-punta-larici": {
       "hours": 5.1,
@@ -3956,6 +5556,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "primiero-san-martino-di-castrozza-val-di-roda-prati-col": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -3996,6 +5606,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-balade-de-l-observatoire": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-barre-de-cuers": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -4011,9 +5626,34 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-cabredor-les-arcs": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-cales-lamanon": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-chapelle-saint-probace-tourves": {
+      "hours": 7,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chateau-de-tourris": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-chemin-d-engardin": {
       "hours": 5.8,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chemin-des-eveques-lurs": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     },
     "provence-cime-du-cheiron": {
@@ -4036,8 +5676,18 @@
       "noSunShare": 0,
       "points": 13
     },
+    "provence-dalle-a-empreintes-viens": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-defens-des-colettes": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-elephant-de-pierre-siou-blanc": {
+      "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -4051,8 +5701,48 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-gros-cerveau-sanary": {
+      "hours": 7.8,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-la-lebriere": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-lagnes-sentier-decouverte": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 17
+    },
     "provence-le-fayet-comps": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-charbonnieres": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-terriers-les-arcs": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-massif-du-defends-eyguieres": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-lachens-la-bastide": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-major": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -4061,8 +5751,43 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-moulin-de-gournie-le-muy": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mur-de-la-peste-cabrieres": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-ocres-des-blaces": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pelenc-moissac": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pont-des-fees-grimaud": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "provence-quatre-freres-decouverte": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "provence-quatre-freres-le-beausset": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-saint-amas-viens": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -4080,6 +5805,21 @@
       "hours": 7.7,
       "noSunShare": 0,
       "points": 17
+    },
+    "provence-tete-de-cade": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-faucon-puget-ville": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-valmouriane-saint-remy": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "recoaro-terme-cai-vi133-monte-spitz": {
       "hours": 2.4,
@@ -4111,6 +5851,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "ronzo-chienis-sat-o623-malga-campo-di-arco": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ronzo-chienis-sat-o678-baita-biaena": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "rotzo-cai-vi802-curva-del-tellale": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -4120,6 +5870,81 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 8
+    },
+    "rovereto-sat-e103-zom-pra-del-finonchio": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-alpentour-saas-balen": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-carl-zuckmayer-weg": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "saastal-dorfrundweg-saas-fee": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "saastal-familienweg-hannig": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-im-sengg": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-kapellenweg-saas-fee": {
+      "hours": 2.7,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "saastal-mattmark-rundgang": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-saumweg-saas-grund-saas-fee": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "saastal-schluchtrundweg-saas-fee": {
+      "hours": 1.4,
+      "noSunShare": 0.17,
+      "points": 12
+    },
+    "saastal-suone-rittmal-saas-balen": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-suone-unnerwasser": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "saastal-suonenrundweg-saas-fee": {
+      "hours": 2.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "saastal-waldweg-bodmen": {
+      "hours": 1.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "saastal-weg-der-stille-saas-grund": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 17
     },
     "san-martin-vi-goma": {
       "hours": 6.8,
@@ -4341,6 +6166,21 @@
       "noSunShare": 0,
       "points": 17
     },
+    "sella-giudicarie-sat-o223b-ponte-pianone": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "sella-giudicarie-sat-o262b-malga-maggiasone": {
+      "hours": 3,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "sella-giudicarie-sat-o264a-ponte-pianone": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 13
+    },
     "sentiero-del-trenino": {
       "hours": 2.1,
       "noSunShare": 0.2,
@@ -4361,8 +6201,43 @@
       "noSunShare": 0,
       "points": 20
     },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "hours": 4.1,
+      "noSunShare": 0.15,
+      "points": 13
+    },
+    "sibillini-n14-bolognola-fra-i-camosci": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "sibillini-n16-cessapalombo-tribbio-antico-bosco": {
+      "hours": 5.4,
+      "noSunShare": 0.07,
+      "points": 14
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "sibillini-n5-montefortino-colori-del-vento": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "sierre-miege-bisse-neuf-venthone": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "sover-sat-e469-baita-monte-pat": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -4384,6 +6259,16 @@
     "storo-castagneti-di-darzo": {
       "hours": 5.3,
       "noSunShare": 0,
+      "points": 20
+    },
+    "storo-sat-o259b-passo-delle-cornelle": {
+      "hours": 4.4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "storo-sat-o443-fienili-di-spessa": {
+      "hours": 0.5,
+      "noSunShare": 0.7,
       "points": 20
     },
     "surselva-brigels-la-cuorta": {
@@ -4446,6 +6331,11 @@
       "noSunShare": 0.15,
       "points": 20
     },
+    "telve-sat-e310a-malga-cadinello-alta": {
+      "hours": 3.7,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "tenna-anello-del-colle": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -4456,8 +6346,33 @@
       "noSunShare": 0,
       "points": 19
     },
+    "tenno-sat-o412-malga-di-tenno": {
+      "hours": 6.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tenno-sat-o480-bosco-monte-san-pietro": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "terragnolo-forra-del-lupo": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "terragnolo-sat-e107-zom-pra-del-finonchio": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "terragnolo-sat-e148-passo-lucco": {
+      "hours": 2.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "terre-d-adige-sat-o681-molinel": {
+      "hours": 5.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -4481,9 +6396,24 @@
       "noSunShare": 0,
       "points": 20
     },
+    "torcegno-sat-e311-forcella-delle-conelle-sensattel": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "trambileno-eremo-lago-san-colombano": {
       "hours": 3.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "trambileno-sat-e101-rifugio-vincenzo-lancia": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "trambileno-sat-e119-pian-del-cheserle": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
       "points": 20
     },
     "traversella-le-miniere": {
@@ -4648,6 +6578,26 @@
     },
     "trento-maranza-cima-marzola": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trento-sat-e403a-sella-di-val-mistai": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trento-sat-e419a-sella-del-celvet": {
+      "hours": 4.4,
+      "noSunShare": 0.23,
+      "points": 13
+    },
+    "trento-sat-e431b-maso-dei-cucchi": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "trento-sat-e441-rifugio-maranza": {
+      "hours": 4.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -4961,6 +6911,31 @@
       "noSunShare": 0,
       "points": 6
     },
+    "vallarsa-sat-e117-passo-buole": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "vallarsa-sat-e122a-sella-della-trappola": {
+      "hours": 1.9,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "vallarsa-sat-e122b-sella-della-trappola": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "vallarsa-sat-e151-rifugio-campogrosso": {
+      "hours": 2.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "vallarsa-sat-e170-rifugio-campogrosso": {
+      "hours": 3.6,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "valle-gesso-colletto-della-lausa": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -5121,6 +7096,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "valsusa-rifugio-toesca": {
+      "hours": 1.5,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "valsusa-san-giorio-geat-montebenedetto": {
       "hours": 3.3,
       "noSunShare": 0.05,
@@ -5206,10 +7186,30 @@
       "noSunShare": 0,
       "points": 16
     },
+    "veneto-percorso-7-santantonio-zauna-tisati": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "veneto-sentiero-dei-roccoli": {
       "hours": 7.7,
       "noSunShare": 0,
       "points": 13
+    },
+    "veneto-sentiero-del-sentinello": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "veneto-sentiero-della-lora": {
+      "hours": 3,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "veneto-sentiero-di-malga-ronchetta": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "veneto-sentiero-forte-enna": {
       "hours": 6.3,
@@ -5236,6 +7236,11 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "vermiglio-sat-o111a-passo-del-tonale": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 11
+    },
     "viamala-lueschersee-glaspass": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -5255,6 +7260,11 @@
       "hours": 6.3,
       "noSunShare": 0,
       "points": 14
+    },
+    "ville-d-anaunia-sat-o311-malga-tassulla": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "hours": 0.9,
@@ -5364,6 +7374,51 @@
     "weissensee-wasserleben": {
       "hours": 0.5,
       "noSunShare": 0.64,
+      "points": 11
+    },
+    "wilder-kaiser-ellmauer-steinkreis": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "wilder-kaiser-energieweg-soell": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-hintersteiner-see-runde": {
+      "hours": 2.7,
+      "noSunShare": 0.45,
+      "points": 20
+    },
+    "wilder-kaiser-hochsoell-runde": {
+      "hours": 1.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "wilder-kaiser-hollenauer-kreuz-going": {
+      "hours": 2.3,
+      "noSunShare": 0.35,
+      "points": 20
+    },
+    "wilder-kaiser-kaiseralm-runde": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-moor-and-more-rocky": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-schleierwasserfall-runde": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "wilder-kaiser-sonnbichl-runde": {
+      "hours": 6.2,
+      "noSunShare": 0,
       "points": 11
     },
     "winter-carezza-baita-haeusler-sam": {
