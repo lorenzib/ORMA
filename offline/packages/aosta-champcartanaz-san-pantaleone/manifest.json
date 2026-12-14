@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-champcartanaz-san-pantaleone",
   "name": "San Pantaleone from Champcartanaz",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:55.624Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:28:18.008Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1039216,
+  "packageBytes": 1039352,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83482,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 8372,
-    "edgeCount": 8526,
+    "nodeCount": 8369,
+    "edgeCount": 8522,
     "trailNodeCount": 333,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "San Pantaleone from Champcartanaz OSM offline map",
       "url": "map.svg",
-      "bytes": 464094,
-      "sha256": "9891b829110dbb807c7685add0b97aba2b7e2d55b940f6a1ac6e2b2b07b720ec"
+      "bytes": 464396,
+      "sha256": "0fc49e6cda4d989b77ce25011eb4010d78dab1ee0e7dd60f0c7dc5ae123d2467"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "San Pantaleone from Champcartanaz routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 410383,
-      "sha256": "e3efee4919493ab81ceacf2572aa49cad06366fa2326bb10957f8cd03106ba3d"
+      "bytes": 410217,
+      "sha256": "4091d8ee64768ce466fce76f76c0bf2cbccd2e0200f7543d9cf3fc7af3b70edd"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Pantaleone from Champcartanaz safety information",
       "url": "safety.json",
       "bytes": 3629,
-      "sha256": "ea51af59a3ef81ea379a39541287e55a62a4a8bb4d9655ade9fc7151acbe2b59"
+      "sha256": "3c1874cf190857f7903ffae620731aa3db685836cd0f933631878b26529cc5c2"
     }
   ]
 }

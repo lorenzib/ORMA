@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ravoledo-chiesa-di-san-lorenzo",
   "name": "Chiesa di San Lorenzo from Ravoledo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:38:00.222Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:31:12.024Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1003416,
+  "packageBytes": 800963,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15537,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chiesa di San Lorenzo from Ravoledo OSM offline map",
       "url": "map.svg",
-      "bytes": 620345,
-      "sha256": "76e0fc32ee7062841b12d2f637831ba31fd8ea0a963648ab12b950a3fb7e5e36"
+      "bytes": 417892,
+      "sha256": "23ffcccd33715e2733a1596f3c02a517ed0433463906cd56343be00af7dd4955"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Chiesa di San Lorenzo from Ravoledo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 217428,
-      "sha256": "d7926f9b61b0eaed1ea2209270cea030bb4c5eeeaefa393a374c5dc07f7b5ac6"
+      "sha256": "7f20c77832e7a17caeb790cac967037f0918091294e097d858e62fc5f11c2c08"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa di San Lorenzo from Ravoledo safety information",
       "url": "safety.json",
       "bytes": 1988,
-      "sha256": "145aabd9b4d2e5b258116dc2f5a08f8e1a74e48efa59e2fe66ddc5b296dfc4f4"
+      "sha256": "42c9cc1f78bfe4b9b7885c63e349344b96386b60d7d02320ddd9fb35fbf6b6ba"
     }
   ]
 }

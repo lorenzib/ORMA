@@ -351,11 +351,6 @@
       "noSunShare": 0.25,
       "points": 8
     },
-    "aosta-champoluc-san-grato": {
-      "hours": 0.9,
-      "noSunShare": 0.29,
-      "points": 14
-    },
     "aosta-chateau-cappella-di-santa-maria-maddalena": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -550,11 +545,6 @@
       "hours": 6.4,
       "noSunShare": 0,
       "points": 19
-    },
-    "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
-      "hours": 6.2,
-      "noSunShare": 0,
-      "points": 20
     },
     "aosta-mongnod-col-de-saint-pantaleon": {
       "hours": 4.7,
@@ -5711,11 +5701,6 @@
       "noSunShare": 0.63,
       "points": 16
     },
-    "lombardy-brunate-santuario-di-santa-rita": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 17
-    },
     "lombardy-ca-della-selva-piani-di-barra": {
       "hours": 8.5,
       "noSunShare": 0,
@@ -5916,11 +5901,6 @@
       "noSunShare": 0,
       "points": 14
     },
-    "lombardy-casette-miniere-del-paglio": {
-      "hours": 6.3,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "lombardy-casone-giardino-alpino-valcava": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -6003,11 +5983,6 @@
     },
     "lombardy-coldara-col-fopa": {
       "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-colderol-rifugio-monte-vaccaro": {
-      "hours": 8,
       "noSunShare": 0,
       "points": 20
     },
@@ -6601,11 +6576,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "lombardy-osm-albino-forcella-di-pradalunga": {
-      "hours": 2.9,
-      "noSunShare": 0.4,
-      "points": 20
-    },
     "lombardy-osm-bratta-colderone": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -6620,11 +6590,6 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 20
-    },
-    "lombardy-osm-costa-di-serina-passo-barbata": {
-      "hours": 4,
-      "noSunShare": 0.11,
-      "points": 19
     },
     "lombardy-osm-dossena-costa-villa-val-parina": {
       "hours": 3.4,
@@ -6998,11 +6963,6 @@
     },
     "lombardy-rovera-lago-dordona": {
       "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-rovera-lago-moro": {
-      "hours": 6.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -9271,11 +9231,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "piedmont-cadiano-madonna-del-balmone": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-cadvilli-boco-superiore": {
       "hours": 3.6,
       "noSunShare": 0.2,
@@ -9466,11 +9421,6 @@
       "noSunShare": 0,
       "points": 18
     },
-    "piedmont-case-d-aggiorgio-fraschei": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-case-forcola-sant-antonio-di-padova": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -9500,11 +9450,6 @@
       "hours": 5.5,
       "noSunShare": 0.1,
       "points": 20
-    },
-    "piedmont-case-roccreus-colle-matteo": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 11
     },
     "piedmont-case-roseto-piandirossa": {
       "hours": 7.9,
@@ -9731,11 +9676,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "piedmont-entracque-monte-corno": {
-      "hours": 5.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-eremo-case-gisolo": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -9743,11 +9683,6 @@
     },
     "piedmont-eremo-colle-della-maddalena": {
       "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-essimonte-piccolo-pian-gelassa": {
-      "hours": 2.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -10153,11 +10088,6 @@
     },
     "piedmont-machetto-banchette": {
       "hours": 8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-macra-sentiero-dei-ciclamini": {
-      "hours": 5.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -10851,11 +10781,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "piedmont-prese-damon-colle-del-besso": {
-      "hours": 4.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-prese-damon-prese-di-mezzo": {
       "hours": 3.1,
       "noSunShare": 0.13,
@@ -11116,11 +11041,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "piedmont-san-gregorio-breida": {
-      "hours": 4.8,
-      "noSunShare": 0,
-      "points": 14
-    },
     "piedmont-san-lorenzo-pra-la-varda": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -11133,11 +11053,6 @@
     },
     "piedmont-san-mauro-superga": {
       "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-san-mauro-torinese-superga": {
-      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -11380,11 +11295,6 @@
       "hours": 6.8,
       "noSunShare": 0,
       "points": 15
-    },
-    "piedmont-tetto-san-giovanni-pilone-arnostia": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 17
     },
     "piedmont-tetto-toni-dla-sopa-cappella-del-montasso": {
       "hours": 5.8,

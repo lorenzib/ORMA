@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-menegotto-passo-del-sabbione",
   "name": "Passo del Sabbione from Menegotto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:08.316Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:10:14.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 608571,
+  "packageBytes": 333807,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72598,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo del Sabbione from Menegotto OSM offline map",
       "url": "map.svg",
-      "bytes": 405122,
-      "sha256": "0ead25354389c0b239533158b9e1659231d01bb6db8ccd7b623e4d1bd192f474"
+      "bytes": 130358,
+      "sha256": "0ec948904569f2b3bf5d145bb591616285ff5789c1d5af95167cef42b10ca1e3"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Passo del Sabbione from Menegotto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 60144,
-      "sha256": "1eb09c7cef79096d42fc07aeecfbd7a018bad73360bed0dcb04319b1878bc9eb"
+      "sha256": "c322d0db9a4c0ab2955ae819ed1b372958fda5c80c648ff9e5066b1c99466ab5"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Passo del Sabbione from Menegotto safety information",
       "url": "safety.json",
       "bytes": 2050,
-      "sha256": "019a34ba74ba2e8d08f6fbe541682327d726866ef528d91d46f312b9432c65e3"
+      "sha256": "416634cfba5184aa92882f54434f60543a392575884201f492f067269f702100"
     }
   ]
 }
