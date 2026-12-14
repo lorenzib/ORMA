@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kitzbuehel-lebenberg-runde",
+  "distanceKm": 13.4,
+  "ascentM": 558,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 767
+    },
+    {
+      "km": 1,
+      "elev": 870
+    },
+    {
+      "km": 1.5,
+      "elev": 923
+    },
+    {
+      "km": 2,
+      "elev": 833
+    },
+    {
+      "km": 3.1,
+      "elev": 790
+    },
+    {
+      "km": 4.1,
+      "elev": 783
+    },
+    {
+      "km": 5.1,
+      "elev": 805
+    },
+    {
+      "km": 6.1,
+      "elev": 773
+    },
+    {
+      "km": 7,
+      "elev": 831
+    },
+    {
+      "km": 8,
+      "elev": 789
+    },
+    {
+      "km": 9,
+      "elev": 820
+    },
+    {
+      "km": 10,
+      "elev": 784
+    },
+    {
+      "km": 11,
+      "elev": 834
+    },
+    {
+      "km": 12,
+      "elev": 824
+    },
+    {
+      "km": 12.9,
+      "elev": 760
+    },
+    {
+      "km": 13,
+      "elev": 760
+    },
+    {
+      "km": 13.4,
+      "elev": 767
+    }
+  ]
+}

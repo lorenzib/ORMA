@@ -104,18 +104,52 @@ async function readArtifactPieces(artifactId,head){
   return JSON.parse([head.data,...pieces.map(piece=>piece.data)].join(''));
 }
 
+// The review queue keeps its items in pages (firestore-backoffice-store.js,
+// item-pages-v1): the artifact's document holds an index -- the page ids, and
+// for each item in order the page it is on -- and each page is its own
+// document named by a hash of its content. So a page read once never changes,
+// and the minute refresh reads the index and only the pages that are new.
+const pageCache=new Map();
+
+async function assembleItemPages(artifactId,head){
+  const index=head.storedItemPages;
+  const keep=new Set(index.pages.filter(Boolean));
+  for(const key of pageCache.keys())if(key.startsWith(`${artifactId}~page-`)&&!keep.has(key))pageCache.delete(key);
+  const wanted=[...keep].filter(pageId=>!pageCache.has(pageId));
+  const snapshots=await Promise.all(wanted.map(pageId=>getDoc(doc(db,'backofficeArtifacts',pageId))));
+  snapshots.forEach((snapshot,at)=>{
+    if(!snapshot.exists())return;
+    const page=snapshot.data();
+    pageCache.set(wanted[at],page.dataEncoding==='json-v1'?JSON.parse(page.data):page.data);
+  });
+  const lists=index.pages.map(pageId=>pageId===null?[]:pageCache.get(pageId));
+  if(lists.some(list=>!Array.isArray(list)))return null;
+  const cursors=lists.map(()=>0);
+  const items=[];
+  for(const bucket of index.order){
+    const list=lists[bucket];
+    if(!list||cursors[bucket]>=list.length)return null;
+    items.push(list[cursors[bucket]]);cursors[bucket]+=1;
+  }
+  if(lists.some((list,bucket)=>cursors[bucket]!==list.length))return null;
+  const {storedItemPages,...rest}=head;
+  return {...rest,[index.field]:items};
+}
+
 async function getArtifact(artifactId){
   if(!await moderatorIdentity())return {ok:false,error:'moderator-required',data:null};
   try{
-    for(let attempt=0;attempt<2;attempt+=1){
+    for(let attempt=0;attempt<3;attempt+=1){
       const snapshot=await getDoc(doc(db,'backofficeArtifacts',artifactId));
       if(!snapshot.exists())return {ok:false,error:'artifact-not-found',data:null};
       const artifact=snapshot.data();
-      if(artifact.dataEncoding!=='json-shards-v1'){
-        const data=artifact.dataEncoding==='json-v1'?JSON.parse(artifact.data):artifact.data;
-        return {ok:true,data,updatedAt:artifact.updatedAt||null};
-      }
-      const data=await readArtifactPieces(artifactId,artifact);
+      const head=artifact.dataEncoding!=='json-shards-v1'
+        ?(artifact.dataEncoding==='json-v1'?JSON.parse(artifact.data):artifact.data)
+        :await readArtifactPieces(artifactId,artifact);
+      if(head===null)continue;
+      if(!(head&&head.storedItemPages&&head.storedItemPages.encoding==='item-pages-v1'))
+        return {ok:true,data:head,updatedAt:artifact.updatedAt||null};
+      const data=await assembleItemPages(artifactId,head);
       if(data!==null)return {ok:true,data,updatedAt:artifact.updatedAt||null};
     }
     return {ok:false,error:'artifact-read-failed',data:null};

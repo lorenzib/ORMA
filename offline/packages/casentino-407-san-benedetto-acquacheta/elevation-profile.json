@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-407-san-benedetto-acquacheta",
+  "distanceKm": 8.9,
+  "ascentM": 262,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 532
+    },
+    {
+      "km": 0.7,
+      "elev": 541
+    },
+    {
+      "km": 1.4,
+      "elev": 547
+    },
+    {
+      "km": 2.1,
+      "elev": 593
+    },
+    {
+      "km": 2.7,
+      "elev": 669
+    },
+    {
+      "km": 3.4,
+      "elev": 659
+    },
+    {
+      "km": 4.1,
+      "elev": 716
+    },
+    {
+      "km": 4.3,
+      "elev": 747
+    },
+    {
+      "km": 4.6,
+      "elev": 747
+    },
+    {
+      "km": 5.3,
+      "elev": 672
+    },
+    {
+      "km": 6,
+      "elev": 678
+    },
+    {
+      "km": 6.6,
+      "elev": 637
+    },
+    {
+      "km": 7.3,
+      "elev": 553
+    },
+    {
+      "km": 8,
+      "elev": 581
+    },
+    {
+      "km": 8.7,
+      "elev": 565
+    },
+    {
+      "km": 8.8,
+      "elev": 524
+    },
+    {
+      "km": 8.9,
+      "elev": 532
+    }
+  ]
+}

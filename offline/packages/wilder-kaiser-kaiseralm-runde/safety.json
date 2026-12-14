@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-kaiseralm-runde",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 250,
+    "highestPointM": 1148,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 47.536625,
+    "lng": 12.26606,
+    "label": "The Wegscheid car park below the Jägerwirt, above Scheffau"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1 km of path 814 through the pasture is a mountain path (graded T2): wear proper shoes and keep your dog close.",
+    "Cattle graze the Kaiseralm pasture in summer: Tyrolean law asks for a short lead there; if cattle threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Kaiseralm round from the Jägerwirt above Scheffau": "Il giro della Kaiseralm dal Jägerwirt sopra Scheffau",
+    "The Wegscheid car park below the Jägerwirt, above Scheffau": "Il parcheggio Wegscheid sotto il Jägerwirt, sopra Scheffau",
+    "About 1 km of path 814 through the pasture is a mountain path (graded T2): wear proper shoes and keep your dog close.": "Circa 1 km del sentiero 814 nel pascolo è un sentiero di montagna (T2): porta scarpe adatte e tieni il cane vicino.",
+    "Cattle graze the Kaiseralm pasture in summer: Tyrolean law asks for a short lead there; if cattle threaten, let the dog go and move away.": "D’estate le mucche pascolano alla Kaiseralm: la legge tirolese chiede il guinzaglio corto; se le mucche minacciano, lascia andare il cane e allontanati."
+  }
+}

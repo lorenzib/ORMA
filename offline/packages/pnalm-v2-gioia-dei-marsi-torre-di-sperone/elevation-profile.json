@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-v2-gioia-dei-marsi-torre-di-sperone",
+  "distanceKm": 7.8,
+  "ascentM": 566,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 740
+    },
+    {
+      "km": 0.6,
+      "elev": 778
+    },
+    {
+      "km": 1.2,
+      "elev": 847
+    },
+    {
+      "km": 1.8,
+      "elev": 946
+    },
+    {
+      "km": 2.4,
+      "elev": 1071
+    },
+    {
+      "km": 3,
+      "elev": 1234
+    },
+    {
+      "km": 3.6,
+      "elev": 1311
+    },
+    {
+      "km": 4,
+      "elev": 1331
+    },
+    {
+      "km": 4.1,
+      "elev": 1316
+    },
+    {
+      "km": 4.7,
+      "elev": 1253
+    },
+    {
+      "km": 5.3,
+      "elev": 1120
+    },
+    {
+      "km": 5.9,
+      "elev": 989
+    },
+    {
+      "km": 6.5,
+      "elev": 874
+    },
+    {
+      "km": 7.1,
+      "elev": 787
+    },
+    {
+      "km": 7.7,
+      "elev": 752
+    },
+    {
+      "km": 7.8,
+      "elev": 740
+    }
+  ]
+}

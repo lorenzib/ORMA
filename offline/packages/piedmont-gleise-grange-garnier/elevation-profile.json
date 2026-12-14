@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gleise-grange-garnier",
+  "distanceKm": 2.8,
+  "ascentM": 95,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1555
+    },
+    {
+      "km": 0.2,
+      "elev": 1570
+    },
+    {
+      "km": 0.4,
+      "elev": 1556
+    },
+    {
+      "km": 0.6,
+      "elev": 1570
+    },
+    {
+      "km": 0.9,
+      "elev": 1562
+    },
+    {
+      "km": 1,
+      "elev": 1584
+    },
+    {
+      "km": 1.1,
+      "elev": 1569
+    },
+    {
+      "km": 1.3,
+      "elev": 1566
+    },
+    {
+      "km": 1.5,
+      "elev": 1563
+    },
+    {
+      "km": 1.7,
+      "elev": 1567
+    },
+    {
+      "km": 1.9,
+      "elev": 1563
+    },
+    {
+      "km": 2.1,
+      "elev": 1570
+    },
+    {
+      "km": 2.3,
+      "elev": 1553
+    },
+    {
+      "km": 2.5,
+      "elev": 1566
+    },
+    {
+      "km": 2.8,
+      "elev": 1555
+    }
+  ]
+}

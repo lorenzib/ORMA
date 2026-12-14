@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castello-molina-di-fiemme-sat-e322a-pian-delle-fave",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 300,
+    "highestPointM": 2150,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.174158,
+    "lng": 11.439707,
+    "label": "The car park at Lago Cadinello presso Passo del Mànghen"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1771734,
+      "lng": 11.4441728,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Castello-Molina di Fiemme asks for dogs on a lead in public areas, with a muzzle or other safety system.",
+    "About 7.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian delle Fave from Lago Cadinello presso Passo del Mànghen": "Pian delle Fave da Lago Cadinello presso Passo del Mànghen",
+    "The car park at Lago Cadinello presso Passo del Mànghen": "Il parcheggio del Lago Cadinello presso Passo del Mànghen",
+    "Castello-Molina di Fiemme asks for dogs on a lead in public areas, with a muzzle or other safety system.": "Castello-Molina di Fiemme chiede i cani al guinzaglio nelle aree pubbliche, con museruola o altro sistema di sicurezza.",
+    "About 7.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 7,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

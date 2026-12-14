@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mur-de-la-peste-cabrieres",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 200,
+    "highestPointM": 313,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 43.88992,
+    "lng": 5.150716,
+    "label": "The car park below the town hall (Cabrières-d’Avignon), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go.",
+    "From early May to the end of July sheep graze around the La Peithe Est junction, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "Between La Peithe Est and the Croix de Lagnes the path is very stony and rocky in places: watch your ankles and your dog’s paws, as the park warns.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cédraie and Mur de la Peste loop from Cabrières-d’Avignon": "Anello della Cédraie e del Mur de la Peste da Cabrières-d’Avignon",
+    "The car park below the town hall (Cabrières-d’Avignon), the published start": "Il parcheggio sotto il municipio (Cabrières-d’Avignon), la partenza ufficiale",
+    "From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go.": "Dal 15 giugno al 15 settembre la prefettura della Vaucluse chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/vaucluse prima di partire.",
+    "From early May to the end of July sheep graze around the La Peithe Est junction, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Da inizio maggio a fine luglio intorno all’incrocio La Peithe Est pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "Between La Peithe Est and the Croix de Lagnes the path is very stony and rocky in places: watch your ankles and your dog’s paws, as the park warns.": "Tra La Peithe Est e la Croix de Lagnes il sentiero è a tratti molto sassoso e roccioso: attenzione alle caviglie e alle zampe del cane, come avverte il parco."
+  }
+}

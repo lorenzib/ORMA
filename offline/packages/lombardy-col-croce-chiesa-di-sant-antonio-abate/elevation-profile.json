@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-col-croce-chiesa-di-sant-antonio-abate",
+  "distanceKm": 8.1,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 666
+    },
+    {
+      "km": 0.6,
+      "elev": 783
+    },
+    {
+      "km": 1.2,
+      "elev": 845
+    },
+    {
+      "km": 1.8,
+      "elev": 878
+    },
+    {
+      "km": 2.5,
+      "elev": 906
+    },
+    {
+      "km": 2.6,
+      "elev": 928
+    },
+    {
+      "km": 3.1,
+      "elev": 909
+    },
+    {
+      "km": 3.7,
+      "elev": 832
+    },
+    {
+      "km": 4.2,
+      "elev": 797
+    },
+    {
+      "km": 4.8,
+      "elev": 893
+    },
+    {
+      "km": 5.4,
+      "elev": 916
+    },
+    {
+      "km": 6.1,
+      "elev": 900
+    },
+    {
+      "km": 6.6,
+      "elev": 859
+    },
+    {
+      "km": 7.3,
+      "elev": 799
+    },
+    {
+      "km": 7.9,
+      "elev": 704
+    },
+    {
+      "km": 8.1,
+      "elev": 666
+    }
+  ]
+}

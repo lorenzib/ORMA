@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "arco-sat-o609-monte-velo",
+  "distanceKm": 5,
+  "ascentM": 475,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 565
+    },
+    {
+      "km": 0.4,
+      "elev": 635
+    },
+    {
+      "km": 0.8,
+      "elev": 679
+    },
+    {
+      "km": 1.1,
+      "elev": 742
+    },
+    {
+      "km": 1.5,
+      "elev": 861
+    },
+    {
+      "km": 1.9,
+      "elev": 949
+    },
+    {
+      "km": 2.3,
+      "elev": 1053
+    },
+    {
+      "km": 2.5,
+      "elev": 1059
+    },
+    {
+      "km": 2.6,
+      "elev": 1056
+    },
+    {
+      "km": 3,
+      "elev": 1006
+    },
+    {
+      "km": 3.4,
+      "elev": 863
+    },
+    {
+      "km": 3.7,
+      "elev": 731
+    },
+    {
+      "km": 4.1,
+      "elev": 709
+    },
+    {
+      "km": 4.5,
+      "elev": 650
+    },
+    {
+      "km": 4.9,
+      "elev": 606
+    },
+    {
+      "km": 5,
+      "elev": 565
+    }
+  ]
+}
