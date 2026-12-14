@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-trebbia-albergate",
+  "distanceKm": 5.1,
+  "ascentM": 286,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 407
+    },
+    {
+      "km": 0.4,
+      "elev": 468
+    },
+    {
+      "km": 0.8,
+      "elev": 566
+    },
+    {
+      "km": 1.2,
+      "elev": 602
+    },
+    {
+      "km": 1.6,
+      "elev": 602
+    },
+    {
+      "km": 1.9,
+      "elev": 595
+    },
+    {
+      "km": 2.3,
+      "elev": 568
+    },
+    {
+      "km": 2.7,
+      "elev": 550
+    },
+    {
+      "km": 3.1,
+      "elev": 580
+    },
+    {
+      "km": 3.3,
+      "elev": 615
+    },
+    {
+      "km": 3.5,
+      "elev": 607
+    },
+    {
+      "km": 3.8,
+      "elev": 610
+    },
+    {
+      "km": 4.2,
+      "elev": 573
+    },
+    {
+      "km": 4.6,
+      "elev": 502
+    },
+    {
+      "km": 5,
+      "elev": 430
+    },
+    {
+      "km": 5.1,
+      "elev": 407
+    }
+  ]
+}

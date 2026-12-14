@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Armentara meadows are protected hay meadows: stay on the path and keep your dog off the grass": "I prati dell'Armentara sono prati da fieno protetti: resta sul sentiero e tieni il cane fuori dall'erba",
   "Cattle may graze near the huts in summer": "D'estate il bestiame può pascolare vicino alle baite",
   "Paths shared with mountain bikes": "Sentieri condivisi con le mountain bike",
-  "Forest and meadow paths": "Sentieri nel bosco e tra i prati",
+  "Forest and meadow paths": "Sentieri nel bosco e nei prati",
   "Furnacia car park, above La Val, the board’s start": "Parcheggio di Furnacia, sopra La Val, la partenza indicata dalla scheda ufficiale",
   "The white sanctuary church of La Crusc with its square bell tower on a gravel terrace, walkers at tables in the sun, forest and Dolomite peaks behind": "La bianca chiesa del santuario di La Crusc con il campanile quadrato su una terrazza di ghiaia, escursionisti ai tavoli al sole, bosco e cime dolomitiche dietro",
   "The cliffs of the Sas dla Crusc": "Le pareti del Sas dla Crusc",

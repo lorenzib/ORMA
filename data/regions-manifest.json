@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:43:44.656Z",
+  "generatedAt": "2026-12-14T12:19:56.286Z",
   "regions": {
     "dolomites": {
       "trailCount": 607,
@@ -1534,8 +1534,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 101,
-      "trails": "data/regions/tyrol-trails.js?v=1d3179b27482",
+      "trailCount": 100,
+      "trails": "data/regions/tyrol-trails.js?v=fc0cba5e99cc",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -1636,8 +1636,7 @@
         "wildschoenau-hoesljoch-holzalm-runde": "data/trail-details/wildschoenau-hoesljoch-holzalm-runde.js?v=4c5dea16f021",
         "wildschoenau-eisstein-sonnberg-runde": "data/trail-details/wildschoenau-eisstein-sonnberg-runde.js?v=e7193457cba1",
         "wildschoenau-kragenjoch-runde": "data/trail-details/wildschoenau-kragenjoch-runde.js?v=7ed67d005c29",
-        "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e",
-        "wildschoenau-niederau-foisching": "data/trail-details/wildschoenau-niederau-foisching.js?v=7e92d800ee70"
+        "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -1799,8 +1798,8 @@
       "optional": []
     },
     "switzerland": {
-      "trailCount": 101,
-      "trails": "data/regions/switzerland-trails.js?v=840273377b59",
+      "trailCount": 98,
+      "trails": "data/regions/switzerland-trails.js?v=6b7847e18b4f",
       "details": {
         "engadin-around-lake-st-moritz": "data/trail-details/engadin-around-lake-st-moritz.js?v=9523c28257b5",
         "engadin-sils-chaste-peninsula-sils": "data/trail-details/engadin-sils-chaste-peninsula-sils.js?v=3b4c879a0217",
@@ -1899,10 +1898,7 @@
         "gantrisch-ochsen-schwefelbergbad": "data/trail-details/gantrisch-ochsen-schwefelbergbad.js?v=e85162a3ae18",
         "gantrisch-guggersbach-senseauen-duetschbachfall": "data/trail-details/gantrisch-guggersbach-senseauen-duetschbachfall.js?v=c15516a72726",
         "bellwald-egga-fieschertal-st-anna": "data/trail-details/bellwald-egga-fieschertal-st-anna.js?v=37c60767482a",
-        "goms-kneippweg-blitzingen": "data/trail-details/goms-kneippweg-blitzingen.js?v=8802cac8c49f",
-        "glarnerland-braunwald-nussbuel": "data/trail-details/glarnerland-braunwald-nussbuel.js?v=615e2d68858e",
-        "grindelwald-aellfluh-bort": "data/trail-details/grindelwald-aellfluh-bort.js?v=60119eb7791e",
-        "haslital-kugelweg-reuti-bidmi": "data/trail-details/haslital-kugelweg-reuti-bidmi.js?v=16ec5322634b"
+        "goms-kneippweg-blitzingen": "data/trail-details/goms-kneippweg-blitzingen.js?v=8802cac8c49f"
       },
       "water": "data/regions/switzerland-water.geojson",
       "hutsBars": "data/regions/switzerland-huts-bars.geojson",
@@ -3452,7 +3448,6 @@
     "wildschoenau-eisstein-sonnberg-runde": "tyrol",
     "wildschoenau-kragenjoch-runde": "tyrol",
     "kitzbuehel-lebenberg-runde": "tyrol",
-    "wildschoenau-niederau-foisching": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -3674,10 +3669,7 @@
     "gantrisch-ochsen-schwefelbergbad": "switzerland",
     "gantrisch-guggersbach-senseauen-duetschbachfall": "switzerland",
     "bellwald-egga-fieschertal-st-anna": "switzerland",
-    "goms-kneippweg-blitzingen": "switzerland",
-    "glarnerland-braunwald-nussbuel": "switzerland",
-    "grindelwald-aellfluh-bort": "switzerland",
-    "haslital-kugelweg-reuti-bidmi": "switzerland"
+    "goms-kneippweg-blitzingen": "switzerland"
   },
   "trailSlug": {
     "alpe-siusi": "alpe-di-siusi-meadow-loop",
@@ -5442,10 +5434,6 @@
     "emilia-123-segavecchia-sboccata-dei-bagnadori": "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori",
     "emilia-129a-vidiciatico-croce-dei-colli": "vidiciatico-sentiero-129a-croce-dei-colli",
     "emilia-133-granaglione-monte-granaglione": "alto-reno-terme-granaglione-sentiero-133",
-    "glarnerland-braunwald-nussbuel": "braunwald-nussbuel-and-back",
-    "grindelwald-aellfluh-bort": "grindelwald-aellfluh-bort-and-back",
-    "haslital-kugelweg-reuti-bidmi": "kugelweg-hasliberg-reuti-bidmi-and-back",
-    "wildschoenau-niederau-foisching": "winter-walk-niederau-foisching",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -7211,10 +7199,6 @@
     "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori": "emilia-123-segavecchia-sboccata-dei-bagnadori",
     "vidiciatico-sentiero-129a-croce-dei-colli": "emilia-129a-vidiciatico-croce-dei-colli",
     "alto-reno-terme-granaglione-sentiero-133": "emilia-133-granaglione-monte-granaglione",
-    "braunwald-nussbuel-and-back": "glarnerland-braunwald-nussbuel",
-    "grindelwald-aellfluh-bort-and-back": "grindelwald-aellfluh-bort",
-    "kugelweg-hasliberg-reuti-bidmi-and-back": "haslital-kugelweg-reuti-bidmi",
-    "winter-walk-niederau-foisching": "wildschoenau-niederau-foisching",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

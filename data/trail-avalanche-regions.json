@@ -2570,23 +2570,11 @@
       ],
       "highPoint": 790
     },
-    "glarnerland-braunwald-nussbuel": {
-      "regions": [
-        "CH-3112"
-      ],
-      "highPoint": 1305
-    },
     "goms-kneippweg-blitzingen": {
       "regions": [
         "CH-4241"
       ],
       "highPoint": 1526
-    },
-    "grindelwald-aellfluh-bort": {
-      "regions": [
-        "CH-1242"
-      ],
-      "highPoint": 1654
     },
     "guardia-monte-finonchio": {
       "regions": [
@@ -2641,12 +2629,6 @@
         "AT-07-04-01"
       ],
       "highPoint": 1505
-    },
-    "haslital-kugelweg-reuti-bidmi": {
-      "regions": [
-        "CH-1244"
-      ],
-      "highPoint": 1427
     },
     "hausham-huberspitz-gindelalm": {
       "regions": [
@@ -9369,13 +9351,6 @@
         "AT-07-17-01"
       ],
       "highPoint": 1382
-    },
-    "wildschoenau-niederau-foisching": {
-      "regions": [
-        "AT-07-17",
-        "AT-07-17-01"
-      ],
-      "highPoint": 1068
     },
     "winter-carezza-baita-haeusler-sam": {
       "regions": [

@@ -165,6 +165,10 @@ jobs:
           set -o pipefail
           {
             npm run generate:artifacts
+            # A publication rewrites a walk's words; the worker writes their
+            # Italian (batch lanes write it by hand), then the pages again.
+            node backoffice/cli/translate-missing-italian.js
+            node scripts/generate-trail-pages.js
             npm test -- --runInBand
             npm run test:static
           } 2>&1 | tee "$RUNNER_TEMP/orma-publication-validation.log"
@@ -183,7 +187,7 @@ jobs:
             git config user.name "ORMA Backoffice"
             git config user.email "orma-backoffice@users.noreply.github.com"
             git checkout -b "$branch"
-            git add data/verified-trail-overrides.json data/route-operational-facts.json data/generated/trail-validation-report.json data/trail-details data/regions data/regions-manifest.json regions-runtime-manifest.js trails sitemap.xml browse-trails.html
+            git add data/verified-trail-overrides.json data/route-operational-facts.json data/generated/trail-validation-report.json data/trail-details data/trail-text-it it data/regions data/regions-manifest.json regions-runtime-manifest.js trails sitemap.xml browse-trails.html
             # The elevation caches are the promoter's fetch memos, not website
             # output: scripts/promote-osm-trails.js says to regenerate and commit
             # them with `npm run promote:trails`, and they are the only tracked

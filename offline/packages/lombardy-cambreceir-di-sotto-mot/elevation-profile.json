@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cambreceir-di-sotto-mot",
+  "distanceKm": 3.6,
+  "ascentM": 357,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1590
+    },
+    {
+      "km": 0.3,
+      "elev": 1669
+    },
+    {
+      "km": 0.6,
+      "elev": 1715
+    },
+    {
+      "km": 0.8,
+      "elev": 1756
+    },
+    {
+      "km": 1.1,
+      "elev": 1813
+    },
+    {
+      "km": 1.4,
+      "elev": 1891
+    },
+    {
+      "km": 1.7,
+      "elev": 1933
+    },
+    {
+      "km": 1.8,
+      "elev": 1947
+    },
+    {
+      "km": 1.9,
+      "elev": 1933
+    },
+    {
+      "km": 2.2,
+      "elev": 1900
+    },
+    {
+      "km": 2.5,
+      "elev": 1816
+    },
+    {
+      "km": 2.8,
+      "elev": 1759
+    },
+    {
+      "km": 3,
+      "elev": 1721
+    },
+    {
+      "km": 3.3,
+      "elev": 1673
+    },
+    {
+      "km": 3.6,
+      "elev": 1593
+    }
+  ]
+}

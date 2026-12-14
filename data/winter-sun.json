@@ -2271,20 +2271,10 @@
       "noSunShare": 0.07,
       "points": 14
     },
-    "glarnerland-braunwald-nussbuel": {
-      "hours": 3.8,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "goms-kneippweg-blitzingen": {
       "hours": 5.3,
       "noSunShare": 0,
       "points": 14
-    },
-    "grindelwald-aellfluh-bort": {
-      "hours": 4.2,
-      "noSunShare": 0.1,
-      "points": 20
     },
     "guardia-monte-finonchio": {
       "hours": 3,
@@ -2323,11 +2313,6 @@
     },
     "hall-wattens-walderalm-krokus": {
       "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "haslital-kugelweg-reuti-bidmi": {
-      "hours": 6.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -8768,11 +8753,6 @@
     },
     "wildschoenau-kragenjoch-runde": {
       "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "wildschoenau-niederau-foisching": {
-      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },

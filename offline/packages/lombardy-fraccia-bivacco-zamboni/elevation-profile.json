@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fraccia-bivacco-zamboni",
+  "distanceKm": 3.6,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1604
+    },
+    {
+      "km": 0.3,
+      "elev": 1579
+    },
+    {
+      "km": 0.6,
+      "elev": 1580
+    },
+    {
+      "km": 0.8,
+      "elev": 1587
+    },
+    {
+      "km": 1.1,
+      "elev": 1602
+    },
+    {
+      "km": 1.4,
+      "elev": 1681
+    },
+    {
+      "km": 1.7,
+      "elev": 1726
+    },
+    {
+      "km": 1.8,
+      "elev": 1768
+    },
+    {
+      "km": 1.9,
+      "elev": 1744
+    },
+    {
+      "km": 2.2,
+      "elev": 1691
+    },
+    {
+      "km": 2.4,
+      "elev": 1607
+    },
+    {
+      "km": 2.7,
+      "elev": 1595
+    },
+    {
+      "km": 3,
+      "elev": 1578
+    },
+    {
+      "km": 3.3,
+      "elev": 1583
+    },
+    {
+      "km": 3.5,
+      "elev": 1600
+    },
+    {
+      "km": 3.6,
+      "elev": 1604
+    }
+  ]
+}

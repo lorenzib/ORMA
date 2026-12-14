@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-montebuglio-chiesa-della-madonna-del-cardello",
+  "distanceKm": 4.8,
+  "ascentM": 491,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 490
+    },
+    {
+      "km": 0.4,
+      "elev": 534
+    },
+    {
+      "km": 0.7,
+      "elev": 653
+    },
+    {
+      "km": 1.1,
+      "elev": 787
+    },
+    {
+      "km": 1.5,
+      "elev": 869
+    },
+    {
+      "km": 1.9,
+      "elev": 903
+    },
+    {
+      "km": 2.2,
+      "elev": 882
+    },
+    {
+      "km": 2.5,
+      "elev": 877
+    },
+    {
+      "km": 2.8,
+      "elev": 915
+    },
+    {
+      "km": 2.9,
+      "elev": 903
+    },
+    {
+      "km": 3.2,
+      "elev": 886
+    },
+    {
+      "km": 3.6,
+      "elev": 801
+    },
+    {
+      "km": 4,
+      "elev": 690
+    },
+    {
+      "km": 4.3,
+      "elev": 569
+    },
+    {
+      "km": 4.7,
+      "elev": 501
+    },
+    {
+      "km": 4.8,
+      "elev": 490
+    }
+  ]
+}

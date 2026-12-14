@@ -1,0 +1,18 @@
+// canazei-osmsat-627-rifugio-boe in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 627 from Passo Pordoi in the Val di Fassa, up over open pastures and slopes, past Rifugio Forcella Pordoi, to Rifugio Boè, and back the same way": "il sentiero SAT 627 dal Passo Pordoi in Val di Fassa, su su pascoli e pendii aperti, oltre il Rifugio Forcella Pordoi, fino al Rifugio Boè, e ritorno per la stessa via",
+  "SAT path 627 from Passo Pordoi over open pastures and slopes, past Rifugio Forcella Pordoi, to Rifugio Boè at about 2,872 m: 9.2 km there and back with 686 m of climb, about 4 h 50.": "Il sentiero SAT 627 dal Passo Pordoi su pascoli e pendii aperti, oltre il Rifugio Forcella Pordoi, fino al Rifugio Boè a circa 2.872 m: 9,2 km andata e ritorno con 686 m di dislivello, circa 4 h 50.",
+  "Start at Passo Pordoi: 4.6 km and about 664 m of climbing to Rifugio Boè, then the same way back, about 4 h 50 in all, measured by ORMA.": "Parti dal Passo Pordoi: 4,6 km e circa 664 m di salita fino al Rifugio Boè, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurate da ORMA.",
+  "About 8.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 8,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "The walk crosses or briefly follows a main road (about 62 m in all): keep your dog on a short lead there": "Il percorso attraversa o segue per breve tratto una strada principale (circa 62 m in tutto): lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
+  "The car park at Passo Pordoi": "Il parcheggio del Passo Pordoi",
+  "Route map of Rifugio Boè from Passo Pordoi: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Boè da Passo Pordoi: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
+  "Start at the car park at Passo Pordoi (about 2,237 m), where SAT path 627 begins.": "Parti dal parcheggio del Passo Pordoi (circa 2.237 m), dove inizia il sentiero SAT 627.",
+  "Follow the red and white signs for SAT path 627 towards Rifugio Boè. On the way the path passes Rifugio Forcella Pordoi after about 2.3 km. It reaches Rifugio Boè (about 2,872 m) after 4.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 627 in direzione del Rifugio Boè. Lungo il percorso il sentiero passa per il Rifugio Forcella Pordoi dopo circa 2,3 km. Arriva al Rifugio Boè (circa 2.872 m) dopo 4,6 km. Torna per la stessa via.",
+  "SAT 627 signs from Passo Pordoi; past Rifugio Forcella Pordoi; on to Rifugio Boè; back the same way.": "Segnavia SAT 627 dal Passo Pordoi; oltre il Rifugio Forcella Pordoi; fino al Rifugio Boè; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

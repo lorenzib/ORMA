@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.8,
+    "ascentM": 569,
+    "highestPointM": 1646,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 46.109457,
+    "lng": 12.443854,
+    "label": "Canaie, where CAI path 984 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Budoia asks for dogs on a lead in places open to the public.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pozzetto presso la Grotta delle Trine from Canaie": "Pozzetto presso la Grotta delle Trine da Canaie",
+    "Canaie, where CAI path 984 begins": "Canaie, dove inizia il sentiero CAI 984",
+    "Budoia asks for dogs on a lead in places open to the public.": "Budoia chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

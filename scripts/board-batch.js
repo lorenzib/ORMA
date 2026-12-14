@@ -396,8 +396,13 @@ function upsertItName(text, id, name) {
   const same = lines.findIndex(l => l.startsWith(`  ${q(id)}:`));
   if (same >= 0) { lines[same] = line; return lines.join('\n'); }
   const at = lines.findIndex(l => { const m = l.match(/^ {2}"([^"]+)":/); return m && m[1] > id; });
-  if (at < 0) throw new Error(`no place for ${id} in ${IT_NAMES}`);
-  lines.splice(at, 0, line);
+  if (at >= 0) { lines.splice(at, 0, line); return lines.join('\n'); }
+  // The id sorts after every entry: it goes after the last one.
+  let last = -1;
+  lines.forEach((l, i) => { if (/^ {2}"[^"]+":/.test(l)) last = i; });
+  if (last < 0) throw new Error(`no place for ${id} in ${IT_NAMES}`);
+  if (!lines[last].trimEnd().endsWith(',')) lines[last] = lines[last].trimEnd() + ',';
+  lines.splice(last + 1, 0, line);
   return lines.join('\n');
 }
 
