@@ -186,8 +186,28 @@
       "noSunShare": 0,
       "points": 20
     },
+    "antholz-lutterkopf-durakopf": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "antholz-mittertaler-hoehenweg-loop": {
       "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "antholz-rasun-bagni-di-salomone": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "antholz-rasun-di-sotto-goste": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "antholz-rovina-altrasen": {
+      "hours": 4.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -821,6 +841,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "brixen-fane-alm": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -835,6 +860,11 @@
       "hours": 5,
       "noSunShare": 0,
       "points": 20
+    },
+    "bruneck-gais-lahne": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 12
     },
     "cadini": {
       "hours": 7,
@@ -1181,6 +1211,11 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "eggental-cinema-steineggerhof": {
+      "hours": 1.8,
+      "noSunShare": 0.45,
+      "points": 20
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "hours": 1.3,
       "noSunShare": 0.32,
@@ -1231,6 +1266,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "eggental-obergummer-schillerhof-winter": {
+      "hours": 4.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "eggental-passo-nigra-baita-messnerjoch": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -1245,6 +1285,11 @@
       "hours": 5.1,
       "noSunShare": 0,
       "points": 20
+    },
+    "eggental-prati-frin-winter": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 17
     },
     "eisacktal-raas-raiermoos": {
       "hours": 5.9,
@@ -2131,6 +2176,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "kiens-hoefeweg-st-sigmund": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "kiens-hofern-rundweg": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -2158,6 +2208,16 @@
     },
     "kronplatz-escursione-da-antermoia-attraverso-colac-val-a-rina": {
       "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "kronplatz-malga-angerer-6a": {
+      "hours": 2.6,
+      "noSunShare": 0.15,
+      "points": 13
+    },
+    "kronplatz-malga-oberegger-trattes": {
+      "hours": 4.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -2969,6 +3029,11 @@
     "lotschental-planetenweg-visp-stalden": {
       "hours": 3.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "luesen-kreuzweg": {
+      "hours": 1.6,
+      "noSunShare": 0.35,
       "points": 20
     },
     "luesen-panoramaweg": {
@@ -6101,6 +6166,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "steinegg-kreuzweg": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 18
+    },
     "steinegg-pyramidenrundweg": {
       "hours": 3.1,
       "noSunShare": 0.11,
@@ -6566,6 +6636,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "valdisole-malga-tremenesca": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
     "valdisole-marilleva-1400-malga-alta-di-fazzon": {
       "hours": 2.3,
       "noSunShare": 0.05,
@@ -6741,6 +6816,11 @@
       "noSunShare": 0,
       "points": 6
     },
+    "vallagarina-lila-magia-del-bosco": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 12
+    },
     "vallarsa-sat-e117-passo-buole": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -6860,6 +6940,11 @@
       "hours": 4.6,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "valsugana-chiesetta-san-biagio": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 9
     },
     "valsugana-malghe-alta-val-calamento": {
       "hours": 2.6,
@@ -7175,6 +7260,11 @@
       "hours": 0.5,
       "noSunShare": 0.64,
       "points": 11
+    },
+    "welsberg-korn-zum-brot": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 12
     },
     "wilder-kaiser-ellmauer-steinkreis": {
       "hours": 7.2,

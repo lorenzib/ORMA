@@ -88,6 +88,17 @@
       "line": "In 2025, from 28 June to 31 August, the road from Sant’Uberto to Malga Ra Stua was closed to cars, and a shuttle bus ran from Fiames (park information point) instead. These are the latest dates found.",
       "monthNote": "In {month} the road to Malga Ra Stua may be closed to cars: take the shuttle bus from Fiames (in 2025 it ran from 28 June to 31 August)."
     },
+    "rabbi-fontanon-car-park": {
+      "operator": "APT Valli di Sole, Peio e Rabbi (Outdooractive: Malga Stableti and Malga Tremenesca, getting there)",
+      "url": "https://www.outdooractive.com/it/r/58070343",
+      "accessedAt": "2026-12-14",
+      "months": [
+        7,
+        8
+      ],
+      "line": "From late June to early September the Val di Rabbi road above Rabbi Bagni is closed to traffic, so cars cannot reach the Fontanon car park where this walk starts. Take the Stelviobus Rabbi shuttle (line 3) to the Fontanon stop, or walk up from Rabbi Bagni in about 1 hour (not in the walk’s figures). The tourist board gives no exact dates.",
+      "monthNote": "In {month} the road to the Fontanon car park is closed to cars: take the Stelviobus Rabbi shuttle to the Fontanon stop, or walk up from Rabbi Bagni in about 1 hour."
+    },
     "bus-altafossa": {
       "operator": "South Tyrol bus timetable (STA open data)",
       "url": "https://gtfs.api.opendatahub.com/v1/dataset/sta-time-tables/raw",
@@ -419,6 +430,11 @@
     "provence-elephant-de-pierre-siou-blanc": {
       "roads": [
         "siou-blanc-forest-road"
+      ]
+    },
+    "valdisole-malga-tremenesca": {
+      "access": [
+        "rabbi-fontanon-car-park"
       ]
     }
   },

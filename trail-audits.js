@@ -139393,6 +139393,1244 @@
       ],
       startPoint: { lat: 46.760244, lng: 7.301746, label: "The Zumholz, Guggersbachbrücke stop" },
       desc: "An easy, shady walk up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back; good all year. 4.5 km, about 1 h 30."
+    },
+    'kronplatz-malga-oberegger-trattes': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Olang tourism association on Outdooractive: “Malga Oberegger - Trattes”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Olang (its 2010 dog regulation, amended 2026: lead ≤1.5 m on all public ground, muzzle carried). Protected areas (OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day)): no park, Natura 2000 site or reserve on the line. The page gives the walk one way from the Malga Oberegger at Sorafurcia to Trattes on path 4A (2.3 km, 66 m up, 69 m down, 0:40 h, Facile); ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 4.6 km with 135 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 1 h 35; measured on the line 4.5 km, 163 m up and down). Start reached by car on the Eggerweg lane to Sorafurcia; no lift needed. Roads: the line follows the Furkelstraße (LS/SP43, secondary) for about 100 m in the middle (km 1.65–1.75), 200 m there and back, under the 300 m limit; the walk ends on a farm track at Trattes, about 80 m from the road; the rest is track (the page counts 95.6% Sentiero naturalistico). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 1,540 m and 1,616 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Oberegger (Sorafurcia) – path 4A – Trattes, Olang",
+      distance: 4.6,
+      elevation: 135,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Olang board publishes the walk one way, from the Malga Oberegger to Trattes (2.3 km, 66 m up, 69 m down, 0:40 h). ORMA walks it there and back on the same path: 4.6 km with 135 m of climb. The time, about 1 h 35, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Malga Oberegger at Geiselsberg (Sorafurcia), high above Olang on the slopes of the Kronplatz, the start the Olang board publishes. Drive up from Olang on the Furkelstraße to Geiselsberg and take the Eggerweg lane to the alp; no lift is needed.",
+        "sequence": "From the Malga Oberegger follow path 4A towards Trattes. It runs almost level through meadows and woods, on a farm track for most of the way. About two thirds of the way along it follows the Furkelstraße for about 100 m, then leaves it again on a track to the hotel at Trattes, the end of the walk. Come back the same way to the Malga Oberegger.",
+        "switches": "Path 4A from the Malga Oberegger; the almost level track through meadows and woods; about 100 m along the Furkelstraße; the track to Trattes; back the same way.",
+        "sources": [
+          {
+            "label": "Olang, Malga Oberegger - Trattes (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/807063658",
+            "authority": "Tourismusverein Olang",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 4A between the Malga Oberegger and Trattes, on the path itself (no dashcam frames on the Furkelstraße)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from The Malga Oberegger at Sorafurcia above Olang, as the Olang tourism association on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 4A from the Malga Oberegger at Sorafurcia to Trattes, as the Olang board publishes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.3 km, 66 m up and 69 m down, 0:40 h, Facile, between 1,540 m and 1,595 m (Olang, Outdooractive). There and back on the same path: 4.6 km, 135 m up and down; about 1 h 35 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Olang, “Malga Oberegger - Trattes” (Outdooractive tour 807063658, with figures, directions and line)",
+          "Gemeinde Olang / Comune di Valdaora, Verordnung betreffend die Haltung von Hunden und anderen Tieren (Gemeinderat Nr. 11, 25.02.2010, amended Nr. 5, 23.02.2026), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds and parks, or on farmed meadows and fields in the growing season; no bathing in fountains",
+          "OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day): no park, Natura 2000 site or reserve on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["For about 100 m the walk follows the Furkelstraße, a pass road with traffic: keep your dog on a short lead and walk at the edge","Cows may graze the meadows in summer: keep your dog on a short lead near them"],
+      terrainType: "Farm track and meadow path",
+      shadeDescription: "Partly shaded where the track runs through the wood; the meadows are open and sunny.",
+      terrainDescription: "An easy, almost level walk at about 1,550 m on the eastern slopes of the Kronplatz, from the Malga Oberegger through meadows and patches of wood to Trattes, with views over the Olang basin. Good for a short outing or a gentle walk with an older dog.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Malga Oberegger and the hotel at Trattes serve food and drink in their season. Carry water for your dog.",
+      dogNotes: "Olang asks for every dog to be kept on a lead of at most 1.5 m on all public ground, with a muzzle carried, and keeps dogs off farmed meadows in the growing season: keep your dog on the lead for the whole walk. Keep your dog on a short lead on the 100 m along the Furkelstraße.",
+      tips: "Drive up to Geiselsberg (Sorafurcia) and start at the Malga Oberegger: 4.6 km there and back with 135 m of climb, about 1 h 35 by ORMA’s estimate. The board suggests a stop at the Malga Oberegger before or after the walk.",
+      sourceLinks: [
+        { label: "Olang, Malga Oberegger - Trattes (Outdooractive)", url: "https://www.outdooractive.com/it/r/807063658" },
+        { label: "Gemeinde Olang, dog regulation (2010, amended 2026)", url: "https://www.gemeinde.olang.bz.it/system/web/GetDocument.ashx?cts=1792490199&fileId=179640" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.745429, lng: 11.996065, label: "The Malga Oberegger at Sorafurcia above Olang, the published start" },
+      desc: "An easy, almost level walk on path 4A from the Malga Oberegger at Sorafurcia, high above Olang, through meadows and woods to Trattes, and back the same way: 4.6 km, 135 m of climb, about 1 h 35."
+    },
+    'kronplatz-malga-angerer-6a': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Olang tourism association on Outdooractive: “All Malga Angerer attraverso il sentiero 6A”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Olang (its 2010 dog regulation, amended 2026: lead ≤1.5 m on all public ground, muzzle carried). Protected areas (OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day)): no park, Natura 2000 site or reserve on the line. The page gives the walk one way from the Panorama area above Mitterolang to the Angerer Alm on path 6A (1.5 km, 296 m up, 6 m down, 0:58 h, Media); ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 3 km with 302 m of climb (up plus down), time measured (EU-DEM 25 m, DIN 33466: about 1 h 45; measured on the line 2.95 km, 253 m up and down). Roads: about 130 m of the unclassified lane at the start to the Riedler farms (the page counts 140 m of asphalt), 260 m there and back, under half the walk; the rest path (63%) and track. OSM sac_scale not set; Media on the page, which calls the path narrower and steeper above the farms. No other ORMA walk on the line. Between 1,104 m and 1,409 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Panorama car park (Mitterolang) – Riedler farms – Angerer Alm, Olang",
+      distance: 3,
+      elevation: 302,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Olang board publishes the walk one way, from the Panorama area to the Angerer Alm (1.5 km, 296 m up, 6 m down, 0:58 h). ORMA walks it there and back on the same path: 3 km with 302 m of climb. The time, about 1 h 45, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park in the Panorama area above Mitterolang, the start the Olang board publishes; the view over the village and the Dolomites begins right there.",
+        "sequence": "From the car park follow the well-signed path 6A towards the Angerer Alm. It first leads to the Riedler farms. From there the path gets narrower and steeper and climbs steadily into a quiet, shaded mountain wood. After about an hour you reach the Angerer Alm at about 1,400 m, a rustic hut with home-made South Tyrolean food and a wide view. Come back the same way.",
+        "switches": "Path 6A from the Panorama car park; the Riedler farms; the narrower, steeper path through the wood; the Angerer Alm; back the same way.",
+        "sources": [
+          {
+            "label": "Olang, All Malga Angerer attraverso il sentiero 6A (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/807940619",
+            "authority": "Tourismusverein Olang",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of path 6A between the Riedler farms and the Angerer Alm, on the path itself (no dashcam frames on the Furkelstraße)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from The Panorama car park above Mitterolang, as the Olang tourism association on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.8 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 6A from the Panorama area above Mitterolang past the Riedler farms to the Angerer Alm, as the Olang board publishes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.1, km 1.3 (OSM nodes 12092253960, 12092249009).",
+        elevation: "Official one way: 1.5 km, 296 m up and 6 m down, 0:58 h, Media, between 1,104 m and 1,402 m (Olang, Outdooractive). There and back on the same path: 3 km, 302 m up and down; about 1 h 45 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Olang, “All Malga Angerer attraverso il sentiero 6A” (Outdooractive tour 807940619, with figures, directions and line)",
+          "Gemeinde Olang / Comune di Valdaora, Verordnung betreffend die Haltung von Hunden und anderen Tieren (Gemeinderat Nr. 11, 25.02.2010, amended Nr. 5, 23.02.2026), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds and parks, or on farmed meadows and fields in the growing season; no bathing in fountains",
+          "OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day): no park, Natura 2000 site or reserve on the line",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Above the Riedler farms the path is narrow and steep: take the descent slowly with your dog on a short lead","The path passes farms and their meadows: keep your dog on the path and away from farm animals"],
+      terrainType: "Woodland path and a short farm lane",
+      shadeDescription: "Mostly shaded in the mountain wood above the Riedler farms; the start by the farms is open.",
+      terrainDescription: "A short but steady climb above Olang, from the Panorama area with its view of the village and the Dolomites, past the Riedler farms and up through a quiet, shaded mountain wood to the Angerer Alm, a rustic hut at about 1,400 m.",
+      waterDescription: "No drinking water is mapped on the line (OSM). The Angerer Alm serves food and drink in its season. Carry water for your dog.",
+      dogNotes: "Olang asks for every dog to be kept on a lead of at most 1.5 m on all public ground, with a muzzle carried, and keeps dogs off farmed meadows in the growing season: keep your dog on the lead for the whole walk.",
+      tips: "Park in the Panorama area above Mitterolang: 3 km there and back with 302 m of climb, about 1 h 45 by ORMA’s estimate. Short but steep above the farms; good shoes help on the way down.",
+      sourceLinks: [
+        { label: "Olang, All Malga Angerer attraverso il sentiero 6A (Outdooractive)", url: "https://www.outdooractive.com/it/r/807940619" },
+        { label: "Gemeinde Olang, dog regulation (2010, amended 2026)", url: "https://www.gemeinde.olang.bz.it/system/web/GetDocument.ashx?cts=1792490199&fileId=179640" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.748478, lng: 12.042264, label: "The Panorama car park above Mitterolang, the published start" },
+      desc: "A short, steady climb on path 6A from the Panorama area above Mitterolang past the Riedler farms and through a shaded mountain wood to the Angerer Alm, and back the same way: 3 km, 302 m of climb, about 1 h 45."
+    },
+    'brixen-fane-alm': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Gitschberg - Jochtal on Outdooractive: “Sentiero del latte: da Valles alla malga Fane”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Mühlbach / Rio di Pusteria (Verordnung GR Nr. 4, 01.03.2010, Art. 4 and 8: lead of at most 1.5 m on all public land, muzzle carried; no dogs on meadows in the growing season). Protected areas: no park, Natura 2000 site or biotope on the line (OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day)); the Fane Alm lies in the Fane landscape-protection zone (Landschaftsschutzgebiet), which has no dog rule (Province of Bolzano layers, as recorded for brixen-tschiffernaun). The page gives the walk one way from the Berg am Boden car park to the Fane Alm (2.8 km, 334 m up, 0 m down, 1:14 h, Media); ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 5.6 km with 334 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 2 h 25; measured on the line 5.5 km, 322 m up and 316 m down). Start reached by car (or bus 412 to Vals and a 20-minute walk); the paid shuttle to the Fane Alm is not used. Roads: about 300 m of unclassified lane from the car park to the Kurzkofel hut and 120 m of service road, 840 m there and back of 5.6 km (15%); the rest path 17 and track. OSM sac_scale not set; Media on the page. No other ORMA walk on the line (the Tschiffernaun Alm walk starts at the Fane Alm and goes up the other way). Between 1,405 m and 1,741 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Berg am Boden car park – Kurzkofel hut – Milk Path – Fane Alm, Vals (Mühlbach / Rio di Pusteria)",
+      distance: 5.6,
+      elevation: 334,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Gitschberg-Jochtal board publishes the walk one way, from the Berg am Boden car park to the Fane Alm (2.8 km, 334 m up, 1:14 h). ORMA walks it there and back on the same path: 5.6 km with 334 m of climb. The time, about 2 h 25, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Berg am Boden car park at the end of the Valser Tal above Vals (Mühlbach), the start the Gitschberg-Jochtal board publishes. Bus 412 runs from Mühlbach to Vals (Jochtal gondola), about 20 minutes’ walk from the start. The paid shuttle to the Fane Alm is not needed.",
+        "sequence": "From the car park follow the signs for the Fane Alm. The walk begins with a short stretch on the asphalt road to the Kurzkofel hut, where you cross the stream. Here the Milk Path, path 17, begins and climbs steadily beside the wild gorge of the Valser Bach; along the way, information boards explain South Tyrol’s dairy farming. After the climb the valley opens out and you reach the Fane Alm, a village of alpine huts, barns and a small church, the end of the walk. Come back the same way.",
+        "switches": "The asphalt road from the Berg am Boden car park to the Kurzkofel hut; over the stream onto the Milk Path, path 17; the steady climb beside the Valser Bach gorge; the Fane Alm; back the same way.",
+        "sources": [
+          {
+            "label": "Gitschberg - Jochtal, Sentiero del latte: da Valles alla malga Fane (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810055024",
+            "authority": "Gitschberg Jochtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo on the Milk Path (path 17) between the Kurzkofel hut and the Fane Alm, or of the Fane Alm huts from the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from The Berg am Boden car park at the head of the Valser Tal, as Gitschberg - Jochtal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The road to the Kurzkofel hut and then the Milk Path, path 17, from the Berg am Boden car park to the Fane Alm, as the Gitschberg-Jochtal board describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.6 (OSM nodes 12058805922).",
+        elevation: "Official one way: 2.8 km, 334 m up and 0 m down, 1:14 h, Media, between 1,407 m and 1,741 m (Gitschberg - Jochtal, Outdooractive). There and back on the same path: 5.6 km, 334 m up and down; about 2 h 25 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Gitschberg - Jochtal, “Sentiero del latte: da Valles alla malga Fane” (Outdooractive tour 810055024, with figures, directions and line)",
+          "Gemeinde Mühlbach / Comune di Rio di Pusteria, Verordnung über die Haltung von Hunden (Gemeinderat Nr. 4, 01.03.2010), Art. 4 and 8: a lead of at most 1.5 m on all public land, in the village and outside it, and a muzzle carried; no dogs on meadows in the growing season or on playgrounds",
+          "OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day): no park, Natura 2000 site or biotope on the line; the Fane landscape-protection zone (Province of Bolzano landscape plan) has no dog rule",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first stretch to the Kurzkofel hut is on the valley road, which shuttles and cars use: keep your dog on a short lead there","Cows graze around the Fane Alm in summer and the Mühlbach rule keeps dogs off meadows in the growing season: keep your dog on a short lead and on the path","The path climbs beside a deep gorge: keep your dog close where the edge is near"],
+      terrainType: "Mountain path, track and a short valley lane",
+      shadeDescription: "Partly shaded in the gorge of the Valser Bach; the basin of the Fane Alm is open.",
+      terrainDescription: "A steady climb from the head of the Valser Tal beside the wild, romantic gorge of the Valser Bach, on the Milk Path with its boards on dairy farming, to the Fane Alm: a village of alpine huts, barns and a small church in a wide pasture basin, often called one of the finest alps in South Tyrol.",
+      waterDescription: "The Valser Bach runs beside the path; no drinking fountain is mapped (OSM). The Kurzkofel hut and the huts at the Fane Alm serve food and drink in their season. Carry water for your dog.",
+      dogNotes: "Mühlbach asks for every dog to be kept on a lead of at most 1.5 m on all public land, in the village and outside it, with a muzzle carried, and keeps dogs off meadows in the growing season: keep your dog on the lead and on the path for the whole walk.",
+      tips: "Park at Berg am Boden at the head of the Valser Tal: 5.6 km there and back with 334 m of climb, about 2 h 25 by ORMA’s estimate. Pick up the Adventure Book in Vals to stamp it on the way, and go on a weekday in high summer, when the car park fills early.",
+      sourceLinks: [
+        { label: "Gitschberg - Jochtal, Sentiero del latte: da Valles alla malga Fane (Outdooractive)", url: "https://www.outdooractive.com/it/r/810055024" },
+        { label: "Mühlbach, dog regulation", url: "https://www.gemeinde.muehlbach.bz.it/de/Verwaltung/Dokumente/Verordnung_-_Haltung_von_Hunden" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.863937, lng: 11.622148, label: "The Berg am Boden car park at the head of the Valser Tal, the published start" },
+      desc: "A steady climb from the head of the Valser Tal on the Milk Path beside the Valser Bach gorge to the Fane Alm, a village of alpine huts, and back the same way: 5.6 km, 334 m of climb, about 2 h 25."
+    },
+    'bruneck-gais-lahne': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Bruneck Kronplatz Tourismus on Outdooractive: “Sentiero Ricreativo “Lahne” (Sentieri degli elementi)”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Gais (no dog regulation found on its website: national rule). Protected areas (OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day)): no park, Natura 2000 site or reserve on the line. The page gives a loop of 2.7 km, 107 m up and 101 m down, 0:50 h, Facile, through the Lahne recreation area, one of Gais’s seven “Sentieri degli elementi”, and tags it dog-friendly and suitable for buggies; ORMA uses the board’s figures. Roads: about 160 m on the Alter Mühlbacher Weg (unclassified) at the start, 6%; the rest woodland path and track. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 843 m and 940 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Lahne recreation area, Gais (Tauferer Ahrntal)",
+      distance: 2.7,
+      elevation: 107,
+      hours: '0.83',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop round the Lahne recreation area at Gais, as Bruneck Kronplatz Tourismus publishes it (2.7 km, 107 m up, 0:50 h). A short stretch by the start is walked both ways (about 14% of the line), so ORMA draws it as a loop with a short stem.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Lahne recreation area at Gais, in the Tauferer Ahrntal north of Bruneck, the start Bruneck Kronplatz Tourismus publishes.",
+        "sequence": "Follow the Lahne recreational trail, one of the seven theme paths of the four elements at Gais, round the recreation area. The path is almost level and runs through the wood or along its edge, past quiet spots to rest, fitness stations and a Kneipp pool where you can cool your feet. Boards along the way explain how earth, water, air and fire shape people, nature and the landscape. The loop brings you back to the start.",
+        "switches": "Round the Lahne recreation area on the recreational trail; through the wood and along its edge; the fitness stations and the Kneipp pool; back to the start.",
+        "sources": [
+          {
+            "label": "Bruneck Kronplatz Tourismus, Sentiero Ricreativo “Lahne” (Sentieri degli elementi) (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/802951648",
+            "authority": "Bruneck Kronplatz Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the Lahne recreational trail at Gais, on the woodland path itself): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.7 km from The Lahne recreation area at Gais, as Bruneck Kronplatz Tourismus on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 2.6 km, with 98% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start at the Lahne recreation area at Gais along the Lahne recreational trail, one of the Sentieri degli elementi, through the wood and round the loop back to the start, as Bruneck Kronplatz Tourismus publishes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7 (OSM nodes 6724381693).",
+        elevation: "Official loop: 2.7 km, 107 m up and 101 m down, 0:50 h, Facile, between 843 m and 940 m (Bruneck Kronplatz Tourismus, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bruneck Kronplatz Tourismus, “Sentiero Ricreativo “Lahne” (Sentieri degli elementi)” (Outdooractive tour 802951648, with figures, directions and line)",
+          "No dog rule found online for the Gemeinde Gais (its documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected-area boundaries (Overpass, 14 Dec 2026; the Province of Bolzano WFS did not answer that day): no park, Natura 2000 site or reserve on the line",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The recreation area is popular with families, buggies and joggers: keep your dog on a short lead and give way","Dogs should stay out of the Kneipp pool, which is for people"],
+      terrainType: "Woodland path and forest track",
+      shadeDescription: "Mostly shaded in the wood; open along the wood’s edge.",
+      terrainDescription: "An easy, almost level loop through the woods above Gais, one of the seven theme paths of the four elements. Boards on earth, water, air and fire, fitness stations and a Kneipp pool make it a relaxed walk for families, and a good short outing for a young or older dog.",
+      waterDescription: "The Kneipp pool on the loop is fed with fresh water but is for people; no drinking fountain is mapped (OSM). Carry water for your dog.",
+      dogNotes: "Gais publishes no dog rule of its own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in public places. The recreation area is busy with families: keep your dog on the lead.",
+      tips: "An easy 2.7 km loop with 107 m of climb, 50 minutes as the board lists it; buggy-friendly and good in the heat of summer, as it stays in the wood.",
+      sourceLinks: [
+        { label: "Bruneck Kronplatz Tourismus, Sentiero Ricreativo “Lahne” (Sentieri degli elementi) (Outdooractive)", url: "https://www.outdooractive.com/it/r/802951648" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.839389, lng: 11.951341, label: "The Lahne recreation area at Gais, the published start" },
+      desc: "An easy, almost level loop through the woods of the Lahne recreation area at Gais, past fitness stations, a Kneipp pool and boards on the four elements: 2.7 km, 107 m of climb, 50 minutes."
+    },
+    'kiens-hoefeweg-st-sigmund': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Tourismusverein Kiens on Outdooractive: “Il sentiero dei masi tra S. Sigismondo e Chienes”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Kiens (77% of the line) and Pfalzen around the Issinger Weiher and Unterhofern (23%); no dog regulation found for either: national rule. No park, biotope or Natura 2000 site on the line; 6% in a landscape protection zone (rules on building only) (Province of Bolzano layers). Trim: the board’s published line (9.65 km) goes about 0.7 km out along a farm track near Mühlen and straight back on itself before going on; the owner asked for that doubled stretch to be cut (3 Dec 2026). The guide used for drawing is the board’s line with only those points removed (scouting/batches/holds-dolomites-southtyrol-3/16419305-trimmed.gpx); the drawn line is 8.18 km, 100% on the trimmed guide both ways, 15% walked twice (the shared start and finish on paths 2 and 6 in St. Sigmund). Figures are measured on the drawn line (EU-DEM 25 m, 10 m hysteresis): 354 m up and 348 m down, DIN 33466 about 3 h, against the board’s 9.7 km, 380 m and 3:00 h for the untrimmed line. Roads: lanes 2.5 km of 8.2, 31% (Unterhofern lane 1.2 km, Schloss-Schöneck-Straße 440 m, Kahlerweg, Grünbachstraße); the Weiherstraße (SP89, secondary) 210 m by the Issinger Weiher, under the 300 m limit; the rest path and track. OSM sac_scale: hiking or untagged. Between 782 m and 1,042 m; the board recommends every month (it files the walk under winter hiking, but says nothing about the paths being cleared): good in winter by its months. Overlap with live walks: the St. Sigmund – Issinger Weiher walk (kiens-st-sigmund-issinger-weiher, bruneck-2) is 67% on this line, this line 42–46% on it (under the 70% duplicate rule); the Hofern loop (kiens-hofern-rundweg) shares 24–31%. Page re-read 14 December 2026: Stato Aperto, no variant wording or snowshoe mention. Photo-only hold on the backoffice sheet (row 420). No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "St. Sigmund (Gisser Eck) – Friesenbühel – Kiens – Grünbach – Issinger Weiher – Unterhofern – Hitthaler farm – St. Sigmund (Kiens, Pfalzen)",
+      distance: 8.2,
+      elevation: 354,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Gisser Eck in St. Sigmund with a short shared start and finish, as the Tourismusverein Kiens publishes it on Outdooractive (9.7 km, 380 m up and down, 3:00 h). The board’s line walks one stretch near Mühlen about 0.7 km out and straight back; ORMA leaves that doubled stretch out (owner call, 3 Dec 2026), so the walk here is 8.2 km.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Gisser Eck on the edge of St. Sigmund, by the Gisse bus stop (bus 401 Bruneck–Brixen all year; in summer the train to Ehrenburg and the hikers’ bus 426). There is no parking at the start: park in St. Sigmund and walk a few minutes to it.",
+        "sequence": "Follow waymark 2 towards Kiens, up the Kahlerweg and on paths, meadow and forest tracks across the sunny slopes above the Pustertal, past old farms such as the Decker farm and the Friesenbühel, into Kiens. In Kiens follow waymark 1 towards Issing: along the Grünbachstraße and up the path beside the Grünbach to the Issinger Weiher, a short way along the Weiherstraße by the lake, then the Schloss-Schöneck-Straße and a farm track to Unterhofern, past the Neller farm to the Hitthaler farm. At the Hitthaler farm turn back on waymark 6, through the quiet farmland of Unterhofern and down on paths to St. Sigmund. (The board’s own line walks part of the farm track near Mühlen out and back; this walk leaves that out.)",
+        "switches": "Waymark 2 from St. Sigmund via the Friesenbühel to Kiens; waymark 1 up the Grünbach to the Issinger Weiher and on via Unterhofern to the Hitthaler farm; waymark 6 back to St. Sigmund.",
+        "sources": [
+          {
+            "label": "Tourismusverein Kiens, Il sentiero dei masi tra S. Sigismondo e Chienes (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/16419305",
+            "authority": "Tourismusverein Kiens",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo on the path or of a farm on the line (not from the SS49 or the Weiherstraße; no car or dashcam frames)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 9.7 km loop from the Gisser Eck in St. Sigmund, as the Tourismusverein Kiens publishes it on Outdooractive (380 m up and down, 3:00 h, Facile). The board’s own line walks one stretch near Mühlen, between the Schloss-Schöneck-Straße and Unterhofern, about 0.7 km out and straight back on itself; ORMA leaves that doubled stretch out (owner call, 3 Dec 2026), so the stored line is drawn on the OSM ways along the rest of the board’s line, 8.2 km, with the climb (354 m) and time (about 3 h) measured by ORMA.",
+        routeNumbers: "Waymarks 2, 1 and 6: from St. Sigmund to Kiens on 2, on 1 towards Issing past the Issinger Weiher to the Hitthaler farm, and back to St. Sigmund on 6, as the Tourismusverein Kiens describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.4, km 2.5, km 2.5, km 2.9 (OSM nodes 4201498496, 5310541848, 5310541847, 1996639213).",
+        elevation: "Official loop: 9.7 km, 380 m up and down, 3:00 h, between 770 m and 1,040 m (Tourismusverein Kiens, Outdooractive 16419305). Without the 0.7 km stretch the board’s line walks out and back near Mühlen: 8.2 km with 354 m of climb, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverein Kiens, “Il sentiero dei masi tra S. Sigismondo e Chienes” (Outdooractive tour 16419305, with figures, directions and line)",
+          "No dog rule found online for the Gemeinde Kiens or the Gemeinde Pfalzen (their documents list no dog regulation), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 3 Dec 2026): no park, biotope or Natura 2000 site on the line; 6% in a landscape protection zone (rules on building only); 77% in Kiens, 23% in Pfalzen",
+          "Owner call, 3 Dec 2026: build the farm trail with the board line’s 0.7 km out-and-back stretch near Mühlen trimmed, with figures measured on the trimmed line",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About a third of the walk is on quiet lanes (Unterhofern, Kiens, St. Sigmund), and 210 m follow the Weiherstraße by the Issinger Weiher: keep your dog on a short lead there","The paths cross hay meadows and farmyards: keep your dog on the path and away from farm animals"],
+      terrainType: "Meadow and forest paths, farm tracks and quiet lanes",
+      shadeDescription: "Mostly shaded: about four fifths runs under trees as OSM maps them; the meadows around the farms are open and sunny.",
+      terrainDescription: "A gentle loop at 780–1,040 m on the sunny slopes above the Pustertal, through meadows, light woods and old mountain farms whose names tell of crafts and families, by way of Kiens and the Issinger Weiher, a small bathing lake.",
+      waterDescription: "OSM maps drinking fountains in Kiens (km 2.7) and by the Grünbach (km 3.1), and one near the Issinger Weiher; the lake has an inn.",
+      dogNotes: "Kiens and Pfalzen publish no dog rule of their own, so the Italian national rule applies: a lead of at most 1.5 m and a muzzle carried in villages and public places. Keep your dog on the lead in the villages, by the lake and past the farms.",
+      tips: "Start at the Gisser Eck in St. Sigmund, by the bus stop: an 8.2 km loop with 354 m of climb, about 3 h. The board recommends it in every month; in winter the paths are not said to be cleared, so check for snow and ice before you go. The inn at the Issinger Weiher is the halfway stop.",
+      sourceLinks: [
+        { label: "Tourismusverein Kiens, Il sentiero dei masi tra S. Sigismondo e Chienes (Outdooractive)", url: "https://www.outdooractive.com/it/r/16419305" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.808448, lng: 11.811162, label: "Gisser Eck in St. Sigmund, by the Gisse bus stop, the published start" },
+      desc: "A loop from St. Sigmund over the sunny farm slopes to Kiens, up the Grünbach to the Issinger Weiher, and back past the Hitthaler farm: 8.2 km, 354 m of climb, about 3 h."
+    },
+    'antholz-rasun-bagni-di-salomone': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Antholzertal tourism association on Outdooractive: “Passeggiata da Rasun di Sopra lungo il Rio Anterselva fino a Bagni di Salomone”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Rasen-Antholz / Rasun-Anterselva over the whole line (Province of Bolzano municipalities layer); its dog regulation (Gemeinderat 10/2010, Art. 4 and 8) asks for a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs off farmed meadows: lead line. Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope or natural monument on the line (the Rasner Möser biotope lies beside it, not on it); 43 of 49 line points in a landscape protection zone (Landschaftliche Bannzone), which has no dog rule. The page gives the walk one way from Rasun di Sopra to Bagni di Salomone (4.2 km, 21 m up, 0 m down, 1:00 h, Facile) and says the return is on the same way or by bus; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path; the bus is information only, owner rule of 1 December 2026): 8.4 km with 21 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 2 h 05). The page also says the walk can be started from Rasun di Sotto or Anterselva di Sotto in the other direction: other starting points on the same valley path, not a variant of the line. Roads: no tertiary-or-bigger road on the line; about 120 m of residential lane (Rasner Möser, Lackenweg); the page counts 99.7% gravel track. The end at Bagni di Salomone is about 35 m from the Antholzer Talstraße (SS44 Valle d’Anterselva, secondary), not on it. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 1,073 m and 1,094 m in the Antholz valley; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rasun di Sopra (House of Culture) – Rio Anterselva – Bagni di Salomone, Rasen-Antholz / Rasun-Anterselva",
+      distance: 8.4,
+      elevation: 21,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Antholzertal tourism association publishes the walk one way, from Rasun di Sopra to Bagni di Salomone (4.2 km, 21 m up, 1:00 h), with the return on the same way or by bus. ORMA walks it there and back on the same path: 8.4 km with 21 m of climb. The time, about 2 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the Val Pusteria road turn into the Antholz valley and drive to Rasun di Sopra (Oberrasen); park by the House of Culture, the start the board publishes. Bus 431 from Valdaora-Anterselva station or from the Lago di Anterselva stops at Rasun di Sopra.",
+        "sequence": "From the House of Culture take the path along the Rio Anterselva towards Anterselva di Sotto. The gravel track is level and easy, running beside the stream past meadows with views of the mountains around the valley. After a pleasant walk it reaches Bagni di Salomone (Bad Salomonsbrunn), the small old spa just before Anterselva di Sotto, where you can stop for food and drink. Come back the same way along the stream.",
+        "switches": "From the House of Culture onto the track beside the Rio Anterselva towards Anterselva di Sotto; up the valley past the meadows; Bagni di Salomone; back the same way.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Passeggiata da Rasun di Sopra lungo il Rio Anterselva fino a Bagni di Salomone (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810055901",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the stream-side path along the Rio Anterselva, the meadows on the way, or Bad Salomonsbrunn (Bagni di Salomone)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from The car park by the House of Culture (Kulturhaus) in Rasun di Sopra, as the Antholzertal tourism association on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The gravel track along the Rio Anterselva from the House of Culture at Rasun di Sopra to Bagni di Salomone, as the Antholzertal tourism association describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 7318188896, 7318189285).",
+        elevation: "Official one way: 4.2 km, 21 m up and 0 m down, 1:00 h, Facile, between 1,073 m and 1,094 m (Tourismusgenossenschaft Antholzertal, Outdooractive). There and back on the same path: 8.4 km, 21 m up and down; about 2 h 05 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Passeggiata da Rasun di Sopra lungo il Rio Anterselva fino a Bagni di Salomone” (Outdooractive tour 810055901, with figures, directions and line)",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva, Verordnung über die Haltung und Führung von Hunden (Gemeinderat 10/2010, published 25 February 2010), Art. 4 and 8: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs in cemeteries or children’s playgrounds, or on farmed meadows",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line; 43 of 49 points in a landscape protection zone (no dog rule)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The track runs between farmed meadows, where Rasen-Antholz does not allow dogs: keep your dog on the lead and on the track","Cyclists and walkers share the valley track: keep your dog close and on a short lead when they pass","Bagni di Salomone lies close to the valley road: keep your dog on a short lead near the end"],
+      terrainType: "Level gravel track beside a stream",
+      shadeDescription: "Mostly open, across the meadows of the valley floor, with a few trees along the stream.",
+      terrainDescription: "A relaxing, almost level walk in the Antholz valley, on a gravel track beside the Rio Anterselva. The stream runs alongside, the meadows open on either side and the mountains rise all round, until the walk reaches the small, quiet spa of Bagni di Salomone, an old bathing place just before Anterselva di Sotto. Best early in the morning or late in the afternoon, the board says.",
+      waterDescription: "The Rio Anterselva runs beside the track the whole way; no drinking fountain is mapped (OSM). Bagni di Salomone serves food and drink, and Anterselva di Sotto is about 500 m further on. Bring water for your dog on warm days.",
+      dogNotes: "Rasen-Antholz asks for a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs off farmed meadows: keep your dog on the lead and on the track.",
+      tips: "Park by the House of Culture in Rasun di Sopra, or come by bus 431: 8.4 km there and back on the level, about 2 hours by ORMA’s estimate. If you only want to walk one way, bus 431 runs back along the valley from near Bagni di Salomone.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Passeggiata da Rasun di Sopra lungo il Rio Anterselva fino a Bagni di Salomone (Outdooractive)", url: "https://www.outdooractive.com/it/r/810055901" },
+        { label: "Gemeinde Rasen-Antholz, dog regulation (Verordnung über die Haltung und Führung von Hunden)", url: "https://www.gemeinde.rasenantholz.bz.it/it/Argomenti/Animale_domestico/Segreteria-_Ordinanza_sul_regolamento_della_tenuta_dei_cani_1" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.790936, lng: 12.057827, label: "The car park by the House of Culture (Kulturhaus) in Rasun di Sopra, the published start" },
+      desc: "An almost level walk from Rasun di Sopra up the Antholz valley beside the Rio Anterselva, past meadows, to the old spa of Bagni di Salomone, and back the same way: 8.4 km, 21 m of climb, about 2 h."
+    },
+    'antholz-rasun-di-sotto-goste': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Antholzertal tourism association on Outdooractive: “Passeggiata alla “Goste” (Valdaora di Sopra)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Rasen-Antholz / Rasun-Anterselva (41 of 54 line points) and Olang / Valdaora at the Goste (13 of 54), from the Province of Bolzano municipalities layer. Rasen-Antholz (Gemeinderat 10/2010, Art. 4 and 8) and Olang (Gemeinderat Nr. 11/2010, amended 2026, Art. 4 and 8) both ask for a lead of at most 1.5 m on all public ground and a muzzle carried, and keep dogs off farmed meadows: lead line. Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope or natural monument; 18 of 54 line points in landscape protection zones, which have no dog rule. The page gives the walk one way from Rasun di Sotto to the Goste (2 km, 81 m up, 6 m down, 0:45 h, Facile) and says the return is on the same way; ORMA walks it there and back (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 4 km with 87 m of climb (81 + 6), time measured (EU-DEM 25 m, DIN 33466: about 1 h 10). Roads: no tertiary-or-bigger road; quiet lanes about 27% of the line (Via Goste about 380 m and Mooszäune about 140 m, unclassified), the rest forest road. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line. Between 1,018 m and 1,099 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rasun di Sotto (Joggila Stöckl) – edge of the wood – Goste, Valdaora di Sopra (Rasen-Antholz and Olang)",
+      distance: 4,
+      elevation: 87,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Antholzertal tourism association publishes the walk one way, from Rasun di Sotto to the Goste (2 km, 81 m up, 0:45 h), and says the return is on the same way. ORMA walks it there and back on the same path: 4 km with 87 m of climb. The time, about 1 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "From the Val Pusteria road turn into the Antholz valley and drive to Rasun di Sotto (Niederrasen); park at the recreation park, as the board suggests, and walk to the Joggila Stöckl chapel, the published start. Bus 431 stops at “Rasun di Sotto, Hinteraue”.",
+        "sequence": "From the Joggila Stöckl chapel follow path 23, which first runs comfortably between meadows and fields to the edge of the wood. There the path becomes a well-kept forest road that climbs gently through a quiet wood, with several views over the Antholz valley and the mountains around it. Keep on path 23 to the Goste above Valdaora di Sopra, with a fine view of the Dolomites. Come back the same way to Rasun di Sotto.",
+        "switches": "Path 23 from the Joggila Stöckl chapel across the fields; the forest road from the edge of the wood; the Goste above Valdaora di Sopra; back the same way.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Passeggiata alla “Goste” (Valdaora di Sopra) (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17276230",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the gravel road along the edge of the woods, or the Goste at Valdaora di Sopra): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from The Joggila Stöckl chapel at Rasun di Sotto, as the Antholzertal tourism association on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 23 from the Joggila Stöckl chapel at Rasun di Sotto across the fields and up the forest road to the Goste above Valdaora di Sopra, as the Antholzertal tourism association describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2 km, 81 m up and 6 m down, 0:45 h, Facile, between 1,018 m and 1,099 m (Tourismusgenossenschaft Antholzertal, Outdooractive). There and back on the same path: 4 km, 87 m up and down; about 1 h 10 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Passeggiata alla “Goste” (Valdaora di Sopra)” (Outdooractive tour 17276230, with figures, directions and line)",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva, Verordnung über die Haltung und Führung von Hunden (Gemeinderat 10/2010, published 25 February 2010), Art. 4 and 8: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs in cemeteries or children’s playgrounds, or on farmed meadows",
+          "Gemeinde Olang / Comune di Valdaora, Verordnung betreffend die Haltung von Hunden und anderen Tieren (Gemeinderat Nr. 11, 25.02.2010, amended Nr. 5, 23.02.2026), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds and parks, or on farmed meadows and fields in the growing season",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line; 18 of 54 points in landscape protection zones (no dog rule)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first stretch crosses farmed fields, where dogs are not allowed: keep your dog on the lead and on the path","About a quarter of the walk is on quiet lanes at Rasun di Sotto and the Goste: keep your dog on a short lead there"],
+      terrainType: "Field path, forest road and quiet lanes",
+      shadeDescription: "Open across the fields at the start; shaded along the forest road at the edge of the wood.",
+      terrainDescription: "An easy, quiet walk from Rasun di Sotto along the edge of the woods of the Antholz valley. Fields and meadows give way to a comfortable forest road that climbs gently through a still wood, with repeated views over the valley and its mountains, to the Goste above Valdaora di Sopra and its wide view of the Dolomites. Pleasant even on warm days, thanks to the wood.",
+      waterDescription: "No drinking water is mapped on the way (OSM); the Hotel Brötz is listed by the board as a place to eat. Bring water for your dog.",
+      dogNotes: "Rasen-Antholz and Olang both ask for a lead of at most 1.5 m on all public ground and a muzzle carried, and keep dogs off farmed meadows and fields: keep your dog on the lead and on the path.",
+      tips: "Park at the recreation park in Rasun di Sotto and walk to the Joggila Stöckl chapel: 4 km there and back with 87 m of climb, about 1 h 10 by ORMA’s estimate. A short walk for a quiet morning or evening.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Passeggiata alla “Goste” (Valdaora di Sopra) (Outdooractive)", url: "https://www.outdooractive.com/it/r/17276230" },
+        { label: "Gemeinde Rasen-Antholz, dog regulation (Verordnung über die Haltung und Führung von Hunden)", url: "https://www.gemeinde.rasenantholz.bz.it/it/Argomenti/Animale_domestico/Segreteria-_Ordinanza_sul_regolamento_della_tenuta_dei_cani_1" },
+        { label: "Gemeinde Olang, dog regulation (2010, amended 2026)", url: "https://www.gemeinde.olang.bz.it/system/web/GetDocument.ashx?cts=1792490199&fileId=179640" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.777834, lng: 12.048068, label: "The Joggila Stöckl chapel at Rasun di Sotto, the published start" },
+      desc: "A short, easy walk from Rasun di Sotto across the fields and up a forest road along the edge of the wood to the Goste above Valdaora di Sopra, facing the Dolomites, and back the same way: 4 km, 87 m of climb, about 1 h 10."
+    },
+    'antholz-lutterkopf-durakopf': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Antholzertal tourism association on Outdooractive: “Escursione circolare: Lutterkopf – Durakopf”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Welsberg-Taisten / Monguelfo-Tesido for most of the loop (347 of 434 line points: the Lutterkopf–Durakopf ridge and the Malga di Tesido) and Rasen-Antholz / Rasun-Anterselva at the start (87 of 434), from the Province of Bolzano municipalities layer. Both communes ask for a lead of at most 1.5 m on all public land and a muzzle carried and keep dogs off farmed meadows (Welsberg-Taisten Verordnung 2008/2015, Art. 4 and 8; Rasen-Antholz Gemeinderat 10/2010, Art. 4 and 8): lead line. Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope, natural monument or landscape protection zone on the line. The page gives a loop of 11.2 km, 652 m up and down, 4:09 h, Media, on paths 20, 31, 38 and 38A; ORMA uses the board’s figures. No lift: the Mudler and Malga di Tesido are inns on the way. Roads: none tertiary or bigger; about 80 m of service road; path about 5.6 km and forest track about 5.4 km. OSM sac_scale mountain_hiking (T2) on about 4.9 km of the 11.2 km (the paths up to the Lutterkopf, along the ridge and down from the Durakopf), hiking on about 0.6 km, untagged elsewhere: caution line. No other ORMA walk on the line. Between 1,620 m and 2,272 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Car park below the Oberstallerhof (Rasun di Sopra) – Mudlerhof – Lutterkopf – Durakopf – Malga di Tesido – Mudlerhof (Rasen-Antholz and Welsberg-Taisten)",
+      distance: 11.2,
+      elevation: 652,
+      hours: '4.15',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the car park below the Oberstallerhof over the Lutterkopf and the Durakopf and back by the Malga di Tesido, as the Antholzertal tourism association publishes it: 11.2 km with 652 m of climb, 4:09 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "From the Val Pusteria road turn into the Antholz valley and drive to Rasun di Sopra (Oberrasen). By the church turn right and drive up to the car park just before the Oberstallerhof, the start the board publishes. Bus 431 stops at Rasun di Sopra; from there walk up to the start.",
+        "sequence": "From the car park follow path 20 through the shady wood to the Mudler mountain inn. From the Mudlerhof carry on along path 31 towards the Lutterkopf: after the climb through the wood the ground opens near the summit, with a splendid view of the mountains all round. From the Lutterkopf follow the panoramic ridge to the Durakopf, the finest stretch of the walk. From the Durakopf go down path 38 to the Malga di Tesido. Then follow forest road 38A back to the Mudlerhof, and path 20 down to the car park.",
+        "switches": "Path 20 from the car park to the Mudlerhof; path 31 up to the Lutterkopf; the ridge to the Durakopf; path 38 down to the Malga di Tesido; forest road 38A back to the Mudlerhof; path 20 down to the start.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Escursione circolare: Lutterkopf – Durakopf (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/810810136",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop, the Mudler mountain restaurant, or the Lutterkopf or Durakopf summit): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.2 km from The car park just below the Oberstallerhof above Rasun di Sopra, as the Antholzertal tourism association on Outdooractive publishes it; the stored line is drawn on 20 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 20 and 31 from the car park below the Oberstallerhof by the Mudlerhof to the Lutterkopf, the ridge to the Durakopf, path 38 down to the Malga di Tesido, forest road 38A back to the Mudlerhof and path 20 to the start, as the Antholzertal tourism association describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 8.8, km 9 (OSM nodes 13064202859, 1843785881).",
+        elevation: "Official: 11.2 km loop, 652 m up and down, 4:09 h, Media, between 1,620 m and 2,272 m (Tourismusgenossenschaft Antholzertal, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Escursione circolare: Lutterkopf – Durakopf” (Outdooractive tour 810810136, with figures, directions and line)",
+          "Gemeinde Welsberg-Taisten / Comune di Monguelfo-Tesido, Verordnung über die Haltung und das Führen von Hunden (2008, amended 2015), Art. 4 and 8: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs on farmed meadows from 1 March to 31 October",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva, Verordnung über die Haltung und Führung von Hunden (Gemeinderat 10/2010, published 25 February 2010), Art. 4 and 8: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs in cemeteries or children’s playgrounds, or on farmed meadows",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.9 km of the loop, up to the Lutterkopf, along the ridge to the Durakopf and down to the Malga di Tesido, is a mountain path (graded T2), steep and narrow in places: wear proper boots and keep your dog close","The ridge between the Lutterkopf and the Durakopf is open, above the tree line: carry water and sun cover for your dog, and turn back if a storm builds","Cattle graze around the Malga di Tesido in summer: keep your dog on a short lead near the herd and away from calves"],
+      terrainType: "Mountain paths, a grassy ridge and forest roads",
+      shadeDescription: "Shaded in the woods below the Mudlerhof and on the way up; open on the ridge between the Lutterkopf and the Durakopf and on the pastures of the Malga di Tesido.",
+      terrainDescription: "A varied, panoramic loop above the Antholz valley. The path climbs through shady woods to the Mudler mountain inn and on to the Lutterkopf, where the ground opens onto a wide view; then a panoramic ridge runs to the Durakopf, with the Antholz valley, the Val Pusteria and the Dolomites spread out below. The descent passes the Malga di Tesido before a pleasant forest road leads back. Best on a clear day, the board says.",
+      waterDescription: "No drinking water is mapped on the paths (OSM). The Mudler mountain inn and the Malga di Tesido serve food and drink in season. Carry water for you and your dog, above all for the open ridge.",
+      dogNotes: "Welsberg-Taisten and Rasen-Antholz both ask for a lead of at most 1.5 m on all public land and a muzzle carried, and keep dogs off farmed meadows: keep your dog on the lead for the whole loop, and on a short one near the cattle at the Malga di Tesido.",
+      tips: "Drive up from the church at Rasun di Sopra to the car park below the Oberstallerhof: an 11.2 km loop with 652 m of climb, 4 h 10 as the board lists it. Go on a clear day for the view from the ridge, and stop at the Mudler or the Malga di Tesido on the way.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Escursione circolare: Lutterkopf – Durakopf (Outdooractive)", url: "https://www.outdooractive.com/it/r/810810136" },
+        { label: "Gemeinde Welsberg-Taisten, dog regulation", url: "https://www.comune.monguelfo-tesido.bz.it/it/Amministrazione/Documenti_e_dati/Regolamento_-_detenzione_e_conduzione_dei_cani" },
+        { label: "Gemeinde Rasen-Antholz, dog regulation (Verordnung über die Haltung und Führung von Hunden)", url: "https://www.gemeinde.rasenantholz.bz.it/it/Argomenti/Animale_domestico/Segreteria-_Ordinanza_sul_regolamento_della_tenuta_dei_cani_1" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.783798, lng: 12.086999, label: "The car park just below the Oberstallerhof above Rasun di Sopra, the published start" },
+      desc: "A panoramic loop above Rasun di Sopra: through the woods to the Mudler inn, over the Lutterkopf and along the ridge to the Durakopf with wide views of the Dolomites, and down by the Malga di Tesido: 11.2 km, 652 m of climb, 4 h 10."
+    },
+    'antholz-rovina-altrasen': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Antholzertal tourism association on Outdooractive: “Giro delle rovine a Rasun di Sotto”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rasen-Antholz / Rasun-Anterselva over the whole line (Province of Bolzano municipalities layer); its dog regulation (Gemeinderat 10/2010, Art. 4 and 8) asks for a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs out of cemeteries and off farmed meadows: lead line (the walk starts at the cemetery car park and does not go into the cemetery). Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope or natural monument; 16 of 295 line points in landscape protection zones, which have no dog rule. The page gives a loop of 4.4 km, 390 m up and down, 2:00 h, Media, by the Altrasen ruin and the Obergoste farms; ORMA uses the board’s figures. Nature walk: the line leaves the village at once, and path (2.4 km) and forest or farm track (1.4 km) make up most of it; the ruin is a stop on the way. Roads: no tertiary-or-bigger road; quiet lanes about 12% (about 400 m of unclassified lane on path 20 at the start and about 150 m residential at the Botenplatz). OSM sac_scale not set; Media on the page, which says the path to the ruin is steep in places: caution line. No other ORMA walk on the line. Between 1,029 m and 1,411 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rasun di Sotto cemetery – Altrasen ruin – Obergoste farms – Rasun di Sotto, Rasen-Antholz / Rasun-Anterselva",
+      distance: 4.4,
+      elevation: 390,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the cemetery at Rasun di Sotto by the Altrasen ruin and the Obergoste farms, as the Antholzertal tourism association publishes it: 4.4 km with 390 m of climb, 2:00 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "From the Val Pusteria road turn into the Antholz valley and drive to Rasun di Sotto (Niederrasen); park by the cemetery, the start the board publishes. Bus 431 from Valdaora-Anterselva station or from the Lago di Anterselva stops at Rasun di Sotto.",
+        "sequence": "From the cemetery follow path 20 along the paved lane towards the Oberstall farms. After about 500 m a narrow path branches off on the right to the Altrasen ruin: it climbs through the wood, steeply in places, to the ruins of the old castle, once the seat of justice of the Val Pusteria. From the ruin carry on uphill to the Obergoste farms. Among the farms the footpath turns downhill and leads through the farmland back to Rasun di Sotto and the cemetery.",
+        "switches": "Path 20 on the lane from the cemetery towards the Oberstall farms; right after about 500 m onto the narrow path up to the Altrasen ruin; on uphill to the Obergoste farms; down through the farmland to Rasun di Sotto and the cemetery.",
+        "sources": [
+          {
+            "label": "Tourismusgenossenschaft Antholzertal, Giro delle rovine a Rasun di Sotto (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/812078142",
+            "authority": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop, or the Altrasen castle ruin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.4 km from The cemetery at Rasun di Sotto, as the Antholzertal tourism association on Outdooractive publishes it; the stored line is drawn on 9 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 20 from the cemetery at Rasun di Sotto towards the Oberstall farms, the narrow path up to the Altrasen ruin, on to the Obergoste farms and down through the farmland to the start, as the Antholzertal tourism association describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 13063122189).",
+        elevation: "Official: 4.4 km loop, 390 m up and down, 2:00 h, Media, between 1,029 m and 1,411 m (Tourismusgenossenschaft Antholzertal, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusgenossenschaft Antholzertal, “Giro delle rovine a Rasun di Sotto” (Outdooractive tour 812078142, with figures, directions and line)",
+          "Gemeinde Rasen-Antholz / Comune di Rasun-Anterselva, Verordnung über die Haltung und Führung von Hunden (Gemeinderat 10/2010, published 25 February 2010), Art. 4 and 8: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs in cemeteries or children’s playgrounds, or on farmed meadows",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line; 16 of 295 points in landscape protection zones (no dog rule)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The narrow path up to the Altrasen ruin is steep in places, as the board warns: wear proper shoes and keep your dog close","The loop passes working farms at Obergoste and farmed meadows, where dogs are not allowed: keep your dog on the lead and on the path","The first stretch follows a paved lane open to local traffic: keep your dog on a short lead there"],
+      terrainType: "Woodland paths, farm tracks and a short lane",
+      shadeDescription: "Mostly shaded in the wood up to the ruin; open among the Obergoste farms and the meadows on the way down.",
+      terrainDescription: "A short but steady loop above Rasun di Sotto that brings together woods, views and history. A narrow path climbs through the forest to the ruin of Altrasen castle, once the seat of justice of the Val Pusteria, worth a short stop; the way then climbs on to the farms of Obergoste and comes back down through the rural landscape to the village.",
+      waterDescription: "No drinking water is mapped on the loop (OSM). Rasun di Sotto has fountains and inns. Bring water for your dog for the climb.",
+      dogNotes: "Rasen-Antholz asks for a lead of at most 1.5 m on all public land and a muzzle carried, keeps dogs out of cemeteries and off farmed meadows: keep your dog on the lead for the whole loop, and stay outside the cemetery at the start.",
+      tips: "Park by the cemetery at Rasun di Sotto: a 4.4 km loop with 390 m of climb, 2 hours as the board lists it. Take a short break at the Altrasen ruin, as the board suggests.",
+      sourceLinks: [
+        { label: "Tourismusgenossenschaft Antholzertal, Giro delle rovine a Rasun di Sotto (Outdooractive)", url: "https://www.outdooractive.com/it/r/812078142" },
+        { label: "Gemeinde Rasen-Antholz, dog regulation (Verordnung über die Haltung und Führung von Hunden)", url: "https://www.gemeinde.rasenantholz.bz.it/it/Argomenti/Animale_domestico/Segreteria-_Ordinanza_sul_regolamento_della_tenuta_dei_cani_1" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.778217, lng: 12.051274, label: "The cemetery at Rasun di Sotto, the published start" },
+      desc: "A woodland loop above Rasun di Sotto, up a steep path to the ruin of Altrasen castle, on to the Obergoste farms and back down through the farmland: 4.4 km, 390 m of climb, 2 h."
+    },
+    'eggental-cinema-steineggerhof': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Eggental – Val d’Ega on Outdooractive: “Cinema di Montagna in Val d’Ega – Steineggerhof”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Karneid / Cornedo all’Isarco (dog regulation in force 13 Sep 2015, Art. 4 and 8: lead of at most 1.5 m on all public ground, muzzle carried, no dogs on farmed meadows). Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope or natural monument; the line touches a landscape protection strip (Landschaftliche Bannzone, PPC-21023), which has rules on building only. The page gives a 5 km loop, 221 m up and down, 1:28 h, Facile, on paths 2, 7, 8, 8A, 6 and 2B; ORMA uses the board’s figures (measured on the board’s line: 4.97 km, 205 m, EU-DEM 25 m). Roads (OSM on the board’s line): quiet lanes 1.7 km, 35% (Weinberg, Bühlweg, Peter-Anich-Weg and the Kummer farm road), and about 100 m on the Hauptstraße (tertiary), under the 300 m limit; the rest path and track (61%). Leaves the village on lanes and is then mostly on woodland and meadow paths: within the nature rule. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line (the winter Astrovillaggio loop from the same square, 78% on this line, was left out as its duplicate; the register Kreuzweg from Steinegg shares none of it). Between 804 m and 981 m; the board recommends March to October. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Steinegg (Collepietra) village square – Spitzköfele – Kummer farm – Steineggerhof mountain cinema – Pstosser Bühl – Steinegg (Karneid)",
+      distance: 5,
+      elevation: 221,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the village square of Steinegg, as Eggental – Val d’Ega publishes it: 5 km with 221 m of climb, 1:28 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start on the village square of Steinegg (Collepietra), next to the Lex Market, the start Eggental – Val d’Ega publishes. Park at the village-square car park by the main road, opposite the Café Christl; buses stop at Collepietra, Paese (line 182 from Bolzano).",
+        "sequence": "Follow the signs for paths 2, 7 and 8. At first the way crosses a residential area, then goes on along paths through woods and meadows. Follow path 8 to the fork with path 8A, which leads to the Spitzköfele, a quiet viewpoint with a bench and a picnic table, looking over Steinegg, the Schlern and the Ritten plateau. From there go on gently uphill, turn left onto path 6 and go down to the Kummer farm. Follow the farm’s private road back to the main road, turn right along it for a short stretch, cross by the “Zum Weißen Bild” chapel and climb path 2B to the Hotel Steineggerhof. Behind the hotel path 2B leads straight to the Steineggerhof mountain cinema, whose wooden seats look over the Ritten, the Eisack valley, the Schlern, the Tschafon and the Rosengarten. Carry on along path 2B past the open-air astronomy exhibition and the forest playground on the Pstosser Bühl, and down into the village to the start.",
+        "switches": "Paths 2, 7 and 8 out of the village; path 8 to the fork with 8A and the Spitzköfele; left onto path 6 down to the Kummer farm; the farm road to the main road, right for a short stretch and across by the “Zum Weißen Bild” chapel; path 2B up to the Steineggerhof and its mountain cinema; path 2B over the Pstosser Bühl back to the village square.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Cinema di Montagna in Val d’Ega – Steineggerhof (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/801193037",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop, the Spitzköfele viewpoint bench, or the mountain cinema seats at the Steineggerhof): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5 km from The village square of Steinegg (Collepietra), by the Lex Market, as Eggental – Val d’Ega on Outdooractive publishes it; the stored line is drawn on 23 OSM ways along the published line, 4.8 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Paths 2, 7 and 8 from the village square, 8A to the Spitzköfele, 6 down to the Kummer farm, then 2B by the Steineggerhof mountain cinema and the Pstosser Bühl back to Steinegg, as Eggental – Val d’Ega describes them.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 2584241667).",
+        elevation: "Official: 5 km, 221 m up and 221 m down, 1:28 h, Facile, between 804 m and 981 m (Eggental – Val d’Ega, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Cinema di Montagna in Val d’Ega – Steineggerhof” (Outdooractive tour 801193037, with figures, directions and line)",
+          "Gemeinde Karneid / Comune di Cornedo all’Isarco, Verordnung über die Haltung und Führung von Hunden (in force 13 Sep 2015): Art. 4, a lead of at most 1.5 m on all public ground and a muzzle carried; Art. 8, no dogs on farmed meadows and fields, no bathing in fountains or troughs; Art. 12, it applies outside built-up areas too",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line; a landscape protection strip (PPC-21023) with rules on building only",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the loop is on quiet village lanes, and a short stretch follows the main road through Steinegg before the crossing at the “Zum Weißen Bild” chapel: keep your dog on a short lead there","The paths pass farmed meadows, where Karneid does not allow dogs: keep your dog on the path"],
+      terrainType: "Woodland and meadow paths, forest tracks and quiet lanes",
+      shadeDescription: "Partly shaded in the woods of the Spitzköfele and the Pstosser Bühl; the lanes and meadows around the village are open and sunny.",
+      terrainDescription: "A varied family loop around Steinegg with some special viewpoints. Early on the Spitzköfele, a quiet lookout with a bench, looks over the village, the Schlern and the Ritten plateau. Further on the Steineggerhof mountain cinema sets wooden chairs in a stylised film frame facing the Schlern and the Rosengarten, with the Steinegg earth pyramids in sight, before an open-air astronomy exhibition and a forest playground on the Pstosser Bühl.",
+      waterDescription: "No drinking water is mapped on the paths (OSM); Steinegg has cafés and a shop at the start. Bring water for your dog.",
+      dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground, in the village and outside it, and a muzzle carried; dogs are not allowed on farmed meadows and fields: keep your dog on the path.",
+      tips: "Park on the village square of Steinegg, opposite the Café Christl: a 5 km loop with 221 m of climb, about 1 h 30 as the board lists it. Go on a clear day for the view from the mountain cinema; the board recommends March to October.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Cinema di Montagna in Val d’Ega – Steineggerhof (Outdooractive)", url: "https://www.outdooractive.com/it/r/801193037" },
+        { label: "Gemeinde Karneid, dog regulation", url: "https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.484143, lng: 11.456158, label: "The village square of Steinegg (Collepietra), by the Lex Market, the published start" },
+      desc: "A family loop from Steinegg through woods and meadows to the Spitzköfele viewpoint and the Steineggerhof mountain cinema, facing the Schlern and the Rosengarten, and back over the Pstosser Bühl: 5 km, 221 m of climb, about 1 h 30."
+    },
+    'eggental-prati-frin-winter': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione invernale ai prati Frin a Carezza”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Welschnofen / Nova Levante (dog regulation GR Nr. 73, 19.12.2023, Art. 4 and 8: lead of at most 1.5 m on all public ground, muzzle carried, no dogs on farmed meadows). Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope, natural monument or protected landscape area on the line. Winter rules: the board calls the way “un sentiero ben preparato” and marks it cleared (“Percorso sgomberato”); no snowshoe mention; its equipment line asks for good winter boots and, if needed, spikes. The start is the valley station of the Tschein chairlift by the Hotel Moseralm; the lift is not used. There and back on the same path: the board’s own line goes up to the top of the Frin meadows and back, and its 4 km already includes the return (141 m up and down; no doubling; measured on the board’s line 3.96 km, 123 m). Roads (OSM on the board’s line): forest road 3 km, path 0.6 km, 180 m of the quiet Schönblickweg lane at the start; no main road. No downhill run on or beside the line; it crosses the Carezza cross-country tracks twice (OSM, 14 Dec 2026), and no stretch runs along one. OSM sac_scale not set; Facile on the page. No other ORMA walk on the line (the live Carezza walks to the Frommer Alm and the Häusler Sam take other paths). Between 1,568 m and 1,709 m; the board recommends November to April. Year-round under the owner’s rule of 4 Dec 2026 (winter walks that work without snow): its summer months come from the board’s summer family loop from the Hotel Moseralm to the Frin meadows (OA 18403082, 99% of this line, May to November). No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tschein chairlift valley station (Hotel Moseralm) – path 16 – Frin meadows, Carezza (Welschnofen / Nova Levante)",
+      distance: 4,
+      elevation: 141,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same prepared path, as Eggental – Val d’Ega draws it: up path 16 to the top of the Frin meadows and back to the Hotel Moseralm (4 km in all, 1:10 h).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the valley station of the Tschein chairlift by the Hotel Moseralm at Carezza, where the board says to park (Tschein chairlift car park); the lift is not used. By bus: line 180 to the Lago di Carezza stop, then about 30 minutes on foot over the suspension bridge and along paths 6 and 16.",
+        "sequence": "From the valley station of the Tschein chairlift, by the Hotel Moseralm, follow path 16 up to the Frin meadows. The way is a well-prepared forest road that passes a few traditional private alpine huts, with the Rosengarten and the Latemar in view. At the top of the Frin meadows a bench invites you to stop. Come back the same way.",
+        "switches": "Path 16 from the Tschein valley station by the Hotel Moseralm; up the prepared forest road past the private huts; the bench at the top of the Frin meadows; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione invernale ai prati Frin a Carezza (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/35328781",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of path 16 from the Moseralm, or of the bench at the top of the Frin meadows (taken in winter if possible)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The valley station of the Tschein chairlift by the Hotel Moseralm at Carezza, as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 16 from the valley station of the Tschein chairlift by the Hotel Moseralm to the top of the Frin meadows, as Eggental – Val d’Ega describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4 km there and back, 141 m up and down, 1:10 h, Facile, between 1,568 m and 1,709 m (Eggental – Val d’Ega on Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione invernale ai prati Frin a Carezza” (Outdooractive tour 35328781, with figures, directions and line)",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope, natural monument or protected landscape area on the line",
+          "OpenStreetMap piste and lift ways around the line (14 Dec 2026): no downhill run within 25 m; two crossings of the Carezza cross-country tracks; the Tschein chairlift is not used",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes","The way crosses the Carezza cross-country ski tracks twice: keep your dog on a short lead and off the tracks","Welschnofen requires a lead of at most 1.5 m and keeps dogs off farmed meadows: keep your dog on the path, also across the Frin meadows in summer"],
+      terrainType: "A prepared forest road and path",
+      shadeDescription: "Partly in the spruce woods above Carezza; the Frin meadows at the top are wide and open.",
+      terrainDescription: "A short, easy winter walk to the Frin meadows above Carezza, a hidden gem known for their wide open spaces and quiet. The well-prepared path climbs gently through the snowy landscape past a few traditional private alpine huts, with the Rosengarten and the Latemar in white behind, to a bench at the top of the meadows. Suits beginners and seasoned walkers alike.",
+      waterDescription: "No drinking water is mapped on the path (OSM), and there is no hut on the way; the Hotel Moseralm is at the start. Bring water for your dog.",
+      dogNotes: "Welschnofen requires a lead of at most 1.5 m on all public ground and a muzzle carried, and keeps dogs off farmed meadows and fields: keep your dog on the path.",
+      tips: "Park at the Tschein chairlift by the Hotel Moseralm: 4 km there and back with 141 m of climb, 1 h 10 as the board lists it. Wear good winter boots and take spikes for icy patches. In summer the same forest road is the start of the board’s family loop to the Frin meadows.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione invernale ai prati Frin a Carezza (Outdooractive)", url: "https://www.outdooractive.com/it/r/35328781" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "Eggental – Val d’Ega, Escursione circolare per famiglie dall’hotel Moseralm ai prati Frin (Outdooractive, the summer walk on the same forest road)", url: "https://www.outdooractive.com/it/r/18403082" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.421567, lng: 11.586425, label: "The valley station of the Tschein chairlift by the Hotel Moseralm at Carezza, the published start" },
+      desc: "A short winter walk from the Hotel Moseralm at Carezza up a well-prepared forest road to the bench at the top of the Frin meadows, facing the Rosengarten and the Latemar, and back the same way: 4 km, 141 m of climb, 1 h 10."
+    },
+    'eggental-obergummer-schillerhof-winter': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Eggental – Val d’Ega on Outdooractive: “Escursione invernale a San Valentino di Sopra”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Karneid / Cornedo all’Isarco at the start (dog regulation in force 13 Sep 2015, Art. 4 and 8: lead of at most 1.5 m on all public ground, muzzle carried, no dogs on farmed meadows) and Welschnofen / Nova Levante towards the Schillerhof (regulation GR Nr. 73, 19.12.2023, Art. 4 and 8: the same lead, muzzle and meadow rules). Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, natural monument or protected landscape area; the line passes the small Jaitermoor biotope (a protected mire, 0.7 ha), whose rules protect the mire and set no dog rule for the path. Winter rules: the board calls the way “ben preparato”; no snowshoe mention; its safety note warns that some stretches can be very icy. There and back on the same path: the directions go on path 1 to the Schillerhof and back the same way, and the board’s line and its 11.9 km already include the return (360 m up and down; no doubling). The page notes that the Schillerhof is closed for good: the walk keeps its published end point, with no food or drink there. ORMA uses the board’s figures (measured on the board’s line: 11.84 km; EU-DEM gives about 490 m of up and down over the rolling forest road, more than the board’s 360 m, the kind of gap DEM noise gives on a long forest road; the length matches). Roads (OSM on the board’s line): forest road 10.6 km (90%), 1.2 km in all on the quiet Obergummer lane at the start (10%); no main road. No ski run or cross-country track mapped on or beside the line. OSM sac_scale not set; Media on the page. No other ORMA walk on the line (the winter walk to the San Valentino observatory stays in the village). Between 1,361 m and 1,566 m; the board recommends November to February. Winter-only: the board has no summer page for path 1 to the Schillerhof (the hut is closed), so there are no summer months on record. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lärchenwald inn car park, San Valentino di Sopra (Obergummer) – path 1 – Schillerhof (Karneid and Welschnofen)",
+      distance: 11.9,
+      elevation: 360,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same prepared path, as Eggental – Val d’Ega draws it: about 6 km along path 1 to the Schillerhof and back (11.9 km in all, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the public car park beside the Lärchenwald inn at San Valentino di Sopra (Obergummer), at about 1,400 m, the start Eggental – Val d’Ega publishes. By bus: line 182 or 187 to the San Valentino di Sopra stop, then a short walk to the inn.",
+        "sequence": "From the car park by the Lärchenwald inn follow path 1 towards the Schillerhof. The well-prepared way runs through a quiet, snowy landscape with gentle climbs and level stretches, with wide views of the winter mountains, and reaches the Schillerhof at about 1,570 m after roughly 6 km. The Schillerhof is closed for good, so there is no stop for food there. Come back the same way.",
+        "switches": "Path 1 from the car park by the Lärchenwald inn; along the prepared forest road, gently up and level in turn; the Schillerhof after about 6 km; back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Escursione invernale a San Valentino di Sopra (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/55782928",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the prepared path on the line, or of the Schillerhof (taken in winter if possible)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 11.9 km from The public car park by the Lärchenwald inn at San Valentino di Sopra (Obergummer), as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 1 from the car park by the Lärchenwald inn at San Valentino di Sopra to the Schillerhof, as Eggental – Val d’Ega describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 4.8 (OSM nodes 4475036591).",
+        elevation: "Official: 11.9 km there and back, 360 m up and down, 3:30 h, Media, between 1,361 m and 1,566 m (Eggental – Val d’Ega on Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Escursione invernale a San Valentino di Sopra” (Outdooractive tour 55782928, with figures, directions and line)",
+          "Gemeinde Karneid / Comune di Cornedo all’Isarco, Verordnung über die Haltung und Führung von Hunden (in force 13 Sep 2015): Art. 4, a lead of at most 1.5 m on all public ground and a muzzle carried; Art. 8, no dogs on farmed meadows and fields, no bathing in fountains or troughs; Art. 12, it applies outside built-up areas too",
+          "Gemeinde Welschnofen / Comune di Nova Levante, Verordnung über die Haltung und Führung von Hunden (Gemeinderatsbeschluss Nr. 73, 19.12.2023), Art. 4 and 8: a lead of at most 1.5 m on all public ground and a muzzle carried; no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, on farmed land such as meadows and fields, or in tended public green spaces and flower beds",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, natural monument or protected landscape area on the line; it passes the Jaitermoor biotope (protected mire), with no dog rule for the path",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board warns that some stretches can be very icy in winter: wear good winter boots, take spikes and keep your dog close on the icy parts","The Schillerhof at the far end is closed for good: carry food and water for you and your dog for the whole 11.9 km","A long walk for a short winter day: start early and be back before dark","Karneid and Welschnofen require a lead of at most 1.5 m and keep dogs off farmed meadows: keep your dog on the prepared path"],
+      terrainType: "A prepared winter path on a forest road",
+      shadeDescription: "Mostly in the woods above San Valentino, with open stretches and views across the winter mountains.",
+      terrainDescription: "A long, easy-to-moderate winter walk from the quiet hamlet of San Valentino di Sopra, at 1,400 m, on a well-prepared forest road through a peaceful snowy landscape. Gentle climbs alternate with level stretches, with fine views of the winter mountains, as far as the Schillerhof at about 1,570 m. Good for families and walkers of all ages who like a long, unhurried day.",
+      waterDescription: "No drinking water is mapped on the way (OSM), and the Schillerhof is closed for good: bring water and food for you and your dog. The Lärchenwald inn is at the start.",
+      dogNotes: "Karneid and Welschnofen require a lead of at most 1.5 m on all public ground and a muzzle carried, and keep dogs off farmed meadows and fields: keep your dog on the path.",
+      tips: "Park by the Lärchenwald inn at San Valentino di Sopra: 11.9 km there and back with 360 m of climb, 3 h 30 as the board lists it. The Schillerhof at the end is closed for good, so take a picnic and water; wear winter boots with spikes, as some stretches can be very icy.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Escursione invernale a San Valentino di Sopra (Outdooractive)", url: "https://www.outdooractive.com/it/r/55782928" },
+        { label: "Gemeinde Karneid, dog regulation", url: "https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.451652, lng: 11.486093, label: "The public car park by the Lärchenwald inn at San Valentino di Sopra (Obergummer), the published start" },
+      desc: "A long winter walk from San Valentino di Sopra on a well-prepared forest road, path 1, through a quiet snowy landscape to the Schillerhof, now closed, and back the same way: 11.9 km, 360 m of climb, 3 h 30."
+    },
+    'steinegg-kreuzweg': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Province of Bolzano’s hiking-trail register (Open Data Hub): “Kreuzweg (Steinegg)”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Owner call, 14 December 2026: “Build them”: the Kreuzweg paths from the provincial register are built from the register line, with ORMA’s own measured figures (no page figures needed); register-only lines are built like the line-only official walks (owner, 2 Dec 2026). Commune: Karneid / Cornedo all’Isarco (dog regulation in force 13 Sep 2015, Art. 4 and 8: lead of at most 1.5 m on all public ground, muzzle carried, no dogs on farmed meadows). Protected areas (Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)): no park, Natura 2000 site, biotope, natural monument or protected landscape area on the line. The register’s line runs one way from the Steinegg road (LS/SP132) up the Kreuzweg to the Kaserer Bild chapel; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): drawn earlier 4.06 km, guide on the line 99.8%, line on the guide 100%, an out-and-back, 98% walked twice. Figures measured by ORMA on the there-and-back line (EU-DEM 25 m, 100 m samples, DIN 33466): 4.1 km, 294 m up and down, about 2 h 05. Roads: forest track (path 4, the Kreuzweg) 3.15 km and the quiet Riedl lane (unclassified) 0.9 km in all, 22%, up to the chapel; the start touches the LS/SP132 (about 30 m within 6 m of the line), no road stretch walked along it. OSM sac_scale not set. A devotional path that is a forest track and a farm lane through woods and fields: within the nature rule (owner, 14 Dec 2026: build it). No other ORMA walk on the line (the Steinegg mountain-cinema loop and the Pyramidenrundweg share none of it). Between 985 m and 1,285 m: the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Steinegg road (LS/SP132) above Steinegg – Kreuzweg (path 4) – Riedl – Kaserer Bild chapel (Karneid / Cornedo all’Isarco)",
+      distance: 4.1,
+      elevation: 294,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The provincial register draws the Kreuzweg one way, from the Steinegg road to the Kaserer Bild chapel, with no figures. ORMA walks it there and back on the same path: 4.1 km with 294 m of climb, about 2 h 05, all measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start above Steinegg (Collepietra) where path 4, the Kreuzweg, leaves the Steinegg road (LS/SP132), the start of the path in the provincial register. There is no car park at the start: park in Steinegg, or come by bus 182 to Collepietra, and walk up to it with care along the road.",
+        "sequence": "Leave the road on path 4, signed Kreuzweg – Via Crucis, a forest track that climbs steadily past the wayside Stations of the Cross through woods and fields. After about 1.5 km the track meets the Riedl lane: follow this quiet lane uphill for about 450 m to the Kaserer Bild chapel, where path 4 meets path 5, the Sagenweg and the Steinegger Höhenweg. The chapel is the end of the walk. Come back the same way down the Kreuzweg to the road.",
+        "switches": "Path 4, the Kreuzweg, from the Steinegg road up the forest track past the Stations of the Cross; the Riedl lane uphill for about 450 m; the Kaserer Bild chapel; back the same way.",
+        "sources": [
+          {
+            "label": "Provincial hiking-trail register line routes-hikingtrails.11428238 (Kreuzweg (Steinegg)), drawn on the OSM ways along it",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428238",
+            "authority": "Autonome Provinz Bozen – Südtirol (hiking-trail register)",
+            "tag": "provincial path register",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path itself (the wayside crosses and stations, or the fields), or of the Kaserer Bild chapel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "The Kreuzweg above Steinegg, as the Province of Bolzano’s hiking-trail register draws it (routes-hikingtrails.11428238, CC0): from the Steinegg road up path 4 past the Stations of the Cross and along the Riedl lane to the Kaserer Bild chapel. The register publishes only the path’s name and line, so ORMA walks it there and back on the same path and measures every figure on the drawn line: 4.1 km, 294 m of climb, about 2 h 05 (EU-DEM 25 m, DIN 33466).",
+        routeNumbers: "Path 4, the Kreuzweg – Via Crucis, from the Steinegg road to the Riedl lane, then the lane to the Kaserer Bild chapel, as the provincial hiking-trail register draws it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.9 (OSM nodes 2486158958).",
+        elevation: "The register publishes no figures. Measured by ORMA on the there-and-back line: 4.1 km, 294 m up and down, about 2 h 05, between 985 m and 1,285 m (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Autonome Provinz Bozen – Südtirol, hiking-trail register, “Kreuzweg (Steinegg)” (Open Data Hub GeoShape routes-hikingtrails.11428238: the path’s name and line, CC0; no figures or description)",
+          "Gemeinde Karneid / Comune di Cornedo all’Isarco, Verordnung über die Haltung und Führung von Hunden (in force 13 Sep 2015): Art. 4, a lead of at most 1.5 m on all public ground and a muzzle carried; Art. 8, no dogs on farmed meadows and fields, no bathing in fountains or troughs; Art. 12, it applies outside built-up areas too",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope, natural monument or protected landscape area on the line",
+          "Owner call, 14 Dec 2026: build the register Kreuzweg paths from the register line, with ORMA’s own measured figures",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start is on the Steinegg road (LS/SP132): keep your dog on a short lead along the road and while you cross","The last 450 m to the chapel follow the quiet Riedl lane, open to farm traffic: keep your dog close","The track passes farmed meadows, where Karneid does not allow dogs: keep your dog on the path"],
+      terrainType: "Forest track and a quiet farm lane",
+      shadeDescription: "Partly shaded where the Kreuzweg climbs through the woods; the fields and the Riedl lane near the chapel are open.",
+      terrainDescription: "A steady climb on the old Stations of the Cross path above Steinegg, a forest track lined with wayside crosses that rises through woods and fields above the village, then a quiet farm lane to the little Kaserer Bild chapel, a meeting point of the area’s paths with views over the Eggental hills.",
+      waterDescription: "No drinking water is mapped on the path (OSM): carry water for you and your dog. Steinegg has cafés and a shop.",
+      dogNotes: "Karneid requires a lead of at most 1.5 m on all public ground, in the village and outside it, and a muzzle carried; dogs are not allowed on farmed meadows and fields: keep your dog on the path.",
+      tips: "Park in Steinegg and walk up to where the Kreuzweg leaves the Steinegg road: 4.1 km there and back with 294 m of climb, about 2 h by ORMA’s estimate. The climb is steady all the way to the Kaserer Bild chapel; the way back is all downhill.",
+      sourceLinks: [
+        { label: "South Tyrol trail register, Kreuzweg (Steinegg) (Open Data Hub)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428238" },
+        { label: "Gemeinde Karneid, dog regulation", url: "https://www.gemeinde.karneid.bz.it/de/Verwaltung/Dokumente/Verordnung_ueber_die_Haltung_von_Hunden" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.474651, lng: 11.463979, label: "Where path 4, the Kreuzweg, leaves the Steinegg road (LS/SP132) above Steinegg, the register’s start" },
+      desc: "The Stations of the Cross path above Steinegg, a forest track past wayside crosses and a quiet lane up to the Kaserer Bild chapel, and back the same way: 4.1 km, 294 m of climb, about 2 h, figures measured by ORMA."
+    },
+    'valdisole-malga-tremenesca': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valli di Sole, Peio e Rabbi on Outdooractive: “Malga Tremenesca”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rabbi for the whole line (no dog rule found: national rule). Stelvio National Park: the earlier screen found the line outside the park on both the park plan map and the Provincia di Trento perimeter, although the page says it runs inside; no park dog rule applies. Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives 5.7 km, 451 m up and down, 2:19 h, Facile, out and back (the drawn line returns the same way); ORMA uses the board’s figures. Start: the Fontanon car park above Rabbi Bagni, which the Val di Rabbi road reaches by car outside the summer; from late June to early September the valley road is closed to traffic (APT Valli di Sole, Peio e Rabbi), so the start is reached by the Stelviobus Rabbi shuttle (line 3, Fontanon stop) or on foot from Rabbi Bagni in about 1 h, not in the figures (owner call, 14 December 2026: build, with a road-seasons access entry for the closure; data/road-seasons.json, rabbi-fontanon-car-park). Roads: none; dirt road 3.4 km, path 1.6 km and track 0.6 km (OSM). OSM sac_scale not set; Facile on the page. No other ORMA walk on the line (Malga Stableti, from the Terme, has no shared stretch). Between 1,556 m and 2,007 m; the board lists every month, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontanon car park – Malga Tremenesca Bassa – Malga Tremenesca Alta, Val di Rabbi",
+      distance: 5.7,
+      elevation: 451,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up from the Fontanon car park to Malga Tremenesca and back the same way, as APT Valli di Sole, Peio e Rabbi draws it (5.7 km in all, 451 m up, 2:19 h). In summer the walk up from Rabbi Bagni to the car park (about 1 h) is not in these figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Val di Rabbi to Rabbi Bagni and follow the signs for the Fontanon car park, the start APT Valli di Sole, Peio e Rabbi publishes. From late June to early September the valley road is closed to traffic: take the Stelviobus Rabbi shuttle (line 3) to the Fontanon stop, or walk up from Rabbi Bagni in about an hour (not in the walk’s figures). Outside the summer the line bus from Malè runs to Rabbi Bagni, about an hour’s walk below the start.",
+        "sequence": "From the Fontanon car park the walk starts on a dirt road on path 109. Soon after, keep left on a grassy lane to Malga Tremenesca Bassa. From there climb through the wood until you meet the dirt road to Malga Tremenesca Alta, and follow it to the last hairpin before the malga and on to Malga Tremenesca at about 2,000 m, with the Val di Rabbi below and Malga Monte Sole across the valley. Come back the same way.",
+        "switches": "Path 109 on the dirt road from the Fontanon; left on the grassy lane to Malga Tremenesca Bassa; up through the wood to the dirt road of Malga Tremenesca Alta; the last hairpin and the malga; back the same way.",
+        "sources": [
+          {
+            "label": "APT Valli di Sole, Peio e Rabbi, Malga Tremenesca (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806355684",
+            "authority": "APT Valli di Sole, Peio e Rabbi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path to Malga Tremenesca, on the path or at the malga): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.7 km from The Fontanon car park above Rabbi Bagni, as APT Valli di Sole, Peio e Rabbi on Outdooractive publishes it; the stored line is drawn on 7 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 109 from the Fontanon car park, the grassy lane to Malga Tremenesca Bassa, the path up through the wood and the dirt road to Malga Tremenesca Alta, as APT Valli di Sole, Peio e Rabbi describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.4 (OSM nodes 2363333682, 4512874109).",
+        elevation: "Official 5.7 km, 451 m up and 451 m down, 2:19 h, Facile, between 1,556 m at the Fontanon car park and 2,007 m at Malga Tremenesca (APT Valli di Sole, Peio e Rabbi, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valli di Sole, Peio e Rabbi, “Malga Tremenesca” (Outdooractive tour 806355684, with figures, directions and line)",
+          "No dog rule found on the Comune di Rabbi’s site, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Stelvio National Park: outside the park on the park plan map and the Provincia di Trento perimeter (earlier screen), so no park dog rule applies",
+          "Natura 2000: Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "APT Valli di Sole, Peio e Rabbi (Outdooractive, Malga Stableti, “Come arrivare”): from late June to early September the Val di Rabbi is closed to traffic; Stelviobus Rabbi line 3 to the Fontanon stop",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows graze the Tremenesca pastures in summer: keep your dog on a short lead near the herd and give the animals room","The upper part crosses open pasture at about 2,000 m: carry water and turn back if a storm builds","From late June to early September cars cannot reach the Fontanon car park: plan the shuttle or the hour’s walk up from Rabbi Bagni"],
+      terrainType: "Dirt road, grassy lane and woodland path",
+      shadeDescription: "Shaded in the wood between the two malghe; the pastures around Malga Tremenesca are open.",
+      terrainDescription: "A steady climb on the quiet south side of the Val di Rabbi, past typical malghe and green pastures, to Malga Tremenesca at about 2,000 m. From the malga the view takes in the whole valley and Malga Monte Sole on the slope opposite, and the cows of the summer alp graze around it.",
+      waterDescription: "No drinking water is mapped on the way (OSM): carry water for you and your dog.",
+      dogNotes: "Rabbi has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Cows graze around the malghe in summer: keep your dog on a short lead near them.",
+      tips: "Start at the Fontanon car park above Rabbi Bagni: 5.7 km there and back with 451 m of climb, 2 h 20 as the board lists it. From late June to early September the valley road is closed to cars: take the Stelviobus Rabbi shuttle to the Fontanon stop, or add about an hour’s walk each way from Rabbi Bagni.",
+      sourceLinks: [
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Tremenesca (Outdooractive)", url: "https://www.outdooractive.com/it/r/806355684" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "APT Valli di Sole, Peio e Rabbi, Malga Stableti: getting there in summer (Outdooractive)", url: "https://www.outdooractive.com/it/r/58070343" },
+        { label: "Provincia autonoma di Trento, Piano e Regolamento del Parco Nazionale dello Stelvio", url: "https://www.provincia.tn.it/News/Approfondimenti/Piano-e-Regolamento-del-Parco-Nazionale-dello-Stelvio" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.390066, lng: 10.784107, label: "The Fontanon car park above Rabbi Bagni, the published start" },
+      desc: "A climb from the Fontanon car park above Rabbi Bagni past Malga Tremenesca Bassa and up through the wood to Malga Tremenesca, a balcony over the Val di Rabbi, and back the same way: 5.7 km, 451 m of climb, 2 h 20."
+    },
+    'luesen-kreuzweg': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Province of Bolzano’s hiking-trail register (Open Data Hub): “Kreuzweg (Lüsen)”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Lüsen (no dog regulation of its own found online: national rule). No park, Natura 2000 site, biotope or natural monument on the line (earlier register screen; Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)). The register publishes the line only (4.4 km of unique ways); on OpenStreetMap the same path is the waymarked loop “Kreuzweg (Lüsen)” (relation 2991397, roundtrip), which walks its stem from the village twice: drawn as that loop it is 5.3 km, 36% walked twice. Figures are measured by ORMA on the loop (owner call of 14 December 2026 (“Build them”): a line from the provincial hiking-trail register, which publishes no figures or directions, is built with ORMA’s own measured figures): 5.3 km, 136 m up and 137 m down, DIN 33466 about 1 h 40 (EU-DEM 25 m). Roads: 240 m of the Lüsener Straße (LS/SP30, tertiary) at the start and finish in the village, under the 300 m limit; lanes about 700 m in all (Unterrungger Straße 360 m, Petschieder Straße 130 m, short service and residential lanes), 13% of the walk; the rest track (2.8 km) and path. OSM sac_scale mountain_hiking (T2) on about 190 m of the path below the Rungg farms: caution line. Overlap: 38% of the line is on the Lüsen Panoramaweg (luesen-panoramaweg), under the 70% duplicate rule. Owner call, 14 December 2026: the devotional Kreuzweg paths are built (“Build them”). Between 970 m and 1,069 m; the register gives no months, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lüsen village – Joseph-Gargitter-Weg – Rungg – Petschied – Lüsen (Lüsen / Luson, Eisacktal)",
+      distance: 5.3,
+      elevation: 136,
+      hours: '1.67',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a shared stem from the village: the stretch of the Joseph-Gargitter-Weg out of Lüsen is walked out and back, as the waymarked Kreuzweg goes (5.3 km in all, 36% walked twice). The register publishes the line only; the distance, climb and time are measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in the village of Lüsen on the Lüsener Straße by the Rosental hotel, where the waymarked Kreuzweg and path 1 leave the main street.",
+        "sequence": "Leave the main street on the Joseph-Gargitter-Weg (path 1) and follow it out of the village through meadows and light woods. Where the Kreuzweg leaves path 1, take its narrower path up to the Unterrungger Straße and follow the lane past the Rungg farms. Then take the Kreuzweg path across the slope for about 1.2 km, down to the Petschieder Straße. Follow the lane a short way, then turn onto the Joseph-Gargitter-Weg (path 1) again and walk back along it, past the Unterrungger Straße, to the stretch you came up and down it into Lüsen.",
+        "switches": "Path 1 (Joseph-Gargitter-Weg) out of Lüsen; the Kreuzweg path up to the Unterrungger Straße; the lane past the Rungg farms; the Kreuzweg path across the slope; the Petschieder Straße; path 1 back to the village.",
+        "sources": [
+          {
+            "label": "Province of Bolzano hiking-trail register, Kreuzweg (Lüsen) (routes-hikingtrails.11428048, line on OpenStreetMap)",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428048",
+            "authority": "Autonome Provinz Bozen – Südtirol (hiking-trail register)",
+            "tag": "provincial path register",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the Kreuzweg above Lüsen, on the path with its wayside crosses or across the fields): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.3 km from The Lüsener Straße by the Rosental hotel in Lüsen, where the Kreuzweg leaves the village, as the Province of Bolzano’s hiking-trail register (Open Data Hub) publishes it; the stored line is drawn on 41 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lüsener Straße in Lüsen out on path 1 (Joseph-Gargitter-Weg), up the waymarked Kreuzweg past the Rungg farms, across the slope and back to the village on path 1, as the provincial hiking-trail register and OpenStreetMap map it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 2.6 (OSM nodes 7318188899, 7318188900).",
+        elevation: "Measured by ORMA on the loop (EU-DEM 25 m, DIN 33466): 5.3 km, 136 m up and 137 m down, about 1 h 40, between 970 m and 1,069 m. The provincial hiking-trail register publishes the line only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Autonome Provinz Bozen – Südtirol, hiking-trail register: “Kreuzweg (Lüsen)” (routes-hikingtrails.11428048, Open Data Hub GeoShape, CC0; line only, no figures or directions)",
+          "Gemeinde Lüsen / Comune di Luson: no dog regulation of its own found online (as for the Lüsen Panoramaweg), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line",
+          "Owner call, 14 December 2026: build the register Kreuzweg paths from the provincial register line with ORMA’s own measured figures",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop starts and ends on 240 m of the Lüsener Straße in the village and uses short stretches of farm lanes: keep your dog on a short lead there","About 190 m of the path below the Rungg farms is a mountain path (T2): watch your footing","The paths cross hay meadows and pass working farms: keep your dog on the path and away from farm animals"],
+      terrainType: "Farm tracks, meadow and woodland paths and short lanes",
+      shadeDescription: "Partly shaded: woods alternate with open meadows on the slope above the village.",
+      terrainDescription: "A quiet loop on the sunny slopes above Lüsen, a farming village in a side valley of the Eisacktal. The waymarked stations-of-the-cross path climbs out of the village on old farm tracks, passes the Rungg farms and runs across the slope through meadows and patches of wood before dropping back on the Joseph-Gargitter-Weg.",
+      waterDescription: "No drinking water is mapped on the loop (OSM); Lüsen has fountains and inns at the start. Carry water for your dog.",
+      dogNotes: "Lüsen publishes no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog on the lead in the village, on the lanes and past the farms.",
+      tips: "Start in Lüsen by the Rosental hotel: a 5.3 km loop with 136 m of climb, about 1 h 40 by ORMA’s estimate. The provincial register gives the line only, so the figures are ORMA’s own.",
+      sourceLinks: [
+        { label: "Open Data Hub, hiking-trail register: Kreuzweg (Lüsen)", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428048" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.93, note: "The Joseph-Gargitter-Weg out of Lüsen on the way out, as the waymarked Kreuzweg goes." },
+        { from: 4.39, to: 5.31, note: "The same stretch back into the village at the end." }
+      ],
+      startPoint: { lat: 46.745683, lng: 11.761989, label: "The Lüsener Straße by the Rosental hotel in Lüsen, where the Kreuzweg leaves the village" },
+      desc: "A loop from Lüsen on the waymarked Kreuzweg, up the Joseph-Gargitter-Weg, past the Rungg farms and across the meadow slopes, and back to the village: 5.3 km, 136 m of climb, about 1 h 40."
+    },
+    'welsberg-korn-zum-brot': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Province of Bolzano’s hiking-trail register (Open Data Hub): “Themenweg vom Korn zum Brot”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Welsberg-Taisten (its dog regulation of 2008, amended 2015, Art. 4 and 8, and the mayor’s ordinance 03/2023: a lead of at most 1.5 m on all public land, a muzzle carried, no dogs on farmed meadows from March to October): lead line. No park, Natura 2000 site, biotope or natural monument on the line (earlier register screen; Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026)). The register publishes the line one way (1.3 km), with no figures; ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path) and measures the figures (owner call of 14 December 2026 (“Build them”): a line from the provincial hiking-trail register, which publishes no figures or directions, is built with ORMA’s own measured figures): 2.6 km, 125 m up and 119 m down, DIN 33466 about 1 h (EU-DEM 25 m). Roads: about 400 m of the Schießstandweg (unclassified) and 100 m of residential lane one way, 39% of the walk, under half; no tertiary or bigger road. The line starts by the Ried and Sallastraße lanes west of the village and turns at a farm track by the Kirchsteig path on the Welsberg side, not on a main road. OSM sac_scale not set. No other ORMA walk on the line. Between 1,118 m and 1,200 m; the register gives no months, so the season comes from the snow estimate. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ried – Schießstandweg – fields – Welsberg (Welsberg-Taisten, Pustertal)",
+      distance: 2.6,
+      elevation: 125,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The provincial register publishes the theme path one way, 1.3 km. ORMA walks it there and back on the same path: 2.6 km with 125 m of climb, about 1 h, all measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the west end of the “Themenweg vom Korn zum Brot”, where its farm track leaves the Ried and Sallastraße lanes above Welsberg.",
+        "sequence": "Follow the farm track to the Schießstandweg and walk along this quiet lane for about 400 m. Leave it on the theme path that crosses the fields towards the village for about 400 m, then follow the Schießstandweg a few metres more and take the farm track beyond it to the end of the path near the Kirchsteig on the edge of Welsberg. Come back the same way.",
+        "switches": "The farm track from the Ried lanes; along the Schießstandweg; the path across the fields; a few metres of the Schießstandweg; the farm track to the end near the Kirchsteig; back the same way.",
+        "sources": [
+          {
+            "label": "Province of Bolzano hiking-trail register, Themenweg vom Korn zum Brot (routes-hikingtrails.11429774, line on OpenStreetMap)",
+            "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429774",
+            "authority": "Autonome Provinz Bozen – Südtirol (hiking-trail register)",
+            "tag": "provincial path register",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the grain-to-bread path at Welsberg, on the path or across the fields): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from The start of the theme path by the Ried and Sallastraße lanes west of Welsberg, as the Province of Bolzano’s hiking-trail register (Open Data Hub) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Ried lanes above Welsberg along the waymarked “Themenweg vom Korn zum Brot”, by the Schießstandweg and across the fields to its end near the Kirchsteig, and back the same way, as the provincial hiking-trail register and OpenStreetMap map it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA there and back (EU-DEM 25 m, DIN 33466): 2.6 km, 125 m up and 119 m down, about 1 h, between 1,118 m and 1,200 m. The provincial hiking-trail register publishes the line only, 1.3 km one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Autonome Provinz Bozen – Südtirol, hiking-trail register: “Themenweg vom Korn zum Brot” (routes-hikingtrails.11429774, Open Data Hub GeoShape, CC0; line only, no figures or directions)",
+          "Gemeinde Welsberg-Taisten / Comune di Monguelfo-Tesido, Verordnung über die Haltung und das Führen von Hunden (2008, amended 2015), Art. 4 and 8, and the mayor’s ordinance 03/2023: a lead of at most 1.5 m on all public land and a muzzle carried; no dogs on farmed meadows from March to October",
+          "Province of Bolzano landscape-plan layers (p_bz-TerritorialPlans: NationalAndNaturalParks, Natura2000, Biotopes, NaturalMonuments, ProtectedAreas; p_bz-AdministrativeUnits: Municipalities; WFS, checked 14 Dec 2026): no park, Natura 2000 site, biotope or natural monument on the line",
+          "Owner call, 14 December 2026: register-only lines are built from the provincial register line with ORMA’s own measured figures",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About two fifths of the walk is on the quiet Schießstandweg and short lanes: keep your dog on a short lead there","The path crosses farmed fields and meadows, where Welsberg-Taisten keeps dogs off from March to October: keep your dog on the path"],
+      terrainType: "Farm tracks, a field path and quiet lanes",
+      shadeDescription: "Mostly open across the fields above Welsberg; a little shade along the farm tracks.",
+      terrainDescription: "A short theme walk on the farmland above Welsberg, in the Pustertal, about the way from grain to bread, on farm tracks, a quiet lane and a path across the fields, with open views over the village and the valley.",
+      waterDescription: "No drinking water is mapped on the path (OSM); Welsberg has fountains and cafés. Carry water for your dog.",
+      dogNotes: "Welsberg-Taisten requires a lead of at most 1.5 m on all public land and a muzzle carried, and keeps dogs off farmed meadows from March to October: keep your dog on the lead and on the path.",
+      tips: "Start at the west end of the theme path above Welsberg: 2.6 km there and back with 125 m of climb, about 1 h by ORMA’s estimate. A good short leg-stretcher; the register gives the line only, so the figures are ORMA’s own.",
+      sourceLinks: [
+        { label: "Open Data Hub, hiking-trail register: Themenweg vom Korn zum Brot", url: "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429774" },
+        { label: "Gemeinde Welsberg-Taisten, dog regulation", url: "https://www.comune.monguelfo-tesido.bz.it/it/Amministrazione/Documenti_e_dati/Regolamento_-_detenzione_e_conduzione_dei_cani" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Province of Bolzano geoservices, landscape plan layers (WFS)", url: "https://geoservices1.civis.bz.it/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.753888, lng: 12.095722, label: "The start of the theme path by the Ried and Sallastraße lanes west of Welsberg" },
+      desc: "A short theme path across the farmland above Welsberg, on farm tracks, a quiet lane and a field path, and back the same way: 2.6 km, 125 m of climb, about 1 h."
+    },
+    'valsugana-chiesetta-san-biagio': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Chiesetta di San Biagio di Levico Terme”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Levico Terme (Regolamento di polizia urbana 2026, Art. 32 c.2 a: a lead of at most 1.5 m in urban areas and places open to the public): lead line. Protected areas (Provincia di Trento layers, earlier screen): about a fifth of the line crosses the riserva locale Pozze, for which no dog rule is published; no park or Natura 2000 site; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives a clockwise loop of 1.9 km, 108 m up and down, 0:39 h, Facile (T, sentiero turistico); ORMA uses the board’s figures. Roads: service road at the Parco Belvedere (90 m) and Via San Biagio (unclassified, 70 m), 9% of the walk; the rest white road, tracks and path. Nature: a woodland and hill walk to a chapel above the town, mostly on tracks and paths. OSM sac_scale not set. No other ORMA walk on the line. Between 509 m and 564 m; the board lists every month: a winter walk. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parco Belvedere – Chiesetta di San Biagio, Levico Terme (Valsugana)",
+      distance: 1.9,
+      elevation: 108,
+      hours: '0.67',
+      routeShape: 'loop',
+      routeShapeNote: "A short clockwise loop from the Parco Belvedere car park to the San Biagio chapel and back, as APT Valsugana e Lagorai publishes it (1.9 km, 108 m up and down, 0:39 h). The stretch from the car park to the first crossing is shared by the way up and the way down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Leave the Valsugana road (SS47) at Levico Terme and follow Corso Centrale and Viale Trento to the Parco Belvedere car park, the start APT Valsugana e Lagorai publishes.",
+        "sequence": "From the car park climb the white road that starts to the left of the wayside shrine (capitello), with a fine view as you go. After about ten minutes, at the first crossing, go up to the right to the top of the hill and the San Biagio chapel. To come back, go down to the crossing and carry on to the right on a level lane, which becomes a path zigzagging down to the white road. On the road turn right to close the loop clockwise at the car park.",
+        "switches": "The white road left of the shrine; right at the first crossing up to the chapel; back down to the crossing and right on the level lane; the zigzag path down to the white road; right back to the car park.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Chiesetta di San Biagio di Levico Terme (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/34723961",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the San Biagio chapel or of the path up to it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.9 km from The Parco Belvedere car park at Levico Terme, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 8 OSM ways along the published line, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The white road from the Parco Belvedere to the first crossing, the path up to the San Biagio chapel, and the level lane and zigzag path back, as APT Valsugana e Lagorai describes it, walked clockwise.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 1.9 km, 108 m up and 108 m down, 0:39 h, Facile, between 509 m and 564 m (APT Valsugana e Lagorai, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Chiesetta di San Biagio di Levico Terme” (Outdooractive tour 34723961, with figures, directions and line)",
+          "Comune di Levico Terme, Regolamento di polizia urbana (2026), Art. 32 c.2 a: dogs on a lead of at most 1.5 m in urban areas and places open to the public",
+          "Provincia di Trento protected-area layers (earlier screen): about a fifth of the line in the riserva locale Pozze, with no published dog rule; no park or Natura 2000 site; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The zigzag path down from the level lane is steep in places: keep your dog close and watch your footing","The start and the short Via San Biagio are on quiet lanes: keep your dog on the lead there"],
+      terrainType: "White road, woodland tracks and a zigzag path",
+      shadeDescription: "Partly shaded by the wood on the hill; the white road at the start is open, with views.",
+      terrainDescription: "A short climb from Levico Terme to the little hilltop church of San Biagio, built in the fourteenth century and enlarged in 1506 on an unexplored archaeological site near an ancient hill fort. A hermit kept it from 1640, and in times of plague it drew pilgrims. The way back follows a level lane and a zigzag path through the wood.",
+      waterDescription: "No drinking water is mapped on the loop (OSM); Levico Terme, at the start, has fountains and cafés. Bring water for your dog in the warm months.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Levico Terme’s police regulation requires one in urban areas and places open to the public. About a fifth of the loop crosses the local Pozze reserve, which sets no dog rule: keep to the paths.",
+      tips: "Park at the Parco Belvedere in Levico Terme: a 1.9 km loop with 108 m of climb, 40 minutes as the board lists it. Walk it clockwise, as the board does. The chapel is opened for visits by the Levico Terme pensioners’ group.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Chiesetta di San Biagio di Levico Terme (Outdooractive)", url: "https://www.outdooractive.com/it/r/34723961" },
+        { label: "Comune di Levico Terme, Regolamento di polizia urbana 2026 (PDF), Art. 32", url: "https://www.comune.levico-terme.tn.it/content/download/1657/40714/file/20-RegolamentoPoliziaUrbana-2026.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.46,"note":"Up from the first crossing to the San Biagio chapel on the hilltop and back down to the crossing, as the page says (“al primo incrocio si sale a destra e si giunge sulla sommità della collina dove dimora la chiesetta. Per il ritorno si scende fino all’incrocio”) and the board’s own line goes."}],
+      startPoint: { lat: 46.017334, lng: 11.289754, label: "The Parco Belvedere car park at Levico Terme, the published start" },
+      desc: "A short loop from the Parco Belvedere in Levico Terme up a white road to the fourteenth-century hilltop chapel of San Biagio and back down a woodland path: 1.9 km, 108 m of climb, 40 minutes."
+    },
+    'vallagarina-lila-magia-del-bosco': {
+      // Hand audit: 14 December 2026, verified on arrival (Photo-held walks batch holds-dolomites-southtyrol-3, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Rovereto Vallagarina Monte Baldo on Outdooractive: “Lila e la magia del bosco”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Calliano (no police or animal regulation with a dog rule found online: national rule). No park, reserve or Natura 2000 site on the line (Provincia di Trento layers, earlier screen); Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers. The page gives the walk one way, from the playground at Calliano to the Zambel waterfall (1.3 km, 33 m up, 14 m down, 0:20 h, Media, T2); ORMA walks it there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way, or whose page only suggests another way back, is walked there and back on the same path): 2.6 km with 47 m of climb, time measured (EU-DEM 25 m, DIN 33466: about 45 minutes). Roads: about 50 m of service road and 10 m of Via 3 Novembre at the start, 4%; the rest path beside the stream, with about 80 m of steps. Grade: T2 on the page, and OSM sac_scale mountain_hiking (T2) on about 820 m of the 1.3 km one way (about 1.6 km of the 2.6 km there and back): caution line. No other ORMA walk on the line. Between 186 m and 231 m; the board lists every month: a winter walk. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Calliano playground – Rio Cavallo – Zambel waterfall, Calliano (Vallagarina)",
+      distance: 2.6,
+      elevation: 47,
+      hours: '0.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "APT Rovereto Vallagarina Monte Baldo publishes the walk one way, from the playground at Calliano to the Zambel waterfall (1.3 km, 33 m up, 0:20 h). ORMA walks it there and back on the same path: 2.6 km with 47 m of climb. The time, about 45 minutes, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Calliano lies on the SS12 between the A22 exits Trento Sud and Rovereto Nord, and buses from Trento and Rovereto stop there. Park near the covered tennis courts by the playground, the start APT Rovereto Vallagarina Monte Baldo publishes.",
+        "sequence": "Walk to the little house with the panels that tell Lila’s story, then follow the arrows along the path beside the Rio Cavallo stream, past the story panels and eight land-art pieces made of wood, iron and glass by the children of the village school. The path climbs gently, with a few steps, to the Zambel waterfall. Come back the same way.",
+        "switches": "From the tennis courts to the house with Lila’s panels; the arrows along the Rio Cavallo; the land-art pieces; the Zambel waterfall; back the same way.",
+        "sources": [
+          {
+            "label": "APT Rovereto Vallagarina Monte Baldo, Lila e la magia del bosco (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/806688524",
+            "authority": "APT Rovereto Vallagarina Monte Baldo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Rio Cavallo path or of the land-art panels): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from The covered tennis courts by the playground at Calliano, as APT Rovereto Vallagarina Monte Baldo on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The signed Lila path from the playground at Calliano along the Rio Cavallo to the Zambel waterfall, as APT Rovereto Vallagarina Monte Baldo describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 0.2, km 1.2 (OSM nodes 677044418, 679130768, 679130769, 2217346808).",
+        elevation: "Official one way: 1.3 km, 33 m up and 14 m down, 0:20 h, Media (T2), between 186 m and 219 m (APT Rovereto Vallagarina Monte Baldo, Outdooractive). There and back on the same path: 2.6 km, 47 m up and down; about 45 minutes measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Rovereto Vallagarina Monte Baldo, “Lila e la magia del bosco” (Outdooractive tour 806688524, with figures, directions and line)",
+          "Comune di Calliano: no police or animal regulation with a dog rule was found online, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia di Trento protected-area layers (earlier screen): no park, reserve or Natura 2000 site on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the path beside the stream is a mountain path (T2, about 1.6 km of the 2.6 km there and back), with roots, steps and wet rock near the water: watch your footing and keep your dog close","The Rio Cavallo runs right beside the path: keep your dog out of the stream after heavy rain"],
+      terrainType: "Streamside path with a few steps",
+      shadeDescription: "Shaded almost all the way in the wood along the Rio Cavallo.",
+      terrainDescription: "A pleasant short walk up the wooded valley of the Rio Cavallo at Calliano, in the Vallagarina, following the adventures of Lila on story panels and eight small land-art pieces of wood, iron and glass, made by the children of the village school, which invite a fresh look at the woods and at the problem of litter. The path ends at the Zambel waterfall.",
+      waterDescription: "The Rio Cavallo runs beside the path all the way, but no drinking water is mapped (OSM). Bring water for your dog.",
+      dogNotes: "Calliano has no dog rule of its own, so the national rule applies: a lead of at most 1.5 m in places open to the public and a muzzle carried. Keep your dog on the lead by the playground at the start and close on the narrow streamside path.",
+      tips: "Park by the covered tennis courts at the playground in Calliano: 2.6 km there and back with 47 m of climb, about 45 minutes by ORMA’s estimate. Good for children, and a cool, shaded walk on hot days.",
+      sourceLinks: [
+        { label: "APT Rovereto Vallagarina Monte Baldo, Lila e la magia del bosco (Outdooractive)", url: "https://www.outdooractive.com/it/r/806688524" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.932196, lng: 11.091283, label: "The covered tennis courts by the playground at Calliano, the published start" },
+      desc: "A short shaded path at Calliano up the Rio Cavallo, past Lila’s story panels and land-art pieces, to the Zambel waterfall, and back the same way: 2.6 km, 47 m of climb, about 45 minutes."
     }
   };
 

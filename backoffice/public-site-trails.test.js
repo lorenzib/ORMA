@@ -755,8 +755,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1472 and 1470 with more photo-held South Tyrol and Trentino
+    // walks built with their route map as the picture (owner, 10 December
+    // 2026) and three walks the owner released on 14 December 2026.
+    expect(catalogue).toHaveLength(1472);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1470);
   });
 
   test('requires the artwork the public trail page needs',()=>{

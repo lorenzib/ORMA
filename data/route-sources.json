@@ -11441,6 +11441,150 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "kronplatz-malga-oberegger-trattes": {
+      "url": "https://www.outdooractive.com/it/r/807063658",
+      "publisher": "Tourismusverein Olang / Associazione turistica Valdaora (“Olang”, verified partner on Outdooractive)",
+      "name": "Malga Oberegger - Trattes",
+      "quote": "Facile · Distanza 2,3 km · Durata 0:40 h · Salita 66 m · Discesa 69 m · Punto più alto 1.595 m · Punto più basso 1.540 m · “Il sentiero n. 4A conduce senza grandi dislivelli attraverso la natura fino a Trattes”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "kronplatz-malga-angerer-6a": {
+      "url": "https://www.outdooractive.com/it/r/807940619",
+      "publisher": "Tourismusverein Olang / Associazione turistica Valdaora (“Olang”, verified partner on Outdooractive)",
+      "name": "All Malga Angerer attraverso il sentiero 6A",
+      "quote": "Media · Distanza 1,5 km · Durata 0:58 h · Salita 296 m · Discesa 6 m · Punto più alto 1.402 m · Punto più basso 1.104 m · “Dopo circa un’ora di cammino si raggiunge la malga Angerer Alm a circa 1400 metri di altitudine”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "brixen-fane-alm": {
+      "url": "https://www.outdooractive.com/it/r/810055024",
+      "publisher": "Gitschberg Jochtal Tourismus (on Outdooractive)",
+      "name": "Sentiero del latte: da Valles alla malga Fane",
+      "quote": "Media · Distanza 2,8 km · Durata 1:14 h · Salita 334 m · Discesa 0 m · Punto più alto 1.741 m · Punto più basso 1.407 m · “Dopo la salita raggiungi la Malga Fane, punto di arrivo dell’escursione”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "bruneck-gais-lahne": {
+      "url": "https://www.outdooractive.com/it/r/802951648",
+      "publisher": "Bruneck Kronplatz Tourismus (the Bruneck tourism association, on Outdooractive)",
+      "name": "Sentiero Ricreativo “Lahne” (Sentieri degli elementi)",
+      "quote": "Facile · Distanza 2,7 km · Durata 0:50 h · Salita 107 m · Discesa 101 m · Punto più alto 940 m · Punto più basso 843 m · “si sviluppa quasi completamente in piano, passando attraverso il bosco o costeggiandolo”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "kiens-hoefeweg-st-sigmund": {
+      "url": "https://www.outdooractive.com/it/r/16419305",
+      "publisher": "Tourismusverein Kiens (the Kiens tourism association, on Outdooractive)",
+      "name": "Il sentiero dei masi tra S. Sigismondo e Chienes",
+      "quote": "Distanza 9,7 km · Durata 3:00 h · Salita 380 m · Discesa 380 m · Punto più alto 1.040 m · Facile · Periodo consigliato: gen–dic · “Dal Hitthalerhof inizia il ritorno. Qui si segue la segnavia n. 6”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "antholz-rasun-bagni-di-salomone": {
+      "url": "https://www.outdooractive.com/it/r/810055901",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Passeggiata da Rasun di Sopra lungo il Rio Anterselva fino a Bagni di Salomone",
+      "quote": "Facile · Distanza 4,2 km · Durata 1:00 h · Salita 21 m · Discesa 0 m · Punto più alto 1.094 m · Punto più basso 1.073 m · “Il ritorno avviene sullo stesso percorso oppure, in alternativa, con i mezzi pubblici”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "antholz-rasun-di-sotto-goste": {
+      "url": "https://www.outdooractive.com/it/r/17276230",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Passeggiata alla “Goste” (Valdaora di Sopra)",
+      "quote": "Facile · Distanza 2 km · Durata 0:45 h · Salita 81 m · Discesa 6 m · Punto più alto 1.099 m · Punto più basso 1.018 m · “Il ritorno avviene sullo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "antholz-lutterkopf-durakopf": {
+      "url": "https://www.outdooractive.com/it/r/810810136",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Escursione circolare: Lutterkopf – Durakopf",
+      "quote": "Media · Distanza 11,2 km · Durata 4:09 h · Salita 652 m · Discesa 652 m · Punto più alto 2.272 m · Punto più basso 1.620 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "antholz-rovina-altrasen": {
+      "url": "https://www.outdooractive.com/it/r/812078142",
+      "publisher": "Tourismusgenossenschaft Antholzertal – Associazione Turistica Valle Anterselva (on Outdooractive)",
+      "name": "Giro delle rovine a Rasun di Sotto",
+      "quote": "Media · Distanza 4,4 km · Durata 2:00 h · Salita 390 m · Discesa 390 m · Punto più alto 1.411 m · Punto più basso 1.029 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "eggental-cinema-steineggerhof": {
+      "url": "https://www.outdooractive.com/it/r/801193037",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Cinema di Montagna in Val d’Ega – Steineggerhof",
+      "quote": "Facile · Distanza 5 km · Durata 1:28 h · Salita 221 m · Discesa 221 m · Punto più alto 981 m · Punto più basso 804 m · “Questa escursione circolare adatta alle famiglie attorno a Collepietra unisce la natura a punti panoramici davvero speciali”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "eggental-prati-frin-winter": {
+      "url": "https://www.outdooractive.com/it/r/35328781",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione invernale ai prati Frin a Carezza",
+      "quote": "Escursione invernale · Facile · Distanza 4 km · Durata 1:10 h · Salita 141 m · Discesa 141 m · Punto più alto 1.709 m · Punto più basso 1.568 m · Percorso sgomberato · Andata e ritorno · “L’escursione si svolge su un sentiero ben preparato” · “Il ritorno avviene lungo lo stesso percorso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "eggental-obergummer-schillerhof-winter": {
+      "url": "https://www.outdooractive.com/it/r/55782928",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione invernale a San Valentino di Sopra",
+      "quote": "Escursione invernale · Media · Distanza 11,9 km · Durata 3:30 h · Salita 360 m · Discesa 360 m · Punto più alto 1.566 m · Punto più basso 1.361 m · “Il percorso ben preparato attraversa un paesaggio tranquillo e innevato e raggiunge il Schillerhof a 1.570 metri di altezza dopo circa 6 chilometri” · “Il ritorno avviene per la via dell’andata” · “Attenzione: lo Schillerhof è permanentemente chiuso!”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "steinegg-kreuzweg": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428238",
+      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
+      "name": "Kreuzweg (Steinegg)",
+      "quote": "CODE_NAME “Kreuzweg” (provincial hiking-trail register, routes-hikingtrails.11428238; Steinegg, Karneid): the path’s name and line only, with no figures or description",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "valdisole-malga-tremenesca": {
+      "url": "https://www.outdooractive.com/it/r/806355684",
+      "publisher": "APT Valli di Sole, Peio e Rabbi (on Outdooractive)",
+      "name": "Malga Tremenesca",
+      "quote": "Facile · Distanza 5,7 km · Durata 2:19 h · Salita 451 m · Discesa 451 m · Punto più alto 2.007 m · Punto più basso 1.556 m · “Nei mesi estivi, puoi raggiungere il parcheggio Fontanon con il servizio bus navetta Stelviobus di Rabbi”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "luesen-kreuzweg": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11428048",
+      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
+      "name": "Kreuzweg (Lüsen)",
+      "quote": "Provincial hiking-trail register, “Kreuzweg” (routes-hikingtrails.11428048, Lüsen): a line only, with no figures or directions; on OpenStreetMap the waymarked loop “Kreuzweg (Lüsen)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "welsberg-korn-zum-brot": {
+      "url": "https://tourism.api.opendatahub.com/v1/GeoShape/routes-hikingtrails.11429774",
+      "publisher": "Autonome Provinz Bozen – Südtirol, hiking-trail register (via Open Data Hub)",
+      "name": "Themenweg vom Korn zum Brot",
+      "quote": "Provincial hiking-trail register, “Themenweg vom Korn zum Brot” (routes-hikingtrails.11429774, Welsberg-Taisten): a line only, 1.3 km one way, with no figures or directions",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "valsugana-chiesetta-san-biagio": {
+      "url": "https://www.outdooractive.com/it/r/34723961",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Chiesetta di San Biagio di Levico Terme",
+      "quote": "Facile · Distanza 1,9 km · Durata 0:39 h · Salita 108 m · Discesa 108 m · Punto più alto 564 m · Punto più basso 509 m · “Giunti sulla strada si va verso destra chiudendo in senso orario la nostra passeggiata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "vallagarina-lila-magia-del-bosco": {
+      "url": "https://www.outdooractive.com/it/r/806688524",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Lila e la magia del bosco",
+      "quote": "Media · T2 · Distanza 1,3 km · Durata 0:20 h · Salita 33 m · Discesa 14 m · Punto più alto 219 m · Punto più basso 186 m · “Passeggiata dal parco giochi di Calliano alla cascata del Zambel”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
     }
   }
 }

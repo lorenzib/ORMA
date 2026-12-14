@@ -607,6 +607,21 @@
       }
     },
     {
+      "id": "antholz-lutterkopf-durakopf",
+      "approvedReviewId": "orma-route-map-antholz-lutterkopf-durakopf",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-lutterkopf-durakopf-route-map.jpg",
+        "heroImage": "images/trails/antholz-lutterkopf-durakopf-route-map.jpg",
+        "imageAlt": "Route map of Lutterkopf and Durakopf loop above Rasun di Sopra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "antholz-mittertaler-hoehenweg-loop",
       "approvedReviewId": "commons-antholz-mittertaler-hoehenweg-loop-on-route",
       "approvedAt": "2026-12-03T17:00:00.000Z",
@@ -621,6 +636,51 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:39030_Rasen-Antholz,_Province_of_Bolzano_-_South_Tyrol,_Italy_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "antholz-rasun-bagni-di-salomone",
+      "approvedReviewId": "orma-route-map-antholz-rasun-bagni-di-salomone",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-rasun-bagni-di-salomone-route-map.jpg",
+        "heroImage": "images/trails/antholz-rasun-bagni-di-salomone-route-map.jpg",
+        "imageAlt": "Route map of Along the Rio Anterselva from Rasun di Sopra to Bagni di Salomone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "antholz-rasun-di-sotto-goste",
+      "approvedReviewId": "orma-route-map-antholz-rasun-di-sotto-goste",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-rasun-di-sotto-goste-route-map.jpg",
+        "heroImage": "images/trails/antholz-rasun-di-sotto-goste-route-map.jpg",
+        "imageAlt": "Route map of From Rasun di Sotto to the Goste above Valdaora di Sopra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "antholz-rovina-altrasen",
+      "approvedReviewId": "orma-route-map-antholz-rovina-altrasen",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antholz-rovina-altrasen-route-map.jpg",
+        "heroImage": "images/trails/antholz-rovina-altrasen-route-map.jpg",
+        "imageAlt": "Route map of Altrasen castle ruin loop above Rasun di Sotto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -2606,6 +2666,21 @@
       }
     },
     {
+      "id": "brixen-fane-alm",
+      "approvedReviewId": "orma-route-map-brixen-fane-alm",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/brixen-fane-alm-route-map.jpg",
+        "heroImage": "images/trails/brixen-fane-alm-route-map.jpg",
+        "imageAlt": "Route map of The Milk Path from Vals to the Fane Alm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia",
       "approvedReviewId": "mapillary-brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia-on-route",
       "approvedAt": "2026-11-02T12:00:00.000Z",
@@ -2645,6 +2720,21 @@
         "imageIcon": "images/trails/brixen-tschiffernaun-route-map.jpg",
         "heroImage": "images/trails/brixen-tschiffernaun-route-map.jpg",
         "imageAlt": "Route map of From the Fane Alm car park to the Tschiffernaun Alm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "bruneck-gais-lahne",
+      "approvedReviewId": "orma-route-map-bruneck-gais-lahne",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bruneck-gais-lahne-route-map.jpg",
+        "heroImage": "images/trails/bruneck-gais-lahne-route-map.jpg",
+        "imageAlt": "Route map of The Lahne recreational trail at Gais: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -3793,6 +3883,21 @@
       }
     },
     {
+      "id": "eggental-cinema-steineggerhof",
+      "approvedReviewId": "orma-route-map-eggental-cinema-steineggerhof",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-cinema-steineggerhof-route-map.jpg",
+        "heroImage": "images/trails/eggental-cinema-steineggerhof-route-map.jpg",
+        "imageAlt": "Route map of The mountain cinema loop above Steinegg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "eggental-dal-passo-costalunga-al-lago-di-carezza",
       "approvedReviewId": "commons-eggental-dal-passo-costalunga-al-lago-di-carezza-on-route",
       "approvedAt": "2026-10-29T20:00:00.000Z",
@@ -3961,6 +4066,21 @@
       }
     },
     {
+      "id": "eggental-obergummer-schillerhof-winter",
+      "approvedReviewId": "orma-route-map-eggental-obergummer-schillerhof-winter",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-obergummer-schillerhof-winter-route-map.jpg",
+        "heroImage": "images/trails/eggental-obergummer-schillerhof-winter-route-map.jpg",
+        "imageAlt": "Route map of Path 1 from San Valentino di Sopra towards the Schillerhof in winter: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "eggental-passo-nigra-baita-messnerjoch",
       "approvedReviewId": "mapillary-eggental-passo-nigra-baita-messnerjoch-on-route",
       "approvedAt": "2026-11-04T23:00:00.000Z",
@@ -4009,6 +4129,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=24293086773657058",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-prati-frin-winter",
+      "approvedReviewId": "orma-route-map-eggental-prati-frin-winter",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-prati-frin-winter-route-map.jpg",
+        "heroImage": "images/trails/eggental-prati-frin-winter-route-map.jpg",
+        "imageAlt": "Route map of To the Frin meadows at Carezza in winter: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6941,6 +7076,21 @@
       }
     },
     {
+      "id": "kiens-hoefeweg-st-sigmund",
+      "approvedReviewId": "orma-route-map-kiens-hoefeweg-st-sigmund",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kiens-hoefeweg-st-sigmund-route-map.jpg",
+        "heroImage": "images/trails/kiens-hoefeweg-st-sigmund-route-map.jpg",
+        "imageAlt": "Route map of Farm trail between St. Sigmund and Kiens: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "kiens-hofern-rundweg",
       "approvedReviewId": "commons-kiens-hofern-rundweg-on-route",
       "approvedAt": "2026-12-03T18:00:00.000Z",
@@ -7040,6 +7190,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=968304753932632",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "kronplatz-malga-angerer-6a",
+      "approvedReviewId": "orma-route-map-kronplatz-malga-angerer-6a",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kronplatz-malga-angerer-6a-route-map.jpg",
+        "heroImage": "images/trails/kronplatz-malga-angerer-6a-route-map.jpg",
+        "imageAlt": "Route map of Path 6A to the Angerer Alm above Olang: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "kronplatz-malga-oberegger-trattes",
+      "approvedReviewId": "orma-route-map-kronplatz-malga-oberegger-trattes",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kronplatz-malga-oberegger-trattes-route-map.jpg",
+        "heroImage": "images/trails/kronplatz-malga-oberegger-trattes-route-map.jpg",
+        "imageAlt": "Route map of From the Malga Oberegger to Trattes above Olang: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -9575,6 +9755,21 @@
         "imageIcon": "images/trails/lotschental-planetenweg-visp-stalden-route-map.jpg",
         "heroImage": "images/trails/lotschental-planetenweg-visp-stalden-route-map.jpg",
         "imageAlt": "Route map of The planet path along the Vispa from Visp to Stalden: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "luesen-kreuzweg",
+      "approvedReviewId": "orma-route-map-luesen-kreuzweg",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/luesen-kreuzweg-route-map.jpg",
+        "heroImage": "images/trails/luesen-kreuzweg-route-map.jpg",
+        "imageAlt": "Route map of The Kreuzweg loop above Lüsen: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -19552,6 +19747,21 @@
       }
     },
     {
+      "id": "steinegg-kreuzweg",
+      "approvedReviewId": "orma-route-map-steinegg-kreuzweg",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/steinegg-kreuzweg-route-map.jpg",
+        "heroImage": "images/trails/steinegg-kreuzweg-route-map.jpg",
+        "imageAlt": "Route map of The Stations of the Cross path above Steinegg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "steinegg-pyramidenrundweg",
       "approvedReviewId": "commons-steinegg-pyramidenrundweg-on-route",
       "approvedAt": "2026-11-18T23:00:00.000Z",
@@ -21086,6 +21296,21 @@
       }
     },
     {
+      "id": "valdisole-malga-tremenesca",
+      "approvedReviewId": "orma-route-map-valdisole-malga-tremenesca",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valdisole-malga-tremenesca-route-map.jpg",
+        "heroImage": "images/trails/valdisole-malga-tremenesca-route-map.jpg",
+        "imageAlt": "Route map of Malga Tremenesca from the Fontanon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "valdisole-marilleva-1400-malga-alta-di-fazzon",
       "approvedReviewId": "commons-valdisole-marilleva-1400-malga-alta-di-fazzon-on-route",
       "approvedAt": "2026-10-27T23:00:00.000Z",
@@ -21681,6 +21906,21 @@
       }
     },
     {
+      "id": "vallagarina-lila-magia-del-bosco",
+      "approvedReviewId": "orma-route-map-vallagarina-lila-magia-del-bosco",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vallagarina-lila-magia-del-bosco-route-map.jpg",
+        "heroImage": "images/trails/vallagarina-lila-magia-del-bosco-route-map.jpg",
+        "imageAlt": "Route map of Lila’s woodland path along the Rio Cavallo at Calliano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "vallarsa-sat-e117-passo-buole",
       "approvedReviewId": "orma-route-map-vallarsa-sat-e117-passo-buole",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -22076,6 +22316,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sella_(Rimella).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsugana-chiesetta-san-biagio",
+      "approvedReviewId": "orma-route-map-valsugana-chiesetta-san-biagio",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsugana-chiesetta-san-biagio-route-map.jpg",
+        "heroImage": "images/trails/valsugana-chiesetta-san-biagio-route-map.jpg",
+        "imageAlt": "Route map of The San Biagio chapel above Levico Terme: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -23133,6 +23388,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Weißensee_Kärnten_(2).JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "welsberg-korn-zum-brot",
+      "approvedReviewId": "orma-route-map-welsberg-korn-zum-brot",
+      "approvedAt": "2026-12-14T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/welsberg-korn-zum-brot-route-map.jpg",
+        "heroImage": "images/trails/welsberg-korn-zum-brot-route-map.jpg",
+        "imageAlt": "Route map of The grain-to-bread path at Welsberg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

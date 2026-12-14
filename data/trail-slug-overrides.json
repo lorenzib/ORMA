@@ -6683,6 +6683,96 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "kronplatz-malga-oberegger-trattes": {
+      "name": "From the Malga Oberegger to Trattes above Olang",
+      "slug": "olang-malga-oberegger-trattes",
+      "gloss": "an easy, almost level walk from the Malga Oberegger at Sorafurcia, high above Olang, on path 4A through meadows and woods on the slopes of the Kronplatz to the hotel at Trattes, and back the same way"
+    },
+    "kronplatz-malga-angerer-6a": {
+      "name": "Path 6A to the Angerer Alm above Olang",
+      "slug": "olang-angerer-alm-path-6a",
+      "gloss": "a short, steady climb from the Panorama car park above Mitterolang on path 6A past the Riedler farms and up through a quiet mountain wood to the Angerer Alm at about 1,400 m, with views over Olang and the Dolomites, and back the same way"
+    },
+    "brixen-fane-alm": {
+      "name": "The Milk Path from Vals to the Fane Alm",
+      "slug": "vals-milk-path-fane-alm",
+      "gloss": "a steady climb from the Berg am Boden car park at the head of the Valser Tal, past the Kurzkofel hut and up the Milk Path (path 17) beside the gorge of the Valser Bach, with boards on dairy farming along the way, to the Fane Alm, a village of alpine huts and a small church, and back the same way"
+    },
+    "bruneck-gais-lahne": {
+      "name": "The Lahne recreational trail at Gais",
+      "slug": "gais-lahne-recreational-trail",
+      "gloss": "an easy, almost level loop through the woods of the Lahne recreation area at Gais in the Tauferer Ahrntal, one of the seven theme paths of the four elements, past fitness stations and a Kneipp pool"
+    },
+    "kiens-hoefeweg-st-sigmund": {
+      "name": "Farm trail between St. Sigmund and Kiens",
+      "slug": "farm-trail-st-sigmund-kiens",
+      "gloss": "a loop on the sunny slopes above the Pustertal from St. Sigmund over meadows and past old mountain farms to Kiens, up the Grünbach to the Issinger Weiher, and back by the farms of Unterhofern"
+    },
+    "antholz-rasun-bagni-di-salomone": {
+      "name": "Along the Rio Anterselva from Rasun di Sopra to Bagni di Salomone",
+      "slug": "rasun-di-sopra-bagni-di-salomone",
+      "gloss": "an almost level walk from the House of Culture at Rasun di Sopra up the Antholz valley on a gravel track beside the Rio Anterselva, past meadows with views of the surrounding mountains, to the small old spa of Bagni di Salomone just before Anterselva di Sotto, and back the same way"
+    },
+    "antholz-rasun-di-sotto-goste": {
+      "name": "From Rasun di Sotto to the Goste above Valdaora di Sopra",
+      "slug": "rasun-di-sotto-goste",
+      "gloss": "a short, easy walk from the Joggila Stöckl chapel at Rasun di Sotto on path 23, across fields to the edge of the wood and up a well-kept forest road with views over the Antholz valley, to the Goste above Valdaora di Sopra facing the Dolomites, and back the same way"
+    },
+    "antholz-lutterkopf-durakopf": {
+      "name": "Lutterkopf and Durakopf loop above Rasun di Sopra",
+      "slug": "rasun-lutterkopf-durakopf-loop",
+      "gloss": "a panoramic loop from the car park below the Oberstallerhof above Rasun di Sopra, up path 20 through shady woods to the Mudler mountain inn, on path 31 to the Lutterkopf and along the ridge to the Durakopf, with views over the Antholz valley, the Val Pusteria and the Dolomites, down path 38 to the Malga di Tesido and back by forest road 38A and path 20"
+    },
+    "antholz-rovina-altrasen": {
+      "name": "Altrasen castle ruin loop above Rasun di Sotto",
+      "slug": "rasun-di-sotto-altrasen-ruin-loop",
+      "gloss": "a loop above Rasun di Sotto from the cemetery on path 20 towards the Oberstall farms, up a narrow path, steep in places, through the wood to the ruin of Altrasen castle, on up to the Obergoste farms and back down through the farmland to the village"
+    },
+    "eggental-cinema-steineggerhof": {
+      "name": "The mountain cinema loop above Steinegg",
+      "slug": "steinegg-mountain-cinema-loop",
+      "gloss": "a family loop from the village square of Steinegg (Collepietra) on paths through woods and meadows to the Spitzköfele viewpoint, down past the Kummer farm and up path 2B to the Steineggerhof mountain cinema, whose wooden seats face the Schlern and the Rosengarten, then past the astronomy trail and the forest playground on the Pstosser Bühl back to the village"
+    },
+    "eggental-prati-frin-winter": {
+      "name": "To the Frin meadows at Carezza in winter",
+      "slug": "frin-meadows-carezza-winter",
+      "gloss": "a winter walk from the Hotel Moseralm at Carezza up path 16, a well-prepared forest road past a few old private alpine huts, to the bench at the top of the wide Frin meadows, facing the Rosengarten and the Latemar, and back the same way"
+    },
+    "eggental-obergummer-schillerhof-winter": {
+      "name": "Path 1 from San Valentino di Sopra towards the Schillerhof in winter",
+      "slug": "obergummer-path-1-schillerhof-winter",
+      "gloss": "a winter walk from the car park by the Lärchenwald inn at San Valentino di Sopra (Obergummer) along path 1, a well-prepared forest road with gentle climbs and level stretches through a quiet snowy landscape, to the Schillerhof at about 1,570 m, now closed for good, and back the same way"
+    },
+    "steinegg-kreuzweg": {
+      "name": "The Stations of the Cross path above Steinegg",
+      "slug": "steinegg-kreuzweg-kaserer-bild",
+      "gloss": "the Kreuzweg, a Stations of the Cross path above Steinegg (Collepietra): path 4 climbs as a forest track from the Steinegg road past the wayside stations, then along the quiet Riedl lane to the Kaserer Bild chapel, where several paths meet, and back the same way"
+    },
+    "valdisole-malga-tremenesca": {
+      "name": "Malga Tremenesca from the Fontanon",
+      "slug": "rabbi-malga-tremenesca",
+      "gloss": "a climb from the Fontanon car park above Rabbi Bagni on path 109 and a grassy lane to Malga Tremenesca Bassa, up through the wood to the dirt road of Malga Tremenesca Alta and on to the malga at about 2,000 m, facing Malga Monte Sole across the Val di Rabbi, and back the same way"
+    },
+    "luesen-kreuzweg": {
+      "name": "The Kreuzweg loop above Lüsen",
+      "slug": "luesen-kreuzweg",
+      "gloss": "a loop from the village of Lüsen on the waymarked Kreuzweg, the stations-of-the-cross path of the provincial register: up the Joseph-Gargitter-Weg (path 1) through meadows and woods, on to the Rungg farms and along a path across the slope, then back by the Petschied lane and the Joseph-Gargitter-Weg to the village"
+    },
+    "welsberg-korn-zum-brot": {
+      "name": "The grain-to-bread path at Welsberg",
+      "slug": "welsberg-korn-zum-brot",
+      "gloss": "a short theme path on the edge of Welsberg in the Pustertal, from the Ried lanes along the Schießstandweg and a path across the fields to a farm track by the village, on the register’s “from grain to bread” trail, and back the same way"
+    },
+    "valsugana-chiesetta-san-biagio": {
+      "name": "The San Biagio chapel above Levico Terme",
+      "slug": "levico-terme-chiesetta-san-biagio",
+      "gloss": "a short clockwise loop from the Parco Belvedere car park at Levico Terme, up a white road with views to the hilltop chapel of San Biagio, a fourteenth-century pilgrims’ church on an old hill-fort site, and down a level lane and a zigzag path back to the white road"
+    },
+    "vallagarina-lila-magia-del-bosco": {
+      "name": "Lila’s woodland path along the Rio Cavallo at Calliano",
+      "slug": "calliano-lila-magia-del-bosco",
+      "gloss": "a short path from the playground at Calliano up along the Rio Cavallo stream to the Zambel waterfall, past the panels of Lila’s story and eight land-art pieces of wood, iron and glass made with the village school children, and back the same way"
     }
   }
 }

@@ -223,11 +223,36 @@
       ],
       "highPoint": 1871
     },
+    "antholz-lutterkopf-durakopf": {
+      "regions": [
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 2255
+    },
     "antholz-mittertaler-hoehenweg-loop": {
       "regions": [
         "IT-32-BZ-12"
       ],
       "highPoint": 1863
+    },
+    "antholz-rasun-bagni-di-salomone": {
+      "regions": [
+        "IT-32-BZ-12",
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 1094
+    },
+    "antholz-rasun-di-sotto-goste": {
+      "regions": [
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 1121
+    },
+    "antholz-rovina-altrasen": {
+      "regions": [
+        "IT-32-BZ-13"
+      ],
+      "highPoint": 1416
     },
     "antholz-vogelgrand-passo-stalle": {
       "regions": [
@@ -999,6 +1024,12 @@
       ],
       "highPoint": 2274
     },
+    "brixen-fane-alm": {
+      "regions": [
+        "IT-32-BZ-09"
+      ],
+      "highPoint": 1747
+    },
     "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia": {
       "regions": [
         "IT-32-BZ-09"
@@ -1016,6 +1047,12 @@
         "IT-32-BZ-09"
       ],
       "highPoint": 2222
+    },
+    "bruneck-gais-lahne": {
+      "regions": [
+        "IT-32-BZ-12"
+      ],
+      "highPoint": 944
     },
     "cadini": {
       "regions": [
@@ -1447,6 +1484,13 @@
       ],
       "highPoint": 1972
     },
+    "eggental-cinema-steineggerhof": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18"
+      ],
+      "highPoint": 994
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "regions": [
         "IT-32-BZ-17",
@@ -1518,6 +1562,13 @@
       ],
       "highPoint": 1552
     },
+    "eggental-obergummer-schillerhof-winter": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1599
+    },
     "eggental-passo-nigra-baita-messnerjoch": {
       "regions": [
         "IT-32-BZ-18",
@@ -1537,6 +1588,13 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 1523
+    },
+    "eggental-prati-frin-winter": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-02"
+      ],
+      "highPoint": 1704
     },
     "eisacktal-raas-raiermoos": {
       "regions": [
@@ -2397,6 +2455,12 @@
       ],
       "highPoint": 1854
     },
+    "kiens-hoefeweg-st-sigmund": {
+      "regions": [
+        "IT-32-BZ-10"
+      ],
+      "highPoint": 1058
+    },
     "kiens-hofern-rundweg": {
       "regions": [
         "IT-32-BZ-10"
@@ -2434,6 +2498,18 @@
         "IT-32-BZ-18-01"
       ],
       "highPoint": 1610
+    },
+    "kronplatz-malga-angerer-6a": {
+      "regions": [
+        "IT-32-BZ-19"
+      ],
+      "highPoint": 1412
+    },
+    "kronplatz-malga-oberegger-trattes": {
+      "regions": [
+        "IT-32-BZ-19"
+      ],
+      "highPoint": 1627
     },
     "kronplatz-passeggiata-leggendaria-sul-kienberg": {
       "regions": [
@@ -3049,6 +3125,13 @@
         "CH-4221"
       ],
       "highPoint": 813
+    },
+    "luesen-kreuzweg": {
+      "regions": [
+        "IT-32-BZ-18",
+        "IT-32-BZ-18-01"
+      ],
+      "highPoint": 1064
     },
     "luesen-panoramaweg": {
       "regions": [
@@ -6306,6 +6389,13 @@
       ],
       "highPoint": 1128
     },
+    "steinegg-kreuzweg": {
+      "regions": [
+        "IT-32-BZ-17",
+        "IT-32-BZ-18"
+      ],
+      "highPoint": 1289
+    },
     "steinegg-pyramidenrundweg": {
       "regions": [
         "IT-32-BZ-17",
@@ -6893,6 +6983,12 @@
       ],
       "highPoint": 1920
     },
+    "valdisole-malga-tremenesca": {
+      "regions": [
+        "IT-32-TN-19"
+      ],
+      "highPoint": 2019
+    },
     "valdisole-marilleva-1400-malga-alta-di-fazzon": {
       "regions": [
         "IT-32-TN-19"
@@ -7128,6 +7224,12 @@
       ],
       "highPoint": 1374
     },
+    "vallagarina-lila-magia-del-bosco": {
+      "regions": [
+        "IT-32-TN-06"
+      ],
+      "highPoint": 226
+    },
     "vallarsa-sat-e117-passo-buole": {
       "regions": [
         "IT-32-TN-14"
@@ -7283,6 +7385,12 @@
         "IT-21-VC-01"
       ],
       "highPoint": 1919
+    },
+    "valsugana-chiesetta-san-biagio": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 577
     },
     "valsugana-malghe-alta-val-calamento": {
       "regions": [
@@ -7686,6 +7794,12 @@
         "AT-02-12-02"
       ],
       "highPoint": 1018
+    },
+    "welsberg-korn-zum-brot": {
+      "regions": [
+        "IT-32-BZ-19"
+      ],
+      "highPoint": 1222
     },
     "wilder-kaiser-ellmauer-steinkreis": {
       "regions": [

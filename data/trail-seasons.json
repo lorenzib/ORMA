@@ -585,6 +585,22 @@
         }
       }
     },
+    "antholz-lutterkopf-durakopf": {
+      "highPoint": 2255,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2255
+      }
+    },
     "antholz-mittertaler-hoehenweg-loop": {
       "highPoint": 1863,
       "snow": {
@@ -598,6 +614,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1863
+      }
+    },
+    "antholz-rasun-bagni-di-salomone": {
+      "highPoint": 1094,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1094
+      }
+    },
+    "antholz-rasun-di-sotto-goste": {
+      "highPoint": 1121,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1121
+      }
+    },
+    "antholz-rovina-altrasen": {
+      "highPoint": 1416,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1416
       }
     },
     "antholz-vogelgrand-passo-stalle": {
@@ -2497,6 +2549,20 @@
         }
       }
     },
+    "brixen-fane-alm": {
+      "highPoint": 1747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1747
+      }
+    },
     "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia": {
       "highPoint": 1852,
       "recommended": {
@@ -2547,6 +2613,18 @@
           "url": "https://www.outdooractive.com/it/r/802415365",
           "accessedAt": "2026-12-10"
         }
+      }
+    },
+    "bruneck-gais-lahne": {
+      "highPoint": 944,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 944
       }
     },
     "cadini": {
@@ -3577,6 +3655,26 @@
         "highPoint": 1745
       }
     },
+    "eggental-cinema-steineggerhof": {
+      "highPoint": 994,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Cinema di Montagna in Val d’Ega – Steineggerhof (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/801193037",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "eggental-dal-passo-costalunga-al-lago-di-carezza": {
       "highPoint": 1762,
       "recommended": {
@@ -3748,6 +3846,26 @@
         "highPoint": 1552
       }
     },
+    "eggental-obergummer-schillerhof-winter": {
+      "highPoint": 1599,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale a San Valentino di Sopra (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/55782928",
+          "accessedAt": "2026-12-14"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-14",
+        "why": "No summer page from the board for path 1 from San Valentino di Sopra to the Schillerhof (the hut it led to is closed for good), so there are no summer months on record; kept to the board’s winter months."
+      }
+    },
     "eggental-passo-nigra-baita-messnerjoch": {
       "highPoint": 1892,
       "recommended": {
@@ -3803,6 +3921,44 @@
           "url": "https://www.outdooractive.com/it/r/810054677",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eggental-prati-frin-winter": {
+      "highPoint": 1704,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale ai prati Frin a Carezza (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/35328781",
+          "accessedAt": "2026-12-14"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "source": {
+            "label": "Eggental – Val d’Ega, Escursione circolare per famiglie dall’hotel Moseralm ai prati Frin e alla malga Ochsenhütte (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/18403082",
+            "accessedAt": "2026-12-14"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-14",
+        "why": "OSM tracks and paths the whole way (forest road and path 16, no meadow-only, groomed-only or frozen-lake stretch); no ski run on or beside it, and it only crosses the Carezza cross-country tracks twice (OSM, 14 Dec 2026); the board does not close it in summer; roads (180 m of quiet lane), dog rules and size pass the summer checks. Summer months: the board’s summer family loop from the Hotel Moseralm to the Frin meadows, 99% of this line."
       }
     },
     "eisacktal-raas-raiermoos": {
@@ -6708,6 +6864,30 @@
         "highPoint": 1854
       }
     },
+    "kiens-hoefeweg-st-sigmund": {
+      "highPoint": 1058,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverein Kiens, Il sentiero dei masi tra S. Sigismondo e Chienes (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/16419305",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "kiens-hofern-rundweg": {
       "highPoint": 1166,
       "recommended": {
@@ -6834,6 +7014,32 @@
           "url": "https://www.outdooractive.com/it/r/810055911",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "kronplatz-malga-angerer-6a": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
+      }
+    },
+    "kronplatz-malga-oberegger-trattes": {
+      "highPoint": 1627,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1627
       }
     },
     "kronplatz-passeggiata-leggendaria-sul-kienberg": {
@@ -8876,6 +9082,18 @@
           "url": "https://www.outdooractive.com/de/r/23067292",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "luesen-kreuzweg": {
+      "highPoint": 1064,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1064
       }
     },
     "luesen-panoramaweg": {
@@ -18212,6 +18430,18 @@
         }
       }
     },
+    "steinegg-kreuzweg": {
+      "highPoint": 1289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1289
+      }
+    },
     "steinegg-pyramidenrundweg": {
       "highPoint": 983,
       "snow": {
@@ -19777,6 +20007,22 @@
         }
       }
     },
+    "valdisole-malga-tremenesca": {
+      "highPoint": 2019,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2019
+      }
+    },
     "valdisole-marilleva-1400-malga-alta-di-fazzon": {
       "highPoint": 1664,
       "recommended": {
@@ -20436,6 +20682,18 @@
         }
       }
     },
+    "vallagarina-lila-magia-del-bosco": {
+      "highPoint": 226,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 226
+      }
+    },
     "vallarsa-sat-e117-passo-buole": {
       "highPoint": 1449,
       "snow": {
@@ -20760,6 +21018,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1919
+      }
+    },
+    "valsugana-chiesetta-san-biagio": {
+      "highPoint": 577,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 577
       }
     },
     "valsugana-malghe-alta-val-calamento": {
@@ -21806,6 +22076,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1018
+      }
+    },
+    "welsberg-korn-zum-brot": {
+      "highPoint": 1222,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1222
       }
     },
     "wilder-kaiser-ellmauer-steinkreis": {
