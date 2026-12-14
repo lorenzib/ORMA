@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Limone Piemonte, where waymarked path L30 starts": "Limone Piemonte, dove parte il sentiero L30",
   "Route map of Colle Cagera from Limone Piemonte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Limone Piemonte al Colle Cagera: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

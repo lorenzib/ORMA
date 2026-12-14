@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Ponte Rio Torto: 2.6 km and about 357 m of climbing to Sella del Cavallo, then the same way back, about 2 h 30 in all, measured by ORMA.": "Parti dal Ponte Rio Torto: 2,6 km e circa 357 m di salita fino alla Sella del Cavallo, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
   "Pedemonte asks for dogs on a lead in public places, and a muzzle on large dogs": "Pedemonte chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia",
   "About 1.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 1,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "The car park at Ponte Rio Torto": "Il parcheggio del Ponte Rio Torto",
   "Route map of Sella del Cavallo from Ponte Rio Torto: its line and its climb, drawn by ORMA": "Mappa del percorso Sella del Cavallo da Ponte Rio Torto: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",

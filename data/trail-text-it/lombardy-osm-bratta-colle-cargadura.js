@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path 726 from Bratta to Colle Cargadura, through the woods and open slopes of the mountains above Lake Iseo: 2.8 km there and back with 210 m of climb, about 1 h 30.": "Il sentiero 726 da Bratta al Colle Cargadura, tra i boschi e i pendii aperti dei monti sopra il lago d’Iseo: 2,8 km andata e ritorno con 210 m di dislivello, circa 1 h 30.",
   "Start at Bratta: 1.4 km and about 210 m up to Colle Cargadura, then the same way back, about 1 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.": "Parti da Bratta: 1,4 km e circa 210 m di salita fino al Colle Cargadura, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurate da ORMA. Di solito percorribile anche d’inverno, salvo dopo una nevicata; d’estate parti presto.",
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
-  "Forest track": "Strada forestale",
+  "Forest track": "Pista forestale",
   "Bratta, where path 726 starts": "Bratta, dove parte il sentiero 726",
   "Route map of Bratta to Colle Cargadura: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bratta al Colle Cargadura: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",

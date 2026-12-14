@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path VU7A from Milanetto up through the woods past Mirabello and Cassano to Chiesa di San Giovanni Battista, and back the same way: 2.5 km there and back with 126 m of climb, about 1 h.": "Il sentiero VU7A da Milanetto nel bosco passando per Mirabello e Cassano fino alla Chiesa di San Giovanni Battista, e ritorno per la stessa via: 2,5 km andata e ritorno con 126 m di dislivello, circa 1 h.",
   "Start at Milanetto: 1.3 km and about 126 m up to Chiesa di San Giovanni Battista, then the same way back, about 1 h in all, measured by ORMA. Part shaded, part open.": "Parti da Milanetto: 1,3 km e circa 126 m di salita fino alla Chiesa di San Giovanni Battista, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "Forest track and path": "Strada forestale e sentiero",
+  "Forest track and path": "Pista forestale e sentiero",
   "Milanetto, Ameno, where waymarked path VU7A starts": "Milanetto, Ameno, dove parte il sentiero VU7A",
   "Route map of Chiesa di San Giovanni Battista from Milanetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Milanetto alla Chiesa di San Giovanni Battista: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
