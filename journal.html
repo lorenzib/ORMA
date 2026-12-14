@@ -293,6 +293,10 @@
   .dg-main--journal:empty{display:none;}
   /* A guest's dog has its account card right here: no second one on top. */
   body:has(#dogPage[data-dog-kind="guest"]) .dog-profile-banner{display:none !important;}
+  /* ...and the dog, the card and "Luna's walks" already are the page: no
+     second title and line under them. */
+  body:has(#dogPage[data-dog-kind="guest"]) .section-page-head{display:none;}
+  body:has(#dogPage[data-dog-kind="guest"]) .dg-main--journal{padding-bottom:32px;}
   .dg-hero{display:flex;gap:16px;align-items:center;}
   .dg-avatar{flex:none;width:76px;height:76px;border-radius:50%;background:#F1E3B8 center/cover no-repeat;color:#2E4034;display:flex;align-items:center;justify-content:center;font:700 26px 'Bricolage Grotesque',sans-serif;}
   .dg-who h1,.dg-who h2{margin:0;font:700 28px/1.1 'Bricolage Grotesque',sans-serif;color:var(--ink);}

@@ -60,6 +60,8 @@ describe('one Journal page', () => {
     expect(page.querySelector('.dg-row')).toBeNull();
     // The strip under the top bar would say the same thing twice.
     expect(read('journal.html')).toContain('body:has(#dogPage[data-dog-kind="guest"]) .dog-profile-banner{display:none !important;}');
+    // Nor a second title under the dog and its walks.
+    expect(read('journal.html')).toContain('body:has(#dogPage[data-dog-kind="guest"]) .section-page-head{display:none;}');
   });
 
   test('no dog yet: this part stays empty, the strip on top asks', () => {
