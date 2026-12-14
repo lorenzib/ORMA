@@ -46,9 +46,26 @@
 
 /**
  * Enough points to draw the route recognisably at the size it is drawn.
- * The SVG is 700px wide, so eighty points is roughly one every nine pixels.
+ * The SVG is 700px wide, so thirty-two points is roughly one every twenty-two
+ * pixels: the shape, the loop and the turns, not every bend. It was eighty
+ * until 14 December 2026, when the catalogue's 1,454 lined trails outgrew the
+ * queue budget at about 2.3 KB a review; the preview is most of that, so it got
+ * coarser rather than the store bigger. That buys room for about 3,000 trails.
+ * Past that the queue needs a different shape (one document per review), not
+ * a coarser sketch.
  */
-const MAX_PREVIEW_POINTS = 80;
+const MAX_PREVIEW_POINTS = 32;
+
+/**
+ * Sampled points between the two ends need no more than about ten metres, four
+ * decimals of a degree, at twenty-two pixels a point. The ends stay exact,
+ * because whether a route closes is read off them. This takes about a third
+ * off every preview.
+ */
+const PREVIEW_DECIMALS = 4;
+const roundPreviewPoint = point => (Array.isArray(point)
+  ? point.map(value => (typeof value === 'number' ? Number(value.toFixed(PREVIEW_DECIMALS)) : value))
+  : point);
 
 /**
  * Evenly spaced samples, keeping the first and last exactly. Keeping the true
@@ -59,7 +76,8 @@ function simplifyCoordinates(coordinates, max = MAX_PREVIEW_POINTS) {
   if (!Array.isArray(coordinates) || coordinates.length <= max || max < 2) return coordinates;
   const step = (coordinates.length - 1) / (max - 1);
   const sampled = [];
-  for (let index = 0; index < max; index += 1) sampled.push(coordinates[Math.round(index * step)]);
+  for (let index = 0; index < max; index += 1) sampled.push(roundPreviewPoint(coordinates[Math.round(index * step)]));
+  sampled[0] = coordinates[0];
   sampled[sampled.length - 1] = coordinates[coordinates.length - 1];
   return sampled;
 }
