@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-neyron-rifugio-bertone",
+  "distanceKm": 9.8,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1617
+    },
+    {
+      "km": 0.1,
+      "elev": 1616
+    },
+    {
+      "km": 0.8,
+      "elev": 1647
+    },
+    {
+      "km": 1.5,
+      "elev": 1767
+    },
+    {
+      "km": 2.3,
+      "elev": 1837
+    },
+    {
+      "km": 3,
+      "elev": 1944
+    },
+    {
+      "km": 3.7,
+      "elev": 1957
+    },
+    {
+      "km": 4.5,
+      "elev": 2008
+    },
+    {
+      "km": 4.6,
+      "elev": 2050
+    },
+    {
+      "km": 5.1,
+      "elev": 2046
+    },
+    {
+      "km": 5.8,
+      "elev": 1950
+    },
+    {
+      "km": 6.6,
+      "elev": 1913
+    },
+    {
+      "km": 7.3,
+      "elev": 1894
+    },
+    {
+      "km": 8.1,
+      "elev": 1763
+    },
+    {
+      "km": 8.8,
+      "elev": 1664
+    },
+    {
+      "km": 9.5,
+      "elev": 1631
+    },
+    {
+      "km": 9.8,
+      "elev": 1617
+    }
+  ]
+}

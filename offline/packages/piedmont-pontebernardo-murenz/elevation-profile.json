@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pontebernardo-murenz",
+  "distanceKm": 2.4,
+  "ascentM": 256,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1319
+    },
+    {
+      "km": 0.2,
+      "elev": 1352
+    },
+    {
+      "km": 0.4,
+      "elev": 1401
+    },
+    {
+      "km": 0.5,
+      "elev": 1432
+    },
+    {
+      "km": 0.7,
+      "elev": 1474
+    },
+    {
+      "km": 0.9,
+      "elev": 1523
+    },
+    {
+      "km": 1.1,
+      "elev": 1557
+    },
+    {
+      "km": 1.2,
+      "elev": 1575
+    },
+    {
+      "km": 1.3,
+      "elev": 1557
+    },
+    {
+      "km": 1.5,
+      "elev": 1526
+    },
+    {
+      "km": 1.6,
+      "elev": 1474
+    },
+    {
+      "km": 1.8,
+      "elev": 1432
+    },
+    {
+      "km": 2,
+      "elev": 1383
+    },
+    {
+      "km": 2.2,
+      "elev": 1354
+    },
+    {
+      "km": 2.3,
+      "elev": 1328
+    },
+    {
+      "km": 2.4,
+      "elev": 1319
+    }
+  ]
+}

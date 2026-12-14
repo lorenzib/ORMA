@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-sentiero-della-lora",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 457,
+    "highestPointM": 1767,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.697358,
+    "lng": 11.151999,
+    "label": "The Rifugio Cesare Battisti at La Gazza above Recoaro Terme, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole path is a mountain path (T2 on OSM) with a steady, steep climb in zigzags: wear proper boots and keep your dog close on the way down.",
+    "Above the wood the path is open among mountain pines: on a hot day start early and carry plenty of water for your dog.",
+    "Avoid the path when bad weather is forecast, as the board advises.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Cesare Battisti to the Passo della Lora (CAI 110)": "Dal Rifugio Cesare Battisti al Passo della Lora (sentiero CAI 110)",
+    "The Rifugio Cesare Battisti at La Gazza above Recoaro Terme, the published start": "Il Rifugio Cesare Battisti alla Gazza sopra Recoaro Terme, la partenza indicata",
+    "The whole path is a mountain path (T2 on OSM) with a steady, steep climb in zigzags: wear proper boots and keep your dog close on the way down.": "Tutto il percorso è un sentiero di montagna (T2 su OSM) con una salita costante e ripida a tornanti: usa scarponi e tieni il cane vicino in discesa.",
+    "Above the wood the path is open among mountain pines: on a hot day start early and carry plenty of water for your dog.": "Sopra il bosco il sentiero è scoperto tra i mughi: nelle giornate calde parti presto e porta molta acqua per il cane.",
+    "Avoid the path when bad weather is forecast, as the board advises.": "Evita il sentiero quando è previsto maltempo, come consiglia l’ente."
+  }
+}

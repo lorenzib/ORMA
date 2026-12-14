@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-probace-tourves",
+  "distanceKm": 7.5,
+  "ascentM": 264,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 289
+    },
+    {
+      "km": 0.1,
+      "elev": 286
+    },
+    {
+      "km": 0.6,
+      "elev": 312
+    },
+    {
+      "km": 1.1,
+      "elev": 297
+    },
+    {
+      "km": 1.7,
+      "elev": 327
+    },
+    {
+      "km": 2.3,
+      "elev": 340
+    },
+    {
+      "km": 2.8,
+      "elev": 368
+    },
+    {
+      "km": 3.4,
+      "elev": 412
+    },
+    {
+      "km": 3.9,
+      "elev": 430
+    },
+    {
+      "km": 4.5,
+      "elev": 499
+    },
+    {
+      "km": 4.7,
+      "elev": 507
+    },
+    {
+      "km": 5,
+      "elev": 501
+    },
+    {
+      "km": 5.6,
+      "elev": 484
+    },
+    {
+      "km": 6.1,
+      "elev": 382
+    },
+    {
+      "km": 6.7,
+      "elev": 321
+    },
+    {
+      "km": 7.3,
+      "elev": 291
+    },
+    {
+      "km": 7.5,
+      "elev": 289
+    }
+  ]
+}

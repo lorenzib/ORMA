@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chemin-des-eveques-lurs",
+  "distanceKm": 8.6,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 554
+    },
+    {
+      "km": 0.7,
+      "elev": 576
+    },
+    {
+      "km": 1.4,
+      "elev": 586
+    },
+    {
+      "km": 1.5,
+      "elev": 597
+    },
+    {
+      "km": 2,
+      "elev": 569
+    },
+    {
+      "km": 2.6,
+      "elev": 528
+    },
+    {
+      "km": 3.2,
+      "elev": 471
+    },
+    {
+      "km": 3.8,
+      "elev": 441
+    },
+    {
+      "km": 4.5,
+      "elev": 425
+    },
+    {
+      "km": 5.1,
+      "elev": 433
+    },
+    {
+      "km": 5.6,
+      "elev": 397
+    },
+    {
+      "km": 5.8,
+      "elev": 427
+    },
+    {
+      "km": 6.4,
+      "elev": 508
+    },
+    {
+      "km": 7.1,
+      "elev": 522
+    },
+    {
+      "km": 7.8,
+      "elev": 517
+    },
+    {
+      "km": 8.4,
+      "elev": 565
+    },
+    {
+      "km": 8.6,
+      "elev": 554
+    }
+  ]
+}

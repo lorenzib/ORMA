@@ -53,6 +53,8 @@ const GENERATED = [
   'offline-packages.js',
   // build:avalanche-regions (the generate step) writes it again from the lines.
   'data/trail-avalanche-regions.json',
+  // The generate step adds the batch's walks to it (build:winter-sun --only).
+  'data/winter-sun.json',
 ];
 const GENERATED_DIRS = ['trails/', 'it/', 'data/regions/', 'data/trail-details/', 'data/trail-text-it/', 'offline/'];
 const HAND = [AUDITS, ROUTE_SOURCES, SLUGS, IMAGES, SEASONS, IT_NAMES, LINES, COUNT_TEST];
@@ -587,6 +589,10 @@ function stepGenerate(spec, root, log) {
   run(root, 'npm', ['run', '-s', 'generate:artifacts'], { env: offline, quiet: true });
   run(root, 'npm', ['run', '-s', 'build:trail-page-bundle'], { quiet: true });
   run(root, 'npm', ['run', '-s', 'build:avalanche-regions'], { quiet: true });
+  // Winter sun is built by hand per walk (it needs terrain tiles), so a batch adds
+  // its own walks; without them a big train drops the catalogue under the 90% test.
+  const sun = run(root, 'npm', ['run', '-s', 'build:winter-sun', '--', '--only', spec.walks.map(w => w.id).join(',')], { quiet: true, allowFail: true });
+  if (!sun.ok) log(`[board-batch] generate: winter sun not built for this batch (terrain tiles unreachable); run build:winter-sun -- --only <ids> before merging`);
   // promote:trails re-stamps the other regions' height caches; a board batch never changes them.
   for (const cache of ['data/elevation-cache-dolomites.json', 'data/elevation-cache-savoy.json']) {
     run(root, 'git', ['checkout', 'HEAD', '--', cache], { quiet: true, allowFail: true });

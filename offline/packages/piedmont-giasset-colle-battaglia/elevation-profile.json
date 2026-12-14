@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-giasset-colle-battaglia",
+  "distanceKm": 3.8,
+  "ascentM": 423,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1878
+    },
+    {
+      "km": 0.3,
+      "elev": 1938
+    },
+    {
+      "km": 0.6,
+      "elev": 1989
+    },
+    {
+      "km": 0.9,
+      "elev": 2078
+    },
+    {
+      "km": 1.2,
+      "elev": 2171
+    },
+    {
+      "km": 1.5,
+      "elev": 2263
+    },
+    {
+      "km": 1.7,
+      "elev": 2293
+    },
+    {
+      "km": 1.9,
+      "elev": 2328
+    },
+    {
+      "km": 2,
+      "elev": 2309
+    },
+    {
+      "km": 2.3,
+      "elev": 2279
+    },
+    {
+      "km": 2.6,
+      "elev": 2183
+    },
+    {
+      "km": 2.9,
+      "elev": 2099
+    },
+    {
+      "km": 3.1,
+      "elev": 2035
+    },
+    {
+      "km": 3.4,
+      "elev": 1962
+    },
+    {
+      "km": 3.7,
+      "elev": 1924
+    },
+    {
+      "km": 3.8,
+      "elev": 1878
+    }
+  ]
+}

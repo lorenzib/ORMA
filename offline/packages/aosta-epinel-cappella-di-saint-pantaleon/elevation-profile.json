@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-epinel-cappella-di-saint-pantaleon",
+  "distanceKm": 6.4,
+  "ascentM": 308,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1491
+    },
+    {
+      "km": 0.5,
+      "elev": 1513
+    },
+    {
+      "km": 1,
+      "elev": 1540
+    },
+    {
+      "km": 1.5,
+      "elev": 1598
+    },
+    {
+      "km": 1.9,
+      "elev": 1696
+    },
+    {
+      "km": 2.5,
+      "elev": 1736
+    },
+    {
+      "km": 2.9,
+      "elev": 1770
+    },
+    {
+      "km": 3.1,
+      "elev": 1797
+    },
+    {
+      "km": 3.4,
+      "elev": 1770
+    },
+    {
+      "km": 3.9,
+      "elev": 1736
+    },
+    {
+      "km": 4.4,
+      "elev": 1713
+    },
+    {
+      "km": 4.9,
+      "elev": 1603
+    },
+    {
+      "km": 5.3,
+      "elev": 1540
+    },
+    {
+      "km": 5.8,
+      "elev": 1506
+    },
+    {
+      "km": 6.3,
+      "elev": 1491
+    },
+    {
+      "km": 6.4,
+      "elev": 1491
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+// piedmont-madonna-della-neve-san-bernardo-di-mares in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 453 from Madonna della Neve up across open slopes and pastures past Madonna della Neve di Canischio to San Bernardo di Mares, and back the same way": "il sentiero 453 dalla Madonna della Neve su pendii aperti e pascoli passando per Madonna della Neve di Canischio fino a San Bernardo di Mares, e ritorno per la stessa via",
+  "Waymarked path 453 from Madonna della Neve up across open slopes and pastures past Madonna della Neve di Canischio to San Bernardo di Mares, and back the same way: 11.5 km there and back with 650 m of climb, about 4 h 55.": "Il sentiero 453 dalla Madonna della Neve su pendii aperti e pascoli passando per Madonna della Neve di Canischio fino a San Bernardo di Mares, e ritorno per la stessa via: 11,5 km andata e ritorno con 650 m di dislivello, circa 4 h 55.",
+  "Start at Madonna della Neve: 5.7 km and about 650 m up to San Bernardo di Mares, then the same way back, about 4 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Madonna della Neve: 5,7 km e circa 650 m di salita fino a San Bernardo di Mares, poi ritorno per la stessa via, circa 4 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Madonna della Neve, Canischio, where waymarked path 453 starts": "Madonna della Neve, Canischio, dove parte il sentiero 453",
+  "Route map of San Bernardo di Mares from Madonna della Neve: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Madonna della Neve a San Bernardo di Mares: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Madonna della Neve (Canischio), at about 889 m. The red and white signs for waymarked path 453 start here.": "Parti dalla Madonna della Neve (Canischio), a circa 889 m. Qui partono i segnavia bianco-rossi del sentiero 453.",
+  "Follow the signs for waymarked path 453 past Madonna della Neve di Canischio to San Bernardo di Mares. Come back the same way.": "Segui i segnavia del sentiero 453 passando per Madonna della Neve di Canischio fino a San Bernardo di Mares. Torna per la stessa via.",
+  "Waymarked path 453 signs at Madonna della Neve; Madonna della Neve di Canischio; San Bernardo di Mares; back the same way.": "Segnavia del sentiero 453 alla Madonna della Neve; Madonna della Neve di Canischio; San Bernardo di Mares; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

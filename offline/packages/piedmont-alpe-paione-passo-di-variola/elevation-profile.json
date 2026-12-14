@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-paione-passo-di-variola",
+  "distanceKm": 11.9,
+  "ascentM": 763,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1633
+    },
+    {
+      "km": 0.9,
+      "elev": 1699
+    },
+    {
+      "km": 1.8,
+      "elev": 1829
+    },
+    {
+      "km": 2.7,
+      "elev": 1942
+    },
+    {
+      "km": 3.6,
+      "elev": 1911
+    },
+    {
+      "km": 4.5,
+      "elev": 2033
+    },
+    {
+      "km": 5.4,
+      "elev": 2115
+    },
+    {
+      "km": 5.8,
+      "elev": 2226
+    },
+    {
+      "km": 6.2,
+      "elev": 2183
+    },
+    {
+      "km": 7.1,
+      "elev": 2079
+    },
+    {
+      "km": 8,
+      "elev": 1927
+    },
+    {
+      "km": 8.9,
+      "elev": 1960
+    },
+    {
+      "km": 9.8,
+      "elev": 1870
+    },
+    {
+      "km": 10.7,
+      "elev": 1709
+    },
+    {
+      "km": 11.6,
+      "elev": 1695
+    },
+    {
+      "km": 11.9,
+      "elev": 1633
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tegernsee-riederstein",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 472,
+    "highestPointM": 1197,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 47.712992,
+    "lng": 11.767771,
+    "label": "Prinzenweg walkers’ car park (Alpbachtal), Tegernsee"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Stations of the Cross to the chapel are a steep path, mostly on wooden steps, and the descent towards Rottach-Egern is steep too (T2, about 2.6 km): take them slowly with your dog on a short lead.",
+    "The Riederstein chapel stands on a rock pinnacle high above the lake: keep your dog close at the top.",
+    "Cattle may graze the meadows by the Galaun in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Riederstein chapel and the Galaun from Tegernsee": "La cappella del Riederstein e il Galaun da Tegernsee",
+    "Prinzenweg walkers’ car park (Alpbachtal), Tegernsee": "Parcheggio per escursionisti Prinzenweg (Alpbachtal), Tegernsee",
+    "The Stations of the Cross to the chapel are a steep path, mostly on wooden steps, and the descent towards Rottach-Egern is steep too (T2, about 2.6 km): take them slowly with your dog on a short lead.": "La Via Crucis fino alla cappella è un sentiero ripido, soprattutto su gradini di legno, e anche la discesa verso Rottach-Egern è ripida (T2, circa 2,6 km): procedi con calma con il cane al guinzaglio corto.",
+    "The Riederstein chapel stands on a rock pinnacle high above the lake: keep your dog close at the top.": "La cappella del Riederstein sta su un pinnacolo di roccia alto sopra il lago: in cima tieni il cane vicino.",
+    "Cattle may graze the meadows by the Galaun in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche possono pascolare sui prati vicino al Galaun: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-creton-nostra-signora-d-oropa",
+  "distanceKm": 4.3,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1337
+    },
+    {
+      "km": 0.3,
+      "elev": 1390
+    },
+    {
+      "km": 0.7,
+      "elev": 1435
+    },
+    {
+      "km": 1,
+      "elev": 1439
+    },
+    {
+      "km": 1.3,
+      "elev": 1506
+    },
+    {
+      "km": 1.6,
+      "elev": 1540
+    },
+    {
+      "km": 1.9,
+      "elev": 1601
+    },
+    {
+      "km": 2.1,
+      "elev": 1638
+    },
+    {
+      "km": 2.2,
+      "elev": 1632
+    },
+    {
+      "km": 2.5,
+      "elev": 1563
+    },
+    {
+      "km": 2.9,
+      "elev": 1544
+    },
+    {
+      "km": 3.2,
+      "elev": 1462
+    },
+    {
+      "km": 3.5,
+      "elev": 1435
+    },
+    {
+      "km": 3.8,
+      "elev": 1405
+    },
+    {
+      "km": 4.2,
+      "elev": 1366
+    },
+    {
+      "km": 4.3,
+      "elev": 1337
+    }
+  ]
+}
