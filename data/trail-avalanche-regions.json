@@ -330,12 +330,6 @@
       ],
       "highPoint": 1814
     },
-    "aosta-champoluc-san-grato": {
-      "regions": [
-        "IT-23-AO-07"
-      ],
-      "highPoint": 1814
-    },
     "aosta-chateau-cappella-di-santa-maria-maddalena": {
       "regions": [
         "IT-23-AO-17"
@@ -524,12 +518,6 @@
         "IT-23-AO-01"
       ],
       "highPoint": 1227
-    },
-    "aosta-mandrou-santuario-de-notre-dame-de-bon-secours": {
-      "regions": [
-        "IT-23-AO-07"
-      ],
-      "highPoint": 2024
     },
     "aosta-mongnod-col-de-saint-pantaleon": {
       "regions": [
@@ -3228,12 +3216,6 @@
       ],
       "highPoint": 764
     },
-    "lombardy-brunate-santuario-di-santa-rita": {
-      "regions": [
-        "IT-25-LC-01"
-      ],
-      "highPoint": 970
-    },
     "lombardy-ca-donzelli-rifugio-lupi-di-brembilla": {
       "regions": [
         "IT-25-BG-02"
@@ -3677,12 +3659,6 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1341
-    },
-    "lombardy-rovera-lago-moro": {
-      "regions": [
-        "IT-25-BG-01"
-      ],
-      "highPoint": 2231
     },
     "lombardy-rucca-cornella": {
       "regions": [
@@ -5492,12 +5468,6 @@
       ],
       "highPoint": 1550
     },
-    "piedmont-cadiano-madonna-del-balmone": {
-      "regions": [
-        "IT-21-VC-01"
-      ],
-      "highPoint": 1369
-    },
     "piedmont-calcinere-meire": {
       "regions": [
         "IT-21-CN-03",
@@ -5623,13 +5593,6 @@
       ],
       "highPoint": 1049
     },
-    "piedmont-case-d-aggiorgio-fraschei": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1271
-    },
     "piedmont-case-meccio-grange-foieri": {
       "regions": [
         "IT-21-TO-03",
@@ -5643,13 +5606,6 @@
         "IT-21-TO-04"
       ],
       "highPoint": 822
-    },
-    "piedmont-case-roccreus-colle-matteo": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1042
     },
     "piedmont-case-roseto-piandirossa": {
       "regions": [
@@ -5793,20 +5749,6 @@
         "IT-21-VB-02"
       ],
       "highPoint": 1021
-    },
-    "piedmont-entracque-monte-corno": {
-      "regions": [
-        "IT-21-CN-02",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 1461
-    },
-    "piedmont-essimonte-piccolo-pian-gelassa": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1570
     },
     "piedmont-exilles-serre-la-garde": {
       "regions": [
@@ -6128,13 +6070,6 @@
         "IT-21-VC-01"
       ],
       "highPoint": 870
-    },
-    "piedmont-macra-sentiero-dei-ciclamini": {
-      "regions": [
-        "IT-21-CN-03",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 1113
     },
     "piedmont-madonna-degli-arvatti-valmala": {
       "regions": [
@@ -6600,13 +6535,6 @@
       ],
       "highPoint": 962
     },
-    "piedmont-prese-damon-colle-del-besso": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 1446
-    },
     "piedmont-progno-alpi-di-sogno": {
       "regions": [
         "IT-21-VB-01"
@@ -6788,13 +6716,6 @@
       ],
       "highPoint": 940
     },
-    "piedmont-san-gregorio-breida": {
-      "regions": [
-        "IT-21-TO-03",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 745
-    },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "regions": [
         "IT-21-CN-03",
@@ -6958,13 +6879,6 @@
         "IT-21-CN-04"
       ],
       "highPoint": 828
-    },
-    "piedmont-tetto-san-giovanni-pilone-arnostia": {
-      "regions": [
-        "IT-21-CN-02",
-        "IT-21-CN-04"
-      ],
-      "highPoint": 882
     },
     "piedmont-tetto-toni-dla-sopa-cappella-del-montasso": {
       "regions": [

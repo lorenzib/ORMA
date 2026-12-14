@@ -184,6 +184,160 @@
       "reason": "roads",
       "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
       "removedAt": "2026-12-09"
+    },
+    {
+      "id": "aosta-mandrou-santuario-de-notre-dame-de-bon-secours",
+      "name": "Santuario de Notre Dame de Bon Secours from Mandrou",
+      "slug": "santuario-de-notre-dame-de-bon-secours-from-mandrou",
+      "area": "Mandrou – Santuario de Notre Dame de Bon Secours (Ayas)",
+      "osmRelation": 14661806,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as aosta-ru-courtaud (Rû Courtaud), which was already on ORMA: 100% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "aosta-ru-courtaud"
+    },
+    {
+      "id": "aosta-champoluc-san-grato",
+      "name": "San Grato from Champoluc",
+      "slug": "san-grato-from-champoluc",
+      "area": "Champoluc – San Grato (Ayas)",
+      "osmRelation": 14671174,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as aosta-champoluc-cascata-mascognaz (Champoluc – Mascognaz waterfall), which was already on ORMA: 100% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "aosta-champoluc-cascata-mascognaz"
+    },
+    {
+      "id": "piedmont-case-d-aggiorgio-fraschei",
+      "name": "Fraschei from Case d'Aggiorgio",
+      "slug": "fraschei-from-case-d-aggiorgio",
+      "area": "Case d'Aggiorgio – Fraschei (Corio)",
+      "osmRelation": 7584424,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as corio-sentiero-del-redio (Sentiero del Redìo, Corio), which was already on ORMA: 100% of this line runs within 110 m of it, and 51% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "corio-sentiero-del-redio"
+    },
+    {
+      "id": "piedmont-case-roccreus-colle-matteo",
+      "name": "Colle Matteo from Case Roccreus",
+      "slug": "colle-matteo-from-case-roccreus",
+      "area": "Case Roccreus – Colle Matteo (Corio)",
+      "osmRelation": 7583928,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as corio-sentiero-del-redio (Sentiero del Redìo, Corio), which was already on ORMA: 100% of this line runs within 110 m of it, and 18% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "corio-sentiero-del-redio"
+    },
+    {
+      "id": "piedmont-prese-damon-colle-del-besso",
+      "name": "Colle del Besso from Prese Damon",
+      "slug": "colle-del-besso-from-prese-damon",
+      "area": "Prese Damon – Colle del Besso (Giaveno)",
+      "osmRelation": 11905335,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as valsangone-sentiero-antica-frontiera (The Sentiero dell’Antica Frontiera by the Colle del Besso), which was already on ORMA: 51% of this line runs within 110 m of it, and 15% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "valsangone-sentiero-antica-frontiera"
+    },
+    {
+      "id": "piedmont-san-mauro-torinese-superga",
+      "name": "Superga from San Mauro Torinese",
+      "slug": "superga-from-san-mauro-torinese",
+      "area": "San Mauro Torinese – Superga (San Mauro Torinese)",
+      "osmRelation": 331405,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as piedmont-san-mauro-superga (San Mauro Torinese to the Basilica di Superga), which was already on ORMA: 100% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "piedmont-san-mauro-superga"
+    },
+    {
+      "id": "lombardy-brunate-santuario-di-santa-rita",
+      "name": "Santuario di Santa Rita from Brunate",
+      "slug": "santuario-di-santa-rita-from-brunate",
+      "area": "Brunate – Santuario di Santa Rita (Brunate)",
+      "osmRelation": 14920887,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as lario-brunate-e-le-sue-chiese (Brunate churches loop), which was already on ORMA: 72% of this line runs within 110 m of it, and 33% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "lario-brunate-e-le-sue-chiese"
+    },
+    {
+      "id": "piedmont-tetto-san-giovanni-pilone-arnostia",
+      "name": "Pilone Arnostia from Tetto San Giovanni",
+      "slug": "pilone-arnostia-from-tetto-san-giovanni",
+      "area": "Tetto San Giovanni – Pilone Arnostia (Roccavione)",
+      "osmRelation": 14615827,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as vermenagna-bric-berciassa (Bric Berciassa loop from Tetto Sales), which was already on ORMA: 90% of this line runs within 110 m of it, and 22% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "vermenagna-bric-berciassa"
+    },
+    {
+      "id": "piedmont-essimonte-piccolo-pian-gelassa",
+      "name": "Pian Gelassa from Essimonte Piccolo",
+      "slug": "pian-gelassa-from-essimonte-piccolo",
+      "area": "Essimonte Piccolo – Pian Gelassa (Gravere)",
+      "osmRelation": 13704145,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as piedmont-tino-aime-gravere-losa-direct (Gravere to Madonna della Losa by the direct path (Sui passi di Tino Aime, stage 2A)), which was already on ORMA: 54% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "piedmont-tino-aime-gravere-losa-direct"
+    },
+    {
+      "id": "piedmont-macra-sentiero-dei-ciclamini",
+      "name": "Sentiero dei ciclamini",
+      "slug": "sentiero-dei-ciclamini",
+      "area": "Macra (Macra)",
+      "osmRelation": 7292506,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as valle-maira-sentiero-dei-ciclamini (Sentiero dei Ciclamini loop from Macra), which was already on ORMA: 100% of this line runs within 110 m of it, and 80% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "valle-maira-sentiero-dei-ciclamini"
+    },
+    {
+      "id": "piedmont-cadiano-madonna-del-balmone",
+      "name": "Madonna del Balmone from Cadiano",
+      "slug": "madonna-del-balmone-from-cadiano",
+      "area": "Cadiano – Madonna del Balmone (Cervatto)",
+      "osmRelation": 15907508,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as valsesia-cervatto-madonna-del-balmone (Cervatto to the Madonna del Balmone), which was already on ORMA: 100% of this line runs within 110 m of it, and 77% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "valsesia-cervatto-madonna-del-balmone"
+    },
+    {
+      "id": "piedmont-entracque-monte-corno",
+      "name": "Monte Corno from Entracque",
+      "slug": "monte-corno-from-entracque",
+      "area": "Entracque – Monte Corno (Entracque)",
+      "osmRelation": 13541428,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as valle-gesso-colletto-della-lausa (Colletto della Lausa loop from Entracque), which was already on ORMA: 78% of this line runs within 110 m of it, and 49% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "valle-gesso-colletto-della-lausa"
+    },
+    {
+      "id": "piedmont-san-gregorio-breida",
+      "name": "Brèida from San Gregorio",
+      "slug": "breida-from-san-gregorio",
+      "area": "San Gregorio – Brèida (Giaglione)",
+      "osmRelation": 15993524,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as valsusa-giaglione-vigne-mandorli (Vineyards and Almond Trees Loop, Giaglione), which was already on ORMA: 100% of this line runs within 110 m of it, and 32% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "valsusa-giaglione-vigne-mandorli"
+    },
+    {
+      "id": "lombardy-rovera-lago-moro",
+      "name": "Lago Moro from Rovera",
+      "slug": "lago-moro-from-rovera",
+      "area": "Rovera – Lago Moro (Foppolo)",
+      "osmRelation": 8550413,
+      "reason": "duplicate",
+      "note": "Built by the OSM west lane on the same ground as orobie-lago-moro-foppolo (Lago Moro from Foppolo), which was already on ORMA: 100% of this line runs within 110 m of it, and 100% of it within 110 m of this one. Its address now opens that walk. Duplicate check of 14 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
+      "removedAt": "2026-12-14",
+      "redirectsTo": "orobie-lago-moro-foppolo"
     }
   ]
 }

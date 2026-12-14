@@ -827,8 +827,10 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1749 and 1747 after removing 14 OSM west walks that duplicated older
+    // live walks; each old address now opens the walk it repeated (14 Dec).
+    expect(catalogue).toHaveLength(1749);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1747);
   });
 
   test('requires the artwork the public trail page needs',()=>{
