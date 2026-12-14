@@ -157,7 +157,7 @@ describe('a summarised survey reaches the same verdict as the record',()=>{
 
   // The ceiling is the reason compaction exists, so the saving has to survive.
   // Measured on the catalogue's longest line rather than on a short fixture:
-  // geometry is 92% of a cartographer output and the preview keeps 80 points,
+  // geometry is 92% of a cartographer output and the preview keeps 32 points,
   // so the saving is a property of a real route, and on a route shorter than
   // the preview the summary has always cost a few bytes more than it saves.
   test('the saving is still the saving on a real route',()=>{
