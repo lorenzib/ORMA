@@ -827,8 +827,13 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1767 and 1765 with four walks built under the owner’s calls of
+    // 14 December: Braunwald – Nussbüel (Glarus), Grindelwald – Aellfluh –
+    // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
+    // winter walk from Niederau (Wildschönau), all with the map picture
+    // until a photo comes.
+    expect(catalogue).toHaveLength(1767);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1765);
   });
 
   test('requires the artwork the public trail page needs',()=>{

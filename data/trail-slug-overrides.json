@@ -8228,6 +8228,26 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "glarnerland-braunwald-nussbuel": {
+      "name": "From Braunwald to the Nussbüel and back",
+      "slug": "braunwald-nussbuel-and-back",
+      "gloss": "an easy there-and-back from car-free Braunwald, at the top of its funicular above Linthal, through spruce woods and alp meadows past small mountain streams to the Nussbüel inn, facing the Ortstock and the Glarus Alps"
+    },
+    "grindelwald-aellfluh-bort": {
+      "name": "From Grindelwald over the Aellfluh to Bort and back",
+      "slug": "grindelwald-aellfluh-bort-and-back",
+      "gloss": "a there-and-back climb from Grindelwald village past the Tuftbach and through woods and meadows to the Aellfluh viewpoint and on over Nodhalten to Bort, facing the Eiger, the Wetterhorn and the Schreckhorn"
+    },
+    "haslital-kugelweg-reuti-bidmi": {
+      "name": "The Kugelweg from Reuti up to Bidmi and back",
+      "slug": "kugelweg-hasliberg-reuti-bidmi-and-back",
+      "gloss": "a there-and-back on the Hasliberg from the village of Reuti up the Kugelweg, a meadow and forest path with thirteen wooden marble runs, to the Bidmi alp and its small lake, looking across the Haslital to the Engelhörner and the Wetterhorn"
+    },
+    "wildschoenau-niederau-foisching": {
+      "name": "Winter walk from Niederau past Foisching to Little Canada and back",
+      "slug": "winter-walk-niederau-foisching",
+      "gloss": "a winter there-and-back from Niederau in the Wildschönau along the Pesendorfbach and up the forest road past the Foisching snack inn and a large red-deer enclosure to “Little Canada”, a log cabin in a forest clearing, with views over Niederau and the front Wildschönau"
     }
   }
 }

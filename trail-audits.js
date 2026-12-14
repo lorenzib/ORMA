@@ -160952,6 +160952,279 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'glarnerland-braunwald-nussbuel': {
+      // Hand audit: 14 December 2026, verified on arrival (VISIT Glarnerland AG on Outdooractive, walks held earlier for a lift start or for missing winter months, built under the owner’s calls of 14 December 2026 (funicular counts as a railway; lift-top one-ways built from the valley end; winter path with no months November–April), screened 14 December 2026; Glarus hunting ordinance Art. 30 and Tierschutz law Art. 31, Bern dog law Art. 7, the Grindelwald and Hasliberg commune rules, and the Wildschönau and Hopfgarten im Brixental commune rules with the Tyrol default).
+      // VISIT Glarnerland AG on Outdooractive: “Nussbüel: Naturerlebnis auf barrierefreiem Weg (825)”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // The board publishes the walk one way in its header (3.6 km, 100 m up, 90 m down, 1:15 h, Leicht) and there and back in its text (“ab Bergstation und zurück … ca. 7 km … 200 Höhenmeter Auf- und Abstieg … 2 Std. 25 Min.”, “Rückweg: gleicher Weg zurück zur Bergstation”): built there and back, 7.2 km, 190 m up and down, with the board’s own round-trip time of 2:25. Drawn 7.24 km on OSM ways, guide 100% / line 100%, a clean out-and-back (swissALTI3D 1,206–1,266 m). The board’s summer page Sommer-Wanderung Nussbüel 825 (OA 31772028) is the same line (100% both ways) and is not built twice; its list of onward routes from the Nussbüel to the Urnerboden is an onward option, not a variant. Start: the top station of the Braunwaldbahn funicular in car-free Braunwald, a railway under the owner’s call of 14 December 2026 (train to Linthal Braunwaldbahn, then the funicular). Commune: Glarus Süd (geo.admin.ch, every point). Roads: no tertiary or bigger road (Braunwald is car-free); lanes 36% (the paved village lanes of Braunwald and the Bräch alp road), the rest forest and alp track; a nature walk through woods and meadows to an alp inn. OSM: no T2; the board’s barrier-free (wheelchair) route. Dogs: Glarus law asks for a lead in and along the woods all year, and on the funicular and at its stations. Protected areas (geo.admin.ch, control point Aletsch): about 0.5 km each way in the cantonal wildlife rest zone Bräch (no. 16.00, paths only and lead from 21 December to 30 April, outside the walk’s season); nothing else. Shade 38%. Board months May to October. No lift on the walk; the Niederschlacht chair lift station is passed. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Braunwald – Nussbüel",
+      distance: 7.2,
+      elevation: 190,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "VISIT Glarnerland publishes the Nussbüel walk from the Braunwaldbahn top station to the Nussbüel inn and back the same way: about 7 km with 200 m up and down, 2 h 25 in its text. ORMA uses the same out-and-back: 7.2 km with 190 m up and down.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the top station of the Braunwaldbahn in Braunwald, the car-free village above Linthal (train to Linthal Braunwaldbahn, then the funicular; parking at the valley station in Linthal).",
+        "sequence": "From the funicular station follow the signs for the Nussbüel. The way drops gently through the village past Niderschlacht, then runs almost level along a broad path through spruce woods and open meadows, past Figiberg, Rietberg and the Bräch alp, over small mountain streams and past wooden huts, with the Ortstock ahead. After about an hour you reach the Nussbüel inn with its sunny terrace. Walk back the same way to the funicular.",
+        "switches": "From the Braunwaldbahn top station through the village past Niderschlacht; through woods and meadows past Rietberg and the Bräch alp to the Nussbüel inn; back the same way.",
+        "sources": [
+          {
+            "label": "VISIT Glarnerland, Nussbüel: Naturerlebnis auf barrierefreiem Weg (825)",
+            "url": "https://www.outdooractive.com/de/r/812239316",
+            "authority": "VISIT Glarnerland AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path from Braunwald to the Nussbüel, in the spruce woods or the meadows with the Ortstock behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from The top station of the Braunwaldbahn funicular in Braunwald, as VISIT Glarnerland AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Braunwaldbahn top station, the signed way to the Nussbüel past Niderschlacht, Rietberg and the Bräch alp to the Nussbüel inn, then back the same way, as VISIT Glarnerland describes its barrier-free walk no. 825.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.6 km one way, 100 m up and 90 m down, 1 h 15, between 1,206 m and 1,267 m; there and back about 7 km, 200 m up and down, 2 h 25 (VISIT Glarnerland on Outdooractive). ORMA: 7.2 km there and back with 190 m up and down, 2 h 25 as the board gives it."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "VISIT Glarnerland, “Nussbüel: Naturerlebnis auf barrierefreiem Weg (825)”",
+          "Canton of Glarus, Jagdverordnung (GS VI E/211/2, of 27 June 1990), Art. 30 para. 1: „Alle Hunde sind im Wald und den Waldrändern entlang an der Leine zu führen oder angebunden zu halten“ (all year; exceptions only for hunting, herding and recognised working dogs on duty); the canton’s note of 16 September 2015 on the lead rule confirms it applies in the whole canton outside the federal hunting reserves; https://gesetze.gl.ch/app/de/texts_of_law/VI%20E%2F211%2F2",
+          "Canton of Glarus, Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz (GS IV G/3/2, of 6 May 2012), Art. 31 para. 1: a lead in public buildings, on busy roads, “in öffentlichen Verkehrsmitteln, an Haltestellen und auf Bahnhöfen” (on the Braunwaldbahn and at its stations), on school, play and sports grounds, and at places the commune signs; https://gesetze.gl.ch/app/de/texts_of_law/IV%20G%2F3%2F2",
+          "Canton of Glarus, Wildruhezonenverordnung (GS VI E/22/7, of 25 October 2016), Art. 6 para. 1 lit. a: lead during the rest period; geo.admin.ch (ch.bafu.wrz-wildruhezonen_portal, 14 December 2026, control point Aletsch 8.03,46.43 returned the BLN): the walk crosses the cantonal wildlife rest zone Bräch (no. 16.00, “Betreten oder befahren nur auf Pisten, Loipen und eingezeichneten Wegen oder Routen, Leinenpflicht”, 21 December–30 April) for about 0.5 km each way, outside the walk’s May–October season; no federal hunting reserve, moor, dry meadow, floodplain or BLN area; https://gesetze.gl.ch/app/de/texts_of_law/VI%20E%2F22%2F7",
+          "Gemeinde Glarus Süd (Braunwald): the commune’s regulation list (glarus-sued.ch) refused automated reading on 14 December 2026 (HTTP 403); no commune dog rule was found in its published regulations by search, and the cantonal law already asks for a lead in and along the woods",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Glarus law asks for a lead in the woods and along forest edges all year, which covers much of this walk: keep your dog on a lead there","Keep your dog on a lead on the funicular and at its stations, as Glarus law asks","Horse-drawn carriages and the odd service vehicle use the way to the Nussbüel: keep your dog close when they pass","Cows may graze the Bräch alp and the meadows beside the path in summer: walk round the herds calmly with your dog close"],
+      terrainType: "Broad forest and alp paths, village lanes",
+      shadeDescription: "Partly shaded: stretches of spruce forest alternate with sunny alp meadows.",
+      terrainDescription: "A broad, almost level way at about 1,200 to 1,270 m, first on the paved lanes of car-free Braunwald, then on a wide gravel path through woods and meadows; gentle ups and downs only, and the board’s barrier-free route.",
+      waterDescription: "Drinking fountain by the funicular station; small mountain streams cross the path; the Nussbüel inn at the turning point. Bring a bowl.",
+      dogNotes: "In the canton of Glarus keep your dog on a lead in the woods and along forest edges all year (cantonal hunting ordinance, Art. 30), which covers much of this walk, and on the funicular and at its stations.",
+      tips: "Take the train to Linthal and the Braunwaldbahn up to Braunwald: 7.2 km there and back with 190 m of climb, about 2 h 25. The Nussbüel inn at the turning point has a sunny terrace.",
+      sourceLinks: [
+        { label: "VISIT Glarnerland, Nussbüel: Naturerlebnis auf barrierefreiem Weg (825)", url: "https://www.outdooractive.com/de/r/812239316" },
+        { label: "VISIT Glarnerland on Outdooractive, Sommer-Wanderung Nussbüel 825 (the same line, published one way)", url: "https://www.outdooractive.com/de/r/31772028" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.938906, lng: 8.998155, label: "The top station of the Braunwaldbahn funicular in Braunwald" },
+      desc: "An easy, almost level walk from car-free Braunwald through spruce woods and alp meadows, over small streams, to the Nussbüel inn and back, facing the Ortstock. 7.2 km there and back, about 2 h 25."
+    },
+    'grindelwald-aellfluh-bort': {
+      // Hand audit: 14 December 2026, verified on arrival (Grindelwald Tourismus on Outdooractive, walks held earlier for a lift start or for missing winter months, built under the owner’s calls of 14 December 2026 (funicular counts as a railway; lift-top one-ways built from the valley end; winter path with no months November–April), screened 14 December 2026; Glarus hunting ordinance Art. 30 and Tierschutz law Art. 31, Bern dog law Art. 7, the Grindelwald and Hasliberg commune rules, and the Wildschönau and Hopfgarten im Brixental commune rules with the Tyrol default).
+      // Grindelwald Tourismus on Outdooractive: “Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14”, drawn there and back on 85 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the page, downhill from Bort (the middle station of the First gondola) to Grindelwald: 6.4 km, 130 m up, 649 m down, 1:45 h, Leicht. Built there and back from the valley end, on foot, riding no lift (owner call of 14 December 2026): 12.8 km, 779 m up and down; time measured 5:55 (DIN 33466 on EU-DEM 25 m: 12.57 km, 817 m up and down; swissALTI3D gives 750–759 m and 5:36; the board’s own up plus down, 779 m, is used, under the 810 m cap). Drawn 12.6 km from the board’s line written backwards (Grindelwald first), guide 100% / line 100%; the board’s own line goes out about 100 m to the Aellfluh viewpoint and back (km 3.25, and km 9.35 on the way down): declared side trips. Start: Grindelwald village by the sports centre, a few minutes from Grindelwald station (Bernese Oberland Railway). Commune: Grindelwald (geo.admin.ch, every point; Polizeireglement 2016: no general lead rule). Roads: about 75 m each way on the Dorfstrasse through the village centre (tertiary, about 150 m in all, under the 300 m limit); lanes 25% (Grindelwald village lanes to the Tuftbach, about 1.5 km each way, and the Bortweg at the top), the rest alp tracks and paths through woods and meadows: a nature walk that starts in a resort village. OSM: no sac_scale on the line; the page says Leicht and “recht steil” on the descent towards the Aellfluh. Protected areas (geo.admin.ch, control point Aletsch): none on the line. Shade 8% (OSM forest). Board months May to October. Bort is a landmark only. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Grindelwald – Aellfluh – Bort",
+      distance: 12.8,
+      elevation: 779,
+      hours: '5.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Grindelwald Tourismus publishes this walk one way on Outdooractive, downhill from Bort, the First gondola middle station, to Grindelwald (6.4 km, 130 m up and 649 m down, 1 h 45). ORMA walks it on foot from Grindelwald up to Bort and back the same way, riding no lift: 12.8 km with 779 m up and 779 m down. The time, about 5 h 55, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Grindelwald village by the sports centre, a few minutes along the Dorfstrasse from Grindelwald station (Bernese Oberland Railway from Interlaken Ost; car parks Eiger+ and Sportzentrum).",
+        "sequence": "Walk a short way along the Dorfstrasse past the station, then turn up on the Spillstattstrasse and the village lanes to the Tuftbach. Above the last chalets the way becomes a gravel track and then a path climbing quite steeply through woods and meadows past Sattelhalti; take the short spur to the Aellfluh viewpoint over the village and come back to the path. Climb on over the Strahlgässli to Nodhalten and its fire pit, then follow the alp road, fairly level now, to Bort, the middle station of the First gondola. At Bort turn round and walk back the same way to Grindelwald.",
+        "switches": "Along the Dorfstrasse and up the village lanes to the Tuftbach; up through woods and meadows to the Aellfluh viewpoint and back to the path; on over Nodhalten to Bort; back the same way.",
+        "sources": [
+          {
+            "label": "Grindelwald Tourismus, Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14",
+            "url": "https://www.outdooractive.com/de/r/23431829",
+            "authority": "Grindelwald Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path between the Aellfluh and Bort above Grindelwald, with the Eiger or the Wetterhorn behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.4 km from Grindelwald village, by the sports centre near the station, as Grindelwald Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 85 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Grindelwald village up past the Tuftbach, Sattelhalti and the Aellfluh viewpoint to Nodhalten and Bort, then back the same way, as Grindelwald Tourismus describes its walk no. 14 the other way round.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.4 km, 130 m up and 649 m down, 1 h 45, between 1,028 m and 1,633 m (Grindelwald Tourismus on Outdooractive). There and back from Grindelwald: 12.8 km with 779 m up and 779 m down; about 5 h 55 measured by ORMA (DIN 33466), since the board times the walk downhill one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Grindelwald Tourismus, “Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Einwohnergemeinde Grindelwald, Polizeireglement (in force 1 January 2016, amended 30 November 2018), Art. 29 para. 2: dogs under constant supervision; Art. 30: a lead only where the council or the cantonal vet orders it (no standing lead zone on this walk); read 11 December 2026; https://www.gemeinde-grindelwald.ch/wp-content/uploads/2020/06/Polizeireglement_2016.pdf",
+          "geo.admin.ch (Swiss federal geoportal), 14 December 2026, the whole line checked against the federal hunting reserves, wildlife rest zones, raised bogs, fens, moorland, dry meadows, BLN landscapes and floodplains (control point Aletsch 8.03,46.43 returned BLN Berner Hochalpen und Aletsch-Bietschhorn-Gebiet): nothing on the line",
+          "OpenStreetMap ways along the board’s line (85 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 8,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts on the Dorfstrasse through Grindelwald village, with cars and buses, and about 1.5 km of village lanes: keep your dog on a short lead there and at the station","Cows graze the meadows and alps towards Nodhalten and Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly","The path between the Tuftbach and the Aellfluh is quite steep: take it slowly, especially on the way down, and keep your dog close","The alp road from Nodhalten to Bort is used by farm vehicles: keep your dog close there"],
+      terrainType: "Village lanes, alp tracks and forest paths",
+      shadeDescription: "Mostly open: meadows and alp pastures with short stretches of forest on the climb to the Aellfluh.",
+      terrainDescription: "Village lanes out of Grindelwald, then gravel tracks and a fairly steep path through woods and meadows to the Aellfluh and Nodhalten, and an alp road to Bort, between about 1,030 and 1,630 m.",
+      waterDescription: "A drinking fountain above the Tuftbach at about 1.4 km and fountains in the village; inns at Bort. Bring water for the climb.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing, and at stations and stops (cantonal dog law, Art. 7).",
+      tips: "Start in Grindelwald village: 12.8 km there and back with 779 m of climb, about 5 h 55. The climb comes first; the Aellfluh viewpoint and the fire pit at Nodhalten make good breaks, and the inns at Bort mark the turning point.",
+      sourceLinks: [
+        { label: "Grindelwald Tourismus, Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14", url: "https://www.outdooractive.com/de/r/23431829" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.25,"note":"out to the Aellfluh viewpoint and back, about 100 m, as the board’s own line goes"},{"km":9.35,"note":"out to the Aellfluh viewpoint and back on the way down, as the board’s own line goes"}],
+      startPoint: { lat: 46.62374, lng: 8.036407, label: "Grindelwald village, by the sports centre near the station" },
+      desc: "A climb from Grindelwald village past the Tuftbach, through woods and meadows to the Aellfluh viewpoint and on over Nodhalten to Bort, then back the same way, with the Eiger, the Wetterhorn and the Schreckhorn across the valley. 12.8 km, 779 m of climb, about 5 h 55."
+    },
+    'haslital-kugelweg-reuti-bidmi': {
+      // Hand audit: 14 December 2026, verified on arrival (Haslital Tourismus on Outdooractive, walks held earlier for a lift start or for missing winter months, built under the owner’s calls of 14 December 2026 (funicular counts as a railway; lift-top one-ways built from the valley end; winter path with no months November–April), screened 14 December 2026; Glarus hunting ordinance Art. 30 and Tierschutz law Art. 31, Bern dog law Art. 7, the Grindelwald and Hasliberg commune rules, and the Wildschönau and Hopfgarten im Brixental commune rules with the Tyrol default).
+      // Haslital Tourismus on Outdooractive: “Kugelweg Hasliberg”, drawn there and back on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the page, downhill from Bidmi (the middle station of the Reuti–Bidmi–Mägisalp gondola) to Reuti: 3.3 km, 5 m up, 373 m down, 0:57 h, a signed path (“Der Weg ist signalisiert”). Built there and back from the valley end, on foot, riding no lift (owner call of 14 December 2026): 6.6 km, 378 m up and down; time measured 2:45 (DIN 33466 on EU-DEM 25 m: 6.44 km, 360/353 m, 2:43; swissALTI3D 364 m, 2:45). Drawn 6.46 km from the board’s line written backwards (Reuti first), guide 100% / line 100%, a clean out-and-back. Start: Hasliberg Reuti, PostBus stop and village (the board names the bus as the way in). A family theme path (thirteen wooden marble runs along the way; marbles sold at the lift desks and the Hotel Reuti) on a mountain path through meadows and small woods: a nature walk, not a village walk (path and track 75%, steps 3%). Commune: Hasliberg (geo.admin.ch, every point; no dog or police regulation). Roads: about 80 m each way on the Hasliberg road (no. 1111, tertiary) in Reuti, about 170 m in all, under the 300 m limit; lanes 19% (the Schletterstrasse out of Reuti and the Bidmistrasse at the top). OSM: sac_scale hiking (T1) on the marked stretch, no T2. Protected areas (geo.admin.ch, control point Aletsch): about 20 m each way along the Schlüöcht dry meadow (no dog rule); nothing else. Shade 2% (OSM forest). Board months May to October. Bidmi is a landmark only. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hasliberg – Reuti – Bidmi",
+      distance: 6.6,
+      elevation: 378,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Haslital Tourismus publishes the Kugelweg one way on Outdooractive, downhill from Bidmi, the gondola middle station, to Reuti (3.3 km, 5 m up and 373 m down, 0 h 57). ORMA walks it on foot from Reuti up to Bidmi and back the same way, riding no lift: 6.6 km with 378 m up and 378 m down. The time, about 2 h 45, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hasliberg Reuti bus stop in the village (PostBus from Meiringen or Brünig-Hasliberg; car park in Reuti).",
+        "sequence": "From Reuti walk a few metres along the Hasliberg road, then turn up the Schletterstrasse and follow the signs for the Kugelweg and Bidmi. Past the last houses the path climbs through meadows and small woods, with wooden steps in places, past the numbered marble runs (they count down from 13 at Reuti to 1 at Bidmi) and under the gondola. It reaches the Bidmi alp by its small lake and the playground at the gondola middle station. At Bidmi turn round and walk back down the same way to Reuti.",
+        "switches": "From Reuti up the Schletterstrasse to the Kugelweg; up through meadows and small woods past the marble runs to Bidmi; back the same way.",
+        "sources": [
+          {
+            "label": "Haslital Tourismus, Kugelweg Hasliberg",
+            "url": "https://www.outdooractive.com/de/r/50823026",
+            "authority": "Haslital Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Kugelweg between Reuti and Bidmi on the Hasliberg, with one of the wooden marble runs or the view over the Haslital): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from Hasliberg Reuti, at the bus stop in the village, as Haslital Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 59 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Hasliberg Reuti, the signed Kugelweg up past its thirteen marble runs to Bidmi, then back down the same way, as Haslital Tourismus describes it the other way round.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.3 km, 5 m up and 373 m down, 0 h 57, between 1,053 m and 1,426 m (Haslital Tourismus on Outdooractive). There and back from Reuti: 6.6 km with 378 m up and 378 m down; about 2 h 45 measured by ORMA (DIN 33466), since the board times the path downhill one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Haslital Tourismus, “Kugelweg Hasliberg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Gemeinde Hasliberg: no dog or police regulation in its list of regulations (https://www.hasliberg.ch/reglemente, read 11 December 2026), so only the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), 14 December 2026, the whole line checked against the federal hunting reserves, wildlife rest zones, raised bogs, fens, moorland, dry meadows, BLN landscapes and floodplains (control point Aletsch 8.03,46.43 returned the BLN): about 20 m each way along the edge of the Schlüöcht dry meadow (federal inventory no. 12306, no dog rule); nothing else",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts with a few metres on the Hasliberg road through Reuti and a village lane with some traffic: keep your dog on a short lead there","Cows graze the meadows round Bidmi in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly","Families with children play at the marble runs along the path: keep your dog close and away from the rolling marbles","Some stretches have wooden steps and the path is fairly steep in places: take it slowly on the way down"],
+      terrainType: "Meadow and forest path with steps",
+      shadeDescription: "Almost all open: meadows on the sunny Hasliberg terrace, with only a few trees.",
+      terrainDescription: "A signed mountain path up meadows and through small woods from Reuti at about 1,050 m to the Bidmi alp at about 1,430 m, with wooden steps in places and a short lane at each end; not suitable for prams, the board says.",
+      waterDescription: "Drinking fountains in Reuti, by the path at about 0.5 km and at Bidmi, with the small Bidmi lake; inns at both ends. Bring a bowl.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing, and at stations and stops (cantonal dog law, Art. 7).",
+      tips: "Start in Reuti: 6.6 km there and back with 378 m of climb, about 2 h 45. The climb comes first; the Bidmi alp with its small lake and inn is the turning point.",
+      sourceLinks: [
+        { label: "Haslital Tourismus, Kugelweg Hasliberg", url: "https://www.outdooractive.com/de/r/50823026" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.732715, lng: 8.209198, label: "Hasliberg Reuti, at the bus stop in the village" },
+      desc: "A climb on the Hasliberg from Reuti up the Kugelweg, a meadow and forest path past thirteen wooden marble runs, to the Bidmi alp and its small lake, then back the same way, with the Engelhörner and the Wetterhorn across the Haslital. 6.6 km, 378 m of climb, about 2 h 45."
+    },
+    'wildschoenau-niederau-foisching': {
+      // Hand audit: 14 December 2026, verified on arrival (Wildschönau Tourismus on Outdooractive, walks held earlier for a lift start or for missing winter months, built under the owner’s calls of 14 December 2026 (funicular counts as a railway; lift-top one-ways built from the valley end; winter path with no months November–April), screened 14 December 2026; Glarus hunting ordinance Art. 30 and Tierschutz law Art. 31, Bern dog law Art. 7, the Grindelwald and Hasliberg commune rules, and the Wildschönau and Hopfgarten im Brixental commune rules with the Tyrol default).
+      // Wildschönau Tourismus on Outdooractive: “Winterwanderung Foisching”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // There and back the same way as the board draws it (“Zurück geht es wieder entlang des Auenweges nach Niederau”): 6.6 km, 254 m up and down, 1:57 h, published in the board’s winter-walk category with no months. Drawn 6.62 km on OSM ways, guide 100% / line 100%, a clean out-and-back (EU-DEM 25 m: 234/239 m, 818–1,059 m). Built as a winter walk with November–April under the owner’s call of 14 December 2026 (winter path with no board months). Start: Hotel Staffler in Niederau (Wildschönau village bus). Communes (Nominatim and Overpass is_in, 11 points): Wildschönau for the first 0.3 km, then Hopfgarten im Brixental (Bezirk Kitzbühel) to the turning point; neither has a lead or muzzle order outside the villages (Hopfgarten’s ordinance list read 14 December 2026): Tyrol default. Roads: no tertiary or bigger road; lanes 36% (Ing.-Hochmuth-Straße in Niederau and the Grafenweg, the paved access road to the Foisching inn), the rest a path along the Pesendorfbach and forest roads: a nature walk. OSM: no T2. A red-deer enclosure beside the forest road; the Foisching inn runs horse-drawn carriage rides on the same road. No snowshoe mention, closed status or variant on the page (German and Italian). Shade 25%. No lift. No photo checked (owner, 10 Dec 2026): map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Wildschönau – Niederau – Foisching",
+      distance: 6.6,
+      elevation: 254,
+      hours: '1.95',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as Wildschönau Tourismus draws it: from Niederau past the Foisching inn and the deer enclosure to Little Canada and back (6.6 km in all, 1 h 57).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Niederau in the Wildschönau by the Hotel Staffler on the Ing.-Hochmuth-Straße (Wildschönau village bus; parking in Niederau).",
+        "sequence": "Follow the path east along the Pesendorfbach stream for about a kilometre, then turn left onto the paved road up to the Foisching snack inn, with views back over Niederau, the Markbachjoch slopes and the front Wildschönau. Beyond the inn a forest road leads to a large red-deer enclosure, where the deer can be watched from the road, and on through the woods to a clearing with a small log cabin called “Little Canada”. Turn round there, stop at the Foisching inn and its sunny terrace on the way back, and return along the stream to Niederau.",
+        "switches": "Along the Pesendorfbach east of Niederau; up the paved road to the Foisching inn; forest road past the deer enclosure to Little Canada; back the same way.",
+        "sources": [
+          {
+            "label": "Wildschönau, Winterwanderung Foisching (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/de/r/802753820",
+            "authority": "Wildschönau Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the winter walk from Niederau to Foisching in the Wildschönau, on the forest road by the deer enclosure or at the Little Canada cabin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.6 km from Niederau, by the Hotel Staffler, as Wildschönau Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Niederau along the path by the Pesendorfbach, up the road to the Foisching inn and on the forest road past the deer enclosure to Little Canada, then back the same way, as Wildschönau Tourismus describes its winter walk.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.6 km there and back, 254 m up and 254 m down, 1 h 57, between 811 m and 1,055 m (Wildschönau Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Wildschönau Tourismus on Outdooractive, “Winterwanderung Foisching” (its tour page, with figures and line)",
+          "Gemeinde Wildschönau, “Information Hund” (wildschoenau.gv.at, Bürgerservice, https://www.wildschoenau.gv.at/fileadmin/daten-gde/gemeindeamt/buergerservice/Infos/Hundeinfo.pdf, read 11 December 2026): „In der Gemeinde Wildschönau gibt es derzeit außerhalb des bebauten Gebietes keine Leinen- bzw. Maulkorbpflicht“ (the first 0.3 km in Niederau)",
+          "Marktgemeinde Hopfgarten im Brixental (from about km 0.3 to the turning point at Little Canada): its list of ordinances (https://www.hopfgarten-brixental.gv.at/Gemeindeamt/Verordnungen, read 14 December 2026) has a dog-tax ordinance but no lead or muzzle order, and its notice board (Amtstafel) lists no dog order; so the Tyrol default applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cars and horse-drawn carriages use the paved road up to the Foisching inn and the forest road beyond: keep your dog on a short lead there","Keep your dog on a lead and quiet beside the red-deer enclosure: the deer must not be chased or frightened","In winter the forest road and the path can be icy: take care on the slopes and check your dog’s paws for snow balls"],
+      terrainType: "Streamside path, quiet road and forest roads",
+      shadeDescription: "Partly shaded: open meadows by the stream and on the road up, then forest beyond the deer enclosure.",
+      terrainDescription: "A gentle path by the Pesendorfbach out of Niederau, then a paved access road and broad forest roads climbing steadily to about 1,050 m; in winter a snowy walking route, not a groomed ski track.",
+      waterDescription: "The Pesendorfbach runs beside the first kilometre; the Foisching snack inn halfway; inns in Niederau. Bring water and a bowl in winter, when streams may be frozen.",
+      dogNotes: "Neither Wildschönau nor Hopfgarten im Brixental has a commune lead order outside the villages, so the Tyrol default applies: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start in Niederau: 6.6 km there and back with 254 m of climb, about 2 h. A winter walk from November to April; the Foisching inn makes a sunny stop on the way back.",
+      sourceLinks: [
+        { label: "Wildschönau on Outdooractive, Winterwanderung Foisching", url: "https://www.outdooractive.com/de/r/802753820" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.449636, lng: 12.092537, label: "Niederau, by the Hotel Staffler" },
+      desc: "A winter walk from Niederau along a stream and up a quiet road and forest roads past the Foisching inn and a red-deer enclosure to the Little Canada log cabin in the woods, and back the same way. 6.6 km, about 2 h."
     }
   };
 

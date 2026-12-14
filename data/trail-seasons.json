@@ -7058,6 +7058,24 @@
         }
       }
     },
+    "glarnerland-braunwald-nussbuel": {
+      "highPoint": 1305,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "VISIT Glarnerland AG, Nussbüel: Naturerlebnis auf barrierefreiem Weg (825) (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/812239316",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "goms-kneippweg-blitzingen": {
       "highPoint": 1526,
       "recommended": {
@@ -7072,6 +7090,24 @@
           "label": "Goms Tourismus, Kneippweg Blitzingen (Outdooractive, best season)",
           "url": "https://www.outdooractive.com/de/r/19116837",
           "accessedAt": "2026-12-11"
+        }
+      }
+    },
+    "grindelwald-aellfluh-bort": {
+      "highPoint": 1654,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Grindelwald Tourismus, Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14 (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/23431829",
+          "accessedAt": "2026-12-14"
         }
       }
     },
@@ -7208,6 +7244,24 @@
           "label": "Tourismusverband Region Hall-Wattens, Alla fioritura dei crochi sulla Walderalm (Outdooractive, recommended season)",
           "url": "https://www.outdooractive.com/de/r/802174399",
           "accessedAt": "2026-12-10"
+        }
+      }
+    },
+    "haslital-kugelweg-reuti-bidmi": {
+      "highPoint": 1427,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Haslital Tourismus, Kugelweg Hasliberg (Outdooractive, best season)",
+          "url": "https://www.outdooractive.com/de/r/50823026",
+          "accessedAt": "2026-12-14"
         }
       }
     },
@@ -25931,6 +25985,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1382
+      }
+    },
+    "wildschoenau-niederau-foisching": {
+      "highPoint": 1068,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Wildschönau Tourismus, Winterwanderung Foisching (Outdooractive, a winter walk with no months given); built with the November–April season of a winter path with no board months (owner, 14 December 2026)",
+          "url": "https://www.outdooractive.com/de/r/802753820",
+          "accessedAt": "2026-12-14"
+        }
       }
     },
     "winter-carezza-baita-haeusler-sam": {

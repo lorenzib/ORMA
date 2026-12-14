@@ -7261,6 +7261,21 @@
       }
     },
     {
+      "id": "glarnerland-braunwald-nussbuel",
+      "approvedReviewId": "orma-route-map-glarnerland-braunwald-nussbuel",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/glarnerland-braunwald-nussbuel-route-map.jpg",
+        "heroImage": "images/trails/glarnerland-braunwald-nussbuel-route-map.jpg",
+        "imageAlt": "Route map of From Braunwald to the Nussbüel and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "goms-kneippweg-blitzingen",
       "approvedReviewId": "orma-route-map-goms-kneippweg-blitzingen",
       "approvedAt": "2026-12-11T23:30:00.000Z",
@@ -7268,6 +7283,21 @@
         "imageIcon": "images/trails/goms-kneippweg-blitzingen-route-map.jpg",
         "heroImage": "images/trails/goms-kneippweg-blitzingen-route-map.jpg",
         "imageAlt": "Route map of The Kneipp path above Blitzingen by Wiler and Ammere: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "grindelwald-aellfluh-bort",
+      "approvedReviewId": "orma-route-map-grindelwald-aellfluh-bort",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grindelwald-aellfluh-bort-route-map.jpg",
+        "heroImage": "images/trails/grindelwald-aellfluh-bort-route-map.jpg",
+        "imageAlt": "Route map of From Grindelwald over the Aellfluh to Bort and back: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -7390,6 +7420,21 @@
         "imageIcon": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
         "heroImage": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
         "imageAlt": "Route map of Up to the Walderalm from St. Michael in Gnadenwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "haslital-kugelweg-reuti-bidmi",
+      "approvedReviewId": "orma-route-map-haslital-kugelweg-reuti-bidmi",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haslital-kugelweg-reuti-bidmi-route-map.jpg",
+        "heroImage": "images/trails/haslital-kugelweg-reuti-bidmi-route-map.jpg",
+        "imageAlt": "Route map of The Kugelweg from Reuti up to Bidmi and back: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -27874,6 +27919,21 @@
         "imageIcon": "images/trails/wildschoenau-kragenjoch-runde-route-map.jpg",
         "heroImage": "images/trails/wildschoenau-kragenjoch-runde-route-map.jpg",
         "imageAlt": "Route map of Round the Kragenjoch from Oberau: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "wildschoenau-niederau-foisching",
+      "approvedReviewId": "orma-route-map-wildschoenau-niederau-foisching",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/wildschoenau-niederau-foisching-route-map.jpg",
+        "heroImage": "images/trails/wildschoenau-niederau-foisching-route-map.jpg",
+        "imageAlt": "Route map of Winter walk from Niederau past Foisching to Little Canada and back: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -13913,6 +13913,38 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "glarnerland-braunwald-nussbuel": {
+      "url": "https://www.outdooractive.com/de/r/812239316",
+      "publisher": "VISIT Glarnerland AG (the tourist board of the canton of Glarus, on Outdooractive)",
+      "name": "Nussbüel: Naturerlebnis auf barrierefreiem Weg (825)",
+      "quote": "Leicht · Strecke 3,6 km · Dauer 1:15 h · Aufstieg 100 hm · Abstieg 90 hm · Höchster Punkt 1.267 m · Tiefster Punkt 1.206 m · „Die Nussbüel-Wanderung ab Bergstation und zurück ist ca. 7 km lang, hat 200 Höhenmeter Auf- und Abstieg und wird mit 2 Std. 25 Min. angegeben.“",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "grindelwald-aellfluh-bort": {
+      "url": "https://www.outdooractive.com/de/r/23431829",
+      "publisher": "Grindelwald Tourismus (the tourist board of Grindelwald, Jungfrau Region, on Outdooractive)",
+      "name": "Bort - Aellfluh - Tuftbach - Grindelwald Nr. 14",
+      "quote": "Leicht · Strecke 6,4 km · Dauer 1:45 h · Aufstieg 130 hm · Abstieg 649 hm · Höchster Punkt 1.633 m · Tiefster Punkt 1.028 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "haslital-kugelweg-reuti-bidmi": {
+      "url": "https://www.outdooractive.com/de/r/50823026",
+      "publisher": "Haslital Tourismus (the tourist board of Meiringen, Hasliberg, Innertkirchen and Guttannen, on Outdooractive)",
+      "name": "Kugelweg Hasliberg",
+      "quote": "Strecke 3,3 km · Dauer 0:57 h · Aufstieg 5 hm · Abstieg 373 hm · Höchster Punkt 1.426 m · Tiefster Punkt 1.053 m · „Entlang des Wanderweges von der Mittelstation Bidmi zur Talstation Reuti erwarten Sie 13 spannende und abwechslungsreiche Kugelbahnen.“",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "wildschoenau-niederau-foisching": {
+      "url": "https://www.outdooractive.com/de/r/802753820",
+      "publisher": "Wildschönau Tourismus (on Outdooractive)",
+      "name": "Winterwanderung Foisching",
+      "quote": "Strecke 6,6 km · Dauer 1:57 h · Aufstieg 254 hm · Abstieg 254 hm · Höchster Punkt 1.055 m · Tiefster Punkt 811 m · „Wunderschöner Winterwanderung zum Wildgehege“",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
     }
   }
 }
