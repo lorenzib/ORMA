@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gantrisch-guggersbach-senseauen-duetschbachfall",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 82,
+    "highestPointM": 837,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.760244,
+    "lng": 7.301746,
+    "label": "The Zumholz, Guggersbachbrücke stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is in the Sensegraben nature reserve: from 1 April to 15 July your dog must be on a lead, and at any time it must not roam unsupervised.",
+    "The beaver ponds are a protected habitat: keep your dog out of the ponds and off the dams.",
+    "The Sense can rise fast after rain or snowmelt: keep your dog away from the river when the water is high.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall": "Nella piana alluvionale della Sense a Guggersbach fino alla cascata del Dütschbach",
+    "The Zumholz, Guggersbachbrücke stop": "La fermata Zumholz, Guggersbachbrücke",
+    "The whole walk is in the Sensegraben nature reserve: from 1 April to 15 July your dog must be on a lead, and at any time it must not roam unsupervised.": "Tutto il percorso è nella riserva naturale del Sensegraben: dal 1° aprile al 15 luglio il cane deve stare al guinzaglio, e in ogni momento non può girare senza sorveglianza.",
+    "The beaver ponds are a protected habitat: keep your dog out of the ponds and off the dams.": "Gli stagni dei castori sono un habitat protetto: tieni il cane fuori dagli stagni e lontano dalle dighe.",
+    "The Sense can rise fast after rain or snowmelt: keep your dog away from the river when the water is high.": "La Sense può crescere in fretta dopo la pioggia o lo scioglimento della neve: tieni il cane lontano dal fiume quando l’acqua è alta."
+  }
+}

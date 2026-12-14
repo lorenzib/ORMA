@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-venasca-quaglia",
+  "distanceKm": 4.3,
+  "ascentM": 254,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 561
+    },
+    {
+      "km": 0.3,
+      "elev": 586
+    },
+    {
+      "km": 0.7,
+      "elev": 608
+    },
+    {
+      "km": 1,
+      "elev": 654
+    },
+    {
+      "km": 1.3,
+      "elev": 730
+    },
+    {
+      "km": 1.7,
+      "elev": 779
+    },
+    {
+      "km": 1.9,
+      "elev": 815
+    },
+    {
+      "km": 2.1,
+      "elev": 815
+    },
+    {
+      "km": 2.4,
+      "elev": 815
+    },
+    {
+      "km": 2.6,
+      "elev": 787
+    },
+    {
+      "km": 3,
+      "elev": 729
+    },
+    {
+      "km": 3.3,
+      "elev": 654
+    },
+    {
+      "km": 3.6,
+      "elev": 613
+    },
+    {
+      "km": 4,
+      "elev": 586
+    },
+    {
+      "km": 4.3,
+      "elev": 563
+    }
+  ]
+}

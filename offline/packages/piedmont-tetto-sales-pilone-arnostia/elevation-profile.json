@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-sales-pilone-arnostia",
+  "distanceKm": 3.5,
+  "ascentM": 176,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 640
+    },
+    {
+      "km": 0.3,
+      "elev": 658
+    },
+    {
+      "km": 0.5,
+      "elev": 665
+    },
+    {
+      "km": 0.8,
+      "elev": 685
+    },
+    {
+      "km": 1.1,
+      "elev": 737
+    },
+    {
+      "km": 1.4,
+      "elev": 773
+    },
+    {
+      "km": 1.6,
+      "elev": 808
+    },
+    {
+      "km": 1.7,
+      "elev": 828
+    },
+    {
+      "km": 1.8,
+      "elev": 818
+    },
+    {
+      "km": 2.1,
+      "elev": 775
+    },
+    {
+      "km": 2.4,
+      "elev": 744
+    },
+    {
+      "km": 2.7,
+      "elev": 682
+    },
+    {
+      "km": 2.9,
+      "elev": 678
+    },
+    {
+      "km": 3.2,
+      "elev": 656
+    },
+    {
+      "km": 3.4,
+      "elev": 649
+    },
+    {
+      "km": 3.5,
+      "elev": 640
+    }
+  ]
+}
