@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ronzo-chienis-sat-o623-malga-campo-di-arco",
+  "distanceKm": 10.2,
+  "ascentM": 703,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1264
+    },
+    {
+      "km": 0.8,
+      "elev": 1270
+    },
+    {
+      "km": 1.6,
+      "elev": 1341
+    },
+    {
+      "km": 2.3,
+      "elev": 1547
+    },
+    {
+      "km": 3,
+      "elev": 1684
+    },
+    {
+      "km": 3.1,
+      "elev": 1684
+    },
+    {
+      "km": 3.9,
+      "elev": 1590
+    },
+    {
+      "km": 4.7,
+      "elev": 1422
+    },
+    {
+      "km": 5.3,
+      "elev": 1392
+    },
+    {
+      "km": 6.1,
+      "elev": 1563
+    },
+    {
+      "km": 6.9,
+      "elev": 1658
+    },
+    {
+      "km": 7.6,
+      "elev": 1589
+    },
+    {
+      "km": 8.4,
+      "elev": 1378
+    },
+    {
+      "km": 9.2,
+      "elev": 1303
+    },
+    {
+      "km": 9.7,
+      "elev": 1259
+    },
+    {
+      "km": 10,
+      "elev": 1299
+    },
+    {
+      "km": 10.2,
+      "elev": 1264
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sover-sat-e469-baita-monte-pat",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 378,
+    "highestPointM": 1500,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 46.234289,
+    "lng": 11.331926,
+    "label": "Monte Alto - Piscine, where SAT path 469 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baita Monte Pat from Monte Alto - Piscine": "Baita Monte Pat da Monte Alto - Piscine",
+    "Monte Alto - Piscine, where SAT path 469 begins": "Il Monte Alto - Piscine, dove inizia il sentiero SAT 469",
+    "About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-cucherna-bocchetta-di-pontiggie",
+  "distanceKm": 5.1,
+  "ascentM": 391,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 793
+    },
+    {
+      "km": 0.4,
+      "elev": 838
+    },
+    {
+      "km": 0.8,
+      "elev": 891
+    },
+    {
+      "km": 1.2,
+      "elev": 966
+    },
+    {
+      "km": 1.5,
+      "elev": 1045
+    },
+    {
+      "km": 1.9,
+      "elev": 1131
+    },
+    {
+      "km": 2.3,
+      "elev": 1162
+    },
+    {
+      "km": 2.6,
+      "elev": 1166
+    },
+    {
+      "km": 3,
+      "elev": 1139
+    },
+    {
+      "km": 3.4,
+      "elev": 1070
+    },
+    {
+      "km": 3.8,
+      "elev": 984
+    },
+    {
+      "km": 4.2,
+      "elev": 896
+    },
+    {
+      "km": 4.6,
+      "elev": 855
+    },
+    {
+      "km": 4.9,
+      "elev": 829
+    },
+    {
+      "km": 5.1,
+      "elev": 793
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-pozza-pra-repe",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 253,
+    "highestPointM": 1575,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.430393,
+    "lng": 11.686299,
+    "label": "Pozza di Fassa, the town-hall square, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4308146,
+      "lng": 11.6874519,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4301842,
+      "lng": 11.6860863,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4306457,
+      "lng": 11.6875783,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4290889,
+      "lng": 11.684072,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4291992,
+      "lng": 11.6838352,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.438593,
+      "lng": 11.6919887,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4361436,
+      "lng": 11.691234,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4318492,
+      "lng": 11.6875602,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The zigzags up to Prà Repe are steep and narrow and pass a gully of loose ground: the board recommends trekking poles; keep your dog close.",
+    "The walk crosses the main road of the valley twice, in Pozza and in Pera: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prà Repe, the hidden meadow above Pera": "Alla ricerca del Prà Repe sopra Pera",
+    "Pozza di Fassa, the town-hall square, the published start": "Pozza di Fassa, piazza del municipio, la partenza indicata",
+    "The zigzags up to Prà Repe are steep and narrow and pass a gully of loose ground: the board recommends trekking poles; keep your dog close.": "I tornanti verso Prà Repe sono ripidi e stretti e passano un canalone franoso: l’APT consiglia i bastoncini; tieni il cane vicino.",
+    "The walk crosses the main road of the valley twice, in Pozza and in Pera: keep your dog on a short lead there.": "Il percorso attraversa due volte la strada principale della valle, a Pozza e a Pera: lì tieni il cane al guinzaglio corto."
+  }
+}

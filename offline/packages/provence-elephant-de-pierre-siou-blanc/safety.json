@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-elephant-de-pierre-siou-blanc",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 130,
+    "highestPointM": 692,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.232254,
+    "lng": 5.9084,
+    "label": "The car park of the La Lébrière espace naturel sensible (Signes), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The forest road between Solliès-Toucas and Signes to the start is closed from 15 June to 15 September (the dates can change from year to year: ask the commune of Solliès-Toucas), so you can’t drive to the start then.",
+    "The path is rough and narrow and passes open sinkholes (avens) a few metres away: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Éléphant de pierre loop from La Lébrière": "Anello dell’Éléphant de pierre da La Lébrière",
+    "The car park of the La Lébrière espace naturel sensible (Signes), the published start": "Il parcheggio dell’espace naturel sensible di La Lébrière (Signes), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The forest road between Solliès-Toucas and Signes to the start is closed from 15 June to 15 September (the dates can change from year to year: ask the commune of Solliès-Toucas), so you can’t drive to the start then.": "La strada forestale tra Solliès-Toucas e Signes che porta alla partenza è chiusa dal 15 giugno al 15 settembre (le date possono cambiare di anno in anno: chiedi al comune di Solliès-Toucas), quindi in quel periodo non puoi arrivare in auto alla partenza.",
+    "The path is rough and narrow and passes open sinkholes (avens) a few metres away: keep your dog on a short lead near them.": "Il sentiero è accidentato e stretto e passa a pochi metri da inghiottitoi aperti (avens): vicino a questi tieni il cane al guinzaglio corto."
+  }
+}

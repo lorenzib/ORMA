@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-raffort-rifugio-bertone",
   "name": "Rifugio Bertone from Raffort",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:12:29.662Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T08:43:58.366Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 260943,
@@ -225,7 +225,7 @@
       "label": "Rifugio Bertone from Raffort stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 944,
-      "sha256": "6031a1cb4eb4634ab73b5459c113d2a7622c0076fcff9b95f2c4ee0e4279b530"
+      "sha256": "2159b5aa6fe3dc550260d54d994e05e68de2b371862b1779a3742604c3490298"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Rifugio Bertone from Raffort safety information",
       "url": "safety.json",
       "bytes": 2200,
-      "sha256": "1918998f2b7e70dbbc650f15c39817c3c3b272f700f3975e63894bec300a6e88"
+      "sha256": "7ff2716581921f405d559343127243d191b243b90b90dfddd9b3d8a45e5e429b"
     }
   ]
 }

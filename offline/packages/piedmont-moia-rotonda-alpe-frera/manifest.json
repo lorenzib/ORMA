@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-moia-rotonda-alpe-frera",
   "name": "Alpe Frera from Moia Rotonda",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:14:03.957Z",
+  "version": "2026.12.14-beta.2",
+  "generatedAt": "2026-12-14T08:45:46.906Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 421329,
@@ -225,7 +225,7 @@
       "label": "Alpe Frera from Moia Rotonda stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 945,
-      "sha256": "02f294c9065a0dfced5453e141caebac8b650468d333f64a64e228e7cd9df674"
+      "sha256": "ab5f758a9a11e593df98cd3665c414964a6c0385a043c37d5393286530e6f2df"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Alpe Frera from Moia Rotonda safety information",
       "url": "safety.json",
       "bytes": 1907,
-      "sha256": "5f93412ad689a243624945b42571dfe2589e1d08577b25c482eb880375705cd2"
+      "sha256": "c293e571bdbf8f9b0305f21a8d5d5e6d11d06768c06827a3a2038539c890138b"
     }
   ]
 }

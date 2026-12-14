@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pnalm-a9-pescasseroli-valle-di-prato-rosso",
+  "distanceKm": 8.6,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1175
+    },
+    {
+      "km": 0.7,
+      "elev": 1294
+    },
+    {
+      "km": 1.3,
+      "elev": 1348
+    },
+    {
+      "km": 2,
+      "elev": 1388
+    },
+    {
+      "km": 2.6,
+      "elev": 1414
+    },
+    {
+      "km": 3.3,
+      "elev": 1417
+    },
+    {
+      "km": 3.6,
+      "elev": 1425
+    },
+    {
+      "km": 3.9,
+      "elev": 1404
+    },
+    {
+      "km": 4.5,
+      "elev": 1403
+    },
+    {
+      "km": 5.1,
+      "elev": 1425
+    },
+    {
+      "km": 5.9,
+      "elev": 1418
+    },
+    {
+      "km": 6.4,
+      "elev": 1388
+    },
+    {
+      "km": 7.1,
+      "elev": 1360
+    },
+    {
+      "km": 7.7,
+      "elev": 1323
+    },
+    {
+      "km": 8.4,
+      "elev": 1185
+    },
+    {
+      "km": 8.6,
+      "elev": 1175
+    }
+  ]
+}

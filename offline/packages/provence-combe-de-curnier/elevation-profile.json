@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-combe-de-curnier",
+  "distanceKm": 9.3,
+  "ascentM": 647,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 448
+    },
+    {
+      "km": 0.7,
+      "elev": 557
+    },
+    {
+      "km": 1.4,
+      "elev": 612
+    },
+    {
+      "km": 2.1,
+      "elev": 687
+    },
+    {
+      "km": 2.8,
+      "elev": 807
+    },
+    {
+      "km": 3.5,
+      "elev": 953
+    },
+    {
+      "km": 4.3,
+      "elev": 1037
+    },
+    {
+      "km": 4.8,
+      "elev": 1091
+    },
+    {
+      "km": 5.6,
+      "elev": 992
+    },
+    {
+      "km": 6.3,
+      "elev": 857
+    },
+    {
+      "km": 7,
+      "elev": 714
+    },
+    {
+      "km": 7.7,
+      "elev": 593
+    },
+    {
+      "km": 8.4,
+      "elev": 456
+    },
+    {
+      "km": 9,
+      "elev": 430
+    },
+    {
+      "km": 9.1,
+      "elev": 439
+    },
+    {
+      "km": 9.3,
+      "elev": 448
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-coursegoules-saint-michel",
+  "distanceKm": 2.9,
+  "ascentM": 145,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1017
+    },
+    {
+      "km": 0.1,
+      "elev": 1001
+    },
+    {
+      "km": 0.2,
+      "elev": 1007
+    },
+    {
+      "km": 0.4,
+      "elev": 1039
+    },
+    {
+      "km": 0.7,
+      "elev": 1065
+    },
+    {
+      "km": 0.9,
+      "elev": 1063
+    },
+    {
+      "km": 1.1,
+      "elev": 1118
+    },
+    {
+      "km": 1.3,
+      "elev": 1130
+    },
+    {
+      "km": 1.4,
+      "elev": 1152
+    },
+    {
+      "km": 1.5,
+      "elev": 1121
+    },
+    {
+      "km": 1.7,
+      "elev": 1118
+    },
+    {
+      "km": 1.9,
+      "elev": 1096
+    },
+    {
+      "km": 2.2,
+      "elev": 1065
+    },
+    {
+      "km": 2.4,
+      "elev": 1037
+    },
+    {
+      "km": 2.6,
+      "elev": 1017
+    },
+    {
+      "km": 2.8,
+      "elev": 1007
+    },
+    {
+      "km": 2.9,
+      "elev": 1017
+    }
+  ]
+}
