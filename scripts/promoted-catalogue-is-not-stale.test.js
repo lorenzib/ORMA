@@ -63,7 +63,11 @@ describe('regenerating the catalogue does not switch off its route sourcing', ()
   // Measured against the catalogue: the regeneration must not cost a single
   // trail its ability to cite a real authority.
   test('no trail cites a map where it could cite an authority', () => {
-    const ready = loadProductionTrails(ROOT).filter(routeSourceReady);
+    // Owner call 10 Dec: a walk whose own source page is the OSM route relation
+    // has no route page to cite; its other https links are dog-rule pages.
+    const osmRelationWalk = item => item.source === 'board-line' &&
+      /openstreetmap\.org\/relation\//.test(String(item.sourceUrl || ''));
+    const ready = loadProductionTrails(ROOT).filter(routeSourceReady).filter(item => !osmRelationWalk(item));
     expect(ready.length).toBeGreaterThan(80);
     const citingTheMap = ready.filter(item =>
       /waymarkedtrails|openstreetmap/i.test(String(item.routeNumberSource?.url || '')));

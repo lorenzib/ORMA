@@ -18,7 +18,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Restaurant at the start.": "Ristorante alla partenza.",
   "On a lead": "Al guinzaglio",
   "Busy path": "Sentiero frequentato",
-  "Glacier": "Ghiacciaio",
+  "Glacier": "Glacier",
   "No water": "Niente acqua",
   "No shade": "Niente ombra",
   "The whole walk: federal wildlife reserve.": "Per tutta la passeggiata: bandita federale di caccia.",

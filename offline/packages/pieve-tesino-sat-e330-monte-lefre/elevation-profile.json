@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e330-monte-lefre",
+  "distanceKm": 11.1,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 920
+    },
+    {
+      "km": 0.2,
+      "elev": 912
+    },
+    {
+      "km": 0.8,
+      "elev": 1008
+    },
+    {
+      "km": 1.7,
+      "elev": 1135
+    },
+    {
+      "km": 2.5,
+      "elev": 1326
+    },
+    {
+      "km": 3.4,
+      "elev": 1379
+    },
+    {
+      "km": 3.7,
+      "elev": 1407
+    },
+    {
+      "km": 4.2,
+      "elev": 1368
+    },
+    {
+      "km": 5.1,
+      "elev": 1278
+    },
+    {
+      "km": 5.9,
+      "elev": 1290
+    },
+    {
+      "km": 6.7,
+      "elev": 1341
+    },
+    {
+      "km": 7.6,
+      "elev": 1391
+    },
+    {
+      "km": 8.4,
+      "elev": 1320
+    },
+    {
+      "km": 9.3,
+      "elev": 1160
+    },
+    {
+      "km": 10.1,
+      "elev": 1022
+    },
+    {
+      "km": 10.9,
+      "elev": 912
+    },
+    {
+      "km": 11.1,
+      "elev": 920
+    }
+  ]
+}

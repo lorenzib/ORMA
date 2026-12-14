@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "camonica-sentiero-dei-cervi-dosso-turicla",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 161,
+    "highestPointM": 1831,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Easy",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.19762,
+    "lng": 10.303848,
+    "label": "The little church at Mola above Edolo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Deer are often seen here: keep your dog on the lead so it does not chase them.",
+    "Keep out of the old wartime posts, which may not be safe.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Deer Path from Mola to the Dosso Turicla (CAI 171)": "Il Sentiero dei Cervi da Mola al Dosso Turicla (CAI 171)",
+    "The little church at Mola above Edolo, the published start": "La chiesetta in località Mola sopra Edolo, la partenza indicata",
+    "Deer are often seen here: keep your dog on the lead so it does not chase them.": "Qui si vedono spesso i cervi: tieni il cane al guinzaglio perché non li insegua.",
+    "Keep out of the old wartime posts, which may not be safe.": "Non entrare nelle vecchie postazioni di guerra, che potrebbero non essere sicure."
+  }
+}

@@ -48,7 +48,11 @@
 
   // Once per phone, and never for someone who already has a dog here or is
   // signed in.
-  if(stored(SEEN_KEY) || stored(DOG_KEY)) return;
+  // "Add your dog" on the Journal tab asks for it again with ?dog=1: that
+  // link used to open Explore and ask nothing (found 11 Dec 2026).
+  let asked = false;
+  try { asked = new URLSearchParams(window.location.search).get('dog') === '1'; } catch(error){ asked = false; }
+  if(!asked && (stored(SEEN_KEY) || stored(DOG_KEY))) return;
 
   let root = null;
   let size = 'medium';

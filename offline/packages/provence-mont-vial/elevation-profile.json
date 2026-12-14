@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-vial",
+  "distanceKm": 9.9,
+  "ascentM": 715,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 846
+    },
+    {
+      "km": 0.8,
+      "elev": 997
+    },
+    {
+      "km": 1.5,
+      "elev": 1075
+    },
+    {
+      "km": 2.3,
+      "elev": 1233
+    },
+    {
+      "km": 3,
+      "elev": 1280
+    },
+    {
+      "km": 3.7,
+      "elev": 1403
+    },
+    {
+      "km": 4.4,
+      "elev": 1504
+    },
+    {
+      "km": 4.9,
+      "elev": 1531
+    },
+    {
+      "km": 5.1,
+      "elev": 1526
+    },
+    {
+      "km": 5.9,
+      "elev": 1426
+    },
+    {
+      "km": 6.6,
+      "elev": 1352
+    },
+    {
+      "km": 7.4,
+      "elev": 1262
+    },
+    {
+      "km": 8.1,
+      "elev": 1118
+    },
+    {
+      "km": 8.9,
+      "elev": 1019
+    },
+    {
+      "km": 9.6,
+      "elev": 913
+    },
+    {
+      "km": 9.9,
+      "elev": 846
+    }
+  ]
+}

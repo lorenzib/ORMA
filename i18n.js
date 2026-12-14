@@ -572,6 +572,7 @@
     'filters.chip.veneto': 'Veneto region',
     'filters.chip.liguria': 'Liguria region',
     'filters.chip.frenchalps': 'French Alps region',
+    'filters.chip.provence': 'Provence & Côte d’Azur region',
     'filters.chip.switzerland': 'Switzerland',
     'filters.chip.swissRegion': 'Switzerland region',
     'filters.chip.germany': 'Germany',
@@ -1081,6 +1082,7 @@
     'browse.geo.veneto': 'Veneto',
     'browse.geo.liguria': 'Liguria',
     'browse.geo.frenchalps': 'French Alps',
+    'browse.geo.provence': 'Provence & Côte d’Azur',
     'browse.geo.tyrol': 'Austrian Alps',
     'browse.geo.austria': 'Austria',
     'browse.geo.switzerland': 'Switzerland',
@@ -2870,6 +2872,7 @@
     'filters.chip.veneto': 'Regione Veneto',
     'filters.chip.liguria': 'Regione Liguria',
     'filters.chip.frenchalps': 'Regione Alpi francesi',
+    'filters.chip.provence': 'Regione Provenza e Costa Azzurra',
     'filters.chip.switzerland': 'Svizzera',
     'filters.chip.swissRegion': 'Regione Svizzera',
     'filters.chip.germany': 'Germania',
@@ -3379,6 +3382,7 @@
     'browse.geo.veneto': 'Veneto',
     'browse.geo.liguria': 'Liguria',
     'browse.geo.frenchalps': 'Alpi francesi',
+    'browse.geo.provence': 'Provenza e Costa Azzurra',
     'browse.geo.tyrol': 'Alpi austriache',
     'browse.geo.austria': 'Austria',
     'browse.geo.switzerland': 'Svizzera',
@@ -4651,7 +4655,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261210-1"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261211-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

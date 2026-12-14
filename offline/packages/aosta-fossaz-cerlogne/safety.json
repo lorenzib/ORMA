@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-fossaz-cerlogne",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 530,
+    "highestPointM": 1666,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 45.715177,
+    "lng": 7.165587,
+    "label": "Fossaz, Saint-Nicolas, where waymarked path 26 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7158286,
+      "lng": 7.1668062,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7170432,
+      "lng": 7.1647168,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7215685,
+      "lng": 7.1439613,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "The path crosses or follows a road for about 180 m in all: lead on there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cerlogne from Fossaz": "Da Fossaz a Cerlogne",
+    "Fossaz, Saint-Nicolas, where waymarked path 26 starts": "Fossaz, Saint-Nicolas, dove parte il sentiero 26",
+    "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
+    "The path crosses or follows a road for about 180 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

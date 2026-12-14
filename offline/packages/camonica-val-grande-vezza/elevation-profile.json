@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "camonica-val-grande-vezza",
+  "distanceKm": 12.7,
+  "ascentM": 620,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1074
+    },
+    {
+      "km": 1,
+      "elev": 1243
+    },
+    {
+      "km": 1.9,
+      "elev": 1331
+    },
+    {
+      "km": 2.9,
+      "elev": 1454
+    },
+    {
+      "km": 3.9,
+      "elev": 1593
+    },
+    {
+      "km": 4.8,
+      "elev": 1646
+    },
+    {
+      "km": 5.8,
+      "elev": 1726
+    },
+    {
+      "km": 6.3,
+      "elev": 1735
+    },
+    {
+      "km": 6.6,
+      "elev": 1725
+    },
+    {
+      "km": 7.5,
+      "elev": 1664
+    },
+    {
+      "km": 8.5,
+      "elev": 1625
+    },
+    {
+      "km": 9.5,
+      "elev": 1510
+    },
+    {
+      "km": 10.4,
+      "elev": 1354
+    },
+    {
+      "km": 11.4,
+      "elev": 1250
+    },
+    {
+      "km": 12.3,
+      "elev": 1118
+    },
+    {
+      "km": 12.7,
+      "elev": 1074
+    }
+  ]
+}

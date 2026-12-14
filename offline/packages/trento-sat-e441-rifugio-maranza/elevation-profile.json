@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e441-rifugio-maranza",
+  "distanceKm": 4.7,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 557
+    },
+    {
+      "km": 0.4,
+      "elev": 648
+    },
+    {
+      "km": 0.7,
+      "elev": 713
+    },
+    {
+      "km": 1.1,
+      "elev": 764
+    },
+    {
+      "km": 1.4,
+      "elev": 857
+    },
+    {
+      "km": 1.8,
+      "elev": 936
+    },
+    {
+      "km": 2.2,
+      "elev": 1048
+    },
+    {
+      "km": 2.4,
+      "elev": 1078
+    },
+    {
+      "km": 2.5,
+      "elev": 1059
+    },
+    {
+      "km": 2.9,
+      "elev": 945
+    },
+    {
+      "km": 3.3,
+      "elev": 865
+    },
+    {
+      "km": 3.6,
+      "elev": 780
+    },
+    {
+      "km": 4,
+      "elev": 723
+    },
+    {
+      "km": 4.3,
+      "elev": 655
+    },
+    {
+      "km": 4.7,
+      "elev": 562
+    }
+  ]
+}

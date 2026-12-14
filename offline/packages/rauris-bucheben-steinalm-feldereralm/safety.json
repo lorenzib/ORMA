@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rauris-bucheben-steinalm-feldereralm",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 621,
+    "highestPointM": 1673,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 47.157016,
+    "lng": 12.967157,
+    "label": "The Steinalm/Feldereralm car park (free) above the Frohnwirt in Bucheben, Rauris, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5 km of the walk is a steep mountain path (T2, path 20, about 2.5 km each way): wear proper boots and keep your dog close, especially on the way down.",
+    "Cattle graze near the path, as the board warns: keep your dog on a short lead, give the herd room and close gates behind you.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 20 from Bucheben to the Steinalm and the Feldereralm": "Il sentiero 20 da Bucheben alla Steinalm e alla Feldereralm",
+    "The Steinalm/Feldereralm car park (free) above the Frohnwirt in Bucheben, Rauris, the published start": "Il parcheggio Steinalm/Feldereralm (gratuito) sopra il Frohnwirt a Bucheben, Rauris, la partenza ufficiale",
+    "About 5 km of the walk is a steep mountain path (T2, path 20, about 2.5 km each way): wear proper boots and keep your dog close, especially on the way down.": "Circa 5 km del percorso sono un ripido sentiero di montagna (T2, sentiero 20, circa 2,5 km per ogni senso): porta scarponi adatti e tieni il cane vicino, soprattutto in discesa.",
+    "Cattle graze near the path, as the board warns: keep your dog on a short lead, give the herd room and close gates behind you.": "Le mucche pascolano vicino al sentiero, come avverte l’ente: tieni il cane al guinzaglio corto, lascia spazio alla mandria e chiudi i cancelli dietro di te."
+  }
+}

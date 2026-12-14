@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tegernsee-riederstein",
+  "distanceKm": 8.2,
+  "ascentM": 472,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 792
+    },
+    {
+      "km": 0.7,
+      "elev": 876
+    },
+    {
+      "km": 1.3,
+      "elev": 938
+    },
+    {
+      "km": 1.9,
+      "elev": 975
+    },
+    {
+      "km": 2.5,
+      "elev": 1040
+    },
+    {
+      "km": 3.1,
+      "elev": 1179
+    },
+    {
+      "km": 3.5,
+      "elev": 1197
+    },
+    {
+      "km": 3.6,
+      "elev": 1149
+    },
+    {
+      "km": 4.3,
+      "elev": 1029
+    },
+    {
+      "km": 4.9,
+      "elev": 876
+    },
+    {
+      "km": 5.5,
+      "elev": 885
+    },
+    {
+      "km": 6.2,
+      "elev": 860
+    },
+    {
+      "km": 6.8,
+      "elev": 832
+    },
+    {
+      "km": 7.4,
+      "elev": 832
+    },
+    {
+      "km": 8,
+      "elev": 799
+    },
+    {
+      "km": 8.2,
+      "elev": 792
+    }
+  ]
+}

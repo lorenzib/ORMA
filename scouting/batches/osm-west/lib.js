@@ -146,7 +146,7 @@ function build(f, ctx) {
     `Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (${f.overlap}% shared cells; ends checked against every catalogue walk). Shade ${f.shade}% on OSM woods.`].join(' ').replace(/\s+/g, ' ');
 
   const more = {};
-  for (const n of [S, D, ...via, ...f.communes, ...(f.water || []).map(w => w.name).filter(Boolean)]) if (n) more[n] = n;
+  for (const n of [S, D, ...via, ...f.communes, ...(f.water || []).map(w => w.name).filter(Boolean)]) if (n && !/\b(fountain|spring|water|drinking|tap|trough|well|source|stream|point)\b/i.test(n)) more[n] = n;
   if (f.valley) more[f.valley] = valleyIt;
   const photo = f.photo || null;
   const w = {

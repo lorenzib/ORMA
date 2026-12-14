@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comano-terme-sat-o333-passo-del-gotro",
+  "distanceKm": 9.6,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1137
+    },
+    {
+      "km": 0.7,
+      "elev": 1177
+    },
+    {
+      "km": 1.5,
+      "elev": 1242
+    },
+    {
+      "km": 2.2,
+      "elev": 1350
+    },
+    {
+      "km": 2.9,
+      "elev": 1412
+    },
+    {
+      "km": 3.7,
+      "elev": 1569
+    },
+    {
+      "km": 4.4,
+      "elev": 1747
+    },
+    {
+      "km": 4.8,
+      "elev": 1857
+    },
+    {
+      "km": 5,
+      "elev": 1800
+    },
+    {
+      "km": 5.7,
+      "elev": 1624
+    },
+    {
+      "km": 6.5,
+      "elev": 1450
+    },
+    {
+      "km": 7.2,
+      "elev": 1378
+    },
+    {
+      "km": 8,
+      "elev": 1260
+    },
+    {
+      "km": 8.7,
+      "elev": 1187
+    },
+    {
+      "km": 9.4,
+      "elev": 1152
+    },
+    {
+      "km": 9.6,
+      "elev": 1137
+    }
+  ]
+}

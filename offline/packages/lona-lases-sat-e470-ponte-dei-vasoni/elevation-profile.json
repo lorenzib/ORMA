@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lona-lases-sat-e470-ponte-dei-vasoni",
+  "distanceKm": 8.4,
+  "ascentM": 782,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1889
+    },
+    {
+      "km": 0.6,
+      "elev": 1958
+    },
+    {
+      "km": 1.1,
+      "elev": 2042
+    },
+    {
+      "km": 1.3,
+      "elev": 2036
+    },
+    {
+      "km": 1.9,
+      "elev": 1952
+    },
+    {
+      "km": 2.6,
+      "elev": 1824
+    },
+    {
+      "km": 3.2,
+      "elev": 1636
+    },
+    {
+      "km": 3.8,
+      "elev": 1487
+    },
+    {
+      "km": 4.2,
+      "elev": 1382
+    },
+    {
+      "km": 4.5,
+      "elev": 1469
+    },
+    {
+      "km": 5.1,
+      "elev": 1619
+    },
+    {
+      "km": 5.8,
+      "elev": 1778
+    },
+    {
+      "km": 6.4,
+      "elev": 1934
+    },
+    {
+      "km": 7,
+      "elev": 2028
+    },
+    {
+      "km": 7.7,
+      "elev": 1962
+    },
+    {
+      "km": 8.3,
+      "elev": 1917
+    },
+    {
+      "km": 8.4,
+      "elev": 1889
+    }
+  ]
+}

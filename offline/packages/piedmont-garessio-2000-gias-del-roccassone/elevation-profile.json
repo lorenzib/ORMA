@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-garessio-2000-gias-del-roccassone",
+  "distanceKm": 4.8,
+  "ascentM": 205,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1380
+    },
+    {
+      "km": 0.4,
+      "elev": 1401
+    },
+    {
+      "km": 0.8,
+      "elev": 1410
+    },
+    {
+      "km": 1.1,
+      "elev": 1416
+    },
+    {
+      "km": 1.5,
+      "elev": 1435
+    },
+    {
+      "km": 1.8,
+      "elev": 1476
+    },
+    {
+      "km": 2.2,
+      "elev": 1502
+    },
+    {
+      "km": 2.4,
+      "elev": 1536
+    },
+    {
+      "km": 2.5,
+      "elev": 1529
+    },
+    {
+      "km": 2.9,
+      "elev": 1473
+    },
+    {
+      "km": 3.3,
+      "elev": 1435
+    },
+    {
+      "km": 3.7,
+      "elev": 1423
+    },
+    {
+      "km": 4,
+      "elev": 1414
+    },
+    {
+      "km": 4.3,
+      "elev": 1402
+    },
+    {
+      "km": 4.7,
+      "elev": 1381
+    },
+    {
+      "km": 4.8,
+      "elev": 1380
+    }
+  ]
+}

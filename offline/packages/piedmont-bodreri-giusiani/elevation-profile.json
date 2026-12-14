@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bodreri-giusiani",
+  "distanceKm": 5.5,
+  "ascentM": 372,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 801
+    },
+    {
+      "km": 0.4,
+      "elev": 860
+    },
+    {
+      "km": 0.8,
+      "elev": 948
+    },
+    {
+      "km": 1.3,
+      "elev": 1003
+    },
+    {
+      "km": 1.7,
+      "elev": 1057
+    },
+    {
+      "km": 2.1,
+      "elev": 1089
+    },
+    {
+      "km": 2.5,
+      "elev": 1143
+    },
+    {
+      "km": 2.7,
+      "elev": 1178
+    },
+    {
+      "km": 2.9,
+      "elev": 1166
+    },
+    {
+      "km": 3.3,
+      "elev": 1097
+    },
+    {
+      "km": 3.8,
+      "elev": 1057
+    },
+    {
+      "km": 4.2,
+      "elev": 1003
+    },
+    {
+      "km": 4.5,
+      "elev": 974
+    },
+    {
+      "km": 5,
+      "elev": 886
+    },
+    {
+      "km": 5.4,
+      "elev": 820
+    },
+    {
+      "km": 5.5,
+      "elev": 801
+    }
+  ]
+}

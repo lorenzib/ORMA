@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-il-motto-chiesa-della-madonna-della-neve",
+  "distanceKm": 6.5,
+  "ascentM": 766,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 386
+    },
+    {
+      "km": 0.5,
+      "elev": 493
+    },
+    {
+      "km": 1,
+      "elev": 629
+    },
+    {
+      "km": 1.5,
+      "elev": 760
+    },
+    {
+      "km": 2,
+      "elev": 932
+    },
+    {
+      "km": 2.5,
+      "elev": 1000
+    },
+    {
+      "km": 3,
+      "elev": 1130
+    },
+    {
+      "km": 3.2,
+      "elev": 1153
+    },
+    {
+      "km": 3.4,
+      "elev": 1147
+    },
+    {
+      "km": 3.9,
+      "elev": 1042
+    },
+    {
+      "km": 4.4,
+      "elev": 950
+    },
+    {
+      "km": 4.8,
+      "elev": 803
+    },
+    {
+      "km": 5.3,
+      "elev": 706
+    },
+    {
+      "km": 5.8,
+      "elev": 534
+    },
+    {
+      "km": 6.3,
+      "elev": 415
+    },
+    {
+      "km": 6.5,
+      "elev": 386
+    }
+  ]
+}

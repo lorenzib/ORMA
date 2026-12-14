@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-marmitte-dei-giganti-oratorio-sant-antonio-abate",
+  "distanceKm": 6.2,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 688
+    },
+    {
+      "km": 0.5,
+      "elev": 714
+    },
+    {
+      "km": 1,
+      "elev": 713
+    },
+    {
+      "km": 1.4,
+      "elev": 739
+    },
+    {
+      "km": 1.9,
+      "elev": 722
+    },
+    {
+      "km": 2.4,
+      "elev": 684
+    },
+    {
+      "km": 2.5,
+      "elev": 665
+    },
+    {
+      "km": 2.8,
+      "elev": 674
+    },
+    {
+      "km": 3.2,
+      "elev": 707
+    },
+    {
+      "km": 3.7,
+      "elev": 670
+    },
+    {
+      "km": 4.2,
+      "elev": 673
+    },
+    {
+      "km": 4.5,
+      "elev": 745
+    },
+    {
+      "km": 4.7,
+      "elev": 730
+    },
+    {
+      "km": 5.1,
+      "elev": 721
+    },
+    {
+      "km": 5.6,
+      "elev": 704
+    },
+    {
+      "km": 6.1,
+      "elev": 692
+    },
+    {
+      "km": 6.2,
+      "elev": 688
+    }
+  ]
+}

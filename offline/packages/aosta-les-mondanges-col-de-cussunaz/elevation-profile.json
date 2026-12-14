@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-les-mondanges-col-de-cussunaz",
+  "distanceKm": 7.2,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1671
+    },
+    {
+      "km": 0.1,
+      "elev": 1651
+    },
+    {
+      "km": 0.6,
+      "elev": 1679
+    },
+    {
+      "km": 1.1,
+      "elev": 1824
+    },
+    {
+      "km": 1.7,
+      "elev": 2010
+    },
+    {
+      "km": 2.2,
+      "elev": 2054
+    },
+    {
+      "km": 2.8,
+      "elev": 2117
+    },
+    {
+      "km": 3.3,
+      "elev": 2136
+    },
+    {
+      "km": 3.6,
+      "elev": 2175
+    },
+    {
+      "km": 3.8,
+      "elev": 2161
+    },
+    {
+      "km": 4.3,
+      "elev": 2105
+    },
+    {
+      "km": 4.9,
+      "elev": 2049
+    },
+    {
+      "km": 5.4,
+      "elev": 2021
+    },
+    {
+      "km": 6,
+      "elev": 1863
+    },
+    {
+      "km": 6.5,
+      "elev": 1717
+    },
+    {
+      "km": 7.1,
+      "elev": 1655
+    },
+    {
+      "km": 7.2,
+      "elev": 1671
+    }
+  ]
+}
