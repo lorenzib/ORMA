@@ -6734,11 +6734,6 @@
       "slug": "sentiero-degli-abeti-rossi",
       "gloss": "a waymarked loop from Borno across open slopes and pastures past Mo, Avendone, Sedulzo and Cappella di Sedulzo, back to the start"
     },
-    "lombardy-lasnigo-paraguai": {
-      "name": "Paraguai from Lasnigo",
-      "slug": "paraguai-from-lasnigo",
-      "gloss": "waymarked path 419 from Lasnigo up across open slopes and pastures past Barni to Paraguai, and back the same way"
-    },
     "piedmont-ariundel-buttigliera": {
       "name": "Buttigliera from Ariundel",
       "slug": "buttigliera-from-ariundel",
@@ -6753,11 +6748,6 @@
       "name": "Passo di Malaura from Borgata Chiabrandi",
       "slug": "passo-di-malaura-from-borgata-chiabrandi",
       "gloss": "waymarked path U34 from Borgata Chiabrandi up through the woods past San Sisto and Borgata San Sisto to Passo di Malaura, and back the same way"
-    },
-    "lombardy-amagno-roccoli-della-passata": {
-      "name": "Roccoli della Passata from Amagno",
-      "slug": "roccoli-della-passata-from-amagno",
-      "gloss": "CAI path 584 from Amagno up across open slopes and pastures to Roccoli della Passata, and back the same way"
     },
     "lombardy-campo-passo-di-varadega": {
       "name": "Passo di Varadega from Campo",
@@ -6798,11 +6788,6 @@
       "name": "Runchio from Miazzina",
       "slug": "runchio-from-miazzina",
       "gloss": "waymarked path P02B from Miazzina along across open slopes and pastures past Chiesa parrocchiale di Santa Lucia to Runchio, and back the same way"
-    },
-    "lombardy-zona-industriale-di-proseprio-canzo": {
-      "name": "Canzo from Zona industriale di Proseprio",
-      "slug": "canzo-from-zona-industriale-di-proseprio",
-      "gloss": "waymarked path 350 from Zona industriale di Proseprio along through the woods past belvedere della Scioscia to Canzo, and back the same way"
     },
     "piedmont-combe-fontana-barale": {
       "name": "Fontana Barale from Combe",
@@ -6873,16 +6858,6 @@
       "name": "Moulin from Chenaux",
       "slug": "moulin-from-chenaux",
       "gloss": "waymarked path 6 from Chenaux along through woods and clearings to Moulin, and back the same way"
-    },
-    "piedmont-san-giuseppe-sentier8": {
-      "name": "Sentier8",
-      "slug": "sentier8",
-      "gloss": "a waymarked loop from San Giuseppe through the woods past Marzano, Borgata Caselle inferiore, Case Truccetti and B.ta San Giacomo, back to the start"
-    },
-    "piedmont-sant-ambrogio-di-torino-monte-pirchiriano": {
-      "name": "Monte Pirchiriano from Sant'Ambrogio di Torino",
-      "slug": "monte-pirchiriano-from-sant-ambrogio-di-torino",
-      "gloss": "waymarked path 502 from Sant'Ambrogio di Torino up through the woods past San Giovanni Vincenzo, Cappella di San Rocco, Santuario di Nostra Signora di Fatima and San Pietro to Monte Pirchiriano, and back the same way"
     },
     "piedmont-alpe-baitone-cappella-alberina": {
       "name": "Cappella Alberina from Alpe Baitone",

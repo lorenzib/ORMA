@@ -2801,12 +2801,6 @@
       ],
       "highPoint": 1639
     },
-    "lombardy-amagno-roccoli-della-passata": {
-      "regions": [
-        "IT-25-BG-02"
-      ],
-      "highPoint": 717
-    },
     "lombardy-artesso-monte-legnoncino": {
       "regions": [
         "IT-25-LC-01"
@@ -3016,13 +3010,6 @@
       ],
       "highPoint": 1323
     },
-    "lombardy-lasnigo-paraguai": {
-      "regions": [
-        "IT-25-CO-01",
-        "IT-25-LC-01"
-      ],
-      "highPoint": 755
-    },
     "lombardy-medega-passo-del-canto": {
       "regions": [
         "IT-25-BG-02"
@@ -3175,12 +3162,6 @@
         "IT-25-LC-01"
       ],
       "highPoint": 988
-    },
-    "lombardy-zona-industriale-di-proseprio-canzo": {
-      "regions": [
-        "IT-25-LC-01"
-      ],
-      "highPoint": 657
     },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
       "regions": [
@@ -5823,13 +5804,6 @@
       ],
       "highPoint": 1391
     },
-    "piedmont-san-giuseppe-sentier8": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 999
-    },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "regions": [
         "IT-21-CN-03",
@@ -5856,13 +5830,6 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1768
-    },
-    "piedmont-sant-ambrogio-di-torino-monte-pirchiriano": {
-      "regions": [
-        "IT-21-TO-02",
-        "IT-21-TO-04"
-      ],
-      "highPoint": 910
     },
     "piedmont-sant-antonio-raso": {
       "regions": [

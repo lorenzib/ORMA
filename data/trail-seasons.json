@@ -8348,18 +8348,6 @@
         "highPoint": 1639
       }
     },
-    "lombardy-amagno-roccoli-della-passata": {
-      "highPoint": 717,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 717
-      }
-    },
     "lombardy-artesso-monte-legnoncino": {
       "highPoint": 1680,
       "snow": {
@@ -8787,18 +8775,6 @@
         "highPoint": 1323
       }
     },
-    "lombardy-lasnigo-paraguai": {
-      "highPoint": 755,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 755
-      }
-    },
     "lombardy-medega-passo-del-canto": {
       "highPoint": 843,
       "snow": {
@@ -9111,18 +9087,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 988
-      }
-    },
-    "lombardy-zona-industriale-di-proseprio-canzo": {
-      "highPoint": 657,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 657
       }
     },
     "lona-lases-sat-e470-ponte-dei-vasoni": {
@@ -15914,18 +15878,6 @@
         "highPoint": 1391
       }
     },
-    "piedmont-san-giuseppe-sentier8": {
-      "highPoint": 999,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 999
-      }
-    },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "highPoint": 1262,
       "snow": {
@@ -16001,18 +15953,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1768
-      }
-    },
-    "piedmont-sant-ambrogio-di-torino-monte-pirchiriano": {
-      "highPoint": 910,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 910
       }
     },
     "piedmont-sant-antonio-raso": {

@@ -11522,14 +11522,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "lombardy-lasnigo-paraguai": {
-      "url": "https://www.openstreetmap.org/relation/14927570",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Lasnigo – Paraguai",
-      "quote": "OpenStreetMap hiking route 14927570 · ref 419 · to Paraguai (Magreglio) · source survey:CAI;REL;survey:CAIOSM · cai_scale T · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "piedmont-ariundel-buttigliera": {
       "url": "https://www.openstreetmap.org/relation/4635415",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
@@ -11551,14 +11543,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
       "name": "Borgata Chiabrandi – Passo di Malaura",
       "quote": "OpenStreetMap hiking route 16534540 · ref U34 · to Passo di Malaura, bivio CNA34-CNAU73 · source survey:CAI · RPE/REI code ECNAU340 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-amagno-roccoli-della-passata": {
-      "url": "https://www.openstreetmap.org/relation/10741016",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Amagno – Roccoli della Passata",
-      "quote": "OpenStreetMap hiking route 10741016 · ref 584 · to Roccoli della Passata · operator CAI Valle Imagna · source survey:CAI · RPE/REI code DBGA5840 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
@@ -11623,14 +11607,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
       "name": "P02b - Miazzina - Alpe Runchio",
       "quote": "OpenStreetMap hiking route 8008769 · name P02b - Miazzina - Alpe Runchio · ref P02B · to Alpe Runchio (Rugno) · source survey:CAI · RPE/REI code EVBAP02B · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "lombardy-zona-industriale-di-proseprio-canzo": {
-      "url": "https://www.openstreetmap.org/relation/14911117",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Zona industriale di Proseprio – Canzo",
-      "quote": "OpenStreetMap hiking route 14911117 · ref 350 · to Canzo · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
@@ -11743,22 +11719,6 @@
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
       "name": "Chenaux – Moulin",
       "quote": "OpenStreetMap hiking route 14626489 · ref 6 · to Moulin · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale T · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "piedmont-san-giuseppe-sentier8": {
-      "url": "https://www.openstreetmap.org/relation/18744259",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Sentier8",
-      "quote": "OpenStreetMap hiking route 18744259 · name Sentier8 · operator Comune di Mompantero · source survey:CAI · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
-    "piedmont-sant-ambrogio-di-torino-monte-pirchiriano": {
-      "url": "https://www.openstreetmap.org/relation/9287695",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Sant'Ambrogio di Torino – Monte Pirchiriano",
-      "quote": "OpenStreetMap hiking route 9287695 · ref 502 · to Sacra San Michele · source survey:CAI · RPE/REI code ETOS5020 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },

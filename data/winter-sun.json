@@ -2771,11 +2771,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-amagno-roccoli-della-passata": {
-      "hours": 3,
-      "noSunShare": 0.26,
-      "points": 19
-    },
     "lombardy-artesso-monte-legnoncino": {
       "hours": 3.8,
       "noSunShare": 0.4,
@@ -2946,11 +2941,6 @@
       "noSunShare": 0.5,
       "points": 20
     },
-    "lombardy-lasnigo-paraguai": {
-      "hours": 4.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-medega-passo-del-canto": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -3073,11 +3063,6 @@
     },
     "lombardy-zelbio-il-dosso": {
       "hours": 4.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-zona-industriale-di-proseprio-canzo": {
-      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -5381,11 +5366,6 @@
       "noSunShare": 0,
       "points": 19
     },
-    "piedmont-san-giuseppe-sentier8": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 17
-    },
     "piedmont-san-marcellino-sottano-chiaflin": {
       "hours": 8,
       "noSunShare": 0,
@@ -5414,11 +5394,6 @@
     "piedmont-sancto-lucio-de-coumboscuro-colle-dell-ortiga": {
       "hours": 3,
       "noSunShare": 0.3,
-      "points": 20
-    },
-    "piedmont-sant-ambrogio-di-torino-monte-pirchiriano": {
-      "hours": 4.8,
-      "noSunShare": 0,
       "points": 20
     },
     "piedmont-sant-antonio-raso": {
