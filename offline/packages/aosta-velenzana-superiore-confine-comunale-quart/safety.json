@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-velenzana-superiore-confine-comunale-quart",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 167,
+    "highestPointM": 896,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 45.757257,
+    "lng": 7.372523,
+    "label": "Velenzana Superiore, Saint-Christophe, where waymarked path 8 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7564694,
+      "lng": 7.3566812,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 0.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Confine comunale Quart from Velenzana Superiore": "Da Velenzana Superiore a Confine comunale Quart",
+    "Velenzana Superiore, Saint-Christophe, where waymarked path 8 starts": "Velenzana Superiore, Saint-Christophe, dove parte il sentiero 8",
+    "About 0.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

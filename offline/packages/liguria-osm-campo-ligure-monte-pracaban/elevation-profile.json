@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-campo-ligure-monte-pracaban",
+  "distanceKm": 10.7,
+  "ascentM": 604,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 353
+    },
+    {
+      "km": 0.8,
+      "elev": 429
+    },
+    {
+      "km": 1.6,
+      "elev": 571
+    },
+    {
+      "km": 2.4,
+      "elev": 683
+    },
+    {
+      "km": 3.2,
+      "elev": 776
+    },
+    {
+      "km": 4.1,
+      "elev": 840
+    },
+    {
+      "km": 4.9,
+      "elev": 876
+    },
+    {
+      "km": 5.3,
+      "elev": 928
+    },
+    {
+      "km": 5.6,
+      "elev": 891
+    },
+    {
+      "km": 6.4,
+      "elev": 851
+    },
+    {
+      "km": 7.2,
+      "elev": 806
+    },
+    {
+      "km": 8,
+      "elev": 710
+    },
+    {
+      "km": 8.8,
+      "elev": 624
+    },
+    {
+      "km": 9.6,
+      "elev": 448
+    },
+    {
+      "km": 10.4,
+      "elev": 373
+    },
+    {
+      "km": 10.7,
+      "elev": 353
+    }
+  ]
+}

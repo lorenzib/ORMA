@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aviano-cai-971-casera-montelonga",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 439,
+    "highestPointM": 1434,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 46.131025,
+    "lng": 12.531322,
+    "label": "Pian delle More, where CAI path 971 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Aviano asks for dogs on a lead in places open to the public.",
+    "Cows may graze around Ricovero Casera Montelonga and Casera Montelonga in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Montelonga from Pian delle More": "Casera Montelonga da Pian delle More",
+    "Pian delle More, where CAI path 971 begins": "Il Pian delle More, dove inizia il sentiero CAI 971",
+    "Aviano asks for dogs on a lead in places open to the public.": "Aviano chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Cows may graze around Ricovero Casera Montelonga and Casera Montelonga in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Ricovero Casera Montelonga e alla Casera Montelonga: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

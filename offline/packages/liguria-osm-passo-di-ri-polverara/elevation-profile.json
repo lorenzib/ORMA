@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-di-ri-polverara",
+  "distanceKm": 5.3,
+  "ascentM": 212,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 335
+    },
+    {
+      "km": 0.4,
+      "elev": 307
+    },
+    {
+      "km": 0.8,
+      "elev": 268
+    },
+    {
+      "km": 1.2,
+      "elev": 212
+    },
+    {
+      "km": 1.6,
+      "elev": 185
+    },
+    {
+      "km": 2,
+      "elev": 218
+    },
+    {
+      "km": 2.4,
+      "elev": 242
+    },
+    {
+      "km": 2.8,
+      "elev": 242
+    },
+    {
+      "km": 3.2,
+      "elev": 225
+    },
+    {
+      "km": 3.6,
+      "elev": 190
+    },
+    {
+      "km": 4,
+      "elev": 195
+    },
+    {
+      "km": 4.4,
+      "elev": 251
+    },
+    {
+      "km": 4.8,
+      "elev": 318
+    },
+    {
+      "km": 5.2,
+      "elev": 326
+    },
+    {
+      "km": 5.3,
+      "elev": 335
+    }
+  ]
+}

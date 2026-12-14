@@ -166,7 +166,20 @@ function materializeApprovedPublications({ requests, staging, routesByCandidate,
       priorTrail:priorById.get(item.targetTrailId),
       outAndBack:declaredOutAndBack(overrides,item.targetTrailId),
     });
-    if(disagreement){
+    // A reviewed publication (not a full seal) of a walk already live on a line
+    // that agrees with its distance keeps that live line. On 14 December nine
+    // live walks sat stuck because their approved proposals were broken
+    // fragments of their relations (Anello del Bosco: 0.7 km against 7.6 km
+    // live), while the page itself was sound. The reviewed copy reaches the page;
+    // the line stays the one the site already accepts. A full seal attests its
+    // line, so it is still refused and the proposal has to be re-surveyed.
+    if(disagreement && fields.ormaVerified!==true && Array.isArray(prior?.path) && prior.path.length>1
+      && !disagrees(measure(fields.distance,prior.path))){
+      fields.path=prior.path.map(point=>[point[0],point[1]]);
+      fields.lat=fields.path[0][0];
+      fields.lng=fields.path[0][1];
+      fields.region=regionForLongitude(fields.lng);
+    }else if(disagreement){
       // Refused, not thrown: the other approved publications in this batch are
       // sound and should still reach the website. The request keeps its retry
       // receipt so the pipeline says which walk is stuck and by how much.

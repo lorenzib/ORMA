@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-zelbio-il-dosso",
+  "distanceKm": 7.3,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 801
+    },
+    {
+      "km": 0.1,
+      "elev": 791
+    },
+    {
+      "km": 0.6,
+      "elev": 820
+    },
+    {
+      "km": 1.1,
+      "elev": 840
+    },
+    {
+      "km": 1.7,
+      "elev": 840
+    },
+    {
+      "km": 2.2,
+      "elev": 862
+    },
+    {
+      "km": 2.8,
+      "elev": 988
+    },
+    {
+      "km": 3.3,
+      "elev": 966
+    },
+    {
+      "km": 3.9,
+      "elev": 966
+    },
+    {
+      "km": 4.4,
+      "elev": 984
+    },
+    {
+      "km": 5,
+      "elev": 900
+    },
+    {
+      "km": 5.5,
+      "elev": 837
+    },
+    {
+      "km": 6.1,
+      "elev": 835
+    },
+    {
+      "km": 6.6,
+      "elev": 825
+    },
+    {
+      "km": 7.2,
+      "elev": 791
+    },
+    {
+      "km": 7.3,
+      "elev": 801
+    }
+  ]
+}

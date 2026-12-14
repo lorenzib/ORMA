@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-giovanni-monte-mazzaro",
+  "distanceKm": 6.7,
+  "ascentM": 658,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1025
+    },
+    {
+      "km": 0.5,
+      "elev": 1105
+    },
+    {
+      "km": 1,
+      "elev": 1169
+    },
+    {
+      "km": 1.5,
+      "elev": 1249
+    },
+    {
+      "km": 2,
+      "elev": 1385
+    },
+    {
+      "km": 2.5,
+      "elev": 1568
+    },
+    {
+      "km": 3,
+      "elev": 1686
+    },
+    {
+      "km": 3.5,
+      "elev": 1686
+    },
+    {
+      "km": 3.7,
+      "elev": 1695
+    },
+    {
+      "km": 4,
+      "elev": 1602
+    },
+    {
+      "km": 4.5,
+      "elev": 1415
+    },
+    {
+      "km": 5.1,
+      "elev": 1281
+    },
+    {
+      "km": 5.6,
+      "elev": 1169
+    },
+    {
+      "km": 6.1,
+      "elev": 1115
+    },
+    {
+      "km": 6.6,
+      "elev": 1049
+    },
+    {
+      "km": 6.7,
+      "elev": 1025
+    }
+  ]
+}

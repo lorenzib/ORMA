@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "chiusaforte-cai-623-casera-larice",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 371,
+    "highestPointM": 1491,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 46.389911,
+    "lng": 13.47306,
+    "label": "The car park at Rifugio Divisione Julia"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 124 m in all): keep your dog on a short lead there.",
+    "About 420 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Cows may graze around Casera Larice in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Larice from Rifugio Divisione Julia": "Casera Larice da Rifugio Divisione Julia",
+    "The car park at Rifugio Divisione Julia": "Il parcheggio del Rifugio Divisione Julia",
+    "The walk crosses or briefly follows a main road (about 124 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 124 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 420 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 420 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Cows may graze around Casera Larice in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera Larice: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

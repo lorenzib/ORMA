@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lunassi-colle-della-seppa",
+  "distanceKm": 9,
+  "ascentM": 720,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 829
+    },
+    {
+      "km": 0.7,
+      "elev": 996
+    },
+    {
+      "km": 1.4,
+      "elev": 1086
+    },
+    {
+      "km": 2.1,
+      "elev": 1175
+    },
+    {
+      "km": 2.8,
+      "elev": 1309
+    },
+    {
+      "km": 3.5,
+      "elev": 1420
+    },
+    {
+      "km": 4.1,
+      "elev": 1479
+    },
+    {
+      "km": 4.7,
+      "elev": 1487
+    },
+    {
+      "km": 4.8,
+      "elev": 1505
+    },
+    {
+      "km": 5.4,
+      "elev": 1436
+    },
+    {
+      "km": 6.1,
+      "elev": 1348
+    },
+    {
+      "km": 6.8,
+      "elev": 1211
+    },
+    {
+      "km": 7.5,
+      "elev": 1112
+    },
+    {
+      "km": 8.1,
+      "elev": 1020
+    },
+    {
+      "km": 8.8,
+      "elev": 888
+    },
+    {
+      "km": 9,
+      "elev": 829
+    }
+  ]
+}

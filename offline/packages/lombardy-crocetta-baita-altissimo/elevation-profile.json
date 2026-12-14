@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-crocetta-baita-altissimo",
+  "distanceKm": 12.8,
+  "ascentM": 779,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 905
+    },
+    {
+      "km": 1,
+      "elev": 954
+    },
+    {
+      "km": 2,
+      "elev": 1077
+    },
+    {
+      "km": 2.9,
+      "elev": 1234
+    },
+    {
+      "km": 3.9,
+      "elev": 1325
+    },
+    {
+      "km": 4.9,
+      "elev": 1482
+    },
+    {
+      "km": 5.8,
+      "elev": 1570
+    },
+    {
+      "km": 6.4,
+      "elev": 1659
+    },
+    {
+      "km": 6.7,
+      "elev": 1606
+    },
+    {
+      "km": 7.6,
+      "elev": 1518
+    },
+    {
+      "km": 8.6,
+      "elev": 1358
+    },
+    {
+      "km": 9.6,
+      "elev": 1258
+    },
+    {
+      "km": 10.6,
+      "elev": 1142
+    },
+    {
+      "km": 11.5,
+      "elev": 979
+    },
+    {
+      "km": 12.5,
+      "elev": 891
+    },
+    {
+      "km": 12.8,
+      "elev": 905
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-traves-pugnetto",
+  "distanceKm": 4.6,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 662
+    },
+    {
+      "km": 0.4,
+      "elev": 755
+    },
+    {
+      "km": 0.7,
+      "elev": 813
+    },
+    {
+      "km": 1.1,
+      "elev": 820
+    },
+    {
+      "km": 1.4,
+      "elev": 841
+    },
+    {
+      "km": 1.8,
+      "elev": 837
+    },
+    {
+      "km": 2.1,
+      "elev": 838
+    },
+    {
+      "km": 2.4,
+      "elev": 826
+    },
+    {
+      "km": 2.8,
+      "elev": 824
+    },
+    {
+      "km": 3.1,
+      "elev": 824
+    },
+    {
+      "km": 3.5,
+      "elev": 825
+    },
+    {
+      "km": 3.8,
+      "elev": 811
+    },
+    {
+      "km": 4.1,
+      "elev": 775
+    },
+    {
+      "km": 4.5,
+      "elev": 700
+    },
+    {
+      "km": 4.6,
+      "elev": 662
+    }
+  ]
+}

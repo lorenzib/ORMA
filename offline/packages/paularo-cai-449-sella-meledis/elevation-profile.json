@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-cai-449-sella-meledis",
+  "distanceKm": 5.8,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1418
+    },
+    {
+      "km": 0.4,
+      "elev": 1466
+    },
+    {
+      "km": 0.9,
+      "elev": 1499
+    },
+    {
+      "km": 1.3,
+      "elev": 1539
+    },
+    {
+      "km": 1.8,
+      "elev": 1521
+    },
+    {
+      "km": 2.2,
+      "elev": 1537
+    },
+    {
+      "km": 2.6,
+      "elev": 1570
+    },
+    {
+      "km": 2.9,
+      "elev": 1572
+    },
+    {
+      "km": 3.1,
+      "elev": 1570
+    },
+    {
+      "km": 3.5,
+      "elev": 1551
+    },
+    {
+      "km": 4,
+      "elev": 1523
+    },
+    {
+      "km": 4.4,
+      "elev": 1544
+    },
+    {
+      "km": 4.8,
+      "elev": 1503
+    },
+    {
+      "km": 5.3,
+      "elev": 1479
+    },
+    {
+      "km": 5.7,
+      "elev": 1421
+    },
+    {
+      "km": 5.8,
+      "elev": 1418
+    }
+  ]
+}

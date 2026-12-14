@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trieste-cai-18-valico-di-monte-spaccato",
+  "distanceKm": 6.9,
+  "ascentM": 196,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 365
+    },
+    {
+      "km": 0.5,
+      "elev": 362
+    },
+    {
+      "km": 0.8,
+      "elev": 329
+    },
+    {
+      "km": 1.1,
+      "elev": 338
+    },
+    {
+      "km": 1.6,
+      "elev": 351
+    },
+    {
+      "km": 2.1,
+      "elev": 351
+    },
+    {
+      "km": 2.6,
+      "elev": 350
+    },
+    {
+      "km": 3.1,
+      "elev": 397
+    },
+    {
+      "km": 3.4,
+      "elev": 422
+    },
+    {
+      "km": 3.6,
+      "elev": 410
+    },
+    {
+      "km": 4.1,
+      "elev": 356
+    },
+    {
+      "km": 4.6,
+      "elev": 343
+    },
+    {
+      "km": 5.2,
+      "elev": 347
+    },
+    {
+      "km": 5.7,
+      "elev": 330
+    },
+    {
+      "km": 6.2,
+      "elev": 346
+    },
+    {
+      "km": 6.7,
+      "elev": 360
+    },
+    {
+      "km": 6.9,
+      "elev": 365
+    }
+  ]
+}

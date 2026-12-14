@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-portole-punta-dei-dossi",
+  "distanceKm": 7.3,
+  "ascentM": 404,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 554
+    },
+    {
+      "km": 0.2,
+      "elev": 544
+    },
+    {
+      "km": 0.6,
+      "elev": 590
+    },
+    {
+      "km": 1.1,
+      "elev": 670
+    },
+    {
+      "km": 1.7,
+      "elev": 715
+    },
+    {
+      "km": 2.2,
+      "elev": 785
+    },
+    {
+      "km": 2.8,
+      "elev": 813
+    },
+    {
+      "km": 3.3,
+      "elev": 914
+    },
+    {
+      "km": 3.4,
+      "elev": 920
+    },
+    {
+      "km": 3.8,
+      "elev": 914
+    },
+    {
+      "km": 4.3,
+      "elev": 797
+    },
+    {
+      "km": 4.9,
+      "elev": 790
+    },
+    {
+      "km": 5.4,
+      "elev": 729
+    },
+    {
+      "km": 6,
+      "elev": 698
+    },
+    {
+      "km": 6.5,
+      "elev": 613
+    },
+    {
+      "km": 7.1,
+      "elev": 545
+    },
+    {
+      "km": 7.3,
+      "elev": 554
+    }
+  ]
+}

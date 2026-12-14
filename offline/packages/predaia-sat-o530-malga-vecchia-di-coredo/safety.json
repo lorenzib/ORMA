@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "predaia-sat-o530-malga-vecchia-di-coredo",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 440,
+    "highestPointM": 1654,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 46.314005,
+    "lng": 11.160898,
+    "label": "Prati Bus da Spin, where SAT path 530 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze around Malga Nuova Coredo and Malga Vecchia di Coredo in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Vecchia di Coredo from Prati Bus da Spin": "Malga Vecchia di Coredo da Prati Bus da Spin",
+    "Prati Bus da Spin, where SAT path 530 begins": "I Prati Bus da Spin, dove inizia il sentiero SAT 530",
+    "Cows may graze around Malga Nuova Coredo and Malga Vecchia di Coredo in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Nuova Coredo e alla Malga Vecchia di Coredo: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

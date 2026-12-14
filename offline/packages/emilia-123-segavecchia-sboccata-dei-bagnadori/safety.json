@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-123-segavecchia-sboccata-dei-bagnadori",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 480,
+    "highestPointM": 1323,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 44.123826,
+    "lng": 10.856783,
+    "label": "The Rifugio Segavecchia and its car park above Pianaccio, where CAI path 123 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Several streams cross the track: keep your dog close where the banks are steep.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Rifugio Segavecchia along CAI path 123 through the forest to the Sboccata dei Bagnadori": "Dal Rifugio Segavecchia alla Sboccata dei Bagnadori, sentiero CAI 123",
+    "The Rifugio Segavecchia and its car park above Pianaccio, where CAI path 123 starts": "Il Rifugio Segavecchia e il suo parcheggio sopra Pianaccio, dove parte il sentiero CAI 123",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Several streams cross the track: keep your dog close where the banks are steep.": "Diversi torrenti attraversano la pista: tieni il cane vicino dove le sponde sono ripide."
+  }
+}

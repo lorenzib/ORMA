@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "dogna-cai-651-rifugio-grego",
+  "distanceKm": 10.3,
+  "ascentM": 635,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1018
+    },
+    {
+      "km": 0.8,
+      "elev": 1027
+    },
+    {
+      "km": 1.6,
+      "elev": 1115
+    },
+    {
+      "km": 2.4,
+      "elev": 1158
+    },
+    {
+      "km": 3.1,
+      "elev": 1304
+    },
+    {
+      "km": 3.9,
+      "elev": 1454
+    },
+    {
+      "km": 4.3,
+      "elev": 1481
+    },
+    {
+      "km": 4.7,
+      "elev": 1456
+    },
+    {
+      "km": 5.4,
+      "elev": 1450
+    },
+    {
+      "km": 6.2,
+      "elev": 1467
+    },
+    {
+      "km": 6.9,
+      "elev": 1359
+    },
+    {
+      "km": 7.7,
+      "elev": 1196
+    },
+    {
+      "km": 8.5,
+      "elev": 1123
+    },
+    {
+      "km": 9.3,
+      "elev": 1038
+    },
+    {
+      "km": 10.1,
+      "elev": 999
+    },
+    {
+      "km": 10.2,
+      "elev": 981
+    },
+    {
+      "km": 10.3,
+      "elev": 1018
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 const {
   MAX_PREVIEW_POINTS, simplifyCoordinates, previewOutput, compactDecidedItem, compactReviewQueue,
-  summariseOutput, trimResolution, fitReviewQueue, QUEUE_BUDGET,
+  summariseOutput, trimResolution, fitReviewQueue, ITEM_BUDGET,
 } = require('./workflows/review-queue-compaction');
 const { measureArtifact } = require('./workflows/artifact-size');
 
@@ -160,9 +160,10 @@ describe('review queue compaction', () => {
     expect(kept.blockingReasonsAbridged).toBeUndefined();
   });
 
-  test('the queue fits its budget at catalogue scale, without losing a review', () => {
-    // A summary is smaller but not bounded: it is multiplied by a count nobody
-    // controls. Eight waiting reviews were already most of the artifact.
+  test('at catalogue scale nothing gives way, because the queue has no whole budget', () => {
+    // The store pages the queue's items, so how many reviews are waiting no
+    // longer costs any one of them its detail. Before 14 December 2026 these
+    // reviews were stripped, oldest first, to fit QUEUE_BUDGET.
     const heavy = index => ({
       reviewId:`r${index}`, state:'awaiting-human',
       openedAt:new Date(Date.UTC(2026, 0, 1) + index * 86400000).toISOString(),
@@ -171,13 +172,28 @@ describe('review queue compaction', () => {
         result:{ summary:'s', geometry:{ coordinates:coordinates(900) }, trace:'t'.repeat(9000) } })),
       claimResolution:{ water:{ state:'x', attempts:Array.from({ length:5 }, () => ({ n:'n'.repeat(800) })) } },
     });
-    [8, 50, 165].forEach(count => {
+    [8, 50, 165, 400].forEach(count => {
       const fitted = fitReviewQueue({ items:Array.from({ length:count }, (unused, index) => heavy(index)) });
-      expect(Buffer.byteLength(JSON.stringify(fitted), 'utf8')).toBeLessThanOrEqual(QUEUE_BUDGET);
+      expect(fitted.detailWithheldFor).toBeUndefined();
       // A trail waiting on a person must never vanish from the queue to save
       // bytes: that is the failure this whole file exists to avoid repeating.
-      expect(fitted.items.filter(entry => entry.state === 'awaiting-human')).toHaveLength(count);
+      expect(fitted.items.filter(entry => entry.state === 'awaiting-human' && entry.specialistOutputs)).toHaveLength(count);
+      fitted.items.forEach(entry => expect(Buffer.byteLength(JSON.stringify(entry), 'utf8')).toBeLessThanOrEqual(ITEM_BUDGET));
     });
+  });
+
+  test('one review too big for a page gives way on its own, and is told it did', () => {
+    const giant = { reviewId:'giant', state:'awaiting-human', openedAt:'2026-01-01T00:00:00Z',
+      blockingReasons:Array.from({ length:900 }, (unused, n) => `terrainPoi/livestock: ${'x'.repeat(900)} ${n}`),
+      specialistOutputs:[{ agentId:'a', jobId:'jg', result:{ summary:'s' } }] };
+    const fitted = fitReviewQueue({ items:[giant, item('awaiting-human', 20)] });
+    expect(fitted.detailWithheldFor).toEqual(['giant']);
+    const thin = fitted.items[0];
+    expect(Buffer.byteLength(JSON.stringify(thin), 'utf8')).toBeLessThanOrEqual(ITEM_BUDGET);
+    expect(thin.blockingReasonsAbridged).toBe(true);
+    expect(thin.specialistOutputRefs).toEqual(['firestore:trail-specialist-output-jg']);
+    // Its neighbour keeps everything.
+    expect(fitted.items[1].specialistOutputs).toHaveLength(1);
   });
 
   test('the oldest review gives way first, and is told it did', () => {
@@ -188,8 +204,10 @@ describe('review queue compaction', () => {
       blockingReasons:Array.from({ length:40 }, () => 'x'.repeat(300)),
       specialistOutputs:Array.from({ length:40 }, (unused, n) => ({ agentId:`a${n}`, jobId:`j${index}`,
         result:{ summary:'s', geometry:{ coordinates:coordinates(900) } } })) });
-    // Enough of them to overflow QUEUE_BUDGET (2.7 MB since the queue was split).
-    const fitted = fitReviewQueue({ items:Array.from({ length:80 }, (unused, index) => heavy(index)) });
+    // Enough of them to overflow a 1 MB budget, so the order of giving way is
+    // tested apart from ITEM_BUDGET and the preview size. A whole-queue budget
+    // is still honoured when a caller passes one.
+    const fitted = fitReviewQueue({ items:Array.from({ length:80 }, (unused, index) => heavy(index)) }, { budget:1_000_000 });
     expect(fitted.detailWithheldReason).toBe('queue-budget');
     // r0 opened first, so it is the first to give up its detail.
     expect(fitted.detailWithheldFor[0]).toBe('r0');
