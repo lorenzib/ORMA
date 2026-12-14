@@ -8228,6 +8228,16 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "osttirol-porzehuette-klapfsee": {
+      "name": "Porzehütte from the Klapfsee",
+      "slug": "wanderung-porzehuette-ueber-fahrweg-1942m",
+      "gloss": "from the Porzehütte car park by the Klapfsee at the head of the Dorfertal above Obertilliach up the hut track through the larches to the Porzehütte below the Carnic ridge, and back the same way"
+    },
+    "osttirol-lucknerhuette-glocknerwinkel": {
+      "name": "Lucknerhütte from the Glocknerwinkel",
+      "slug": "wanderung-zur-lucknerhuette-2241m",
+      "gloss": "from the Glocknerwinkel car park by the Lucknerhaus above Kals up the Ködnitztal past the Huteralm, the Jörgenalm and the little Ködnitz chapel to the Lucknerhütte, with the Großglockner ahead all the way, and back the same way"
     }
   }
 }

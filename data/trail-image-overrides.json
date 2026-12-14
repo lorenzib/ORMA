@@ -15734,6 +15734,23 @@
       }
     },
     {
+      "id": "osttirol-lucknerhuette-glocknerwinkel",
+      "approvedReviewId": "commons-osttirol-lucknerhuette-glocknerwinkel-on-route",
+      "approvedAt": "2026-12-10T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-lucknerhuette-grossglockner.jpg",
+        "heroImage": "images/trails/osttirol-lucknerhuette-grossglockner.jpg",
+        "imageAlt": "A sharp grey rock peak with snow streaks above green and golden grassy slopes and dark rock bands under a deep blue sky",
+        "imageCredit": "The Großglockner from the Lucknerhütte, at the top of the walk",
+        "imageCreditText": "The Großglockner from the Lucknerhütte, at the top of the walk by Florian Fuchs",
+        "imageCreator": "Florian Fuchs",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_von_der_Lucknerh%C3%BCtte_aus_fotografiert.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "osttirol-naturkraftweg-umbalfaelle",
       "approvedReviewId": "commons-osttirol-naturkraftweg-umbalfaelle-on-route",
       "approvedAt": "2026-10-28T09:00:00.000Z",
@@ -15747,6 +15764,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fbach.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-porzehuette-klapfsee",
+      "approvedReviewId": "commons-osttirol-porzehuette-klapfsee-on-route",
+      "approvedAt": "2026-12-10T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-porzehuette.jpg",
+        "heroImage": "images/trails/osttirol-porzehuette.jpg",
+        "imageAlt": "A wooden mountain hut with a balcony beside a gravel track, a larch tree on the left and green grassy peaks under a blue sky",
+        "imageCredit": "The Porzehütte at the end of the hut track, with the Spitzköfele behind",
+        "imageCreditText": "The Porzehütte at the end of the hut track, with the Spitzköfele behind by Felsigel",
+        "imageCreator": "Felsigel",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Porzehuette.jpg",
         "imageSourceType": "licensed-source"
       }
     },

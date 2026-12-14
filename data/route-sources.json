@@ -13913,6 +13913,22 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "osttirol-porzehuette-klapfsee": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-porzehuette-ueber-fahrweg-1942m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung Porzehütte über Fahrweg 1.942m",
+      "quote": "Leicht · für Einsteiger:innen geeignet · Gehzeit 1:40 h (Aufstieg 1:00 h, Abstieg 0:40 h) · Distanz 5,6 km · Aufstieg 258 hm · Familienfreundliche, kurze Wanderung",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T19:00:00.000Z"
+    },
+    "osttirol-lucknerhuette-glocknerwinkel": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-lucknerhuette-2241m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung zur Lucknerhütte 2.241m",
+      "quote": "Mittel · Trittsicherheit erforderlich · Gehzeit 2:20 h (Aufstieg 1:20 h, Abstieg 1:00 h) · Distanz 5,2 km · Aufstieg 320 hm · „Diese einfache, für Kinder und Senioren geeignete, Wanderung startet beim Parkplatz Glocknerwinkel“",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T19:00:00.000Z"
     }
   }
 }

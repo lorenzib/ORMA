@@ -14581,6 +14581,22 @@
         "highPoint": 1360
       }
     },
+    "osttirol-lucknerhuette-glocknerwinkel": {
+      "highPoint": 2268,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2268
+      }
+    },
     "osttirol-naturkraftweg-umbalfaelle": {
       "highPoint": 1661,
       "snow": {
@@ -14593,6 +14609,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1661
+      }
+    },
+    "osttirol-porzehuette-klapfsee": {
+      "highPoint": 1930,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1930
       }
     },
     "osttirol-rundwanderung-am-staller-sattel": {

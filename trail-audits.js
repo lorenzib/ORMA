@@ -160952,6 +160952,146 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'osttirol-porzehuette-klapfsee': {
+      // Hand audit: 10 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026 rechecked 10 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung Porzehütte über Fahrweg 1.942m”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Obertilliach (no commune order found, Tyrolean law), the whole line (OSM is_in). No protected area on the line (OSM is_in every 400 m). Roads: none; 5.42 km of the hut’s gravel access track (OSM motor_vehicle=no, waymarked 17 and 18), no sac_scale; the board grades it Leicht (blue). The start is the tourist board’s Porzehütte car park in the Dorfertal in front of the Klapfsee, reached from Obertilliach on the Dorfertal gravel road; no lift, no toll found. The page’s 5.6 km is the round trip; the board’s GPX goes there and back: 5.42 km drawn. EU-DEM 1,683–1,907 m with 223 m of climb (the board says 258 m to the hut at 1,942 m).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Obertilliach – Dorfertal – Porzehütte (Hochpustertal)",
+      distance: 5.6,
+      elevation: 258,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same hut track, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Porzehütte car park in the Dorfertal, right in front of the Klapfsee (about 1,690 m), where the Tourismusverband Osttirol starts the walk. It is reached from Obertilliach on the gravel road up the Dorfertal.",
+        "sequence": "Take the hut’s gravel track past the Klapfsee and follow it in long bends up through the larches, about an hour, to the Porzehütte (1,942 m) below the Porze on the Carnic ridge, with its terrace looking back over the Dorfertal. Come back down the same way.",
+        "switches": "The gravel track from the Klapfsee car park past the lake and up through the larches to the Porzehütte; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung Porzehütte über Fahrweg 1.942m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-porzehuette-ueber-fahrweg-1942m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Porzehütte at the end of the hut track, with the Spitzköfele behind (Felsigel on Wikimedia Commons, CC BY 3.0), 7 September 2008, 45 m from the line.",
+        route: "Official one-way walk of 5.6 km from Porzehütte car park by the Klapfsee, Dorfertal above Obertilliach, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Klapfsee car park, follow the hut track signed for the Porzehütte (waymarks 17 and 18) all the way up, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.6 km there and back, 258 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,683 m and 1,907 m with 223 m of climb. The line ORMA drew from the board’s own GPX measures 5.42 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung Porzehütte über Fahrweg 1.942m” (its tour page, with figures and GPX)",
+          "Obertilliach: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 10 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The track is the Porzehütte’s access road: hut vehicles use it, and some guides say cars may drive up at weekends, so keep your dog close","Cattle may graze on the pasture round the hut in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Gravel hut track",
+      shadeDescription: "Light shade from the larches for much of the climb; the last bends to the hut are open.",
+      terrainDescription: "A short family walk at the head of the Dorfertal above Obertilliach, up a broad gravel hut track past the little Klapfsee and through open larch wood to the Porzehütte, right under the Carnic ridge on the Italian border.",
+      waterDescription: "The Porzehütte serves food and drink in summer (the tourist board lists it open from 20 June to 30 September). The Dorferbach runs by the car park and the Klapfsee is beside the start for a drink for the dog; bring water for the climb.",
+      dogNotes: "Obertilliach has no published lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Porzehütte car park in front of the Klapfsee, up the Dorfertal from Obertilliach: about 5.6 km there and back with 258 m of climb, about 1 h 40. The hut is open from late June to the end of September.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung Porzehütte über Fahrweg 1.942m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-porzehuette-ueber-fahrweg-1942m" },
+        { label: "Tourismusverband Osttirol, Porzehütte car park in front of the Klapfsee", url: "https://www.osttirol.com/en/events-culture/sightseeing-and-places-of-interest/detail/infrastructure/car-park-porzehuette-obertilliach" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.665931, lng: 12.582798, label: "Porzehütte car park by the Klapfsee, Dorfertal above Obertilliach" },
+      desc: "A short family walk from the Klapfsee at the head of the Dorfertal up a gravel hut track through the larches to the Porzehütte under the Carnic ridge, and back the same way. 5.6 km, about 1 h 40."
+    },
+    'osttirol-lucknerhuette-glocknerwinkel': {
+      // Hand audit: 10 December 2026, verified on arrival (Tyrol, East Tyrol valleys (Tourismusverband Osttirol on osttirol.com), screen of 8 December 2026 rechecked 10 December 2026; Austrian dog standard of 27 October 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zur Lucknerhütte 2.241m”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Kals am Großglockner (no commune order found, Tyrolean law), the whole line (OSM is_in). OSM is_in every 400 m puts the line outside the Hohe Tauern National Park, whose Ködnitztal information point is at the start. Roads: 60 m of asphalt service road at the car park, then 5.14 km of gravel track (Glor-Berg, AV 702B) and 10 m of mountain path (T2). The board grades it Mittel (red, sure-footedness), but its text calls it an easy walk for children and older walkers; caution line added. The start is the Glocknerwinkel car park at the end of the Kalser Glocknerstraße, a toll road open all year (glocknerstrasse.at, “Ganzjährig geöffnet”, 10 December 2026; recorded under checked in data/road-seasons.json); bus stop Kals a. G. Lucknerhaus; no lift. The page’s 5.2 km is the round trip; the board’s GPX goes there and back: 5.22 km drawn (the 8 December draw was refused against the GPX’s own 9.37 km). EU-DEM 1,923–2,233 m with 310 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kals am Großglockner – Ködnitztal – Lucknerhütte",
+      distance: 5.2,
+      elevation: 320,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same track, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Glocknerwinkel car park (1,920 m) beside the Lucknerhaus, at the end of the Kalser Glocknerstraße toll road above Kals, where the Tourismusverband Osttirol starts the walk. The bus stops at Kals a. G. Lucknerhaus.",
+        "sequence": "Pass the national-park information point and the Huteralm with its wayside cross and follow the gravel track up the Ködnitztal. After about 600 m you pass the Jörgenalm and the little wooden Herz-Jesu chapel, the Ködnitzkirchl. Cross the Ködnitzbach and then the Leiterbach and keep on the track, AV path 702B, up the open slope to the Lucknerhütte (2,241 m), with the Großglockner straight ahead, about 1 h 20 up. Come back down the same way.",
+        "switches": "The gravel track from the Glocknerwinkel car park past the Huteralm and the Jörgenalm chapel up the Ködnitztal; over the Ködnitzbach and the Leiterbach on AV path 702B to the Lucknerhütte; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zur Lucknerhütte 2.241m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-lucknerhuette-2241m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Großglockner from the Lucknerhütte, at the top of the walk (Florian Fuchs on Wikimedia Commons, CC BY 3.0), 25 September 2013, 27 m from the line.",
+        route: "Official one-way walk of 5.2 km from Glocknerwinkel car park at the Lucknerhaus, above Kals, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Glocknerwinkel car park, follow the track signed for the Lucknerhütte (AV path 702B) up the Ködnitztal, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.2 km there and back, 320 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,923 m and 2,233 m with 310 m of climb. The line ORMA drew from the board’s own GPX measures 5.22 km."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zur Lucknerhütte 2.241m” (its tour page, with figures and GPX)",
+          "Kals am Großglockner: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 10 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md); OSM is_in every 400 m puts this line just outside the park (checked 10 December 2026)",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board marks the walk red (“sure-footedness needed”), though the line is a gravel track almost all the way: watch your footing on the few rougher stretches near the streams","The track is the hut’s access road: the odd hut or farm vehicle may come by, so keep your dog close","Cattle graze in the Ködnitztal in summer: keep your dog on a short lead near the herd and give it room","High and open at over 1,900 m with no shade: bring sun protection and turn back in storms"],
+      terrainType: "Gravel track",
+      shadeDescription: "No shade: the whole walk is on open alpine pasture above the trees.",
+      terrainDescription: "A classic short walk at the foot of the Großglockner, up the open Ködnitztal from the Lucknerhaus past old alm huts and a tiny wooden chapel to the Lucknerhütte, whose terrace looks straight at Austria’s highest mountain. Marmots, ibex and golden eagles are often seen here.",
+      waterDescription: "The Lucknerhaus at the start and the Lucknerhütte at the top serve food and drink in season (the Lucknerhütte was open until 11 October in 2026). The Ködnitzbach and the Leiterbach cross the track for a drink for the dog.",
+      dogNotes: "Kals am Großglockner has no published lead order of its own. The Hohe Tauern National Park, which has its Ködnitztal information point at the start, asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Drive up the Kalser Glocknerstraße toll road from Kals to the Glocknerwinkel car park by the Lucknerhaus (bus stop Kals a. G. Lucknerhaus): about 5.2 km there and back with 320 m of climb, about 2 h 20. The Lucknerhütte is open in summer and autumn; the walk is at its best from June to early October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zur Lucknerhütte 2.241m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-lucknerhuette-2241m" },
+        { label: "Großglocknerstraße Kals, the toll road to the Lucknerhaus (open all year)", url: "https://www.glocknerstrasse.at/" },
+        { label: "Lucknerhütte, the hut’s own site", url: "https://www.lucknerhuette.at/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.021642, lng: 12.688893, label: "Glocknerwinkel car park at the Lucknerhaus, above Kals" },
+      desc: "A short walk up the open Ködnitztal from the Lucknerhaus past old alm huts and a tiny chapel to the Lucknerhütte, with the Großglockner straight ahead, and back the same way. 5.2 km, about 2 h 20."
     }
   };
 
