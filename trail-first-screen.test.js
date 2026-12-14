@@ -4,6 +4,8 @@
  *    after the name, like the green Verified seal, its words on hover or tap.
  *  - "Salted roads" did not say what it meant; the tag now says what to do
  *    and links to the sentence that explains it ("For your dog", When card).
+ *  - The blue "Get directions to trail" map button is removed (same day,
+ *    after the competitor comparison); Directions and the start link stay.
  *  - In the app the map gives up height so the four walk facts sit above the
  *    Directions / Record bar.
  * @jest-environment node
@@ -63,10 +65,13 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     expect(appTrail).toContain('new ResizeObserver(fitFacts).observe(copy)');
   });
 
-  test('the directions buttons are untouched (parked for a competitor review)', () => {
+  test('one Directions button: the blue map button is gone, the others stay', () => {
     const html = read('trail.html');
     expect(html).toContain('id="getDirectionsBtn"');
-    expect(html).toContain('id="mapNearestDirectionsBtn"');
-    expect(read('trail.js')).toContain("const defaultLabel = tx('Get directions to trail');");
+    expect(html).toContain('id="td2MapsLink"');
+    expect(html).not.toContain('mapNearestDirectionsBtn');
+    expect(read('trail.js')).not.toContain('Get directions to trail');
+    expect(read('i18n.js')).not.toContain('page.trail.getDirectionsToTrail');
+    expect(read('app-shell.css')).not.toContain('mapNearestDirections');
   });
 });

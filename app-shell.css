@@ -205,9 +205,7 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #nearbyMapBtn{top:calc(70px + env(safe-area-inset-top,0px));left:68px;}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(114px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(48px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #addReportBtn,
-  html.orma-app body .td2.app-trail-map #mapNearestDirectionsBtn,
-  html.orma-app body .td2.app-trail-map #mapNearestDirectionsPanel{display:none !important;}
+  html.orma-app body .td2.app-trail-map #addReportBtn{display:none !important;}
   html.orma-app body .td2.app-trail-map>.td2-back{position:absolute;z-index:30;top:calc(10px + env(safe-area-inset-top,0px));left:16px;}
   html.orma-app body .app-trail-switch{position:absolute;z-index:30;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;padding:3px;border-radius:999px;background:rgba(38,53,42,.82);}
   html.orma-app body .app-trail-switch[hidden]{display:none;}

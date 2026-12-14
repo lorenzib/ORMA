@@ -54,19 +54,6 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-expand-btn{position:absolute;right:16px;bottom:52px;z-index:7;min-height:36px;font:600 12px 'Inter',sans-serif;background:var(--card);border:1px solid var(--paper-line);padding:7px 13px;border-radius:9px;box-shadow:0 2px 6px rgba(0,0,0,.15);cursor:pointer;color:var(--ink);}
 .trail-map-box .map-btn--terrain{right:16px;bottom:96px;z-index:7;}
 .route-data-notice{position:absolute;top:12px;left:12px;z-index:7;max-width:min(300px,calc(100% - 86px));margin:0;padding:10px 12px;border-radius:10px;background:rgba(251,250,244,.96);border:1px solid var(--paper-line);box-shadow:0 2px 8px rgba(0,0,0,.14);font:600 11.5px/1.45 'Inter',sans-serif;color:var(--ink);}
-.map-nearest-directions{position:absolute;left:14px;bottom:56px;z-index:8;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:9px 13px;border:1px solid rgba(46,64,52,.12);border-radius:11px;background:#3E7A91;color:#fff;box-shadow:0 4px 14px rgba(23,42,28,.22);font:700 12px/1.2 'Inter',sans-serif;cursor:pointer;}
-.map-nearest-directions:hover{background:#32697e;}
-.map-nearest-directions:focus-visible{outline:3px solid rgba(159,199,214,.85);outline-offset:2px;}
-.map-nearest-directions[hidden]{display:none;}
-.map-nearest-directions[aria-busy="true"]{cursor:wait;opacity:.78;}
-.map-nearest-directions-panel{position:absolute;left:14px;bottom:102px;z-index:8;width:min(340px,calc(100% - 28px));max-height:min(280px,48%);overflow:auto;padding:10px 12px;border:1px solid rgba(46,64,52,.14);border-radius:11px;background:rgba(255,255,255,.97);box-shadow:0 4px 14px rgba(23,42,28,.18);color:#2E4034;font:600 11px/1.45 'Inter',sans-serif;backdrop-filter:blur(8px);}
-.map-nearest-directions-panel[hidden]{display:none;}
-.map-nearest-directions-status{margin:0;}
-.map-nearest-directions-steps{margin-top:8px;padding-top:7px;border-top:1px solid rgba(46,64,52,.13);}
-.map-nearest-directions-steps[hidden]{display:none;}
-.map-nearest-directions-steps summary{color:#32697e;font-weight:800;cursor:pointer;}
-.map-nearest-directions-steps ol{margin:7px 0 0;padding-left:20px;color:#53675A;font-weight:600;}
-.map-nearest-directions-steps li+li{margin-top:4px;}
 .map-loop-open{position:absolute;top:12px;left:88px;z-index:8;min-height:36px;padding:7px 12px;border:0;border-radius:9px;background:rgba(255,255,255,.95);color:#2E4034;box-shadow:0 2px 8px rgba(23,42,28,.16);font:700 11.5px/1.2 'Inter',sans-serif;cursor:pointer;}
 .map-loop-open[hidden]{display:none;}
 .map-loop-open[aria-pressed="true"]{background:#3D5445;color:#fff;}
@@ -88,10 +75,9 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-loop-action--primary{margin-left:auto;border-color:#2E4034;background:#3D5445;color:#fff;}
 .map-loop-action:disabled{cursor:not-allowed;opacity:.45;}
 .map-loop-composer[data-state="closed"] .map-loop-action--primary{background:#E5E1D7;color:#68756D;border-color:#E5E1D7;}
-.trail-map-box.loop-composer-active .td-layer-switch,.trail-map-box.loop-composer-active .mobile-map-hike-slot,.trail-map-box.loop-composer-active .map-nearest-directions,.trail-map-box.loop-composer-active .map-nearest-directions-panel{display:none!important;}
+.trail-map-box.loop-composer-active .td-layer-switch,.trail-map-box.loop-composer-active .mobile-map-hike-slot{display:none!important;}
 .map-access-marker{display:grid;place-items:center;width:28px;height:28px;border:3px solid #fff;border-radius:50%;background:#3E7A91;box-shadow:0 3px 10px rgba(23,42,28,.32);color:#fff;font:800 12px/1 'Inter',sans-serif;}
 .map-access-marker--you{width:20px;height:20px;background:#3D5445;font-size:0;}
-.trail-map-box.hike-status-visible .map-nearest-directions,.trail-map-box.hike-status-visible .map-nearest-directions-panel{display:none;}
 .legend-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;}
 
 /* Sub tabs */
@@ -534,8 +520,6 @@ body{background:#EFECE2;}
 .td2 .trail-map-box.map-fs #mapHikeRejoinBtn{bottom:218px!important;}
 .td2 .trail-map-box.map-fs .td-layer-switch{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));}
 .td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .td-layer-switch{bottom:132px;}
-.td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .map-nearest-directions{bottom:176px;}
-.td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .map-nearest-directions-panel{bottom:222px;}
 .td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 36px);right:env(safe-area-inset-right);}
 .td2 .trail-map-box.map-fs .map-expand-btn{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));}
 .td2 .mobile-map-hike-slot{display:none;}
@@ -550,8 +534,6 @@ body{background:#EFECE2;}
   .td2 .trail-map-box .td-live-pill{top:14px;left:50%;right:auto;transform:translateX(-50%);max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .td2 .trail-map-box .maplibregl-ctrl-top-right{top:56px;right:0;}
   .td2 .trail-map-box .td-layer-switch{left:12px;bottom:12px;gap:5px;}
-  .td2 .trail-map-box .map-nearest-directions{left:12px;bottom:58px;}
-  .td2 .trail-map-box .map-nearest-directions-panel{left:12px;bottom:104px;width:min(340px,calc(100% - 24px));}
   .td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:60px;}
   .td2 .trail-map-box .td-layer-switch button{padding:8px 10px;}
   .td2 .mobile-map-hike-slot{position:absolute;right:12px;bottom:12px;z-index:9;display:block;}
@@ -572,7 +554,7 @@ body{background:#EFECE2;}
      over; the detailed status shows above the panel only when it has
      something to say (.hk-routine means it would only repeat the panel). */
   .td2 .trail-map-box.map-fs:has(.hk-live){--hk-dock:calc(168px + env(safe-area-inset-bottom));}
-  .td2 .trail-map-box.map-fs:has(.hk-live) :is(#detailLayersBtn,#nearbyMapBtn,.map-panel,.maplibregl-ctrl-top-right,#mapExpandBtn,.td2-elev,.td-layer-switch,.map-nearest-directions,.map-nearest-directions-panel,.mobile-map-hike-slot,#mapPauseHikeBtn,#mapStartHikeBtn,.td-live-pill){display:none!important;}
+  .td2 .trail-map-box.map-fs:has(.hk-live) :is(#detailLayersBtn,#nearbyMapBtn,.map-panel,.maplibregl-ctrl-top-right,#mapExpandBtn,.td2-elev,.td-layer-switch,.mobile-map-hike-slot,#mapPauseHikeBtn,#mapStartHikeBtn,.td-live-pill){display:none!important;}
   .td2 .trail-map-box.map-fs:has(.hk-live) .map-hazard-report-btn{top:max(12px,env(safe-area-inset-top))!important;right:12px!important;bottom:auto!important;}
   .td2 .trail-map-box.map-fs:has(.hk-live) #mapHikeDock:not([hidden]){display:block;}
   .td2 .trail-map-box.map-fs:has(.hk-live.hk-routine) #mapHikeStatus{display:none!important;}

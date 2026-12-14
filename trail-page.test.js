@@ -178,7 +178,7 @@ describe('trail page map controls', () => {
     const live = '.td2 .trail-map-box.map-fs:has(.hk-live)';
     const hidden = html.slice(html.indexOf(`${live} :is(`), html.indexOf('{display:none!important;}', html.indexOf(`${live} :is(`)));
     for(const control of ['#detailLayersBtn', '.maplibregl-ctrl-top-right', '#mapExpandBtn', '.td2-elev',
-      '.td-layer-switch', '.map-nearest-directions', '#mapPauseHikeBtn']){
+      '.td-layer-switch', '#mapPauseHikeBtn']){
       expect(hidden).toContain(control);
     }
     expect(hidden).not.toContain('hazard');
@@ -981,22 +981,14 @@ describe('trail page map controls', () => {
     expect(html).toContain('.td2 #mapStartHikeBtn{display:none!important;}');
   });
 
-  test('selected route points reuse overlapping published walking graphs', () => {
-    const source = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
-    expect(source).toContain('routingEntriesForPoint(target, origin)');
-    expect(source).toContain("plan.mode === 'mapped-point'");
-    expect(source).toContain('Open directions to selected point');
-  });
-
-  test('labels and positions automatic trail directions above the map-style switch', () => {
+  test('the map carries no directions button of its own (owner, 14 Dec)', () => {
     const html = require('./test-support/trail-page-source')();
     const source = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
-    expect(html).toContain('<span data-i18n="page.trail.getDirectionsToTrail">Get directions to trail</span>');
-    expect(html).toContain('.map-nearest-directions{position:absolute;left:14px;bottom:56px;');
+    expect(html).not.toContain('page.trail.getDirectionsToTrail');
+    expect(html).not.toContain('.map-nearest-directions');
     expect(html).toContain('.td-layer-switch{position:absolute;bottom:14px;left:14px;');
-    expect(source).toContain("const defaultLabel = tx('Get directions to trail')");
-    expect(source).toContain("setButtonLabel(tx('Calculating directions…'))");
-    expect(source).toContain("setButtonLabel(tx('Try again'))");
+    expect(source).not.toContain("tx('Get directions to trail')");
+    expect(source).not.toContain('routeToSelectedPoint');
   });
 
   test('trail photos form a compact responsive rail without default figure spacing', () => {
