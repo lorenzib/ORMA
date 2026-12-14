@@ -8300,6 +8300,18 @@
         "highPoint": 1639
       }
     },
+    "lombardy-anfurro-ortighera": {
+      "highPoint": 866,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 866
+      }
+    },
     "lombardy-avigeer-porsciil": {
       "highPoint": 999,
       "snow": {
@@ -8322,6 +8334,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1081
+      }
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "highPoint": 2683,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2683
       }
     },
     "lombardy-baite-paluetta-baita-caricc": {
@@ -8376,6 +8404,35 @@
         "highPoint": 1133
       }
     },
+    "lombardy-cadalbert-la-pecianeccia": {
+      "highPoint": 1711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1711
+      }
+    },
+    "lombardy-cambreceir-di-sotto-mot": {
+      "highPoint": 1947,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1947
+      }
+    },
     "lombardy-campaccio-passo-foscagno": {
       "highPoint": 2287,
       "snow": {
@@ -8390,6 +8447,52 @@
         ],
         "likelihood": "likely",
         "highPoint": 2287
+      }
+    },
+    "lombardy-campolungo-inferiore-passo-del-crestoso": {
+      "highPoint": 2035,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2035
+      }
+    },
+    "lombardy-cane-corni-della-torre": {
+      "highPoint": 2231,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2231
+      }
+    },
+    "lombardy-cane-pe-de-corf": {
+      "highPoint": 1770,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1770
       }
     },
     "lombardy-capanna-bruno-bocchetta-d-orimento": {
@@ -8414,6 +8517,35 @@
         ],
         "likelihood": "possible",
         "highPoint": 914
+      }
+    },
+    "lombardy-case-saline-cappella-delle-paoline": {
+      "highPoint": 1822,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1822
+      }
+    },
+    "lombardy-casermetta-di-orimento-monte-generoso": {
+      "highPoint": 1636,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1636
       }
     },
     "lombardy-casone-giardino-alpino-valcava": {
@@ -8479,6 +8611,22 @@
         "highPoint": 1275
       }
     },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "highPoint": 2316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2316
+      }
+    },
     "lombardy-cortivazzo-gatera": {
       "highPoint": 609,
       "snow": {
@@ -8501,6 +8649,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1473
+      }
+    },
+    "lombardy-donico-alpeggio-presolana": {
+      "highPoint": 1679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1679
+      }
+    },
+    "lombardy-dossena-monte-vaccareggio": {
+      "highPoint": 1442,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1442
       }
     },
     "lombardy-dosso-di-plai-pozza-di-guccione": {
@@ -8563,6 +8737,113 @@
         ],
         "likelihood": "likely",
         "highPoint": 1702
+      }
+    },
+    "lombardy-i-sel-i-marz": {
+      "highPoint": 2103,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2103
+      }
+    },
+    "lombardy-la-sella-cerena": {
+      "highPoint": 1935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1935
+      }
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "highPoint": 2431,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2431
+      }
+    },
+    "lombardy-lanzo-d-intelvi-bocchetta-d-orimento": {
+      "highPoint": 1349,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1349
+      }
+    },
+    "lombardy-malga-dell-alpe-ponte-dell-alpe": {
+      "highPoint": 2443,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2443
+      }
+    },
+    "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
+      "highPoint": 2047,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2047
+      }
+    },
+    "lombardy-miravalle-ceisa-di-sopra": {
+      "highPoint": 2055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2055
       }
     },
     "lombardy-monte-alpe-zandila-passo-zandila": {
@@ -8629,6 +8910,18 @@
         "highPoint": 1177
       }
     },
+    "lombardy-pian-delle-castagne-rifugio-vincino": {
+      "highPoint": 1160,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1160
+      }
+    },
     "lombardy-piani-d-erna-palazzetto": {
       "highPoint": 1315,
       "snow": {
@@ -8685,6 +8978,18 @@
         "highPoint": 2311
       }
     },
+    "lombardy-prim-alpe-rifugio-sec-marisa-consigliere": {
+      "highPoint": 1109,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1109
+      }
+    },
     "lombardy-rucca-cornella": {
       "highPoint": 1005,
       "snow": {
@@ -8695,6 +9000,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1005
+      }
+    },
+    "lombardy-san-gottardo-la-pecianeccia": {
+      "highPoint": 1678,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1678
       }
     },
     "lombardy-san-gregorio-case-del-monte": {
@@ -8733,6 +9052,33 @@
         "highPoint": 797
       }
     },
+    "lombardy-sant-antonio-plazola": {
+      "highPoint": 1550,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1550
+      }
+    },
+    "lombardy-scalogna-platta": {
+      "highPoint": 1880,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1880
+      }
+    },
     "lombardy-sopravilla-chiesa-di-san-maurizio": {
       "highPoint": 875,
       "snow": {
@@ -8767,6 +9113,38 @@
         ],
         "likelihood": "possible",
         "highPoint": 1307
+      }
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "highPoint": 2754,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2754
+      }
+    },
+    "lombardy-tresenda-pian-vezzola": {
+      "highPoint": 2153,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2153
       }
     },
     "lombardy-ua-cima-franscia": {

@@ -755,8 +755,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1480 and 1478 with 26 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 19).
+    expect(catalogue).toHaveLength(1480);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1478);
   });
 
   test('requires the artwork the public trail page needs',()=>{

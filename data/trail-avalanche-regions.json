@@ -2776,6 +2776,13 @@
       ],
       "highPoint": 1639
     },
+    "lombardy-anfurro-ortighera": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-BS-02"
+      ],
+      "highPoint": 866
+    },
     "lombardy-avigeer-porsciil": {
       "regions": [
         "IT-25-BG-01",
@@ -2788,6 +2795,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1081
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2683
     },
     "lombardy-baite-paluetta-baita-caricc": {
       "regions": [
@@ -2813,11 +2826,44 @@
       ],
       "highPoint": 1133
     },
+    "lombardy-cadalbert-la-pecianeccia": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1711
+    },
+    "lombardy-cambreceir-di-sotto-mot": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1947
+    },
     "lombardy-campaccio-passo-foscagno": {
       "regions": [
         "IT-25-SO-03"
       ],
       "highPoint": 2287
+    },
+    "lombardy-campolungo-inferiore-passo-del-crestoso": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-BS-02"
+      ],
+      "highPoint": 2035
+    },
+    "lombardy-cane-corni-della-torre": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2231
+    },
+    "lombardy-cane-pe-de-corf": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1770
     },
     "lombardy-capanna-bruno-bocchetta-d-orimento": {
       "regions": [
@@ -2831,6 +2877,20 @@
         "IT-25-BS-02"
       ],
       "highPoint": 914
+    },
+    "lombardy-case-saline-cappella-delle-paoline": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1822
+    },
+    "lombardy-casermetta-di-orimento-monte-generoso": {
+      "regions": [
+        "CH-6132",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1636
     },
     "lombardy-casone-giardino-alpino-valcava": {
       "regions": [
@@ -2864,6 +2924,13 @@
       ],
       "highPoint": 1275
     },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2316
+    },
     "lombardy-cortivazzo-gatera": {
       "regions": [
         "IT-25-BS-02"
@@ -2875,6 +2942,18 @@
         "IT-25-LC-01"
       ],
       "highPoint": 1473
+    },
+    "lombardy-donico-alpeggio-presolana": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1679
+    },
+    "lombardy-dossena-monte-vaccareggio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1442
     },
     "lombardy-dosso-di-plai-pozza-di-guccione": {
       "regions": [
@@ -2910,6 +2989,49 @@
       ],
       "highPoint": 1702
     },
+    "lombardy-i-sel-i-marz": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2103
+    },
+    "lombardy-la-sella-cerena": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1935
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2431
+    },
+    "lombardy-lanzo-d-intelvi-bocchetta-d-orimento": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1349
+    },
+    "lombardy-malga-dell-alpe-ponte-dell-alpe": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2443
+    },
+    "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-BS-02"
+      ],
+      "highPoint": 2047
+    },
+    "lombardy-miravalle-ceisa-di-sopra": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2055
+    },
     "lombardy-monte-alpe-zandila-passo-zandila": {
       "regions": [
         "IT-25-SO-03"
@@ -2941,6 +3063,14 @@
       ],
       "highPoint": 1177
     },
+    "lombardy-pian-delle-castagne-rifugio-vincino": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01",
+        "IT-25-SO-01"
+      ],
+      "highPoint": 1160
+    },
     "lombardy-piani-d-erna-palazzetto": {
       "regions": [
         "IT-25-LC-01"
@@ -2966,11 +3096,24 @@
       ],
       "highPoint": 2311
     },
+    "lombardy-prim-alpe-rifugio-sec-marisa-consigliere": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1109
+    },
     "lombardy-rucca-cornella": {
       "regions": [
         "IT-25-BS-02"
       ],
       "highPoint": 1005
+    },
+    "lombardy-san-gottardo-la-pecianeccia": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1678
     },
     "lombardy-san-gregorio-case-del-monte": {
       "regions": [
@@ -2990,6 +3133,18 @@
       ],
       "highPoint": 797
     },
+    "lombardy-sant-antonio-plazola": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1550
+    },
+    "lombardy-scalogna-platta": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1880
+    },
     "lombardy-sopravilla-chiesa-di-san-maurizio": {
       "regions": [
         "IT-25-LC-01"
@@ -3007,6 +3162,18 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1307
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2754
+    },
+    "lombardy-tresenda-pian-vezzola": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 2153
     },
     "lombardy-ua-cima-franscia": {
       "regions": [

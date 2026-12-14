@@ -6683,6 +6683,136 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "lombardy-tresenda-pian-vezzola": {
+      "name": "Pian Vezzola from Tresenda",
+      "slug": "pian-vezzola-from-tresenda",
+      "gloss": "waymarked path 196A from Tresenda along across open slopes and pastures to Pian Vezzola, and back the same way"
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "name": "Rifugio Pizzini-Frattola from Baite dei Forni",
+      "slug": "rifugio-pizzini-frattola-from-baite-dei-forni",
+      "gloss": "waymarked path 555 from Baite dei Forni up across open slopes and pastures past Battaglione Mondovì \"Agosto 1918\" to Rifugio Pizzini-Frattola, and back the same way"
+    },
+    "lombardy-donico-alpeggio-presolana": {
+      "name": "Alpeggio Presolana from Donico",
+      "slug": "alpeggio-presolana-from-donico",
+      "gloss": "CAI path 319 from Donico up across open slopes and pastures past Colle della Presolana to Alpeggio Presolana, and back the same way"
+    },
+    "lombardy-prim-alpe-rifugio-sec-marisa-consigliere": {
+      "name": "Rifugio SEC Marisa Consigliere from Prim'Alpe",
+      "slug": "rifugio-sec-marisa-consigliere-from-prim-alpe",
+      "gloss": "waymarked path 327V from Prim'Alpe up across open slopes and pastures past Sella di Culmen to Rifugio SEC Marisa Consigliere, and back the same way"
+    },
+    "lombardy-campolungo-inferiore-passo-del-crestoso": {
+      "name": "Passo del Crestoso from Campolungo Inferiore",
+      "slug": "passo-del-crestoso-from-campolungo-inferiore",
+      "gloss": "CAI path 772 from Campolungo Inferiore up across open slopes and pastures past Casera di Val Gabbia to Passo del Crestoso, and back the same way"
+    },
+    "lombardy-anfurro-ortighera": {
+      "name": "Ortighera from Anfurro",
+      "slug": "ortighera-from-anfurro",
+      "gloss": "waymarked path 139A from Anfurro along across open slopes and pastures past Crapa to Ortighera, and back the same way"
+    },
+    "lombardy-cadalbert-la-pecianeccia": {
+      "name": "La Pecianeccia from Cadalbert",
+      "slug": "la-pecianeccia-from-cadalbert",
+      "gloss": "waymarked path 547 from Cadalbert along across open slopes and pastures past Fantelle to La Pecianeccia, and back the same way"
+    },
+    "lombardy-casermetta-di-orimento-monte-generoso": {
+      "name": "Monte Generoso from Casermetta di Orimento",
+      "slug": "monte-generoso-from-casermetta-di-orimento",
+      "gloss": "waymarked path 952 from Casermetta di Orimento up across open slopes and pastures past Alpe Boll, Barco dei Montoni, Sella Squadrina and Casa della Marchesa to Monte Generoso, and back the same way"
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "name": "Pizzo della Croce di Monte Scale from Lago delle Scale",
+      "slug": "pizzo-della-croce-di-monte-scale-from-lago-delle-scale",
+      "gloss": "waymarked path 197 from Lago delle Scale up across open slopes and pastures to Pizzo della Croce di Monte Scale, and back the same way"
+    },
+    "lombardy-miravalle-ceisa-di-sopra": {
+      "name": "Ceisa di Sopra from Miravalle",
+      "slug": "ceisa-di-sopra-from-miravalle",
+      "gloss": "waymarked path 578 from Miravalle along across open slopes and pastures past Taulanof, Picenel and Ceisa to Ceisa di Sopra, and back the same way"
+    },
+    "lombardy-i-sel-i-marz": {
+      "name": "I Marz from I Sel",
+      "slug": "i-marz-from-i-sel",
+      "gloss": "waymarked path 525 from I Sel up across open slopes and pastures past Blotana, Gemèl and Rossaniga to I Marz, and back the same way"
+    },
+    "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
+      "name": "Passo delle Sette Crocette from Malga Rosello di Sopra",
+      "slug": "passo-delle-sette-crocette-from-malga-rosello-di-sopra",
+      "gloss": "CAI path 358 from Malga Rosello di Sopra up across open slopes and pastures past Foppa del Mercato to Passo delle Sette Crocette, and back the same way"
+    },
+    "lombardy-lanzo-d-intelvi-bocchetta-d-orimento": {
+      "name": "Bocchetta d'Orimento from Lanzo d'Intelvi",
+      "slug": "bocchetta-d-orimento-from-lanzo-d-intelvi",
+      "gloss": "waymarked path 956 from Lanzo d'Intelvi up across open slopes and pastures past Le Baracche, Alpe Boll, Orimento and Alpeggio delle coccole to Bocchetta d'Orimento, and back the same way"
+    },
+    "lombardy-case-saline-cappella-delle-paoline": {
+      "name": "Cappella delle Paoline from Case Saline",
+      "slug": "cappella-delle-paoline-from-case-saline",
+      "gloss": "CAI path 103 from Case Saline up across open slopes and pastures past Soncané alto, Case Vialazzo, Chigolo and Paulìne to Cappella delle Paoline, and back the same way"
+    },
+    "lombardy-pian-delle-castagne-rifugio-vincino": {
+      "name": "Rifugio Vincino from Pian delle Castagne",
+      "slug": "rifugio-vincino-from-pian-delle-castagne",
+      "gloss": "the waymarked path from Pian delle Castagne up through woods and clearings past Bolgiana, Pianezza, Piazza and Vincino to Rifugio Vincino, and back the same way"
+    },
+    "lombardy-dossena-monte-vaccareggio": {
+      "name": "Monte Vaccareggio from Dossena",
+      "slug": "monte-vaccareggio-from-dossena",
+      "gloss": "CAI path 599A from Dossena up across open slopes and pastures to Monte Vaccareggio, and back the same way"
+    },
+    "lombardy-cane-corni-della-torre": {
+      "name": "Corni della Torre from Canè",
+      "slug": "corni-della-torre-from-cane",
+      "gloss": "CAI path 184 from Canè up across open slopes and pastures past Case Saline, Plasa Redonda -Roccolo Arnaldo, Plassa Pressanalt and Tor dei Pagà to Corni della Torre, and back the same way"
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "name": "Bocchetta di Forcola from Terza Cantoniera",
+      "slug": "bocchetta-di-forcola-from-terza-cantoniera",
+      "gloss": "waymarked path 147 from Terza Cantoniera up across open slopes and pastures to Bocchetta di Forcola, and back the same way"
+    },
+    "lombardy-sant-antonio-plazola": {
+      "name": "Plazola from Sant'Antonio",
+      "slug": "plazola-from-sant-antonio",
+      "gloss": "waymarked path 569 from Sant'Antonio up across open slopes and pastures past Chiesa di Sant'Antonio, Gottardin and Madonna dei Monti to Plazola, and back the same way"
+    },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "name": "Bocchetta di Val Massa from Cortebona",
+      "slug": "bocchetta-di-val-massa-from-cortebona",
+      "gloss": "waymarked path 168 from Cortebona up across open slopes and pastures past Plas Tunàl, Malga Coleazzo and Baite del Coleazzo to Bocchetta di Val Massa, and back the same way"
+    },
+    "lombardy-cambreceir-di-sotto-mot": {
+      "name": "Mot from Cambreceir di sotto",
+      "slug": "mot-from-cambreceir-di-sotto",
+      "gloss": "waymarked path 574 from Cambreceir di sotto up across open slopes and pastures past Cossuccio, Platta and Balessa to Mot, and back the same way"
+    },
+    "lombardy-scalogna-platta": {
+      "name": "Platta from Scalogna",
+      "slug": "platta-from-scalogna",
+      "gloss": "waymarked path 574A from Scalogna up across open slopes and pastures past Pagania, Sic di Sotto, Sic di Sopra and Valét to Platta, and back the same way"
+    },
+    "lombardy-malga-dell-alpe-ponte-dell-alpe": {
+      "name": "Ponte dell'Alpe from Malga dell'Alpe",
+      "slug": "ponte-dell-alpe-from-malga-dell-alpe",
+      "gloss": "waymarked path 519B from Malga dell'Alpe up across open slopes and pastures to Ponte dell'Alpe, and back the same way"
+    },
+    "lombardy-san-gottardo-la-pecianeccia": {
+      "name": "La Pecianeccia from San Gottardo",
+      "slug": "la-pecianeccia-from-san-gottardo",
+      "gloss": "waymarked path 567 from San Gottardo up across open slopes and pastures past Capel, Drezola d'Inzu, Pradaccio di Sotto and Laradena to La Pecianeccia, and back the same way"
+    },
+    "lombardy-cane-pe-de-corf": {
+      "name": "Pè de corf",
+      "slug": "pe-de-corf",
+      "gloss": "waymarked path 9, a waymarked loop from Canè across open slopes and pastures past Ponte della Valle, Stodegarda and Cortebona, back to the start"
+    },
+    "lombardy-la-sella-cerena": {
+      "name": "Cerena from La Sella",
+      "slug": "cerena-from-la-sella",
+      "gloss": "waymarked path 557 from La Sella up across open slopes and pastures past La Centrale and Lusseda to Cerena, and back the same way"
     }
   }
 }

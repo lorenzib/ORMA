@@ -11441,6 +11441,214 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "lombardy-tresenda-pian-vezzola": {
+      "url": "https://www.openstreetmap.org/relation/14968727",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Tresenda – Pian Vezzola",
+      "quote": "OpenStreetMap hiking route 14968727 · ref 196A · to Innesto Sentiero 196 · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 196.1 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "url": "https://www.openstreetmap.org/relation/14750717",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Baite dei Forni – Rifugio Pizzini-Frattola",
+      "quote": "OpenStreetMap hiking route 14750717 · ref 555 · to Innesto Sentiero 528 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-donico-alpeggio-presolana": {
+      "url": "https://www.openstreetmap.org/relation/7466345",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Donico – Alpeggio Presolana",
+      "quote": "OpenStreetMap hiking route 7466345 · ref 319 · to Malga della Presolana (incrocio 318) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA3190 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-prim-alpe-rifugio-sec-marisa-consigliere": {
+      "url": "https://www.openstreetmap.org/relation/14910465",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Prim'Alpe – Rifugio SEC Marisa Consigliere",
+      "quote": "OpenStreetMap hiking route 14910465 · ref 327V · to Rifugio SEC \"Marisa Consigliere\" · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-campolungo-inferiore-passo-del-crestoso": {
+      "url": "https://www.openstreetmap.org/relation/6564435",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Campolungo Inferiore – Passo del Crestoso",
+      "quote": "OpenStreetMap hiking route 6564435 · ref 772 · to Monte Colombino · operator Club Alpino Italiano · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-anfurro-ortighera": {
+      "url": "https://www.openstreetmap.org/relation/20298291",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Anfurro – Ortighera",
+      "quote": "OpenStreetMap hiking route 20298291 · ref 139A · to Ortighera · source survey:CAI · RPE/REI code DBSN139A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cadalbert-la-pecianeccia": {
+      "url": "https://www.openstreetmap.org/relation/14748511",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Cadalbert – La Pecianeccia",
+      "quote": "OpenStreetMap hiking route 14748511 · ref 547 · to Innesto Sentiero 529 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-casermetta-di-orimento-monte-generoso": {
+      "url": "https://www.openstreetmap.org/relation/16388446",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Casermetta di Orimento – Monte Generoso",
+      "quote": "OpenStreetMap hiking route 16388446 · ref 952 · to Monte Generoso (Fiore di Pietra) · source survey:CAI · RPE/REI code DCOA9520 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "url": "https://www.openstreetmap.org/relation/14452650",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Lago delle Scale – Pizzo della Croce di Monte Scale",
+      "quote": "OpenStreetMap hiking route 14452650 · ref 197 · to Croce delle Scale · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-miravalle-ceisa-di-sopra": {
+      "url": "https://www.openstreetmap.org/relation/14759225",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Miravalle – Ceisa di Sopra",
+      "quote": "OpenStreetMap hiking route 14759225 · ref 578 · to Innesto Sentiero 566 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-i-sel-i-marz": {
+      "url": "https://www.openstreetmap.org/relation/14759073",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "I Sel – I Marz",
+      "quote": "OpenStreetMap hiking route 14759073 · ref 525 · to Innesto Sentiero 571 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
+      "url": "https://www.openstreetmap.org/relation/3874557",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Malga Rosello di Sopra - Passo Sette Crocette",
+      "quote": "OpenStreetMap hiking route 3874557 · name Malga Rosello di Sopra - Passo Sette Crocette · ref 358 · to Passo Sette Crocette · operator Club Alpino Italiano - Sezione di Bovegno · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-lanzo-d-intelvi-bocchetta-d-orimento": {
+      "url": "https://www.openstreetmap.org/relation/16354114",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Lanzo d'Intelvi – Bocchetta d'Orimento",
+      "quote": "OpenStreetMap hiking route 16354114 · ref 956 · to Orimento · source survey:CAI · RPE/REI code DCOA9560 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-case-saline-cappella-delle-paoline": {
+      "url": "https://www.openstreetmap.org/relation/9935983",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Case Saline – Cappella delle Paoline",
+      "quote": "OpenStreetMap hiking route 9935983 · ref 103 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-pian-delle-castagne-rifugio-vincino": {
+      "url": "https://www.openstreetmap.org/relation/14637167",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Via dei Monti Lariani (Dosso-Vincino)",
+      "quote": "OpenStreetMap hiking route 14637167 · name Via dei Monti Lariani (Dosso-Vincino) · to RIfugio Vincino · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-dossena-monte-vaccareggio": {
+      "url": "https://www.openstreetmap.org/relation/12214986",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero Panoramico",
+      "quote": "OpenStreetMap hiking route 12214986 · name Sentiero Panoramico · ref 599A · to Monte Vaccareggio · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA599A · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cane-corni-della-torre": {
+      "url": "https://www.openstreetmap.org/relation/9909615",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Canè – Corni della Torre",
+      "quote": "OpenStreetMap hiking route 9909615 · ref 184 · to Torre dei Pagà · operator Club Alpino Italiano · source survey:CAI;REL;survey:CAIOSM · RPE/REI code DBSN1840 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "url": "https://www.openstreetmap.org/relation/14454514",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Terza Cantoniera – Bocchetta di Forcola",
+      "quote": "OpenStreetMap hiking route 14454514 · ref 147 · to Bocchetta di Forcola · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-sant-antonio-plazola": {
+      "url": "https://www.openstreetmap.org/relation/14758974",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sant'Antonio – Plazola",
+      "quote": "OpenStreetMap hiking route 14758974 · ref 569 · to Innesto Sentiero 529 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "url": "https://www.openstreetmap.org/relation/15010125",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Cortebona – Bocchetta di Val Massa",
+      "quote": "OpenStreetMap hiking route 15010125 · ref 168 · to Bocchetta di Val Massa · source survey:CAI;REL;survey:CAIOSM · RPE/REI code DBSN1680 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cambreceir-di-sotto-mot": {
+      "url": "https://www.openstreetmap.org/relation/14759076",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Cambreceir di sotto – Mot",
+      "quote": "OpenStreetMap hiking route 14759076 · ref 574 · to Innesto Sentiero 568 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-scalogna-platta": {
+      "url": "https://www.openstreetmap.org/relation/14965863",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Scalogna – Platta",
+      "quote": "OpenStreetMap hiking route 14965863 · ref 574A · to Innesto Sentiero 571A · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 574.1 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-malga-dell-alpe-ponte-dell-alpe": {
+      "url": "https://www.openstreetmap.org/relation/15016803",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Malga dell'Alpe – Ponte dell'Alpe",
+      "quote": "OpenStreetMap hiking route 15016803 · ref 519B · to Ponte dell'Alpe · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 519.2 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-san-gottardo-la-pecianeccia": {
+      "url": "https://www.openstreetmap.org/relation/14758942",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "San Gottardo – La Pecianeccia",
+      "quote": "OpenStreetMap hiking route 14758942 · ref 567 · to Innesto Sentiero 529 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cane-pe-de-corf": {
+      "url": "https://www.openstreetmap.org/relation/9935984",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Pè de corf",
+      "quote": "OpenStreetMap hiking route 9935984 · name Pè de corf · ref 9 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-la-sella-cerena": {
+      "url": "https://www.openstreetmap.org/relation/14750831",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "La Sella – Cerena",
+      "quote": "OpenStreetMap hiking route 14750831 · ref 557 · to Innesto Sentiero 559 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

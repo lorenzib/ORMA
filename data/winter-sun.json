@@ -2751,6 +2751,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-anfurro-ortighera": {
+      "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lombardy-avigeer-porsciil": {
       "hours": 1.5,
       "noSunShare": 0.27,
@@ -2758,6 +2763,11 @@
     },
     "lombardy-baita-curtafe-roncola-alta": {
       "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-baite-dei-forni-rifugio-pizzini-frattola": {
+      "hours": 5,
       "noSunShare": 0,
       "points": 20
     },
@@ -2781,10 +2791,35 @@
       "noSunShare": 0,
       "points": 14
     },
+    "lombardy-cadalbert-la-pecianeccia": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "lombardy-cambreceir-di-sotto-mot": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 16
+    },
     "lombardy-campaccio-passo-foscagno": {
       "hours": 4.4,
       "noSunShare": 0,
       "points": 20
+    },
+    "lombardy-campolungo-inferiore-passo-del-crestoso": {
+      "hours": 3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cane-corni-della-torre": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-cane-pe-de-corf": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 14
     },
     "lombardy-capanna-bruno-bocchetta-d-orimento": {
       "hours": 6.7,
@@ -2794,6 +2829,16 @@
     "lombardy-caricatore-crusal": {
       "hours": 6.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-case-saline-cappella-delle-paoline": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-casermetta-di-orimento-monte-generoso": {
+      "hours": 6.7,
+      "noSunShare": 0.1,
       "points": 20
     },
     "lombardy-casone-giardino-alpino-valcava": {
@@ -2821,6 +2866,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-cortebona-bocchetta-di-val-massa": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-cortivazzo-gatera": {
       "hours": 2.7,
       "noSunShare": 0,
@@ -2828,6 +2878,16 @@
     },
     "lombardy-crandola-valsassina-chiesa-della-madonna-degli-alpini": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-donico-alpeggio-presolana": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-dossena-monte-vaccareggio": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2856,6 +2916,41 @@
       "noSunShare": 0,
       "points": 16
     },
+    "lombardy-i-sel-i-marz": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "lombardy-la-sella-cerena": {
+      "hours": 0.7,
+      "noSunShare": 0.5,
+      "points": 20
+    },
+    "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale": {
+      "hours": 3,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "lombardy-lanzo-d-intelvi-bocchetta-d-orimento": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-malga-dell-alpe-ponte-dell-alpe": {
+      "hours": 1.1,
+      "noSunShare": 0.4,
+      "points": 15
+    },
+    "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
+      "hours": 6.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-miravalle-ceisa-di-sopra": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 17
+    },
     "lombardy-monte-alpe-zandila-passo-zandila": {
       "hours": 4.7,
       "noSunShare": 0,
@@ -2881,6 +2976,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-pian-delle-castagne-rifugio-vincino": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-piani-d-erna-palazzetto": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -2901,10 +3001,20 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "lombardy-prim-alpe-rifugio-sec-marisa-consigliere": {
+      "hours": 1.8,
+      "noSunShare": 0.5,
+      "points": 20
+    },
     "lombardy-rucca-cornella": {
       "hours": 0.2,
       "noSunShare": 0.95,
       "points": 19
+    },
+    "lombardy-san-gottardo-la-pecianeccia": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "lombardy-san-gregorio-case-del-monte": {
       "hours": 8.3,
@@ -2921,6 +3031,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-sant-antonio-plazola": {
+      "hours": 4,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "lombardy-scalogna-platta": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 14
+    },
     "lombardy-sopravilla-chiesa-di-san-maurizio": {
       "hours": 1.3,
       "noSunShare": 0.6,
@@ -2935,6 +3055,16 @@
       "hours": 4,
       "noSunShare": 0.11,
       "points": 19
+    },
+    "lombardy-terza-cantoniera-bocchetta-di-forcola": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-tresenda-pian-vezzola": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "lombardy-ua-cima-franscia": {
       "hours": 5.1,
