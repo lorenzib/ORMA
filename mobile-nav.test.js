@@ -730,7 +730,8 @@ describe('shared navigation hardening', () => {
   });
 
   test('the journal, offline trails and collections light the right tab', () => {
-    expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';");
+    expect(mobileNav).toContain("if(f === 'saved.html' || f === 'downloads.html') return 'saved';");
+    expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html') return 'dog';");
     expect(mobileNav).toContain("return tabbarMode ? 'trails' : 'collections';");
     expect(mobileNav).toContain("(file === 'walk.html' || file === 'route-planner.html') ? 'record'");
   });

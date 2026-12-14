@@ -668,10 +668,10 @@
         f === 'compare.html' ||
         f === 'trail.html'
       ) return 'trails';
-      if(f === 'saved.html') return 'saved';
-      // The dog's tab holds the journal, offline trails and settings
-      // (owner, 7 Dec 2026: four tabs).
-      if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';
+      // Offline maps is the third tab of Saved (14 Dec 2026), so the bars
+      // mark Saved there, not Journal.
+      if(f === 'saved.html' || f === 'downloads.html') return 'saved';
+      if(f === 'dog.html' || f === 'journal.html') return 'dog';
       // Collections are part of Explore now; the top bar still marks them.
       if(f === 'collections.html' || f === 'collection.html') return tabbarMode ? 'trails' : 'collections';
       if(f === 'safety-guide.html') return 'safety';
@@ -989,8 +989,8 @@
       item('topbar.tab.explore', 'Explore', inApp ? 'index.html' : EXPLORE_HREF, key === 'trails');
       item('saved.nav.collections', 'Collections', 'collections.html', key === 'collections');
       item('saved.nav.safety', 'Dog safety', 'safety-guide.html', key === 'safety');
-      if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved');
-      item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog' && pageFile.toLowerCase() !== 'downloads.html');
+      if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved' && pageFile.toLowerCase() !== 'downloads.html');
+      item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog');
       item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
       // The app has no footer: its menu ends with what the website keeps
       // there (they were rows on the app's You screen until 14 Dec 2026).
