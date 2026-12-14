@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-ortise-malga-pozze",
+  "distanceKm": 10,
+  "ascentM": 466,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1798
+    },
+    {
+      "km": 0.8,
+      "elev": 1801
+    },
+    {
+      "km": 1.5,
+      "elev": 1882
+    },
+    {
+      "km": 2.3,
+      "elev": 1974
+    },
+    {
+      "km": 3.1,
+      "elev": 2051
+    },
+    {
+      "km": 3.8,
+      "elev": 2142
+    },
+    {
+      "km": 4.6,
+      "elev": 2222
+    },
+    {
+      "km": 4.8,
+      "elev": 2242
+    },
+    {
+      "km": 5.4,
+      "elev": 2226
+    },
+    {
+      "km": 6.1,
+      "elev": 2156
+    },
+    {
+      "km": 6.8,
+      "elev": 2067
+    },
+    {
+      "km": 7.7,
+      "elev": 1978
+    },
+    {
+      "km": 8.4,
+      "elev": 1888
+    },
+    {
+      "km": 9.1,
+      "elev": 1812
+    },
+    {
+      "km": 9.7,
+      "elev": 1773
+    },
+    {
+      "km": 9.9,
+      "elev": 1779
+    },
+    {
+      "km": 10,
+      "elev": 1798
+    }
+  ]
+}

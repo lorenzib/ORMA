@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-mondent-alta",
+  "distanceKm": 7,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1406
+    },
+    {
+      "km": 0.5,
+      "elev": 1487
+    },
+    {
+      "km": 1.1,
+      "elev": 1543
+    },
+    {
+      "km": 1.6,
+      "elev": 1623
+    },
+    {
+      "km": 2.1,
+      "elev": 1686
+    },
+    {
+      "km": 2.7,
+      "elev": 1762
+    },
+    {
+      "km": 3.2,
+      "elev": 1877
+    },
+    {
+      "km": 3.6,
+      "elev": 1902
+    },
+    {
+      "km": 4.2,
+      "elev": 1798
+    },
+    {
+      "km": 4.7,
+      "elev": 1704
+    },
+    {
+      "km": 5.2,
+      "elev": 1628
+    },
+    {
+      "km": 5.8,
+      "elev": 1533
+    },
+    {
+      "km": 6.3,
+      "elev": 1486
+    },
+    {
+      "km": 6.8,
+      "elev": 1455
+    },
+    {
+      "km": 7,
+      "elev": 1406
+    }
+  ]
+}
