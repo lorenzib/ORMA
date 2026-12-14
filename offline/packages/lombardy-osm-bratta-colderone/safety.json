@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-bratta-colderone",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.78,
+    "ascentM": 232,
+    "highestPointM": 1009,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 45.734977,
+    "lng": 10.005563,
+    "label": "Bratta, where path 725 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bratta to Colderone": "Da Bratta a Colderone",
+    "Bratta, where path 725 starts": "Bratta, dove parte il sentiero 725",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+  }
+}

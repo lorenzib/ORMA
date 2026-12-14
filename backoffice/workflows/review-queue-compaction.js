@@ -3,6 +3,9 @@
 /**
  * Keeping dossier-review-queue under Firestore's 1 MB property limit.
  *
+ * (History. Since 14 December 2026 the store keeps the queue's items in pages
+ * and the only ceiling left is one review's: see ITEM_BUDGET below.)
+ *
  * On 2026-09-10 the worker began failing every pass:
  *
  *   3 INVALID_ARGUMENT: The value of property "data" is longer than
@@ -46,9 +49,27 @@
 
 /**
  * Enough points to draw the route recognisably at the size it is drawn.
- * The SVG is 700px wide, so eighty points is roughly one every nine pixels.
+ * The SVG is 700px wide, so thirty-two points is roughly one every twenty-two
+ * pixels: the shape, the loop and the turns, not every bend. It was eighty
+ * until 14 December 2026, when the catalogue's 1,454 lined trails outgrew the
+ * queue budget at about 2.3 KB a review; the preview is most of that, so it got
+ * coarser rather than the store bigger. The queue has since changed shape (its
+ * items are kept in pages, see ITEM_BUDGET), so the sketch is no longer what
+ * bounds the catalogue; it stays coarse because every review the desk loads
+ * costs these bytes.
  */
-const MAX_PREVIEW_POINTS = 80;
+const MAX_PREVIEW_POINTS = 32;
+
+/**
+ * Sampled points between the two ends need no more than about ten metres, four
+ * decimals of a degree, at twenty-two pixels a point. The ends stay exact,
+ * because whether a route closes is read off them. This takes about a third
+ * off every preview.
+ */
+const PREVIEW_DECIMALS = 4;
+const roundPreviewPoint = point => (Array.isArray(point)
+  ? point.map(value => (typeof value === 'number' ? Number(value.toFixed(PREVIEW_DECIMALS)) : value))
+  : point);
 
 /**
  * Evenly spaced samples, keeping the first and last exactly. Keeping the true
@@ -59,7 +80,8 @@ function simplifyCoordinates(coordinates, max = MAX_PREVIEW_POINTS) {
   if (!Array.isArray(coordinates) || coordinates.length <= max || max < 2) return coordinates;
   const step = (coordinates.length - 1) / (max - 1);
   const sampled = [];
-  for (let index = 0; index < max; index += 1) sampled.push(coordinates[Math.round(index * step)]);
+  for (let index = 0; index < max; index += 1) sampled.push(roundPreviewPoint(coordinates[Math.round(index * step)]));
+  sampled[0] = coordinates[0];
   sampled[sampled.length - 1] = coordinates[coordinates.length - 1];
   return sampled;
 }
@@ -266,17 +288,26 @@ function compactReviewQueue(queue) {
 }
 
 /**
- * The most the queue may hold, well inside what the store can write.
+ * The most one review may hold. There is no budget for the queue as a whole.
  *
- * Until 30 October 2026 this was 700 KB, under one Firestore property's
- * 1,048,487 bytes, which held about 400 waiting reviews at their worst; the
- * catalogue reached 406 trails the day before. The store now writes an
- * artifact over 900 KB in pieces across several documents (json-shards-v1,
- * up to MAX_ARTIFACT_BYTES), so the budget is three pieces' worth: about 1,050
- * reviews at their worst, and far from the store's own limit so the pass that
- * adds a review is never the pass that fails, which is how this artifact broke.
+ * Until 14 December 2026 there was: the queue was one artifact, written whole,
+ * and QUEUE_BUDGET bounded it -- 700 KB, then 2.7 MB, then 3.5 MB, which was
+ * the last raise the store allowed (half its MAX_ARTIFACT_BYTES, and a single
+ * Firestore commit tops out near 10 MiB). At about 1.4 KB a review that held
+ * roughly 2,570 lined trails, and the catalogue is aiming at 10,000.
+ *
+ * The store now keeps the queue's items in pages (firestore-backoffice-store.js,
+ * item-pages-v1): each page its own document of at most PAGE_BYTES, as many
+ * pages as the list needs, and a write sends only the pages that changed. So
+ * the only size that still has a ceiling is one review's, which must fit one
+ * page with room to spare. Nothing realistic comes near it -- a waiting review
+ * is a few kilobytes, the heaviest ever seen about 114 KB -- so the tiers below
+ * now only ever touch a pathological review, and never because of how many
+ * other reviews are waiting. That matters for verdicts as much as for size:
+ * every degradation a whole-queue budget used to force on the oldest reviews
+ * (their summaries, then their ballots) is gone.
  */
-const QUEUE_BUDGET = 2_700_000;
+const ITEM_BUDGET = 600_000;
 
 function itemBytes(item) {
   return Buffer.byteLength(JSON.stringify(item) || '', 'utf8');
@@ -350,59 +381,85 @@ function isProcessedStub(item) {
 }
 
 /**
- * A summary is smaller than a record but still not bounded: it is multiplied
- * by a count nobody controls, and eight waiting reviews were already most of
- * the artifact. So the queue is fitted to a budget on the way out, in tiers,
- * stopping the moment it fits.
+ * Fitted on the way out, in tiers, stopping the moment it fits.
  *
- * Order matters and is a real choice, so it is stated rather than emergent:
- * the review that has waited longest gives way first, because the newest gates
- * are the ones being worked now and an old one can be re-read from the agent
- * outputs, which are never touched by any of this.
+ * Every review is held to ITEM_BUDGET on its own: an oversized one gives up its
+ * summaries, then the tail of its ballot, then all but the count, and says so.
+ * A review that reaches the last tier still appears, still says it is blocked,
+ * and still points at its evidence -- a trail waiting on a person must never
+ * vanish from the queue to save bytes.
  *
- * The last tier drops decided reviews outright. They are already stubs by then
- * and the decision itself lives on the trail in trail-orchestration, so what
- * goes is a duplicate index entry, not a record.
+ * A caller may also pass a budget for the whole queue (options.budget), for a
+ * copy written somewhere that does have one ceiling. Then the review that has
+ * waited longest gives way first, because the newest gates are the ones being
+ * worked now and an old one can be re-read from the agent outputs, which are
+ * never touched by any of this; and the last tier drops decided stubs, whose
+ * decision lives on the trail in trail-orchestration. The store needs no such
+ * budget since the queue moved to pages, so the worker passes none.
  *
  * Degrading in a stated order beats failing every write, which is what this
  * artifact did for five hours on 2026-09-10.
  */
 function fitReviewQueue(queue, options = {}) {
-  const budget = options.budget || QUEUE_BUDGET;
+  const budget = options.budget || Infinity;
+  const itemBudget = options.itemBudget || ITEM_BUDGET;
   const compacted = compactReviewQueue(queue);
   if (!compacted || !Array.isArray(compacted.items)) return compacted;
-  if (queueBytes(compacted) <= budget) return compacted;
 
   let items = compacted.items.slice();
   const withheld = [];
   const label = item => (item && (item.reviewId || item.candidateId)) || 'unnamed review';
-  const oldestFirst = predicate => items
-    .map((item, index) => ({ index, item }))
-    .filter(entry => predicate(entry.item))
-    .sort((a, b) => openedAt(a.item) - openedAt(b.item));
 
-  const applyTier = (predicate, transform, record) => {
-    for (const entry of oldestFirst(predicate)) {
-      if (queueBytes({ ...compacted, items }) <= budget) return;
-      const next = transform(entry.item);
-      if (next === entry.item) continue;
-      items[entry.index] = next;
-      if (record) withheld.push(label(entry.item));
+  // Each review on its own first: this is the only ceiling the store has.
+  items = items.map(item => {
+    if (!item || itemBytes(item) <= itemBudget) return item;
+    let next = item;
+    let recorded = false;
+    const tiers = [
+      [entry => entry.state === 'awaiting-human' && entry.specialistOutputs, stripWaiting, true],
+      [entry => Array.isArray(entry.blockingReasons), trimReasons, false],
+      [entry => Array.isArray(entry.blockingReasons) && entry.blockingReasons.length > 1, countReasons, true],
+    ];
+    for (const [applies, transform, record] of tiers) {
+      if (itemBytes(next) <= itemBudget) break;
+      if (!applies(next)) continue;
+      const shrunk = transform(next);
+      if (shrunk === next) continue;
+      next = shrunk;
+      if (record && !recorded) { withheld.push(label(item)); recorded = true; }
     }
-  };
+    return next;
+  });
 
-  applyTier(item => item && item.state === 'awaiting-human' && item.specialistOutputs, stripWaiting, true);
-  applyTier(item => item && Array.isArray(item.blockingReasons), trimReasons, false);
-  applyTier(item => item && Array.isArray(item.blockingReasons) && item.blockingReasons.length > 1, countReasons, true);
-
-  // Last resort: drop decided stubs entirely, oldest first.
   if (queueBytes({ ...compacted, items }) > budget) {
-    const droppable = oldestFirst(isProcessedStub);
-    for (const entry of droppable) {
-      if (queueBytes({ ...compacted, items }) <= budget) break;
-      items[entry.index] = null;
+    const oldestFirst = predicate => items
+      .map((item, index) => ({ index, item }))
+      .filter(entry => predicate(entry.item))
+      .sort((a, b) => openedAt(a.item) - openedAt(b.item));
+
+    const applyTier = (predicate, transform, record) => {
+      for (const entry of oldestFirst(predicate)) {
+        if (queueBytes({ ...compacted, items }) <= budget) return;
+        const next = transform(entry.item);
+        if (next === entry.item) continue;
+        items[entry.index] = next;
+        if (record && !withheld.includes(label(entry.item))) withheld.push(label(entry.item));
+      }
+    };
+
+    applyTier(item => item && item.state === 'awaiting-human' && item.specialistOutputs, stripWaiting, true);
+    applyTier(item => item && Array.isArray(item.blockingReasons), trimReasons, false);
+    applyTier(item => item && Array.isArray(item.blockingReasons) && item.blockingReasons.length > 1, countReasons, true);
+
+    // Last resort: drop decided stubs entirely, oldest first.
+    if (queueBytes({ ...compacted, items }) > budget) {
+      const droppable = oldestFirst(isProcessedStub);
+      for (const entry of droppable) {
+        if (queueBytes({ ...compacted, items }) <= budget) break;
+        items[entry.index] = null;
+      }
+      items = items.filter(Boolean);
     }
-    items = items.filter(Boolean);
   }
 
   return {
@@ -415,7 +472,7 @@ function fitReviewQueue(queue, options = {}) {
 
 module.exports = {DECIDING_FIELDS,BOUNDED_FIELDS,BUDGET_LIST,BUDGET_ENTRY,boundedList,
   MAX_PREVIEW_POINTS,
-  QUEUE_BUDGET,
+  ITEM_BUDGET,
   summariseOutput,
   trimResolution,
   fitReviewQueue,

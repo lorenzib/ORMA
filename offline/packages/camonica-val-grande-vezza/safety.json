@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "camonica-val-grande-vezza",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.6,
+    "ascentM": 620,
+    "highestPointM": 1735,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.240391,
+    "lng": 10.397552,
+    "label": "The main square of Vezza d’Oglio by the bridge over the Val Grande stream, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead.",
+    "The forest road is open to farm and authorised vehicles: keep your dog close when one passes.",
+    "A long day: 12.6 km and 620 m up and down in all. The Cappella dell’Acqua Calda makes a shorter goal.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vezza d’Oglio up the Val Grande to Caret (CAI 102)": "Da Vezza d’Oglio su per la Val Grande fino a Caret (CAI 102)",
+    "The main square of Vezza d’Oglio by the bridge over the Val Grande stream, the published start": "La piazza principale di Vezza d’Oglio vicino al ponte sul torrente Val Grande, la partenza indicata",
+    "Dogs may come only between 15 July and 15 September, the weeks the Stelvio National Park allows them on signed paths in zone B, and always on a lead.": "I cani possono venire solo tra il 15 luglio e il 15 settembre, le settimane in cui il Parco Nazionale dello Stelvio li ammette sui sentieri segnalati della zona B, e sempre al guinzaglio.",
+    "The forest road is open to farm and authorised vehicles: keep your dog close when one passes.": "La strada silvo-pastorale è aperta ai mezzi agricoli e autorizzati: tieni il cane vicino quando ne passa uno.",
+    "A long day: 12.6 km and 620 m up and down in all. The Cappella dell’Acqua Calda makes a shorter goal.": "Una giornata lunga: 12,6 km e 620 m di salita e discesa in tutto. La Cappella dell’Acqua Calda è una meta più breve."
+  }
+}

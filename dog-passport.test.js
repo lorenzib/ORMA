@@ -130,7 +130,8 @@ describe('SOCIAL-05 dog passport', () => {
     expect(empty).toContain('journal.passport.titleFor{&quot;name&quot;:&quot;Bruno&quot;}');
     expect(empty).not.toContain('jp-sum');
     expect(empty).toContain('journal.passport.empty');
-    expect(empty).toContain('href="browse-trails.html"');
+    // "Record a walk to leave a pawprint" opens Record, not the Trails list.
+    expect(empty).toContain('href="walk.html"');
     const html = passport.renderPassport(passport.buildPassport([
       walk('a', 'gone', '2026-10-12', { trail: '<img src=x onerror=alert(1)>' }),
     ], TRAILS), { t });

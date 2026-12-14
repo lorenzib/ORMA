@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lagnes-sentier-decouverte",
+  "distanceKm": 3.8,
+  "ascentM": 143,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 115
+    },
+    {
+      "km": 0.3,
+      "elev": 131
+    },
+    {
+      "km": 0.6,
+      "elev": 126
+    },
+    {
+      "km": 0.9,
+      "elev": 142
+    },
+    {
+      "km": 1.2,
+      "elev": 164
+    },
+    {
+      "km": 1.5,
+      "elev": 178
+    },
+    {
+      "km": 1.8,
+      "elev": 192
+    },
+    {
+      "km": 2,
+      "elev": 221
+    },
+    {
+      "km": 2.3,
+      "elev": 204
+    },
+    {
+      "km": 2.6,
+      "elev": 198
+    },
+    {
+      "km": 2.9,
+      "elev": 195
+    },
+    {
+      "km": 3.2,
+      "elev": 166
+    },
+    {
+      "km": 3.5,
+      "elev": 144
+    },
+    {
+      "km": 3.8,
+      "elev": 114
+    }
+  ]
+}

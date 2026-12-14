@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-677a-ramiseto-monte-segalari",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 362,
+    "highestPointM": 1135,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 44.411313,
+    "lng": 10.274044,
+    "label": "Ramiseto (Ventasso), where CAI path 677A leaves the village"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.",
+    "The first stretch out of Ramiseto is on a village lane: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Ramiseto up CAI path 677A to Monte Segalari and the Bandita": "Da Ramiseto al Monte Segalari e alla Bandita, sentiero CAI 677A",
+    "Ramiseto (Ventasso), where CAI path 677A leaves the village": "Ramiseto (Ventasso), dove il sentiero CAI 677A lascia il paese",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth.": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi.",
+    "The first stretch out of Ramiseto is on a village lane: keep your dog close.": "Il primo tratto fuori da Ramiseto è su una strada del paese: tieni il cane vicino."
+  }
+}

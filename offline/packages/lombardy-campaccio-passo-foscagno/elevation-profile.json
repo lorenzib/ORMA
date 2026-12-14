@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-campaccio-passo-foscagno",
+  "distanceKm": 6.6,
+  "ascentM": 219,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2066
+    },
+    {
+      "km": 0.7,
+      "elev": 2107
+    },
+    {
+      "km": 1,
+      "elev": 2131
+    },
+    {
+      "km": 1.5,
+      "elev": 2170
+    },
+    {
+      "km": 2,
+      "elev": 2188
+    },
+    {
+      "km": 2.6,
+      "elev": 2233
+    },
+    {
+      "km": 3.1,
+      "elev": 2276
+    },
+    {
+      "km": 3.4,
+      "elev": 2287
+    },
+    {
+      "km": 3.5,
+      "elev": 2276
+    },
+    {
+      "km": 4.1,
+      "elev": 2233
+    },
+    {
+      "km": 4.5,
+      "elev": 2194
+    },
+    {
+      "km": 5,
+      "elev": 2173
+    },
+    {
+      "km": 5.6,
+      "elev": 2131
+    },
+    {
+      "km": 6.1,
+      "elev": 2097
+    },
+    {
+      "km": 6.5,
+      "elev": 2071
+    },
+    {
+      "km": 6.6,
+      "elev": 2066
+    }
+  ]
+}

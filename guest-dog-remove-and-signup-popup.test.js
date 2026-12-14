@@ -31,9 +31,13 @@ describe('sign-up asked mid-task opens as a pop-up', () => {
   const auth = read('auth-ui.js');
   const css = read('styles.css');
 
-  test('openSignup is a pop-up unless told otherwise; header Log in stays the full page', () => {
+  // Owner, 14 Dec 2026: Log in is the same pop-up as Create your account.
+  test('sign up and log in are both a pop-up unless told otherwise', () => {
     expect(auth).toContain("popup = !(options && options.popup === false);");
-    expect(auth).toContain("signupWords = null; emailFormOpen = false; popup = false; openModal();");
+    expect(auth).toContain("signupWords = null; emailFormOpen = false; popup = true; openModal();");
+    expect(auth).toContain('let popup = true;');
+    expect((auth.match(/popup = !\(options && options\.popup === false\);/g) || []).length).toBe(2);
+    expect(auth).not.toContain('popup = !!(options && options.popup);');
     expect(auth).toContain("modal.classList.toggle('auth-modal--popup', popup);");
   });
 
