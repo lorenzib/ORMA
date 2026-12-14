@@ -4901,7 +4901,17 @@
       "noSunShare": 0,
       "points": 9
     },
+    "osttirol-lucknerhuette-glocknerwinkel": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "osttirol-naturkraftweg-umbalfaelle": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 20
+    },
+    "osttirol-porzehuette-klapfsee": {
       "hours": 0,
       "noSunShare": 1,
       "points": 20
