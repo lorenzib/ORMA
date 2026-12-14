@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-olda-costa-di-peghera",
+  "distanceKm": 9.1,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 769
+    },
+    {
+      "km": 0.7,
+      "elev": 717
+    },
+    {
+      "km": 1.4,
+      "elev": 667
+    },
+    {
+      "km": 2.1,
+      "elev": 637
+    },
+    {
+      "km": 2.8,
+      "elev": 587
+    },
+    {
+      "km": 3.4,
+      "elev": 667
+    },
+    {
+      "km": 4.1,
+      "elev": 754
+    },
+    {
+      "km": 4.5,
+      "elev": 819
+    },
+    {
+      "km": 4.7,
+      "elev": 785
+    },
+    {
+      "km": 5.4,
+      "elev": 709
+    },
+    {
+      "km": 6.1,
+      "elev": 586
+    },
+    {
+      "km": 6.2,
+      "elev": 579
+    },
+    {
+      "km": 6.8,
+      "elev": 630
+    },
+    {
+      "km": 7.5,
+      "elev": 655
+    },
+    {
+      "km": 8.2,
+      "elev": 676
+    },
+    {
+      "km": 8.9,
+      "elev": 764
+    },
+    {
+      "km": 9.1,
+      "elev": 769
+    }
+  ]
+}

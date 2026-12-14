@@ -711,11 +711,6 @@
       "noSunShare": 1,
       "points": 20
     },
-    "asiago-osmcai-830-malga-galmarara": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "auronzo-bersaglio": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -800,11 +795,6 @@
       "hours": 2.2,
       "noSunShare": 0,
       "points": 12
-    },
-    "barcis-osmcai-980-bivacco-val-di-zea": {
-      "hours": 2,
-      "noSunShare": 0.4,
-      "points": 20
     },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
@@ -1156,11 +1146,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "canazei-osmsat-627-rifugio-boe": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "capriana-sat-e482-malga-monte-corno": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -1364,11 +1349,6 @@
     "cembra-vecchi-mestieri-grumes": {
       "hours": 5.3,
       "noSunShare": 0,
-      "points": 20
-    },
-    "chies-d-alpago-osmcai-934-dente-di-venal": {
-      "hours": 1.9,
-      "noSunShare": 0.6,
       "points": 20
     },
     "cimirlo-chegul": {
@@ -1941,11 +1921,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "ferrara-di-monte-baldo-osmcai-652a-baito-novezza": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 9
-    },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -2091,33 +2066,8 @@
       "noSunShare": 0,
       "points": 13
     },
-    "forni-avoltri-osmcai-144-passo-volaia": {
-      "hours": 4.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "forni-avoltri-osmcai-150-forcella-plumbs": {
-      "hours": 3.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "forni-avoltri-osmcai-168a-giogo-del-chiadin": {
-      "hours": 1,
-      "noSunShare": 0.7,
-      "points": 20
-    },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "foza-osmcai-860-meletta": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "fregona-osmcai-982a-passo-crosetta": {
-      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2325,11 +2275,6 @@
       "hours": 5.3,
       "noSunShare": 0,
       "points": 14
-    },
-    "grezzana-osmcai-273-croce-di-romagnano": {
-      "hours": 7.8,
-      "noSunShare": 0,
-      "points": 20
     },
     "guardia-monte-finonchio": {
       "hours": 3,
@@ -3276,16 +3221,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "livinallongo-del-col-di-lana-osmcai-045-sotto-rifugio-cherz": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardia-bergamo-colle-maresana": {
       "hours": 8.2,
       "noSunShare": 0,
@@ -3850,11 +3785,6 @@
       "hours": 6,
       "noSunShare": 0,
       "points": 17
-    },
-    "lorenzago-di-cadore-osmcai-325-passo-mauria": {
-      "hours": 2,
-      "noSunShare": 0.5,
-      "points": 20
     },
     "lotschental-alte-suon-buerchen-brandalp": {
       "hours": 1,
@@ -5088,11 +5018,6 @@
     },
     "passo-sommo-forte-sommo-alto": {
       "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "paularo-osmcai-454-passo-pecol-di-chiaula": {
-      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -6726,11 +6651,6 @@
       "noSunShare": 0.53,
       "points": 19
     },
-    "pinzolo-osmsat-307b-malga-bandalors": {
-      "hours": 6.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "pinzolo-sat-o277-lago-ritort": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -6818,11 +6738,6 @@
     },
     "pontedilegno-case-di-viso-scursai": {
       "hours": 4.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "possagno-osmcai-195-castel-cesil": {
-      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -7196,11 +7111,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "recoaro-terme-osmcai-126-rifugio-la-guardia": {
-      "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "rendena-ciclabile-javre-dare-vigo-pelugo": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -7210,16 +7120,6 @@
       "hours": 4.9,
       "noSunShare": 0,
       "points": 9
-    },
-    "resia-osmcai-738-forcella-praduline": {
-      "hours": 1.1,
-      "noSunShare": 0.6,
-      "points": 20
-    },
-    "resia-osmcai-739a-ricovero-casera-nischiuarch": {
-      "hours": 4.1,
-      "noSunShare": 0.1,
-      "points": 20
     },
     "riva-bastione-santa-maria-maddalena": {
       "hours": 4,
@@ -7351,11 +7251,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "san-sebastiano-giro-del-mulpoch": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -7365,21 +7260,6 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
-    },
-    "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "santorso-osmcai-457a-pra-minore": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 19
-    },
-    "sarmede-osmcai-982b-pian-della-loc": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 15
     },
     "sassom-monte-corno-battisti": {
       "hours": 4.9,
@@ -7606,16 +7486,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "setteville-osmcai-839-forcella-d-avien": {
-      "hours": 2.4,
-      "noSunShare": 0.3,
-      "points": 20
-    },
-    "setteville-osmcai-842-malga-sassuma": {
-      "hours": 5.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "settimo-vittone-pergole-castagneti": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -7739,11 +7609,6 @@
     "talucco-ecomuseo-carbonaie": {
       "hours": 7.1,
       "noSunShare": 0,
-      "points": 20
-    },
-    "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
-      "hours": 5,
-      "noSunShare": 0.2,
       "points": 20
     },
     "tarvisio-cai-522-monte-forno": {
@@ -8011,21 +7876,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "trento-osmsat-401-monte-calisio": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "trento-osmsat-402-monte-calisio": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "trento-osmsat-419-passo-del-cimirlo": {
-      "hours": 6.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "trento-sat-e403a-sella-di-val-mistai": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -8141,11 +7991,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "valdastico-osmcai-631-castelletto-di-rotzo": {
-      "hours": 5.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "valdisole-bivacco-malga-baselga": {
       "hours": 0.1,
       "noSunShare": 0.8,
@@ -8239,11 +8084,6 @@
     "valdisole-rifugio-stavel-denza": {
       "hours": 0.5,
       "noSunShare": 0.5,
-      "points": 20
-    },
-    "valdobbiadene-osmcai-1011-malga-mariech": {
-      "hours": 6.1,
-      "noSunShare": 0,
       "points": 20
     },
     "valfloriana-ischiazza": {
@@ -8405,11 +8245,6 @@
       "hours": 3.9,
       "noSunShare": 0,
       "points": 10
-    },
-    "valle-di-cadore-osmcai-251-rifugio-antelao": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
     },
     "valle-gesso-colletto-della-lausa": {
       "hours": 5.5,
@@ -8631,11 +8466,6 @@
       "noSunShare": 0.4,
       "points": 20
     },
-    "velo-d-astico-osmcai-461a-bocca-del-lovo": {
-      "hours": 1.4,
-      "noSunShare": 0.22,
-      "points": 18
-    },
     "veneto-anello-del-muccion": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -8700,11 +8530,6 @@
       "hours": 4.9,
       "noSunShare": 0,
       "points": 11
-    },
-    "verona-osmcai-268-contrada-maso": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
     },
     "viamala-lueschersee-glaspass": {
       "hours": 6.1,

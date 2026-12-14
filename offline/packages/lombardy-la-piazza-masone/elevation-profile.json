@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-piazza-masone",
+  "distanceKm": 2.6,
+  "ascentM": 290,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 830
+    },
+    {
+      "km": 0.2,
+      "elev": 879
+    },
+    {
+      "km": 0.4,
+      "elev": 938
+    },
+    {
+      "km": 0.6,
+      "elev": 1001
+    },
+    {
+      "km": 0.8,
+      "elev": 1081
+    },
+    {
+      "km": 1,
+      "elev": 1095
+    },
+    {
+      "km": 1.2,
+      "elev": 1112
+    },
+    {
+      "km": 1.4,
+      "elev": 1115
+    },
+    {
+      "km": 1.6,
+      "elev": 1098
+    },
+    {
+      "km": 1.8,
+      "elev": 1081
+    },
+    {
+      "km": 2,
+      "elev": 1011
+    },
+    {
+      "km": 2.2,
+      "elev": 947
+    },
+    {
+      "km": 2.4,
+      "elev": 891
+    },
+    {
+      "km": 2.6,
+      "elev": 835
+    }
+  ]
+}

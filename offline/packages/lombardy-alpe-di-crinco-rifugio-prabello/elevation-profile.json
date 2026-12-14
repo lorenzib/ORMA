@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-di-crinco-rifugio-prabello",
+  "distanceKm": 10.1,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1186
+    },
+    {
+      "km": 0.9,
+      "elev": 1276
+    },
+    {
+      "km": 1,
+      "elev": 1281
+    },
+    {
+      "km": 1.5,
+      "elev": 1217
+    },
+    {
+      "km": 2.3,
+      "elev": 1146
+    },
+    {
+      "km": 2.8,
+      "elev": 1106
+    },
+    {
+      "km": 3.1,
+      "elev": 1120
+    },
+    {
+      "km": 3.8,
+      "elev": 1235
+    },
+    {
+      "km": 4.6,
+      "elev": 1139
+    },
+    {
+      "km": 5.2,
+      "elev": 1192
+    },
+    {
+      "km": 6,
+      "elev": 1221
+    },
+    {
+      "km": 6.8,
+      "elev": 1166
+    },
+    {
+      "km": 7.5,
+      "elev": 1126
+    },
+    {
+      "km": 8.3,
+      "elev": 1188
+    },
+    {
+      "km": 9.1,
+      "elev": 1280
+    },
+    {
+      "km": 9.8,
+      "elev": 1217
+    },
+    {
+      "km": 10.1,
+      "elev": 1186
+    }
+  ]
+}

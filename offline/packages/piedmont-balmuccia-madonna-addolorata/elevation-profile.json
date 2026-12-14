@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-balmuccia-madonna-addolorata",
+  "distanceKm": 5.3,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 580
+    },
+    {
+      "km": 0.4,
+      "elev": 589
+    },
+    {
+      "km": 0.8,
+      "elev": 597
+    },
+    {
+      "km": 1.2,
+      "elev": 613
+    },
+    {
+      "km": 1.6,
+      "elev": 616
+    },
+    {
+      "km": 2,
+      "elev": 636
+    },
+    {
+      "km": 2.4,
+      "elev": 625
+    },
+    {
+      "km": 2.8,
+      "elev": 630
+    },
+    {
+      "km": 3.1,
+      "elev": 630
+    },
+    {
+      "km": 3.4,
+      "elev": 641
+    },
+    {
+      "km": 3.5,
+      "elev": 623
+    },
+    {
+      "km": 3.9,
+      "elev": 611
+    },
+    {
+      "km": 4.3,
+      "elev": 603
+    },
+    {
+      "km": 4.7,
+      "elev": 591
+    },
+    {
+      "km": 5.2,
+      "elev": 599
+    },
+    {
+      "km": 5.3,
+      "elev": 580
+    }
+  ]
+}

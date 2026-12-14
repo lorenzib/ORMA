@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-calizzano-fonte-della-greppia",
+  "distanceKm": 13.4,
+  "ascentM": 684,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 653
+    },
+    {
+      "km": 1,
+      "elev": 760
+    },
+    {
+      "km": 2.1,
+      "elev": 923
+    },
+    {
+      "km": 3.1,
+      "elev": 1092
+    },
+    {
+      "km": 4.1,
+      "elev": 1201
+    },
+    {
+      "km": 5.1,
+      "elev": 1216
+    },
+    {
+      "km": 6.1,
+      "elev": 1212
+    },
+    {
+      "km": 7,
+      "elev": 1207
+    },
+    {
+      "km": 8,
+      "elev": 1205
+    },
+    {
+      "km": 8.5,
+      "elev": 1235
+    },
+    {
+      "km": 9.1,
+      "elev": 1229
+    },
+    {
+      "km": 10.1,
+      "elev": 1140
+    },
+    {
+      "km": 11.1,
+      "elev": 966
+    },
+    {
+      "km": 12.1,
+      "elev": 803
+    },
+    {
+      "km": 13.2,
+      "elev": 673
+    },
+    {
+      "km": 13.4,
+      "elev": 653
+    }
+  ]
+}

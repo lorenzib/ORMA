@@ -1,0 +1,2205 @@
+[
+ {
+  "rel": 14968727,
+  "ref": "196A",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 196",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "196.1",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Tresenda",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pian Vezzola",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 22,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valdidentro"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.87,
+  "km1": 3.44,
+  "up": 187,
+  "up1": 70,
+  "timeMin": 133,
+  "emin": 2080,
+  "emax": 2154,
+  "e0": 2136,
+  "e1": 2080,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-tresenda-pian-vezzola",
+  "slug": "pian-vezzola-from-tresenda",
+  "area": "Tresenda – Pian Vezzola (Valdidentro)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "outside": 3183,
+   "C": 264
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14750717,
+  "ref": "555",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 528",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Baite dei Forni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Pizzini-Frattola",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Battaglione Mondovì \"Agosto 1918\"",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 8.64,
+  "km1": 4.32,
+  "up": 490,
+  "up1": 476,
+  "timeMin": 222,
+  "emin": 2218,
+  "emax": 2685,
+  "e0": 2218,
+  "e1": 2685,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-baite-dei-forni-rifugio-pizzini-frattola",
+  "slug": "rifugio-pizzini-frattola-from-baite-dei-forni",
+  "area": "Baite dei Forni – Rifugio Pizzini-Frattola (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   },
+   {
+    "code": "IT2040014",
+    "name": "VALLE E GHIACCIAIO DEI FORNI - VAL CEDEC - GRAN ZEBRU' - CEVEDALE"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "ab",
+  "stelvioZones": {
+   "C": 785,
+   "B": 3564
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 7466345,
+  "ref": "319",
+  "osmName": null,
+  "from_": null,
+  "to": "Malga della Presolana (incrocio 318)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA3190",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Donico",
+   "parking": true
+  },
+  "dest": {
+   "name": "Alpeggio Presolana",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Colle della Presolana",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 288
+   }
+  ],
+  "water": [
+   {
+    "name": "Sorgente Mesclusa",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 1,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 68,
+  "t2m": 1505,
+  "t3m": 0,
+  "communes": [
+   "Castione della Presolana"
+  ],
+  "region": "Lombardia",
+  "parks": [
+   "Parco delle Orobie Bergamasche"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 10.68,
+  "km1": 5.34,
+  "up": 641,
+  "up1": 457,
+  "timeMin": 285,
+  "emin": 1251,
+  "emax": 1682,
+  "e0": 1270,
+  "e1": 1545,
+  "src": "survey:CAI",
+  "id": "lombardy-donico-alpeggio-presolana",
+  "slug": "alpeggio-presolana-from-donico",
+  "area": "Donico – Alpeggio Presolana (Castione della Presolana)",
+  "valley": "Val Camonica",
+  "parkKeys": [
+   "orobie-bergamasche"
+  ],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060005",
+    "name": "VAL SEDORNIA - VAL ZURIO - PIZZO DELLA PRESOLANA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14910465,
+  "ref": "327V",
+  "osmName": null,
+  "from_": null,
+  "to": "Rifugio SEC \"Marisa Consigliere\"",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Prim'Alpe",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio SEC Marisa Consigliere",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sella di Culmen",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 144
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2660,
+  "t3m": 0,
+  "communes": [
+   "Canzo",
+   "Civate"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.31,
+  "km1": 2.65,
+  "up": 588,
+  "up1": 567,
+  "timeMin": 228,
+  "emin": 544,
+  "emax": 1111,
+  "e0": 565,
+  "e1": 1109,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-prim-alpe-rifugio-sec-marisa-consigliere",
+  "slug": "rifugio-sec-marisa-consigliere-from-prim-alpe",
+  "area": "Prim'Alpe – Rifugio SEC Marisa Consigliere (Canzo)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020301",
+    "name": "Triangolo Lariano"
+   },
+   {
+    "code": "IT2020002",
+    "name": "SASSO MALASCARPA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 6564435,
+  "ref": "772",
+  "osmName": null,
+  "from_": null,
+  "to": "Monte Colombino",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Campolungo Inferiore",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo del Crestoso",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Casera di Val Gabbia",
+    "it": null,
+    "kind": "place=locality",
+    "at": 112
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 1780,
+  "t3m": 0,
+  "communes": [
+   "Bienno",
+   "Berzo Inferiore",
+   "Bovegno"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 15.19,
+  "km1": 7.59,
+  "up": 687,
+  "up1": 649,
+  "timeMin": 338,
+  "emin": 1403,
+  "emax": 2039,
+  "e0": 1423,
+  "e1": 2039,
+  "src": "survey:CAI;REL",
+  "id": "lombardy-campolungo-inferiore-passo-del-crestoso",
+  "slug": "passo-del-crestoso-from-campolungo-inferiore",
+  "area": "Campolungo Inferiore – Passo del Crestoso (Bienno)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2070303",
+    "name": "Val Grigna"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 20298291,
+  "ref": "139A",
+  "osmName": null,
+  "from_": null,
+  "to": "Ortighera",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBSN139A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Anfurro",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ortighera",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Crapa",
+    "it": null,
+    "kind": "place=locality",
+    "at": 210
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Angolo Terme"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.87,
+  "km1": 4.93,
+  "up": 721,
+  "up1": 386,
+  "timeMin": 305,
+  "emin": 651,
+  "emax": 868,
+  "e0": 684,
+  "e1": 730,
+  "src": "survey:CAI",
+  "id": "lombardy-anfurro-ortighera",
+  "slug": "ortighera-from-anfurro",
+  "area": "Anfurro – Ortighera (Angolo Terme)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060304",
+    "name": "Val di Scalve"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14748511,
+  "ref": "547",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 529",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cadalbert",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Pecianeccia",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Fantelle",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 40
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 21,
+  "lanePct": 47,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.52,
+  "km1": 1.76,
+  "up": 137,
+  "up1": 70,
+  "timeMin": 75,
+  "emin": 1639,
+  "emax": 1709,
+  "e0": 1639,
+  "e1": 1640,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-cadalbert-la-pecianeccia",
+  "slug": "la-pecianeccia-from-cadalbert",
+  "area": "Cadalbert – La Pecianeccia (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "D1": 1041,
+   "C": 731
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 16388446,
+  "ref": "952",
+  "osmName": null,
+  "from_": null,
+  "to": "Monte Generoso (Fiore di Pietra)",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DCOA9520",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casermetta di Orimento",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Generoso",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Alpe Boll",
+    "it": null,
+    "kind": "place=locality",
+    "at": 45
+   },
+   {
+    "name": "Barco dei Montoni",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 87
+   },
+   {
+    "name": "Sella Squadrina",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 144
+   },
+   {
+    "name": "Casa della Marchesa",
+    "it": null,
+    "kind": "historic=building",
+    "at": 171
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 38,
+  "t2m": 2525,
+  "t3m": 0,
+  "communes": [
+   "Alta Valle Intelvi",
+   "Centro Valle Intelvi"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 8.69,
+  "km1": 4.34,
+  "up": 415,
+  "up1": 384,
+  "timeMin": 198,
+  "emin": 1256,
+  "emax": 1640,
+  "e0": 1256,
+  "e1": 1601,
+  "src": "survey:CAI",
+  "id": "lombardy-casermetta-di-orimento-monte-generoso",
+  "slug": "monte-generoso-from-casermetta-di-orimento",
+  "area": "Casermetta di Orimento – Monte Generoso (Alta Valle Intelvi)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020302",
+    "name": "Monte Generoso"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14452650,
+  "ref": "197",
+  "osmName": null,
+  "from_": null,
+  "to": "Croce delle Scale",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lago delle Scale",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pizzo della Croce di Monte Scale",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 14,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2305,
+  "t3m": 20,
+  "communes": [
+   "Valdidentro"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.02,
+  "km1": 2.51,
+  "up": 494,
+  "up1": 481,
+  "timeMin": 196,
+  "emin": 1945,
+  "emax": 2430,
+  "e0": 1949,
+  "e1": 2414,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale",
+  "slug": "pizzo-della-croce-di-monte-scale-from-lago-delle-scale",
+  "area": "Lago delle Scale – Pizzo della Croce di Monte Scale (Valdidentro)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   },
+   {
+    "code": "IT2040008",
+    "name": "CIME DI PLATOR E MONTE DELLE SCALE"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "ab",
+  "stelvioZones": {
+   "C": 209,
+   "B": 724,
+   "A": 1597
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14759225,
+  "ref": "578",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 566",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Miravalle",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ceisa di Sopra",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Taulanof",
+    "it": null,
+    "kind": "place=locality",
+    "at": 25
+   },
+   {
+    "name": "Picenel",
+    "it": null,
+    "kind": "place=locality",
+    "at": 40
+   },
+   {
+    "name": "Ceisa",
+    "it": null,
+    "kind": "place=locality",
+    "at": 59
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 45,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.79,
+  "km1": 1.9,
+  "up": 236,
+  "up1": 146,
+  "timeMin": 104,
+  "emin": 1907,
+  "emax": 2052,
+  "e0": 1907,
+  "e1": 1962,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-miravalle-ceisa-di-sopra",
+  "slug": "ceisa-di-sopra-from-miravalle",
+  "area": "Miravalle – Ceisa di Sopra (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "C": 1917
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14759073,
+  "ref": "525",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 571",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "I Sel",
+   "parking": false
+  },
+  "dest": {
+   "name": "I Marz",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Blotana",
+    "it": null,
+    "kind": "place=locality",
+    "at": 26
+   },
+   {
+    "name": "Gemèl",
+    "it": null,
+    "kind": "place=locality",
+    "at": 38
+   },
+   {
+    "name": "Rossaniga",
+    "it": null,
+    "kind": "place=locality",
+    "at": 53
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 63,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.02,
+  "km1": 1.51,
+  "up": 301,
+  "up1": 286,
+  "timeMin": 119,
+  "emin": 1814,
+  "emax": 2104,
+  "e0": 1814,
+  "e1": 2083,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-i-sel-i-marz",
+  "slug": "i-marz-from-i-sel",
+  "area": "I Sel – I Marz (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "C": 1525
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 3874557,
+  "ref": "358",
+  "osmName": "Malga Rosello di Sopra - Passo Sette Crocette",
+  "from_": null,
+  "to": "Passo Sette Crocette",
+  "op": "Club Alpino Italiano - Sezione di Bovegno",
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Malga Rosello di Sopra",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo delle Sette Crocette",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Foppa del Mercato",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 80
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 1960,
+  "t3m": 0,
+  "communes": [
+   "Esine",
+   "Bovegno",
+   "Collio"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 10.88,
+  "km1": 5.44,
+  "up": 706,
+  "up1": 508,
+  "timeMin": 308,
+  "emin": 1729,
+  "emax": 2051,
+  "e0": 1734,
+  "e1": 2036,
+  "src": "survey:CAI",
+  "id": "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette",
+  "slug": "passo-delle-sette-crocette-from-malga-rosello-di-sopra",
+  "area": "Malga Rosello di Sopra – Passo delle Sette Crocette (Esine)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2070303",
+    "name": "Val Grigna"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 16354114,
+  "ref": "956",
+  "osmName": null,
+  "from_": null,
+  "to": "Orimento",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DCOA9560",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lanzo d'Intelvi",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bocchetta d'Orimento",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Baracche",
+    "it": null,
+    "kind": "place=locality",
+    "at": 120
+   },
+   {
+    "name": "Alpe Boll",
+    "it": null,
+    "kind": "place=locality",
+    "at": 204
+   },
+   {
+    "name": "Orimento",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 296
+   },
+   {
+    "name": "Alpeggio delle coccole",
+    "it": null,
+    "kind": "building",
+    "at": 296
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 20,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Alta Valle Intelvi",
+   "Centro Valle Intelvi"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 12.38,
+  "km1": 6.19,
+  "up": 616,
+  "up1": 520,
+  "timeMin": 290,
+  "emin": 850,
+  "emax": 1350,
+  "e0": 850,
+  "e1": 1279,
+  "src": "survey:CAI",
+  "id": "lombardy-lanzo-d-intelvi-bocchetta-d-orimento",
+  "slug": "bocchetta-d-orimento-from-lanzo-d-intelvi",
+  "area": "Lanzo d'Intelvi – Bocchetta d'Orimento (Alta Valle Intelvi)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020302",
+    "name": "Monte Generoso"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9935983,
+  "ref": "103",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "off": "cai_scale",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Case Saline",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cappella delle Paoline",
+   "kind": "building=chapel",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Soncané alto",
+    "it": null,
+    "kind": "place=locality",
+    "at": 15
+   },
+   {
+    "name": "Case Vialazzo",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 42
+   },
+   {
+    "name": "Chigolo",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 147
+   },
+   {
+    "name": "Paulìne",
+    "it": null,
+    "kind": "place=locality",
+    "at": 180
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vione",
+   "Temù"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.68,
+  "km1": 2.84,
+  "up": 164,
+  "up1": 152,
+  "timeMin": 112,
+  "emin": 1664,
+  "emax": 1824,
+  "e0": 1678,
+  "e1": 1824,
+  "src": null,
+  "id": "lombardy-case-saline-cappella-delle-paoline",
+  "slug": "cappella-delle-paoline-from-case-saline",
+  "area": "Case Saline – Cappella delle Paoline (Vione)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "outside": 2870
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14637167,
+  "ref": null,
+  "osmName": "Via dei Monti Lariani (Dosso-Vincino)",
+  "from_": null,
+  "to": "RIfugio Vincino",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pian delle Castagne",
+   "parking": true
+  },
+  "dest": {
+   "name": "Rifugio Vincino",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Bolgiana",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 44
+   },
+   {
+    "name": "Pianezza",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 112
+   },
+   {
+    "name": "Piazza",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 204
+   },
+   {
+    "name": "Vincino",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 236
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 42,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 27,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Dosso del Liro",
+   "Gravedona ed Uniti"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 9.41,
+  "km1": 4.71,
+  "up": 489,
+  "up1": 377,
+  "timeMin": 227,
+  "emin": 848,
+  "emax": 1163,
+  "e0": 897,
+  "e1": 1163,
+  "src": "survey:CAI;REL",
+  "id": "lombardy-pian-delle-castagne-rifugio-vincino",
+  "slug": "rifugio-vincino-from-pian-delle-castagne",
+  "area": "Pian delle Castagne – Rifugio Vincino (Dosso del Liro)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2020009",
+    "name": "VALLE DEL DOSSO"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 12214986,
+  "ref": "599A",
+  "osmName": "Sentiero Panoramico",
+  "from_": null,
+  "to": "Monte Vaccareggio",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA599A",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Dossena",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Vaccareggio",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1715,
+  "t3m": 0,
+  "communes": [
+   "Dossena"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.3,
+  "km1": 2.65,
+  "up": 421,
+  "up1": 380,
+  "timeMin": 174,
+  "emin": 1086,
+  "emax": 1444,
+  "e0": 1086,
+  "e1": 1426,
+  "src": "survey:CAI",
+  "id": "lombardy-dossena-monte-vaccareggio",
+  "slug": "monte-vaccareggio-from-dossena",
+  "area": "Dossena – Monte Vaccareggio (Dossena)",
+  "valley": "Val Brembana",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2060401",
+    "name": "Parco Regionale Orobie Bergamasche"
+   },
+   {
+    "code": "IT2060008",
+    "name": "VALLE PARINA"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9909615,
+  "ref": "184",
+  "osmName": null,
+  "from_": null,
+  "to": "Torre dei Pagà",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBSN1840",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Canè",
+   "parking": false
+  },
+  "dest": {
+   "name": "Corni della Torre",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Case Saline",
+    "it": null,
+    "kind": "place=locality",
+    "at": 52
+   },
+   {
+    "name": "Plasa Redonda -Roccolo Arnaldo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 88
+   },
+   {
+    "name": "Plassa Pressanalt",
+    "it": null,
+    "kind": "place=locality",
+    "at": 128
+   },
+   {
+    "name": "Tor dei Pagà",
+    "it": null,
+    "kind": "place=locality",
+    "at": 256
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 17,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vione"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.46,
+  "km1": 3.23,
+  "up": 714,
+  "up1": 714,
+  "timeMin": 277,
+  "emin": 1513,
+  "emax": 2234,
+  "e0": 1513,
+  "e1": 2234,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-cane-corni-della-torre",
+  "slug": "corni-della-torre-from-cane",
+  "area": "Canè – Corni della Torre (Vione)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "ab",
+  "stelvioZones": {
+   "outside": 3150,
+   "A": 102
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14454514,
+  "ref": "147",
+  "osmName": null,
+  "from_": null,
+  "to": "Bocchetta di Forcola",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Terza Cantoniera",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bocchetta di Forcola",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valdidentro"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.85,
+  "km1": 3.92,
+  "up": 457,
+  "up1": 457,
+  "timeMin": 205,
+  "emin": 2298,
+  "emax": 2755,
+  "e0": 2298,
+  "e1": 2754,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-terza-cantoniera-bocchetta-di-forcola",
+  "slug": "bocchetta-di-forcola-from-terza-cantoniera",
+  "area": "Terza Cantoniera – Bocchetta di Forcola (Valdidentro)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   },
+   {
+    "code": "IT2040010",
+    "name": "VALLE DEL BRAULIO - CRESTA DI DI REIT"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "ab",
+  "stelvioZones": {
+   "D1": 204,
+   "B": 3638,
+   "A": 97
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14758974,
+  "ref": "569",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 529",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sant'Antonio",
+   "parking": true
+  },
+  "dest": {
+   "name": "Plazola",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Sant'Antonio",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Gottardin",
+    "it": null,
+    "kind": "place=locality",
+    "at": 51
+   },
+   {
+    "name": "Madonna dei Monti",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 70
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 32,
+  "mainm": 80,
+  "trackPct": 56,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.66,
+  "km1": 1.33,
+  "up": 233,
+  "up1": 217,
+  "timeMin": 95,
+  "emin": 1349,
+  "emax": 1552,
+  "e0": 1350,
+  "e1": 1546,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-sant-antonio-plazola",
+  "slug": "plazola-from-sant-antonio",
+  "area": "Sant'Antonio – Plazola (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "D1": 1342
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15010125,
+  "ref": "168",
+  "osmName": null,
+  "from_": null,
+  "to": "Bocchetta di Val Massa",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "DBSN1680",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cortebona",
+   "parking": true
+  },
+  "dest": {
+   "name": "Bocchetta di Val Massa",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Plas Tunàl",
+    "it": null,
+    "kind": "place=locality",
+    "at": 99
+   },
+   {
+    "name": "Malga Coleazzo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 120
+   },
+   {
+    "name": "Baite del Coleazzo",
+    "it": null,
+    "kind": "place=locality",
+    "at": 153
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 295,
+  "t3m": 0,
+  "communes": [
+   "Vione",
+   "Temù"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.79,
+  "km1": 3.9,
+  "up": 584,
+  "up1": 570,
+  "timeMin": 245,
+  "emin": 1761,
+  "emax": 2318,
+  "e0": 1761,
+  "e1": 2318,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-cortebona-bocchetta-di-val-massa",
+  "slug": "bocchetta-di-val-massa-from-cortebona",
+  "area": "Cortebona – Bocchetta di Val Massa (Vione)",
+  "valley": "Valle Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "ab",
+  "stelvioZones": {
+   "C": 389,
+   "B": 826,
+   "outside": 2706
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14759076,
+  "ref": "574",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 568",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cambreceir di sotto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mot",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cossuccio",
+    "it": null,
+    "kind": "place=locality",
+    "at": 29
+   },
+   {
+    "name": "Platta",
+    "it": null,
+    "kind": "place=locality",
+    "at": 57
+   },
+   {
+    "name": "Balessa",
+    "it": null,
+    "kind": "place=locality",
+    "at": 80
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.6,
+  "km1": 1.8,
+  "up": 357,
+  "up1": 357,
+  "timeMin": 141,
+  "emin": 1592,
+  "emax": 1949,
+  "e0": 1592,
+  "e1": 1949,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-cambreceir-di-sotto-mot",
+  "slug": "mot-from-cambreceir-di-sotto",
+  "area": "Cambreceir di sotto – Mot (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "C": 1805
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14965863,
+  "ref": "574A",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 571A",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "574.1",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Scalogna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Platta",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pagania",
+    "it": null,
+    "kind": "place=locality",
+    "at": 17
+   },
+   {
+    "name": "Sic di Sotto",
+    "it": null,
+    "kind": "place=locality",
+    "at": 47
+   },
+   {
+    "name": "Sic di Sopra",
+    "it": null,
+    "kind": "place=locality",
+    "at": 61
+   },
+   {
+    "name": "Valét",
+    "it": null,
+    "kind": "place=locality",
+    "at": 75
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 85,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.2,
+  "km1": 1.6,
+  "up": 270,
+  "up1": 199,
+  "timeMin": 110,
+  "emin": 1676,
+  "emax": 1880,
+  "e0": 1676,
+  "e1": 1803,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-scalogna-platta",
+  "slug": "platta-from-scalogna",
+  "area": "Scalogna – Platta (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "C": 1620
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 15016803,
+  "ref": "519B",
+  "osmName": null,
+  "from_": null,
+  "to": "Ponte dell'Alpe",
+  "op": null,
+  "off": "cai/rei",
+  "rei": "519.2",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Malga dell'Alpe",
+   "parking": true
+  },
+  "dest": {
+   "name": "Ponte dell'Alpe",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 3,
+  "t2m": 1700,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.39,
+  "km1": 1.7,
+  "up": 134,
+  "up1": 134,
+  "timeMin": 72,
+  "emin": 2306,
+  "emax": 2441,
+  "e0": 2306,
+  "e1": 2441,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-malga-dell-alpe-ponte-dell-alpe",
+  "slug": "ponte-dell-alpe-from-malga-dell-alpe",
+  "area": "Malga dell'Alpe – Ponte dell'Alpe (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "D2": 1667,
+   "outside": 32
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14758942,
+  "ref": "567",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 529",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Gottardo",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Pecianeccia",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Capel",
+    "it": null,
+    "kind": "place=locality",
+    "at": 30
+   },
+   {
+    "name": "Drezola d'Inzu",
+    "it": null,
+    "kind": "place=locality",
+    "at": 43
+   },
+   {
+    "name": "Pradaccio di Sotto",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 68
+   },
+   {
+    "name": "Laradena",
+    "it": null,
+    "kind": "place=locality",
+    "at": 88
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.26,
+  "km1": 3.13,
+  "up": 307,
+  "up1": 283,
+  "timeMin": 145,
+  "emin": 1388,
+  "emax": 1676,
+  "e0": 1388,
+  "e1": 1648,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-san-gottardo-la-pecianeccia",
+  "slug": "la-pecianeccia-from-san-gottardo",
+  "area": "San Gottardo – La Pecianeccia (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "D1": 834,
+   "C": 2329
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 9935984,
+  "ref": "9",
+  "osmName": "Pè de corf",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "cai_scale",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Canè",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Ponte della Valle",
+    "it": null,
+    "kind": "place=locality",
+    "at": 12
+   },
+   {
+    "name": "Stodegarda",
+    "it": null,
+    "kind": "place=locality",
+    "at": 22
+   },
+   {
+    "name": "Cortebona",
+    "it": null,
+    "kind": "place=locality",
+    "at": 134
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 90,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vione"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.2,
+  "km1": 3.2,
+  "up": 258,
+  "up1": 258,
+  "timeMin": 76,
+  "emin": 1513,
+  "emax": 1771,
+  "e0": 1513,
+  "e1": 1765,
+  "src": null,
+  "id": "lombardy-cane-pe-de-corf",
+  "slug": "pe-de-corf",
+  "area": "Canè (Vione)",
+  "valley": "Val Camonica",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": "Pè de corf",
+  "nameEn": "Pè de corf",
+  "nameIt": "Pè de corf",
+  "stelvio": "cd",
+  "stelvioZones": {
+   "outside": 1749,
+   "C": 1461
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14750831,
+  "ref": "557",
+  "osmName": null,
+  "from_": null,
+  "to": "Innesto Sentiero 559",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Sella",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cerena",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Centrale",
+    "it": null,
+    "kind": "place=locality",
+    "at": 22
+   },
+   {
+    "name": "Lusseda",
+    "it": null,
+    "kind": "place=locality",
+    "at": 72
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valfurva"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.81,
+  "km1": 3.4,
+  "up": 230,
+  "up1": 187,
+  "timeMin": 139,
+  "emin": 1759,
+  "emax": 1920,
+  "e0": 1761,
+  "e1": 1907,
+  "src": "survey:CAI;REL;survey:CAIOSM",
+  "id": "lombardy-la-sella-cerena",
+  "slug": "cerena-from-la-sella",
+  "area": "La Sella – Cerena (Valfurva)",
+  "valley": "Bormio – Livigno",
+  "parkKeys": [],
+  "n2k": [
+   {
+    "code": "IT2040044",
+    "name": "Parco Nazionale dello Stelvio"
+   }
+  ],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "stelvio": "cd",
+  "stelvioZones": {
+   "D1": 213,
+   "D2": 983,
+   "outside": 1589,
+   "C": 645
+  },
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ }
+]

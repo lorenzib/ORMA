@@ -827,12 +827,78 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    // Then 1798 and 1796 with 35 walks on CAI and SAT waymarked paths that
+    // Then 1791 and 1789 with walks on the CAI paths of the Apuan Alps and
+    // the Garfagnana.
+    // Then 1850 and 1848 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 3).
+    // Then 1906 and 1904 with 56 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 4).
+    // Then 1963 and 1961 with 57 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 5).
+    // Then 1986 and 1984 with more walks in Provence & Côte d’Azur, from
+    // the Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and
+    // Préalpes d’Azur regional parks and the Département du Var.
+    // Then 2041 and 2039 with 55 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 6).
+    // Then 2100 and 2098 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 7).
+    // Then 2149 and 2147 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2164 and 2162 with more walks in Provence & Côte d’Azur, from
+    // the Département des Alpes-Maritimes’ Randoxygène network in the hills
+    // behind the Riviera and the upper valleys.
+    // Then 2182 and 2180 with more walks in Provence & Côte d’Azur:
+    // Randoxygène walks in the Alpes-Maritimes and waymarked routes in the
+    // hills and on the coast of the Bouches-du-Rhône, the Var and the Pays
+    // de Grasse.
+    // Then 2223 and 2221 with 41 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 14).
+    // Then 2282 and 2280 with 59 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 15).
+    // Then 2305 and 2303 with 25 walks from the SAT path register in
+    // Trentino (Val di Non, Val di Sole and Val di Fassa), drawn from the
+    // OSM waymarked line with figures measured by ORMA (OSM east lane).
+    // Then 2319 and 2317 with 14 photo-held Veneto and Dolomites walks
+    // built with their route map (holds-veneto-2): four in the Vicenza
+    // prealps, two on the Asiago plateau, one in the Catena delle Tre
+    // Croci, two in Val di Zoldo, four under the Marmolada and one at
+    // Arabba.
+    // Then 2405 and 2403 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2453 and 2451 with 48 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 16).
+    // Then 2480 and 2478 with 28 walks on CAI Friuli Venezia Giulia paths
+    // (Carso, Natisone valleys, Valcellina, Piancavallo, Carnia, Canal del
+    // Ferro and Tarvisio), drawn from the OSM waymarked line with figures
+    // measured by ORMA and the path pages' own one-way figures (OSM east
+    // lane).
+    // Then 2515 and 2513 with 35 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 17).
+    // Then 2553 and 2551 with 38 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 18).
+    // Then 2554 and 2552 with the first Obwalden walk, the Haldimattstock
+    // loop from Glaubenbielen above Giswil (map picture until a photo
+    // comes).
+    // Then 2557 and 2555 with three walks in the Bernese Oberland: the
+    // Bussalp above Grindelwald, the Brünig pass and Hohfluh, and
+    // Unterstock above Innertkirchen (all with the map picture until a
+    // photo comes).
+    // Then 2566 and 2564 with nine photo-held Lombardy walks built with
+    // their route map (holds-lombardy-2)
+    // Then 2568 and 2566 with two more walks above Bagno di Romagna: the
+    // Partisan Janosik loop at Strabatenza and La Strada to Metato.
+    // Then 2594 and 2592 with 26 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 19).
+    // Then 2614 and 2612 with 20 photo-held Trentino walks built with their
+    // route map (holds-trentino-2).
+    // Then 2616 and 2614 with two East Tyrol hut walks: the Porzehütte
+    // above Obertilliach and the Lucknerhütte below the Großglockner.
+    // Then 2651 and 2649 with 35 walks on CAI and SAT waymarked paths that
     // no published register lists (Trentino, Belluno, Vicenza, Verona,
     // Treviso, Pordenone and Udine), drawn from the OSM waymarked line with
     // all figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(1798);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1796);
+    expect(catalogue).toHaveLength(2651);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2649);
   });
 
   test('requires the artwork the public trail page needs',()=>{

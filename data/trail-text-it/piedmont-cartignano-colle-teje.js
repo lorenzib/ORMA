@@ -1,0 +1,15 @@
+// piedmont-cartignano-colle-teje in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path S57 from Cartignano up across open slopes and pastures past Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato and Saretto to Colle Teje, and back the same way": "il sentiero S57 da Cartignano su pendii aperti e pascoli passando per Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato e Saretto fino al Colle Teje, e ritorno per la stessa via",
+  "Waymarked path S57 from Cartignano up across open slopes and pastures past Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato and Saretto to Colle Teje, and back the same way: 10.6 km there and back with 644 m of climb, about 4 h 45.": "Il sentiero S57 da Cartignano su pendii aperti e pascoli passando per Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato e Saretto fino al Colle Teje, e ritorno per la stessa via: 10,6 km andata e ritorno con 644 m di dislivello, circa 4 h 45.",
+  "Start at Cartignano: 5.3 km and about 549 m up to Colle Teje, then the same way back, about 4 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Cartignano: 5,3 km e circa 549 m di salita fino al Colle Teje, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Cartignano, where waymarked path S57 starts": "Cartignano, dove parte il sentiero S57",
+  "Route map of Colle Teje from Cartignano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cartignano al Colle Teje: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Cartignano, at about 692 m; there is a car park. The red and white signs for waymarked path S57 start here.": "Parti da Cartignano, a circa 692 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero S57.",
+  "Follow the signs for waymarked path S57 past Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato and Saretto to Colle Teje. Come back the same way.": "Segui i segnavia del sentiero S57 passando per Chiesa parrocchiale San Lorenzo, Santa Cristina, Rua del Prato e Saretto fino al Colle Teje. Torna per la stessa via.",
+  "Waymarked path S57 signs at Cartignano; Chiesa parrocchiale San Lorenzo; Santa Cristina; Rua del Prato; Saretto; Colle Teje; back the same way.": "Segnavia del sentiero S57 a Cartignano; Chiesa parrocchiale San Lorenzo; Santa Cristina; Rua del Prato; Saretto; Colle Teje; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

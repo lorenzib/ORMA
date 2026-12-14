@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-terisso-gambatesa",
+  "distanceKm": 12.7,
+  "ascentM": 553,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 440
+    },
+    {
+      "km": 1,
+      "elev": 503
+    },
+    {
+      "km": 1.9,
+      "elev": 493
+    },
+    {
+      "km": 2.7,
+      "elev": 431
+    },
+    {
+      "km": 2.9,
+      "elev": 454
+    },
+    {
+      "km": 3.9,
+      "elev": 610
+    },
+    {
+      "km": 4.5,
+      "elev": 665
+    },
+    {
+      "km": 4.8,
+      "elev": 654
+    },
+    {
+      "km": 5.8,
+      "elev": 557
+    },
+    {
+      "km": 6.8,
+      "elev": 549
+    },
+    {
+      "km": 7.7,
+      "elev": 635
+    },
+    {
+      "km": 8.7,
+      "elev": 604
+    },
+    {
+      "km": 9.7,
+      "elev": 478
+    },
+    {
+      "km": 10.6,
+      "elev": 484
+    },
+    {
+      "km": 11.6,
+      "elev": 506
+    },
+    {
+      "km": 12.6,
+      "elev": 458
+    },
+    {
+      "km": 12.7,
+      "elev": 440
+    }
+  ]
+}
