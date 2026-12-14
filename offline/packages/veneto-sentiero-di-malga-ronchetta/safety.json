@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-sentiero-di-malga-ronchetta",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 766,
+    "highestPointM": 1596,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.756456,
+    "lng": 11.281654,
+    "label": "The Vallortigara memorial (about 885 m) on the Passo Xomo road, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7640926,
+      "lng": 11.286283,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the path is a mountain path (T2 on OSM), steep and exposed in places: wear proper boots and keep your dog close.",
+    "Cows graze around Malga Ronchetta and the Busa del Novegno in summer: keep your dog on a lead and give the herd room.",
+    "In fog or strong wind visibility on the Novegno drops fast: check the forecast, and after heavy snowfall do not go beyond the malga, as the board advises.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vallortigara to Malga Ronchetta and the Busa del Novegno (CAI 411)": "Dal Monumento di Vallortigara a Malga Ronchetta e alla Busa del Novegno (sentiero CAI 411)",
+    "The Vallortigara memorial (about 885 m) on the Passo Xomo road, the published start": "Il Monumento di Vallortigara (circa 885 m) sulla strada del Passo Xomo, la partenza indicata",
+    "Most of the path is a mountain path (T2 on OSM), steep and exposed in places: wear proper boots and keep your dog close.": "Gran parte del percorso è un sentiero di montagna (T2 su OSM), ripido ed esposto in alcuni punti: usa scarponi e tieni il cane vicino.",
+    "Cows graze around Malga Ronchetta and the Busa del Novegno in summer: keep your dog on a lead and give the herd room.": "D’estate le mucche pascolano intorno a Malga Ronchetta e alla Busa del Novegno: tieni il cane al guinzaglio e lascia spazio alla mandria.",
+    "In fog or strong wind visibility on the Novegno drops fast: check the forecast, and after heavy snowfall do not go beyond the malga, as the board advises.": "Con nebbia o vento forte la visibilità sul Novegno cala in fretta: controlla le previsioni, e dopo abbondanti nevicate non andare oltre la malga, come consiglia l’ente."
+  }
+}

@@ -1,0 +1,17 @@
+// prato-carnico-cai-204a-casera-malins in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 204A from Val Pesarina in the Dolomiti Pesarine e Monti di Sauris, up through woods and clearings, past Malga Malins, to Casera Malìns, and back the same way": "il sentiero CAI 204A dalla Val Pesarina nelle Dolomiti Pesarine e sui Monti di Sauris, su tra boschi e radure, oltre la Malga Malins, fino alla Casera Malìns, e ritorno per la stessa via",
+  "CAI path 204A from Val Pesarina through woods and clearings, past Malga Malins, to Casera Malìns at about 1,691 m: 12.1 km there and back with 647 m of climb, about 5 h.": "Il sentiero CAI 204A dalla Val Pesarina tra boschi e radure, oltre la Malga Malins, fino alla Casera Malìns a circa 1.691 m: 12,1 km andata e ritorno con 647 m di dislivello, circa 5 h.",
+  "Start at Val Pesarina: 6.0 km and about 592 m of climbing to Casera Malìns, then the same way back, about 5 h in all, measured by ORMA.": "Parti dalla Val Pesarina: 6,0 km e circa 592 m di salita fino alla Casera Malìns, poi ritorno per la stessa via, circa 5 h in tutto, misurate da ORMA.",
+  "Prato Carnico asks for dogs on a lead in public places, and a muzzle on medium and large dogs": "Prato Carnico chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia",
+  "Cows may graze around Malga Malins and Casera Malìns in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Malins e alla Casera Malìns: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track": "Strada forestale",
+  "Val Pesarina, where CAI path 204A begins": "La Val Pesarina, dove inizia il sentiero CAI 204A",
+  "Route map of Casera Malìns from Val Pesarina: its line and its climb, drawn by ORMA": "Mappa del percorso Casera Malìns da Val Pesarina: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at Val Pesarina (about 1,152 m), where CAI path 204A begins by the road; park with care where parking is allowed.": "Parti dalla Val Pesarina (circa 1.152 m), dove il sentiero CAI 204A inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 204A towards Casera Malìns. On the way the path passes Malga Malins after about 5.7 km. It reaches Casera Malìns (about 1,691 m) after 6.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 204A in direzione della Casera Malìns. Lungo il percorso il sentiero passa per la Malga Malins dopo circa 5,7 km. Arriva alla Casera Malìns (circa 1.691 m) dopo 6,0 km. Torna per la stessa via.",
+  "CAI 204A signs from Val Pesarina; past Malga Malins; on to Casera Malìns; back the same way.": "Segnavia CAI 204A dalla Val Pesarina; oltre la Malga Malins; fino alla Casera Malìns; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "guardia-monte-finonchio",
+  "distanceKm": 5.2,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 918
+    },
+    {
+      "km": 0.4,
+      "elev": 1056
+    },
+    {
+      "km": 0.8,
+      "elev": 1155
+    },
+    {
+      "km": 1.2,
+      "elev": 1332
+    },
+    {
+      "km": 1.6,
+      "elev": 1391
+    },
+    {
+      "km": 2,
+      "elev": 1387
+    },
+    {
+      "km": 2.4,
+      "elev": 1405
+    },
+    {
+      "km": 2.8,
+      "elev": 1405
+    },
+    {
+      "km": 3,
+      "elev": 1442
+    },
+    {
+      "km": 3.2,
+      "elev": 1387
+    },
+    {
+      "km": 3.5,
+      "elev": 1391
+    },
+    {
+      "km": 3.9,
+      "elev": 1330
+    },
+    {
+      "km": 4.3,
+      "elev": 1178
+    },
+    {
+      "km": 4.7,
+      "elev": 1078
+    },
+    {
+      "km": 5.1,
+      "elev": 930
+    },
+    {
+      "km": 5.2,
+      "elev": 918
+    }
+  ]
+}

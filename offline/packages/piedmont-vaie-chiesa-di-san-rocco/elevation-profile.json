@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vaie-chiesa-di-san-rocco",
+  "distanceKm": 5.3,
+  "ascentM": 587,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 386
+    },
+    {
+      "km": 0.4,
+      "elev": 445
+    },
+    {
+      "km": 0.8,
+      "elev": 540
+    },
+    {
+      "km": 1.2,
+      "elev": 669
+    },
+    {
+      "km": 1.6,
+      "elev": 764
+    },
+    {
+      "km": 2,
+      "elev": 839
+    },
+    {
+      "km": 2.4,
+      "elev": 948
+    },
+    {
+      "km": 2.6,
+      "elev": 973
+    },
+    {
+      "km": 2.7,
+      "elev": 956
+    },
+    {
+      "km": 3.1,
+      "elev": 871
+    },
+    {
+      "km": 3.5,
+      "elev": 783
+    },
+    {
+      "km": 3.9,
+      "elev": 705
+    },
+    {
+      "km": 4.4,
+      "elev": 582
+    },
+    {
+      "km": 4.7,
+      "elev": 464
+    },
+    {
+      "km": 5.2,
+      "elev": 401
+    },
+    {
+      "km": 5.3,
+      "elev": 386
+    }
+  ]
+}
