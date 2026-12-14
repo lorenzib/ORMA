@@ -755,8 +755,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1468 and 1466 with 14 photo-held Veneto and Dolomites walks
+    // built with their route map (holds-veneto-2): four in the Vicenza
+    // prealps, two on the Asiago plateau, one in the Catena delle Tre
+    // Croci, two in Val di Zoldo, four under the Marmolada and one at
+    // Arabba.
+    expect(catalogue).toHaveLength(1468);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1466);
   });
 
   test('requires the artwork the public trail page needs',()=>{
