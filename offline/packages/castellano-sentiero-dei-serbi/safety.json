@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castellano-sentiero-dei-serbi",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 642,
+    "highestPointM": 1684,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.927334,
+    "lng": 10.997811,
+    "label": "The parking at the start of the forest road above Castellano, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9301012,
+      "lng": 10.9973373,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks about 2 km of the path each way as a mountain path (T2), and the board mentions a few exposed stretches: keep your dog on a short lead there and take it slowly.",
+    "The path crosses a wide scree: watch your dog’s paws and footing on the loose stones.",
+    "In winter the board warns of snow and ice: go between March and November.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero dei Serbi to Cima Bassa above Castellano": "Il Sentiero dei Serbi fino a Cima Bassa sopra Castellano",
+    "The parking at the start of the forest road above Castellano, the published start": "Il parcheggio all’inizio della strada forestale sopra Castellano, la partenza ufficiale",
+    "OSM marks about 2 km of the path each way as a mountain path (T2), and the board mentions a few exposed stretches: keep your dog on a short lead there and take it slowly.": "OSM segna circa 2 km del sentiero, a ogni passaggio, come sentiero di montagna (T2), e l’APT segnala alcuni tratti esposti: lì tieni il cane al guinzaglio corto e procedi con calma.",
+    "The path crosses a wide scree: watch your dog’s paws and footing on the loose stones.": "Il sentiero attraversa un vasto ghiaione: attenzione alle zampe e all’appoggio del cane sui sassi mobili.",
+    "In winter the board warns of snow and ice: go between March and November.": "D’inverno l’APT segnala neve e ghiaccio: vai tra marzo e novembre."
+  }
+}

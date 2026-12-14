@@ -95,6 +95,18 @@
         "highPoint": 948
       }
     },
+    "algone-forte-credata": {
+      "highPoint": 1063,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1063
+      }
+    },
     "alleghe-dolomiti-in-miniatura": {
       "highPoint": 1385,
       "recommended": {
@@ -1787,6 +1799,18 @@
         "highPoint": 996
       }
     },
+    "bezzecca-belvedere-val-dei-molini": {
+      "highPoint": 1038,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1038
+      }
+    },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "highPoint": 845,
       "recommended": {
@@ -1932,6 +1956,20 @@
         "highPoint": 449
       }
     },
+    "breguzzo-rifugio-trivena": {
+      "highPoint": 1665,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1665
+      }
+    },
     "brembana-monte-molinasco-san-pellegrino": {
       "highPoint": 1117,
       "recommended": {
@@ -1966,6 +2004,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 698
+      }
+    },
+    "brentonico-graziani-malga-campo": {
+      "highPoint": 1698,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1698
       }
     },
     "brentonico-polsa-corno-della-paura": {
@@ -2166,6 +2218,18 @@
         "highPoint": 1512
       }
     },
+    "campel-cima-calisio": {
+      "highPoint": 1082,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1082
+      }
+    },
     "campiglio-bissina-passo-campo": {
       "highPoint": 2251,
       "snow": {
@@ -2293,6 +2357,20 @@
         }
       }
     },
+    "campiglio-masi-di-clemp": {
+      "highPoint": 1680,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1680
+      }
+    },
     "campiglio-monte-spinale-rifugio-graffer": {
       "highPoint": 2226,
       "recommended": {
@@ -2399,6 +2477,20 @@
         "highPoint": 1804
       }
     },
+    "campiglio-val-nambino": {
+      "highPoint": 1775,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1775
+      }
+    },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "highPoint": 2435,
       "recommended": {
@@ -2489,6 +2581,39 @@
         ],
         "likelihood": "likely",
         "highPoint": 1762
+      }
+    },
+    "carisolo-cascata-amola-nambrone": {
+      "highPoint": 1363,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1363
+      }
+    },
+    "castellano-sentiero-dei-serbi": {
+      "highPoint": 1684,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "APT Rovereto Vallagarina Monte Baldo, Sentiero dei Serbi (Outdooractive): “si suggerisce di visitare il sentiero da marzo a novembre”",
+          "url": "https://www.outdooractive.com/it/r/804469143",
+          "accessedAt": "2026-12-12"
+        }
       }
     },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
@@ -2855,6 +2980,18 @@
         }
       }
     },
+    "cimana-cimarte-land-art": {
+      "highPoint": 1217,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1217
+      }
+    },
     "cimirlo-chegul": {
       "highPoint": 1346,
       "snow": {
@@ -2881,6 +3018,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2248
+      }
+    },
+    "cinte-tesino-baita-della-pace": {
+      "highPoint": 1651,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1651
       }
     },
     "civezzano-sat-e471-montepiano": {
@@ -3060,6 +3211,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2404
+      }
+    },
+    "daone-val-danerba": {
+      "highPoint": 1678,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1678
       }
     },
     "dents-du-midi-champoussin-frachette": {
@@ -4546,6 +4711,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1659
+      }
+    },
+    "fondo-cascata-di-tret": {
+      "highPoint": 1182,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1182
       }
     },
     "forte-belvedere-strada-nuova-val-d-astico": {
@@ -6527,6 +6704,18 @@
         "highPoint": 488
       }
     },
+    "lavis-punto-panoramico-zambel": {
+      "highPoint": 350,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 350
+      }
+    },
     "le-quadre-monte-casale": {
       "highPoint": 1606,
       "snow": {
@@ -7143,6 +7332,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1851
+      }
+    },
+    "mavignola-valchestria": {
+      "highPoint": 1883,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1883
       }
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
@@ -12301,6 +12505,21 @@
         "highPoint": 1162
       }
     },
+    "pieve-tesino-lago-dei-aseni": {
+      "highPoint": 1934,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1934
+      }
+    },
     "pieve-tesino-sat-e330-monte-lefre": {
       "highPoint": 1407,
       "snow": {
@@ -12353,6 +12572,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1207
+      }
+    },
+    "pine-giro-del-ceramont": {
+      "highPoint": 1268,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1268
+      }
+    },
+    "pinzolo-pra-rodont": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
       }
     },
     "pinzolo-sat-o277-lago-ritort": {
@@ -13355,6 +13598,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 362
+      }
+    },
+    "rovereto-orme-dinosauri-panoramico": {
+      "highPoint": 690,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 690
       }
     },
     "rovereto-sat-e103-zom-pra-del-finonchio": {
@@ -14675,6 +14930,24 @@
         ],
         "likelihood": "likely",
         "highPoint": 2454
+      }
+    },
+    "tre-ville-val-manez": {
+      "highPoint": 1729,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Val Manez - La Via delle Valli (Outdooractive): “Quando percorrere la valle: da maggio a ottobre”",
+          "url": "https://www.outdooractive.com/it/r/805632477",
+          "accessedAt": "2026-12-12"
+        }
       }
     },
     "trecime-bagni-di-san-candido": {

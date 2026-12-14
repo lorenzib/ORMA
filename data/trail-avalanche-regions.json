@@ -52,6 +52,12 @@
       ],
       "highPoint": 948
     },
+    "algone-forte-credata": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1063
+    },
     "alleghe-dolomiti-in-miniatura": {
       "regions": [
         "IT-34-BL-01"
@@ -719,6 +725,12 @@
       ],
       "highPoint": 996
     },
+    "bezzecca-belvedere-val-dei-molini": {
+      "regions": [
+        "IT-32-TN-18"
+      ],
+      "highPoint": 1038
+    },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "regions": [
         "IT-32-TN-18"
@@ -779,6 +791,12 @@
       ],
       "highPoint": 449
     },
+    "breguzzo-rifugio-trivena": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1665
+    },
     "brembana-monte-molinasco-san-pellegrino": {
       "regions": [
         "IT-25-BG-02"
@@ -790,6 +808,12 @@
         "IT-32-TN-12"
       ],
       "highPoint": 698
+    },
+    "brentonico-graziani-malga-campo": {
+      "regions": [
+        "IT-32-TN-12"
+      ],
+      "highPoint": 1698
     },
     "brentonico-polsa-corno-della-paura": {
       "regions": [
@@ -887,6 +911,12 @@
       ],
       "highPoint": 1941
     },
+    "campel-cima-calisio": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1082
+    },
     "campiglio-bissina-passo-campo": {
       "regions": [
         "IT-25-BS-01",
@@ -930,6 +960,12 @@
       ],
       "highPoint": 2085
     },
+    "campiglio-masi-di-clemp": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 1680
+    },
     "campiglio-monte-spinale-rifugio-graffer": {
       "regions": [
         "IT-32-TN-04"
@@ -965,6 +1001,12 @@
         "IT-32-TN-05"
       ],
       "highPoint": 1804
+    },
+    "campiglio-val-nambino": {
+      "regions": [
+        "IT-32-TN-04"
+      ],
+      "highPoint": 1775
     },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "regions": [
@@ -1004,6 +1046,18 @@
         "IT-32-TN-15"
       ],
       "highPoint": 1762
+    },
+    "carisolo-cascata-amola-nambrone": {
+      "regions": [
+        "IT-32-TN-01"
+      ],
+      "highPoint": 1363
+    },
+    "castellano-sentiero-dei-serbi": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1684
     },
     "castello-molina-di-fiemme-sat-e322a-pian-delle-fave": {
       "regions": [
@@ -1119,6 +1173,12 @@
       ],
       "highPoint": 1034
     },
+    "cimana-cimarte-land-art": {
+      "regions": [
+        "IT-32-TN-03"
+      ],
+      "highPoint": 1217
+    },
     "cimirlo-chegul": {
       "regions": [
         "IT-32-TN-10"
@@ -1130,6 +1190,12 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2248
+    },
+    "cinte-tesino-baita-della-pace": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1651
     },
     "civezzano-sat-e471-montepiano": {
       "regions": [
@@ -1225,6 +1291,12 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2039
+    },
+    "daone-val-danerba": {
+      "regions": [
+        "IT-32-TN-02"
+      ],
+      "highPoint": 1678
     },
     "dents-du-midi-champoussin-frachette": {
       "regions": [
@@ -1754,6 +1826,13 @@
         "IT-32-TN-14"
       ],
       "highPoint": 1659
+    },
+    "fondo-cascata-di-tret": {
+      "regions": [
+        "IT-32-BZ-16",
+        "IT-32-TN-17"
+      ],
+      "highPoint": 1182
     },
     "forte-belvedere-strada-nuova-val-d-astico": {
       "regions": [
@@ -2387,6 +2466,12 @@
       ],
       "highPoint": 488
     },
+    "lavis-punto-panoramico-zambel": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 350
+    },
     "le-quadre-monte-casale": {
       "regions": [
         "IT-32-TN-18"
@@ -2579,6 +2664,13 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1851
+    },
+    "mavignola-valchestria": {
+      "regions": [
+        "IT-32-TN-01",
+        "IT-32-TN-04"
+      ],
+      "highPoint": 1883
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "regions": [
@@ -4459,6 +4551,12 @@
       ],
       "highPoint": 1162
     },
+    "pieve-tesino-lago-dei-aseni": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1934
+    },
     "pieve-tesino-sat-e330-monte-lefre": {
       "regions": [
         "IT-32-TN-08"
@@ -4482,6 +4580,19 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1207
+    },
+    "pine-giro-del-ceramont": {
+      "regions": [
+        "IT-32-TN-15",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 1268
+    },
+    "pinzolo-pra-rodont": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1501
     },
     "pinzolo-sat-o277-lago-ritort": {
       "regions": [
@@ -4717,6 +4828,12 @@
         "IT-32-TN-14"
       ],
       "highPoint": 362
+    },
+    "rovereto-orme-dinosauri-panoramico": {
+      "regions": [
+        "IT-32-TN-14"
+      ],
+      "highPoint": 690
     },
     "rovereto-sat-e103-zom-pra-del-finonchio": {
       "regions": [
@@ -5193,6 +5310,12 @@
         "IT-34-BL-03"
       ],
       "highPoint": 2454
+    },
+    "tre-ville-val-manez": {
+      "regions": [
+        "IT-32-TN-05"
+      ],
+      "highPoint": 1729
     },
     "trecime-bagni-di-san-candido": {
       "regions": [

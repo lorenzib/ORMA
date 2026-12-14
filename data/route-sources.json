@@ -8969,6 +8969,166 @@
       "quote": "T1 · Facile · Distanza 2,1 km · Durata 1:30 h · Salita 301 m · Discesa 0 m · Punto più alto 873 m · Punto più basso 571 m · “Il percorso Piepmatz è illuminato il mercoledì e il giovedì fino alle 23:00”",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
+    },
+    "cimana-cimarte-land-art": {
+      "url": "https://www.outdooractive.com/it/r/803222342",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "CimArte Land Art",
+      "quote": "Distanza 0,8 km · Durata 0:15 h · Salita 34 m · Discesa 0 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "bezzecca-belvedere-val-dei-molini": {
+      "url": "https://www.outdooractive.com/it/r/57578124",
+      "publisher": "Garda Trentino (on Outdooractive)",
+      "name": "Belvedere di Bezzecca",
+      "quote": "Distanza 7,4 km · Durata 3:00 h · Salita 324 m · Discesa 324 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "daone-val-danerba": {
+      "url": "https://www.outdooractive.com/it/r/66425714",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val Danerba, lo stupore di una valle selvaggia",
+      "quote": "Distanza 4,8 km · Durata 1:30 h · Salita 404 m · Discesa 404 m · Difficoltà T2, Media · “Si rientra per il percorso di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "tre-ville-val-manez": {
+      "url": "https://www.outdooractive.com/it/r/805632477",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val Manez - La Via delle Valli",
+      "quote": "Distanza 9,3 km · Durata 3:30 h · Salita 539 m · Discesa 539 m · Difficoltà T1, Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "cinte-tesino-baita-della-pace": {
+      "url": "https://www.outdooractive.com/it/r/59963625",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking - Baita della Pace",
+      "quote": "Distanza 6,4 km · Durata 3:00 h · Salita 435 m · Discesa 435 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "breguzzo-rifugio-trivena": {
+      "url": "https://www.outdooractive.com/it/r/2804925",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Trekking al Rifugio Trivena",
+      "quote": "Distanza 2,6 km · Durata 1:20 h · Salita 416 m · Discesa 0 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "pieve-tesino-lago-dei-aseni": {
+      "url": "https://www.outdooractive.com/it/r/59948987",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Trekking - Lago dei Aseni",
+      "quote": "Distanza 11,9 km · Durata 5:00 h · Salita 798 m · Discesa 798 m · Difficoltà Media · “Il rientro si fa percorrendo lo stesso sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "brentonico-graziani-malga-campo": {
+      "url": "https://www.outdooractive.com/it/r/29433606",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Dal Rifugio Graziani a Malga Campo",
+      "quote": "Distanza 2,5 km · Durata 0:51 h · Salita 118 m · Discesa 99 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "rovereto-orme-dinosauri-panoramico": {
+      "url": "https://www.outdooractive.com/it/r/811745904",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Alle orme dei dinosauri: il sentiero panoramico",
+      "quote": "Distanza 3,9 km · Durata 2:45 h · Salita 218 m · Discesa 218 m · Difficoltà T2, Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "lavis-punto-panoramico-zambel": {
+      "url": "https://www.outdooractive.com/it/r/804940514",
+      "publisher": "Visit Paganella (on Outdooractive)",
+      "name": "Punto panoramico Zambel",
+      "quote": "Distanza 1,2 km · Durata 0:35 h · Salita 109 m · Discesa 46 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "campiglio-val-nambino": {
+      "url": "https://www.outdooractive.com/it/r/803887465",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val Nambino - La Via delle Valli",
+      "quote": "Distanza 6 km · Durata 2:00 h · Salita 262 m · Discesa 262 m · Difficoltà T2, Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "mavignola-valchestria": {
+      "url": "https://www.outdooractive.com/it/r/803887383",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Valchestria - La Via delle Valli",
+      "quote": "Distanza 7,1 km · Durata 3:30 h · Salita 667 m · Discesa 667 m · Difficoltà T1, Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "campiglio-masi-di-clemp": {
+      "url": "https://www.outdooractive.com/it/r/51237334",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Da Madonna di Campiglio ai Masi di Clemp, forti della guerra",
+      "quote": "Distanza 10,7 km · Durata 4:00 h · Salita 350 m · Discesa 351 m · Difficoltà Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "pinzolo-pra-rodont": {
+      "url": "https://www.outdooractive.com/it/r/30203938",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Escursione da Prà Rodont a Pinzolo o viceversa",
+      "quote": "Distanza 3,6 km · Durata 2:00 h · Salita 734 m · Discesa 1 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "fondo-cascata-di-tret": {
+      "url": "https://www.outdooractive.com/it/r/19452228",
+      "publisher": "APT Val di Non (on Outdooractive)",
+      "name": "Da Fondo alla Cascata di Tret",
+      "quote": "Distanza 11,4 km · Durata 4:30 h · Salita 350 m · Discesa 350 m · Difficoltà Media · “Il rientro avviene lungo lo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "carisolo-cascata-amola-nambrone": {
+      "url": "https://www.outdooractive.com/it/r/1531293",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Percorso per il ristorante Nambrone – cascata Amola",
+      "quote": "Distanza 6,1 km · Durata 2:30 h · Salita 392 m · Discesa 381 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "castellano-sentiero-dei-serbi": {
+      "url": "https://www.outdooractive.com/it/r/804469143",
+      "publisher": "APT Rovereto Vallagarina Monte Baldo (on Outdooractive)",
+      "name": "Sentiero dei Serbi",
+      "quote": "Distanza 2,8 km · Durata 1:54 h · Salita 642 m · Discesa 0 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "algone-forte-credata": {
+      "url": "https://www.outdooractive.com/it/r/9881039",
+      "publisher": "Garda Trentino (on Outdooractive)",
+      "name": "Al forte Credata",
+      "quote": "Distanza 3,9 km · Durata 1:00 h · Salita 295 m · Discesa 295 m · Difficoltà Facile · “Il rientro alla macchina avviene per la strada di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "pine-giro-del-ceramont": {
+      "url": "https://www.outdooractive.com/it/r/804418430",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Due passi attorno al Ceramont",
+      "quote": "Distanza 7,9 km · Durata 2:15 h · Salita 216 m · Discesa 217 m · Difficoltà Media, percorso E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
+    },
+    "campel-cima-calisio": {
+      "url": "https://www.outdooractive.com/it/r/804284499",
+      "publisher": "APT Trento (on Outdooractive)",
+      "name": "Dal Campel alla Cima Calisio",
+      "quote": "Distanza 6,4 km · Durata 2:20 h · Salita 362 m · Discesa 362 m · Difficoltà Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-12T20:00:00.000Z"
     }
   }
 }

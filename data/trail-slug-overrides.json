@@ -5138,6 +5138,106 @@
       "name": "The Piepmatzweg up the Vögelsberg above Wattens",
       "slug": "piepmatzweg-wattens",
       "gloss": "a there-and-back walk on the Piepmatzweg, a family play and theme trail with twelve stations along the natural sledge run up the Vögelsberg above Wattens, telling the legend of the Piepmatze and the giants"
+    },
+    "cimana-cimarte-land-art": {
+      "name": "CimArte land art in the Cimana woods",
+      "slug": "cimarte-land-art-cimana",
+      "gloss": "a very short, level stroll on the forest road from Malga Cimana dei Presani above the Lago di Cei, past the art installations made from the wood itself, and back the same way"
+    },
+    "bezzecca-belvedere-val-dei-molini": {
+      "name": "Belvedere di Bezzecca through the Val dei Molini",
+      "slug": "belvedere-bezzecca-val-dei-molini",
+      "gloss": "a walk from the church square of Bezzecca in the Valle di Ledro up the Val dei Molini beside the Rio Sacher, on SAT path 459 to a natural terrace with a bench over the Lago di Ledro, and back down"
+    },
+    "daone-val-danerba": {
+      "name": "Val Danerba from the Malga Boazzo dam",
+      "slug": "val-danerba-malga-boazzo",
+      "gloss": "a walk in one of the quietest corners of the eastern Adamello, from the Malga Boazzo dam in the Valle di Daone up a stepped path past the waterfalls of the Rio Danerba into the open Val Danerba to Malga Danerba, and back the same way"
+    },
+    "tre-ville-val-manez": {
+      "name": "Val Manez to the Passo delle Malghette",
+      "slug": "val-manez-passo-delle-malghette",
+      "gloss": "a walk on SAT route 350 from the Colonia di Manez above the Val Rendena, up the Val Manez beside the Rio Manez through conifer and beech woods and clearings with mountain huts to the Passo delle Malghette, and back the same way"
+    },
+    "cinte-tesino-baita-della-pace": {
+      "name": "Baita della Pace on Cima Presa above Cinte Tesino",
+      "slug": "baita-della-pace-cima-presa",
+      "gloss": "a climb from Pra’ della Castellana in the Montemezza meadows above Cinte Tesino, up a forest road and a steep old military mule track to the Forcelletta and the open crest of Cima Presa, where the unstaffed Baita della Pace looks over the Valsugana, and back the same way"
+    },
+    "breguzzo-rifugio-trivena": {
+      "name": "Rifugio Trivena from Ponte Pianone",
+      "slug": "rifugio-trivena-ponte-pianone",
+      "gloss": "a steady climb in the Valle di Breguzzo on the old paved mule track 223 beside the Arnò, past the fountain of Malga Acquaforte to the meadows and the Rifugio Trivena under the peaks of the Adamello, and back the same way"
+    },
+    "pieve-tesino-lago-dei-aseni": {
+      "name": "Lago dei Aseni from the Val Malene",
+      "slug": "lago-dei-aseni-val-malene",
+      "gloss": "a long climb from the Val Malene above Pieve Tesino, on a forest road to the Val Tolvà and then up the steep stepped mule track of SAT path 382 to the small Lago dei Aseni among the bilberries at 1,930 m, and back the same way"
+    },
+    "brentonico-graziani-malga-campo": {
+      "name": "From the Rifugio Graziani to Malga Campo on Monte Baldo",
+      "slug": "rifugio-graziani-malga-campo",
+      "gloss": "an easy, almost level walk on Monte Baldo, from the Rifugio Graziani along the panoramic dirt road of route E650 under Monte Altissimo to Malga Campo, where chamois and marmots are often seen, and back the same way"
+    },
+    "rovereto-orme-dinosauri-panoramico": {
+      "name": "Dinosaur footprints of the Lavini di Marco: the panoramic path",
+      "slug": "orme-dei-dinosauri-sentiero-panoramico",
+      "gloss": "a loop on the Lavini di Marco above Rovereto to the Colatoio Chemini, where a metal walkway passes over more than a thousand 200-million-year-old dinosaur footprints, and back on a panoramic path over the Adige valley"
+    },
+    "lavis-punto-panoramico-zambel": {
+      "name": "The Zambel viewpoint above Lavis",
+      "slug": "punto-panoramico-zambel-lavis",
+      "gloss": "a short climb from Piazza Loreto in Lavis, past the Giardino dei Ciucioi, on the path towards the Dos Paion to the Zambel viewpoint over the Adige plain and the mouth of the Val di Cembra, and back the same way"
+    },
+    "campiglio-val-nambino": {
+      "name": "Val Nambino from Madonna di Campiglio",
+      "slug": "val-nambino-madonna-di-campiglio",
+      "gloss": "a walk from the centre of Madonna di Campiglio along the Piana di Nambino and up path 217 beside the stream to the Lago di Nambino and its rifugio, a lake in quiet, wild country reached on foot from the village, and back the same way"
+    },
+    "mavignola-valchestria": {
+      "name": "Malga Valchestria from Sant’Antonio di Mavignola",
+      "slug": "malga-valchestria-mavignola",
+      "gloss": "a quiet climb from the last houses of Sant’Antonio di Mavignola in the Val Rendena, up a wooded SAT path in wide zigzags past the terrace of the Masi di Clemp and its First World War fort to Malga Valchestria, and back the same way"
+    },
+    "campiglio-masi-di-clemp": {
+      "name": "From Madonna di Campiglio to the Masi di Clemp and its war forts",
+      "slug": "madonna-di-campiglio-masi-di-clemp",
+      "gloss": "a quiet, panoramic woodland path from the south end of Madonna di Campiglio along the mountainside to the Masi di Clemp above Sant’Antonio di Mavignola, with a First World War trench and fort and a wide view of the Brenta Dolomites, and back the same way"
+    },
+    "pinzolo-pra-rodont": {
+      "name": "Pinzolo to Prà Rodont",
+      "slug": "pinzolo-pra-rodont",
+      "gloss": "a long, steady climb from Pinzolo in the Val Rendena, up Via Maturi and a cobbled lane to the path for Prà Rodont, through the wood to the meadows and rifugio of Prà Rodont with its view of the Adamello and Presanella, and back the same way"
+    },
+    "fondo-cascata-di-tret": {
+      "name": "From Fondo to the Cascata di Tret",
+      "slug": "fondo-cascata-di-tret",
+      "gloss": "a walk from the Lago Smeraldo at Fondo in the upper Val di Non along the old road to Tret and the Passo Palade, above the deep Mondino canyon, to the foot of the Cascata di Tret and its pool, and back the same way"
+    },
+    "carisolo-cascata-amola-nambrone": {
+      "name": "Cascata Amola and Nambrone from Ponte di Pimont",
+      "slug": "cascata-amola-nambrone-ponte-di-pimont",
+      "gloss": "a walk from Ponte di Pimont beside the Sarca above Carisolo, past the Acqua Surgiva spring and up a steep forest road to the meadows of the lower Val Nambrone, then on path B03 over little bridges to the Cascata Amola and the Nambrone restaurant, and back the same way"
+    },
+    "castellano-sentiero-dei-serbi": {
+      "name": "Sentiero dei Serbi to Cima Bassa above Castellano",
+      "slug": "sentiero-dei-serbi-cima-bassa",
+      "gloss": "a climb on the mountain of Castellano above the Vallagarina, on path 623B, the path built by Serbian prisoners of war in the First World War, through a thick wood and up open hairpins across a wide scree to Cima Bassa and its view over the whole valley, and back the same way"
+    },
+    "algone-forte-credata": {
+      "name": "Forte Credata in the Val d’Algone",
+      "slug": "forte-credata-val-dalgone",
+      "gloss": "a short climb on a wide forest road from the Val d’Algone above Stenico, through the woods and up three hairpins to the meadow where the Forte Credata stands, a fort built in 1866 by one of Garibaldi’s volunteers, and back the same way"
+    },
+    "pine-giro-del-ceramont": {
+      "name": "Round Monte Ceramont above Rizzolaga",
+      "slug": "giro-del-ceramont-rizzolaga",
+      "gloss": "a quiet loop on forest roads through the woods of Monte Ceramont above Rizzolaga on the Piné plateau, past the capitello of Sant’Antonio set in the rock, with clearings that look out to the Brenta, the Lagorai and the Val di Cembra"
+    },
+    "campel-cima-calisio": {
+      "name": "From the Campel to Cima Calisio above Trento",
+      "slug": "campel-cima-calisio",
+      "gloss": "a shaded loop from the former Rifugio Campel above Villamontagna, on SAT paths 421 and 403A up the wooded slopes of Monte Calisio past old mining remains, a lime kiln and Austrian First World War forts to the summit plateau over the Valsugana and the Adige valley, and back down on path 403"
     }
   }
 }

@@ -31,6 +31,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "algone-forte-credata": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 17
+    },
     "alleghe-dolomiti-in-miniatura": {
       "hours": 1.1,
       "noSunShare": 0.7,
@@ -566,6 +571,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bezzecca-belvedere-val-dei-molini": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "biacesa-san-giovanni-bivacco-arcioni": {
       "hours": 3.9,
       "noSunShare": 0.2,
@@ -606,6 +616,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "breguzzo-rifugio-trivena": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "brembana-monte-molinasco-san-pellegrino": {
       "hours": 5.6,
       "noSunShare": 0.1,
@@ -615,6 +630,11 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 18
+    },
+    "brentonico-graziani-malga-campo": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "brentonico-polsa-corno-della-paura": {
       "hours": 6.5,
@@ -686,6 +706,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "campel-cima-calisio": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "campiglio-bissina-passo-campo": {
       "hours": 5,
       "noSunShare": 0,
@@ -721,6 +746,11 @@
       "noSunShare": 0.11,
       "points": 18
     },
+    "campiglio-masi-di-clemp": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "campiglio-monte-spinale-rifugio-graffer": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -751,6 +781,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "campiglio-val-nambino": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "campiglio-valina-d-amola-rifugio-segantini-cornisello": {
       "hours": 5.4,
       "noSunShare": 0.05,
@@ -763,6 +798,16 @@
     },
     "campodenno-dercolo-castel-belasi": {
       "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "carisolo-cascata-amola-nambrone": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castellano-sentiero-dei-serbi": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -856,6 +901,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cimana-cimarte-land-art": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 8
+    },
     "cimirlo-chegul": {
       "hours": 4.1,
       "noSunShare": 0.15,
@@ -864,6 +914,11 @@
     "cinque-torri-assisted": {
       "hours": 3.8,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "cinte-tesino-baita-della-pace": {
+      "hours": 6.3,
+      "noSunShare": 0,
       "points": 20
     },
     "colle-passeggiata-intorno-al-colle": {
@@ -924,6 +979,11 @@
     "cortina-zumeles-val-padeon": {
       "hours": 4,
       "noSunShare": 0.15,
+      "points": 20
+    },
+    "daone-val-danerba": {
+      "hours": 2.7,
+      "noSunShare": 0,
       "points": 20
     },
     "dents-du-midi-champoussin-frachette": {
@@ -1323,6 +1383,11 @@
     },
     "fiemme-varena-spianez": {
       "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fondo-cascata-di-tret": {
+      "hours": 6.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -1936,6 +2001,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lavis-punto-panoramico-zambel": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 11
+    },
     "le-quadre-monte-casale": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -2153,6 +2223,11 @@
     },
     "malga-di-fondo-monte-macaion": {
       "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "mavignola-valchestria": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -3716,6 +3791,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "pieve-tesino-lago-dei-aseni": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pine-giro-del-ceramont": {
+      "hours": 4.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "pinzolo-pra-rodont": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "plazze-di-tret-giro-del-lago": {
       "hours": 7,
       "noSunShare": 0,
@@ -4000,6 +4090,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 8
+    },
+    "rovereto-orme-dinosauri-panoramico": {
+      "hours": 4.7,
+      "noSunShare": 0.06,
+      "points": 17
     },
     "san-martin-vi-goma": {
       "hours": 6.8,
@@ -4344,6 +4439,11 @@
     "tre-cime": {
       "hours": 6,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "tre-ville-val-manez": {
+      "hours": 5.7,
+      "noSunShare": 0,
       "points": 20
     },
     "trecime-bagni-di-san-candido": {
