@@ -5516,19 +5516,39 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-boucle-des-bergers-allauch": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 14
+    },
     "provence-cabredor-les-arcs": {
       "hours": 5.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-calanque-des-eaux-salees": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 18
     },
     "provence-cales-lamanon": {
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
+    "provence-chapelle-saint-jean-villars": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-chapelle-saint-probace-tourves": {
       "hours": 7,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chateau-de-ners-allauch": {
+      "hours": 6.8,
+      "noSunShare": 0,
       "points": 20
     },
     "provence-chateau-de-tourris": {
@@ -5551,6 +5571,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-col-d-anelle-saint-etienne-de-tinee": {
+      "hours": 6.3,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "provence-col-de-coursegoules": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -5565,6 +5590,11 @@
       "hours": 8.3,
       "noSunShare": 0,
       "points": 13
+    },
+    "provence-crepon-rocaledes-saint-mitre": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-dalle-a-empreintes-viens": {
       "hours": 7.9,
@@ -5588,6 +5618,16 @@
     },
     "provence-foret-du-pelenc": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-garagai-de-cagoloup": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "provence-grand-palier-lieuche": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -5621,8 +5661,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-mairise-libre": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-massif-du-defends-eyguieres": {
       "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-chauve-aspremont": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -5651,20 +5701,45 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-notre-dame-de-consolation-jouques": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-ocres-des-blaces": {
       "hours": 7.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-oratoire-de-malivert": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
     },
     "provence-pelenc-moissac": {
       "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },
+    "provence-pie-martin-tourrettes": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pointe-grenier-la-madrague": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 9
+    },
     "provence-pont-des-fees-grimaud": {
       "hours": 7.2,
       "noSunShare": 0,
       "points": 9
+    },
+    "provence-promenade-des-colles-biot": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 16
     },
     "provence-quatre-freres-decouverte": {
       "hours": 8.5,
@@ -5678,6 +5753,16 @@
     },
     "provence-saint-amas-viens": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sentier-botanique-roseliere-sausset": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "provence-sentier-de-la-brague-valbonne": {
+      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -5703,6 +5788,11 @@
     },
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tournairet-granges-de-la-brasque": {
+      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },

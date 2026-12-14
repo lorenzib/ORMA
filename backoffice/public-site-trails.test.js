@@ -755,8 +755,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1472 and 1470 with more walks in Provence & Côte d’Azur:
+    // Randoxygène walks in the Alpes-Maritimes and waymarked routes in the
+    // hills and on the coast of the Bouches-du-Rhône, the Var and the Pays
+    // de Grasse.
+    expect(catalogue).toHaveLength(1472);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1470);
   });
 
   test('requires the artwork the public trail page needs',()=>{

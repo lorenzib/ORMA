@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-jean-villars",
+  "distanceKm": 5,
+  "ascentM": 380,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 414
+    },
+    {
+      "km": 0.4,
+      "elev": 480
+    },
+    {
+      "km": 0.8,
+      "elev": 522
+    },
+    {
+      "km": 1.2,
+      "elev": 587
+    },
+    {
+      "km": 1.6,
+      "elev": 629
+    },
+    {
+      "km": 1.9,
+      "elev": 646
+    },
+    {
+      "km": 2.3,
+      "elev": 730
+    },
+    {
+      "km": 2.7,
+      "elev": 755
+    },
+    {
+      "km": 3,
+      "elev": 741
+    },
+    {
+      "km": 3.4,
+      "elev": 702
+    },
+    {
+      "km": 3.8,
+      "elev": 619
+    },
+    {
+      "km": 4.2,
+      "elev": 562
+    },
+    {
+      "km": 4.6,
+      "elev": 485
+    },
+    {
+      "km": 5,
+      "elev": 418
+    }
+  ]
+}
