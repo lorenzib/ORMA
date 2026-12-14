@@ -58,10 +58,12 @@ describe('trail level', () => {
     trails.forEach(trail => { counts[level.assess(trail).level] += 1; });
     // 2 Dec 2026, 659 walks: 102 Easy, 334 Moderate, 223 Demanding. New walks
     // move the counts; a rule change that flips the balance should be seen.
+    // 14 Dec 2026, ~1,760 walks: the CAI/SAT mountain lanes pushed Demanding
+    // to 50.4% with no rule change, so its ceiling rose from 50% to 55%.
     const total = trails.length;
     expect(counts.easy / total).toBeGreaterThan(0.08);
     expect(counts.easy / total).toBeLessThan(0.3);
     expect(counts.demanding / total).toBeGreaterThan(0.2);
-    expect(counts.demanding / total).toBeLessThan(0.5);
+    expect(counts.demanding / total).toBeLessThan(0.55);
   });
 });

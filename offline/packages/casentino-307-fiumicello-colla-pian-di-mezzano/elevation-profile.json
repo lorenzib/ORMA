@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "casentino-307-fiumicello-colla-pian-di-mezzano",
+  "distanceKm": 7.8,
+  "ascentM": 458,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 616
+    },
+    {
+      "km": 0.6,
+      "elev": 657
+    },
+    {
+      "km": 1.2,
+      "elev": 711
+    },
+    {
+      "km": 1.8,
+      "elev": 803
+    },
+    {
+      "km": 2.4,
+      "elev": 955
+    },
+    {
+      "km": 3,
+      "elev": 961
+    },
+    {
+      "km": 3.6,
+      "elev": 1031
+    },
+    {
+      "km": 4.1,
+      "elev": 1014
+    },
+    {
+      "km": 4.3,
+      "elev": 1033
+    },
+    {
+      "km": 4.7,
+      "elev": 972
+    },
+    {
+      "km": 5.3,
+      "elev": 929
+    },
+    {
+      "km": 5.9,
+      "elev": 876
+    },
+    {
+      "km": 6.5,
+      "elev": 733
+    },
+    {
+      "km": 7,
+      "elev": 677
+    },
+    {
+      "km": 7.6,
+      "elev": 643
+    },
+    {
+      "km": 7.8,
+      "elev": 616
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-129a-vidiciatico-croce-dei-colli",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 364,
+    "highestPointM": 1225,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 44.168133,
+    "lng": 10.86945,
+    "label": "Via Monte Grande in Vidiciatico, by the Fontana d’Affrico, where CAI path 129A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.",
+    "A steep climb of about 360 m in 2 km: go at your dog’s pace.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Vidiciatico past the Fontana d’Affrico up CAI path 129A to the Croce dei Colli": "Da Vidiciatico alla Croce dei Colli per la Fontana d’Affrico, sentiero CAI 129A",
+    "Via Monte Grande in Vidiciatico, by the Fontana d’Affrico, where CAI path 129A starts": "Via Monte Grande a Vidiciatico, presso la Fontana d’Affrico, dove parte il sentiero CAI 129A",
+    "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife.": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici.",
+    "A steep climb of about 360 m in 2 km: go at your dog’s pace.": "Una salita ripida di circa 360 m in 2 km: segui il ritmo del cane."
+  }
+}

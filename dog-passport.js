@@ -448,7 +448,7 @@
         '<span class="jp-when">' + esc(when + times) + '</span>' +
       '</a>';
     }).join('');
-    stamps += '<a class="jp-stamp jp-next" href="browse-trails.html">' +
+    stamps += '<a class="jp-stamp jp-next" href="walk.html">' +
       '<span class="jp-ring" aria-hidden="true">+</span>' +
       '<span class="jp-when">' + esc(t('journal.passport.next')) + '</span></a>';
 

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-frebouge-pas-entre-deux-sauts",
+  "distanceKm": 9.4,
+  "ascentM": 600,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1690
+    },
+    {
+      "km": 0.7,
+      "elev": 1814
+    },
+    {
+      "km": 1.4,
+      "elev": 1880
+    },
+    {
+      "km": 2.2,
+      "elev": 1979
+    },
+    {
+      "km": 2.9,
+      "elev": 2065
+    },
+    {
+      "km": 3.6,
+      "elev": 2131
+    },
+    {
+      "km": 4.3,
+      "elev": 2199
+    },
+    {
+      "km": 4.7,
+      "elev": 2290
+    },
+    {
+      "km": 4.9,
+      "elev": 2248
+    },
+    {
+      "km": 5.6,
+      "elev": 2141
+    },
+    {
+      "km": 6.3,
+      "elev": 2090
+    },
+    {
+      "km": 7.1,
+      "elev": 2000
+    },
+    {
+      "km": 7.8,
+      "elev": 1918
+    },
+    {
+      "km": 8.5,
+      "elev": 1869
+    },
+    {
+      "km": 9.2,
+      "elev": 1717
+    },
+    {
+      "km": 9.4,
+      "elev": 1690
+    }
+  ]
+}

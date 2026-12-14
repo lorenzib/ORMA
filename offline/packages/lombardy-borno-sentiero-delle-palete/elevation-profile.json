@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-borno-sentiero-delle-palete",
+  "distanceKm": 4.6,
+  "ascentM": 277,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 886
+    },
+    {
+      "km": 0.4,
+      "elev": 923
+    },
+    {
+      "km": 0.7,
+      "elev": 966
+    },
+    {
+      "km": 1.1,
+      "elev": 1016
+    },
+    {
+      "km": 1.2,
+      "elev": 1031
+    },
+    {
+      "km": 1.4,
+      "elev": 966
+    },
+    {
+      "km": 1.8,
+      "elev": 996
+    },
+    {
+      "km": 2.1,
+      "elev": 985
+    },
+    {
+      "km": 2.5,
+      "elev": 942
+    },
+    {
+      "km": 2.8,
+      "elev": 1009
+    },
+    {
+      "km": 3.1,
+      "elev": 1021
+    },
+    {
+      "km": 3.4,
+      "elev": 958
+    },
+    {
+      "km": 3.8,
+      "elev": 921
+    },
+    {
+      "km": 4.1,
+      "elev": 881
+    },
+    {
+      "km": 4.2,
+      "elev": 861
+    },
+    {
+      "km": 4.5,
+      "elev": 881
+    },
+    {
+      "km": 4.6,
+      "elev": 886
+    }
+  ]
+}
