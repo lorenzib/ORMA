@@ -139393,6 +139393,207 @@
       ],
       startPoint: { lat: 46.760244, lng: 7.301746, label: "The Zumholz, Guggersbachbrücke stop" },
       desc: "An easy, shady walk up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back; good all year. 4.5 km, about 1 h 30."
+    },
+    'grindelwald-bussalp-bort': {
+      // Hand audit: 11 December 2026, verified on arrival (Grindelwald, Haslital, Mürren, Wengen and Lauterbrunnen tourist boards on Outdooractive, queue rows 87–93, screened 11 December 2026; Bern dog law Art. 7, the Obwalden forest lead rule (Lungern) and the commune rules of Grindelwald, Innertkirchen and Hasliberg).
+      // Grindelwald Tourismus on Outdooractive: “Bussalp - Bort Nr. 13”, drawn there and back on 53 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // One way on the page (Bussalp to Bort, 6.9 km, 116 m up, 350 m down, 1:55 h, Mittel, T1), built there and back on the same path under the owner’s one-way rule (1 Dec 2026): 13.8 km, 466 m up and down, time measured 4:43 (DIN 33466, EU-DEM 25 m: 13.66 km, 490 m up and down, 1,572–1,802 m). Drawn 13.69 km there and back, guide on the line 100%, line on the guide 100%. The start is the Bussalp terminus of the Grindelwald bus (and the end of the Bussalp mountain road); the turning point Bort is the middle station of the First gondola, a landmark only: the walk rides no lift. A high balcony path on gravel alp roads and forest paths through meadows, alp huts and spruce woods, below the Faulhorn: a nature walk. The board also publishes the same line as a prepared winter path (Bussalp - Rasthysi - Bort Nr. 56, OA 34078324, 6.8 km): not built separately (duplicate). Commune: Grindelwald (Polizeireglement 2016 art. 29–30: no general lead rule). Roads: no tertiary or bigger road; lanes about 11% (the Bussalpstrasse at the start and short asphalt service roads by Nodhalten and Bort); the board counts 1.7 km of asphalt one way, mostly asphalt alp tracks. OSM: no T2. Protected areas (geo.admin.ch, line checked every 50 m and against the zone outline): about 135 m each way crosses the communal wildlife rest zone Grindelwald Spilmatten-Reetihorn (no. 1.0, access ban 1 December–20 April, Grindelwald Baureglement, decree not read; the board routes its prepared winter path Nr. 56 the same way); the Riedisegg dry meadow (federal inventory, no dog rule) beside the path; no federal hunting reserve, moor or BLN area. Board months January to December. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bussalp – Rasthysi – Bort",
+      distance: 13.8,
+      elevation: 466,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Grindelwald Tourismus publishes this walk one way on Outdooractive, from the Bussalp to Bort (6.9 km, 116 m up and 350 m down, 1 h 55). ORMA walks it there and back on the same path: 13.8 km with 466 m up and 466 m down. The time, about 4 h 45, is measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bussalp terminus of the Grindelwald bus, by the Berggasthof Bussalp (bus from Grindelwald station; the Bussalp is also reached by the narrow mountain road from Grindelwald).",
+        "sequence": "From the Bussalp follow the signs for Bort along the balcony path over Holzmatten, through woods and meadows, to the small Rasthysi inn. A climb through a shady stretch of forest brings you to Nodhalten, where the path leaves the partly asphalted mountain road; from there it runs fairly level to Bort, the middle station of the First gondola. At Bort turn round and walk back the same way to the Bussalp.",
+        "switches": "From the Bussalp over Holzmatten to the Rasthysi; up through the forest to Nodhalten; level on to Bort; back the same way.",
+        "sources": [
+          {
+            "label": "Grindelwald Tourismus, Bussalp - Bort Nr. 13",
+            "url": "https://www.outdooractive.com/de/r/23431789",
+            "authority": "Grindelwald Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the balcony path between the Bussalp and Bort above Grindelwald, with the Eiger or the Wetterhorn behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.9 km from The Bussalp bus terminus, as Grindelwald Tourismus on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 53 OSM ways along the published line out and back, 13.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Bussalp bus terminus, along the balcony path over Holzmatten and the Rasthysi to Nodhalten and on to Bort, then back the same way, as Grindelwald Tourismus describes its walk no. 13.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.9 km, 116 m up and 350 m down, 1 h 55 (Grindelwald Tourismus on Outdooractive). There and back on the same path: 13.8 km with 466 m up and 466 m down, between 1,552 m and 1,799 m; about 4 h 45 measured by ORMA (DIN 33466), since the board times the path one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Grindelwald Tourismus, “Bussalp - Bort Nr. 13”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Einwohnergemeinde Grindelwald, Polizeireglement (in force 1 January 2016, amended 30 November 2018), Art. 29 para. 2: dogs under constant supervision; Art. 30: a lead only where the council or the cantonal vet orders it (no standing lead zone on this walk); read 11 December 2026; https://www.gemeinde-grindelwald.ch/wp-content/uploads/2020/06/Polizeireglement_2016.pdf",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked every 50 m and against the zone outline: about 135 m each way in the communal wildlife rest zone Grindelwald Spilmatten-Reetihorn (no. 1.0, access ban 1 December–20 April, Grindelwald Baureglement 2001); the Riedisegg dry meadow (federal inventory, no dog rule); no federal hunting reserve, moor, BLN or UNESCO area",
+          "OpenStreetMap ways along the board’s line (53 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows graze the Bussalp and the alps towards Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly","Part of the way follows alp roads used by farm vehicles and the occasional car: keep your dog close there","From 1 December to 20 April the path crosses the edge of the Spilmatten-Reetihorn wildlife rest zone for about 135 m: stay on the marked path and keep your dog on a lead there"],
+      terrainType: "Alp roads and forest paths",
+      shadeDescription: "Mostly open: alp meadows with short stretches of spruce forest, the longest on the climb to Nodhalten.",
+      terrainDescription: "Mostly broad gravel and asphalt alp roads with stretches of forest and meadow path, at 1,550 to 1,800 m; gentle ups and downs with one short climb through the forest before Nodhalten.",
+      waterDescription: "Inns at the Bussalp, at the Rasthysi halfway and at Bort; no reliable stream on the path. Bring water and a bowl.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Bussalp: 13.8 km there and back with 466 m of climb, about 4 h 45. The Rasthysi halfway makes a good break; shorten the walk by turning round there.",
+      sourceLinks: [
+        { label: "Grindelwald Tourismus, Bussalp - Bort Nr. 13", url: "https://www.outdooractive.com/de/r/23431789" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.65051, lng: 7.990593, label: "The Bussalp bus terminus" },
+      desc: "An easy high balcony path between 1,550 and 1,800 m from the Bussalp to Bort and back, past alp huts and the Rasthysi inn, with the Eiger, the Wetterhorn and the Schreckhorn across the valley. 13.8 km there and back, about 4 h 45."
+    },
+    'haslital-bruenig-halgenfluh-hohfluh': {
+      // Hand audit: 11 December 2026, verified on arrival (Grindelwald, Haslital, Mürren, Wengen and Lauterbrunnen tourist boards on Outdooractive, queue rows 87–93, screened 11 December 2026; Bern dog law Art. 7, the Obwalden forest lead rule (Lungern) and the commune rules of Grindelwald, Innertkirchen and Hasliberg).
+      // Haslital Tourismus on Outdooractive: “Vom Brünigpass über die Halgenfluh nach Hohfluh”, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it: 10.4 km, 570 m up and down, 3:25 h, Mittel. Drawn 10.44 km on OSM, guide on the line 100%, line on the guide 100%, clean loop (8% walked twice). From the Brünig-Hasliberg station by Büel and the Feldmooswald up to the sunny terrace above the Halgenfluh, down by the Birchegg to Hohfluh and back through the Gallenblatten and Soli meadows (regional cultural-landscape awards 2009 and 2014) to the pass: forest, meadow and pasture, with one short passage through the hamlet of Hohfluh: a nature walk. Communes (geo.admin.ch, every 100 m): Meiringen BE at the station (0–0.35 km and the last 150 m), Lungern OW from 0.35 to 3.9 km (the Feldmooswald up to the Halgenfluh) and from 9.4 to 10.3 km (back to the pass), Hasliberg BE between (no dog or police regulation in Hasliberg’s list; Meiringen’s list could not be opened). Obwalden: lead in and along all forests (canton press release of 17 Nov 2022; the rule sits in each commune’s Hundeverordnung, Lungern’s not found online, so marked unconfirmed) and all year in cantonal nature zones; the dog line asks for a lead on the whole Obwalden part. Roads: the Brünig pass road crossed at the start (about 10 m); lanes about 30% (the Panoramaweg service road, farm lanes and Hohfluh). OSM: 230 m T2, caution line. Protected areas (geo.admin.ch, every 50 m): about 1 km in the communal wildlife rest zone Hasliberg Gibel (no. 18.0, Hasliberg Baureglement 2010: access ban for lift users during lift opening hours, no dog rule; walkers on the marked path are not lift users), the Staldi dry meadow (federal inventory, no dog rule); no federal hunting reserve, moor or BLN area. Board months May to October. Map picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Brünig – Halgenfluh – Hohfluh",
+      distance: 10.4,
+      elevation: 570,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as Haslital Tourismus draws it: up by the Feldmooswald to the Halgenfluh, down to Hohfluh and back by Gallenblatten and Soli to the Brünig pass.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Brünig-Hasliberg station on the Brünig pass (Zentralbahn trains from Meiringen and Lucerne, PostBus to the Hasliberg; car parks at the pass).",
+        "sequence": "From the station cross the pass road and follow the signs by Büel and through the Feldmooswald up to the sunny terrace above the Halgenfluh, with views over the Hasliberg to Meiringen, the Rosenlaui and the Grimsel. Go on through forest and over pasture down to the Birchegg and the hamlet of Hohfluh. From Hohfluh the way back to the Brünig pass crosses the flower meadows of Gallenblatten and Soli, clearings like islands in the forest, and returns to the station.",
+        "switches": "From Brünig-Hasliberg station across the pass road; by Büel and the Feldmooswald up to the Halgenfluh terrace; down by the Birchegg to Hohfluh; back by Gallenblatten and Soli to the pass.",
+        "sources": [
+          {
+            "label": "Haslital Tourismus, Vom Brünigpass über die Halgenfluh nach Hohfluh",
+            "url": "https://www.outdooractive.com/de/r/59580385",
+            "authority": "Haslital Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the Halgenfluh terrace above Hohfluh, or of the Gallenblatten or Soli meadows on the Hasliberg): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.4 km from Brünig-Hasliberg station, as Haslital Tourismus on Outdooractive publishes it; the stored line is drawn on 38 OSM ways along the published line, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Brünig-Hasliberg station on the pass, up by Büel and the Feldmooswald to the Halgenfluh terrace, down to Hohfluh and back by Gallenblatten and Soli to the pass, as Haslital Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.4 km, 570 m up and down, 3:25 h, between 967 m and 1,343 m (Haslital Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Haslital Tourismus, “Vom Brünigpass über die Halgenfluh nach Hohfluh”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Canton of Obwalden, Amt für Wald und Landschaft, press release of 17 November 2022 (“Zum Schutz der Wildtiere – Hunde müssen an die Leine”): “In den Naturschutzzonen gilt die Leinenpflicht für Hunde ganzjährig” and “Zudem gilt in Obwalden – mit Ausnahme der Gemeinde Alpnach – in und entlang von allen Wäldern eine Leinenpflicht”; the rule is set in each commune’s Hundeverordnung, and Lungern’s could not be found online (source unconfirmed, lead line kept); https://www.ow.ch/_doc/315484",
+          "Commune rules read on 11 December 2026 with no lead rule: Innertkirchen (no dog or police regulation in its list, https://www.innertkirchen.ch/reglemente) and Hasliberg (none in its list, https://www.hasliberg.ch/reglemente); Meiringen’s list (https://www.meiringen.ch/formulare-reglemente) loads by script and could not be read",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked every 50 m: about 1 km in the communal wildlife rest zone Hasliberg Gibel (no. 18.0, Hasliberg Baureglement 2010: “Zutrittsverbot für Bahnbenützer” during lift opening hours, no dog rule); the Staldi dry meadow (federal inventory, no dog rule); no federal hunting reserve, moor, BLN or UNESCO area",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts by crossing the Brünig pass road, a busy main road: lead on and cross with care","The first 4 km and the last kilometre are in the canton of Obwalden (Lungern): lead on in and along the forest there, all year","About 230 m of the path is graded T2 (mountain hiking) on OpenStreetMap: sure footing needed, and keep your dog close","Cows graze the pastures above Hohfluh in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly","The short stretch through Hohfluh is on village lanes: keep your dog close"],
+      terrainType: "Forest and meadow paths",
+      shadeDescription: "About half in forest (the Feldmooswald and the woods round Gallenblatten and Soli); the Halgenfluh terrace and the meadows are open and sunny.",
+      terrainDescription: "Forest paths, gravel forest roads and meadow paths between about 970 and 1,340 m, with some farm lanes and a short stretch through Hohfluh; one steeper path of about 230 m.",
+      waterDescription: "Restaurants at the Brünig pass and in Hohfluh (Restaurant Bären); fountains in Hohfluh. Bring water and a bowl for the forest stretches.",
+      dogNotes: "Keep your dog on a lead on the Obwalden side of the walk, all year: from the Brünig pass through the Feldmooswald to the Halgenfluh (about the first 4 km) and on the last kilometre back to the pass. Obwalden asks for a lead in and along all forests and in its nature zones. On the Bern side, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Brünig-Hasliberg station: 10.4 km with 570 m of climb, about 3 h 25. Come in June for the orchids in the Gallenblatten and Soli meadows.",
+      sourceLinks: [
+        { label: "Haslital Tourismus, Vom Brünigpass über die Halgenfluh nach Hohfluh", url: "https://www.outdooractive.com/de/r/59580385" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.757703, lng: 8.138554, label: "Brünig-Hasliberg station" },
+      desc: "A varied loop from the Brünig pass through mixed forest to the sunny Halgenfluh terrace, down to Hohfluh and back through the orchid meadows of Gallenblatten and Soli. 10.4 km, 570 m of climb, about 3 h 25."
+    },
+    'haslital-innertkirchen-urbachtal-loibalp': {
+      // Hand audit: 11 December 2026, verified on arrival (Grindelwald, Haslital, Mürren, Wengen and Lauterbrunnen tourist boards on Outdooractive, queue rows 87–93, screened 11 December 2026; Bern dog law Art. 7, the Obwalden forest lead rule (Lungern) and the commune rules of Grindelwald, Innertkirchen and Hasliberg).
+      // Haslital Tourismus on Outdooractive: “Urbachtal für Geniesser”, drawn on 62 OSM ways along its published line (data/board-line-routes.geojson).
+      // A loop as the board draws it, with the stretch between Unterstock and the Loibalp walked both ways as the page says (“Auf gleicher Route geht es zunächst nach Unterstock zurück”): 9.1 km, 620 m up and down, 3:30 h, Mittel. Drawn 9.41 km on 62 OSM ways (3% over), guide on the line 100%, line on the guide 99%, 9% walked twice, with the Loibalp turn declared as the board’s own side trip. From Innertkirchen up a steep, rocky forest mountain path (also signed as a barefoot path) to the terrace of Syteli and the hamlet of Unterstock (regional cultural-landscape award 2017), on a lane and a forest path along the flank of the Loibstock to the Loibalp, back to Unterstock, down to the Urbachwasser and partly on the valley lane back to Innertkirchen: a nature walk. Commune: Innertkirchen (no dog or police regulation in its list). Roads: about 40 m on tertiary or bigger roads (crossings in Innertkirchen); lanes about 41% (the Understock and Pfengli lanes up the valley and village lanes in Innertkirchen), under half. OSM: no sac_scale on the forest path; the board calls it a mountain path (Bergwanderweg), so it gets a caution line. Protected areas (geo.admin.ch, every 50 m): about 2.9 km in BLN 1507 Berner Hochalpen und Aletsch-Bietschhorn-Gebiet (no dog rule); no federal hunting reserve, wildlife rest zone, moor or UNESCO core area on the line. Board months May to November. Map picture.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Innertkirchen – Unterstock – Loibalp",
+      distance: 9.4,
+      elevation: 620,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "One loop, as Haslital Tourismus draws it, with the stretch between Unterstock and the Loibalp walked out and back on the same path, as the page says.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Innertkirchen Kraftwerk station (Meiringen–Innertkirchen railway, PostBus from Meiringen; car parks in the village).",
+        "sequence": "From Innertkirchen follow the signs for Unterstock: the mountain path climbs a steep, rocky slope in the forest (it is also signed as a barefoot path) to the open terrace of Syteli and the hamlet of Unterstock, with views to the Engelhörner, the Hasliberg and the Grimsel. From Unterstock take the lane and then a good forest path gently up the flank of the Loibstock to the Loibalp, looking into the Urbachtal. Come back the same way to Unterstock, then go down to the Urbachwasser and back to Innertkirchen, partly on the valley lane.",
+        "switches": "From Innertkirchen up the forest mountain path to Syteli and Unterstock; on to the Loibalp and back to Unterstock; down to the Urbachwasser and back to Innertkirchen.",
+        "sources": [
+          {
+            "label": "Haslital Tourismus, Urbachtal für Geniesser",
+            "url": "https://www.outdooractive.com/de/r/59415797",
+            "authority": "Haslital Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-11"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-11',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the meadow terrace of Unterstock or the path to the Loibalp above the Urbachtal): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.1 km from Innertkirchen Kraftwerk station, as Haslital Tourismus on Outdooractive publishes it; the stored line is drawn on 62 OSM ways along the published line, 9.4 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From Innertkirchen, up the forest mountain path to Unterstock, on to the Loibalp and back to Unterstock, then down to the Urbachwasser and back to the village, as Haslital Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.1 km, 620 m up and down, 3:30 h, between 633 m and 1,230 m (Haslital Tourismus on Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Haslital Tourismus, “Urbachtal für Geniesser”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; https://www.belex.sites.be.ch/app/de/texts_of_law/916.31",
+          "Commune rules read on 11 December 2026 with no lead rule: Innertkirchen (no dog or police regulation in its list, https://www.innertkirchen.ch/reglemente) and Hasliberg (none in its list, https://www.hasliberg.ch/reglemente); Meiringen’s list (https://www.meiringen.ch/formulare-reglemente) loads by script and could not be read",
+          "geo.admin.ch (Swiss federal geoportal), 11 December 2026, line checked every 50 m: about 2.9 km in BLN 1507 Berner Hochalpen und Aletsch-Bietschhorn-Gebiet (federal landscape inventory, no dog rule); no federal hunting reserve, wildlife rest zone, moor or UNESCO World Heritage core area on the line",
+          "OpenStreetMap ways along the board’s line (62 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-11'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb from Innertkirchen to Unterstock is a mountain path (white-red-white) up a steep, rocky slope in the forest: sure footing needed, and keep your dog close","Cows graze round Unterstock and the Loibalp in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly","Parts of the way, up to Unterstock and back along the valley, are on narrow paved lanes with some traffic: keep your dog close","Keep your dog out of the Urbachwasser when the water is high: the stream is fed by glaciers and can rise quickly"],
+      terrainType: "Mountain and forest paths, quiet lanes",
+      shadeDescription: "More than half in forest, including the steep climb out of Innertkirchen; the terrace of Unterstock and the Loibalp are open.",
+      terrainDescription: "A steep, rocky mountain path in the forest at the start, then meadow and forest paths and quiet paved lanes between about 630 and 1,230 m; the way back runs partly on the Urbachtal valley lane.",
+      waterDescription: "The Urbachwasser runs beside the way back to Innertkirchen, and there are small ponds at Unterstock; fire pits at Unterstock and by the Urbachwasser. Bring water for the climb.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start in Innertkirchen: 9.1 km with 620 m of climb, about 3 h 30. The steep forest climb comes first; take it slowly on a hot day and rest on the terrace of Unterstock.",
+      sourceLinks: [
+        { label: "Haslital Tourismus, Urbachtal für Geniesser", url: "https://www.outdooractive.com/de/r/59415797" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.64,"note":"From Unterstock up to the Loibalp and back the same way to Unterstock, as the board’s own line and text go (“Auf gleicher Route geht es zunächst nach Unterstock zurück”)."}],
+      startPoint: { lat: 46.702277, lng: 8.232528, label: "Innertkirchen Kraftwerk station" },
+      desc: "A loop from Innertkirchen up a steep forest path to the meadow terrace of Unterstock, with its dry-stone walls, boulders and fruit trees, and on to the Loibalp above the Urbachtal. 9.1 km, 620 m of climb, about 3 h 30."
     }
   };
 

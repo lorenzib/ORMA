@@ -755,8 +755,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    expect(catalogue).toHaveLength(1454);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1452);
+    // Then 1457 and 1455 with three walks in the Bernese Oberland: the
+    // Bussalp above Grindelwald, the Brünig pass and Hohfluh, and
+    // Unterstock above Innertkirchen (all with the map picture until a
+    // photo comes).
+    expect(catalogue).toHaveLength(1457);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1455);
   });
 
   test('requires the artwork the public trail page needs',()=>{

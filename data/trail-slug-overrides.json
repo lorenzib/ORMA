@@ -6683,6 +6683,21 @@
       "name": "Through the Sense floodplain at Guggersbach to the Dütschbach waterfall",
       "slug": "guggersbach-sense-floodplain-and-duetschbach-falls",
       "gloss": "a walk from the Guggersbach bridge up the wild Sense through floodplain woods with beaver ponds and boardwalks to the 13 m Dütschbach waterfall, and back by the Füllmattli campsite"
+    },
+    "grindelwald-bussalp-bort": {
+      "name": "From the Bussalp to Bort above Grindelwald and back",
+      "slug": "bussalp-to-bort-and-back-grindelwald",
+      "gloss": "a there-and-back balcony walk from the Bussalp above Grindelwald over alp meadows and through spruce woods to Bort, facing the Eiger, the Wetterhorn and the Schreckhorn"
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "name": "From the Brünig pass over the Halgenfluh to Hohfluh and back",
+      "slug": "bruenig-pass-halgenfluh-hohfluh-loop",
+      "gloss": "a loop from the Brünig pass through forest and flower meadows to the sunny Halgenfluh terrace and the hamlet of Hohfluh, with wide views over the Hasliberg and the Haslital"
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "name": "From Innertkirchen up to Unterstock and the Loibalp above the Urbachtal",
+      "slug": "innertkirchen-unterstock-loibalp-loop",
+      "gloss": "a loop from Innertkirchen up a forest mountain path to the hamlet of Unterstock and on to the Loibalp, looking into the wild Urbachtal below the Engelhörner"
     }
   }
 }

@@ -2224,6 +2224,12 @@
       ],
       "highPoint": 790
     },
+    "grindelwald-bussalp-bort": {
+      "regions": [
+        "CH-1242"
+      ],
+      "highPoint": 1807
+    },
     "hall-wattens-baumkirchner-tal": {
       "regions": [
         "AT-07-04",
@@ -2271,6 +2277,20 @@
         "AT-07-04-01"
       ],
       "highPoint": 1505
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "regions": [
+        "CH-1241",
+        "CH-1244",
+        "CH-2123"
+      ],
+      "highPoint": 1366
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "regions": [
+        "CH-1245"
+      ],
+      "highPoint": 1229
     },
     "hausham-huberspitz-gindelalm": {
       "regions": [

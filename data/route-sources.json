@@ -11441,6 +11441,30 @@
       "quote": "Leicht · Strecke 4,5 km · Dauer 1:30 h · Aufstieg 82 hm · Abstieg 82 hm · Höchster Punkt 840 m · Tiefster Punkt 765 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "grindelwald-bussalp-bort": {
+      "url": "https://www.outdooractive.com/de/r/23431789",
+      "publisher": "Grindelwald Tourismus (the tourist board of Grindelwald, Jungfrau Region, on Outdooractive)",
+      "name": "Bussalp - Bort Nr. 13",
+      "quote": "Mittel · T1 · Strecke 6,9 km · Dauer 1:55 h · Aufstieg 116 hm · Abstieg 350 hm · Höchster Punkt 1.799 m · Tiefster Punkt 1.552 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "url": "https://www.outdooractive.com/de/r/59580385",
+      "publisher": "Haslital Tourismus (the tourist board of Meiringen, Hasliberg, Innertkirchen and Guttannen, on Outdooractive)",
+      "name": "Vom Brünigpass über die Halgenfluh nach Hohfluh",
+      "quote": "Mittel · Strecke 10,4 km · Dauer 3:25 h · Aufstieg 570 hm · Abstieg 570 hm · Höchster Punkt 1.343 m · Tiefster Punkt 967 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "url": "https://www.outdooractive.com/de/r/59415797",
+      "publisher": "Haslital Tourismus (the tourist board of Meiringen, Hasliberg, Innertkirchen and Guttannen, on Outdooractive)",
+      "name": "Urbachtal für Geniesser",
+      "quote": "Mittel · Strecke 9,1 km · Dauer 3:30 h · Aufstieg 620 hm · Abstieg 620 hm · Höchster Punkt 1.230 m · Tiefster Punkt 633 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T23:30:00.000Z"
     }
   }
 }

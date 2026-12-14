@@ -1841,6 +1841,11 @@
       "noSunShare": 0.07,
       "points": 14
     },
+    "grindelwald-bussalp-bort": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "hall-wattens-baumkirchner-tal": {
       "hours": 5.7,
       "noSunShare": 0.05,
@@ -1874,6 +1879,16 @@
     "hall-wattens-walderalm-krokus": {
       "hours": 7.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "haslital-bruenig-halgenfluh-hohfluh": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "haslital-innertkirchen-urbachtal-loibalp": {
+      "hours": 1.7,
+      "noSunShare": 0.05,
       "points": 20
     },
     "hausham-huberspitz-gindelalm": {

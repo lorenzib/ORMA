@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grindelwald-bussalp-bort",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.8,
+    "ascentM": 466,
+    "highestPointM": 1807,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 46.65051,
+    "lng": 7.990593,
+    "label": "The Bussalp bus terminus"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the Bussalp and the alps towards Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.",
+    "Part of the way follows alp roads used by farm vehicles and the occasional car: keep your dog close there.",
+    "From 1 December to 20 April the path crosses the edge of the Spilmatten-Reetihorn wildlife rest zone for about 135 m: stay on the marked path and keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Bussalp to Bort above Grindelwald and back": "Dalla Bussalp a Bort sopra Grindelwald e ritorno",
+    "The Bussalp bus terminus": "Il capolinea dell’autobus alla Bussalp",
+    "Cows graze the Bussalp and the alps towards Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.": "D’estate le mucche pascolano sulla Bussalp e sugli alpeggi verso Bort: tieni il cane al guinzaglio sui pascoli con il bestiame, come chiede la legge bernese, e aggira le mandrie con calma.",
+    "Part of the way follows alp roads used by farm vehicles and the occasional car: keep your dog close there.": "Parte del percorso segue strade d’alpeggio usate da mezzi agricoli e da qualche auto: lì tieni il cane vicino.",
+    "From 1 December to 20 April the path crosses the edge of the Spilmatten-Reetihorn wildlife rest zone for about 135 m: stay on the marked path and keep your dog on a lead there.": "Dal 1° dicembre al 20 aprile il sentiero attraversa per circa 135 m il margine della zona di tranquillità per la fauna Spilmatten-Reetihorn: resta sul sentiero segnato e lì tieni il cane al guinzaglio."
+  }
+}

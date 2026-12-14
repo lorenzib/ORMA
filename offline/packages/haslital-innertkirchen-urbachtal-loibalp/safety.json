@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haslital-innertkirchen-urbachtal-loibalp",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 620,
+    "highestPointM": 1229,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 46.702277,
+    "lng": 8.232528,
+    "label": "Innertkirchen Kraftwerk station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb from Innertkirchen to Unterstock is a mountain path (white-red-white) up a steep, rocky slope in the forest: sure footing needed, and keep your dog close.",
+    "Cows graze round Unterstock and the Loibalp in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.",
+    "Parts of the way, up to Unterstock and back along the valley, are on narrow paved lanes with some traffic: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Innertkirchen up to Unterstock and the Loibalp above the Urbachtal": "Da Innertkirchen a Unterstock e all’alpe Loibalp sopra l’Urbachtal",
+    "Innertkirchen Kraftwerk station": "La stazione di Innertkirchen Kraftwerk",
+    "The climb from Innertkirchen to Unterstock is a mountain path (white-red-white) up a steep, rocky slope in the forest: sure footing needed, and keep your dog close.": "La salita da Innertkirchen a Unterstock è un sentiero di montagna (bianco-rosso-bianco) su un ripido pendio roccioso nel bosco: serve passo sicuro, e tieni il cane vicino.",
+    "Cows graze round Unterstock and the Loibalp in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.": "D’estate le mucche pascolano intorno a Unterstock e all’alpe Loibalp: tieni il cane al guinzaglio sui pascoli con il bestiame, come chiede la legge bernese, e aggira le mandrie con calma.",
+    "Parts of the way, up to Unterstock and back along the valley, are on narrow paved lanes with some traffic: keep your dog close.": "Alcuni tratti, verso Unterstock e lungo la valle al ritorno, sono su strette stradine asfaltate con un po’ di traffico: tieni il cane vicino."
+  }
+}

@@ -5971,6 +5971,21 @@
       }
     },
     {
+      "id": "grindelwald-bussalp-bort",
+      "approvedReviewId": "orma-route-map-grindelwald-bussalp-bort",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/grindelwald-bussalp-bort-route-map.jpg",
+        "heroImage": "images/trails/grindelwald-bussalp-bort-route-map.jpg",
+        "imageAlt": "Route map of From the Bussalp to Bort above Grindelwald and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "hall-wattens-baumkirchner-tal",
       "approvedReviewId": "commons-hall-wattens-baumkirchner-tal-on-route",
       "approvedAt": "2026-12-02T20:00:00.000Z",
@@ -6070,6 +6085,36 @@
         "imageIcon": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
         "heroImage": "images/trails/hall-wattens-walderalm-krokus-route-map.jpg",
         "imageAlt": "Route map of Up to the Walderalm from St. Michael in Gnadenwald: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "haslital-bruenig-halgenfluh-hohfluh",
+      "approvedReviewId": "orma-route-map-haslital-bruenig-halgenfluh-hohfluh",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haslital-bruenig-halgenfluh-hohfluh-route-map.jpg",
+        "heroImage": "images/trails/haslital-bruenig-halgenfluh-hohfluh-route-map.jpg",
+        "imageAlt": "Route map of From the Brünig pass over the Halgenfluh to Hohfluh and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "haslital-innertkirchen-urbachtal-loibalp",
+      "approvedReviewId": "orma-route-map-haslital-innertkirchen-urbachtal-loibalp",
+      "approvedAt": "2026-12-11T23:30:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/haslital-innertkirchen-urbachtal-loibalp-route-map.jpg",
+        "heroImage": "images/trails/haslital-innertkirchen-urbachtal-loibalp-route-map.jpg",
+        "imageAlt": "Route map of From Innertkirchen up to Unterstock and the Loibalp above the Urbachtal: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
