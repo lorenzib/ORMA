@@ -31,7 +31,7 @@ describe('the app You tab', () => {
     expect(hub).not.toBeNull();
     expect(document.body.classList.contains('app-you-hub')).toBe(true);
     expect(hub.querySelector('.app-you-dogname').textContent).toBe('Add your dog');
-    expect(hub.querySelector('.app-you-edit').getAttribute('href')).toBe('/onboarding.html');
+    expect(hub.querySelector('.app-you-edit').getAttribute('href')).toBe('/?dog=1');
     expect(hub.querySelector('.app-you-tiles')).toBeNull();
     expect(hub.querySelector('.app-you-walk')).toBeNull();
     const signIn = [...hub.querySelectorAll('.app-you-link')].pop();

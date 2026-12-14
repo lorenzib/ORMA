@@ -22,6 +22,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write          # the helper opens one reminder issue when it cannot open the PR
 
 concurrency:
   group: orma-free-seal-checks
@@ -54,9 +55,16 @@ jobs:
             npm run backoffice:free-checks -- --budget-minutes=110
           fi
 
+      # Actions may not open pull requests in this repository (owner, 30 Nov
+      # 2026), so the PR is opened with the ORMA_PR_TOKEN secret through the
+      # shared helper, as the POI refresh does. Until 14 December this step
+      # called `gh pr create` itself and the run failed every Monday after the
+      # branch was pushed. Without a working token the helper opens one
+      # reminder issue and the run passes.
       - name: Open a pull request with the results
         env:
           GH_TOKEN: ${{ github.token }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
         run: |
           git config user.name "dolopaws-bot"
           git config user.email "actions@github.com"
@@ -75,6 +83,9 @@ jobs:
           git checkout -b "$branch"
           git commit -m "Refresh the free seal checks"
           git push origin "$branch"
-          gh pr create --base "${GITHUB_REF_NAME}" --head "$branch" \
-            --title "Refresh the free seal checks" \
-            --body "Weekly free measurements for every trail: municipalities on the line, Natura 2000 sites, line length against the recorded official distance, and photo location. No model call was made. Opened automatically because main requires a reviewed pull request."
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "Refresh the free seal checks" "Weekly free measurements for every trail: municipalities on the line, Natura 2000 sites, line length against the recorded official distance, and photo location. No model call was made. Opened automatically because main requires a reviewed pull request.")"
+          if [ -n "$pr" ]; then
+            echo "Opened pull request #${pr}."
+          else
+            echo "The branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
+          fi
