@@ -6834,14 +6834,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "lombardy-piano-delle-alpi-rifugio-prabello": {
-      "url": "https://www.openstreetmap.org/relation/16674225",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
-      "name": "Piano delle Alpi – Rifugio Prabello",
-      "quote": "OpenStreetMap hiking route 16674225 · ref 941 · to Rif. Prabello · source survey:CAI · RPE/REI code DCOA9410 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "lombardy-ponna-superiore-bolla-del-tellero": {
       "url": "https://www.openstreetmap.org/relation/18752522",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",

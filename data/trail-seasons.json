@@ -5889,18 +5889,6 @@
         "highPoint": 1313
       }
     },
-    "lombardy-piano-delle-alpi-rifugio-prabello": {
-      "highPoint": 1216,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1216
-      }
-    },
     "lombardy-pigra-alpe-di-colonno": {
       "highPoint": 1372,
       "snow": {

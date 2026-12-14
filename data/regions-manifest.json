@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T23:03:15.484Z",
+  "generatedAt": "2026-12-14T10:24:37.032Z",
   "regions": {
     "dolomites": {
       "trailCount": 486,
@@ -615,8 +615,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 83,
-      "trails": "data/regions/lombardy-trails.js?v=3ce56fb07a58",
+      "trailCount": 82,
+      "trails": "data/regions/lombardy-trails.js?v=26366bec86aa",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=d1c25e423324",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=54bbab5636a2",
@@ -671,7 +671,6 @@
         "valtellina-val-di-rezzalo-san-bernardo": "data/trail-details/valtellina-val-di-rezzalo-san-bernardo.js?v=a128325a8d22",
         "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima": "data/trail-details/lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima.js?v=ca4aa87d7aa7",
         "lombardy-pianella-bocchetta-d-orimento": "data/trail-details/lombardy-pianella-bocchetta-d-orimento.js?v=6385561461f9",
-        "lombardy-piano-delle-alpi-rifugio-prabello": "data/trail-details/lombardy-piano-delle-alpi-rifugio-prabello.js?v=5e0b5d1e2735",
         "lombardy-ponna-superiore-bolla-del-tellero": "data/trail-details/lombardy-ponna-superiore-bolla-del-tellero.js?v=00e5be32ad09",
         "lombardy-gaggio-di-monastero-foppa": "data/trail-details/lombardy-gaggio-di-monastero-foppa.js?v=38672ef3a914",
         "lombardy-baita-remondaccia-campecc": "data/trail-details/lombardy-baita-remondaccia-campecc.js?v=f38846b55682",
@@ -1704,7 +1703,6 @@
     "valtellina-val-di-rezzalo-san-bernardo": "lombardy",
     "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima": "lombardy",
     "lombardy-pianella-bocchetta-d-orimento": "lombardy",
-    "lombardy-piano-delle-alpi-rifugio-prabello": "lombardy",
     "lombardy-ponna-superiore-bolla-del-tellero": "lombardy",
     "lombardy-gaggio-di-monastero-foppa": "lombardy",
     "lombardy-baita-remondaccia-campecc": "lombardy",
@@ -2884,7 +2882,6 @@
     "oetztal-sattele-runde-ochsengarten": "sattele-runde-ochsengarten",
     "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima": "sentiero-della-cultura-casearia-tra-le-valli-imagna-e-brembilla",
     "lombardy-pianella-bocchetta-d-orimento": "bocchetta-d-orimento-from-pianella",
-    "lombardy-piano-delle-alpi-rifugio-prabello": "rifugio-prabello-from-piano-delle-alpi",
     "lombardy-ponna-superiore-bolla-del-tellero": "bolla-del-tellero-from-ponna-superiore",
     "lombardy-gaggio-di-monastero-foppa": "foppa-from-gaggio-di-monastero",
     "piedmont-rio-della-prussa-colle-del-timone": "colle-del-timone-from-rio-della-prussa",
@@ -3822,7 +3819,6 @@
     "sattele-runde-ochsengarten": "oetztal-sattele-runde-ochsengarten",
     "sentiero-della-cultura-casearia-tra-le-valli-imagna-e-brembilla": "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima",
     "bocchetta-d-orimento-from-pianella": "lombardy-pianella-bocchetta-d-orimento",
-    "rifugio-prabello-from-piano-delle-alpi": "lombardy-piano-delle-alpi-rifugio-prabello",
     "bolla-del-tellero-from-ponna-superiore": "lombardy-ponna-superiore-bolla-del-tellero",
     "foppa-from-gaggio-di-monastero": "lombardy-gaggio-di-monastero-foppa",
     "colle-del-timone-from-rio-della-prussa": "piedmont-rio-della-prussa-colle-del-timone",

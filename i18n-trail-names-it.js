@@ -386,7 +386,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lombardy-passabocche-monte-agolo": "Da Passabocche al Monte Agolo",
   "lombardy-pianella-bocchetta-d-orimento": "Da Pianella alla Bocchetta d'Orimento",
   "lombardy-piani-d-erna-capanna-alpinisti-monzesi": "Dai Piani d'Erna alla Capanna Alpinisti Monzesi",
-  "lombardy-piano-delle-alpi-rifugio-prabello": "Dal Piano delle Alpi al Rifugio Prabello",
   "lombardy-pigra-alpe-di-colonno": "Da Pigra all’Alpe di Colonno",
   "lombardy-plagna-vivazzo": "Da Plagna a Vivazzo",
   "lombardy-ponna-superiore-bolla-del-tellero": "Da Ponna Superiore a Bolla del Tellero",

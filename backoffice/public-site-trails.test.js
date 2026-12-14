@@ -678,8 +678,10 @@ describe('the existing-site verification boundary',()=>{
     // by Marlstein and the Feldringalm).
     // Then 936 and 934 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley and Piedmont (OSM west lane, batch 3).
-    expect(catalogue).toHaveLength(936);
-    expect(currentSiteTrails(catalogue)).toHaveLength(934);
+    // Then 935 and 933 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 3).
+    expect(catalogue).toHaveLength(935);
+    expect(currentSiteTrails(catalogue)).toHaveLength(933);
   });
 
   test('requires the artwork the public trail page needs',()=>{

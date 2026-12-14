@@ -387,7 +387,6 @@
     'lombardy-passabocche-monte-agolo': "Monte Agolo from Passabocche",
     'lombardy-pianella-bocchetta-d-orimento': "Bocchetta d'Orimento from Pianella",
     'lombardy-piani-d-erna-capanna-alpinisti-monzesi': "Capanna Alpinisti Monzesi from Piani d'Erna",
-    'lombardy-piano-delle-alpi-rifugio-prabello': "Rifugio Prabello from Piano delle Alpi",
     'lombardy-pigra-alpe-di-colonno': "Alpe di Colonno from Pigra",
     'lombardy-plagna-vivazzo': "Vivazzo from Plagna",
     'lombardy-ponna-superiore-bolla-del-tellero': "Bolla del Tellero from Ponna Superiore",
