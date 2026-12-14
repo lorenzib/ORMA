@@ -44,7 +44,9 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     // The sentence is under "For your dog" in the When card on every walk
     // with a dog season; the overview card only repeats it on some walks.
     expect(blueprint).toContain('<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#tdSeasonDog"');
-    expect(blueprint).toContain('<h3 class="sp-season-dog" id="tdSeasonDog">');
+    expect(blueprint).toContain('<h3 class="sp-season-dog" id="tdSeasonDog" style="scroll-margin-top:110px">');
+    // The jump is lined up again once the page below has finished loading.
+    expect(blueprint).toContain("if (top < 60 || top > window.innerHeight * 0.6) target.scrollIntoView({ block: 'start' });");
     const context = { window: {} };
     vm.createContext(context);
     vm.runInContext(read('i18n-phrases-it.js'), context);

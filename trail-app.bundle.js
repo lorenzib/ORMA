@@ -22323,7 +22323,7 @@ if(document.querySelector('.td2')){
       ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
       words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
-      words.dogSeasons.length ? `<h3 class="sp-season-dog" id="tdSeasonDog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
+      words.dogSeasons.length ? `<h3 class="sp-season-dog" id="tdSeasonDog" style="scroll-margin-top:110px">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
         `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
     ].filter(Boolean).join('');
   }
@@ -22717,6 +22717,18 @@ if(document.querySelector('.td2')){
       }
       const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
       tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
+      // The page below the sentence is still filling in when the tag is
+      // tapped, and the browser then slides past it. Line it up again once
+      // the page has settled.
+      tags.addEventListener('click', event => {
+        if (!event.target.closest || !event.target.closest('a.trail-season-tag--dog')) return;
+        [500, 1300].forEach(wait => setTimeout(() => {
+          const target = $('tdSeasonDog');
+          if (!target || !target.offsetParent) return;
+          const top = target.getBoundingClientRect().top;
+          if (top < 60 || top > window.innerHeight * 0.6) target.scrollIntoView({ block: 'start' });
+        }, wait));
+      });
     }
 
     // Elevation figures under the real chart; hide the block honestly
