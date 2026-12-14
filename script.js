@@ -3833,6 +3833,22 @@ function liSeasonFitHtml(trail, options = {}){
   return `<p class="li-answer-season"><span class="li-answer-tag ${tone}">${liEscapeHtml(fit.out ? tx('Out of season') : tx('In season'))}</span><span>${liEscapeHtml(text)}.${risks}</span></p>`;
 }
 
+// The card has room for one thing to watch. Where steepness is what lowered
+// the match ("Steeper than Teo likes, up to 38% in places."), that is the one
+// (owner, 14 Dec 2026; the retired Trails page said it on its cards). A hard
+// stop, such as a dog ban, still comes before it, and a strong option was not
+// lowered, so its line is left as it is.
+function liSteepnessFirst(items, recommendation){
+  const list = Array.isArray(items) ? items : [];
+  if(!recommendation || recommendation.category === 'strong-option') return list;
+  const at = list.findIndex(entry => entry && entry.code === 'trail.terrain.above-tolerance');
+  const stops = Array.isArray(recommendation.hardStops) ? recommendation.hardStops.length : 0;
+  if(at <= stops) return list;
+  const moved = list.slice();
+  moved.splice(stops, 0, moved.splice(at, 1)[0]);
+  return moved;
+}
+
 function liRecommendationExplanationHtml(trail, profile, open, isNew = false, showGap = true, compact = false){
   const recommendation = trail && trail.recommendation;
   const view = liRecommendationView(trail, profile);
@@ -3869,7 +3885,7 @@ function liRecommendationExplanationHtml(trail, profile, open, isNew = false, sh
   // twice.
   const limit = recommendation && recommendation.category === 'not-recommended' ? 2 : 1;
   const ownLine = entry => entry.code !== 'trail.season.outside';
-  const concerns = (view.cardCautionItems || []).filter(ownLine).map(entry => entry.text).slice(0, limit);
+  const concerns = liSteepnessFirst(view.cardCautionItems || [], recommendation).filter(ownLine).map(entry => entry.text).slice(0, limit);
   const know = concerns
     .map(entry => `<p class="li-answer-check"${compact ? ` title="${liPersonalisationText(entry)}"` : ''}><b class="li-answer-tag is-watch">${tx('Watch:')}</b> <span>${liPersonalisationText(entry)}</span></p>`).join('');
   // In season goes without saying (and the bar can ask for it); out of season
