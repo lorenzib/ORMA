@@ -11490,14 +11490,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "piedmont-il-trucco-san-bartolomeo": {
-      "url": "https://www.openstreetmap.org/relation/6520297",
-      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Il Trucco – San Bartolomeo",
-      "quote": "OpenStreetMap hiking route 6520297 · ref 829 · to Meana, bivio TOS527-TOS829 · source survey:CAI · RPE/REI code ETOS8290 · cai_scale E · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T22:00:00.000Z"
-    },
     "piedmont-ciampanesio-madonna-della-neve": {
       "url": "https://www.openstreetmap.org/relation/15022159",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",

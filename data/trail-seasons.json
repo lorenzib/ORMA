@@ -14611,18 +14611,6 @@
         "highPoint": 1603
       }
     },
-    "piedmont-il-trucco-san-bartolomeo": {
-      "highPoint": 1489,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1489
-      }
-    },
     "piedmont-indiritti-lago-d-envie": {
       "highPoint": 2320,
       "snow": {

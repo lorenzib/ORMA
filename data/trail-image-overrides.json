@@ -15758,21 +15758,6 @@
       }
     },
     {
-      "id": "piedmont-il-trucco-san-bartolomeo",
-      "approvedReviewId": "orma-route-map-piedmont-il-trucco-san-bartolomeo",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/piedmont-il-trucco-san-bartolomeo-route-map.jpg",
-        "heroImage": "images/trails/piedmont-il-trucco-san-bartolomeo-route-map.jpg",
-        "imageAlt": "Route map of San Bartolomeo from Il Trucco: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "piedmont-indiritti-lago-d-envie",
       "approvedReviewId": "orma-route-map-piedmont-indiritti-lago-d-envie",
       "approvedAt": "2026-12-10T22:00:00.000Z",

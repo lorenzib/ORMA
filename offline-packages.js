@@ -950,7 +950,6 @@
     'piedmont-grangetta-col-bione': "Col Bione from Grangetta",
     'piedmont-grangia-pratolungo-gias-della-margherina': "Gias della Margherina from Grangia Pratolungo",
     'piedmont-i-buscaje-passo-ceresole': "Passo Ceresole from I Buscaje",
-    'piedmont-il-trucco-san-bartolomeo': "San Bartolomeo from Il Trucco",
     'piedmont-indiritti-lago-d-envie': "Lago d'Envie from Indiritti",
     'piedmont-inversa-molino': "Molino from Inversa",
     'piedmont-iselle-chiesa-della-beata-vergine-annunciata': "Chiesa della Beata Vergine Annunciata from Iselle",

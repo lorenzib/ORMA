@@ -978,7 +978,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "piedmont-grangetta-col-bione": "Da Grangetta al Col Bione",
   "piedmont-grangia-pratolungo-gias-della-margherina": "Dalla Grangia Pratolungo al Gias della Margherina",
   "piedmont-i-buscaje-passo-ceresole": "Dai Buscaje al Passo Ceresole",
-  "piedmont-il-trucco-san-bartolomeo": "Dal Trucco a San Bartolomeo",
   "piedmont-indiritti-lago-d-envie": "Da Indiritti al Lago d'Envie",
   "piedmont-inversa-molino": "Da Inversa a Molino",
   "piedmont-iselle-chiesa-della-beata-vergine-annunciata": "Da Iselle alla Chiesa della Beata Vergine Annunciata",

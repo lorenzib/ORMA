@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T08:46:10.053Z",
+  "generatedAt": "2026-12-14T09:48:07.300Z",
   "regions": {
     "dolomites": {
       "trailCount": 573,
@@ -942,8 +942,8 @@
       "optional": []
     },
     "piedmont": {
-      "trailCount": 307,
-      "trails": "data/regions/piedmont-trails.js?v=d17919515d4f",
+      "trailCount": 306,
+      "trails": "data/regions/piedmont-trails.js?v=1883b8c92cfe",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -1220,7 +1220,6 @@
         "piedmont-asmara-santuario-di-san-giovanni-d-andorno": "data/trail-details/piedmont-asmara-santuario-di-san-giovanni-d-andorno.js?v=0d9dcc6ce767",
         "piedmont-peyret-cio-della-vaccia": "data/trail-details/piedmont-peyret-cio-della-vaccia.js?v=4a6029212e03",
         "piedmont-sotto-frua-alpe-freghera-di-sopra": "data/trail-details/piedmont-sotto-frua-alpe-freghera-di-sopra.js?v=ef80598f808f",
-        "piedmont-il-trucco-san-bartolomeo": "data/trail-details/piedmont-il-trucco-san-bartolomeo.js?v=e1ca82bd65a2",
         "piedmont-ciampanesio-madonna-della-neve": "data/trail-details/piedmont-ciampanesio-madonna-della-neve.js?v=7bae5db8dece",
         "piedmont-valdinferno-colla-bassa": "data/trail-details/piedmont-valdinferno-colla-bassa.js?v=9fa7a3b1fb23",
         "piedmont-case-armeita-grangia-clot-brun": "data/trail-details/piedmont-case-armeita-grangia-clot-brun.js?v=9cad47df055b",
@@ -2812,7 +2811,6 @@
     "piedmont-asmara-santuario-di-san-giovanni-d-andorno": "piedmont",
     "piedmont-peyret-cio-della-vaccia": "piedmont",
     "piedmont-sotto-frua-alpe-freghera-di-sopra": "piedmont",
-    "piedmont-il-trucco-san-bartolomeo": "piedmont",
     "piedmont-ciampanesio-madonna-della-neve": "piedmont",
     "piedmont-valdinferno-colla-bassa": "piedmont",
     "piedmont-case-armeita-grangia-clot-brun": "piedmont",
@@ -4633,7 +4631,6 @@
     "piedmont-sotto-frua-alpe-freghera-di-sopra": "alpe-freghera-di-sopra-from-sotto-frua",
     "lombardy-albavilla-rifugio-bolettone": "rifugio-bolettone-from-albavilla",
     "lombardy-campsirago-crosaccia": "crosaccia-from-campsirago",
-    "piedmont-il-trucco-san-bartolomeo": "san-bartolomeo-from-il-trucco",
     "piedmont-ciampanesio-madonna-della-neve": "madonna-della-neve-from-ciampanesio",
     "lombardy-coldara-col-fopa": "col-fopa-from-coldara",
     "lombardy-ponzate-baita-fabrizio": "baita-fabrizio-from-ponzate",
@@ -6149,7 +6146,6 @@
     "alpe-freghera-di-sopra-from-sotto-frua": "piedmont-sotto-frua-alpe-freghera-di-sopra",
     "rifugio-bolettone-from-albavilla": "lombardy-albavilla-rifugio-bolettone",
     "crosaccia-from-campsirago": "lombardy-campsirago-crosaccia",
-    "san-bartolomeo-from-il-trucco": "piedmont-il-trucco-san-bartolomeo",
     "madonna-della-neve-from-ciampanesio": "piedmont-ciampanesio-madonna-della-neve",
     "col-fopa-from-coldara": "lombardy-coldara-col-fopa",
     "baita-fabrizio-from-ponzate": "lombardy-ponzate-baita-fabrizio",
