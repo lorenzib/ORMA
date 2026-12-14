@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bramberg-smaragdweg-habachtal",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.6,
+    "ascentM": 528,
+    "highestPointM": 1414,
+    "expectedDuration": "5 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 47.247992,
+    "lng": 12.318288,
+    "label": "The Habachtal car park (paid) in the hamlet of Habach, Bramberg am Wildkogel, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path runs right beside a fast mountain stream and onto a viewing platform in it: keep your dog on a short lead there.",
+    "Above the steep step the path crosses grazed alm meadows: keep your dog on a short lead near cattle and give the herd room.",
+    "The walkers’ taxi uses the alp road of the Habachtal, which the path crosses and follows in places: keep your dog close where it runs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Smaragdweg up the Habachtal to the Moa Alm": "Lo Smaragdweg su per la Habachtal fino alla Moa Alm",
+    "The Habachtal car park (paid) in the hamlet of Habach, Bramberg am Wildkogel, the published start": "Il parcheggio della Habachtal (a pagamento) nella frazione di Habach, Bramberg am Wildkogel, la partenza ufficiale",
+    "The path runs right beside a fast mountain stream and onto a viewing platform in it: keep your dog on a short lead there.": "Il sentiero corre proprio accanto a un torrente di montagna veloce e porta su una piattaforma in mezzo all’acqua: lì tieni il cane al guinzaglio corto.",
+    "Above the steep step the path crosses grazed alm meadows: keep your dog on a short lead near cattle and give the herd room.": "Sopra il gradino ripido il sentiero attraversa pascoli con il bestiame: tieni il cane al guinzaglio corto vicino alle mucche e lascia spazio alla mandria.",
+    "The walkers’ taxi uses the alp road of the Habachtal, which the path crosses and follows in places: keep your dog close where it runs.": "Il taxi escursionistico usa la strada d’alpeggio della Habachtal, che il sentiero attraversa e a tratti segue: tieni il cane vicino dove passa."
+  }
+}

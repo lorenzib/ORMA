@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-gottardo-forte-diamante",
+  "distanceKm": 8.2,
+  "ascentM": 595,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 54
+    },
+    {
+      "km": 0.6,
+      "elev": 142
+    },
+    {
+      "km": 1.3,
+      "elev": 208
+    },
+    {
+      "km": 1.9,
+      "elev": 285
+    },
+    {
+      "km": 2.5,
+      "elev": 422
+    },
+    {
+      "km": 3.1,
+      "elev": 511
+    },
+    {
+      "km": 3.7,
+      "elev": 579
+    },
+    {
+      "km": 4,
+      "elev": 609
+    },
+    {
+      "km": 4.2,
+      "elev": 607
+    },
+    {
+      "km": 4.9,
+      "elev": 530
+    },
+    {
+      "km": 5.5,
+      "elev": 450
+    },
+    {
+      "km": 6.1,
+      "elev": 333
+    },
+    {
+      "km": 6.7,
+      "elev": 210
+    },
+    {
+      "km": 7.4,
+      "elev": 192
+    },
+    {
+      "km": 8,
+      "elev": 72
+    },
+    {
+      "km": 8.2,
+      "elev": 54
+    }
+  ]
+}

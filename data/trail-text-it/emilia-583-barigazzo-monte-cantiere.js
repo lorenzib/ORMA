@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start by the fountain in Barigazzo: 3 km and about 400 m up to Monte Cantiere, then the same way back, about 2 h 30 by the register’s times. Mostly in the shade.": "Parti dalla fontana di Barigazzo: 3 km e circa 400 m di salita fino al Monte Cantiere, poi ritorno per la stessa via, circa 2 h 30 secondo i tempi del catasto. Per lo più all’ombra.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi",
-  "Forest tracks and paths": "Carrarecce e sentieri nel bosco",
+  "Forest tracks and paths": "Piste forestali e sentieri",
   "Barigazzo on the Via Giardini (Lama Mocogno), where path 583 starts": "Barigazzo sulla Via Giardini (Lama Mocogno), dove parte il sentiero 583",
   "Route map of From Barigazzo up path 583 through the beech woods to Monte Cantiere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barigazzo al Monte Cantiere nelle faggete, sentiero 583: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in beech woods; open on the top.": "Per lo più all’ombra delle faggete; scoperto in cima.",

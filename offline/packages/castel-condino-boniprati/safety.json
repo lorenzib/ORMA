@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castel-condino-boniprati",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 320,
+    "highestPointM": 1191,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.916291,
+    "lng": 10.601922,
+    "label": "Via Nose, above the village of Castel Condino, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9164063,
+      "lng": 10.602697,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9151231,
+      "lng": 10.6019605,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9357796,
+      "lng": 10.6026053,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.936345,
+      "lng": 10.6042931,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first stretch up the old mule track is steep, and OSM marks about 850 m of the walk as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "The last stretch to Boniprati follows a paved mountain road: keep your dog close when a car comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Castel Condino up to the Boniprati plateau": "Da Castel Condino all’altopiano di Boniprati",
+    "Via Nose, above the village of Castel Condino, the published start": "Via Nose, sopra il paese di Castel Condino, la partenza ufficiale",
+    "The first stretch up the old mule track is steep, and OSM marks about 850 m of the walk as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "Il primo tratto sulla vecchia mulattiera è ripido e OSM segna circa 850 m del percorso come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "The last stretch to Boniprati follows a paved mountain road: keep your dog close when a car comes.": "L’ultimo tratto verso Boniprati segue una strada di montagna asfaltata: tieni il cane vicino quando passa un’auto."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rabbi-sat-o172-campo-secco",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 722,
+    "highestPointM": 2297,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 62
+  },
+  "trailhead": {
+    "lat": 46.390299,
+    "lng": 10.784178,
+    "label": "Parcheggio Fontanon at Parcheggio Fontanon"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3912093,
+      "lng": 10.7850089,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 5.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Malga Stableti and Malga Campo Secco in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Campo Secco from Parcheggio Fontanon": "Campo Secco da Parcheggio Fontanon",
+    "Parcheggio Fontanon at Parcheggio Fontanon": "Parcheggio Fontanon a Parcheggio Fontanon",
+    "About 5.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 5,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Malga Stableti and Malga Campo Secco in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Stableti e alla Malga Campo Secco: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

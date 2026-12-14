@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-corniglia-la-cigoletta",
+  "distanceKm": 4.7,
+  "ascentM": 518,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 100
+    },
+    {
+      "km": 0.4,
+      "elev": 154
+    },
+    {
+      "km": 0.7,
+      "elev": 248
+    },
+    {
+      "km": 1.1,
+      "elev": 346
+    },
+    {
+      "km": 1.5,
+      "elev": 456
+    },
+    {
+      "km": 1.8,
+      "elev": 525
+    },
+    {
+      "km": 2.2,
+      "elev": 593
+    },
+    {
+      "km": 2.4,
+      "elev": 620
+    },
+    {
+      "km": 2.5,
+      "elev": 612
+    },
+    {
+      "km": 2.8,
+      "elev": 556
+    },
+    {
+      "km": 3.2,
+      "elev": 493
+    },
+    {
+      "km": 3.5,
+      "elev": 368
+    },
+    {
+      "km": 3.9,
+      "elev": 273
+    },
+    {
+      "km": 4.3,
+      "elev": 185
+    },
+    {
+      "km": 4.6,
+      "elev": 116
+    },
+    {
+      "km": 4.7,
+      "elev": 100
+    }
+  ]
+}

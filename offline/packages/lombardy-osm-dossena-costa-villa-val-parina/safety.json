@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-dossena-costa-villa-val-parina",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.71,
+    "ascentM": 769,
+    "highestPointM": 1191,
+    "expectedDuration": "5 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 45.882317,
+    "lng": 9.697711,
+    "label": "Dossena (Costa Villa), where path 599 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.4 km of path 599 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Dossena (Costa Villa) to Val Parina": "Da Dossena (Costa Villa) alla Val Parina",
+    "Dossena (Costa Villa), where path 599 starts": "Dossena (Costa Villa), dove parte il sentiero 599",
+    "About 4.4 km of path 599 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,4 km del sentiero 599 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

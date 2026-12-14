@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bellwald-egga-fieschertal-st-anna",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 409,
+    "highestPointM": 1590,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 46.423156,
+    "lng": 8.160656,
+    "label": "Bellwald, by the cable-car top station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path is steep in places on the way down into the Fieschertal and on the climb back, as the board warns: sure footing needed, and keep your dog close.",
+    "Cattle and sheep graze the meadows in summer and livestock-guarding dogs may be with the herds: lead on, keep well away from the herd and stay calm.",
+    "The climb of about 400 m back to Bellwald comes at the end: carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Bellwald down to the Fieschertal and back up by St. Anna": "Da Bellwald giù nel Fieschertal e ritorno per Sant’Anna",
+    "Bellwald, by the cable-car top station": "Bellwald, presso la stazione a monte della funivia",
+    "The path is steep in places on the way down into the Fieschertal and on the climb back, as the board warns: sure footing needed, and keep your dog close.": "Il sentiero è a tratti ripido nella discesa verso il Fieschertal e nella risalita, come avverte l’ente turistico: serve passo sicuro, e tieni il cane vicino.",
+    "Cattle and sheep graze the meadows in summer and livestock-guarding dogs may be with the herds: lead on, keep well away from the herd and stay calm.": "D’estate mucche e pecore pascolano sui prati e con le greggi possono esserci cani da protezione: guinzaglio, stai lontano dal gregge e mantieni la calma.",
+    "The climb of about 400 m back to Bellwald comes at the end: carry water for your dog.": "La risalita di circa 400 m verso Bellwald arriva alla fine: porta acqua per il cane."
+  }
+}

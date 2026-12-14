@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ranzanico-chiesa-di-san-rocco",
+  "distanceKm": 4.5,
+  "ascentM": 327,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 536
+    },
+    {
+      "km": 0.3,
+      "elev": 596
+    },
+    {
+      "km": 0.7,
+      "elev": 636
+    },
+    {
+      "km": 1,
+      "elev": 671
+    },
+    {
+      "km": 1.4,
+      "elev": 717
+    },
+    {
+      "km": 1.7,
+      "elev": 743
+    },
+    {
+      "km": 2.1,
+      "elev": 638
+    },
+    {
+      "km": 2.4,
+      "elev": 619
+    },
+    {
+      "km": 2.7,
+      "elev": 685
+    },
+    {
+      "km": 3,
+      "elev": 736
+    },
+    {
+      "km": 3.4,
+      "elev": 683
+    },
+    {
+      "km": 3.7,
+      "elev": 638
+    },
+    {
+      "km": 4.1,
+      "elev": 613
+    },
+    {
+      "km": 4.4,
+      "elev": 558
+    },
+    {
+      "km": 4.5,
+      "elev": 536
+    }
+  ]
+}

@@ -46,12 +46,15 @@ describe('high-mountain walks sit out their off-season', () => {
   });
 
   test('saved walks on the trail list ignore the season', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
-    expect(html).toContain('includeOutOfSeason: savedOnly');
+    // One Explore screen (11 Dec 2026): the list on the homepage is the only
+    // trail list, so the rule the retired Trails page kept (includeOutOfSeason:
+    // savedOnly) belongs to its Saved view now.
+    const list = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8');
+    expect(list).toMatch(/includeOutOfSeason:\s*showingSavedOnly/);
   });
 
   test('every page that lists walks loads the season words before using them', () => {
-    for(const page of ['index.html', 'browse-trails.html', 'collections.html']){
+    for(const page of ['index.html', 'collections.html']){
       const html = fs.readFileSync(path.join(__dirname, page), 'utf8');
       expect(html).toContain('trail-season-words.js?v=20261201-64');
     }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-montoggio-casa-teitin",
+  "distanceKm": 6.5,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.5,
+      "elev": 501
+    },
+    {
+      "km": 1,
+      "elev": 605
+    },
+    {
+      "km": 1.5,
+      "elev": 681
+    },
+    {
+      "km": 2,
+      "elev": 806
+    },
+    {
+      "km": 2.5,
+      "elev": 883
+    },
+    {
+      "km": 3,
+      "elev": 873
+    },
+    {
+      "km": 3.4,
+      "elev": 880
+    },
+    {
+      "km": 3.9,
+      "elev": 874
+    },
+    {
+      "km": 4,
+      "elev": 888
+    },
+    {
+      "km": 4.4,
+      "elev": 840
+    },
+    {
+      "km": 4.9,
+      "elev": 712
+    },
+    {
+      "km": 5.4,
+      "elev": 629
+    },
+    {
+      "km": 5.9,
+      "elev": 534
+    },
+    {
+      "km": 6.4,
+      "elev": 454
+    },
+    {
+      "km": 6.5,
+      "elev": 445
+    }
+  ]
+}

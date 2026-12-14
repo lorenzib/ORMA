@@ -1,0 +1,15 @@
+// piedmont-case-gentina-case-galletto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 452A from Case Gentina along through the woods past Case Cordria, Franza, San Michele Arcangelo di Provonda and Provonda to Case Galletto, and back the same way": "il sentiero 452A dalle Case Gentina nel bosco passando per Case Cordria, Franza, San Michele Arcangelo di Provonda e Provonda fino alle Case Galletto, e ritorno per la stessa via",
+  "Waymarked path 452A from Case Gentina along through the woods past Case Cordria, Franza, San Michele Arcangelo di Provonda and Provonda to Case Galletto, and back the same way: 10.2 km there and back with 497 m of climb, about 3 h 55.": "Il sentiero 452A dalle Case Gentina nel bosco passando per Case Cordria, Franza, San Michele Arcangelo di Provonda e Provonda fino alle Case Galletto, e ritorno per la stessa via: 10,2 km andata e ritorno con 497 m di dislivello, circa 3 h 55.",
+  "Start at Case Gentina: 5.1 km and about 290 m up to Case Galletto, then the same way back, about 3 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalle Case Gentina: 5,1 km e circa 290 m di salita fino alle Case Galletto, poi ritorno per la stessa via, circa 3 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Case Gentina, Giaveno, where waymarked path 452A starts": "Case Gentina, Giaveno, dove parte il sentiero 452A",
+  "Route map of Case Galletto from Case Gentina: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Gentina alle Case Galletto: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Case Gentina (Giaveno), at about 595 m. The red and white signs for waymarked path 452A start here.": "Parti dalle Case Gentina (Giaveno), a circa 595 m. Qui partono i segnavia bianco-rossi del sentiero 452A.",
+  "Follow the signs for waymarked path 452A past Case Cordria, Franza, San Michele Arcangelo di Provonda and Provonda to Case Galletto. Come back the same way.": "Segui i segnavia del sentiero 452A passando per Case Cordria, Franza, San Michele Arcangelo di Provonda e Provonda fino alle Case Galletto. Torna per la stessa via.",
+  "Waymarked path 452A signs at Case Gentina; Case Cordria; Franza; San Michele Arcangelo di Provonda; Provonda; Case Galletto; back the same way.": "Segnavia del sentiero 452A alle Case Gentina; Case Cordria; Franza; San Michele Arcangelo di Provonda; Provonda; Case Galletto; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

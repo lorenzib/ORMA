@@ -1,0 +1,16 @@
+// piedmont-poggio-dei-tigli-alpe-del-bosco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path VE5 from Poggio dei Tigli up through the woods past Oratorio di San Bernardo, Chiesa dell'Immacolata and La Rana to Alpe del Bosco, and back the same way": "il sentiero VE5 dal Poggio dei Tigli nel bosco passando per Oratorio di San Bernardo, Chiesa dell'Immacolata e La Rana fino all’Alpe del Bosco, e ritorno per la stessa via",
+  "Waymarked path VE5 from Poggio dei Tigli up through the woods past Oratorio di San Bernardo, Chiesa dell'Immacolata and La Rana to Alpe del Bosco, and back the same way: 5.7 km there and back with 306 m of climb, about 2 h 20.": "Il sentiero VE5 dal Poggio dei Tigli nel bosco passando per Oratorio di San Bernardo, Chiesa dell'Immacolata e La Rana fino all’Alpe del Bosco, e ritorno per la stessa via: 5,7 km andata e ritorno con 306 m di dislivello, circa 2 h 20.",
+  "Start at Poggio dei Tigli: 2.8 km and about 306 m up to Alpe del Bosco, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Poggio dei Tigli: 2,8 km e circa 306 m di salita fino all’Alpe del Bosco, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 30% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 30% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Poggio dei Tigli, Colazza, where waymarked path VE5 starts": "Poggio dei Tigli, Colazza, dove parte il sentiero VE5",
+  "Route map of Alpe del Bosco from Poggio dei Tigli: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Poggio dei Tigli all’Alpe del Bosco: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Poggio dei Tigli (Colazza), at about 466 m. The red and white signs for waymarked path VE5 start here.": "Parti dal Poggio dei Tigli (Colazza), a circa 466 m. Qui partono i segnavia bianco-rossi del sentiero VE5.",
+  "Follow the signs for waymarked path VE5 past Oratorio di San Bernardo, Chiesa dell'Immacolata and La Rana to Alpe del Bosco. Come back the same way.": "Segui i segnavia del sentiero VE5 passando per Oratorio di San Bernardo, Chiesa dell'Immacolata e La Rana fino all’Alpe del Bosco. Torna per la stessa via.",
+  "Waymarked path VE5 signs at Poggio dei Tigli; Oratorio di San Bernardo; Chiesa dell'Immacolata; La Rana; Alpe del Bosco; back the same way.": "Segnavia del sentiero VE5 al Poggio dei Tigli; Oratorio di San Bernardo; Chiesa dell'Immacolata; La Rana; Alpe del Bosco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
