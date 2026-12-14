@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pont-des-fees-grimaud",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.9,
+    "ascentM": 81,
+    "highestPointM": 102,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 43.275848,
+    "lng": 6.52132,
+    "label": "The car park by the cemetery (Grimaud), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The way down to the stream has steps made of railway sleepers and wooden steps, and the mossy path to the Garde can be slippery: take it slowly with your dog.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vallon du Pont des Fées loop from Grimaud": "Anello del Vallon du Pont des Fées da Grimaud",
+    "The car park by the cemetery (Grimaud), the published start": "Il parcheggio vicino al cimitero (Grimaud), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The way down to the stream has steps made of railway sleepers and wooden steps, and the mossy path to the Garde can be slippery: take it slowly with your dog.": "La discesa al torrente ha gradini di traversine ferroviarie e di legno, e il sentierino coperto di muschio verso la Garde può essere scivoloso: affrontalo con calma insieme al cane.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

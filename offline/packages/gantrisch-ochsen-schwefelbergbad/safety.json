@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gantrisch-ochsen-schwefelbergbad",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 803,
+    "highestPointM": 2126,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.715279,
+    "lng": 7.416576,
+    "label": "The Schwefelbergbad PostBus stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board says the last stretch up the south ridge to the summit is fairly exposed: keep your dog on a short lead there, and turn back if your dog is not sure-footed on rock.",
+    "About 5.7 km of the walk is graded T2 (mountain hiking) on OpenStreetMap: steep in places, sure footing needed.",
+    "The path crosses a protected fen below the Lauigrat: keep your dog on the path there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up the Ochsen, the highest peak of the Gantrisch park, from Schwefelbergbad": "Sull’Ochsen, la vetta più alta del parco del Gantrisch, da Schwefelbergbad",
+    "The Schwefelbergbad PostBus stop": "La fermata dell’AutoPostale di Schwefelbergbad",
+    "The board says the last stretch up the south ridge to the summit is fairly exposed: keep your dog on a short lead there, and turn back if your dog is not sure-footed on rock.": "L’ente dice che l’ultimo tratto su per la cresta sud fino alla vetta è piuttosto esposto: lì tieni il cane al guinzaglio corto, e torna indietro se il cane non è sicuro sulla roccia.",
+    "About 5.7 km of the walk is graded T2 (mountain hiking) on OpenStreetMap: steep in places, sure footing needed.": "Circa 5,7 km del percorso sono classificati T2 (escursionismo di montagna) su OpenStreetMap: ripido a tratti, serve passo sicuro.",
+    "The path crosses a protected fen below the Lauigrat: keep your dog on the path there.": "Il sentiero attraversa una palude protetta sotto il Lauigrat: lì tieni il cane sul sentiero."
+  }
+}

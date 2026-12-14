@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-salt-dela-volp",
+  "distanceKm": 5,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1184
+    },
+    {
+      "km": 0.4,
+      "elev": 1252
+    },
+    {
+      "km": 0.8,
+      "elev": 1308
+    },
+    {
+      "km": 1.2,
+      "elev": 1376
+    },
+    {
+      "km": 1.6,
+      "elev": 1444
+    },
+    {
+      "km": 1.9,
+      "elev": 1468
+    },
+    {
+      "km": 2.3,
+      "elev": 1500
+    },
+    {
+      "km": 2.4,
+      "elev": 1533
+    },
+    {
+      "km": 2.7,
+      "elev": 1500
+    },
+    {
+      "km": 3.1,
+      "elev": 1489
+    },
+    {
+      "km": 3.4,
+      "elev": 1444
+    },
+    {
+      "km": 3.8,
+      "elev": 1408
+    },
+    {
+      "km": 4.2,
+      "elev": 1308
+    },
+    {
+      "km": 4.6,
+      "elev": 1255
+    },
+    {
+      "km": 5,
+      "elev": 1193
+    }
+  ]
+}

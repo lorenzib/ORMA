@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-miasino-cappella-del-vago",
+  "distanceKm": 12.9,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 474
+    },
+    {
+      "km": 1,
+      "elev": 492
+    },
+    {
+      "km": 2,
+      "elev": 458
+    },
+    {
+      "km": 3,
+      "elev": 487
+    },
+    {
+      "km": 4,
+      "elev": 668
+    },
+    {
+      "km": 4.9,
+      "elev": 634
+    },
+    {
+      "km": 5.9,
+      "elev": 645
+    },
+    {
+      "km": 6.5,
+      "elev": 687
+    },
+    {
+      "km": 6.7,
+      "elev": 667
+    },
+    {
+      "km": 7.7,
+      "elev": 632
+    },
+    {
+      "km": 8.7,
+      "elev": 649
+    },
+    {
+      "km": 9.7,
+      "elev": 536
+    },
+    {
+      "km": 10.7,
+      "elev": 459
+    },
+    {
+      "km": 10.8,
+      "elev": 453
+    },
+    {
+      "km": 11.6,
+      "elev": 521
+    },
+    {
+      "km": 12.6,
+      "elev": 475
+    },
+    {
+      "km": 12.9,
+      "elev": 474
+    }
+  ]
+}
