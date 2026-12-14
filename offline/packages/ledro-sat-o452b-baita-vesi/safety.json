@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ledro-sat-o452b-baita-vesi",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 606,
+    "highestPointM": 1511,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 45.934753,
+    "lng": 10.735029,
+    "label": "Ponte dei Carri, where SAT path 452B begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains.",
+    "Cows may graze around Malga Vesi in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baita Vesì from Ponte dei Carri": "Baita Vesì da Ponte dei Carri",
+    "Ponte dei Carri, where SAT path 452B begins": "Il Ponte dei Carri, dove inizia il sentiero SAT 452B",
+    "Ledro asks for dogs on a lead of at most 1.5 m in places open to the public, and dogs may not drink straight from the spout of public fountains.": "Ledro chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico, e i cani non possono bere direttamente dalla cannella delle fontane pubbliche.",
+    "Cows may graze around Malga Vesi in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Vesi: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

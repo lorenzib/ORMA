@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-caraglio-chiesa-di-santa-caterina",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.7,
+    "ascentM": 511,
+    "highestPointM": 913,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 44.419884,
+    "lng": 7.431282,
+    "label": "Caraglio, where waymarked path R45 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di Santa Caterina from Caraglio": "Da Caraglio alla Chiesa di Santa Caterina",
+    "Caraglio, where waymarked path R45 starts": "Caraglio, dove parte il sentiero R45",
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-hintersteiner-see-runde",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 130,
+    "highestPointM": 935,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 47.542538,
+    "lng": 12.223558,
+    "label": "The car park at the Seestüberl, east shore of the Hintersteiner See"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The north shore is a public lane with local traffic to the farms and inns: keep your dog on a short lead there.",
+    "The south-shore path has steps and roots and runs close to the water in places: keep your dog close and mind swimmers and other dogs at the bathing spots.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round the Hintersteiner See": "Il giro del lago Hintersteiner See",
+    "The car park at the Seestüberl, east shore of the Hintersteiner See": "Il parcheggio del Seestüberl, sponda est del lago Hintersteiner See",
+    "The north shore is a public lane with local traffic to the farms and inns: keep your dog on a short lead there.": "La sponda nord è una stradina pubblica con traffico locale verso i masi e le locande: tieni il cane al guinzaglio corto.",
+    "The south-shore path has steps and roots and runs close to the water in places: keep your dog close and mind swimmers and other dogs at the bathing spots.": "Il sentiero della sponda sud ha gradini e radici e in alcuni punti passa vicino all’acqua: tieni il cane vicino e fai attenzione a bagnanti e altri cani nei punti di balneazione."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "telve-sat-e310a-malga-cadinello-alta",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 407,
+    "highestPointM": 1958,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 46.167318,
+    "lng": 11.436102,
+    "label": "The car park at Malga Valsolero di Sopra"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1658525,
+      "lng": 11.4276201,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Castello-Molina di Fiemme asks for dogs on a lead in public areas, with a muzzle or other safety system.",
+    "About 3.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Agritur \"Malga Cadinel\" and Malga Cadinello Alta in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Cadinello Alta from Malga Valsolero di Sopra": "Malga Cadinello Alta da Malga Valsolero di Sopra",
+    "The car park at Malga Valsolero di Sopra": "Il parcheggio della Malga Valsolero di Sopra",
+    "Castello-Molina di Fiemme asks for dogs on a lead in public areas, with a muzzle or other safety system.": "Castello-Molina di Fiemme chiede i cani al guinzaglio nelle aree pubbliche, con museruola o altro sistema di sicurezza.",
+    "About 3.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Agritur \"Malga Cadinel\" and Malga Cadinello Alta in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno a Agritur \"Malga Cadinel\" e alla Malga Cadinello Alta: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

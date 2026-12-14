@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "altopiano-della-vigolana-sat-e429-rifugio-maranza",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 391,
+    "highestPointM": 1081,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 46.005819,
+    "lng": 11.192219,
+    "label": "The car park at Vigolo Vattaro"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0095104,
+      "lng": 11.1742713,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Altopiano della Vigolana asks for dogs on a lead in places open to the public.",
+    "Trento asks for dogs on a lead in places open to the public.",
+    "About 2.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Maranza from Vigolo Vattaro": "Rifugio Maranza da Vigolo Vattaro",
+    "The car park at Vigolo Vattaro": "Il parcheggio di Vigolo Vattaro",
+    "Altopiano della Vigolana asks for dogs on a lead in places open to the public.": "Altopiano della Vigolana chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Trento asks for dogs on a lead in places open to the public.": "Trento chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 2.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

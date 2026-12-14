@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ocres-des-blaces",
+  "distanceKm": 9.2,
+  "ascentM": 349,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 387
+    },
+    {
+      "km": 0.7,
+      "elev": 410
+    },
+    {
+      "km": 1.4,
+      "elev": 440
+    },
+    {
+      "km": 2.1,
+      "elev": 459
+    },
+    {
+      "km": 2.8,
+      "elev": 474
+    },
+    {
+      "km": 3.5,
+      "elev": 368
+    },
+    {
+      "km": 4.2,
+      "elev": 319
+    },
+    {
+      "km": 4.3,
+      "elev": 315
+    },
+    {
+      "km": 4.9,
+      "elev": 334
+    },
+    {
+      "km": 5.6,
+      "elev": 348
+    },
+    {
+      "km": 6.3,
+      "elev": 363
+    },
+    {
+      "km": 7,
+      "elev": 445
+    },
+    {
+      "km": 7.3,
+      "elev": 513
+    },
+    {
+      "km": 7.7,
+      "elev": 505
+    },
+    {
+      "km": 8.3,
+      "elev": 469
+    },
+    {
+      "km": 9.1,
+      "elev": 396
+    },
+    {
+      "km": 9.2,
+      "elev": 387
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgata-ruata-rifugio-mario-bergeretti",
+  "distanceKm": 3.8,
+  "ascentM": 311,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1097
+    },
+    {
+      "km": 0.3,
+      "elev": 1128
+    },
+    {
+      "km": 0.6,
+      "elev": 1200
+    },
+    {
+      "km": 0.9,
+      "elev": 1262
+    },
+    {
+      "km": 1.2,
+      "elev": 1326
+    },
+    {
+      "km": 1.5,
+      "elev": 1366
+    },
+    {
+      "km": 1.6,
+      "elev": 1371
+    },
+    {
+      "km": 1.8,
+      "elev": 1355
+    },
+    {
+      "km": 2,
+      "elev": 1353
+    },
+    {
+      "km": 2.3,
+      "elev": 1367
+    },
+    {
+      "km": 2.6,
+      "elev": 1332
+    },
+    {
+      "km": 2.9,
+      "elev": 1269
+    },
+    {
+      "km": 3.2,
+      "elev": 1203
+    },
+    {
+      "km": 3.5,
+      "elev": 1132
+    },
+    {
+      "km": 3.8,
+      "elev": 1106
+    }
+  ]
+}

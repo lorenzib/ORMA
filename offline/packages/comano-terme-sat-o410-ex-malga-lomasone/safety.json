@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comano-terme-sat-o410-ex-malga-lomasone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 489,
+    "highestPointM": 982,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 45.938024,
+    "lng": 10.837046,
+    "label": "Parcheggio Rifugio San Pietro at Calino"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9391405,
+      "lng": 10.836213,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Comano Terme asks for dogs on a lead in places open to the public.",
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.",
+    "About 1.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ex Malga Lomasone from Calino": "Ex Malga Lomasone da Calino",
+    "Parcheggio Rifugio San Pietro at Calino": "Parcheggio Rifugio San Pietro a Calino",
+    "Comano Terme asks for dogs on a lead in places open to the public.": "Comano Terme chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Tenno asks for dogs on a lead of at most 1.5 m in places open to the public.": "Tenno chiede i cani al guinzaglio, lungo al massimo 1,5 m, nei luoghi aperti al pubblico.",
+    "About 1.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

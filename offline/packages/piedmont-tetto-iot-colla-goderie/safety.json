@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-iot-colla-goderie",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 501,
+    "highestPointM": 1260,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 86
+  },
+  "trailhead": {
+    "lat": 44.25972,
+    "lng": 7.515844,
+    "label": "Tetto Iot, Vernante, where waymarked path L44B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colla Goderie from Tetto Iot": "Dal Tetto Iot alla Colla Goderie",
+    "Tetto Iot, Vernante, where waymarked path L44B starts": "Tetto Iot, Vernante, dove parte il sentiero L44B",
+    "About 5.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}
