@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mollar-dei-franchi-case-galletto",
+  "distanceKm": 6.5,
+  "ascentM": 110,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 562
+    },
+    {
+      "km": 0.5,
+      "elev": 582
+    },
+    {
+      "km": 1,
+      "elev": 581
+    },
+    {
+      "km": 1.5,
+      "elev": 596
+    },
+    {
+      "km": 2,
+      "elev": 630
+    },
+    {
+      "km": 2.5,
+      "elev": 645
+    },
+    {
+      "km": 3,
+      "elev": 675
+    },
+    {
+      "km": 3.1,
+      "elev": 675
+    },
+    {
+      "km": 3.4,
+      "elev": 674
+    },
+    {
+      "km": 3.9,
+      "elev": 656
+    },
+    {
+      "km": 4.4,
+      "elev": 631
+    },
+    {
+      "km": 4.9,
+      "elev": 615
+    },
+    {
+      "km": 5.4,
+      "elev": 590
+    },
+    {
+      "km": 5.8,
+      "elev": 589
+    },
+    {
+      "km": 6.3,
+      "elev": 577
+    },
+    {
+      "km": 6.5,
+      "elev": 562
+    }
+  ]
+}

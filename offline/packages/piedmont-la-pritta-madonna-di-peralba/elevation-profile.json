@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-pritta-madonna-di-peralba",
+  "distanceKm": 4,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 813
+    },
+    {
+      "km": 0.3,
+      "elev": 847
+    },
+    {
+      "km": 0.6,
+      "elev": 884
+    },
+    {
+      "km": 0.9,
+      "elev": 936
+    },
+    {
+      "km": 1.2,
+      "elev": 960
+    },
+    {
+      "km": 1.5,
+      "elev": 991
+    },
+    {
+      "km": 1.8,
+      "elev": 1017
+    },
+    {
+      "km": 2,
+      "elev": 1027
+    },
+    {
+      "km": 2.1,
+      "elev": 1022
+    },
+    {
+      "km": 2.4,
+      "elev": 994
+    },
+    {
+      "km": 2.7,
+      "elev": 969
+    },
+    {
+      "km": 3,
+      "elev": 952
+    },
+    {
+      "km": 3.3,
+      "elev": 884
+    },
+    {
+      "km": 3.6,
+      "elev": 839
+    },
+    {
+      "km": 3.9,
+      "elev": 819
+    },
+    {
+      "km": 4,
+      "elev": 813
+    }
+  ]
+}

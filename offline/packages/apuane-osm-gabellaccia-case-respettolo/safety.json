@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-gabellaccia-case-respettolo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.12,
+    "ascentM": 702,
+    "highestPointM": 1145,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 100
+  },
+  "trailhead": {
+    "lat": 44.123724,
+    "lng": 10.098388,
+    "label": "Gabellaccia, where path 184 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of path 184 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gabellaccia to Case Respettolo": "Da Gabellaccia a Case Respettolo",
+    "Gabellaccia, where path 184 starts": "Gabellaccia, dove parte il sentiero 184",
+    "About 1.1 km of path 184 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero 184 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

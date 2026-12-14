@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-albino-forcella-di-pradalunga",
+  "distanceKm": 9.5,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 335
+    },
+    {
+      "km": 0.7,
+      "elev": 431
+    },
+    {
+      "km": 1.5,
+      "elev": 563
+    },
+    {
+      "km": 2.2,
+      "elev": 796
+    },
+    {
+      "km": 2.5,
+      "elev": 847
+    },
+    {
+      "km": 2.9,
+      "elev": 811
+    },
+    {
+      "km": 3.6,
+      "elev": 720
+    },
+    {
+      "km": 4.3,
+      "elev": 663
+    },
+    {
+      "km": 5,
+      "elev": 644
+    },
+    {
+      "km": 5.7,
+      "elev": 684
+    },
+    {
+      "km": 6.4,
+      "elev": 767
+    },
+    {
+      "km": 7.1,
+      "elev": 837
+    },
+    {
+      "km": 7.9,
+      "elev": 643
+    },
+    {
+      "km": 8.6,
+      "elev": 480
+    },
+    {
+      "km": 9.3,
+      "elev": 373
+    },
+    {
+      "km": 9.5,
+      "elev": 335
+    }
+  ]
+}

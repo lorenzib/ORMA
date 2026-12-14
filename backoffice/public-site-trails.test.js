@@ -755,12 +755,93 @@ describe('the existing-site verification boundary',()=>{
     // Then 1454 and 1452 with four walks in the Gantrisch park: the
     // Gurnigel pass, the Ochsen and the Sense floodplain at Guggersbach
     // (all with the map picture until a photo comes).
-    // Then 1514 and 1512 with 60 walks on waymarked OSM/CAI paths in the
+    // Then 1461 and 1459 with more Apennines walks on paths of the Abruzzo,
+    // Lazio and Molise National Park open to dogs on a lead: Civitella
+    // Alfedena, Aschi Alto, Villavallelonga, Gioia dei Marsi, Barrea and
+    // Scanno.
+    // Then 1467 and 1465 with the first walks in the Parma and Reggio
+    // Apennines, six paths of the Emilia-Romagna path register: Lagdei to
+    // the Sella del Braiola, the Lago Santo, Schia to Monte Nocellara,
+    // Capriglio to Monte di Botta, Ramiseto to Monte Segalari and the Lago
+    // Calamone.
+    // Then 1527 and 1525 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 11).
+    // Then 1548 and 1546 with 23 photo-held Trentino walks built with their
+    // route map (holds-trentino-1).
+    // Then 1608 and 1606 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 12).
+    // Then 1612 and 1610 with four paths of the Emilia-Romagna path
+    // register in the Ceno, Arda and upper Taro valleys: the Passo del
+    // Pelizzone to Monte Lama, Monte Moria to the Fontana delle Croci,
+    // Dadomo to Luneto and the Chalet Molinatico to Monte Borraccia.
+    // Then 1617 and 1615 with the first walks in the Foreste Casentinesi
+    // National Park: the spring of the Arno, the Acquacheta waterfall, the
+    // Mulattiera del Granduca, Il Crocione and Casanova dell’Alpe, on CAI
+    // paths.
+    // Then 1677 and 1675 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 13).
+    // Then 1682 and 1680 with five more walks round Ellmau, Going, Scheffau
+    // and Söll below the Wilder Kaiser (all with the map picture until a
+    // photo comes).
+    // Then 1695 and 1693 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    // Then 1700 and 1698 with five more walks in the Foreste Casentinesi
+    // National Park: Premilcuore to Piansegni, Bocconi past the Brusia
+    // waterfall to Monte Mandria, Gamberali to the Colla del Pretagnolo,
+    // and Fiumicello to the Poggio di Coloreto and past the Mengozzi mill
+    // to the Colla di Pian di Mezzano.
+    // Then 1715 and 1713 with 15 walks held for a commune lead-and-muzzle
+    // rule and built with a muzzle line (owner, 11 Dec 2026), on CAI and
+    // SAT paths in Veneto, Trentino and Friuli, drawn from the OSM
+    // waymarked line with figures measured by ORMA.
+    // Then 1719 and 1717 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1723 and 1721 with four more walks in the Foreste Casentinesi
+    // National Park, in the upper Bidente valley: Fiumari to San Paolo in
+    // Alpe, Campigna past the Villaneta hut, the Passo dei Tre Faggi to the
+    // Poggio Palaio and Spescia to the Poggio Montironi.
+    // Then 1725 and 1723 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 1733 and 1731 with 8 photo-held Lombardy walks built with their
+    // route map (holds-lombardy-1): Sarnico to the Croce di Predore, two in
+    // the Alto Garda Bresciano park, three in Valle Camonica, and the Val
+    // Sanguigno and Curone walks from in-Lombardia.
+    // Then 1735 and 1733 with a loop from Bellwald into the Fieschertal and
+    // the Kneipp path at Blitzingen in the Goms (both with the map picture
+    // until a photo comes).
+    // Then 1741 and 1739 with the first six walks from the Pinzgau in the
+    // Hohe Tauern National Park region of Land Salzburg: the
+    // Trattenbachtal, the Smaragdweg, two Neukirchen winter walks, the
+    // Plattenkogel from the Finkau and the Feldereralm above Rauris (all
+    // with the map picture until a photo comes).
+    // Then 1746 and 1744 with four walks in the Wildschönau and the
+    // Lebenberg round from Kitzbühel (all with the map picture until a
+    // photo comes).
+    // Then 1754 and 1752 with more photo-held Dolomites walks built with
+    // their route map as the picture (owner, 10 December 2026).
+    // Then 1758 and 1756 with four walks in the Romagna Apennines: the Lago
+    // Pontini to Monte Comero, Riti above Bagno di Romagna, Falera under
+    // Monte Fumaiolo, and Scarzana past the Gigante del Tramazzo.
+    // Then 1763 and 1761 with the first walks around the Corno alle Scale,
+    // five paths of the Emilia-Romagna path register: Pian d’Ivo and the
+    // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
+    // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
+    // above Porretta Terme.
+    // Then 1791 and 1789 with walks on the CAI paths of the Apuan Alps and
+    // the Garfagnana.
+    // Then 1850 and 1848 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 3).
+    // Then 1906 and 1904 with 56 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 4).
+    // Then 1963 and 1961 with 57 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 5).
+    // Then 1986 and 1984 with more walks in Provence & Côte d’Azur, from
+    // the Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and
+    // Préalpes d’Azur regional parks and the Département du Var.
+    // Then 2041 and 2039 with 55 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 6).
-    // Then 1509 and 1507 with 55 walks on waymarked OSM/CAI paths in the
-    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 6).
-    expect(catalogue).toHaveLength(1509);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1507);
+    expect(catalogue).toHaveLength(2041);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2039);
   });
 
   test('requires the artwork the public trail page needs',()=>{

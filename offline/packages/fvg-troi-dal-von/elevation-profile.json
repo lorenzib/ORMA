@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fvg-troi-dal-von",
+  "distanceKm": 6.6,
+  "ascentM": 371,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 920
+    },
+    {
+      "km": 0.2,
+      "elev": 907
+    },
+    {
+      "km": 0.5,
+      "elev": 918
+    },
+    {
+      "km": 1,
+      "elev": 1025
+    },
+    {
+      "km": 1.5,
+      "elev": 1083
+    },
+    {
+      "km": 2,
+      "elev": 1171
+    },
+    {
+      "km": 2.5,
+      "elev": 1250
+    },
+    {
+      "km": 2.6,
+      "elev": 1254
+    },
+    {
+      "km": 3,
+      "elev": 1162
+    },
+    {
+      "km": 3.5,
+      "elev": 1097
+    },
+    {
+      "km": 3.9,
+      "elev": 1046
+    },
+    {
+      "km": 4.4,
+      "elev": 975
+    },
+    {
+      "km": 4.9,
+      "elev": 955
+    },
+    {
+      "km": 5.4,
+      "elev": 945
+    },
+    {
+      "km": 5.9,
+      "elev": 930
+    },
+    {
+      "km": 6.5,
+      "elev": 913
+    },
+    {
+      "km": 6.6,
+      "elev": 917
+    }
+  ]
+}

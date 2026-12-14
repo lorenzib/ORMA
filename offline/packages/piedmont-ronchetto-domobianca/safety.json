@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ronchetto-domobianca",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 760,
+    "highestPointM": 1076,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.119035,
+    "lng": 8.277272,
+    "label": "Ronchetto, Domodossola, where waymarked path D03 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 230 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Domobianca from Ronchetto": "Da Ronchetto a Domobianca",
+    "Ronchetto, Domodossola, where waymarked path D03 starts": "Ronchetto, Domodossola, dove parte il sentiero D03",
+    "The path crosses or follows a road for about 230 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 230 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

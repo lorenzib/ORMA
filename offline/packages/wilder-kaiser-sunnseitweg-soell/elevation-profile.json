@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wilder-kaiser-sunnseitweg-soell",
+  "distanceKm": 11,
+  "ascentM": 420,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 703
+    },
+    {
+      "km": 0.2,
+      "elev": 700
+    },
+    {
+      "km": 0.8,
+      "elev": 764
+    },
+    {
+      "km": 1.7,
+      "elev": 777
+    },
+    {
+      "km": 2.5,
+      "elev": 799
+    },
+    {
+      "km": 3.3,
+      "elev": 899
+    },
+    {
+      "km": 4.2,
+      "elev": 979
+    },
+    {
+      "km": 5,
+      "elev": 1045
+    },
+    {
+      "km": 5.9,
+      "elev": 978
+    },
+    {
+      "km": 6.7,
+      "elev": 800
+    },
+    {
+      "km": 7.5,
+      "elev": 821
+    },
+    {
+      "km": 8.4,
+      "elev": 768
+    },
+    {
+      "km": 9.2,
+      "elev": 771
+    },
+    {
+      "km": 10,
+      "elev": 739
+    },
+    {
+      "km": 10.9,
+      "elev": 703
+    },
+    {
+      "km": 11,
+      "elev": 703
+    }
+  ]
+}

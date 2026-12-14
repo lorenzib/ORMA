@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-ortise-malga-pozze",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 466,
+    "highestPointM": 2242,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.335142,
+    "lng": 10.775752,
+    "label": "The no-through-traffic sign at the Pozze/Bronzolo fork above Ortisè, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3520899,
+      "lng": 10.7558146,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Above the Baita Pozze the road crosses open alpine pasture: carry water and sun cover for your dog, and turn back if a storm builds.",
+    "Cows graze the Pozze pastures in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Pozze above Ortisè": "Ortisè – Malga Pozze",
+    "The no-through-traffic sign at the Pozze/Bronzolo fork above Ortisè, the published start": "Il divieto di transito al bivio Pozze/Bronzolo sopra Ortisè, la partenza indicata",
+    "Above the Baita Pozze the road crosses open alpine pasture: carry water and sun cover for your dog, and turn back if a storm builds.": "Sopra la Baita Pozze la strada attraversa pascoli alpini aperti: porta acqua e protezione dal sole per il cane, e torna indietro se si prepara un temporale.",
+    "Cows graze the Pozze pastures in summer: keep your dog on a short lead near the herd and give the animals room.": "D’estate le vacche pascolano a Pozze: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+  }
+}
