@@ -9,12 +9,12 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('finishing the wizard returns to the page it was opened from, and only to this site', () => {
     const body = controller.match(/function wizardReturn\(\) \{([\s\S]*?)\n  \}/)[1];
-    const returnFor = search => new Function('window', 'URLSearchParams', body)({ location:{ search } }, URLSearchParams);
+    const returnFor = search => new Function('window', 'URLSearchParams', 'URL', body)({ location:{ search, href:'https://www.app-orma.com/' + search, origin:'https://www.app-orma.com' } }, URLSearchParams, URL);
     const next = target => returnFor('?wizard=1&next=' + encodeURIComponent(target));
 
-    expect(next('trail.html?id=lago-di-carezza-loop#map')).toBe('trail.html?id=lago-di-carezza-loop#map');
-    expect(next('trails/lago-di-braies-seeweg-circuit.html')).toBe('trails/lago-di-braies-seeweg-circuit.html');
-    expect(next('browse-trails.html?region=savoy')).toBe('browse-trails.html?region=savoy');
+    expect(next('trail.html?id=lago-di-carezza-loop#map')).toBe('/trail.html?id=lago-di-carezza-loop#map');
+    expect(next('trails/lago-di-braies-seeweg-circuit.html')).toBe('/trails/lago-di-braies-seeweg-circuit.html');
+    expect(next('browse-trails.html?region=savoy')).toBe('/browse-trails.html?region=savoy');
     expect(returnFor('?wizard=1')).toBe('');
     for(const hostile of ['https://evil.example/trail.html', '//evil.example/trail.html', '/trail.html', 'javascript:alert(1)', 'account.html']){
       expect(next(hostile)).toBe('');
