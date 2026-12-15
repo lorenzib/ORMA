@@ -827,8 +827,12 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1807 and 1805 with more walks in Provence & Côte d’Azur:
+    // Randoxygène routes in the Alpes-Maritimes hills and the hills round
+    // Digne, the Duyes and Asse valleys, the Annot sandstone country and
+    // the Luberon edge of the Alpes-de-Haute-Provence.
+    expect(catalogue).toHaveLength(1807);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1805);
   });
 
   test('requires the artwork the public trail page needs',()=>{

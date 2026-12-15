@@ -8228,6 +8228,226 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "provence-tour-de-gauron-bergue": {
+      "name": "Tour de Gauron loop from Bergue Supérieur",
+      "slug": "tour-de-gauron-loop-from-bergue-superieur",
+      "gloss": "a loop from Bergue Supérieur above the Roya on old paved mule paths through Granile and the Granges de Gauron to the Pas de la Tranchée, and back down the Vallon de Bergue"
+    },
+    "provence-traversee-des-miroirs-saint-pons": {
+      "name": "Plateau des Miroirs to Gréolières from Saint-Pons",
+      "slug": "plateau-des-miroirs-to-greolieres-from-saint-pons",
+      "gloss": "a there-and-back from the hamlet of Saint-Pons on old mule paths over the pastures to the Plateau des Miroirs and down the GR4 to Gréolières"
+    },
+    "provence-plateau-de-saint-barnabe-courmes": {
+      "name": "Plateau de Saint-Barnabé loop from Courmes",
+      "slug": "plateau-de-saint-barnabe-loop-from-courmes",
+      "gloss": "a loop from Courmes up the Chemin des Combes to the karst Plateau de Saint-Barnabé and the Saint-Jean-Baptiste oratory, back along the GR51 above the upper Loup valley"
+    },
+    "provence-circuit-du-castellet-saint-jeannet": {
+      "name": "Le Castellet loop from Saint-Jeannet",
+      "slug": "le-castellet-loop-from-saint-jeannet",
+      "gloss": "a loop from Saint-Jeannet up old tracks and hill paths past the ruins of Le Castellet, back on the Chemin du Pont de la Cagne past the Chapelle Notre-Dame des Baous"
+    },
+    "provence-arche-du-ponadieu-saint-vallier": {
+      "name": "Arche naturelle de Ponadieu loop from the Chemin de la Siagne",
+      "slug": "arche-naturelle-de-ponadieu-loop-from-the-chemin-de-la-siagne",
+      "gloss": "a short shaded loop at Saint-Vallier-de-Thiey on a gravel mountain path past Jeanoune to the natural arch of Ponadieu, back along the Chemin de la Siagne"
+    },
+    "provence-mont-saint-martin-mandelieu": {
+      "name": "Mont Saint-Martin loop from the Chemin de Maure Vieil",
+      "slug": "mont-saint-martin-loop-from-the-chemin-de-maure-vieil",
+      "gloss": "a shaded loop in the Estérel hills above Mandelieu-la-Napoule on forest tracks past Maure Vieil, up a path to Mont Saint-Martin and back by the Piste des Œufs de Bouc"
+    },
+    "provence-mont-razet-col-de-castillon": {
+      "name": "Mont Razet loop from the Col de Castillon",
+      "slug": "mont-razet-loop-from-the-col-de-castillon",
+      "gloss": "a mountain loop from the Col de Castillon in the Pays Mentonnais up past Biatonéa and La Pierre Pointue to the top of Mont Razet, back down past Fontanelle"
+    },
+    "provence-panorama-du-velodrome-la-javie": {
+      "name": "Panorama du Vélodrome from the Bès valley",
+      "slug": "panorama-du-velodrome-from-the-bes-valley",
+      "gloss": "a there-and-back from the Bès torrent up through red earth and woods to the abandoned village of Vieil Esclangon and the Panorama du Vélodrome viewpoint"
+    },
+    "provence-escoubaye-la-breole": {
+      "name": "L’Escoubaye loop from La Bréole",
+      "slug": "l-escoubaye-loop-from-la-breole",
+      "gloss": "a loop from La Bréole over the hill of the old castle and through the pines to the Escoubaye viewpoint, with views of the Serre-Ponçon dam"
+    },
+    "provence-col-de-lun-les-omergues": {
+      "name": "Col de Lun and Piedblacun loop from Montfroc",
+      "slug": "col-de-lun-and-piedblacun-loop-from-montfroc",
+      "gloss": "a loop from Montfroc up through the pines to the Col de Lun and the Piedblacun plateau, down towards Les Omergues and back past fields and woods"
+    },
+    "provence-trois-chapelles-digne-les-bains": {
+      "name": "Three chapels loop above Digne-les-Bains",
+      "slug": "three-chapels-loop-above-digne-les-bains",
+      "gloss": "a loop from Digne-les-Bains up through the pine woods past the chapels of Notre-Dame de Lourdes and Saint-Vincent to the chapel of La Croix, and back through oak woods"
+    },
+    "provence-puy-de-rent-annot": {
+      "name": "Puy de Rent from the Refuge de Roncharel",
+      "slug": "puy-de-rent-from-the-refuge-de-roncharel",
+      "gloss": "a there-and-back from the Refuge de Roncharel above Annot on paths and forest tracks through replanted larch woods to the summit of the Puy de Rent"
+    },
+    "provence-foret-de-valentin-selonnet": {
+      "name": "Forêt de Valentin loop from Chabanon",
+      "slug": "foret-de-valentin-loop-from-chabanon",
+      "gloss": "a family loop from the Chabanon resort on a forest track through the forest of Valentin, past the Cabane de Pra Long with views over the pastures and the valley"
+    },
+    "provence-circuit-des-cols-hautes-duyes": {
+      "name": "Col Saint-Pierre and Col d’Ainac loop from Auribeau",
+      "slug": "col-saint-pierre-and-col-d-ainac-loop-from-auribeau",
+      "gloss": "a loop from the hamlet of Auribeau up to the Col Saint-Pierre, along a forest track under the limestone cliffs of the Barre de Géruen and down by the Col d’Ainac"
+    },
+    "provence-tour-de-praconteau-peyruis": {
+      "name": "Tour de Praconteau loop from Peyruis",
+      "slug": "tour-de-praconteau-loop-from-peyruis",
+      "gloss": "a forest loop from Peyruis past the ruins of its castle, round the hill of Tourdeaux to Augès and along the side of the Beuvon valley, with a steep way down to the village"
+    },
+    "provence-pre-du-bois-verdaches": {
+      "name": "Pré du Bois loop from Verdaches",
+      "slug": "pre-du-bois-loop-from-verdaches",
+      "gloss": "a wooded loop from Verdaches in the Bès valley on the lanes, tracks and cattle path to the communal pastures, back across a ford"
+    },
+    "provence-chapelle-notre-dame-mezel": {
+      "name": "Chapelle Notre-Dame loop from Mézel",
+      "slug": "chapelle-notre-dame-loop-from-mezel",
+      "gloss": "a short loop from Mézel up to the Chapelle Notre-Dame on the hill above the Asse valley, through woods and open slopes, and back by the Chemin de Bimont and its olive trees"
+    },
+    "provence-bastide-neuve-montjustin": {
+      "name": "Bastide Neuve loop from Montjustin",
+      "slug": "bastide-neuve-loop-from-montjustin",
+      "gloss": "a loop from the hilltop village of Montjustin down a shady path to the Bastide Neuve, along the fields towards Céreste and back up a track on the hills above the Aiguebelle and Encrême valleys"
+    },
+    "provence-belvedere-de-treguier-moustiers-sainte-marie": {
+      "name": "Belvédère de Tréguier from Moustiers-Sainte-Marie",
+      "slug": "belvedere-de-treguier-from-moustiers-sainte-marie",
+      "gloss": "a discovery path from the chapelle Sainte-Anne at Moustiers-Sainte-Marie past olive terraces and across the ravin de Courchon to a viewpoint over the lac de Sainte-Croix, and back"
+    },
+    "provence-hameaux-de-verdaches": {
+      "name": "Hamlets of Verdaches loop from Verdaches",
+      "slug": "hamlets-of-verdaches-loop-from-verdaches",
+      "gloss": "a loop from Verdaches through woods and pastures up to the hamlet of la Sambue and down a stream valley to the hamlet of la Route"
+    },
+    "provence-pic-du-puy-aiglun": {
+      "name": "Pic du Puy and Vieil Aiglun from Aiglun",
+      "slug": "pic-du-puy-and-vieil-aiglun-from-aiglun",
+      "gloss": "a path from the town hall of Aiglun up past a chapel and the abandoned village of Vieil Aiglun to the Puy, the highest point of the commune, and back"
+    },
+    "provence-grou-de-bane-banon": {
+      "name": "Grou de Bane loop from Banon",
+      "slug": "grou-de-bane-loop-from-banon",
+      "gloss": "a loop from Banon up a rising traverse through the wooded massif to the summit of the Grou de Bane, and back down the north side on a track"
+    },
+    "provence-pas-des-portes-noyers-sur-jabron": {
+      "name": "Pas des Portes from the Coulet de Louron",
+      "slug": "pas-des-portes-from-the-coulet-de-louron",
+      "gloss": "a biodiversity trail from the Coulet de Louron through woods past the Jas de Madame to the paved Pas des Portes above the Jabron valley, and back"
+    },
+    "provence-plateau-de-la-palud-ubraye": {
+      "name": "Plateau de la Palud loop from Ubraye",
+      "slug": "plateau-de-la-palud-loop-from-ubraye",
+      "gloss": "a loop from Ubraye up through forest and a dry slope to the hamlet of le Touyet, across the wetland of la Palud and back through the forest"
+    },
+    "provence-la-salette-montclar": {
+      "name": "La Salette loop from Montclar",
+      "slug": "la-salette-loop-from-montclar",
+      "gloss": "a short loop from the Serre Nauzet road at Montclar past a chapel and the clock tower to the Grangeasses, with views over the Blanche valley"
+    },
+    "provence-col-de-clapouse-barles": {
+      "name": "Col de Clapouse loop from the Descoure track near Barles",
+      "slug": "col-de-clapouse-loop-from-the-descoure-track-near-barles",
+      "gloss": "a loop from the end of the Descoure track near Barles up the river to the Col de Clapouse, across the pastures to the Cabane de Chine and down through the woods"
+    },
+    "provence-sources-du-rouveiret-digne-les-bains": {
+      "name": "Ravin du Rouveiret loop from Courbons",
+      "slug": "ravin-du-rouveiret-loop-from-courbons",
+      "gloss": "a loop from Courbons above the Bléone valley by Saint-Barnabé and Vachon to the Col de Peipin, down into the ravin du Rouveiret and back up to the village"
+    },
+    "provence-foret-du-prieure-ganagobie": {
+      "name": "Forêt du Prieuré loop from Ganagobie",
+      "slug": "foret-du-prieure-loop-from-ganagobie",
+      "gloss": "a loop from Ganagobie on forest tracks through the Forêt domaniale du Prieuré to the Col de la Bane, down to the ravin du Pont Bernard and back along the canal de Manosque"
+    },
+    "provence-col-des-cloches-barles": {
+      "name": "Col des Cloches from the Route du Forest near Barles",
+      "slug": "col-des-cloches-from-the-route-du-forest-near-barles",
+      "gloss": "a path from the Route du Forest near Barles up through the high pastures of the Monges, below the Barre de Chine, to the col between the Grande and the Petite Cloche, and back"
+    },
+    "provence-le-castellas-saint-martin-les-eaux": {
+      "name": "Le Castellas loop from Saint-Martin-les-Eaux",
+      "slug": "le-castellas-loop-from-saint-martin-les-eaux",
+      "gloss": "a short loop from Saint-Martin-les-Eaux up through broom heath by the Castellas to a plateau with views of the Luberon and the Montagne de Lure"
+    },
+    "provence-les-subis-saint-andre-les-alpes": {
+      "name": "Les Subis loop from Saint-André-les-Alpes",
+      "slug": "les-subis-loop-from-saint-andre-les-alpes",
+      "gloss": "a loop from the tourist office of Saint-André-les-Alpes on shady forest paths over the small massif of les Subis above the lac de Castillon"
+    },
+    "provence-vieux-bras-d-asse-bras-d-asse": {
+      "name": "Vieux-Bras from Bras-d’Asse",
+      "slug": "vieux-bras-from-bras-d-asse",
+      "gloss": "a botanical path from Bras-d’Asse past the Saint-Nicolas wayside shrine up to the old hilltop village of Vieux-Bras and its chapel, and back"
+    },
+    "provence-boucle-de-l-asseroux-revest-saint-martin": {
+      "name": "Asséroux loop from Le Revest",
+      "slug": "asseroux-loop-from-le-revest",
+      "gloss": "a loop from the hamlet of Le Revest round the hill of La Gaie, through fields and oak woods to the hamlet of La Blache and back"
+    },
+    "provence-lac-des-monges-bayons": {
+      "name": "Lac des Monges loop from Esparron-la-Bâtie",
+      "slug": "lac-des-monges-loop-from-esparron-la-batie",
+      "gloss": "a loop from Esparron-la-Bâtie over the Croix de Beaudinard down to the hamlet of Beaudinard, up through pines to the Lac des Monges and back along the crest of La Pinée"
+    },
+    "provence-sommet-du-trainon-saint-geniez": {
+      "name": "Sommet du Trainon from Saint-Geniez",
+      "slug": "sommet-du-trainon-from-saint-geniez",
+      "gloss": "a climb from Saint-Geniez up to the Pas de l’Échelle and along the pasture ridge to the summit of the Trainon, and back the same way"
+    },
+    "provence-tour-des-plaines-saint-julien-d-asse": {
+      "name": "Plaines d’Entrevennes loop from Saint-Julien-d’Asse",
+      "slug": "plaines-d-entrevennes-loop-from-saint-julien-d-asse",
+      "gloss": "a loop from the hilltop village of Saint-Julien-d’Asse up a wooded spur to the lavender and wheat fields of the Plaines, and back down through woods, small valleys and olive groves"
+    },
+    "provence-bergerie-de-marignol-moustiers-sainte-marie": {
+      "name": "Bergerie de Marignol loop from the Collet de Naverre",
+      "slug": "bergerie-de-marignol-loop-from-the-collet-de-naverre",
+      "gloss": "a loop from the Collet de Naverre up through the Montdenier state forest to the old sheepfold of Marignol, and back past Grossière, Vincel and their lavandin fields"
+    },
+    "provence-balcons-du-lac-ubaye-serre-poncon": {
+      "name": "Balcons du Lac loop from Le Fein",
+      "slug": "balcons-du-lac-loop-from-le-fein",
+      "gloss": "a loop from the beach at Le Fein on Lake Serre-Ponçon up through the pines of the Bois de Pierras and back along a track with open views over the lake and the Ubaye valley"
+    },
+    "provence-tour-de-la-colle-sisteron": {
+      "name": "Crête du Molard loop from Sisteron",
+      "slug": "crete-du-molard-loop-from-sisteron",
+      "gloss": "a loop from Sisteron up through the forest in zigzags to the crest of the Molard, over the Col de la Mairie and back round the north side of the Bois du Molard"
+    },
+    "provence-circuit-de-pourachere-malijai": {
+      "name": "Pourachère ridge from Malijai",
+      "slug": "pourachere-ridge-from-malijai",
+      "gloss": "a walk from Malijai along a wide track up a wooded ravine and a steep path through the woods to a ridge over the Durance valley, and back the same way"
+    },
+    "provence-circuit-de-vincel-moustiers-sainte-marie": {
+      "name": "Plateau de Vénascle loop from Moustiers-Sainte-Marie",
+      "slug": "plateau-de-venascle-loop-from-moustiers-sainte-marie",
+      "gloss": "a loop from Moustiers-Sainte-Marie up through the woods to the plateau of Vénascle and back down the Chemin de Courchon, with views over the Lac de Sainte-Croix"
+    },
+    "provence-tour-des-plaines-villemus": {
+      "name": "Ravin des Plaines loop from Villemus",
+      "slug": "ravin-des-plaines-loop-from-villemus",
+      "gloss": "a short loop from Villemus through woods and fields along the Ravin des Plaines and back by the hamlet of Le Teyron"
+    },
+    "provence-lac-des-sagnes-thorame-haute": {
+      "name": "Lac des Sagnes from Thorame-Haute",
+      "slug": "lac-des-sagnes-from-thorame-haute",
+      "gloss": "a walk from the village of Thorame-Haute across the fields on tracks of the GRP Tour du Haut Verdon to the small Lac des Sagnes, round its shore and back"
+    },
+    "provence-tour-des-champons-allons": {
+      "name": "Champons streams loop from Allons",
+      "slug": "champons-streams-loop-from-allons",
+      "gloss": "a short shaded loop from the village of Allons along the water, crossing from one bank to the other of the Combes and Champons streams"
     }
   }
 }

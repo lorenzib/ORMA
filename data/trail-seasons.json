@@ -19954,6 +19954,18 @@
         "highPoint": 652
       }
     },
+    "provence-arche-du-ponadieu-saint-vallier": {
+      "highPoint": 705,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 705
+      }
+    },
     "provence-aurel-terre-de-lavande": {
       "highPoint": 836,
       "snow": {
@@ -19978,6 +19990,18 @@
         "highPoint": 635
       }
     },
+    "provence-balcons-du-lac-ubaye-serre-poncon": {
+      "highPoint": 1016,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1016
+      }
+    },
     "provence-barre-de-cuers": {
       "highPoint": 617,
       "snow": {
@@ -19988,6 +20012,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 617
+      }
+    },
+    "provence-bastide-neuve-montjustin": {
+      "highPoint": 562,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 562
+      }
+    },
+    "provence-belvedere-de-treguier-moustiers-sainte-marie": {
+      "highPoint": 738,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 738
+      }
+    },
+    "provence-bergerie-de-marignol-moustiers-sainte-marie": {
+      "highPoint": 1326,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1326
       }
     },
     "provence-bois-de-cavaillon": {
@@ -20014,6 +20074,18 @@
         "highPoint": 826
       }
     },
+    "provence-boucle-de-l-asseroux-revest-saint-martin": {
+      "highPoint": 793,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 793
+      }
+    },
     "provence-cabredor-les-arcs": {
       "highPoint": 170,
       "snow": {
@@ -20036,6 +20108,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 300
+      }
+    },
+    "provence-chapelle-notre-dame-mezel": {
+      "highPoint": 746,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 746
       }
     },
     "provence-chapelle-saint-probace-tourves": {
@@ -20100,6 +20184,68 @@
         "highPoint": 1743
       }
     },
+    "provence-circuit-de-pourachere-malijai": {
+      "highPoint": 839,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 839
+      }
+    },
+    "provence-circuit-de-vincel-moustiers-sainte-marie": {
+      "highPoint": 989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 989
+      }
+    },
+    "provence-circuit-des-cols-hautes-duyes": {
+      "highPoint": 1377,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1377
+      }
+    },
+    "provence-circuit-du-castellet-saint-jeannet": {
+      "highPoint": 785,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 785
+      }
+    },
+    "provence-col-de-clapouse-barles": {
+      "highPoint": 1714,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1714
+      }
+    },
     "provence-col-de-coursegoules": {
       "highPoint": 1417,
       "snow": {
@@ -20110,6 +20256,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1417
+      }
+    },
+    "provence-col-de-lun-les-omergues": {
+      "highPoint": 893,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 893
+      }
+    },
+    "provence-col-des-cloches-barles": {
+      "highPoint": 1716,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1716
       }
     },
     "provence-combe-de-curnier": {
@@ -20172,6 +20344,18 @@
         "highPoint": 692
       }
     },
+    "provence-escoubaye-la-breole": {
+      "highPoint": 995,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 995
+      }
+    },
     "provence-ferme-brulee-demandolx": {
       "highPoint": 1292,
       "snow": {
@@ -20182,6 +20366,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 1292
+      }
+    },
+    "provence-foret-de-valentin-selonnet": {
+      "highPoint": 1626,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1626
       }
     },
     "provence-foret-du-pelenc": {
@@ -20196,6 +20394,18 @@
         "highPoint": 552
       }
     },
+    "provence-foret-du-prieure-ganagobie": {
+      "highPoint": 702,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 702
+      }
+    },
     "provence-gros-cerveau-sanary": {
       "highPoint": 427,
       "snow": {
@@ -20206,6 +20416,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 427
+      }
+    },
+    "provence-grou-de-bane-banon": {
+      "highPoint": 1073,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1073
+      }
+    },
+    "provence-hameaux-de-verdaches": {
+      "highPoint": 1375,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1375
       }
     },
     "provence-la-lebriere": {
@@ -20220,6 +20454,42 @@
         "highPoint": 759
       }
     },
+    "provence-la-salette-montclar": {
+      "highPoint": 1373,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1373
+      }
+    },
+    "provence-lac-des-monges-bayons": {
+      "highPoint": 1566,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1566
+      }
+    },
+    "provence-lac-des-sagnes-thorame-haute": {
+      "highPoint": 1162,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1162
+      }
+    },
     "provence-lagnes-sentier-decouverte": {
       "highPoint": 221,
       "snow": {
@@ -20230,6 +20500,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 221
+      }
+    },
+    "provence-le-castellas-saint-martin-les-eaux": {
+      "highPoint": 630,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 630
       }
     },
     "provence-le-fayet-comps": {
@@ -20254,6 +20536,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 795
+      }
+    },
+    "provence-les-subis-saint-andre-les-alpes": {
+      "highPoint": 1204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1204
       }
     },
     "provence-les-terriers-les-arcs": {
@@ -20306,6 +20600,30 @@
         "highPoint": 578
       }
     },
+    "provence-mont-razet-col-de-castillon": {
+      "highPoint": 1256,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1256
+      }
+    },
+    "provence-mont-saint-martin-mandelieu": {
+      "highPoint": 324,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 324
+      }
+    },
     "provence-mont-vial": {
       "highPoint": 1531,
       "snow": {
@@ -20354,6 +20672,30 @@
         "highPoint": 513
       }
     },
+    "provence-panorama-du-velodrome-la-javie": {
+      "highPoint": 1104,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1104
+      }
+    },
+    "provence-pas-des-portes-noyers-sur-jabron": {
+      "highPoint": 1154,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1154
+      }
+    },
     "provence-pelenc-moissac": {
       "highPoint": 581,
       "snow": {
@@ -20366,6 +20708,42 @@
         "highPoint": 581
       }
     },
+    "provence-pic-du-puy-aiglun": {
+      "highPoint": 884,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 884
+      }
+    },
+    "provence-plateau-de-la-palud-ubraye": {
+      "highPoint": 1294,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1294
+      }
+    },
+    "provence-plateau-de-saint-barnabe-courmes": {
+      "highPoint": 961,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 961
+      }
+    },
     "provence-pont-des-fees-grimaud": {
       "highPoint": 102,
       "snow": {
@@ -20376,6 +20754,33 @@
         ],
         "likelihood": "occasional",
         "highPoint": 102
+      }
+    },
+    "provence-pre-du-bois-verdaches": {
+      "highPoint": 1521,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1521
+      }
+    },
+    "provence-puy-de-rent-annot": {
+      "highPoint": 1989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1989
       }
     },
     "provence-quatre-freres-decouverte": {
@@ -20450,6 +20855,32 @@
         "highPoint": 1228
       }
     },
+    "provence-sommet-du-trainon-saint-geniez": {
+      "highPoint": 1629,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1629
+      }
+    },
+    "provence-sources-du-rouveiret-digne-les-bains": {
+      "highPoint": 1104,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1104
+      }
+    },
     "provence-tete-de-cade": {
       "highPoint": 523,
       "snow": {
@@ -20460,6 +20891,80 @@
         ],
         "likelihood": "occasional",
         "highPoint": 523
+      }
+    },
+    "provence-tour-de-gauron-bergue": {
+      "highPoint": 1639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1639
+      }
+    },
+    "provence-tour-de-la-colle-sisteron": {
+      "highPoint": 905,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 905
+      }
+    },
+    "provence-tour-de-praconteau-peyruis": {
+      "highPoint": 764,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 764
+      }
+    },
+    "provence-tour-des-champons-allons": {
+      "highPoint": 1203,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1203
+      }
+    },
+    "provence-tour-des-plaines-saint-julien-d-asse": {
+      "highPoint": 749,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 749
+      }
+    },
+    "provence-tour-des-plaines-villemus": {
+      "highPoint": 671,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 671
       }
     },
     "provence-tour-du-faucon-puget-ville": {
@@ -20474,6 +20979,30 @@
         "highPoint": 360
       }
     },
+    "provence-traversee-des-miroirs-saint-pons": {
+      "highPoint": 1171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1171
+      }
+    },
+    "provence-trois-chapelles-digne-les-bains": {
+      "highPoint": 846,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 846
+      }
+    },
     "provence-valmouriane-saint-remy": {
       "highPoint": 285,
       "snow": {
@@ -20484,6 +21013,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 285
+      }
+    },
+    "provence-vieux-bras-d-asse-bras-d-asse": {
+      "highPoint": 611,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 611
       }
     },
     "rauris-bucheben-steinalm-feldereralm": {

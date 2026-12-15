@@ -13913,6 +13913,358 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "provence-tour-de-gauron-bergue": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/tour-de-gauron",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Tour de Gauron",
+      "quote": "Dénivelée : +770 m / −770 m · Durée : 5 heures · Niveau : Randonnée sportive · Période conseillée : Juin à Septembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-traversee-des-miroirs-saint-pons": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/traversee-des-miroirs",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Traversée des Miroirs",
+      "quote": "Départ : Au départ de Gréolières, hameau de Saint-Pons (780 m) · Dénivelée : +420 m / −360 m · Durée : 3 heures 30 · Niveau : Moyenne · Période conseillée : Avril à décembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-plateau-de-saint-barnabe-courmes": {
+      "url": "https://randoxygene.departement06.fr/annuaire-general/plateau-de-saint-barnabe",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Plateau de Saint-Barnabé",
+      "quote": "Départ : Au départ de Courmes (630 m) · Dénivelée : +350 m / −350 m · Durée : 3 heures aller-retour · Niveau : Moyenne · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-du-castellet-saint-jeannet": {
+      "url": "https://www.openstreetmap.org/relation/5747277",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Castellet",
+      "quote": "Itinéraire balisé «Circuit du Castellet» · Département des Alpes-Maritimes · OpenStreetMap relation 5747277",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-arche-du-ponadieu-saint-vallier": {
+      "url": "https://www.openstreetmap.org/relation/11060868",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Arche du Ponadieu",
+      "quote": "Itinéraire balisé «Arche du Ponadieu» · Département des Alpes-Maritimes · OpenStreetMap relation 11060868",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-mont-saint-martin-mandelieu": {
+      "url": "https://www.openstreetmap.org/relation/13506190",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Mont Saint-Martin",
+      "quote": "Itinéraire balisé «Mont Saint-Martin» · Département des Alpes-Maritimes · OpenStreetMap relation 13506190",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-mont-razet-col-de-castillon": {
+      "url": "https://www.openstreetmap.org/relation/13506689",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Razet",
+      "quote": "Itinéraire balisé «Circuit du Razet» · Département des Alpes-Maritimes · OpenStreetMap relation 13506689",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-panorama-du-velodrome-la-javie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/202258",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Panorama du Vélodrome",
+      "quote": "Départ : Parking en bordure de la D900a, Vallée du Bès, Esclangon · Aller-retour · Distance : 4,6 km · Dénivelé positif : 349 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-escoubaye-la-breole": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/240398",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "L'Escoubaye",
+      "quote": "Départ : Place de la mairie, La Bréole · Boucle · Distance : 4,7 km · Dénivelé positif : 212 m · Durée : 1,5 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-col-de-lun-les-omergues": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328171",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sentier de la biodiversité \"Au rythme des plantes\"",
+      "quote": "Départ : Parking place du marché, Montfroc · Boucle · Distance : 7 km · Dénivelé positif : 167 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-trois-chapelles-digne-les-bains": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328943",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Trois chapelles",
+      "quote": "Départ : Avenue Paul Martin, Digne-les-Bains · Boucle · Distance : 3,6 km · Dénivelé positif : 263 m · Durée : 2 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-puy-de-rent-annot": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328621",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet du Puy de Rent (1 996 m) depuis Roncharel",
+      "quote": "Départ : Refuge de Roncharel, Annot · Aller-retour · Distance : 15,3 km · Dénivelé positif : 782 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-foret-de-valentin-selonnet": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328708",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "La forêt de Valentin",
+      "quote": "Départ : Station de Chabanon, Selonnet · Boucle · Distance : 5,8 km · Dénivelé positif : 127 m · Durée : 2 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-des-cols-hautes-duyes": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328924",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit des Cols",
+      "quote": "Départ : Près du château d'Auribeau, Hautes-Duyes · Boucle · Distance : 7,3 km · Dénivelé positif : 270 m · Durée : 2,5 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-de-praconteau-peyruis": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328976",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour de Praconteau",
+      "quote": "Départ : Mairie, Peyruis · Boucle · Distance : 13,7 km · Dénivelé positif : 459 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-pre-du-bois-verdaches": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329038",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Balade du Pré du Bois",
+      "quote": "Départ : Parking départ randonnées, Verdaches · Boucle · Distance : 12,6 km · Dénivelé positif : 393 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-chapelle-notre-dame-mezel": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329099",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Chapelle Notre-Dame",
+      "quote": "Départ : Mairie, Mézel · Boucle · Distance : 2,7 km · Dénivelé positif : 144 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-bastide-neuve-montjustin": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329134",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Balade de Montjustin à Céreste",
+      "quote": "Départ : Montjustin · Boucle · Distance : 5,5 km · Dénivelé positif : 184 m · Durée : 1,5 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-belvedere-de-treguier-moustiers-sainte-marie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/202646",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sentier de découverte de Tréguier",
+      "quote": "Départ : Chapelle Sainte-Anne, Moustiers-Sainte-Marie · Aller-retour · Distance : 4,3 km · Dénivelé positif : 93 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-hameaux-de-verdaches": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/240905",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Hameaux de Verdaches",
+      "quote": "Départ : Parking départ randonnées, Verdaches · Boucle · Distance : 6 km · Dénivelé positif : 247 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-pic-du-puy-aiglun": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/312005",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Pic du Puy - le Vieil Aiglun",
+      "quote": "Départ : Mairie du village, Aiglun · Aller-retour · Distance : 6,1 km · Dénivelé positif : 370 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-grou-de-bane-banon": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/327934",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Grou de Bane",
+      "quote": "Départ : Place Pierre Martel, Banon · Boucle · Distance : 5,5 km · Dénivelé positif : 281 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-pas-des-portes-noyers-sur-jabron": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328175",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sentier de la biodiversité \"De jas en pas\"",
+      "quote": "Départ : Coulet de Louron, Noyers-sur-Jabron · Aller-retour · Distance : 4,6 km · Dénivelé positif : 85 m · Durée : 2 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-plateau-de-la-palud-ubraye": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328626",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Plateau de la Palud",
+      "quote": "Départ : Ubraye · Boucle · Distance : 9 km · Dénivelé positif : 399 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-la-salette-montclar": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328712",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "La Salette",
+      "quote": "Départ : Route de Serre Nauzet, Montclar · Boucle · Distance : 3,4 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-col-de-clapouse-barles": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328926",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Col de Clapouse",
+      "quote": "Départ : Au terme de la piste, près du hameau de Vaux, à 3km de Barles · Boucle · Distance : 7,9 km · Dénivelé positif : 551 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-sources-du-rouveiret-digne-les-bains": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328947",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sources du Rouveiret",
+      "quote": "Départ : Centre du village, Courbons · Boucle · Distance : 15,3 km · Dénivelé positif : 553 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-foret-du-prieure-ganagobie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328977",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Forêt du Prieuré",
+      "quote": "Départ : Mairie, Ganagobie · Boucle · Distance : 10,9 km · Dénivelé positif : 370 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-col-des-cloches-barles": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329044",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Col des Cloches",
+      "quote": "Départ : Route du Forest, Barles · Aller-retour · Distance : 9,3 km · Dénivelé positif : 552 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-le-castellas-saint-martin-les-eaux": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329138",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Le Castellas",
+      "quote": "Départ : Saint-Martin les Eaux · Boucle · Distance : 2,2 km · Dénivelé positif : 71 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-les-subis-saint-andre-les-alpes": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328764",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Les Subis",
+      "quote": "Départ : Office de tourisme, Saint-André les Alpes · Boucle · Distance : 7,8 km · Dénivelé positif : 316 m · Durée : 5 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-vieux-bras-d-asse-bras-d-asse": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329106",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Montée du Vieux-Bras d'Asse",
+      "quote": "Départ : Bras d'Asse · Aller-retour · Distance : 2,3 km · Dénivelé positif : 136 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-boucle-de-l-asseroux-revest-saint-martin": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/236528",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Boucle de l'Asséroux",
+      "quote": "Départ : Hameau du Revest, Revest-Saint-Martin · Boucle · Distance : 3,63 km · Dénivelé positif : 74 m · Durée : 1,5 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-lac-des-monges-bayons": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/297061",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Lac des Monges",
+      "quote": "Départ : Eglise d'Esparron-la-Bâtie, Bayons · Boucle · Distance : 12,23 km · Dénivelé positif : 597 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-sommet-du-trainon-saint-geniez": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/325018",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet du Trainon (1 654 m)",
+      "quote": "Départ : Saint-Geniez · Aller-retour · Distance : 9,44 km · Dénivelé positif : 567 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-des-plaines-saint-julien-d-asse": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328071",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour des Plaines",
+      "quote": "Départ : Saint-Julien-d'Asse · Boucle · Distance : 8,54 km · Dénivelé positif : 302 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-bergerie-de-marignol-moustiers-sainte-marie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328536",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Marignol",
+      "quote": "Départ : Collet de Naverre, Moustiers-Sainte-Marie · Boucle · Distance : 11,08 km · Dénivelé positif : 386 m · Durée : 4,5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-balcons-du-lac-ubaye-serre-poncon": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328713",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Les Balcons du lac",
+      "quote": "Départ : Lieu-dit le Fein, Saint-Vincent les Forts · Boucle · Distance : 6,69 km · Dénivelé positif : 240 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-de-la-colle-sisteron": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328961",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Le tour de la Colle",
+      "quote": "Départ : Gendarmerie ou Mairie, Sisteron · Boucle · Distance : 11,99 km · Dénivelé positif : 491 m · Durée : 4,5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-de-pourachere-malijai": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328981",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit de Pourachère",
+      "quote": "Départ : Place de la république, Malijai · Aller-retour · Distance : 11,54 km · Dénivelé positif : 445 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-de-vincel-moustiers-sainte-marie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329055",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit de Vincel",
+      "quote": "Départ : Chapelle Sainte-Anne, Moustiers-Sainte-Marie · Boucle · Distance : 10,1 km · Dénivelé positif : 422 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-des-plaines-villemus": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329146",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour des plaines",
+      "quote": "Départ : Villemus · Boucle · Distance : 3,81 km · Dénivelé positif : 103 m · Durée : 1,25 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-lac-des-sagnes-thorame-haute": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328697",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Promenade du lac des Sagnes",
+      "quote": "Départ : Thorame haute · Boucle · Distance : 4,32 km · Dénivelé positif : 63 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-des-champons-allons": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328773",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour des Champons",
+      "quote": "Départ : Allons · Boucle · Distance : 3,91 km · Dénivelé positif : 121 m · Durée : 1,5 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
     }
   }
 }

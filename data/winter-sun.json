@@ -6886,6 +6886,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-arche-du-ponadieu-saint-vallier": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-aurel-terre-de-lavande": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -6896,8 +6901,28 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-balcons-du-lac-ubaye-serre-poncon": {
+      "hours": 3.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "provence-barre-de-cuers": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-bastide-neuve-montjustin": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-belvedere-de-treguier-moustiers-sainte-marie": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "provence-bergerie-de-marignol-moustiers-sainte-marie": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -6911,6 +6936,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-boucle-de-l-asseroux-revest-saint-martin": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 16
+    },
     "provence-cabredor-les-arcs": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -6920,6 +6950,11 @@
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-chapelle-notre-dame-mezel": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 13
     },
     "provence-chapelle-saint-probace-tourves": {
       "hours": 7,
@@ -6946,8 +6981,43 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-circuit-de-pourachere-malijai": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-de-vincel-moustiers-sainte-marie": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-des-cols-hautes-duyes": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-du-castellet-saint-jeannet": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-col-de-clapouse-barles": {
+      "hours": 2.1,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "provence-col-de-coursegoules": {
       "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-col-de-lun-les-omergues": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-col-des-cloches-barles": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -6976,8 +7046,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-escoubaye-la-breole": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-ferme-brulee-demandolx": {
       "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-foret-de-valentin-selonnet": {
+      "hours": 4.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -6986,9 +7066,24 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-foret-du-prieure-ganagobie": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-gros-cerveau-sanary": {
       "hours": 7.8,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-grou-de-bane-banon": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-hameaux-de-verdaches": {
+      "hours": 6.5,
+      "noSunShare": 0,
       "points": 20
     },
     "provence-la-lebriere": {
@@ -6996,10 +7091,30 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-la-salette-montclar": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "provence-lac-des-monges-bayons": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-lac-des-sagnes-thorame-haute": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 19
+    },
     "provence-lagnes-sentier-decouverte": {
       "hours": 7.6,
       "noSunShare": 0,
       "points": 17
+    },
+    "provence-le-castellas-saint-martin-les-eaux": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 11
     },
     "provence-le-fayet-comps": {
       "hours": 6.8,
@@ -7008,6 +7123,11 @@
     },
     "provence-les-charbonnieres": {
       "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-subis-saint-andre-les-alpes": {
+      "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -7031,6 +7151,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-mont-razet-col-de-castillon": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-saint-martin-mandelieu": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-mont-vial": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -7051,8 +7181,33 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-panorama-du-velodrome-la-javie": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pas-des-portes-noyers-sur-jabron": {
+      "hours": 4.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "provence-pelenc-moissac": {
       "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-pic-du-puy-aiglun": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-plateau-de-la-palud-ubraye": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-plateau-de-saint-barnabe-courmes": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -7060,6 +7215,16 @@
       "hours": 7.2,
       "noSunShare": 0,
       "points": 9
+    },
+    "provence-pre-du-bois-verdaches": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-puy-de-rent-annot": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-quatre-freres-decouverte": {
       "hours": 8.5,
@@ -7091,20 +7256,75 @@
       "noSunShare": 0,
       "points": 17
     },
+    "provence-sommet-du-trainon-saint-geniez": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sources-du-rouveiret-digne-les-bains": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-tete-de-cade": {
       "hours": 8.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-tour-de-gauron-bergue": {
+      "hours": 5.5,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "provence-tour-de-la-colle-sisteron": {
+      "hours": 4.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "provence-tour-de-praconteau-peyruis": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-des-champons-allons": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "provence-tour-des-plaines-saint-julien-d-asse": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-des-plaines-villemus": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 17
     },
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
       "noSunShare": 0,
       "points": 20
     },
+    "provence-traversee-des-miroirs-saint-pons": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-trois-chapelles-digne-les-bains": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 17
+    },
     "provence-valmouriane-saint-remy": {
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-vieux-bras-d-asse-bras-d-asse": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 11
     },
     "rauris-bucheben-steinalm-feldereralm": {
       "hours": 3.4,
