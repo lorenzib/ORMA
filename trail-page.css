@@ -1712,6 +1712,10 @@ body.map-fs-open #authModal{z-index:320;}
    map type as a three-way switch, then a chip for each thing to show. No
    layers button, panel or map type button on the map itself. */
 .td2 .trail-map-box :is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}
+/* Until the page script has moved the switch into the row and wired it,
+   it does not show at all: there is never a switch on screen that a tap
+   cannot reach. */
+.td2 .trail-map-box>.td-layer-switch{display:none;}
 .td2 .map-row{position:relative;min-width:0;}
 .td2 .map-row-scroll{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;}
 .td2 .map-row .td-layer-switch{position:static;flex:none;display:inline-flex;gap:0;padding:3px;border:1px solid #DEDDD0;border-radius:12px;background:#fff;}

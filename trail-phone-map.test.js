@@ -66,6 +66,8 @@ describe('map type and what to show: one row under the map', () => {
   });
 
   test('a tap on Map or Satellite before the map is ready is kept and applied, and 3D waits greyed', () => {
+    // Before the script runs the switch is not on screen at all.
+    expect(general).toContain('.td2 .trail-map-box>.td-layer-switch{display:none;}');
     expect(page).toContain('if(applyBase(sat)) { waitingBase = null; return; }');
     expect(page).toContain("if(!alreadyWaiting) map.once('idle', applyWaitingBase);");
     expect(page).toContain('if(reliefBtn) reliefBtn.disabled = true;');
