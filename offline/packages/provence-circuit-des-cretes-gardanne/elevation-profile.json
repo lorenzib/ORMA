@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-des-cretes-gardanne",
+  "distanceKm": 9.3,
+  "ascentM": 151,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 371
+    },
+    {
+      "km": 0.7,
+      "elev": 356
+    },
+    {
+      "km": 1.4,
+      "elev": 344
+    },
+    {
+      "km": 2.1,
+      "elev": 312
+    },
+    {
+      "km": 2.9,
+      "elev": 263
+    },
+    {
+      "km": 3.2,
+      "elev": 241
+    },
+    {
+      "km": 3.5,
+      "elev": 244
+    },
+    {
+      "km": 4.3,
+      "elev": 253
+    },
+    {
+      "km": 4.9,
+      "elev": 260
+    },
+    {
+      "km": 5.6,
+      "elev": 273
+    },
+    {
+      "km": 6.4,
+      "elev": 306
+    },
+    {
+      "km": 7.1,
+      "elev": 334
+    },
+    {
+      "km": 7.7,
+      "elev": 326
+    },
+    {
+      "km": 8.5,
+      "elev": 354
+    },
+    {
+      "km": 9,
+      "elev": 388
+    },
+    {
+      "km": 9.2,
+      "elev": 378
+    },
+    {
+      "km": 9.3,
+      "elev": 372
+    }
+  ]
+}

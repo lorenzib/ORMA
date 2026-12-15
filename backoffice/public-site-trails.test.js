@@ -827,8 +827,11 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1772 and 1770 with more walks in Provence & Côte d’Azur:
+    // waymarked routes in the Verdon, the Var hills, the Pays de Grasse and
+    // the Bouches-du-Rhône.
+    expect(catalogue).toHaveLength(1772);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1770);
   });
 
   test('requires the artwork the public trail page needs',()=>{

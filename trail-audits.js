@@ -160952,6 +160952,610 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'provence-sulagran-bauduen': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sulagran”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 17963201 «Sulagran», operator Bauduen (yellow bar, local network), a loop; figures measured by ORMA on the line: 1.5 km, 26 m, 0:30 h (drawn 1.52 km), between 470 m and 503 m. Keeper: the relation’s website tag points to the Office de Tourisme Intercommunal Lacs et Gorges du Verdon page «Sulagran», which publishes the loop (Boucle, 1.5 km, +42 m, about 45 min, Parking de Sulagran, signposts Lac, Fontaine-l’Évêque and Parking) and says « Les animaux doivent être tenus en laisse ». Commune: Bauduen (Var). Protected areas: none on the line. Roads: none in ways_in_order (path 0.98 km, track 0.54 km); no main road within 6 m. OSM: no mountain_hiking (T2) on the line. Shade 0%. Dog line: the tourist office’s lead advice on the walk page; no municipal order known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking de Sulagran – shore of Lac de Sainte-Croix – Fontaine-l’Évêque panels (Bauduen)",
+      distance: 1.5,
+      elevation: 26,
+      hours: '0.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short waymarked loop from the Sulagran car park down to the lake shore and back, as measured on the waymarked route (1.5 km, 26 m of climb, 0:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking de Sulagran in Bauduen: from the main road between kilometre posts 22 and 23, take the side road down towards the lake for about 500 m and park.",
+        "sequence": "From the Parking de Sulagran, follow the yellow waymarks and the “Lac” signs down a path towards Lac de Sainte-Croix. At the waterside turn left and walk along the shore, among dry-ground plants and cracked limestone. Take the track on the left towards the pumping station; at the next junction follow the “Fontaine-l’Évêque” signpost right, back towards the lake. At the following junction the panels on the Fontaine-l’Évêque spring are on your right. Then follow the “Parking” signs on the path back up to the car park, about 1.5 km in all.",
+        "switches": "Parking de Sulagran; “Lac” signs down to the shore of Lac de Sainte-Croix; left along the shore; track left towards the pumping station; right at the “Fontaine-l’Évêque” signpost; Fontaine-l’Évêque panels; “Parking” signs back to the start (about 1.5 km).",
+        "sources": [
+          {
+            "label": "Office de Tourisme Intercommunal Lacs et Gorges du Verdon, Sulagran (waymarked route, OpenStreetMap relation 17963201)",
+            "url": "https://www.lacs-gorges-verdon.fr/a-pied/a-pied/6598-sulagran.html",
+            "authority": "Office de Tourisme Intercommunal Lacs et Gorges du Verdon",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the shore of Lac de Sainte-Croix at Sulagran, with the turquoise water): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.5 km from Parking de Sulagran (Bauduen), on the side road down to Lac de Sainte-Croix, the start of the waymarked loop, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 7 OSM ways along the published line, 1.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking de Sulagran, follow the yellow waymarks and the Lac signs down to the shore, then the Fontaine-l’Évêque signpost along the lake and the Parking signs back up to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 1.5 km loop, 26 m of climb, 0:30 h, between 470 m and 503 m. No figures are published for this route in OpenStreetMap; the stored line is the waymarked route in OpenStreetMap (relation 17963201, operator Bauduen). The Lacs et Gorges du Verdon tourist office lists the loop as 1.5 km, +42 m, about 45 min."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme Intercommunal Lacs et Gorges du Verdon, waymarked route “Sulagran” (OpenStreetMap relation 17963201)",
+          "Office de Tourisme Intercommunal Lacs et Gorges du Verdon, walk page «Sulagran» (Bauduen): route, signposts and dog advice « Les animaux doivent être tenus en laisse »",
+          "OpenStreetMap relation 17963201 «Sulagran», operator Bauduen: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Website tag of the relation: https://www.lacs-gorges-verdon.fr/a-pied/a-pied/6598-sulagran.html",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Lakeside paths and a short track",
+      shadeDescription: "No real shade: the loop runs through open, dry ground by the lake.",
+      terrainDescription: "A short loop on paths and a track through dry Mediterranean scrub and cracked limestone down to the shore of Lac de Sainte-Croix. Panels by the way explain the Fontaine-l’Évêque spring.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Lacs et Gorges du Verdon tourist office asks for animals on a lead on this loop (“Les animaux doivent être tenus en laisse”). The path runs along the lake shore, so keep the lead short near the water.",
+      tips: "Start at the Parking de Sulagran, on the side road down to the lake from the main road at Bauduen: 1.5 km with 26 m of climb, 0:30 h as measured on the waymarked route. Open all year; go early in summer.",
+      sourceLinks: [
+        { label: "Sulagran (Office de Tourisme Intercommunal Lacs et Gorges du Verdon)", url: "https://www.lacs-gorges-verdon.fr/a-pied/a-pied/6598-sulagran.html" },
+        { label: "OpenStreetMap: Sulagran", url: "https://www.openstreetmap.org/relation/17963201" },
+        { label: "Lacs et Gorges du Verdon tourist office: Sulagran", url: "https://www.lacs-gorges-verdon.fr/a-pied/a-pied/6598-sulagran.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.734516, lng: 6.156878, label: "Parking de Sulagran (Bauduen), on the side road down to Lac de Sainte-Croix, the start of the waymarked loop" },
+      desc: "A short loop from the Sulagran car park down to the shore of Lac de Sainte-Croix and past the Fontaine-l’Évêque panels: 1.5 km, 0:30 h as measured on the waymarked route."
+    },
+    'provence-circuit-de-l-aqueduc-valbonne': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Circuit de l'Aqueduc”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 2370310 «Circuit de l'Aqueduc», PR, local network, yellow bar on white; no operator tag, but its website tag points to the Ville de Valbonne Sophia Antipolis page on its waymarked walks (sentiers de petites randonnées; the URL returned 404 on 15 Dec 2026), and the Côte d’Azur intercommunal tourist office (Villages & Vallées d’Azur, CASA) publishes the same loop «L’Aqueduc – Sophia Antipolis» with yellow waymarks and signposts b.380, b.381, b.382, b.378 and b.376, no figures. Figures measured by ORMA on the line: 6.3 km, 83 m, 1:45 h (drawn 6.26 km), a lollipop, between 74 m and 143 m. Communes: Valbonne, Antibes, Biot (Alpes-Maritimes). Protected areas: none on the line; the line stays outside the OSM boundary of the Parc naturel départemental de la Valmasque. Roads: no tertiary or bigger and no unclassified, residential or service ways in ways_in_order (track 3.84 km, path 2.41 km); the line passes within 6 m of the Route du Parc (tertiary) for about 20 m. OSM: no mountain_hiking (T2) on the line. Shade 98%. Dog line: the tourist office page, « Chiens acceptés mais tenus en laisse »; no municipal order known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piste de Saint-Philippe – Piste du Serpent – Aqueduc de Clausonnes – Sentier du Fugueiret (Valbonne)",
+      distance: 6.3,
+      elevation: 83,
+      hours: '1.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop on the waymarked Circuit de l’Aqueduc, out and back on the Piste de Saint-Philippe, as measured on the waymarked route (6.3 km, 83 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Piste de Saint-Philippe at Clausonnes in Valbonne, about 250 m from the Clausonnes bus stop. The tourist office starts the loop opposite 536 rue Fédor Dostoïevski, a short path from the track.",
+        "sequence": "From the start, follow the yellow waymarks along the compacted Piste de Saint-Philippe for about 800 m to signpost b.381, then turn left up the Piste de l’Hôpital. Bear left onto the Piste du Serpent, a dirt track, and follow it down for about 1 km to the Valmasque stream. Cross the stream and turn right towards the Roman aqueduct (b.382) along the Piste des Croûtons. At about 2.9 km you pass the remains of the Aqueduc de Clausonnes bridge (b.378); take the small path climbing on the left. From the highest clearing keep to the yellow waymarks and turn sharply right down to a track, then at a bend take the track on the right to the Pont des Harkis (b.376). Cross the old bridge and climb the zigzag path on the left under the new bridge to the footbridge over the Fugueiret stream. Follow the Sentier du Fugueiret along the stream for about 1 km back to the Piste de Saint-Philippe (b.380) and turn right along it to the start.",
+        "switches": "Piste de Saint-Philippe; left at b.381 up the Piste de l’Hôpital; Piste du Serpent down to the Valmasque stream; right towards the aqueduct (b.382); Aqueduc de Clausonnes remains (b.378, about 2.9 km); path up on the left; sharp right down to a track; right to the Pont des Harkis (b.376); path up under the new bridge; Fugueiret footbridge and Sentier du Fugueiret; right on the Piste de Saint-Philippe back to the start.",
+        "sources": [
+          {
+            "label": "Ville de Valbonne Sophia Antipolis, Circuit de l'Aqueduc (waymarked route, OpenStreetMap relation 2370310)",
+            "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+            "authority": "Ville de Valbonne Sophia Antipolis",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the remains of the Roman Aqueduc de Clausonnes in the woods by the Valmasque stream): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from On the Piste de Saint-Philippe at Clausonnes (Valbonne), about 250 m from the Clausonnes bus stop, the start of the waymarked loop, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 23 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Clausonnes, follow the yellow PR waymarks along the Piste de Saint-Philippe, left at b.381 up the Piste de l’Hôpital, down the Piste du Serpent to the aqueduct at b.382 and b.378, then past the Pont des Harkis (b.376) and back along the Sentier du Fugueiret to b.380.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 6.3 km loop, 83 m of climb, 1:45 h, between 74 m and 143 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 2370310, kept by the Ville de Valbonne Sophia Antipolis, whose walks page the relation links)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ville de Valbonne Sophia Antipolis, waymarked route “Circuit de l'Aqueduc” (OpenStreetMap relation 2370310)",
+          "Office de tourisme intercommunal de la CASA (Villages & Vallées d’Azur), walk page «L’Aqueduc – Sophia Antipolis» (Valbonne): yellow waymarks, signposts b.380–b.376 and dog advice « Chiens acceptés mais tenus en laisse »: https://cotedazurfrance.fr/offres/laqueduc-sophia-antipolis-valbonne-fr-6407010/",
+          "OpenStreetMap relation 2370310 «Circuit de l'Aqueduc», kept by the Ville de Valbonne Sophia Antipolis (website tag): the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Ville de Valbonne Sophia Antipolis, page on its waymarked walks: https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Almost all in shade under the trees of the Valbonne woods.",
+      terrainDescription: "Compacted and dirt forest tracks lead down through the woods to the Valmasque stream and the remains of the Roman Aqueduc de Clausonnes. The way back climbs a small woodland path, crosses the old Pont des Harkis and follows a path along the Fugueiret stream.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Côte d’Azur tourist office (Villages & Vallées d’Azur) asks for dogs on a lead on this loop (“Chiens acceptés mais tenus en laisse”). The loop crosses the Valmasque and the Fugueiret streams, a good cool spot for your dog in summer.",
+      tips: "Start on the Piste de Saint-Philippe at Clausonnes, near the Clausonnes bus stop in Valbonne: 6.3 km with 83 m of climb, 1:45 h as measured on the waymarked route. The tourist office says the loop is open all year in good weather.",
+      sourceLinks: [
+        { label: "Circuit de l'Aqueduc (Ville de Valbonne Sophia Antipolis)", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "OpenStreetMap: Circuit de l'Aqueduc", url: "https://www.openstreetmap.org/relation/2370310" },
+        { label: "Ville de Valbonne: sentiers de petites randonnées", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "Côte d’Azur tourist office: L’Aqueduc – Sophia Antipolis", url: "https://cotedazurfrance.fr/offres/laqueduc-sophia-antipolis-valbonne-fr-6407010/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.608577, lng: 7.055256, label: "On the Piste de Saint-Philippe at Clausonnes (Valbonne), about 250 m from the Clausonnes bus stop, the start of the waymarked loop" },
+      desc: "A shaded woodland loop from Clausonnes on forest tracks down to the Valmasque stream and the Roman Aqueduc de Clausonnes, back along the Fugueiret stream: 6.3 km, 1:45 h as measured on the waymarked route."
+    },
+    'provence-cretes-du-carton-valbonne': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Circuit du Carton”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 2370311 «Circuit du Carton», PR, local network, yellow bar on white; no operator tag, but its website tag points to the Ville de Valbonne Sophia Antipolis page on its waymarked walks (sentiers de petites randonnées; the URL returned 404 on 15 Dec 2026). The relation is linear in OpenStreetMap, so the walk is built as the same-path there-and-back; no figures are published, so the 10.7 km, 164 m and 3:00 h are measured by ORMA on the doubled line (drawn 10.55 km), between 162 m and 235 m. Communes: Valbonne, Mougins (Alpes-Maritimes). Protected areas: none on the line; the line stays outside the OSM boundary of the Parc naturel départemental de la Valmasque. Roads: no tertiary or bigger; 270 m each way of the Ancien Chemin de Valauris à Valbonne (residential, tarmac) at the start: 540 m of 10.54 km (5%); the rest is track (8.68 km) and path (1.32 km); the line passes within 6 m of the D103 (secondary) for about 20 m at the start. OSM: no mountain_hiking (T2) on the line. Shade 80%. Dog rule: none known (no municipal order found; no board text).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Peyniblou – Piste de l’Orme – Piste des Crêtes du Carton – Piste de la Plaine – Piste des Maures (Valbonne, Mougins)",
+      distance: 10.7,
+      elevation: 164,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked Circuit du Carton walked out and back from Peyniblou to its end on the Piste des Maures, as measured on the waymarked route (10.7 km, 164 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start near the Peyniblou bus stop in Valbonne, at the start of the waymarked route on the Ancien Chemin de Valauris à Valbonne.",
+        "sequence": "From the Peyniblou bus stop, follow the yellow waymarks along the Ancien Chemin de Valauris à Valbonne, on tarmac for about 270 m and then a track. After about 500 m carry on along the Piste de l’Orme, a dirt track, for about 1.1 km, then the Piste des Crêtes du Carton for about 600 m. A dirt path of about 650 m leads down to the Piste de la Plaine; follow it for about 1.4 km. A short track brings you to the Piste de Frayourous, and after about 370 m you reach the Piste des Maures, where the waymarked route ends about 5.3 km from the start. Turn round and come back the same way to Peyniblou.",
+        "switches": "Ancien Chemin de Valauris à Valbonne (270 m tarmac, then track); Piste de l’Orme; Piste des Crêtes du Carton; path to the Piste de la Plaine; short track and the Piste de Frayourous; end of the route on the Piste des Maures (about 5.3 km); back the same way.",
+        "sources": [
+          {
+            "label": "Ville de Valbonne Sophia Antipolis, Circuit du Carton (waymarked route, OpenStreetMap relation 2370311)",
+            "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+            "authority": "Ville de Valbonne Sophia Antipolis",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the dirt track of the Piste des Crêtes du Carton through the pine and oak woods): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.7 km from Near the Peyniblou bus stop (Valbonne), the start of the waymarked route, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 35 OSM ways along the published line, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Peyniblou bus stop, follow the yellow PR waymarks of the Circuit du Carton along the Piste de l’Orme and the Piste des Crêtes du Carton, then down to the Piste de la Plaine and on to the Piste des Maures, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.7 km there and back, 164 m of climb, 3:00 h, between 162 m and 235 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 2370311, kept by the Ville de Valbonne Sophia Antipolis, whose walks page the relation links)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ville de Valbonne Sophia Antipolis, waymarked route “Circuit du Carton” (OpenStreetMap relation 2370311)",
+          "OpenStreetMap relation 2370311 «Circuit du Carton», kept by the Ville de Valbonne Sophia Antipolis (website tag): the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Ville de Valbonne Sophia Antipolis, page on its waymarked walks: https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks",
+      shadeDescription: "Mostly shaded (about four-fifths of the walk) along the woodland tracks.",
+      terrainDescription: "After a short tarmac lane at Peyniblou, the walk follows wide dirt forest tracks through the woods between Valbonne and Mougins: the Piste de l’Orme, the Piste des Crêtes du Carton, the Piste de la Plaine and the Piste de Frayourous, with one stretch of path.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first 270 m from Peyniblou are on a tarmac lane near the D103: keep your dog on a lead there. The tracks are wide and shared with mountain bikers, so call your dog in when bikes come.",
+      tips: "Start near the Peyniblou bus stop in Valbonne: 10.7 km with 164 m of climb, 3:00 h as measured on the waymarked route. Turn round earlier on the tracks for a shorter walk.",
+      sourceLinks: [
+        { label: "Circuit du Carton (Ville de Valbonne Sophia Antipolis)", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "OpenStreetMap: Circuit du Carton", url: "https://www.openstreetmap.org/relation/2370311" },
+        { label: "Ville de Valbonne: sentiers de petites randonnées", url: "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.623637, lng: 7.007571, label: "Near the Peyniblou bus stop (Valbonne), the start of the waymarked route" },
+      desc: "A there-and-back from Peyniblou on woodland tracks along the Piste de l’Orme and the Piste des Crêtes du Carton to the Piste des Maures: 10.7 km, 3 h as measured on the waymarked route."
+    },
+    'provence-sentier-des-charbonniers-baudinard': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des charbonniers”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 5438350 «Sentier des charbonniers» (yellow bar, local network, no operator tag; its tags give distance 2 km and ascent 90 m, and its description says it leads to the viewpoint over the dam), a loop; ORMA measured 1.9 km, 75 m and 0:45 h on the line (drawn 1.91 km), between 506 m and 585 m, and these figures are used. Keeper: the Domaine des Éouvières, a Conservatoire du littoral property managed day to day by the commune of Baudinard-sur-Verdon; the commune’s discovery booklet «La forêt nourricière», published on the Lacs et Gorges du Verdon tourist office site, maps and describes the Sentier des charbonniers (viewpoint over the dam and the entrance to the Baudinard gorge half way, return down a dry valley with old terraces). Commune: Baudinard-sur-Verdon (Var). Protected areas: none on the line. Roads: none in ways_in_order or roads_shade; the whole line is path (1.91 km). OSM: no mountain_hiking (T2). Shade 100%. Dog rule: the booklet asks walkers to keep dogs on a lead («tenez vos chiens en laisse»); no municipal order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Domaine des Éouvières – Charbonnière – Belvédère Gorge Baudinard – Four à charbon de bois (Baudinard-sur-Verdon)",
+      distance: 1.9,
+      elevation: 75,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop through the Éouvières woods to a viewpoint over the Baudinard gorge and back down a dry valley, as measured on the waymarked route (1.9 km, 75 m of climb, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the start of the waymarked Sentier des Charbonniers in the Domaine des Éouvières, Baudinard-sur-Verdon.",
+        "sequence": "From the start, follow the yellow waymarks along the path into the oak woods. After about 300 m you pass the ruins of a charcoal burner’s hut, and at about 0.8 km an old charcoal-burning site (Charbonnière). Just after, at about 0.9 km, the Belvédère Gorge Baudinard looks out over the dam and the entrance to the Baudinard gorge. The path then turns back down a dry valley with old stone terraces and, just before the end, passes the ruins of a charcoal kiln (Four à charbon de bois) to close the loop at the start, about 1.9 km in all.",
+        "switches": "Yellow waymarks into the woods; charcoal burner’s hut ruins (0.3 km); Charbonnière (0.8 km); Belvédère Gorge Baudinard (0.9 km); down the dry valley; Four à charbon de bois and back to the start (1.9 km).",
+        "sources": [
+          {
+            "label": "Commune de Baudinard-sur-Verdon, Sentier des charbonniers (waymarked route, OpenStreetMap relation 5438350)",
+            "url": "https://www.lacs-gorges-verdon.fr/pdf/8-Eouvieres-A4.pdf",
+            "authority": "Commune de Baudinard-sur-Verdon",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Belvédère Gorge Baudinard over the dam and the entrance to the Baudinard gorge): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.9 km from The start of the waymarked loop in the Domaine des Éouvières (Baudinard-sur-Verdon), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 3 OSM ways along the published line, 1.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start in the Domaine des Éouvières, follow the yellow waymarks of the Sentier des Charbonniers up through the woods to the Belvédère Gorge Baudinard, then down the dry valley past the old charcoal kiln back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 1.9 km loop, 75 m of climb, 0:45 h, between 506 m and 585 m. No figures are published on the keeper’s booklet text; the stored line is the waymarked route in OpenStreetMap (relation 5438350), on the Domaine des Éouvières kept by the Conservatoire du littoral and the commune of Baudinard-sur-Verdon."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Commune de Baudinard-sur-Verdon, waymarked route “Sentier des charbonniers” (OpenStreetMap relation 5438350)",
+          "Commune of Baudinard-sur-Verdon, Domaine des Éouvières discovery booklet «La forêt nourricière» (Conservatoire du littoral property managed by the commune), on the Lacs et Gorges du Verdon tourist office site: the Sentier des charbonniers walk and «tenez vos chiens en laisse»",
+          "OpenStreetMap relation 5438350 «Sentier des charbonniers»: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded all the way under holm and downy oaks.",
+      terrainDescription: "A stony path climbs through the holm-oak coppice of the Domaine des Éouvières, past old charcoal-burning sites and the ruins of a charcoal burner’s hut, to a viewpoint over the dam and the start of the Baudinard gorge. The way back follows a dry valley where old stone terraces are still easy to see.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Domaine des Éouvières booklet asks walkers to keep dogs on a lead (“tenez vos chiens en laisse”). The path is short and shaded, a good choice for a quiet walk with an older dog.",
+      tips: "Start at the start of the waymarked loop in the Domaine des Éouvières: 1.9 km with 75 m of climb, 0:45 h as measured on the waymarked route. The booklet warns the paths are stony: good shoes help.",
+      sourceLinks: [
+        { label: "Sentier des charbonniers (Commune de Baudinard-sur-Verdon)", url: "https://www.lacs-gorges-verdon.fr/pdf/8-Eouvieres-A4.pdf" },
+        { label: "Domaine des Éouvières booklet (Commune of Baudinard-sur-Verdon, PDF)", url: "https://www.lacs-gorges-verdon.fr/pdf/8-Eouvieres-A4.pdf" },
+        { label: "OpenStreetMap: Sentier des charbonniers", url: "https://www.openstreetmap.org/relation/5438350" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.72854, lng: 6.126566, label: "The start of the waymarked loop in the Domaine des Éouvières (Baudinard-sur-Verdon)" },
+      desc: "A short shaded loop in the Domaine des Éouvières at Baudinard-sur-Verdon, past old charcoal-burning sites to a viewpoint over the Baudinard gorge: 1.9 km, 0:45 h as measured on the waymarked route."
+    },
+    'provence-chemin-de-la-chapelle-gassin': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Chemin de la chapelle Notre-Dame-de-la-Compassion”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 8254335 «Chemin de la chapelle Notre-Dame-de-la-Compassion», operator Office de tourisme de Gassin, website on gassin.eu, a loop; ORMA measured 3.9 km, 117 m and 1:15 h on the line (drawn 3.86 km), between 60 m and 176 m, and these figures are used. The tourist office page gives 4.1 km and 222 m (no time), with an optional detour to the Brûlat mill not in the line; blue waymarks and signposts. Commune: Gassin (Var). Protected areas: none. Roads (ways_in_order): no tertiary or bigger in the ways (roads_shade counts 120 m of tertiary where the line meets the Route de la Vignus and the Route de Coste Brigade); residential 440 m (Sentier de Gassin, Chemin du Puits Saint-Jean, Rue Saint-Jean-Baptiste), living streets 335 m (Place Neuve, Montée Ven Terraou) and 138 m of service lane: about 0.9 km of 3.86 km (24%), mostly the walk back through the village; the rest is path (2.07 km) and track (0.65 km). OSM: 485 m mountain_hiking (T2) on the Chemin de la Chapelle and the Chemin du Vallat → caution line. Shade 74%. Mostly woodland and vineyard paths; the village stretch is the last 0.9 km. Dog rule: none found; no municipal order known for Gassin.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chapelle Notre-Dame-de-la-Consolation – Chemin de Riboty – Sentier du Vallat – Sentier des Sources – Gassin village (Gassin)",
+      distance: 3.9,
+      elevation: 117,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop below Gassin through woods and vineyards and back through the old village, as measured on the waymarked route (3.9 km, 117 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the Parking P2 and the Parking de la Chapelle below Gassin village, next to the Chapelle Notre-Dame-de-la-Consolation.",
+        "sequence": "From the car parks, pass the Chapelle Notre-Dame-de-la-Consolation and follow the waymarks down the Chemin de la Chapelle Notre-Dame-de-la-Consolation, a dirt path, for about 500 m. Cross the Sentier de Gassin lane and follow the Chemin de Riboty, a track, for about 650 m. At about 1.3 km the route takes a steeper, rougher path (the Chemin de la Chapelle again) for about 400 m, then the Sentier du Vallat for about 500 m and the Sentier des Sources for about 550 m. A short rough stretch of the Chemin du Vallat brings you, at about 2.8 km, to the Chemin du Puits Saint-Jean. Walk up the lane and the Rue Saint-Jean-Baptiste into Gassin village, past two old wells, across the Place Neuve near the Porte des Sarrazins, then down the Montée Ven Terraou past the Oratoire Saint-Joseph and the Saint-Joseph monument. The last 140 m follow the Chemin de la Chapelle lane back to the car parks.",
+        "switches": "Chemin de la Chapelle path (0.5 km); Chemin de Riboty track (0.65 km); rough path from about 1.3 km; Sentier du Vallat; Sentier des Sources; Chemin du Vallat to the Chemin du Puits Saint-Jean (about 2.8 km); Rue Saint-Jean-Baptiste and Place Neuve through the village; Montée Ven Terraou past the Oratoire Saint-Joseph; Chemin de la Chapelle lane back to the start.",
+        "sources": [
+          {
+            "label": "Office de tourisme de Gassin, Chemin de la chapelle Notre-Dame-de-la-Compassion (waymarked route, OpenStreetMap relation 8254335)",
+            "url": "https://gassin.eu/fr/loisirs/loisirs-sportifs/gassin/randonnee-du-chemin-de-la-chapelle-notre-dame-de-la-compassion-4685672/",
+            "authority": "Office de tourisme de Gassin",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the woods or vineyards below Gassin with the hilltop village above): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.9 km from The car parks below Gassin village (Parking P2 and Parking de la Chapelle), the start of the waymarked loop, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car parks below Gassin, follow the blue waymarks and signposts of the tourist office route down past the chapel, along the Chemin de Riboty, the Sentier du Vallat and the Sentier des Sources, then up through the village and back down the Montée Ven Terraou.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 3.9 km loop, 117 m of climb, 1:15 h, between 60 m and 176 m. The Office de tourisme de Gassin lists 4.1 km and 222 m of climb (with an optional detour to the Brûlat mill); the stored line is the waymarked route in OpenStreetMap (relation 8254335, operator Office de tourisme de Gassin)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de tourisme de Gassin, waymarked route “Chemin de la chapelle Notre-Dame-de-la-Compassion” (OpenStreetMap relation 8254335)",
+          "OpenStreetMap relation 8254335 «Chemin de la chapelle Notre-Dame-de-la-Compassion», operator Office de tourisme de Gassin: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Office de tourisme de Gassin, page «Randonnée du Chemin de la Chapelle Notre-Dame-de-la-Consolation»: 4.1 km, 222 m, blue waymarks and signposts: https://gassin.eu/fr/loisirs/loisirs-sportifs/gassin/randonnee-du-chemin-de-la-chapelle-notre-dame-de-la-compassion-4685672/",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 0.5 km, on the Chemin de la Chapelle and the Chemin du Vallat, is mapped as a mountain path (T2): keep your dog close and take the steeper, rougher stretches slowly","The last 0.9 km climbs through Gassin village on lanes and narrow streets: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Woodland and vineyard paths, village lanes",
+      shadeDescription: "Mostly shaded (about three-quarters of the walk) on the woodland paths; the village stretch is open.",
+      terrainDescription: "Dirt and stony paths and a farm track lead down from Gassin through the woods and past vineyards, by the Sentier des Sources, where the tourist office mentions a spring and a wash-house. The way back climbs into the old hilltop village on paved lanes and streets.",
+      waterDescription: "The tourist office page mentions a spring and a wash-house on the way but does not say the water is drinkable. Bring water and a bowl for your dog.",
+      dogNotes: "Two short stretches of the path are steep and rough: let your dog take them at its own pace. Clip the lead on before the Chemin du Puits Saint-Jean, where the route joins the village lanes.",
+      tips: "Start by the car parks below Gassin village: 3.9 km with 117 m of climb, 1:15 h as measured on the waymarked route. Best outside the summer heat.",
+      sourceLinks: [
+        { label: "Chemin de la chapelle Notre-Dame-de-la-Compassion (Office de tourisme de Gassin)", url: "https://gassin.eu/fr/loisirs/loisirs-sportifs/gassin/randonnee-du-chemin-de-la-chapelle-notre-dame-de-la-compassion-4685672/" },
+        { label: "Office de tourisme de Gassin: Chemin de la Chapelle Notre-Dame-de-la-Consolation", url: "https://gassin.eu/fr/loisirs/loisirs-sportifs/gassin/randonnee-du-chemin-de-la-chapelle-notre-dame-de-la-compassion-4685672/" },
+        { label: "OpenStreetMap: Chemin de la chapelle Notre-Dame-de-la-Compassion", url: "https://www.openstreetmap.org/relation/8254335" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.231709, lng: 6.583949, label: "The car parks below Gassin village (Parking P2 and Parking de la Chapelle), the start of the waymarked loop" },
+      desc: "A loop from the car parks below Gassin through woods and vineyards on the Sentier du Vallat and the Sentier des Sources, back through the hilltop village: 3.9 km, 1:15 h as measured on the waymarked route."
+    },
+    'provence-petite-camargue-saint-chamas': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “La petite Camargue”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 9532474 «La petite Camargue», operator Conservatoire d’espaces naturels de Provence-Alpes-Côte d’Azur (blue bar, local network, roundtrip=yes; distance tag 4.5 km; description: round the Petite Camargue, partly along the Touloubre, which can be crossed to reach Les Palous — an onward option, not on the line), a loop; ORMA measured 3.7 km, 12 m and 1:00 h on the line (drawn 3.73 km), between about sea level and 14 m, and these figures are used. Keeper: the Conservatoire du littoral owns the site and opened the waymarked path, managed by the CEN PACA; the Office de tourisme de Marseille page (Provence Tourisme data) describes the marked trail, with parking on the D10. Communes: Saint-Chamas and Berre-l’Étang (Bouches-du-Rhône). Protected areas: none in the facts. Roads: none; the whole line is track (3.73 km). OSM: no mountain_hiking (T2). Shade 0%. Low but a coastal wetland and reed-bed nature trail, not farmland. Dog rule: none found; no municipal order known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Petite Camargue – shore of the Étang de Berre (Saint-Chamas, Berre-l’Étang)",
+      distance: 3.7,
+      elevation: 12,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A flat loop on tracks round the Petite Camargue wetland, as measured on the waymarked route (3.7 km, 12 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the start of the waymarked loop by the D10 south of Saint-Chamas; the tourist office gives the car park on the D10, less than a kilometre past the power station coming from Marseille.",
+        "sequence": "From the start, follow the blue waymarks of the Petite Camargue route. The whole loop is on flat tracks round the wetland: the tourist office describes it along the shore of the Étang de Berre, past a viewpoint on the EDF dyke and a bird-watching platform, then round the main pond and back to the start, about 3.7 km in all.",
+        "switches": "Blue waymarks from the start; flat tracks along the shore of the Étang de Berre; round the main pond; back to the start (3.7 km).",
+        "sources": [
+          {
+            "label": "Conservatoire du littoral, La petite Camargue (waymarked route, OpenStreetMap relation 9532474)",
+            "url": "https://www.marseille-tourisme.com/offres/sentier-de-la-petite-camargue-de-st-chamas-saint-chamas-fr-3947759/",
+            "authority": "Conservatoire du littoral",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track between the reed beds and the Étang de Berre in the Petite Camargue): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.7 km from The start of the waymarked loop near the Petite Camargue, by the D10 south of Saint-Chamas, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 3 OSM ways along the published line, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start by the D10, follow the blue waymarks of the Petite Camargue route along the shore of the Étang de Berre, then round the main pond and back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 3.7 km loop, 12 m of climb, 1:00 h, between about sea level and 14 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9532474, operator Conservatoire d’espaces naturels de Provence-Alpes-Côte d’Azur, on a Conservatoire du littoral site)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Conservatoire du littoral, waymarked route “La petite Camargue” (OpenStreetMap relation 9532474)",
+          "OpenStreetMap relation 9532474 «La petite Camargue», operator Conservatoire d’espaces naturels de Provence-Alpes-Côte d’Azur: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Office de tourisme de Marseille, page «Sentier de la Petite Camargue de St Chamas» (Provence Tourisme data): marked path opened by the Conservatoire du littoral, parking on the D10: https://www.marseille-tourisme.com/offres/sentier-de-la-petite-camargue-de-st-chamas-saint-chamas-fr-3947759/",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Flat wetland tracks",
+      shadeDescription: "No shade: the whole loop is open to the sun.",
+      terrainDescription: "Flat tracks run round the Petite Camargue, a wetland of ponds and reed beds on the shore of the Étang de Berre, owned by the Conservatoire du littoral. The tourist office mentions a viewpoint on the EDF dyke and a bird-watching platform on the way.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The Petite Camargue is a bird wetland: keep your dog close and out of the ponds and reed beds so the birds are not disturbed.",
+      tips: "Start by the D10 south of Saint-Chamas: 3.7 km with 12 m of climb, 1:00 h as measured on the waymarked route. There is no shade: go in the cool months or early in the morning.",
+      sourceLinks: [
+        { label: "La petite Camargue (Conservatoire du littoral)", url: "https://www.marseille-tourisme.com/offres/sentier-de-la-petite-camargue-de-st-chamas-saint-chamas-fr-3947759/" },
+        { label: "Office de tourisme de Marseille: Sentier de la Petite Camargue de St Chamas", url: "https://www.marseille-tourisme.com/offres/sentier-de-la-petite-camargue-de-st-chamas-saint-chamas-fr-3947759/" },
+        { label: "OpenStreetMap: La petite Camargue", url: "https://www.openstreetmap.org/relation/9532474" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.523463, lng: 5.049345, label: "The start of the waymarked loop near the Petite Camargue, by the D10 south of Saint-Chamas" },
+      desc: "A flat loop on tracks round the Petite Camargue wetland on the shore of the Étang de Berre near Saint-Chamas: 3.7 km, 1:00 h as measured on the waymarked route."
+    },
+    'provence-circuit-des-cretes-gardanne': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Circuit des Crêtes”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 17251442 «Circuit des Crêtes», operator Gardanne (red bar, local network), a loop; the 9.3 km, 151 m and 2:45 h are measured by ORMA on the line (drawn 9.27 km), between 240 m and 387 m. The Office de Tourisme de Gardanne publishes the route (page on the regional tourism site, updated 31 Oct 2026) with 9.4 km, 191 m, 3h15, Moyen, start at the car park after the Les Oliviers estate on the D7 (route de Mimet); the line matches its distance, so the measured set is used. Communes: Gardanne, Mimet (Bouches-du-Rhône). Protected areas: none on the line. Roads from ways_in_order: 200 m of the Route de Mimet (D7, tertiary, tarmac) at about 4.2 km, under 300 m; lanes 2.55 km of 9.27 km (27%): Chemin du Deven 830 m and Chemin de Saint-Baudille 590 m (unclassified), Avenue des Aires 140 m and Chemin du Claou 990 m (residential); the rest is track (5.71 km) and path (0.81 km). OSM: no mountain_hiking (T2). Shade 73%. Dog line: the Office de Tourisme de Gardanne’s page asks walkers to keep dogs on a lead.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Route de Mimet – Chemin du Deven – Chemin de Saint-Baudille – Chemin du Canal de Provence – Chemin du Brancai (Gardanne, Mimet)",
+      distance: 9.3,
+      elevation: 151,
+      hours: '2.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop through the hills above Gardanne, as measured on the waymarked route (9.3 km, 151 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the waymarked loop leaves the Route de Mimet (D7) in Gardanne. The Office de Tourisme de Gardanne gives the start as the car park after the Les Oliviers estate on the D7.",
+        "sequence": "From the start, follow the red waymarks along a track for about 2.2 km. Then follow the Chemin du Deven, a country lane, for about 800 m, the Avenue des Aires for about 150 m and the Chemin du Claou, a residential lane, for about 1 km. At about 4.2 km walk about 200 m along the Route de Mimet (D7), then turn onto the Chemin de Saint-Baudille, a tarmac lane, for about 600 m. A short path at about 5 km leads to the Chemin du Canal de Provence, a track, which you follow for about 800 m. After a short path, follow the Chemin du Brancai, a long track, for about 2.7 km, and a last path of about 400 m back to the start.",
+        "switches": "Track (2.2 km); Chemin du Deven, Avenue des Aires and Chemin du Claou (lanes, about 2 km); Route de Mimet for about 200 m at 4.2 km; Chemin de Saint-Baudille (600 m); path to the Chemin du Canal de Provence (800 m); Chemin du Brancai (2.7 km); path back to the start.",
+        "sources": [
+          {
+            "label": "Office de Tourisme de Gardanne, Circuit des Crêtes (waymarked route, OpenStreetMap relation 17251442)",
+            "url": "https://provence-alpes-cotedazur.com/que-faire/itineraires-randonnee/circuit-des-cretes-gardanne-fr-4396017/",
+            "authority": "Office de Tourisme de Gardanne",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a shaded stretch of the Chemin du Brancai track, or the view from the hills towards Sainte-Victoire): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from The start of the waymarked loop by the Route de Mimet (D7) in Gardanne, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the start by the Route de Mimet, follow the red waymarks of the Circuit des Crêtes along the track, then the Chemin du Deven and the Chemin du Claou, along the Chemin du Canal de Provence and back on the Chemin du Brancai.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.3 km loop, 151 m of climb, 2:45 h, between 240 m and 387 m. The Office de Tourisme de Gardanne lists 9.4 km, 191 m and 3h15 (Moyen); the stored line is the waymarked route in OpenStreetMap (relation 17251442, operator Gardanne)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Office de Tourisme de Gardanne, waymarked route “Circuit des Crêtes” (OpenStreetMap relation 17251442)",
+          "Office de Tourisme de Gardanne, «Circuit des Crêtes» page on the regional tourism site: start, 9.4 km, 191 m, 3h15, Moyen; dog advice «Tenez vos chiens en laisse et soyez attentifs»",
+          "OpenStreetMap relation 17251442 «Circuit des Crêtes», operator Gardanne: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Around 3 to 5 km the loop follows country lanes and about 200 m of the Route de Mimet (D7): keep your dog on a short lead there and watch for cars"],
+      terrainType: "Forest tracks and country lanes",
+      shadeDescription: "Mostly shaded (about three-quarters of the walk) on the forest tracks; the lanes in the middle are more open.",
+      terrainDescription: "Wide tracks lead through the wooded hills of the Gardanne countryside. In the middle of the loop you walk about 2.5 km on country lanes and a short stretch of the Route de Mimet, then the Chemin du Canal de Provence and the long Chemin du Brancai bring you back on tracks. The Office de Tourisme mentions views over the Étoile, Sainte-Victoire and Ventoux massifs.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Office de Tourisme de Gardanne asks walkers to keep their dogs on a lead on this route (“Tenez vos chiens en laisse”). The middle of the loop is on lanes and the D7, so keep the lead short there.",
+      tips: "Start by the Route de Mimet (D7) in Gardanne; the Office de Tourisme gives the car park after the Les Oliviers estate as the start: 9.3 km with 151 m of climb, 2:45 h as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "Circuit des Crêtes (Office de Tourisme de Gardanne)", url: "https://provence-alpes-cotedazur.com/que-faire/itineraires-randonnee/circuit-des-cretes-gardanne-fr-4396017/" },
+        { label: "OpenStreetMap: Circuit des Crêtes", url: "https://www.openstreetmap.org/relation/17251442" },
+        { label: "Office de Tourisme de Gardanne: Circuit des Crêtes", url: "https://provence-alpes-cotedazur.com/que-faire/itineraires-randonnee/circuit-des-cretes-gardanne-fr-4396017/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.430702, lng: 5.508297, label: "The start of the waymarked loop by the Route de Mimet (D7) in Gardanne" },
+      desc: "A loop through the wooded hills above Gardanne on forest tracks and country lanes, past the Canal de Provence: 9.3 km, 2:45 h as measured on the waymarked route."
+    },
+    'provence-citadelle-de-vauvenargues': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “La citadelle de Vauvenargues”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 9588565 «La citadelle de Vauvenargues», operator Fédération française de la randonnée pédestre (PR, yellow bar, local network), drawn as a linear line and built as the same-path there-and-back; no figures are published, so the 10.1 km, 227 m and 3:15 h are measured by ORMA on the doubled line (drawn 10.10 km), between 585 m and 699 m. Commune: Vauvenargues (Bouches-du-Rhône). Protected areas: none on the line. Roads from ways_in_order: none; the line is track (3.88 km) and path (6.21 km, 4.32 km of it on rock); the D10 (secondary) runs within 6 m of the line for about 30 m at the start. OSM: no mountain_hiking (T2). Shade 17%. Dogs: no municipal order known; no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Puits d’Auzon – La Citadelle (Vauvenargues)",
+      distance: 10.1,
+      elevation: 227,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked La citadelle de Vauvenargues route walked out and back from the Parking du Puits d’Auzon, as measured on the waymarked route (10.1 km, 227 m of climb, 3:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking du Puits d’Auzon near Vauvenargues, at the start of the waymarked route.",
+        "sequence": "From the car park, follow the yellow waymarks along a dirt track for about 500 m, then a path for about 950 m. At about 1.5 km the path becomes rocky and climbs to the summit of La Citadelle, at about 2.4 km. Carry on along the rocky path for about 1.2 km more, then follow a gravel track for about 1 km and a dirt track to the end of the waymarked route, about 5 km from the start. Turn round and come back the same way, over La Citadelle again, to the Parking du Puits d’Auzon.",
+        "switches": "Dirt track (500 m); path; rocky path from about 1.5 km over La Citadelle (2.4 km); gravel track from about 3.6 km; dirt track to the end of the route (about 5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, La citadelle de Vauvenargues (waymarked route, OpenStreetMap relation 9588565)",
+            "url": "https://www.openstreetmap.org/relation/9588565",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the rocky path on the summit of La Citadelle above Vauvenargues): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.1 km from The Parking du Puits d’Auzon (Vauvenargues), the start of the waymarked route, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 15 OSM ways along the published line, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking du Puits d’Auzon, follow the yellow PR waymarks of La citadelle de Vauvenargues up the rocky path over La Citadelle, then along the tracks to the end of the route, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.1 km there and back, 227 m of climb, 3:15 h, between 585 m and 699 m. No figures are published for this route; the stored line is the waymarked route in OpenStreetMap (relation 9588565, operator Fédération française de la randonnée pédestre)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “La citadelle de Vauvenargues” (OpenStreetMap relation 9588565)",
+          "OpenStreetMap relation 9588565 «La citadelle de Vauvenargues», operator Fédération française de la randonnée pédestre: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Over 2 km each way the path runs on bare rock around La Citadelle: watch your dog’s paws and keep to the waymarked line"],
+      terrainType: "Rocky paths and tracks",
+      shadeDescription: "Little shade (about a sixth of the walk); most of the path is open rock and scrub.",
+      terrainDescription: "A short track and a path lead from the car park to a long rocky path that crosses the summit of La Citadelle. Beyond it the route follows wide gravel and dirt tracks to its end. The climbs are short; the ground on the rock is rough underfoot.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The car park is next to the D10: clip the lead on before you get out of the car. The long rocky stretch is hard on paws in heat, so go in the cool of the day.",
+      tips: "Start at the Parking du Puits d’Auzon near Vauvenargues: 10.1 km with 227 m of climb, 3:15 h as measured on the waymarked route. Best outside summer: there is little shade.",
+      sourceLinks: [
+        { label: "La citadelle de Vauvenargues (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9588565" },
+        { label: "OpenStreetMap: La citadelle de Vauvenargues", url: "https://www.openstreetmap.org/relation/9588565" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.551001, lng: 5.674245, label: "The Parking du Puits d’Auzon (Vauvenargues), the start of the waymarked route" },
+      desc: "A there-and-back from the Parking du Puits d’Auzon on a rocky path over the summit of La Citadelle and on along tracks: 10.1 km, 3:15 h as measured on the waymarked route."
+    },
+    'provence-boucle-de-boumandariel': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Provence batch 8, waymarked routes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Boucle de Boumandariel”, drawn on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // OSM-only waymarked route: relation 9866178 «Boucle de Boumandariel», operator Département des Bouches-du-Rhône (local network, roundtrip=yes, distance tag 5.7, website myprovence.fr, the Département’s tourism site), a loop; the 5.8 km, 32 m and 1:30 h are measured by ORMA on the line (drawn 5.72 km), between 0 m and 44 m. Communes: Martigues, Sausset-les-Pins (Bouches-du-Rhône). Protected areas: none on the line. Roads from ways_in_order: no tertiary or bigger on the line, but the D49 (secondary) runs within 6 m of it for about 70 m; service ways 1.22 km (250 m tarmac near 0.7 km, 185 m gravel, 787 m from about 1.9 km) and the Chemin des Tamaris 134 m (unclassified, tarmac): 1.36 km of 5.72 km (24%); the rest is path (2.78 km), footway (0.78 km), track (0.69 km) and 60 m of steps. OSM: no mountain_hiking (T2) (2.0 km hiking). Shade 0%. High point 44 m: a coastal path, nature. Dogs: no municipal order known; no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sentier du Littoral – Sentier Botanique – Chemin du Four à Chaux – Chapelle Sainte-Croix – Les Tamaris (Martigues, Sausset-les-Pins)",
+      distance: 5.8,
+      elevation: 32,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop on the coast and the low hills of La Couronne, as measured on the waymarked route (5.8 km, 32 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Sentier du Littoral at Les Tamaris, La Couronne (Martigues). Tourist listings give the Parking de Boumandariel at La Couronne as the start.",
+        "sequence": "From the start, follow the Sentier du Littoral, a gravel path along the coast, for about 600 m, then a tarmac service lane for about 250 m and a short stretch of the coast path. After a gravel lane, at about 1.2 km, follow the Sentier Botanique, a track, for about 450 m and another track for about 250 m. From about 1.9 km a service lane leads on for about 800 m; a short footway then brings you to the Chemin du Four à Chaux, a path, which you follow for about 800 m. Carry on along paths and footways; at about 4.3 km you pass the Chapelle Sainte-Croix and the ruins of a wartime radar post. A path and a footway lead down to the Chemin des Tamaris, a short tarmac lane at about 5.2 km, and the Sentier du Littoral takes you back past the Tamaris archaeological site to the start.",
+        "switches": "Sentier du Littoral (600 m); service lane (250 m); Sentier Botanique from about 1.2 km; service lane from about 1.9 km (800 m); Chemin du Four à Chaux (800 m); past the Chapelle Sainte-Croix (4.3 km); Chemin des Tamaris (130 m); Sentier du Littoral back to the start.",
+        "sources": [
+          {
+            "label": "Département des Bouches-du-Rhône, Boucle de Boumandariel (waymarked route, OpenStreetMap relation 9866178)",
+            "url": "https://www.myprovence.fr/circuits/randonnees/martigues/149438-boucle-de-boumandariel",
+            "authority": "Département des Bouches-du-Rhône",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Sentier du Littoral along the rocky shore at La Couronne, or the Chapelle Sainte-Croix above the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.8 km from The Sentier du Littoral at Les Tamaris (La Couronne, Martigues), on the waymarked loop, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 46 OSM ways along the published line, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Les Tamaris, follow the waymarks of the Boucle de Boumandariel along the Sentier du Littoral, then inland on the Sentier Botanique and the Chemin du Four à Chaux, past the Chapelle Sainte-Croix and back along the coast.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.8 km loop, 32 m of climb, 1:30 h, between 0 m and 44 m. The route record gives 5.7 km and no other figures; the stored line is the waymarked route in OpenStreetMap (relation 9866178, operator Département des Bouches-du-Rhône)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Bouches-du-Rhône, waymarked route “Boucle de Boumandariel” (OpenStreetMap relation 9866178)",
+          "OpenStreetMap relation 9866178 «Boucle de Boumandariel», operator Département des Bouches-du-Rhône: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)",
+          "Département des Bouches-du-Rhône, MyProvence page «Boucle de Boumandariel»: https://www.myprovence.fr/circuits/randonnees/martigues/149438-boucle-de-boumandariel",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About a quarter of the loop is on service lanes, partly tarmac, and the line passes within a few metres of the D49 for about 70 m: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Coastal paths, tracks and lanes",
+      shadeDescription: "No shade at all: the whole loop is open to the sun and the sea wind.",
+      terrainDescription: "Gravel coast paths follow the shore at La Couronne. Inland the loop uses the tracks of the Sentier Botanique, service lanes and the Chemin du Four à Chaux path through low scrub, then passes the Chapelle Sainte-Croix and the remains of a wartime radar post before coming back to the coast at Les Tamaris.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The loop is completely unshaded, so carry water for your dog even on mild days. Keep the lead on along the service lanes and where the line runs beside the D49.",
+      tips: "Start on the Sentier du Littoral at Les Tamaris, La Couronne: 5.8 km with 32 m of climb, 1:30 h as measured on the waymarked route. Best from autumn to spring; there is no shade.",
+      sourceLinks: [
+        { label: "Boucle de Boumandariel (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/circuits/randonnees/martigues/149438-boucle-de-boumandariel" },
+        { label: "OpenStreetMap: Boucle de Boumandariel", url: "https://www.openstreetmap.org/relation/9866178" },
+        { label: "MyProvence: Boucle de Boumandariel", url: "https://www.myprovence.fr/circuits/randonnees/martigues/149438-boucle-de-boumandariel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.329269, lng: 5.082987, label: "The Sentier du Littoral at Les Tamaris (La Couronne, Martigues), on the waymarked loop" },
+      desc: "A short coastal loop at La Couronne near Martigues on the Sentier du Littoral, the Sentier Botanique and the Chemin du Four à Chaux, past the Chapelle Sainte-Croix: 5.8 km, 1:30 h as measured on the waymarked route."
     }
   };
 

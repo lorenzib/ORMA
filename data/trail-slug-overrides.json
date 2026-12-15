@@ -8228,6 +8228,51 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "provence-sulagran-bauduen": {
+      "name": "Sulagran loop by Lac de Sainte-Croix from Bauduen",
+      "slug": "sulagran-loop-by-lac-de-sainte-croix-from-bauduen",
+      "gloss": "a short loop from the Sulagran car park at Bauduen down to the shore of Lac de Sainte-Croix and past the panels on the Fontaine-l’Évêque spring"
+    },
+    "provence-circuit-de-l-aqueduc-valbonne": {
+      "name": "Aqueduc de Clausonnes loop from Clausonnes",
+      "slug": "aqueduc-de-clausonnes-loop-from-clausonnes",
+      "gloss": "a shaded woodland loop from Clausonnes near Valbonne on forest tracks down to the Valmasque stream and the remains of the Roman Aqueduc de Clausonnes, back along the Fugueiret stream"
+    },
+    "provence-cretes-du-carton-valbonne": {
+      "name": "Crêtes du Carton and Piste des Maures from Peyniblou",
+      "slug": "cretes-du-carton-and-piste-des-maures-from-peyniblou",
+      "gloss": "a there-and-back from Peyniblou near Valbonne on woodland tracks along the Piste de l’Orme and the Piste des Crêtes du Carton to the Piste des Maures"
+    },
+    "provence-sentier-des-charbonniers-baudinard": {
+      "name": "Sentier des Charbonniers loop in the Domaine des Éouvières",
+      "slug": "sentier-des-charbonniers-loop-in-the-domaine-des-eouvieres",
+      "gloss": "a short woodland loop in the Domaine des Éouvières at Baudinard-sur-Verdon, past old charcoal-burning sites to a viewpoint over the Baudinard gorge"
+    },
+    "provence-chemin-de-la-chapelle-gassin": {
+      "name": "Chemin de la Chapelle loop from Gassin",
+      "slug": "chemin-de-la-chapelle-loop-from-gassin",
+      "gloss": "a loop from the car parks below Gassin village through woods and vineyards on the Sentier du Vallat and the Sentier des Sources, back up through the village"
+    },
+    "provence-petite-camargue-saint-chamas": {
+      "name": "Petite Camargue loop from the D10 near Saint-Chamas",
+      "slug": "petite-camargue-loop-from-the-d10-near-saint-chamas",
+      "gloss": "a flat loop on tracks round the wetland of the Petite Camargue on the shore of the Étang de Berre, south of Saint-Chamas"
+    },
+    "provence-circuit-des-cretes-gardanne": {
+      "name": "Circuit des Crêtes loop from the Route de Mimet, Gardanne",
+      "slug": "circuit-des-cretes-loop-from-the-route-de-mimet-gardanne",
+      "gloss": "a loop in the hills above Gardanne on forest tracks, country lanes and the Chemin du Canal de Provence, back along the Chemin du Brancai"
+    },
+    "provence-citadelle-de-vauvenargues": {
+      "name": "La Citadelle from the Parking du Puits d’Auzon, Vauvenargues",
+      "slug": "la-citadelle-from-the-parking-du-puits-dauzon-vauvenargues",
+      "gloss": "a there-and-back from the Parking du Puits d’Auzon near Vauvenargues on a rocky path over the summit of La Citadelle and on along tracks to the end of the waymarked route"
+    },
+    "provence-boucle-de-boumandariel": {
+      "name": "Boucle de Boumandariel loop from Les Tamaris, La Couronne",
+      "slug": "boucle-de-boumandariel-loop-from-les-tamaris-la-couronne",
+      "gloss": "a coastal loop at La Couronne near Martigues along the Sentier du Littoral, inland on the Sentier Botanique and the Chemin du Four à Chaux, and back past the Chapelle Sainte-Croix"
     }
   }
 }

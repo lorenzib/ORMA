@@ -13913,6 +13913,78 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "provence-sulagran-bauduen": {
+      "url": "https://www.lacs-gorges-verdon.fr/a-pied/a-pied/6598-sulagran.html",
+      "publisher": "Office de Tourisme Intercommunal Lacs et Gorges du Verdon",
+      "name": "Sulagran",
+      "quote": "Itinéraire balisé «Sulagran» · Bauduen · OpenStreetMap relation 17963201",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-circuit-de-l-aqueduc-valbonne": {
+      "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+      "publisher": "Ville de Valbonne Sophia Antipolis",
+      "name": "Circuit de l'Aqueduc",
+      "quote": "Itinéraire balisé «Circuit de l'Aqueduc» · Ville de Valbonne Sophia Antipolis · OpenStreetMap relation 2370310",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-cretes-du-carton-valbonne": {
+      "url": "https://www.ville-valbonne.fr/decouvrir/decouvrir-la-ville/sentiers-de-petites-randonnees/",
+      "publisher": "Ville de Valbonne Sophia Antipolis",
+      "name": "Circuit du Carton",
+      "quote": "Itinéraire balisé «Circuit du Carton» · Ville de Valbonne Sophia Antipolis · OpenStreetMap relation 2370311",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-sentier-des-charbonniers-baudinard": {
+      "url": "https://www.lacs-gorges-verdon.fr/pdf/8-Eouvieres-A4.pdf",
+      "publisher": "Commune de Baudinard-sur-Verdon",
+      "name": "Sentier des charbonniers",
+      "quote": "Itinéraire balisé «Sentier des charbonniers» · Domaine des Éouvières (Conservatoire du littoral, géré par la commune de Baudinard-sur-Verdon) · OpenStreetMap relation 5438350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-chemin-de-la-chapelle-gassin": {
+      "url": "https://gassin.eu/fr/loisirs/loisirs-sportifs/gassin/randonnee-du-chemin-de-la-chapelle-notre-dame-de-la-compassion-4685672/",
+      "publisher": "Office de tourisme de Gassin",
+      "name": "Chemin de la chapelle Notre-Dame-de-la-Compassion",
+      "quote": "Itinéraire balisé «Chemin de la chapelle Notre-Dame-de-la-Compassion» · Office de tourisme de Gassin · OpenStreetMap relation 8254335",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-petite-camargue-saint-chamas": {
+      "url": "https://www.marseille-tourisme.com/offres/sentier-de-la-petite-camargue-de-st-chamas-saint-chamas-fr-3947759/",
+      "publisher": "Conservatoire du littoral",
+      "name": "La petite Camargue",
+      "quote": "Itinéraire balisé «La petite Camargue» · Conservatoire d’espaces naturels de Provence-Alpes-Côte d’Azur (site du Conservatoire du littoral) · OpenStreetMap relation 9532474",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-circuit-des-cretes-gardanne": {
+      "url": "https://provence-alpes-cotedazur.com/que-faire/itineraires-randonnee/circuit-des-cretes-gardanne-fr-4396017/",
+      "publisher": "Office de Tourisme de Gardanne",
+      "name": "Circuit des Crêtes",
+      "quote": "Itinéraire balisé «Circuit des Crêtes» · Gardanne · OpenStreetMap relation 17251442",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-citadelle-de-vauvenargues": {
+      "url": "https://www.openstreetmap.org/relation/9588565",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "La citadelle de Vauvenargues",
+      "quote": "Itinéraire balisé «La citadelle de Vauvenargues» · Fédération française de la randonnée pédestre · OpenStreetMap relation 9588565",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "provence-boucle-de-boumandariel": {
+      "url": "https://www.myprovence.fr/circuits/randonnees/martigues/149438-boucle-de-boumandariel",
+      "publisher": "Département des Bouches-du-Rhône",
+      "name": "Boucle de Boumandariel",
+      "quote": "Itinéraire balisé «Boucle de Boumandariel» · Département des Bouches-du-Rhône · OpenStreetMap relation 9866178",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
     }
   }
 }

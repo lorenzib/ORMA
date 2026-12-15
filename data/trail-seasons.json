@@ -20014,6 +20014,18 @@
         "highPoint": 826
       }
     },
+    "provence-boucle-de-boumandariel": {
+      "highPoint": 45,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 45
+      }
+    },
     "provence-cabredor-les-arcs": {
       "highPoint": 170,
       "snow": {
@@ -20074,6 +20086,18 @@
         "highPoint": 430
       }
     },
+    "provence-chemin-de-la-chapelle-gassin": {
+      "highPoint": 177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 177
+      }
+    },
     "provence-chemin-des-eveques-lurs": {
       "highPoint": 597,
       "snow": {
@@ -20098,6 +20122,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1743
+      }
+    },
+    "provence-circuit-de-l-aqueduc-valbonne": {
+      "highPoint": 143,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 143
+      }
+    },
+    "provence-circuit-des-cretes-gardanne": {
+      "highPoint": 388,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 388
+      }
+    },
+    "provence-citadelle-de-vauvenargues": {
+      "highPoint": 699,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 699
       }
     },
     "provence-col-de-coursegoules": {
@@ -20134,6 +20194,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1152
+      }
+    },
+    "provence-cretes-du-carton-valbonne": {
+      "highPoint": 237,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 237
       }
     },
     "provence-dalle-a-empreintes-viens": {
@@ -20366,6 +20438,18 @@
         "highPoint": 581
       }
     },
+    "provence-petite-camargue-saint-chamas": {
+      "highPoint": 14,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 14
+      }
+    },
     "provence-pont-des-fees-grimaud": {
       "highPoint": 102,
       "snow": {
@@ -20414,6 +20498,18 @@
         "highPoint": 688
       }
     },
+    "provence-sentier-des-charbonniers-baudinard": {
+      "highPoint": 585,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 585
+      }
+    },
     "provence-sentier-des-muletiers": {
       "highPoint": 649,
       "snow": {
@@ -20448,6 +20544,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1228
+      }
+    },
+    "provence-sulagran-bauduen": {
+      "highPoint": 504,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 504
       }
     },
     "provence-tete-de-cade": {

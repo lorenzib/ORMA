@@ -21882,6 +21882,21 @@
       }
     },
     {
+      "id": "provence-boucle-de-boumandariel",
+      "approvedReviewId": "orma-route-map-provence-boucle-de-boumandariel",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-boucle-de-boumandariel-route-map.jpg",
+        "heroImage": "images/trails/provence-boucle-de-boumandariel-route-map.jpg",
+        "imageAlt": "Route map of Boucle de Boumandariel loop from Les Tamaris, La Couronne: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-cabredor-les-arcs",
       "approvedReviewId": "orma-route-map-provence-cabredor-les-arcs",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -21957,6 +21972,21 @@
       }
     },
     {
+      "id": "provence-chemin-de-la-chapelle-gassin",
+      "approvedReviewId": "orma-route-map-provence-chemin-de-la-chapelle-gassin",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chemin-de-la-chapelle-gassin-route-map.jpg",
+        "heroImage": "images/trails/provence-chemin-de-la-chapelle-gassin-route-map.jpg",
+        "imageAlt": "Route map of Chemin de la Chapelle loop from Gassin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-chemin-des-eveques-lurs",
       "approvedReviewId": "orma-route-map-provence-chemin-des-eveques-lurs",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -21979,6 +22009,51 @@
         "imageIcon": "images/trails/provence-cime-du-cheiron-route-map.jpg",
         "heroImage": "images/trails/provence-cime-du-cheiron-route-map.jpg",
         "imageAlt": "Route map of Cime du Cheiron from Gréolières-les-Neiges: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-de-l-aqueduc-valbonne",
+      "approvedReviewId": "orma-route-map-provence-circuit-de-l-aqueduc-valbonne",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-de-l-aqueduc-valbonne-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-de-l-aqueduc-valbonne-route-map.jpg",
+        "imageAlt": "Route map of Aqueduc de Clausonnes loop from Clausonnes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-des-cretes-gardanne",
+      "approvedReviewId": "orma-route-map-provence-circuit-des-cretes-gardanne",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-des-cretes-gardanne-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-des-cretes-gardanne-route-map.jpg",
+        "imageAlt": "Route map of Circuit des Crêtes loop from the Route de Mimet, Gardanne: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-citadelle-de-vauvenargues",
+      "approvedReviewId": "orma-route-map-provence-citadelle-de-vauvenargues",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-citadelle-de-vauvenargues-route-map.jpg",
+        "heroImage": "images/trails/provence-citadelle-de-vauvenargues-route-map.jpg",
+        "imageAlt": "Route map of La Citadelle from the Parking du Puits d’Auzon, Vauvenargues: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -22024,6 +22099,21 @@
         "imageIcon": "images/trails/provence-coursegoules-saint-michel-route-map.jpg",
         "heroImage": "images/trails/provence-coursegoules-saint-michel-route-map.jpg",
         "imageAlt": "Route map of Chapelle Saint-Michel from Coursegoules: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-cretes-du-carton-valbonne",
+      "approvedReviewId": "orma-route-map-provence-cretes-du-carton-valbonne",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-cretes-du-carton-valbonne-route-map.jpg",
+        "heroImage": "images/trails/provence-cretes-du-carton-valbonne-route-map.jpg",
+        "imageAlt": "Route map of Crêtes du Carton and Piste des Maures from Peyniblou: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -22317,6 +22407,21 @@
       }
     },
     {
+      "id": "provence-petite-camargue-saint-chamas",
+      "approvedReviewId": "orma-route-map-provence-petite-camargue-saint-chamas",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-petite-camargue-saint-chamas-route-map.jpg",
+        "heroImage": "images/trails/provence-petite-camargue-saint-chamas-route-map.jpg",
+        "imageAlt": "Route map of Petite Camargue loop from the D10 near Saint-Chamas: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-pont-des-fees-grimaud",
       "approvedReviewId": "orma-route-map-provence-pont-des-fees-grimaud",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -22377,6 +22482,21 @@
       }
     },
     {
+      "id": "provence-sentier-des-charbonniers-baudinard",
+      "approvedReviewId": "orma-route-map-provence-sentier-des-charbonniers-baudinard",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sentier-des-charbonniers-baudinard-route-map.jpg",
+        "heroImage": "images/trails/provence-sentier-des-charbonniers-baudinard-route-map.jpg",
+        "imageAlt": "Route map of Sentier des Charbonniers loop in the Domaine des Éouvières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-sentier-des-muletiers",
       "approvedReviewId": "orma-route-map-provence-sentier-des-muletiers",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -22414,6 +22534,21 @@
         "imageIcon": "images/trails/provence-sentier-des-sireniens-route-map.jpg",
         "heroImage": "images/trails/provence-sentier-des-sireniens-route-map.jpg",
         "imageAlt": "Route map of Sentier des Siréniens from the Col des Lèques: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sulagran-bauduen",
+      "approvedReviewId": "orma-route-map-provence-sulagran-bauduen",
+      "approvedAt": "2026-12-15T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sulagran-bauduen-route-map.jpg",
+        "heroImage": "images/trails/provence-sulagran-bauduen-route-map.jpg",
+        "imageAlt": "Route map of Sulagran loop by Lac de Sainte-Croix from Bauduen: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

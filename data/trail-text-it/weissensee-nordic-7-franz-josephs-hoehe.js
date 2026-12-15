@@ -12,7 +12,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The longest of the signed Nordic walking loops on the Weissensee’s south shore, through the woods and meadows above Techendorf to the Franz-Josephs-Höhe. Allow longer than the Nordic walking time at a dog’s pace.": "Il più lungo degli anelli segnalati di Nordic walking sulla sponda sud del Weissensee, tra boschi e prati sopra Techendorf fino alla Franz-Josephs-Höhe. A passo di cane calcola più del tempo indicato per il Nordic walking.",
   "On a lead": "Al guinzaglio",
   "Lakeside road": "Strada del lago",
-  "Forest tracks": "Strade forestali",
+  "Forest tracks": "Piste forestali",
   "Some shade": "Un po’ d’ombra",
   "Whole walk, by Carinthian law; carry a muzzle for buses.": "Tutta la passeggiata, per legge della Carinzia; porta la museruola per gli autobus.",
   "About 80 m on the lakeside road (L7a) at Techendorf: keep close.": "Circa 80 m sulla strada del lago (L7a) a Techendorf: tienilo vicino.",
