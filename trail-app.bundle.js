@@ -21100,8 +21100,40 @@ function renderTrail(t){
     const expandBtn = document.getElementById('mapExpandBtn');
     const elevationPanel = document.getElementById('tdElevationPanel');
     const elevationHome = elevationPanel && elevationPanel.parentNode;
+    // One slim row directly under the map holds the map type (Map |
+    // Satellite | 3D) and the chips for what to show; nothing for either sits
+    // on the map itself (owner, 15 Dec 2026, "F, row under map"). On the
+    // full-screen map the same row moves onto the map's bottom edge.
+    let mapRow = null;
+    let paintMapRowFade = () => {};
+    const mapRowScroll = () => {
+      if(!mapBox) return null;
+      if(!mapRow){
+        mapRow = document.createElement('div');
+        mapRow.id = 'mapRow';
+        mapRow.className = 'map-row';
+        const scroller = document.createElement('div');
+        scroller.className = 'map-row-scroll';
+        scroller.setAttribute('role', 'group');
+        scroller.setAttribute('aria-label', tx('Show on the map'));
+        mapRow.appendChild(scroller);
+        mapBox.insertAdjacentElement('afterend', mapRow);
+        // A fade at the right edge says there is more to scroll to.
+        paintMapRowFade = () => mapRow.classList.toggle('has-more',
+          scroller.scrollWidth - scroller.clientWidth - scroller.scrollLeft > 4);
+        scroller.addEventListener('scroll', paintMapRowFade, { passive:true });
+        window.addEventListener('resize', paintMapRowFade);
+        if(typeof ResizeObserver === 'function') new ResizeObserver(paintMapRowFade).observe(scroller);
+      }
+      return mapRow.firstChild;
+    };
     function setMapFS(on){
       if(!mapBox) return;
+      if(mapRow){
+        if(on) mapBox.appendChild(mapRow);
+        else mapBox.insertAdjacentElement('afterend', mapRow);
+        setTimeout(paintMapRowFade, 80);
+      }
       mapBox.classList.toggle('map-fs', on);
       document.body.classList.toggle('map-fs-open', on);
       if(elevationPanel && !elevationPanel.hidden){
@@ -21137,53 +21169,10 @@ function renderTrail(t){
     // the route line, POIs and place names stay readable on top of it.
     const layerSwitch = document.getElementById('tdLayerSwitch');
     if (layerSwitch){
-      // One small button in the bottom-left corner says which map is showing
-      // and opens the three choices (owner, 15 Dec 2026). The choices are the
-      // same buttons as before, so everything wired to them still works.
-      const typeWrap = document.createElement('div');
-      typeWrap.className = 'map-type';
-      const typeBtn = document.createElement('button');
-      typeBtn.type = 'button';
-      typeBtn.id = 'mapTypeBtn';
-      typeBtn.className = 'map-type-btn';
-      typeBtn.setAttribute('aria-haspopup', 'true');
-      typeBtn.setAttribute('aria-controls', 'tdLayerSwitch');
-      layerSwitch.parentNode.insertBefore(typeWrap, layerSwitch);
-      typeWrap.appendChild(layerSwitch);
-      typeWrap.appendChild(typeBtn);
-      layerSwitch.classList.add('map-type-menu');
-      const setTypeOpen = open => {
-        layerSwitch.hidden = !open;
-        typeBtn.setAttribute('aria-expanded', String(open));
-      };
-      const paintType = () => {
-        const base = layerSwitch.querySelector('[data-maplayer].on') || layerSwitch.querySelector('[data-maplayer]');
-        const relief = layerSwitch.querySelector('[data-map3d][aria-pressed="true"]');
-        const name = (base ? base.textContent.trim() : tx('Map')) + (relief ? ' · 3D' : '');
-        typeBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6z"/><path d="M9 4v14M15 6v14"/></svg><span>' + itinEsc(name) + '</span>';
-        typeBtn.setAttribute('aria-label', tx('Map type') + ': ' + name);
-      };
-      setTypeOpen(false);
-      paintType();
-      typeBtn.addEventListener('click', event => {
-        event.stopPropagation();
-        setTypeOpen(layerSwitch.hidden);
-      });
-      typeWrap.addEventListener('click', event => event.stopPropagation());
-      document.addEventListener('click', () => setTypeOpen(false));
-      document.addEventListener('keydown', event => {
-        if(event.key !== 'Escape' || layerSwitch.hidden) return;
-        setTypeOpen(false);
-        typeBtn.focus();
-      });
-      // After a choice: the button says the new map, and the choices close.
-      layerSwitch.addEventListener('click', event => {
-        if(!event.target.closest('button')) return;
-        setTimeout(() => { paintType(); setTypeOpen(false); }, 0);
-      });
-      if(typeof MutationObserver === 'function'){
-        new MutationObserver(paintType).observe(layerSwitch, { subtree:true, attributes:true, attributeFilter:['aria-pressed', 'class'] });
-      }
+      // The three choices sit first in the row under the map and are tapped
+      // directly; the one showing is filled.
+      const typeHome = mapRowScroll();
+      if(typeHome) typeHome.insertBefore(layerSwitch, typeHome.firstChild);
 
       const ensureSatelliteLayer = () => {
         if (map.getLayer('satellite-layer')) return true;
@@ -21253,11 +21242,16 @@ function renderTrail(t){
       const poiStates = { fountains: true, huts: !phoneMap, food: false, places: false };
       const amenityMarkers = [];       // { marker, group } for curated fallbacks
       if(window.DoloPawsIcons) await window.DoloPawsIcons.registerMapImages(map);
-      const setLayerChipLabel = (button, iconKey, label) => {
+      // `full` is the chip's whole name for screen readers when the chip
+      // itself shows a shorter word (a phone).
+      const setLayerChipLabel = (button, iconKey, label, full) => {
         if(!button) return;
         button.innerHTML = window.DoloPawsIcons
           ? window.DoloPawsIcons.chipHtml(iconKey, label)
           : label;
+        if(full && full !== label) button.setAttribute('aria-label', full);
+        else button.removeAttribute('aria-label');
+        paintMapRowFade();
       };
       setLayerChipLabel(document.getElementById('routesToggle'), 'routes', tx('Trail routes'));
       setLayerChipLabel(document.getElementById('liftsToggle'), 'lifts', tx('Lift stations'));
@@ -21274,46 +21268,17 @@ function renderTrail(t){
       if(window.DoloPawsMapRuntime) window.DoloPawsMapRuntime.onIdle(loadSecondaryPois, 1400);
       else setTimeout(loadSecondaryPois, 900);
 
-      // ---- Layers dropdown -------------------------------------------------
-      // Match the main map: one compact control with independent route and
-      // POI categories, instead of a tall stack of unrelated buttons.
+      // ---- What to show ----------------------------------------------------
       const layersBtn = document.getElementById('detailLayersBtn');
       const layersPanel = document.getElementById('detailLayersPanel');
-      if(layersBtn && layersPanel){
-        // One Layers icon (21 Nov review); it turns into a close icon while
-        // the panel is open, and the label says which.
-        const layersIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>';
-        const closeIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-        const paintLayers = (open) => {
-          // On a phone the full-screen map already has a close button just
-          // above: the layers button keeps its icon and shows it is pressed.
-          layersBtn.innerHTML = open && !isPhoneMap() ? closeIcon : layersIcon;
-          layersBtn.classList.toggle('is-open', open);
-          const label = open ? tx('Close') : tx('Layers');
-          layersBtn.setAttribute('aria-label', label);
-          layersBtn.title = label;
-          layersBtn.setAttribute('aria-expanded', String(open));
-        };
-        layersBtn.addEventListener('click', event => {
-          event.stopPropagation();
-          const open = layersPanel.style.display === 'flex';
-          layersPanel.style.display = open ? 'none' : 'flex';
-          paintLayers(!open);
-        });
-        // One titled panel of plain rows with on/off switches, on every
-        // screen (owner, 15 Dec 2026): a sheet at the bottom on a phone, a
-        // panel under the button on a computer.
-        layersPanel.classList.add('map-panel--sheet');
-        const sheetHeading = document.createElement('p');
-        sheetHeading.className = 'map-sheet-h';
-        sheetHeading.textContent = tx('Show on the map');
-        layersPanel.insertBefore(sheetHeading, layersPanel.firstChild);
-        layersPanel.addEventListener('click', event => event.stopPropagation());
-        document.addEventListener('click', () => {
-          layersPanel.style.display = 'none';
-          paintLayers(false);
-        });
+      // No layers button and no panel: every choice is a chip in the row
+      // under the map.
+      const chipHome = mapRowScroll();
+      if(layersPanel && chipHome){
+        Array.from(layersPanel.querySelectorAll('.map-chip')).forEach(chip => chipHome.appendChild(chip));
+        layersPanel.remove();
       }
+      if(layersBtn) layersBtn.remove();
 
       const POI_SOURCES = {
         fountains: ['detail-water'],
@@ -21335,16 +21300,16 @@ function renderTrail(t){
       // Water / huts / food / places each get their own chip so nothing that
       // used to be visible is merely gone, it moved behind a control.
       const POI_CHIPS = [
-        { id:'fountainsToggle', group:'fountains', icon:'water', label:phoneMap ? tx('Water near the route') : tx('Drinking water') },
-        // On a phone one switch covers huts and places to eat.
-        { id:'hutsToggle', group:'huts', icon:'hut', label:phoneMap ? tx('Huts and cafés') : tx('Huts & shelters'), also:phoneMap ? 'food' : null },
+        { id:'fountainsToggle', group:'fountains', icon:'water', label:phoneMap ? tx('Water') : tx('Drinking water'), full:phoneMap ? tx('Water near the route') : '' },
+        // On a phone one chip covers huts and places to eat.
+        { id:'hutsToggle', group:'huts', icon:'hut', label:phoneMap ? tx('Huts') : tx('Huts & shelters'), full:phoneMap ? tx('Huts and cafés') : '', also:phoneMap ? 'food' : null },
         { id:'foodToggle', group:'food', icon:'food', label:tx('Food & drink') },
         { id:'placesToggle', group:'places', icon:'sight', label:tx('Points of interest') },
       ];
       POI_CHIPS.forEach(chip => {
         const button = document.getElementById(chip.id);
         if(!button) return;
-        setLayerChipLabel(button, chip.icon, chip.label);
+        setLayerChipLabel(button, chip.icon, chip.label, chip.full);
         const on = !!poiStates[chip.group];
         button.classList.toggle('on', on);
         button.setAttribute('aria-pressed', String(on));
@@ -21484,9 +21449,8 @@ function renderTrail(t){
         if(nearbyToggleBtn){
           nearbyToggleBtn.hidden = nearbyTrails.length === 0;
           if(nearbyTrails.length){
-            setLayerChipLabel(nearbyToggleBtn, 'nearby', isPhoneMap()
-              ? tx('Walks nearby ({n})', { n: nearbyTrails.length })
-              : tx('Nearby trails ({n})', { n: nearbyTrails.length }));
+            if(isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Walks nearby'), tx('Walks nearby ({n})', { n: nearbyTrails.length }));
+            else setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Nearby trails ({n})', { n: nearbyTrails.length }));
           }
         }
         if(otherTrails.length){
@@ -21835,12 +21799,11 @@ function renderTrail(t){
         // keeps the walk above them, not hidden behind them (10 Dec 2026).
         const narrowMap = map.getContainer().clientWidth < 600;
         // The map is taller than the box that shows it on a phone, so part of
-        // the bottom padding is out of sight: count that part, then leave
-        // room for the two corner buttons, so the start of the walk never
-        // sits under the map type button (15 Dec 2026).
+        // the bottom padding is out of sight: count that part, so the walk
+        // never runs under the map's bottom edge (15 Dec 2026).
         const mapFrame = map.getContainer().closest('.trail-map-box');
         const outOfSight = mapFrame ? Math.max(0, map.getContainer().clientHeight - mapFrame.clientHeight) : 0;
-        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 76), left: 40 } : 60, maxZoom: 17 });
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 40), left: 40 } : 60, maxZoom: 17 });
 
         setupElevationProfile(map, t);
         addAlongTheWayMarks(map, t, firstLabelId);
