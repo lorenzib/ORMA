@@ -893,13 +893,14 @@
     window.addEventListener('dolopaws-conditions-ready', paint);
   })();
 
-  // A seasonal risk's row title says what to do where two words did not
-  // (owner, 14 Dec: "Salted roads, what is this?").
-  const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };
-  // A walk whose own dog lines already name the risk does not say it twice.
-  const DOG_SEASON_SAID = { salt: /\bsalt/i, cows: /\b(cows?|cattle|herds?)\b/i, ticks: /\bticks?\b/i, caterpillars: /caterpillar/i, heat: /\b(heat|hot)\b/i };
-
   function paintSafetyRows(box, conditions) {
+    // Declared in here: the list is painted as soon as the script reaches
+    // it, before a constant further down the file would exist.
+    // A seasonal risk's row title says what to do where two words did not
+    // (owner, 14 Dec: "Salted roads, what is this?").
+    const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };
+    // A walk whose own dog lines already name the risk does not say it twice.
+    const DOG_SEASON_SAID = { salt: /\bsalt/i, cows: /\b(cows?|cattle|herds?)\b/i, ticks: /\bticks?\b/i, caterpillars: /caterpillar/i, heat: /\b(heat|hot)\b/i };
     const text = `${t.tips || ''} ${t.desc || ''} ${(t.surfaceHazards || []).join(' ')}`.toLowerCase();
     const hasWater = Array.isArray(t.waterSources) && t.waterSources.length > 0;
     const shade = typeof t.shadeCoverage === 'number' ? t.shadeCoverage : null;

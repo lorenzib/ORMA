@@ -51,6 +51,15 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     // The row keeps the full wording, on every walk the risk applies to this
     // month, with or without written dog lines.
     expect(blueprint).toContain("const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };");
+    // Both constants live inside the painting function: it runs as soon as
+    // the script reaches the list, before a later top-level constant exists
+    // ("Cannot access 'DOG_SEASON_SAID' before initialization", 15 Dec).
+    const paintAt = blueprint.indexOf('function paintSafetyRows(box, conditions) {');
+    const firstCall = blueprint.indexOf('(function safetyRows() {');
+    expect(firstCall).toBeGreaterThan(-1);
+    expect(blueprint.indexOf('const DOG_SEASON_ROW_TITLES')).toBeGreaterThan(paintAt);
+    expect(blueprint.indexOf('const DOG_SEASON_SAID')).toBeGreaterThan(paintAt);
+    expect(blueprint.slice(paintAt, blueprint.indexOf('const DOG_SEASON_SAID'))).not.toContain('\n  }\n');
     expect(blueprint).toContain('if (seasonWords && t.season && (t.season.dogSeasons || []).length) {');
     expect(blueprint).not.toContain('if (!card && seasonWords && t.season');
     expect(blueprint).toContain('caution(tx(DOG_SEASON_ROW_TITLES[risk.kind] || seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line,');
