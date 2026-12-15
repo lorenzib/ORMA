@@ -827,8 +827,12 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1801 and 1799 with 38 walks on CAI paths from Veneto's regional
+    // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
+    // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
+    // waymarked line with figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(1801);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1799);
   });
 
   test('requires the artwork the public trail page needs',()=>{
