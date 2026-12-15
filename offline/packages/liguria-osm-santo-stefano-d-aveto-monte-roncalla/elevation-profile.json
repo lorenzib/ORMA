@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santo-stefano-d-aveto-monte-roncalla",
+  "distanceKm": 9.3,
+  "ascentM": 641,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.7,
+      "elev": 1095
+    },
+    {
+      "km": 1.4,
+      "elev": 1189
+    },
+    {
+      "km": 2.1,
+      "elev": 1256
+    },
+    {
+      "km": 2.8,
+      "elev": 1356
+    },
+    {
+      "km": 3.5,
+      "elev": 1477
+    },
+    {
+      "km": 4.2,
+      "elev": 1608
+    },
+    {
+      "km": 4.7,
+      "elev": 1658
+    },
+    {
+      "km": 4.8,
+      "elev": 1648
+    },
+    {
+      "km": 5.5,
+      "elev": 1510
+    },
+    {
+      "km": 6.2,
+      "elev": 1398
+    },
+    {
+      "km": 6.9,
+      "elev": 1272
+    },
+    {
+      "km": 7.6,
+      "elev": 1218
+    },
+    {
+      "km": 8.4,
+      "elev": 1121
+    },
+    {
+      "km": 9.1,
+      "elev": 1036
+    },
+    {
+      "km": 9.3,
+      "elev": 1010
+    }
+  ]
+}

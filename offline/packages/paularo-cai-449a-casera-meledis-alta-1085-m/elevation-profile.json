@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-cai-449a-casera-meledis-alta-1085-m",
+  "distanceKm": 4,
+  "ascentM": 432,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1125
+    },
+    {
+      "km": 0.3,
+      "elev": 1226
+    },
+    {
+      "km": 0.6,
+      "elev": 1306
+    },
+    {
+      "km": 0.9,
+      "elev": 1351
+    },
+    {
+      "km": 1.2,
+      "elev": 1433
+    },
+    {
+      "km": 1.5,
+      "elev": 1460
+    },
+    {
+      "km": 1.8,
+      "elev": 1529
+    },
+    {
+      "km": 2,
+      "elev": 1557
+    },
+    {
+      "km": 2.1,
+      "elev": 1536
+    },
+    {
+      "km": 2.4,
+      "elev": 1464
+    },
+    {
+      "km": 2.7,
+      "elev": 1438
+    },
+    {
+      "km": 3,
+      "elev": 1355
+    },
+    {
+      "km": 3.4,
+      "elev": 1312
+    },
+    {
+      "km": 3.7,
+      "elev": 1233
+    },
+    {
+      "km": 4,
+      "elev": 1137
+    }
+  ]
+}

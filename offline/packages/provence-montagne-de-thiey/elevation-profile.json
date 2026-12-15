@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-montagne-de-thiey",
+  "distanceKm": 12.7,
+  "ascentM": 720,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 874
+    },
+    {
+      "km": 1,
+      "elev": 934
+    },
+    {
+      "km": 2,
+      "elev": 1037
+    },
+    {
+      "km": 2.9,
+      "elev": 1146
+    },
+    {
+      "km": 3.9,
+      "elev": 1254
+    },
+    {
+      "km": 4.8,
+      "elev": 1354
+    },
+    {
+      "km": 5.8,
+      "elev": 1449
+    },
+    {
+      "km": 6.4,
+      "elev": 1534
+    },
+    {
+      "km": 6.8,
+      "elev": 1487
+    },
+    {
+      "km": 7.8,
+      "elev": 1363
+    },
+    {
+      "km": 8.7,
+      "elev": 1305
+    },
+    {
+      "km": 9.7,
+      "elev": 1182
+    },
+    {
+      "km": 10.5,
+      "elev": 1094
+    },
+    {
+      "km": 11.4,
+      "elev": 916
+    },
+    {
+      "km": 12.4,
+      "elev": 887
+    },
+    {
+      "km": 12.7,
+      "elev": 874
+    }
+  ]
+}

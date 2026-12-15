@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ferme-de-lausemolan-monieux",
+  "distanceKm": 4,
+  "ascentM": 92,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 829
+    },
+    {
+      "km": 0.3,
+      "elev": 830
+    },
+    {
+      "km": 0.6,
+      "elev": 820
+    },
+    {
+      "km": 0.9,
+      "elev": 807
+    },
+    {
+      "km": 1,
+      "elev": 805
+    },
+    {
+      "km": 1.2,
+      "elev": 813
+    },
+    {
+      "km": 1.5,
+      "elev": 810
+    },
+    {
+      "km": 1.8,
+      "elev": 813
+    },
+    {
+      "km": 2.1,
+      "elev": 838
+    },
+    {
+      "km": 2.4,
+      "elev": 846
+    },
+    {
+      "km": 2.7,
+      "elev": 864
+    },
+    {
+      "km": 3,
+      "elev": 886
+    },
+    {
+      "km": 3.1,
+      "elev": 886
+    },
+    {
+      "km": 3.4,
+      "elev": 869
+    },
+    {
+      "km": 3.7,
+      "elev": 849
+    },
+    {
+      "km": 3.9,
+      "elev": 827
+    },
+    {
+      "km": 4,
+      "elev": 828
+    }
+  ]
+}

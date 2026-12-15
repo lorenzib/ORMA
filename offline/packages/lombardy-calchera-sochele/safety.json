@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-calchera-sochele",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.6,
+    "ascentM": 735,
+    "highestPointM": 1263,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.881266,
+    "lng": 9.79123,
+    "label": "Calchera, Oneta, where CAI path 526B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Söchèle from Calchera": "Da Calchera a Söchèle",
+    "Calchera, Oneta, where CAI path 526B starts": "Calchera, Oneta, dove parte il sentiero CAI 526B",
+    "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

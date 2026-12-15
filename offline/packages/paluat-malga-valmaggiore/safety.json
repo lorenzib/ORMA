@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paluat-malga-valmaggiore",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 60,
+    "highestPointM": 1623,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.294104,
+    "lng": 11.640979,
+    "label": "The small parking area at Paluat in the Valmaggiore, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2932775,
+      "lng": 11.6398832,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2900204,
+      "lng": 11.646009,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2822084,
+      "lng": 11.6500507,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Horses, llamas, sheep and cows graze round the malga in summer: keep your dog on a lead and give them room.",
+    "The Rio di Valmaggiore runs close to the pastures: keep your dog away from the water when it is high.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Valmaggiore from Paluat": "Malga Valmaggiore da Paluat",
+    "The small parking area at Paluat in the Valmaggiore, the published start": "La piccola area di sosta a Paluat in Valmaggiore, la partenza ufficiale",
+    "Horses, llamas, sheep and cows graze round the malga in summer: keep your dog on a lead and give them room.": "D’estate attorno alla malga pascolano cavalli, lama, pecore e mucche: tieni il cane al guinzaglio e lascia loro spazio.",
+    "The Rio di Valmaggiore runs close to the pastures: keep your dog away from the water when it is high.": "Il rio di Valmaggiore scorre vicino ai pascoli: quando è in piena tieni il cane lontano dall’acqua."
+  }
+}

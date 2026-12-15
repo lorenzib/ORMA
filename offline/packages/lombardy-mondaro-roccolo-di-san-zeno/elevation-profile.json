@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-mondaro-roccolo-di-san-zeno",
+  "distanceKm": 11.5,
+  "ascentM": 768,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 643
+    },
+    {
+      "km": 0.9,
+      "elev": 767
+    },
+    {
+      "km": 1.8,
+      "elev": 885
+    },
+    {
+      "km": 2.7,
+      "elev": 1019
+    },
+    {
+      "km": 3.5,
+      "elev": 1160
+    },
+    {
+      "km": 4.4,
+      "elev": 1266
+    },
+    {
+      "km": 5.3,
+      "elev": 1384
+    },
+    {
+      "km": 5.7,
+      "elev": 1417
+    },
+    {
+      "km": 6,
+      "elev": 1401
+    },
+    {
+      "km": 6.9,
+      "elev": 1326
+    },
+    {
+      "km": 7.7,
+      "elev": 1182
+    },
+    {
+      "km": 8.6,
+      "elev": 1064
+    },
+    {
+      "km": 9.5,
+      "elev": 903
+    },
+    {
+      "km": 10.4,
+      "elev": 785
+    },
+    {
+      "km": 11.2,
+      "elev": 688
+    },
+    {
+      "km": 11.5,
+      "elev": 643
+    }
+  ]
+}

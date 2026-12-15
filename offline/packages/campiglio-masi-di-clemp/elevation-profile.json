@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-masi-di-clemp",
+  "distanceKm": 10.5,
+  "ascentM": 350,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1545
+    },
+    {
+      "km": 0.8,
+      "elev": 1588
+    },
+    {
+      "km": 1.6,
+      "elev": 1566
+    },
+    {
+      "km": 2.4,
+      "elev": 1612
+    },
+    {
+      "km": 3.2,
+      "elev": 1675
+    },
+    {
+      "km": 3.6,
+      "elev": 1680
+    },
+    {
+      "km": 4,
+      "elev": 1651
+    },
+    {
+      "km": 4.8,
+      "elev": 1661
+    },
+    {
+      "km": 5.6,
+      "elev": 1643
+    },
+    {
+      "km": 6.4,
+      "elev": 1652
+    },
+    {
+      "km": 7.2,
+      "elev": 1669
+    },
+    {
+      "km": 8,
+      "elev": 1618
+    },
+    {
+      "km": 8.8,
+      "elev": 1570
+    },
+    {
+      "km": 9.6,
+      "elev": 1579
+    },
+    {
+      "km": 10.3,
+      "elev": 1553
+    },
+    {
+      "km": 10.5,
+      "elev": 1545
+    }
+  ]
+}

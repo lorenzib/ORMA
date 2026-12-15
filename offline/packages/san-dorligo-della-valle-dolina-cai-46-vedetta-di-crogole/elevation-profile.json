@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-dorligo-della-valle-dolina-cai-46-vedetta-di-crogole",
+  "distanceKm": 4.5,
+  "ascentM": 194,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 92
+    },
+    {
+      "km": 0.4,
+      "elev": 96
+    },
+    {
+      "km": 0.7,
+      "elev": 75
+    },
+    {
+      "km": 1,
+      "elev": 69
+    },
+    {
+      "km": 1.4,
+      "elev": 112
+    },
+    {
+      "km": 1.7,
+      "elev": 142
+    },
+    {
+      "km": 2.1,
+      "elev": 207
+    },
+    {
+      "km": 2.3,
+      "elev": 233
+    },
+    {
+      "km": 2.4,
+      "elev": 218
+    },
+    {
+      "km": 2.7,
+      "elev": 153
+    },
+    {
+      "km": 3.1,
+      "elev": 109
+    },
+    {
+      "km": 3.4,
+      "elev": 68
+    },
+    {
+      "km": 3.5,
+      "elev": 66
+    },
+    {
+      "km": 3.8,
+      "elev": 74
+    },
+    {
+      "km": 4.1,
+      "elev": 96
+    },
+    {
+      "km": 4.5,
+      "elev": 91
+    }
+  ]
+}

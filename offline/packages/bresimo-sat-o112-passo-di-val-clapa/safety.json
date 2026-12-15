@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bresimo-sat-o112-passo-di-val-clapa",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 476,
+    "highestPointM": 2289,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.432432,
+    "lng": 10.889284,
+    "label": "The car park at Malga Bordolona di Sotto"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4325907,
+      "lng": 10.8896201,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Ulten - Ultimo asks for dogs on a lead in places open to the public.",
+    "About 4.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Malga Bordolona di Sotto and Malga Scalet di Sotto in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo di Val Clapa from Malga Bordolona di Sotto": "Passo di Val Clapa da Malga Bordolona di Sotto",
+    "The car park at Malga Bordolona di Sotto": "Il parcheggio della Malga Bordolona di Sotto",
+    "Ulten - Ultimo asks for dogs on a lead in places open to the public.": "Ulten - Ultimo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 4.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Malga Bordolona di Sotto and Malga Scalet di Sotto in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Bordolona di Sotto e alla Malga Scalet di Sotto: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

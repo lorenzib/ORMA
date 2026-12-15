@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "santo-stefano-di-cadore-osmcai-197-malga-chiastellin",
+  "distanceKm": 10.3,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1334
+    },
+    {
+      "km": 0.8,
+      "elev": 1380
+    },
+    {
+      "km": 1.6,
+      "elev": 1486
+    },
+    {
+      "km": 2.4,
+      "elev": 1585
+    },
+    {
+      "km": 3.2,
+      "elev": 1720
+    },
+    {
+      "km": 3.9,
+      "elev": 1834
+    },
+    {
+      "km": 4.7,
+      "elev": 1910
+    },
+    {
+      "km": 5.1,
+      "elev": 1959
+    },
+    {
+      "km": 5.4,
+      "elev": 1934
+    },
+    {
+      "km": 6.2,
+      "elev": 1836
+    },
+    {
+      "km": 6.9,
+      "elev": 1740
+    },
+    {
+      "km": 7.7,
+      "elev": 1607
+    },
+    {
+      "km": 8.5,
+      "elev": 1515
+    },
+    {
+      "km": 9.3,
+      "elev": 1408
+    },
+    {
+      "km": 10.1,
+      "elev": 1333
+    },
+    {
+      "km": 10.3,
+      "elev": 1334
+    }
+  ]
+}
