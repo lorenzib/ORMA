@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start below Riti di Sotto: 2.6 km and about 300 m up the forest tracks, then the same way back, about 2 h 30 in all, measured by ORMA.": "Parti sotto Riti di Sotto: 2,6 km e circa 300 m di salita sulle piste forestali, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "The start is by the road: keep your dog close there": "La partenza è sulla strada: lì tieni il cane vicino",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The road below Riti di Sotto above Bagno di Romagna, where path 179A starts": "La strada sotto Riti di Sotto sopra Bagno di Romagna, dove parte il sentiero 179A",
   "Route map of From Riti di Sotto up path 179A on forest tracks towards Villa di Sant’Alessio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Riti di Sotto verso Villa di Sant’Alessio, sentiero 179A: il tracciato e la salita, disegnati da ORMA",
   "Shaded all the way in the woods.": "All’ombra del bosco per tutto il percorso.",

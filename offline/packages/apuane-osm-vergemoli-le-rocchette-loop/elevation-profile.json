@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-vergemoli-le-rocchette-loop",
+  "distanceKm": 2.1,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 618
+    },
+    {
+      "km": 0.2,
+      "elev": 642
+    },
+    {
+      "km": 0.3,
+      "elev": 669
+    },
+    {
+      "km": 0.5,
+      "elev": 712
+    },
+    {
+      "km": 0.6,
+      "elev": 747
+    },
+    {
+      "km": 0.8,
+      "elev": 778
+    },
+    {
+      "km": 1,
+      "elev": 817
+    },
+    {
+      "km": 1.1,
+      "elev": 864
+    },
+    {
+      "km": 1.3,
+      "elev": 896
+    },
+    {
+      "km": 1.5,
+      "elev": 913
+    },
+    {
+      "km": 1.6,
+      "elev": 929
+    },
+    {
+      "km": 1.8,
+      "elev": 962
+    },
+    {
+      "km": 1.9,
+      "elev": 995
+    },
+    {
+      "km": 2,
+      "elev": 998
+    },
+    {
+      "km": 2.1,
+      "elev": 996
+    }
+  ]
+}

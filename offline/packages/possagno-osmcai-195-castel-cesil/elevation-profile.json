@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "possagno-osmcai-195-castel-cesil",
+  "distanceKm": 7.9,
+  "ascentM": 748,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 336
+    },
+    {
+      "km": 0.6,
+      "elev": 419
+    },
+    {
+      "km": 1.2,
+      "elev": 491
+    },
+    {
+      "km": 1.8,
+      "elev": 602
+    },
+    {
+      "km": 2.4,
+      "elev": 748
+    },
+    {
+      "km": 3,
+      "elev": 895
+    },
+    {
+      "km": 3.6,
+      "elev": 1052
+    },
+    {
+      "km": 4,
+      "elev": 1095
+    },
+    {
+      "km": 4.1,
+      "elev": 1085
+    },
+    {
+      "km": 4.7,
+      "elev": 928
+    },
+    {
+      "km": 5.3,
+      "elev": 792
+    },
+    {
+      "km": 5.9,
+      "elev": 639
+    },
+    {
+      "km": 6.5,
+      "elev": 526
+    },
+    {
+      "km": 7.1,
+      "elev": 442
+    },
+    {
+      "km": 7.7,
+      "elev": 365
+    },
+    {
+      "km": 7.9,
+      "elev": 336
+    }
+  ]
+}

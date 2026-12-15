@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cimana-cimarte-land-art",
+  "distanceKm": 1.6,
+  "ascentM": 34,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1207
+    },
+    {
+      "km": 0.1,
+      "elev": 1193
+    },
+    {
+      "km": 0.2,
+      "elev": 1186
+    },
+    {
+      "km": 0.4,
+      "elev": 1191
+    },
+    {
+      "km": 0.5,
+      "elev": 1188
+    },
+    {
+      "km": 0.6,
+      "elev": 1202
+    },
+    {
+      "km": 0.7,
+      "elev": 1217
+    },
+    {
+      "km": 0.8,
+      "elev": 1217
+    },
+    {
+      "km": 0.9,
+      "elev": 1217
+    },
+    {
+      "km": 1,
+      "elev": 1197
+    },
+    {
+      "km": 1.1,
+      "elev": 1188
+    },
+    {
+      "km": 1.3,
+      "elev": 1191
+    },
+    {
+      "km": 1.4,
+      "elev": 1187
+    },
+    {
+      "km": 1.5,
+      "elev": 1193
+    },
+    {
+      "km": 1.6,
+      "elev": 1207
+    }
+  ]
+}

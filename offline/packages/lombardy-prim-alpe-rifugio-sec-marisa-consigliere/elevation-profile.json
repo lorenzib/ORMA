@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-prim-alpe-rifugio-sec-marisa-consigliere",
+  "distanceKm": 5.3,
+  "ascentM": 588,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 562
+    },
+    {
+      "km": 0.4,
+      "elev": 604
+    },
+    {
+      "km": 0.8,
+      "elev": 713
+    },
+    {
+      "km": 1.2,
+      "elev": 839
+    },
+    {
+      "km": 1.6,
+      "elev": 933
+    },
+    {
+      "km": 2,
+      "elev": 1029
+    },
+    {
+      "km": 2.4,
+      "elev": 1089
+    },
+    {
+      "km": 2.7,
+      "elev": 1109
+    },
+    {
+      "km": 2.8,
+      "elev": 1104
+    },
+    {
+      "km": 3.2,
+      "elev": 1033
+    },
+    {
+      "km": 3.6,
+      "elev": 957
+    },
+    {
+      "km": 4,
+      "elev": 882
+    },
+    {
+      "km": 4.4,
+      "elev": 763
+    },
+    {
+      "km": 4.8,
+      "elev": 630
+    },
+    {
+      "km": 5.1,
+      "elev": 539
+    },
+    {
+      "km": 5.2,
+      "elev": 550
+    },
+    {
+      "km": 5.3,
+      "elev": 562
+    }
+  ]
+}

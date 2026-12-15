@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-du-paty",
+  "distanceKm": 7.6,
+  "ascentM": 305,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 575
+    },
+    {
+      "km": 0.6,
+      "elev": 583
+    },
+    {
+      "km": 1.1,
+      "elev": 621
+    },
+    {
+      "km": 1.7,
+      "elev": 655
+    },
+    {
+      "km": 2.3,
+      "elev": 715
+    },
+    {
+      "km": 2.9,
+      "elev": 733
+    },
+    {
+      "km": 3.2,
+      "elev": 755
+    },
+    {
+      "km": 3.5,
+      "elev": 728
+    },
+    {
+      "km": 4,
+      "elev": 680
+    },
+    {
+      "km": 4.6,
+      "elev": 665
+    },
+    {
+      "km": 5.2,
+      "elev": 666
+    },
+    {
+      "km": 5.8,
+      "elev": 606
+    },
+    {
+      "km": 6.3,
+      "elev": 557
+    },
+    {
+      "km": 6.9,
+      "elev": 589
+    },
+    {
+      "km": 7.5,
+      "elev": 577
+    },
+    {
+      "km": 7.6,
+      "elev": 575
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "resia-osmcai-739a-ricovero-casera-nischiuarch",
+  "distanceKm": 12.9,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 704
+    },
+    {
+      "km": 1,
+      "elev": 760
+    },
+    {
+      "km": 2,
+      "elev": 773
+    },
+    {
+      "km": 2.9,
+      "elev": 871
+    },
+    {
+      "km": 3.9,
+      "elev": 958
+    },
+    {
+      "km": 4.9,
+      "elev": 1021
+    },
+    {
+      "km": 5.9,
+      "elev": 1123
+    },
+    {
+      "km": 6.4,
+      "elev": 1180
+    },
+    {
+      "km": 6.7,
+      "elev": 1159
+    },
+    {
+      "km": 7.7,
+      "elev": 1039
+    },
+    {
+      "km": 8.6,
+      "elev": 966
+    },
+    {
+      "km": 9.6,
+      "elev": 892
+    },
+    {
+      "km": 10.6,
+      "elev": 799
+    },
+    {
+      "km": 11.6,
+      "elev": 766
+    },
+    {
+      "km": 12.5,
+      "elev": 701
+    },
+    {
+      "km": 12.7,
+      "elev": 690
+    },
+    {
+      "km": 12.9,
+      "elev": 704
+    }
+  ]
+}

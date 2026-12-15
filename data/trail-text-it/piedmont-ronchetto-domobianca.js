@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path D03 from Ronchetto up across open slopes and pastures past Chiesa parrocchiale di San Brizio, Maggianigo, Oratorio di San Giuseppe and Alpe Ciupata to Domobianca, and back the same way: 7.9 km there and back with 760 m of climb, about 5 h.": "Il sentiero D03 da Ronchetto su pendii aperti e pascoli passando per Chiesa parrocchiale di San Brizio, Maggianigo, Oratorio di San Giuseppe e Alpe Ciupata fino a Domobianca, e ritorno per la stessa via: 7,9 km andata e ritorno con 760 m di dislivello, circa 5 h.",
   "Start at Ronchetto: 3.9 km and about 760 m up to Domobianca, then the same way back, about 5 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Ronchetto: 3,9 km e circa 760 m di salita fino a Domobianca, poi ritorno per la stessa via, circa 5 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "The path crosses or follows a road for about 230 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 230 m in tutto: lì tieni il cane al guinzaglio",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Ronchetto, Domodossola, where waymarked path D03 starts": "Ronchetto, Domodossola, dove parte il sentiero D03",
   "Route map of Domobianca from Ronchetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchetto a Domobianca: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

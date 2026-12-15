@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tortore-san-giovanni-evangelista",
+  "distanceKm": 7.6,
+  "ascentM": 444,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 910
+    },
+    {
+      "km": 0.6,
+      "elev": 956
+    },
+    {
+      "km": 1.2,
+      "elev": 994
+    },
+    {
+      "km": 1.7,
+      "elev": 1025
+    },
+    {
+      "km": 2.3,
+      "elev": 1149
+    },
+    {
+      "km": 2.9,
+      "elev": 1029
+    },
+    {
+      "km": 3.4,
+      "elev": 1028
+    },
+    {
+      "km": 3.9,
+      "elev": 1034
+    },
+    {
+      "km": 4.5,
+      "elev": 1010
+    },
+    {
+      "km": 5.1,
+      "elev": 1080
+    },
+    {
+      "km": 5.3,
+      "elev": 1151
+    },
+    {
+      "km": 5.7,
+      "elev": 1076
+    },
+    {
+      "km": 6.2,
+      "elev": 1011
+    },
+    {
+      "km": 6.9,
+      "elev": 962
+    },
+    {
+      "km": 7.4,
+      "elev": 937
+    },
+    {
+      "km": 7.6,
+      "elev": 910
+    }
+  ]
+}

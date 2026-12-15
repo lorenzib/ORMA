@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "verona-osmcai-268-contrada-maso",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 344,
+    "highestPointM": 460,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 45.471713,
+    "lng": 10.974519,
+    "label": "The car park at Quinzano"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4717442,
+      "lng": 10.975072,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4763004,
+      "lng": 10.9780939,
+      "label": "Lavatoio e Fontanella",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Verona asks for dogs on a lead in places open to the public.",
+    "Negrar di Valpolicella asks for dogs on a lead in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 126 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Contrada Maso from Quinzano": "Contrada Maso da Quinzano",
+    "The car park at Quinzano": "Il parcheggio di Quinzano",
+    "Verona asks for dogs on a lead in places open to the public.": "Verona chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Negrar di Valpolicella asks for dogs on a lead in places open to the public.": "Negrar di Valpolicella chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 126 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 126 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

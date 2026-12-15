@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-auxile",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 302,
+    "highestPointM": 444,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 67
+  },
+  "trailhead": {
+    "lat": 43.593162,
+    "lng": 6.539843,
+    "label": "The car park at the bottom of the village of Callas (Callas), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "About 2.5 km of the walk is on quiet surfaced lanes (the Chemin de la Colle Blanche through a residential area and a lane near Les Issarts), and the start runs a few metres along the D25 in the village: keep your dog on a short lead there and watch for cars.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle Saint-Auxile loop from Callas": "Anello della Chapelle Saint-Auxile da Callas",
+    "The car park at the bottom of the village of Callas (Callas), the published start": "Il parcheggio in fondo al paese di Callas (Callas), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "About 2.5 km of the walk is on quiet surfaced lanes (the Chemin de la Colle Blanche through a residential area and a lane near Les Issarts), and the start runs a few metres along the D25 in the village: keep your dog on a short lead there and watch for cars.": "Circa 2,5 km del percorso sono su stradine asfaltate tranquille (lo Chemin de la Colle Blanche in una zona residenziale e una stradina vicino a Les Issarts), e la partenza corre per pochi metri sulla D25 in paese: lì tieni il cane al guinzaglio corto e fai attenzione alle auto.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

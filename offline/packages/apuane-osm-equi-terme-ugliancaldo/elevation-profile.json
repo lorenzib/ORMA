@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-equi-terme-ugliancaldo",
+  "distanceKm": 6.5,
+  "ascentM": 464,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 258
+    },
+    {
+      "km": 0.6,
+      "elev": 276
+    },
+    {
+      "km": 1,
+      "elev": 317
+    },
+    {
+      "km": 1.5,
+      "elev": 375
+    },
+    {
+      "km": 2,
+      "elev": 426
+    },
+    {
+      "km": 2.5,
+      "elev": 570
+    },
+    {
+      "km": 3,
+      "elev": 694
+    },
+    {
+      "km": 3.1,
+      "elev": 727
+    },
+    {
+      "km": 3.4,
+      "elev": 727
+    },
+    {
+      "km": 3.9,
+      "elev": 600
+    },
+    {
+      "km": 4.4,
+      "elev": 500
+    },
+    {
+      "km": 4.9,
+      "elev": 390
+    },
+    {
+      "km": 5.4,
+      "elev": 326
+    },
+    {
+      "km": 5.9,
+      "elev": 278
+    },
+    {
+      "km": 6.4,
+      "elev": 276
+    },
+    {
+      "km": 6.5,
+      "elev": 258
+    }
+  ]
+}

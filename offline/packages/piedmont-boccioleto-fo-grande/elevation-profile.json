@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-boccioleto-fo-grande",
+  "distanceKm": 3,
+  "ascentM": 179,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 657
+    },
+    {
+      "km": 0.2,
+      "elev": 675
+    },
+    {
+      "km": 0.5,
+      "elev": 702
+    },
+    {
+      "km": 0.7,
+      "elev": 747
+    },
+    {
+      "km": 0.9,
+      "elev": 785
+    },
+    {
+      "km": 1.1,
+      "elev": 802
+    },
+    {
+      "km": 1.4,
+      "elev": 824
+    },
+    {
+      "km": 1.5,
+      "elev": 838
+    },
+    {
+      "km": 1.8,
+      "elev": 800
+    },
+    {
+      "km": 2,
+      "elev": 777
+    },
+    {
+      "km": 2.2,
+      "elev": 741
+    },
+    {
+      "km": 2.4,
+      "elev": 721
+    },
+    {
+      "km": 2.7,
+      "elev": 668
+    },
+    {
+      "km": 2.9,
+      "elev": 662
+    },
+    {
+      "km": 3,
+      "elev": 657
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carano-passeggiata-dei-pini",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 140,
+    "highestPointM": 1193,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.29187,
+    "lng": 11.438598,
+    "label": "The Coop in Piazza Ciresa at Carano, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2924348,
+      "lng": 11.4371278,
+      "label": "Fontana Termale",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2911599,
+      "lng": 11.438825,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.291966,
+      "lng": 11.4367316,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2878003,
+      "lng": 11.4361463,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses two paved roads and starts on village lanes: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Passeggiata dei Pini above Carano": "La Passeggiata dei Pini sopra Carano",
+    "The Coop in Piazza Ciresa at Carano, the published start": "La Coop in Piazza Ciresa a Carano, la partenza ufficiale",
+    "The walk crosses two paved roads and starts on village lanes: keep your dog on a short lead there.": "Il percorso attraversa due strade asfaltate e parte su stradine di paese: lì tieni il cane al guinzaglio corto."
+  }
+}

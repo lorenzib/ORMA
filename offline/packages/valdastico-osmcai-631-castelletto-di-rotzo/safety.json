@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdastico-osmcai-631-castelletto-di-rotzo",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 511,
+    "highestPointM": 807,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 45.849254,
+    "lng": 11.370962,
+    "label": "The car park at Pedescala"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8485188,
+      "lng": 11.3702427,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8491995,
+      "lng": 11.3710628,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Rotzo asks for dogs on a lead in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 28 m in all): keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Castelletto di Rotzo from Pedescala": "Castelletto di Rotzo da Pedescala",
+    "The car park at Pedescala": "Il parcheggio di Pedescala",
+    "Rotzo asks for dogs on a lead in places open to the public.": "Rotzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 28 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 28 m in tutto): lì tieni il cane al guinzaglio corto."
+  }
+}

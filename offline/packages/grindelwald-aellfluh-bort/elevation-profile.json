@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grindelwald-aellfluh-bort",
+  "distanceKm": 12.6,
+  "ascentM": 779,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1045
+    },
+    {
+      "km": 0.5,
+      "elev": 1033
+    },
+    {
+      "km": 1,
+      "elev": 1063
+    },
+    {
+      "km": 1.9,
+      "elev": 1214
+    },
+    {
+      "km": 2.9,
+      "elev": 1393
+    },
+    {
+      "km": 3.8,
+      "elev": 1597
+    },
+    {
+      "km": 4.2,
+      "elev": 1654
+    },
+    {
+      "km": 4.8,
+      "elev": 1652
+    },
+    {
+      "km": 5.8,
+      "elev": 1544
+    },
+    {
+      "km": 6.5,
+      "elev": 1528
+    },
+    {
+      "km": 7.5,
+      "elev": 1632
+    },
+    {
+      "km": 8.5,
+      "elev": 1654
+    },
+    {
+      "km": 9.4,
+      "elev": 1445
+    },
+    {
+      "km": 10.4,
+      "elev": 1287
+    },
+    {
+      "km": 11.4,
+      "elev": 1071
+    },
+    {
+      "km": 12.3,
+      "elev": 1042
+    },
+    {
+      "km": 12.6,
+      "elev": 1045
+    }
+  ]
+}

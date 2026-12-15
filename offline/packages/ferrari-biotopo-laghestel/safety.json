@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ferrari-biotopo-laghestel",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 34,
+    "highestPointM": 947,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.122059,
+    "lng": 11.237409,
+    "label": "The entrance to the Laghestel visitor path at località Ferrari, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path runs beside the bog and the reed bed: keep your dog on the path and out of the water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Laghestel biotope from località Ferrari": "Il biotopo del Laghestel dalla località Ferrari",
+    "The entrance to the Laghestel visitor path at località Ferrari, the published start": "L’ingresso al sentiero di visita del Laghestel in località Ferrari, la partenza ufficiale",
+    "The path runs beside the bog and the reed bed: keep your dog on the path and out of the water.": "Il sentiero costeggia la torbiera e il canneto: tieni il cane sul sentiero e fuori dall’acqua."
+  }
+}
