@@ -95,6 +95,10 @@ describe('the phone trail map: fewer buttons', () => {
     expect(read('app-shell.css')).toContain('#trailMapBox:not(.map-fs) #addReportBtn{display:none !important;}');
   });
 
+  test('the sign-in box opens over the full-screen map, so the flag is not a dead button for a guest', () => {
+    expect(phoneCss).toContain('body.map-fs-open #authModal{z-index:320;}');
+  });
+
   test('all of it sits inside the phone-width block: a computer keeps its map', () => {
     const before = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
     expect(before).not.toContain('maplibregl');

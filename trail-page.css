@@ -1704,6 +1704,9 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
    and three switches), and on the full-screen map a white card that lists
    the marks with Elevation as its last row. A computer keeps its map. */
 .along-mark-n{display:none;}
+/* The sign-in box opens over the full-screen map, not behind it (the map is
+   at 300): a guest who taps the hazard flag there sees it. */
+body.map-fs-open #authModal{z-index:320;}
 .map-along-card{display:none;}
 .map-sheet-h{display:none;}
 @media(max-width:700px){
