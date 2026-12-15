@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:03:09.848Z",
+  "generatedAt": "2026-12-15T17:16:30.818Z",
   "regions": {
     "dolomites": {
       "trailCount": 607,
@@ -1064,7 +1064,7 @@
     },
     "piedmont": {
       "trailCount": 379,
-      "trails": "data/regions/piedmont-trails.js?v=54867ec9929d",
+      "trails": "data/regions/piedmont-trails.js?v=0d68d38de351",
       "details": {
         "valsesia-gta-tappa-21-campello-monti-rimella": "data/trail-details/valsesia-gta-tappa-21-campello-monti-rimella.js?v=9c4bece43de4",
         "valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo": "data/trail-details/valsesia-carcoforo-alpe-giovanchera-alpe-pianelli-carcoforo.js?v=b4dc5cdb8adc",
@@ -1439,7 +1439,7 @@
         "piedmont-cerruti-porchera": "data/trail-details/piedmont-cerruti-porchera.js?v=bbde122a5fe6",
         "piedmont-gabbio-ponte-sul-sesia-resiga": "data/trail-details/piedmont-gabbio-ponte-sul-sesia-resiga.js?v=85ff00328ad5",
         "piedmont-casal-colle-della-margherita": "data/trail-details/piedmont-casal-colle-della-margherita.js?v=3fc2b0aeabe1",
-        "canavese-oa-305298442": "data/trail-details/canavese-oa-305298442.js?v=1f76054f9ff6",
+        "canavese-oa-305298442": "data/trail-details/canavese-oa-305298442.js?v=180407dd18fc",
         "piedmont-monviso-aleve-4": "data/trail-details/piedmont-monviso-aleve-4.js?v=0490456d2f94",
         "piedmont-monviso-pra-fiorito": "data/trail-details/piedmont-monviso-pra-fiorito.js?v=4af00f1417b6",
         "piedmont-monviso-ostana": "data/trail-details/piedmont-monviso-ostana.js?v=a095439e04dd",

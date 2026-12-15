@@ -161008,7 +161008,7 @@
       terrainType: "Quiet lanes, track and woodland path",
       shadeDescription: "Shade in the woods and the Pian Campiglia pine wood; the pastures and the lanes are open.",
       terrainDescription: "A walk from Vico Canavese, a lively village in the Valchiusella, up to wide, panoramic pastures above it and on into the woods. The path passes the pine wood of Pian Campiglia, with a picnic area, and the diorite quarry the valley is known for, before dropping back to the village. The board calls it easy and pleasant in every season.",
-      waterDescription: "Vico has shops, bars and restaurants at the start. There is no water point on the walk: carry water for your dog.",
+      waterDescription: "Vico has shops, bars and restaurants at the start, and a SMAT water point (Punto Acqua) in the village. There is no water on the walk itself: carry water for your dog.",
       dogNotes: "Valchiusa (Vico Canavese) publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close on the lanes and away from the quarry.",
       tips: "Start in the centre of Vico Canavese: 5.8 km and 364 m up, about 2 hours, as the board lists. It is a walk for every season; bring a picnic for Pian Campiglia.",
       sourceLinks: [
