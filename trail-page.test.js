@@ -357,8 +357,10 @@ describe('trail page map controls', () => {
     expect(list.closest('.td2-map-stack')).not.toBeNull();
     expect(document.getElementById('nearbyWalksList')).not.toBeNull();
     // Start pins and their names are visible without opening Layers.
-    expect(trail).toMatch(/id: 'nearby-trail-points-circle',[\s\S]*?layout: \{ visibility: 'visible' \}/);
-    expect(trail).toMatch(/id: 'nearby-trail-points-label',[\s\S]*?visibility: 'visible',/);
+    // From the start on a computer; on a phone they wait for the layers
+    // sheet's "Walks nearby" switch (15 Dec 2026).
+    expect(trail).toMatch(/id: 'nearby-trail-points-circle',[\s\S]*?layout: \{ visibility: isPhoneMap\(\) \? 'none' : 'visible' \}/);
+    expect(trail).toMatch(/id: 'nearby-trail-points-label',[\s\S]*?visibility: isPhoneMap\(\) \? 'none' : 'visible',/);
     expect(trail).toContain("geometry: { type: 'Point', coordinates: [item.startPoint[1], item.startPoint[0]] },");
     // The card carries the match and a way to the walk's page.
     expect(trail).toContain('nearbyMatchText(match)');
@@ -610,7 +612,8 @@ describe('trail page map controls', () => {
     expect(section).toContain("tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')");
 
     // The sourced cases keep their real guidance.
-    expect(section).toContain("guidanceSteps.steps.map(step => step.source");
+    // Plain steps: the hidden source links went on 14 Dec 2026.
+    expect(section).toContain("guidanceSteps.steps.map(step => esc(trailWords(step.text)))");
     expect(section).toContain("tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) })");
 
     // The built bundle is what the browser runs, so it has to carry the fix.
@@ -901,7 +904,7 @@ describe('trail page map controls', () => {
     expect(document.querySelector('[data-maplayer="map"]').textContent).toBe('Map');
     expect(document.querySelector('[data-maplayer="satellite"]').textContent).toBe('Satellite');
     expect(document.querySelector('[data-map3d]').textContent).toBe('3D');
-    expect(trail).toContain('mapBox.appendChild(elevationPanel)');
+    expect(trail).toContain('|| mapBox).appendChild(elevationPanel)');
     expect(trail).toContain('route elevation`');
     expect(trail).toContain("'hillshade-method': 'igor'");
     expect(trail).toContain("on ? tx('Close map') : tx('Expand map')");
@@ -934,8 +937,9 @@ describe('trail page map controls', () => {
     expect(document.getElementById('hutsToggle').getAttribute('aria-pressed')).toBe('true');
     expect(document.getElementById('foodToggle').getAttribute('aria-pressed')).toBe('false');
     expect(document.getElementById('placesToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(trail).toContain('const poiStates = { fountains: true, huts: true, food: false, places: false }');
-    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts'])");
+    // A phone starts with water only (15 Dec 2026); a computer as before.
+    expect(trail).toContain('const poiStates = { fountains: true, huts: !phoneMap, food: false, places: false }');
+    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(PHONE_MAP ? ['water'] : ['water', 'huts'])");
     // Collision handling on the POI symbols: ~40 identical pins over a 7.5 km
     // route made the route the least visible thing on the map.
     expect(detailPois).toContain("'icon-allow-overlap': false");
