@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-biscaccia-pre-di-mele-loop",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.5,
+    "ascentM": 337,
+    "highestPointM": 502,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.459043,
+    "lng": 8.752401,
+    "label": "Biscaccia, where path 242 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of path 242 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.7 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prè di Mele loop from Biscaccia": "Anello delle Prè di Mele da Biscaccia",
+    "Biscaccia, where path 242 starts": "Biscaccia, dove parte il sentiero 242",
+    "About 1.1 km of path 242 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero 242 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.7 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,7 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

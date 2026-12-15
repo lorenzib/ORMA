@@ -8228,6 +8228,41 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "liguria-osm-creppo-antichi-ponti-loop": {
+      "name": "Old bridges loop from Creppo",
+      "slug": "old-bridges-loop-from-creppo",
+      "gloss": "a loop on path 361 from Creppo, through the woods and open slopes of the hills"
+    },
+    "liguria-osm-giutte-loop": {
+      "name": "Giutte loop",
+      "slug": "giutte-loop",
+      "gloss": "a loop on path 230 from Giutte, through the woods and open slopes of the Apennine ridge above Genoa"
+    },
+    "liguria-osm-lago-di-giacopiane-loop": {
+      "name": "Lago di Giacopiane loop",
+      "slug": "lago-di-giacopiane-loop",
+      "gloss": "a loop on path 358 from Lago di Giacopiane, through the woods and open slopes of the Val Sturla"
+    },
+    "liguria-osm-castellaro-monte-sette-fontane-loop": {
+      "name": "Monte Sette Fontane loop from Castellaro",
+      "slug": "monte-sette-fontane-loop-from-castellaro",
+      "gloss": "a loop on path 253 from Castellaro, through the woods and open slopes of the hills"
+    },
+    "liguria-osm-pompeiana-borgate-loop": {
+      "name": "Hamlets loop from Pompeiana",
+      "slug": "hamlets-loop-from-pompeiana",
+      "gloss": "a loop on path 230 from Pompeiana, through the woods and open slopes of the hills above the Riviera dei Fiori"
+    },
+    "liguria-osm-biscaccia-pre-di-mele-loop": {
+      "name": "Prè di Mele loop from Biscaccia",
+      "slug": "pre-di-mele-loop-from-biscaccia",
+      "gloss": "a loop on path 242 from Biscaccia, through the woods and open slopes of the Apennine ridge above Genoa"
+    },
+    "liguria-osm-bossare-loop": {
+      "name": "Bossarè loop",
+      "slug": "bossare-loop",
+      "gloss": "a loop on path 115 from Bossarè, through the woods and open slopes of the lower Val Roia"
     }
   }
 }

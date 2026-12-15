@@ -9036,6 +9036,18 @@
         "highPoint": 1316
       }
     },
+    "liguria-osm-biscaccia-pre-di-mele-loop": {
+      "highPoint": 502,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 502
+      }
+    },
     "liguria-osm-borgo-fornari-case-novella-superiore": {
       "highPoint": 612,
       "snow": {
@@ -9046,6 +9058,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 612
+      }
+    },
+    "liguria-osm-bossare-loop": {
+      "highPoint": 405,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 405
       }
     },
     "liguria-osm-caffarena-cappella-di-san-rocco": {
@@ -9156,6 +9180,18 @@
         "highPoint": 965
       }
     },
+    "liguria-osm-castellaro-monte-sette-fontane-loop": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
     "liguria-osm-chiappa-colletta-delle-cianazze": {
       "highPoint": 1344,
       "snow": {
@@ -9202,6 +9238,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1162
+      }
+    },
+    "liguria-osm-creppo-antichi-ponti-loop": {
+      "highPoint": 876,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 876
       }
     },
     "liguria-osm-due-ponti-passo-della-rocca": {
@@ -9252,6 +9300,18 @@
         "highPoint": 774
       }
     },
+    "liguria-osm-giutte-loop": {
+      "highPoint": 822,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 822
+      }
+    },
     "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
       "highPoint": 1073,
       "snow": {
@@ -9262,6 +9322,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1073
+      }
+    },
+    "liguria-osm-lago-di-giacopiane-loop": {
+      "highPoint": 1048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1048
       }
     },
     "liguria-osm-lorsica-passo-ventarola-nord": {
@@ -9322,6 +9394,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1578
+      }
+    },
+    "liguria-osm-pompeiana-borgate-loop": {
+      "highPoint": 619,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 619
       }
     },
     "liguria-osm-pornassio-forte-bellarasco": {

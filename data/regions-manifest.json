@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T12:19:56.286Z",
+  "generatedAt": "2026-12-15T19:18:19.497Z",
   "regions": {
     "dolomites": {
       "trailCount": 607,
@@ -699,8 +699,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 28,
-      "trails": "data/regions/frenchalps-trails.js?v=d0f3cc33ecb2",
+      "trailCount": 30,
+      "trails": "data/regions/frenchalps-trails.js?v=e13d275de75b",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=a551eacd8a81",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=00496dbc9671",
@@ -729,7 +729,9 @@
         "alpes-de-haute-provence-les-vistes-fouillouse": "data/trail-details/alpes-de-haute-provence-les-vistes-fouillouse.js?v=4a9d8aab8b12",
         "alpes-de-haute-provence-canal-de-l-adroit-colmars": "data/trail-details/alpes-de-haute-provence-canal-de-l-adroit-colmars.js?v=b5d75a9ede0c",
         "alpes-maritimes-col-d-anelle": "data/trail-details/alpes-maritimes-col-d-anelle.js?v=757c109de79e",
-        "liguria-osm-upega-colla-bassa": "data/trail-details/liguria-osm-upega-colla-bassa.js?v=d09b89cc4905"
+        "liguria-osm-upega-colla-bassa": "data/trail-details/liguria-osm-upega-colla-bassa.js?v=d09b89cc4905",
+        "liguria-osm-creppo-antichi-ponti-loop": "data/trail-details/liguria-osm-creppo-antichi-ponti-loop.js?v=eefb6038fc03",
+        "liguria-osm-bossare-loop": "data/trail-details/liguria-osm-bossare-loop.js?v=44bf4e2863d5"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -1469,8 +1471,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 55,
-      "trails": "data/regions/liguria-trails.js?v=1f8da47c02aa",
+      "trailCount": 59,
+      "trails": "data/regions/liguria-trails.js?v=9e3039399a3d",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -1526,7 +1528,11 @@
         "liguria-osm-pornassio-forte-bellarasco": "data/trail-details/liguria-osm-pornassio-forte-bellarasco.js?v=89579bba981c",
         "liguria-osm-borgo-fornari-case-novella-superiore": "data/trail-details/liguria-osm-borgo-fornari-case-novella-superiore.js?v=1698f18e9a62",
         "liguria-osm-campo-ligure-monte-pracaban": "data/trail-details/liguria-osm-campo-ligure-monte-pracaban.js?v=9d78eccf63f3",
-        "liguria-osm-montoggio-monte-bano": "data/trail-details/liguria-osm-montoggio-monte-bano.js?v=427bd6d37eb0"
+        "liguria-osm-montoggio-monte-bano": "data/trail-details/liguria-osm-montoggio-monte-bano.js?v=427bd6d37eb0",
+        "liguria-osm-giutte-loop": "data/trail-details/liguria-osm-giutte-loop.js?v=ca7811251506",
+        "liguria-osm-castellaro-monte-sette-fontane-loop": "data/trail-details/liguria-osm-castellaro-monte-sette-fontane-loop.js?v=6c018e423ea0",
+        "liguria-osm-pompeiana-borgate-loop": "data/trail-details/liguria-osm-pompeiana-borgate-loop.js?v=504764bfe04f",
+        "liguria-osm-biscaccia-pre-di-mele-loop": "data/trail-details/liguria-osm-biscaccia-pre-di-mele-loop.js?v=0b9b81654376"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -1664,8 +1670,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 68,
-      "trails": "data/regions/apennines-trails.js?v=520256815381",
+      "trailCount": 69,
+      "trails": "data/regions/apennines-trails.js?v=5fdff840a1cb",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -1734,7 +1740,8 @@
         "emilia-151-pianaccio-bocca-delle-tese": "data/trail-details/emilia-151-pianaccio-bocca-delle-tese.js?v=1a3fe8f83f37",
         "emilia-123-segavecchia-sboccata-dei-bagnadori": "data/trail-details/emilia-123-segavecchia-sboccata-dei-bagnadori.js?v=a7f7dff82373",
         "emilia-129a-vidiciatico-croce-dei-colli": "data/trail-details/emilia-129a-vidiciatico-croce-dei-colli.js?v=1c07e0690387",
-        "emilia-133-granaglione-monte-granaglione": "data/trail-details/emilia-133-granaglione-monte-granaglione.js?v=3dcbd714f112"
+        "emilia-133-granaglione-monte-granaglione": "data/trail-details/emilia-133-granaglione-monte-granaglione.js?v=3dcbd714f112",
+        "liguria-osm-lago-di-giacopiane-loop": "data/trail-details/liguria-osm-lago-di-giacopiane-loop.js?v=81fc3031a59a"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -2611,6 +2618,8 @@
     "alpes-de-haute-provence-canal-de-l-adroit-colmars": "frenchalps",
     "alpes-maritimes-col-d-anelle": "frenchalps",
     "liguria-osm-upega-colla-bassa": "frenchalps",
+    "liguria-osm-creppo-antichi-ponti-loop": "frenchalps",
+    "liguria-osm-bossare-loop": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
     "lario-anello-ai-piedi-del-monte-oriolo": "lombardy",
@@ -3348,6 +3357,10 @@
     "liguria-osm-borgo-fornari-case-novella-superiore": "liguria",
     "liguria-osm-campo-ligure-monte-pracaban": "liguria",
     "liguria-osm-montoggio-monte-bano": "liguria",
+    "liguria-osm-giutte-loop": "liguria",
+    "liguria-osm-castellaro-monte-sette-fontane-loop": "liguria",
+    "liguria-osm-pompeiana-borgate-loop": "liguria",
+    "liguria-osm-biscaccia-pre-di-mele-loop": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -3526,6 +3539,7 @@
     "emilia-123-segavecchia-sboccata-dei-bagnadori": "apennines",
     "emilia-129a-vidiciatico-croce-dei-colli": "apennines",
     "emilia-133-granaglione-monte-granaglione": "apennines",
+    "liguria-osm-lago-di-giacopiane-loop": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -5434,6 +5448,13 @@
     "emilia-123-segavecchia-sboccata-dei-bagnadori": "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori",
     "emilia-129a-vidiciatico-croce-dei-colli": "vidiciatico-sentiero-129a-croce-dei-colli",
     "emilia-133-granaglione-monte-granaglione": "alto-reno-terme-granaglione-sentiero-133",
+    "liguria-osm-creppo-antichi-ponti-loop": "old-bridges-loop-from-creppo",
+    "liguria-osm-giutte-loop": "giutte-loop",
+    "liguria-osm-lago-di-giacopiane-loop": "lago-di-giacopiane-loop",
+    "liguria-osm-castellaro-monte-sette-fontane-loop": "monte-sette-fontane-loop-from-castellaro",
+    "liguria-osm-pompeiana-borgate-loop": "hamlets-loop-from-pompeiana",
+    "liguria-osm-biscaccia-pre-di-mele-loop": "pre-di-mele-loop-from-biscaccia",
+    "liguria-osm-bossare-loop": "bossare-loop",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -7199,6 +7220,13 @@
     "corno-alle-scale-segavecchia-sentiero-123-sboccata-dei-bagnadori": "emilia-123-segavecchia-sboccata-dei-bagnadori",
     "vidiciatico-sentiero-129a-croce-dei-colli": "emilia-129a-vidiciatico-croce-dei-colli",
     "alto-reno-terme-granaglione-sentiero-133": "emilia-133-granaglione-monte-granaglione",
+    "old-bridges-loop-from-creppo": "liguria-osm-creppo-antichi-ponti-loop",
+    "giutte-loop": "liguria-osm-giutte-loop",
+    "lago-di-giacopiane-loop": "liguria-osm-lago-di-giacopiane-loop",
+    "monte-sette-fontane-loop-from-castellaro": "liguria-osm-castellaro-monte-sette-fontane-loop",
+    "hamlets-loop-from-pompeiana": "liguria-osm-pompeiana-borgate-loop",
+    "pre-di-mele-loop-from-biscaccia": "liguria-osm-biscaccia-pre-di-mele-loop",
+    "bossare-loop": "liguria-osm-bossare-loop",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

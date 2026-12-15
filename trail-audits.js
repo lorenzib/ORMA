@@ -160952,6 +160952,476 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'liguria-osm-creppo-antichi-ponti-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “361: Creppo – Drondo Inferiore”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Triora (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.1 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 361 (relation 15952967, register code GIMA36158PE, kept by the Comune di Triora), 4.0 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 690 to 870 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Creppo – Creppo (Triora)",
+      distance: 3.99,
+      elevation: 200,
+      hours: '1.58',
+      routeShape: 'loop',
+      routeShapeNote: "Path 361 is a loop from Creppo: 4.0 km with 200 m of climb, about 1 h 35, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Creppo. Path 361 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 361 round the loop and back to Creppo.",
+        "switches": "Path 361 waymarks from Creppo; back to Creppo.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 361 (relation 15952967), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15952967",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from Creppo, where path 361 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 15 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 361 round the loop from Creppo and back to the start, as the Comune di Triora numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 361, a loop from Creppo: 4.0 km with 200 m of climb, between about 690 m and 870 m, grade E, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.34 km, 377 m of climb, 1:45 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 361 (relation 15952967), 361: Creppo – Drondo Inferiore",
+          "No commune dog rule found online for Triora, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.1 km of path 361 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 361, waymarked by the Comune di Triora, grade E: a loop from Creppo (about 750 m), between 690 m and 870 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Triora publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Creppo: the loop is 4.0 km with about 200 m of climb, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 361: 361: Creppo – Drondo Inferiore (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15952967" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 361 (relation 15952967), the waymarked line", url: "https://www.openstreetmap.org/relation/15952967" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.008562, lng: 7.713088, label: "Creppo, where path 361 starts" },
+      desc: "A loop on path 361 from Creppo, through the woods and open slopes of the hills: 4.0 km with 200 m of climb, about 1 h 35."
+    },
+    'liguria-osm-giutte-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “230: Giutte – Giutte”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mele, Genova (Parco del Beigua: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.6 km of quiet lanes (18%); the rest path and track. OSM sac_scale: 3.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 230 (relation 13719523, register code GGEA23042PE, kept by the Comune di Mele), 8.8 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 410 to 820 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Giutte – Giutte (Mele, Genova)",
+      distance: 8.83,
+      elevation: 436,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "Path 230 is a loop from Giutte: 8.8 km with 436 m of climb, about 3 h 25, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Giutte. Path 230 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 230 past Passo del Veleno round the loop and back to Giutte.",
+        "switches": "Path 230 waymarks from Giutte; Passo del Veleno; back to Giutte.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 230 (relation 13719523), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13719523",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.8 km from Giutte, where path 230 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 14 OSM ways along the published line, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 230 round the loop from Giutte and back to the start, as the Comune di Mele numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 230, a loop from Giutte: 8.8 km with 436 m of climb, between about 410 m and 820 m, grade E, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 9.349 km, 3:10 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 230 (relation 13719523), 230: Giutte – Giutte",
+          "Ente Parco del Beigua: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f)",
+          "Comune di Mele: Regolamento per la tutela e il benessere degli animali (Unione dei Comuni Stura, Orba e Leira), Consiglio dell'Unione n. 3 del 08/05/2013, in force 01/06/2013, Art. 15 c. 1 (Conduzione dei cani in luoghi aperti al pubblico): “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non.”",
+          "Comune di Genova: Regolamento per la tutela e il benessere degli animali in città, DCC n. 6 del 08/03/2011, modificato DCC n. 49 del 23/07/2019, Art. 18: “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non”",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.6 km of path 230 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.6 km of the loop is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 230, waymarked by the Comune di Mele, grade E: a loop from Giutte (about 410 m), between 410 m and 820 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco del Beigua requires a lead in the park, all year.",
+      tips: "Start at Giutte: the loop is 8.8 km with about 440 m of climb, about 3 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 230: 230: Giutte – Giutte (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13719523" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Comune di Mele: animal regulation", url: "https://www.halleyweb.com/c010033/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/19" },
+        { label: "Comune di Genova: animal regulation", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "OpenStreetMap hiking route 230 (relation 13719523), the waymarked line", url: "https://www.openstreetmap.org/relation/13719523" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.477225, lng: 8.768203, label: "Giutte, where path 230 starts" },
+      desc: "A loop on path 230 from Giutte, through the woods and open slopes of the Apennine ridge above Genoa: 8.8 km with 436 m of climb, about 3 h 25."
+    },
+    'liguria-osm-lago-di-giacopiane-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “358: Lago di Giacopiane – Lago di Giacopiane”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Borzonasca (Parco naturale regionale dell’Aveto: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (5%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 358 (relation 14034993, register code GGEB35870PF, kept by the Comune di Borzonasca), 4.0 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1010 to 1050 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lago di Giacopiane – Lago di Giacopiane (Borzonasca)",
+      distance: 4.01,
+      elevation: 85,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "Path 358 is a loop from Lago di Giacopiane: 4.0 km with 85 m of climb, about 1 h 15, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lago di Giacopiane. Path 358 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 358 round the loop and back to Lago di Giacopiane.",
+        "switches": "Path 358 waymarks from Lago di Giacopiane; back to Lago di Giacopiane.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 358 (relation 14034993), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14034993",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from Lago di Giacopiane, where path 358 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 8 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 358 round the loop from Lago di Giacopiane and back to the start, as the Comune di Borzonasca numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 358, a loop from Lago di Giacopiane: 4.0 km with 85 m of climb, between about 1010 m and 1050 m, grade T, about 1 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.071 km, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 358 (relation 14034993), 358: Lago di Giacopiane – Lago di Giacopiane",
+          "Parco naturale regionale dell’Aveto, Piano Integrato, Norme e indirizzi di gestione (DCR 15 of 28 October 2025) art. 7 c. 2 i: no dogs off the lead in the park (\"introdurre cani non tenuti al guinzaglio\"); dogs are banned only in the two fenced Riserve Integrali (Pian d’Oneto, Laghetto del Penna), off this walk",
+          "No commune dog rule found online for Borzonasca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km of the loop is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 358, waymarked by the Comune di Borzonasca, grade T: a loop from Lago di Giacopiane (about 1010 m), between 1010 m and 1050 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Parco naturale regionale dell’Aveto requires a lead in the park, all year.",
+      tips: "Start at Lago di Giacopiane: the loop is 4.0 km with about 90 m of climb, about 1 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 358: 358: Lago di Giacopiane – Lago di Giacopiane (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14034993" },
+        { label: "Parco dell’Aveto, Piano Integrato: Norme e indirizzi di gestione (art. 7: dogs on a lead)", url: "https://static.parcoaveto.it/PianoIntegrato/06-NIG-NORME-E-INDIRIZZI-DI-GESTIONE-VAR.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 358 (relation 14034993), the waymarked line", url: "https://www.openstreetmap.org/relation/14034993" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.46234, lng: 9.394661, label: "Lago di Giacopiane, where path 358 starts" },
+      desc: "A loop on path 358 from Lago di Giacopiane, through the woods and open slopes of the Val Sturla: 4.0 km with 85 m of climb, about 1 h 15."
+    },
+    'liguria-osm-castellaro-monte-sette-fontane-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “253: Castellaro – Castellaro”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Castellaro, Pietrabruna (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 300 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.1 km of quiet lanes (2%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 253 (relation 15959257, register code GIMA253B5PE, kept by the Comune di Castellaro), 5.2 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 260 to 760 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castellaro – Castellaro (Castellaro, Pietrabruna)",
+      distance: 5.22,
+      elevation: 496,
+      hours: '3.33',
+      routeShape: 'loop',
+      routeShapeNote: "Path 253 is a loop from Castellaro: 5.2 km with 496 m of climb, about 3 h 20, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Castellaro. Path 253 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 253 round the loop and back to Castellaro.",
+        "switches": "Path 253 waymarks from Castellaro; back to Castellaro.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 253 (relation 15959257), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15959257",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.2 km from Castellaro, where path 253 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 18 OSM ways along the published line, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 253 round the loop from Castellaro and back to the start, as the Comune di Castellaro numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 253, a loop from Castellaro: 5.2 km with 496 m of climb, between about 260 m and 760 m, grade E, about 3 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.37 km, 564 m of climb, 2:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 253 (relation 15959257), 253: Castellaro – Castellaro",
+          "No commune dog rule found online for Castellaro and Pietrabruna, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path crosses or briefly follows a road (about 300 m): keep your dog on a short lead there"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 253, waymarked by the Comune di Castellaro, grade E: a loop from Castellaro (about 260 m), between 260 m and 760 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Castellaro and Pietrabruna publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Castellaro: the loop is 5.2 km with about 500 m of climb, about 3 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 253: 253: Castellaro – Castellaro (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15959257" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 253 (relation 15959257), the waymarked line", url: "https://www.openstreetmap.org/relation/15959257" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.866892, lng: 7.870588, label: "Castellaro, where path 253 starts" },
+      desc: "A loop on path 253 from Castellaro, through the woods and open slopes of the hills: 5.2 km with 496 m of climb, about 3 h 20."
+    },
+    'liguria-osm-pompeiana-borgate-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “230: Pompeiana – Pompeiana”, drawn on 60 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Pompeiana, Pietrabruna (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 190 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 1.7 km of quiet lanes (18%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 230 (relation 15959428, register code GIMA230A9PE, kept by the Comune di Pompeiana), 9.2 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 130 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pompeiana – Pompeiana (Pompeiana, Pietrabruna)",
+      distance: 9.18,
+      elevation: 515,
+      hours: '3.92',
+      routeShape: 'loop',
+      routeShapeNote: "Path 230 is a loop from Pompeiana: 9.2 km with 515 m of climb, about 3 h 55, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pompeiana. Path 230 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 230 round the loop and back to Pompeiana.",
+        "switches": "Path 230 waymarks from Pompeiana; back to Pompeiana.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 230 (relation 15959428), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15959428",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.2 km from Pompeiana, where path 230 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 60 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 230 round the loop from Pompeiana and back to the start, as the Comune di Pompeiana numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 230, a loop from Pompeiana: 9.2 km with 515 m of climb, between about 130 m and 620 m, grade E, about 3 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 9.22 km, 647 m of climb, 3:20 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 230 (relation 15959428), 230: Pompeiana – Pompeiana",
+          "Comune di Pompeiana: Regolamento per la tutela ed il benessere degli animali, C.C. n. 19 del 12/08/2010 (Art. 24 c. 3 amended C.C. n. 25 del 10/08/2022), Art. 21 c. 2 (Accesso ai giardini, parchi ed aree pubbliche): “In tali luoghi i cani vanno tenuti al guinzaglio, di lunghezza non superiore a due metri, nonché anche muniti di apposita museruola per i cani di indole mordace.”",
+          "No commune dog rule found online for Pietrabruna, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (60 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the loop is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 230, waymarked by the Comune di Pompeiana, grade E: a loop from Pompeiana (about 140 m), between 130 m and 620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Pompeiana’s animal regulation requires a lead in public places, paths included.",
+      tips: "Start at Pompeiana: the loop is 9.2 km with about 520 m of climb, about 3 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 230: 230: Pompeiana – Pompeiana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15959428" },
+        { label: "Comune di Pompeiana: animal regulation", url: "https://www.comune.pompeiana.im.it/portals/1955/SiscomArchivio/7/Regolamtoanimaliaggiornato-AGOSTO2010.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 230 (relation 15959428), the waymarked line", url: "https://www.openstreetmap.org/relation/15959428" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.851947, lng: 7.890219, label: "Pompeiana, where path 230 starts" },
+      desc: "A loop on path 230 from Pompeiana, through the woods and open slopes of the hills above the Riviera dei Fiori: 9.2 km with 515 m of climb, about 3 h 55."
+    },
+    'liguria-osm-biscaccia-pre-di-mele-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “242: Biscaccia – Biscaccia”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Mele (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.7 km of quiet lanes (27%); the rest path and track. OSM sac_scale: 1.1 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 242 (relation 17065388, register code GGEA242E9PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 6.5 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 200 to 500 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Biscaccia – Biscaccia (Mele)",
+      distance: 6.5,
+      elevation: 337,
+      hours: '2.58',
+      routeShape: 'loop',
+      routeShapeNote: "Path 242 is a loop from Biscaccia: 6.5 km with 337 m of climb, about 2 h 35, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Biscaccia. Path 242 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 242 round the loop and back to Biscaccia.",
+        "switches": "Path 242 waymarks from Biscaccia; back to Biscaccia.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 242 (relation 17065388), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17065388",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from Biscaccia, where path 242 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 43 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 242 round the loop from Biscaccia and back to the start, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 242, a loop from Biscaccia: 6.5 km with 337 m of climb, between about 200 m and 500 m, grade E, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.58 km, 466 m of climb, 2:20 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 242 (relation 17065388), 242: Biscaccia – Biscaccia",
+          "Comune di Mele: Regolamento per la tutela e il benessere degli animali (Unione dei Comuni Stura, Orba e Leira), Consiglio dell'Unione n. 3 del 08/05/2013, in force 01/06/2013, Art. 15 c. 1 (Conduzione dei cani in luoghi aperti al pubblico): “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non.”",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km of path 242 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.7 km of the loop is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 242, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: a loop from Biscaccia (about 200 m), between 200 m and 500 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Mele’s animal regulation requires a lead in public places, paths included.",
+      tips: "Start at Biscaccia: the loop is 6.5 km with about 340 m of climb, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 242: 242: Biscaccia – Biscaccia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17065388" },
+        { label: "Comune di Mele: animal regulation", url: "https://www.halleyweb.com/c010033/zf/index.php/atti-generali/index/dettaglio-voce/atto/2/voce/19" },
+        { label: "OpenStreetMap hiking route 242 (relation 17065388), the waymarked line", url: "https://www.openstreetmap.org/relation/17065388" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.459043, lng: 8.752401, label: "Biscaccia, where path 242 starts" },
+      desc: "A loop on path 242 from Biscaccia, through the woods and open slopes of the Apennine ridge above Genoa: 6.5 km with 337 m of climb, about 2 h 35."
+    },
+    'liguria-osm-bossare-loop': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 6).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “115: Bossarè – Bossarè”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Olivetta San Michele (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (3%); the rest path and track. OSM sac_scale: 3.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 115 (relation 7781309, register code GIMA11530PE, kept by the Comune di Olivetta San Michele), 3.5 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 220 to 400 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bossarè – Bossarè (Olivetta San Michele)",
+      distance: 3.5,
+      elevation: 207,
+      hours: '1.58',
+      routeShape: 'loop',
+      routeShapeNote: "Path 115 is a loop from Bossarè: 3.5 km with 207 m of climb, about 1 h 35, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bossarè. Path 115 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 115 round the loop and back to Bossarè.",
+        "switches": "Path 115 waymarks from Bossarè; back to Bossarè.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 115 (relation 7781309), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7781309",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.5 km from Bossarè, where path 115 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 15 OSM ways along the published line, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 115 round the loop from Bossarè and back to the start, as the Comune di Olivetta San Michele numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 115, a loop from Bossarè: 3.5 km with 207 m of climb, between about 220 m and 400 m, grade E, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.509 km, 1:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 115 (relation 7781309), 115: Bossarè – Bossarè",
+          "No commune dog rule found online for Olivetta San Michele, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.4 km of path 115 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 115, waymarked by the Comune di Olivetta San Michele, grade E: a loop from Bossarè (about 260 m), between 220 m and 400 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Olivetta San Michele publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Bossarè: the loop is 3.5 km with about 210 m of climb, about 1 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 115: 115: Bossarè – Bossarè (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7781309" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 115 (relation 7781309), the waymarked line", url: "https://www.openstreetmap.org/relation/7781309" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.866842, lng: 7.519328, label: "Bossarè, where path 115 starts" },
+      desc: "A loop on path 115 from Bossarè, through the woods and open slopes of the lower Val Roia: 3.5 km with 207 m of climb, about 1 h 35."
     }
   };
 

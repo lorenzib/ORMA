@@ -2991,10 +2991,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-biscaccia-pre-di-mele-loop": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-borgo-fornari-case-novella-superiore": {
       "hours": 7.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "liguria-osm-bossare-loop": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 16
     },
     "liguria-osm-caffarena-cappella-di-san-rocco": {
       "hours": 8,
@@ -3041,6 +3051,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-castellaro-monte-sette-fontane-loop": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-chiappa-colletta-delle-cianazze": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -3060,6 +3075,11 @@
       "hours": 7.6,
       "noSunShare": 0,
       "points": 20
+    },
+    "liguria-osm-creppo-antichi-ponti-loop": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 17
     },
     "liguria-osm-due-ponti-passo-della-rocca": {
       "hours": 6.7,
@@ -3081,8 +3101,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-giutte-loop": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-lago-delle-lame-cascata-della-ravezza": {
       "hours": 5.3,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "liguria-osm-lago-di-giacopiane-loop": {
+      "hours": 8,
       "noSunShare": 0,
       "points": 18
     },
@@ -3108,6 +3138,11 @@
     },
     "liguria-osm-passo-della-cappelletta-monte-gottero": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-pompeiana-borgate-loop": {
+      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },

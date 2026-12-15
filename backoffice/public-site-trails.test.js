@@ -827,8 +827,10 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1770 and 1768 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    expect(catalogue).toHaveLength(1770);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1768);
   });
 
   test('requires the artwork the public trail page needs',()=>{

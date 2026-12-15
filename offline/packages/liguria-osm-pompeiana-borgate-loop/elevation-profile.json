@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-pompeiana-borgate-loop",
+  "distanceKm": 9.2,
+  "ascentM": 515,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 142
+    },
+    {
+      "km": 0.7,
+      "elev": 220
+    },
+    {
+      "km": 1.4,
+      "elev": 281
+    },
+    {
+      "km": 2.1,
+      "elev": 342
+    },
+    {
+      "km": 2.8,
+      "elev": 470
+    },
+    {
+      "km": 3.5,
+      "elev": 556
+    },
+    {
+      "km": 4.1,
+      "elev": 554
+    },
+    {
+      "km": 4.5,
+      "elev": 619
+    },
+    {
+      "km": 4.8,
+      "elev": 595
+    },
+    {
+      "km": 5.5,
+      "elev": 510
+    },
+    {
+      "km": 6.2,
+      "elev": 383
+    },
+    {
+      "km": 6.9,
+      "elev": 265
+    },
+    {
+      "km": 7.6,
+      "elev": 155
+    },
+    {
+      "km": 8.3,
+      "elev": 181
+    },
+    {
+      "km": 8.8,
+      "elev": 128
+    },
+    {
+      "km": 8.9,
+      "elev": 137
+    },
+    {
+      "km": 9.2,
+      "elev": 142
+    }
+  ]
+}

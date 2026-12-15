@@ -13913,6 +13913,62 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "liguria-osm-creppo-antichi-ponti-loop": {
+      "url": "https://www.openstreetmap.org/relation/15952967",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "361: Creppo – Drondo Inferiore",
+      "quote": "361 · Creppo – Drondo Inferiore · difficoltà E · 4.34 km · salita 377 m · tempo 1:45 · codice GIMA36158PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-giutte-loop": {
+      "url": "https://www.openstreetmap.org/relation/13719523",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "230: Giutte – Giutte",
+      "quote": "230 · Giutte – Giutte · difficoltà E · 9.349 km · tempo 3:10 · codice GGEA23042PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-lago-di-giacopiane-loop": {
+      "url": "https://www.openstreetmap.org/relation/14034993",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "358: Lago di Giacopiane – Lago di Giacopiane",
+      "quote": "358 · Lago di Giacopiane – Lago di Giacopiane · difficoltà T · 4.071 km · tempo 1:00 · codice GGEB35870PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-castellaro-monte-sette-fontane-loop": {
+      "url": "https://www.openstreetmap.org/relation/15959257",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "253: Castellaro – Castellaro",
+      "quote": "253 · Castellaro – Castellaro · difficoltà E · 5.37 km · salita 564 m · tempo 2:30 · codice GIMA253B5PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-pompeiana-borgate-loop": {
+      "url": "https://www.openstreetmap.org/relation/15959428",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "230: Pompeiana – Pompeiana",
+      "quote": "230 · Pompeiana – Pompeiana · difficoltà E · 9.22 km · salita 647 m · tempo 3:20 · codice GIMA230A9PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-biscaccia-pre-di-mele-loop": {
+      "url": "https://www.openstreetmap.org/relation/17065388",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "242: Biscaccia – Biscaccia",
+      "quote": "242 · Biscaccia – Biscaccia · difficoltà E · 6.58 km · salita 466 m · tempo 2:20 · codice GGEA242E9PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "liguria-osm-bossare-loop": {
+      "url": "https://www.openstreetmap.org/relation/7781309",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "115: Bossarè – Bossarè",
+      "quote": "115 · Bossarè – Bossarè · difficoltà E · 3.509 km · tempo 1:15 · codice GIMA11530PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
     }
   }
 }

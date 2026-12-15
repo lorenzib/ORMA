@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Rifugio Monte Moria: 2.8 km on forest tracks to the Fontana delle Croci, then the same way back, about 2 h 30 by the register’s times. Water for your dog at the spring.": "Parti dal Rifugio Monte Moria: 2,8 km su piste forestali fino alla Fontana delle Croci, poi ritorno per la stessa via, circa 2 h 30 secondo i tempi del catasto. Acqua per il cane alla fontana.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "The start is by the road at the hut: keep your dog close at the car park": "La partenza è sulla strada presso il rifugio: al parcheggio tieni il cane vicino",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The car park by the Rifugio Monte Moria above Morfasso, where CAI path 917 starts": "Il parcheggio del Rifugio Monte Moria sopra Morfasso, dove parte il sentiero CAI 917",
   "Route map of From the Rifugio Monte Moria along CAI path 917 past Ca’ il Groppo to the Fontana delle Croci: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rifugio Monte Moria alla Fontana delle Croci, sentiero CAI 917: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
