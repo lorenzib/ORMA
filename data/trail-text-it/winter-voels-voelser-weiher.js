@@ -23,7 +23,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "1.5 m at most, with a muzzle carried; always on a lead in the nature park.": "Al massimo 1,5 m, con la museruola al seguito; sempre al guinzaglio nel parco naturale.",
   "No dogs on farmed meadows.": "Niente cani sui prati coltivati.",
   "The Völser Weiher is used for skating: keep your dog off the ice.": "Il Laghetto di Fiè si usa per pattinare: tieni il cane lontano dal ghiaccio.",
-  "Short stretches on the Bozner Straße at the start and finish: short lead.": "Brevi tratti sulla Bozner Straße alla partenza e all’arrivo: guinzaglio corto.",
+  "About 3.2 km in four stretches where cars may pass, including the Bozner Straße at the start and finish: short lead.": "Circa 3,2 km in quattro tratti dove possono passare auto, tra cui la Bozner Straße alla partenza e all’arrivo: guinzaglio corto.",
   "Icy patches": "Tratti ghiacciati",
   "On lanes and forest paths after a frost: spikes help.": "Su stradine e sentieri nel bosco dopo una gelata: i ramponcini aiutano.",
   "Völs am Schlern roundabout": "Rotonda di Fiè allo Sciliar",
