@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena",
+  "distanceKm": 3.6,
+  "ascentM": 233,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1855
+    },
+    {
+      "km": 0.1,
+      "elev": 1848
+    },
+    {
+      "km": 0.3,
+      "elev": 1857
+    },
+    {
+      "km": 0.6,
+      "elev": 1870
+    },
+    {
+      "km": 0.8,
+      "elev": 1927
+    },
+    {
+      "km": 1.1,
+      "elev": 1967
+    },
+    {
+      "km": 1.4,
+      "elev": 2004
+    },
+    {
+      "km": 1.6,
+      "elev": 2054
+    },
+    {
+      "km": 1.8,
+      "elev": 2083
+    },
+    {
+      "km": 1.9,
+      "elev": 2063
+    },
+    {
+      "km": 2.2,
+      "elev": 2007
+    },
+    {
+      "km": 2.4,
+      "elev": 1974
+    },
+    {
+      "km": 2.7,
+      "elev": 1935
+    },
+    {
+      "km": 3,
+      "elev": 1879
+    },
+    {
+      "km": 3.2,
+      "elev": 1856
+    },
+    {
+      "km": 3.5,
+      "elev": 1849
+    },
+    {
+      "km": 3.6,
+      "elev": 1855
+    }
+  ]
+}

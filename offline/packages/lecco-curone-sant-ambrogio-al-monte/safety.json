@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lecco-curone-sant-ambrogio-al-monte",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 245,
+    "highestPointM": 472,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.723846,
+    "lng": 9.375289,
+    "label": "The car park near the church of Sant’Ambrogio al Monte above Rovagnate (La Valletta Brianza), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Dogs may not go into streams, springs or ponds anywhere in the Montevecchia–Curone park, even on a lead: keep your dog out of the Curone.",
+    "About 1 km is on quiet lanes and farm roads near Cascina Malnido and the Galbusera farms: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valle del Curone loop from Sant’Ambrogio al Monte": "L’anello della Valle del Curone da Sant’Ambrogio al Monte",
+    "The car park near the church of Sant’Ambrogio al Monte above Rovagnate (La Valletta Brianza), the published start": "Il parcheggio vicino alla chiesa di Sant’Ambrogio al Monte sopra Rovagnate (La Valletta Brianza), la partenza indicata",
+    "Dogs may not go into streams, springs or ponds anywhere in the Montevecchia–Curone park, even on a lead: keep your dog out of the Curone.": "In tutto il parco di Montevecchia e del Curone i cani non possono entrare in torrenti, sorgenti e stagni, nemmeno al guinzaglio: tieni il cane fuori dal Curone.",
+    "About 1 km is on quiet lanes and farm roads near Cascina Malnido and the Galbusera farms: keep your dog close.": "Circa 1 km è su stradine tranquille e strade di campagna vicino a Cascina Malnido e alle cascine Galbusera: tieni il cane vicino."
+  }
+}
