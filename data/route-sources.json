@@ -13913,6 +13913,62 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "canavese-oa-305298442": {
+      "url": "https://www.outdooractive.com/it/r/305298442",
+      "publisher": "CANAVESE VILLAGE (Turismo in Canavese) (Outdooractive)",
+      "name": "Vico Canavese - Tra pascoli e cave",
+      "quote": "Media · T2 · Distanza 5,8 km · Durata 2:05 h · Salita 364 m · Discesa 363 m · Punto più alto 1.034 m · Punto più basso 730 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "piedmont-monviso-aleve-4": {
+      "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/passeggiare-nel-bosco-dell-aleve",
+      "publisher": "Ente di gestione delle Aree protette del Monviso",
+      "name": "Passeggiare nel Bosco dell’Alevè – Itinerario 4: Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin",
+      "quote": "Itinerario 4 · Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin · Dislivello: 530 m · Durata: 3h 15’ · Lunghezza: 6,63 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "piedmont-monviso-pra-fiorito": {
+      "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-giugno",
+      "publisher": "Ente di gestione delle Aree protette del Monviso",
+      "name": "L’itinerario del mese – giugno: Verso i Laghi di Pra Fiorito",
+      "quote": "Ponte Riundin, Crissolo – Meire Balmasse – Laghi di Pra Fiorito · Quota minima: 1540 m · Quota massima: 2320 m · Dislivello: 780 m · Tempo di percorrenza: 6 h · Segnavia: V34 – V09 · Difficoltà: Escursionistico (E) · “Il rientro al punto di partenza può avvenire lungo il medesimo percorso della salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "piedmont-monviso-ostana": {
+      "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/la-via-dei-morti-di-ostana-san-nicolao-salichard-castel-della-soma",
+      "publisher": "Ente di gestione delle Aree protette del Monviso",
+      "name": "La via dei Morti di Ostana - San Nicolao - Salichard - Castel della Soma",
+      "quote": "Dislivello: 140 m · Durata (andata e ritorno): 1h 30’ · Lunghezza (andata e ritorno): 3,85 m [km] · “è possibile tornare indietro sul medesimo percorso” · “Il sentiero può essere percorso tutto l’anno”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "piedmont-asti-rt-grangiro": {
+      "url": "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/",
+      "publisher": "Ente di gestione del Parco paleontologico astigiano",
+      "name": "Gran giro del Parco di Rocchetta Tanaro",
+      "quote": "GRAN GIRO DEL PARCO DI ROCCHETTA TANARO · “Itinerario a carattere naturalistico e forestale snodantesi su strade bianche, piste forestali e su strada in asfalto a bassa percorrenza; presenza di salite anche lunghe che dai fondivalle conducono sui crinali.” · Punto di accesso: parcheggio di Sant’Emiliano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "piedmont-asti-vs-trevescovi": {
+      "url": "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/",
+      "publisher": "Ente di gestione del Parco paleontologico astigiano",
+      "name": "Anello Tre Vescovi – Lago Valtiverno",
+      "quote": "ANELLO TRE VESCOVI – LAGO VALTIVERNO · “Itinerario a carattere naturalistico e forestale snodantesi su strade bianche e piste forestali” · Spunti di interesse: Querceto d’altofusto “Crova”; scorci panoramici sulle colline limitrofe sino alle Langhe; paesaggi vitivinicoli; Lago Valtiverno · “Criticità: discesa a monte del lago Valtiverno da percorrere con prudenza in caso di pioggia.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "oa-802918288": {
+      "url": "https://www.outdooractive.com/it/r/802918288",
+      "publisher": "Consorzio turistico Gressoney Monterosa (Outdooractive)",
+      "name": "Valle dei Principi",
+      "quote": "Media · Distanza 3,4 km · Durata 2:15 h · Salita 745 m · Discesa 0 m · Punto più alto 2.293 m · Punto più basso 1.549 m · “Il sentiero 11B … È lungo 3776m e il dislivello totale positivo è di 703m. Il tempo indicativo per la salita è di 2h10. Il sentiero è classificato di difficoltà E.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
     }
   }
 }

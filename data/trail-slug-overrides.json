@@ -8228,6 +8228,41 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "canavese-oa-305298442": {
+      "name": "Pastures and the diorite quarry above Vico Canavese",
+      "slug": "vico-canavese-pascoli-e-cave",
+      "gloss": "a loop from the village square of Vico Canavese in the Valchiusella up to wide, open pastures with a view over the valley, through the woods to the Pian Campiglia pine wood and its picnic area, past the diorite quarry and back down to the village"
+    },
+    "piedmont-monviso-aleve-4": {
+      "name": "The Alevè forest loop from Alboin by Lac Sec and Rifugio Bagnour",
+      "slug": "aleve-forest-loop-alboin-lac-sec-bagnour",
+      "gloss": "a loop from the hamlet of Alboin above Casteldelfino into the Alevè, the largest Swiss stone pine forest in Italy, past the ruined Pralambert farms with their view of the Pelvo d’Elva to the little Lac Sec and the Bagnour lake and hut, and back down through the pines by Pion Caval"
+    },
+    "piedmont-monviso-pra-fiorito": {
+      "name": "The Laghi di Pra Fiorito from Ponte Riundin",
+      "slug": "laghi-di-pra-fiorito-from-ponte-riundin",
+      "gloss": "a climb from the young Po at Ponte Riundin above Crissolo, through larch woods to the Meire Balmasse, up the old moraine of the Monviso glacier and into the wide valley under the Balze di Cesare, to two small alpine lakes at the foot of Monviso’s north face, and back the same way"
+    },
+    "piedmont-monviso-ostana": {
+      "name": "The Via dei Morti of Ostana, from San Nicolao to Castel della Soma",
+      "slug": "via-dei-morti-ostana-san-nicolao-castel-della-soma",
+      "gloss": "a short, nearly level path from the church of San Nicolao above Ostana along the old “road of the dead”, through beech woods with big trees, dry-stone walls, old troughs and little quarries, across the edge of the Monviso park to the first conifers at Castel della Soma, and back"
+    },
+    "piedmont-asti-rt-grangiro": {
+      "name": "The Gran Giro of the Rocchetta Tanaro park",
+      "slug": "gran-giro-parco-rocchetta-tanaro",
+      "gloss": "the long round of the small natural park of Rocchetta Tanaro in the Monferrato hills: from the Sant’Emiliano car park through tall oak woods, down to the stream valleys of the Rio Barengo and the Rio Roncinaggio and up again to the ridges, past the Area Bigatti and its pond and the Fonte Canaà spring"
+    },
+    "piedmont-asti-vs-trevescovi": {
+      "name": "The Tre Vescovi and Lago Valtiverno loop in the Val Sarmassa reserve",
+      "slug": "anello-tre-vescovi-lago-valtiverno-val-sarmassa",
+      "gloss": "a short loop in the Val Sarmassa nature reserve in the Monferrato hills: from the Tre Vescovi rest area through the tall oak wood of the Crova, with views over the hills as far as the Langhe and over vineyards, down to the little Lago Valtiverno and back"
+    },
+    "oa-802918288": {
+      "name": "The Valle dei Principi above Gressoney-Saint-Jean",
+      "slug": "valle-dei-principi-gressoney-saint-jean",
+      "gloss": "a steep climb from Gressoney-Saint-Jean by path 11B through the wood and past the summer farms of Putzie and Skearpie to the Valle dei Principi, a lovely high clearing where the waymarks end, and back the same way"
     }
   }
 }

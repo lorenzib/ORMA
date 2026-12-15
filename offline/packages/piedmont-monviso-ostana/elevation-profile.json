@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-ostana",
+  "distanceKm": 3.8,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1424
+    },
+    {
+      "km": 0.3,
+      "elev": 1478
+    },
+    {
+      "km": 0.6,
+      "elev": 1487
+    },
+    {
+      "km": 0.9,
+      "elev": 1438
+    },
+    {
+      "km": 1.2,
+      "elev": 1446
+    },
+    {
+      "km": 1.5,
+      "elev": 1418
+    },
+    {
+      "km": 1.7,
+      "elev": 1420
+    },
+    {
+      "km": 1.8,
+      "elev": 1402
+    },
+    {
+      "km": 2,
+      "elev": 1420
+    },
+    {
+      "km": 2.3,
+      "elev": 1418
+    },
+    {
+      "km": 2.6,
+      "elev": 1446
+    },
+    {
+      "km": 2.9,
+      "elev": 1473
+    },
+    {
+      "km": 3.2,
+      "elev": 1487
+    },
+    {
+      "km": 3.4,
+      "elev": 1510
+    },
+    {
+      "km": 3.5,
+      "elev": 1478
+    },
+    {
+      "km": 3.8,
+      "elev": 1424
+    }
+  ]
+}

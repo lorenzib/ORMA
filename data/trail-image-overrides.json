@@ -3610,6 +3610,21 @@
       }
     },
     {
+      "id": "canavese-oa-305298442",
+      "approvedReviewId": "orma-route-map-canavese-oa-305298442",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/canavese-oa-305298442-route-map.jpg",
+        "heroImage": "images/trails/canavese-oa-305298442-route-map.jpg",
+        "imageAlt": "Route map of Pastures and the diorite quarry above Vico Canavese: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "canavese-oa-305312972",
       "approvedReviewId": "orma-route-map-canavese-oa-305312972",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -12873,6 +12888,21 @@
       }
     },
     {
+      "id": "oa-802918288",
+      "approvedReviewId": "orma-route-map-oa-802918288",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/oa-802918288-route-map.jpg",
+        "heroImage": "images/trails/oa-802918288-route-map.jpg",
+        "imageAlt": "Route map of The Valle dei Principi above Gressoney-Saint-Jean: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "oetztal-kleblealm-soelden",
       "approvedReviewId": "commons-oetztal-kleblealm-soelden-on-route",
       "approvedAt": "2026-12-08T18:00:00.000Z",
@@ -16583,6 +16613,36 @@
       }
     },
     {
+      "id": "piedmont-asti-rt-grangiro",
+      "approvedReviewId": "orma-route-map-piedmont-asti-rt-grangiro",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-asti-rt-grangiro-route-map.jpg",
+        "heroImage": "images/trails/piedmont-asti-rt-grangiro-route-map.jpg",
+        "imageAlt": "Route map of The Gran Giro of the Rocchetta Tanaro park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-asti-vs-trevescovi",
+      "approvedReviewId": "orma-route-map-piedmont-asti-vs-trevescovi",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-asti-vs-trevescovi-route-map.jpg",
+        "heroImage": "images/trails/piedmont-asti-vs-trevescovi-route-map.jpg",
+        "imageAlt": "Route map of The Tre Vescovi and Lago Valtiverno loop in the Val Sarmassa reserve: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "piedmont-avale-agro-dentro",
       "approvedReviewId": "orma-route-map-piedmont-avale-agro-dentro",
       "approvedAt": "2026-12-10T22:00:00.000Z",
@@ -19005,6 +19065,51 @@
         "imageIcon": "images/trails/piedmont-montemale-di-cuneo-passo-della-piatta-route-map.jpg",
         "heroImage": "images/trails/piedmont-montemale-di-cuneo-passo-della-piatta-route-map.jpg",
         "imageAlt": "Route map of Passo della Piatta from Montemale di Cuneo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-monviso-aleve-4",
+      "approvedReviewId": "orma-route-map-piedmont-monviso-aleve-4",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-monviso-aleve-4-route-map.jpg",
+        "heroImage": "images/trails/piedmont-monviso-aleve-4-route-map.jpg",
+        "imageAlt": "Route map of The Alevè forest loop from Alboin by Lac Sec and Rifugio Bagnour: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-monviso-ostana",
+      "approvedReviewId": "orma-route-map-piedmont-monviso-ostana",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-monviso-ostana-route-map.jpg",
+        "heroImage": "images/trails/piedmont-monviso-ostana-route-map.jpg",
+        "imageAlt": "Route map of The Via dei Morti of Ostana, from San Nicolao to Castel della Soma: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "piedmont-monviso-pra-fiorito",
+      "approvedReviewId": "orma-route-map-piedmont-monviso-pra-fiorito",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/piedmont-monviso-pra-fiorito-route-map.jpg",
+        "heroImage": "images/trails/piedmont-monviso-pra-fiorito-route-map.jpg",
+        "imageAlt": "Route map of The Laghi di Pra Fiorito from Ponte Riundin: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

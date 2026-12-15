@@ -1141,6 +1141,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "canavese-oa-305298442": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "canavese-oa-305312972": {
       "hours": 6,
       "noSunShare": 0,
@@ -4041,6 +4046,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "oa-802918288": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "oetztal-kleblealm-soelden": {
       "hours": 4,
       "noSunShare": 0,
@@ -5166,6 +5176,16 @@
       "noSunShare": 0,
       "points": 14
     },
+    "piedmont-asti-rt-grangiro": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-asti-vs-trevescovi": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 17
+    },
     "piedmont-avale-agro-dentro": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -5974,6 +5994,21 @@
     "piedmont-montemale-di-cuneo-passo-della-piatta": {
       "hours": 7.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-monviso-aleve-4": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-monviso-ostana": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "piedmont-monviso-pra-fiorito": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
       "points": 20
     },
     "piedmont-mottera-le-mulere": {

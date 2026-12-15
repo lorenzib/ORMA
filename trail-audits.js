@@ -160952,6 +160952,480 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'canavese-oa-305298442': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // CANAVESE VILLAGE (Turismo in Canavese) on Outdooractive: “Vico Canavese - Tra pascoli e cave”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Valchiusa (Vico Canavese; no commune dog rule found online: national rule). No park or Natura 2000 site on the line. Roads: no tertiary or bigger road; about 2.8 km of quiet lanes (49%: unclassified lanes up to the pastures and about 560 m of village streets in Vico), under half the walk; the rest track and path through pasture and wood. OSM: no T2 tagged; the board grades it T2. The board’s own line makes a short side trip to the Pian Campiglia picnic area in the pine wood, declared as a sideTrip. Board months January to December. Publisher CANAVESE VILLAGE (Turismo in Canavese), OA verified partner; written by a mountain guide (Muflone). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vico Canavese – pastures – Pian Campiglia – diorite quarry (Valchiusa, Valchiusella, Canavese)",
+      distance: 5.8,
+      elevation: 364,
+      hours: '2.08',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the centre of Vico Canavese, as the board publishes it (5.8 km, 364 m up, 2:05 h), with a short side trip to the Pian Campiglia picnic area on its own line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up the Valchiusella and follow the signs for Traversella and Vico Canavese; park in the centre of Vico, in Piazza Garibaldi, or at the cemetery.",
+        "sequence": "From the centre of Vico Canavese walk up out of the village on the quiet lanes towards the pastures above it, wide and open, with a view over the Valchiusella. Carry on up to the woods above the pastures and follow the track through them to the pine wood of Pian Campiglia, where a short turn leads to its picnic area and back, as the board’s line goes. Then go on past the diorite quarry, staying on the track outside the working area, and follow the lanes back down into Vico.",
+        "switches": "Up out of Vico on the lanes to the pastures; on up into the woods; the track to the Pian Campiglia pine wood, with the short turn to the picnic area; past the diorite quarry; back down the lanes into Vico.",
+        "sources": [
+          {
+            "label": "CANAVESE VILLAGE (Turismo in Canavese), Vico Canavese - Tra pascoli e cave (route description)",
+            "url": "https://www.outdooractive.com/it/r/305298442",
+            "authority": "CANAVESE VILLAGE (Turismo in Canavese)",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo of the pastures above Vico Canavese or the path through the woods (not inside the quarry)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.8 km from The centre of Vico Canavese, Piazza Garibaldi, as CANAVESE VILLAGE (Turismo in Canavese) on Outdooractive publishes it; the stored line is drawn on 26 OSM ways along the published line, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Vico Canavese up to the pastures, through the woods to the Pian Campiglia pine wood and its picnic area, past the diorite quarry and back to the village, as the board describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 5.7 (OSM nodes 2673027845, 5982874288).",
+        elevation: "Official 5.8 km, 364 m up and 363 m down, 2:05 h (CANAVESE VILLAGE, Outdooractive); from 730 m in Vico to 1,034 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CANAVESE VILLAGE (Turismo in Canavese), Vico Canavese - Tra pascoli e cave (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Valchiusa (Vico Canavese), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No park, reserve or Natura 2000 site on the line (Regione Piemonte protected areas, ZSC and ZPS layers, checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About half the walk is on quiet asphalt lanes and village streets: keep your dog close for the odd car","The diorite quarry is a working site: stay on the track and keep your dog away from the quarry area","Cows may graze the pastures in summer: keep your dog on a short lead near them"],
+      terrainType: "Quiet lanes, track and woodland path",
+      shadeDescription: "Shade in the woods and the Pian Campiglia pine wood; the pastures and the lanes are open.",
+      terrainDescription: "A walk from Vico Canavese, a lively village in the Valchiusella, up to wide, panoramic pastures above it and on into the woods. The path passes the pine wood of Pian Campiglia, with a picnic area, and the diorite quarry the valley is known for, before dropping back to the village. The board calls it easy and pleasant in every season.",
+      waterDescription: "Vico has shops, bars and restaurants at the start. There is no water point on the walk: carry water for your dog.",
+      dogNotes: "Valchiusa (Vico Canavese) publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep your dog close on the lanes and away from the quarry.",
+      tips: "Start in the centre of Vico Canavese: 5.8 km and 364 m up, about 2 hours, as the board lists. It is a walk for every season; bring a picnic for Pian Campiglia.",
+      sourceLinks: [
+        { label: "CANAVESE VILLAGE (Turismo in Canavese), Vico Canavese - Tra pascoli e cave", url: "https://www.outdooractive.com/it/r/305298442" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.87,"note":"A short turn to the Pian Campiglia picnic area in the pine wood and back, as the board’s own line goes."}],
+      startPoint: { lat: 45.494485, lng: 7.778912, label: "The centre of Vico Canavese, Piazza Garibaldi, the published start" },
+      desc: "A loop from Vico Canavese up to open pastures with a view over the Valchiusella, through the woods to the Pian Campiglia pine wood and back past the diorite quarry. The board lists 5.8 km and 364 m up."
+    },
+    'piedmont-monviso-aleve-4': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Ente di gestione delle Aree protette del Monviso on its own website: “Passeggiare nel Bosco dell’Alevè – Itinerario 4: Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Casteldelfino and Pontechianale (Valle Varaita). Most of the line is in the Parco naturale del Monviso and all of it in the ZSC/ZPS IT1160058 Gruppo del Monviso e Bosco dell’Alevè (Regione Piemonte WFS): dogs on a lead (Regolamento delle aree protette del Monviso, Art. 4, DPGR 76/2021); the site’s measures set no stricter dog rule. Roads: none; path all the way (waymark U51 to the Lac Sec). OSM sac_scale: most of the line T2 (mountain_hiking): caution line; the park’s line also goes about 40 m up to the ruins of the Grange Pralambert Sottano and back on a way tagged T3 (demanding_mountain_hiking, faint), a short pitch under the ~70 m rule of 3 Dec 2026: caution line naming it. A lollipop: the board’s own line walks the stem from Alboin to the Grange Pralambert Soprano both ways (shape lollipop). No month list on the page: season from the snow estimate (high point 2,019 m at the Bagnour). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alboin – Grange Pralambert – Lac Sec – Rifugio Bagnour – Pion Caval (Casteldelfino and Pontechianale, Valle Varaita)",
+      distance: 6.63,
+      elevation: 530,
+      hours: '3.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a shared stem: up from Alboin to the Grange Pralambert Soprano, round by the Lac Sec, the Rifugio Bagnour and Pion Caval, and back down the stem, as the park publishes it and draws it in its GPX (6.63 km, 530 m of climb, 3 h 15).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Casteldelfino drive towards Pontechianale; at the next hairpin bend to the left, take the asphalt road on the right signed for Alboin. Pass the hamlets of Bertines and Serre and park just above Alboin, where the road ends.",
+        "sequence": "From Alboin (1,500 m) leave the path to the Grangia Fungiarda on your right and walk on the level to a spur. Follow the well-marked path up to the Peiro Pou Souiro (1,648 m) and on to the ruined Grange Pralambert Sottano (1,740 m), on a knoll with a superb view of the Pelvo d’Elva. Pass above the huts, go back into the wood and come out on the flat meadow of the Grange Pralambert Soprano (1,838 m). Here take path U51 through the stone pines to the Lac Sec (1,897 m) and on to the Rifugio Bagnour (2,019 m) and its small lake. For the way back, follow the Bagnour path down to the meadow of Pion Caval (1,948 m), surrounded by stone pines, and there take the path down towards Pralambert, Alboin and Casteldelfino, through the wood with lovely stretches across the slope, until it meets the way you came up just above the Grange Pralambert Soprano. Go back down the same way to Alboin.",
+        "switches": "Level from Alboin, leaving the Fungiarda path on the right; up the marked path by the Peiro Pou Souiro to the Grange Pralambert Sottano; above the huts to the Grange Pralambert Soprano; path U51 by the Lac Sec to the Rifugio Bagnour; down the Bagnour path to Pion Caval; the path down towards Pralambert and Alboin; back on the outward path from above the Grange Pralambert Soprano to Alboin.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette del Monviso, Passeggiare nel Bosco dell’Alevè – Itinerario 4: Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin (route description and GPX, parcomonviso.eu)",
+            "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/passeggiare-nel-bosco-dell-aleve",
+            "authority": "Ente di gestione delle Aree protette del Monviso",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo of the path through the Alevè stone pine forest, or the Lac Sec or the Bagnour lake): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop 4 of the Alevè walks, from the hamlet of Alboin (Casteldelfino) by the Lac Sec and the Rifugio Bagnour, as the Ente di gestione delle Aree protette del Monviso publishes it on parcomonviso.eu (6.63 km, 530 m of climb, 3 h 15); the stored line follows the park’s own GPX on OSM ways.",
+        routeNumbers: "From Alboin by the Grange Pralambert to the Grange Pralambert Soprano, path U51 by the Lac Sec to the Rifugio Bagnour, down by Pion Caval and back to Alboin on the outward path, as the Ente di gestione delle Aree protette del Monviso describes it (itinerary 4 of the Alevè walks).",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.63 km, 530 m of climb, 3 h 15 (Ente di gestione delle Aree protette del Monviso, itinerary 4 of the Alevè walks); from 1,500 m at Alboin to 2,019 m at the Rifugio Bagnour."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette del Monviso, “Passeggiare nel Bosco dell’Alevè – Itinerario 4: Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin” (parcomonviso.eu, with GPX)",
+          "The regulation of the Monviso protected areas (Regolamento delle aree protette del Monviso, Art. 4; approved by Decreto del Presidente della Giunta Regionale 16 September 2021, n. 76) allows dogs only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza purché al guinzaglio”). The whole line is in the ZSC/ZPS IT1160058 Gruppo del Monviso e Bosco dell’Alevè and most of it in the Parco naturale del Monviso (Regione Piemonte WFS, checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead","Mountain path (T2) for most of the walk, rough and stony in places in the forest: watch your dog’s footing","The short turn up to the ruined Grange Pralambert Sottano, about 40 m each way, is on a faint, steeper trace: keep your dog close there","Snow lies in the Alevè until late spring: a walk for the snow-free months"],
+      terrainType: "Mountain path through stone pine forest",
+      shadeDescription: "Mostly in the larch and stone pine forest of the Alevè; the Pralambert farms, the lakes and the Pion Caval meadow are open.",
+      terrainDescription: "A loop into the Alevè, the largest forest of Swiss stone pine in Italy, on the north side of the Valle Varaita below Monviso. From the hamlet of Alboin the path climbs past the ruined summer farms of Pralambert, on a knoll looking straight at the Pelvo d’Elva, into the stone pines, to the little Lac Sec and the Bagnour lake and hut, where a monumental stone pine about six hundred years old stands. The way back drops through the forest by the meadow of Pion Caval.",
+      waterDescription: "The Lac Sec and the Bagnour lake are on the way; the Rifugio Bagnour serves food and drink when it is open in season. Carry water for your dog on the climb.",
+      dogNotes: "Most of the walk is in the Monviso protected areas, whose regulation allows dogs only on a lead: keep your dog on a lead for the whole walk.",
+      tips: "Start at Alboin above Casteldelfino: 6.6 km and 530 m of climb, about 3¼ hours, as the park lists. Go between early summer and autumn, when the larches turn gold.",
+      sourceLinks: [
+        { label: "Parco del Monviso: Passeggiare nel Bosco dell’Alevè – Itinerario 4: Borgata Alboin – Rifugio Bagnour – Lac Sec – Borgata Alboin", url: "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/passeggiare-nel-bosco-dell-aleve" },
+        { label: "Ente di gestione delle Aree protette del Monviso, Regolamento delle aree protette del Monviso (DPGR 16 settembre 2021, n. 76; Art. 4: dogs on a lead)", url: "https://www.parcomonviso.eu/media/2aa447c2.pdf" },
+        { label: "Parco del Monviso, “Istruzioni per l’uso” (dogs allowed in the park on a lead)", url: "https://www.parcomonviso.eu/visite/parco-naturale-del-monviso-istruzioni-per-l-uso" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.590708, lng: 7.082843, label: "Borgata Alboin above Casteldelfino (1,500 m), where the road ends, the published start" },
+      desc: "A loop from Alboin above Casteldelfino into the Alevè stone pine forest, past the Pralambert farms to the Lac Sec and the Rifugio Bagnour, and back down by Pion Caval. The park lists 6.63 km and 530 m of climb."
+    },
+    'piedmont-monviso-pra-fiorito': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Ente di gestione delle Aree protette del Monviso on its own website: “L’itinerario del mese – giugno: Verso i Laghi di Pra Fiorito”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Crissolo. The line crosses the Riserva naturale della Grotta di Rio Martino and the area contigua of the Po river corridor, then about half of it is in the Parco naturale del Monviso and its ZSC/ZPS IT1160058 (Regione Piemonte WFS); all three are run by the Ente di gestione delle Aree protette del Monviso: dogs on a lead (Regolamento delle aree protette del Monviso, Art. 4, DPGR 76/2021). Roads: about 40 m of the SP 234 at the start (a crossing), then forest track to the Meire Balmasse and path. OSM sac_scale: about 4.9 km one way T2 (mountain_hiking): caution line. The page gives no length: 6.94 km one way is the park’s own GPX; the board says the return is by the same path, so the walk is built there and back (13.9 km). The 780 m of climb and the 6 h are the park’s figures for the whole outing (measured on the round trip: 765 m, EU-DEM 25 m). The optional extension to the Rifugio Quintino Sella is not offered. No month list on the page: season from the snow estimate (high point 2,320 m). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte Riundin – Meire Balmasse – Casa del Vallone – Balze di Cesare – Laghi di Pra Fiorito (Crissolo, Valle Po)",
+      distance: 13.9,
+      elevation: 780,
+      hours: '6',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The park publishes this walk from Ponte Riundin up to the Laghi di Pra Fiorito, with the return by the same path, and draws it one way in its GPX (6.94 km). ORMA walks it there and back on the same path: 13.9 km, with the park’s 780 m of climb and 6 h for the whole outing.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive through Crissolo and take the SP 234 towards Pian del Re. About 500 m past the hamlet of Serre Uberto turn left down a dirt road that soon reaches the car park by the Ponte Riundin (picnic tables and notice boards). You can also park in the lay-by on the provincial road, a few metres above the turning, and walk down to the bridge.",
+        "sequence": "Cross the Po, still a mountain stream here, on the Ponte Riundin (1,540 m) and follow the forest track to the Meire Balmasse, first through a fine larch wood, in places mixed with broadleaves, across part of the Grotta di Rio Martino nature reserve. At the Meire Balmasse (1,660 m), at a hairpin bend, leave the dirt road and go left past the farm on a wide path that starts to climb. It soon reaches a wide flat (1,750 m), where the path is less trodden, crosses a gully into the Monviso park and climbs south to the ridge coming down from the Viso Mozzo and Punta Gardetta (1,920 m), the great side moraine of the glacier that once flowed from Monviso’s north face towards Crissolo. Traverse across the slope above the ruins of the Casa del Vallone (2,030 m) and, after a short steeper stretch, come out into the wide valley under the Balze di Cesare. Go straight on at the junction signed for the Rifugio Alpetto (2,210 m) and on gentle slopes between flats, moraines and small wetlands reach the Laghi di Pra Fiorito (2,300 m); a short turn off the main path leads to their shores. Come back the same way.",
+        "switches": "Over the Ponte Riundin; forest track through the larches to the Meire Balmasse; left at the hairpin past the farm on the wide path; across the gully and south up to the moraine ridge; across the slope above the Casa del Vallone; into the valley under the Balze di Cesare; straight on at the Rifugio Alpetto junction; to the Laghi di Pra Fiorito; back the same way.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette del Monviso, L’itinerario del mese – giugno: Verso i Laghi di Pra Fiorito (route description and GPX, parcomonviso.eu)",
+            "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-giugno",
+            "authority": "Ente di gestione delle Aree protette del Monviso",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo of the path above the Meire Balmasse or of the Pra Fiorito lakes (snow-free)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official walk from Ponte Riundin (Crissolo) to the Laghi di Pra Fiorito, as the Ente di gestione delle Aree protette del Monviso publishes it on parcomonviso.eu (780 m of climb, 6 h, E, waymarks V34 – V09), with the return by the same path; the stored line follows the park’s own GPX (6.94 km one way) on OSM ways, walked there and back.",
+        routeNumbers: "From the Ponte Riundin by the forest track to the Meire Balmasse, then waymarks V34 – V09 up the moraine and into the valley under the Balze di Cesare to the Laghi di Pra Fiorito, and back the same way, as the Ente di gestione delle Aree protette del Monviso describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 780 m of climb and 6 h for the outing, from 1,540 m at the Ponte Riundin to 2,320 m, Escursionistico (E) (Ente di gestione delle Aree protette del Monviso). The page gives no length; the park’s GPX measures 6.94 km one way, 13.9 km there and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette del Monviso, “L’itinerario del mese – giugno: Verso i Laghi di Pra Fiorito” (parcomonviso.eu, with GPX)",
+          "The regulation of the Monviso protected areas (Regolamento delle aree protette del Monviso, Art. 4; approved by Decreto del Presidente della Giunta Regionale 16 September 2021, n. 76) allows dogs only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza purché al guinzaglio”). The line crosses the Riserva naturale della Grotta di Rio Martino and then runs about half its length in the Parco naturale del Monviso and the ZSC/ZPS IT1160058 Gruppo del Monviso e Bosco dell’Alevè, all managed by the same body (Regione Piemonte WFS, checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Monviso protected areas, whose regulation asks for dogs on a lead","About 9.9 km of mountain path (T2) there and back, less trodden above the Meire Balmasse and steeper below the Balze di Cesare: watch your dog’s footing","A long outing (6 h) on open ground up to 2,320 m: start early, carry water and turn back before the afternoon storms","Snow lies in the upper valley until early summer: a walk for the snow-free months"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shade in the larch wood up to the Meire Balmasse; from there to the lakes the ground is open.",
+      terrainDescription: "A climb from the Po, still a mountain stream at the Ponte Riundin, into the high valley under the north face of Monviso. A forest track through larch and broadleaf wood leads to the Meire Balmasse; then a path climbs onto the great side moraine left by the glacier that once came down from Monviso, traverses above the ruined Casa del Vallone and enters the wide valley under the Balze di Cesare, among flats, moraines and small wetlands, to the two Pra Fiorito lakes: cold, clear water ringed by the flowers of high wet ground, with Monviso right above.",
+      waterDescription: "The lakes and the streams of the upper valley are there for your dog to drink; there is no water point or hut on the way. Carry water for the climb.",
+      dogNotes: "Most of the walk is in the Monviso protected areas, whose regulation allows dogs only on a lead: keep your dog on a lead for the whole walk.",
+      tips: "Start at the Ponte Riundin above Crissolo: 13.9 km there and back and 780 m of climb, about 6 hours, as the park lists. Go from early summer, when the valley is free of snow, and start early.",
+      sourceLinks: [
+        { label: "Parco del Monviso: L’itinerario del mese – giugno: Verso i Laghi di Pra Fiorito", url: "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/l-itinerario-del-mese-giugno" },
+        { label: "Ente di gestione delle Aree protette del Monviso, Regolamento delle aree protette del Monviso (DPGR 16 settembre 2021, n. 76; Art. 4: dogs on a lead)", url: "https://www.parcomonviso.eu/media/2aa447c2.pdf" },
+        { label: "Parco del Monviso, “Istruzioni per l’uso” (dogs allowed in the park on a lead)", url: "https://www.parcomonviso.eu/visite/parco-naturale-del-monviso-istruzioni-per-l-uso" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.702897, lng: 7.136846, label: "The car park by the Ponte Riundin over the Po (1,540 m), below the Pian del Re road above Crissolo, the published start" },
+      desc: "A climb from Ponte Riundin above Crissolo through larch woods and up the old Monviso moraine to the two Pra Fiorito lakes at the foot of the north face, and back the same way. The park lists 780 m of climb and 6 hours."
+    },
+    'piedmont-monviso-ostana': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Ente di gestione delle Aree protette del Monviso on its own website: “La via dei Morti di Ostana - San Nicolao - Salichard - Castel della Soma”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Ostana and Paesana (Castel della Soma). About half the line is in the Parco naturale del Monviso and part of the rest in the area contigua of the Po river corridor, both run by the Ente di gestione delle Aree protette del Monviso: dogs on a lead (Regolamento delle aree protette del Monviso, Art. 4, DPGR 76/2021). No Natura 2000 site on the line. Roads: none; the Via di Mort path all the way. OSM sac_scale: about 1.9 km one way T2 (mountain_hiking): caution line. The page gives the figures for the walk there and back (3.85 “m”, a typo for km; 140 m; 1 h 30) and says to come back the same way; the park’s GPX draws it one way (1.93 km). The page says the path can be walked all year, with minimal gear in deep snow (no snowshoes named): months January to December. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Nicolao – Salichard – Castel della Soma (Ostana and Paesana, Valle Po)",
+      distance: 3.85,
+      elevation: 140,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way from San Nicolao to Castel della Soma, as the park describes it (3.85 km in all, 140 m, 1 h 30); its GPX draws the outward leg.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive up to Ostana and on just past the hamlet of Bernardi to the car park below the church of San Nicolao, where the walk starts.",
+        "sequence": "From the car park below San Nicolao follow the Via di Mort, the old “road of the dead” on which the dead of the hamlet of La Ruà (Bernardi) were once carried down to Paesana. The path runs almost level through a broadleaf wood with beeches of remarkable size and patches of young birch growing back after an old fire, past ruined huts, dry-stone walls, old troughs (abioròou) and small quarries (louzìere), with information panels on the way. Leave the side paths towards the hamlets of Paesana, Pian Charm and the church of Santa Lucia della Vardetta, which you see across the slope, and carry on a few hundred metres past the edge of the Monviso park to Castel della Soma, where the first conifers and some broom appear. Come back the same way.",
+        "switches": "From the car park below San Nicolao along the Via di Mort; nearly level through the beech wood, leaving the side paths to Paesana, Pian Charm and Santa Lucia; past the park boundary to Castel della Soma; back the same way.",
+        "sources": [
+          {
+            "label": "Ente di gestione delle Aree protette del Monviso, La via dei Morti di Ostana - San Nicolao - Salichard - Castel della Soma (route description and GPX, parcomonviso.eu)",
+            "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/la-via-dei-morti-di-ostana-san-nicolao-salichard-castel-della-soma",
+            "authority": "Ente di gestione delle Aree protette del Monviso",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo of the Via di Mort between San Nicolao and Castel della Soma): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official walk along the Via dei Morti of Ostana from the church of San Nicolao to Castel della Soma and back, as the Ente di gestione delle Aree protette del Monviso publishes it on parcomonviso.eu (3.85 km there and back, 140 m, 1 h 30); the stored line follows the park’s own GPX (1.93 km one way) on OSM ways, walked there and back.",
+        routeNumbers: "From the church of San Nicolao along the Via di Mort past Salichard to Castel della Soma and back the same way, as the Ente di gestione delle Aree protette del Monviso describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.85 km there and back, 140 m of climb, 1 h 30 (Ente di gestione delle Aree protette del Monviso; the page prints “3,85 m”, a typo for km); between about 1,380 m and 1,470 m."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione delle Aree protette del Monviso, “La via dei Morti di Ostana - San Nicolao - Salichard - Castel della Soma” (parcomonviso.eu, with GPX)",
+          "The regulation of the Monviso protected areas (Regolamento delle aree protette del Monviso, Art. 4; approved by Decreto del Presidente della Giunta Regionale 16 September 2021, n. 76) allows dogs only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza purché al guinzaglio”). About half the line is in the Parco naturale del Monviso and part of the rest in the area contigua of the Po river corridor, both managed by the same body; no Natura 2000 site (Regione Piemonte WFS, checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in the Monviso park, whose regulation asks for dogs on a lead","A narrow mountain path (T2) across a slope, grassy and slippery when wet: keep your dog close","In winter snow can lie on the path: the park says it can be walked all year, with minimal gear in deep snow"],
+      terrainType: "Woodland mountain path",
+      shadeDescription: "Mostly in the beech wood; a few open stretches with views across the valley.",
+      terrainDescription: "An almost level walk on the old Via di Mort above Ostana, the “road of the dead” on which the hamlet of La Ruà, Catholic in a Waldensian commune, carried its dead down to Paesana. The path crosses a broadleaf wood with beeches of remarkable size and young birches growing back after an old fire, past ruined huts, dry-stone walls, old troughs and the little quarries that gave the stone for building, with panels on the human history of the slope. In winter the bare trees make it a good walk for birdwatching, and walking quietly you may meet the chamois of these woods.",
+      waterDescription: "There is no water point on the path: bring water and a bowl for your dog.",
+      dogNotes: "Most of the walk is in the Monviso protected areas, whose regulation allows dogs only on a lead: keep your dog on a lead for the whole walk.",
+      tips: "Start below the church of San Nicolao above Ostana: 3.85 km there and back and 140 m of climb, about 1½ hours, as the park lists. A walk for every season; walk quietly to see the chamois.",
+      sourceLinks: [
+        { label: "Parco del Monviso: La via dei Morti di Ostana - San Nicolao - Salichard - Castel della Soma", url: "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/la-via-dei-morti-di-ostana-san-nicolao-salichard-castel-della-soma" },
+        { label: "Ente di gestione delle Aree protette del Monviso, Regolamento delle aree protette del Monviso (DPGR 16 settembre 2021, n. 76; Art. 4: dogs on a lead)", url: "https://www.parcomonviso.eu/media/2aa447c2.pdf" },
+        { label: "Parco del Monviso, “Istruzioni per l’uso” (dogs allowed in the park on a lead)", url: "https://www.parcomonviso.eu/visite/parco-naturale-del-monviso-istruzioni-per-l-uso" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.691284, lng: 7.20105, label: "The car park below the church of San Nicolao, just past the hamlet of Bernardi (Ostana), the published start" },
+      desc: "A short, nearly level path from the church of San Nicolao above Ostana along the old Via dei Morti, through beech woods with dry-stone walls and old troughs, to Castel della Soma, and back. The park lists 3.85 km there and back."
+    },
+    'piedmont-asti-rt-grangiro': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Ente di gestione del Parco paleontologico astigiano on its own website: “Gran giro del Parco di Rocchetta Tanaro”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Rocchetta Tanaro (a short stretch runs along the boundary with Rocca d’Arazzo). Most of the line is in the Parco naturale di Rocchetta Tanaro and the ZSC IT1170001 (Regione Piemonte WFS): dogs only on a lead (Ente di gestione del Parco paleontologico astigiano). Roads: no tertiary or bigger road; about 1.6 km of quiet unclassified road (22%, about 710 m of it asphalt, the “strada in asfalto a bassa percorrenza” of the notes), the rest white road and forest track. OSM: no T2. The park publishes the line as GPX only, with no figures: 7.2 km, 109 m and 2:05 are measured by ORMA on its line (EU-DEM 25 m, DIN 33466). Not a duplicate of the live monferrato-rocchetta-tanaro-parco (Visit LMR loop): they share 36–44% of their lines, under the 70% bar. No month list: season from the snow estimate (low hills). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Sant’Emiliano – Rio Barengo – Rio Roncinaggio – Area Bigatti – Fonte Canaà (Rocchetta Tanaro, Monferrato Astigiano)",
+      distance: 7.2,
+      elevation: 109,
+      hours: '2.08',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Sant’Emiliano car park, as the park draws it in its GPX. The park gives no figures: 7.2 km, 109 m of climb and about 2 hours are measured by ORMA on its line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive to Rocchetta Tanaro, between Asti and Alessandria, and up to the hamlet of Sant’Emiliano, inside the natural park; park in the Sant’Emiliano car park, the access point the park gives, by a drinking fountain.",
+        "sequence": "From the Sant’Emiliano car park follow the park’s round past the central car park and into the tall oak woods. The way drops on forest tracks into the valley of the Rio Carpenea and the Rio Barengo, where a park board stands, then climbs on white roads and a quiet lane, past the Cascina Rapetti, back towards the ridge. It drops again to cross the Rio Roncinaggio and reaches the Area Bigatti, a picnic area with a pond being returned to nature and a board on the river crayfish of these streams. From there go on past the Fonte Canaà spring and the hamlet of Gatti and back to the picnic area by the Sant’Emiliano car park.",
+        "switches": "Past the central car park into the oak woods; down the forest tracks to the Rio Carpenea and the Rio Barengo; up by white road and quiet lane past the Cascina Rapetti; down across the Rio Roncinaggio to the Area Bigatti; past the Fonte Canaà and Gatti back to the car park.",
+        "sources": [
+          {
+            "label": "Ente di gestione del Parco paleontologico astigiano, Gran giro del Parco di Rocchetta Tanaro (itinerary notes and GPX, astipaleontologico.it)",
+            "url": "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/",
+            "authority": "Ente di gestione del Parco paleontologico astigiano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo on the loop, in the oak woods or by one of the streams (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "The Gran Giro of the Parco naturale di Rocchetta Tanaro, as the Ente di gestione del Parco paleontologico astigiano publishes it (itinerary notes and GPX on astipaleontologico.it, no figures); the stored line follows the park’s GPX on OSM ways, with figures measured by ORMA (7.2 km, 109 m of climb, 2:05).",
+        routeNumbers: "From the Sant’Emiliano car park down through the oak woods to the Rio Barengo, up past the Cascina Rapetti, down across the Rio Roncinaggio to the Area Bigatti and back past the Fonte Canaà to the car park: the Gran Giro of the Rocchetta Tanaro park, as the Ente di gestione del Parco paleontologico astigiano draws it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the park’s line: 7.2 km, 109 m up and down, about 2:05 (EU-DEM 25 m, DIN 33466); between about 110 m and 220 m. The park publishes no figures for this round."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione del Parco paleontologico astigiano, “Gran giro del Parco di Rocchetta Tanaro” (astipaleontologico.it, with GPX)",
+          "The managing body, the Ente di gestione del Parco paleontologico astigiano, allows dogs of any breed in its protected areas only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza, purché al guinzaglio”). Most of the line is in the Parco naturale di Rocchetta Tanaro and the ZSC IT1170001 (Regione Piemonte WFS, checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the Rocchetta Tanaro natural park, where dogs are allowed only on a lead","About 1.6 km is on quiet country lanes, part of it asphalt: keep your dog close for the odd car","The forest tracks in the stream valleys are muddy after rain: watch your dog’s footing"],
+      terrainType: "Forest tracks, white roads and quiet lanes",
+      shadeDescription: "Mostly in the oak woods of the park; the ridge lanes are more open.",
+      terrainDescription: "The longest walking round of the small natural park of Rocchetta Tanaro, a patch of old oak forest in the Monferrato hills above the Tanaro. The park describes it as a nature and forest walk on white roads, forest tracks and a quiet asphalt lane, with some long climbs from the stream valleys to the ridges: down to the Rio Barengo and the Rio Roncinaggio, past the Area Bigatti with its pond and the Fonte Canaà spring.",
+      waterDescription: "There is a drinking fountain at the Sant’Emiliano car park and the Fonte Canaà spring on the way; the streams are often low in summer. Bring water for your dog.",
+      dogNotes: "Most of the walk is in the Rocchetta Tanaro natural park, whose managing body allows dogs only on a lead: keep your dog on a lead for the whole walk.",
+      tips: "Start at the Sant’Emiliano car park: 7.2 km and about 110 m of climb, about 2 hours, as measured by ORMA. Good in every season; the woods are cool in summer and colourful in autumn.",
+      sourceLinks: [
+        { label: "Parco Paleontologico Astigiano: Gran giro del Parco di Rocchetta Tanaro", url: "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/" },
+        { label: "Parco Paleontologico Astigiano, Come comportarsi nel Parco (dogs only on a lead)", url: "https://www.astipaleontologico.it/aree-protette/come-comportarsi-nel-parco/" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.857181, lng: 8.318065, label: "The Sant’Emiliano car park in the Rocchetta Tanaro park, the published access point" },
+      desc: "The long round of the Rocchetta Tanaro natural park in the Monferrato hills, through old oak woods down to two stream valleys and back up to the ridges, past the Area Bigatti pond and the Fonte Canaà spring. 7.2 km, measured by ORMA."
+    },
+    'piedmont-asti-vs-trevescovi': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Ente di gestione del Parco paleontologico astigiano on its own website: “Anello Tre Vescovi – Lago Valtiverno”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Vaglio Serra and Incisa Scapaccino. Part of the line (about 40%) is in the Riserva naturale della Val Sarmassa (Regione Piemonte WFS), run by the Ente di gestione del Parco paleontologico astigiano: dogs only on a lead; outside it the national rule. No Natura 2000 site on the line. Roads: no tertiary or bigger road; about 380 m of unclassified lane (10%), the rest white road, track and path. OSM: no T2. The park publishes the line as GPX only, with no figures: 3.9 km, 87 m and 1:12 are measured by ORMA on its line (EU-DEM 25 m, DIN 33466). The park’s own warning about the descent above Lago Valtiverno in rain is a caution line. No month list: season from the snow estimate (low hills). No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tre Vescovi – Crova oak wood – Lago Valtiverno (Vaglio Serra and Incisa Scapaccino, Monferrato Astigiano)",
+      distance: 3.9,
+      elevation: 87,
+      hours: '1.2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Tre Vescovi car park, as the park draws it in its GPX. The park gives no figures: 3.9 km, 87 m of climb and about 1 h 10 are measured by ORMA on its line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive to the Tre Vescovi car park and rest area on the hill road between Vaglio Serra and Incisa Scapaccino, the access point the park gives for the Val Sarmassa reserve. There is also a car park at Lago Valtiverno, the other access point, on the loop.",
+        "sequence": "From the Tre Vescovi rest area follow the park’s loop on white roads and forest tracks into the tall oak wood of the Crova. Out of the wood the way opens onto vineyards, with views over the nearby hills as far as the Langhe. Then it drops to the little Lago Valtiverno: take the descent above the lake carefully when it is wet, as the park warns. From the lake the loop climbs back on tracks and a short quiet lane to the Tre Vescovi car park.",
+        "switches": "From the Tre Vescovi rest area into the Crova oak wood; out past the vineyards with the view to the Langhe; down, carefully when wet, to Lago Valtiverno; back up to the Tre Vescovi car park.",
+        "sources": [
+          {
+            "label": "Ente di gestione del Parco paleontologico astigiano, Anello Tre Vescovi – Lago Valtiverno (itinerary notes and GPX, astipaleontologico.it)",
+            "url": "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/",
+            "authority": "Ente di gestione del Parco paleontologico astigiano",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo on the loop, in the Crova oak wood or at Lago Valtiverno): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "The Tre Vescovi – Lago Valtiverno loop in the Riserva naturale della Val Sarmassa, as the Ente di gestione del Parco paleontologico astigiano publishes it (itinerary notes and GPX on astipaleontologico.it, no figures); the stored line follows the park’s GPX on OSM ways, with figures measured by ORMA (3.9 km, 87 m of climb, 1:12).",
+        routeNumbers: "From the Tre Vescovi car park through the Crova oak wood and past the vineyards, down to Lago Valtiverno and back up to the car park: the Tre Vescovi – Lago Valtiverno loop of the Val Sarmassa reserve, as the Ente di gestione del Parco paleontologico astigiano draws it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the park’s line: 3.9 km, 87 m up and down, about 1:12 (EU-DEM 25 m, DIN 33466); between about 160 m and 250 m. The park publishes no figures for this loop."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ente di gestione del Parco paleontologico astigiano, “Anello Tre Vescovi – Lago Valtiverno” (astipaleontologico.it, with GPX)",
+          "The managing body, the Ente di gestione del Parco paleontologico astigiano, allows dogs of any breed in its protected areas only on a lead (“E’ consentita l’introduzione di cani di qualsiasi razza, purché al guinzaglio”). Part of the line is in the Riserva naturale della Val Sarmassa, run by the same body; no Natura 2000 site (Regione Piemonte WFS, checked 14 Dec 2026)",
+          "No dog rule found online for the Comune di Vaglio Serra and the Comune di Incisa Scapaccino, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in the Val Sarmassa nature reserve, where dogs are allowed only on a lead","The descent above Lago Valtiverno is slippery in rain: the park asks walkers to take it carefully, so keep your dog close there","Keep your dog out of the vineyards, which are private and sometimes sprayed"],
+      terrainType: "White roads, forest tracks and path",
+      shadeDescription: "Shade in the Crova oak wood and near the lake; the stretches past the vineyards are open.",
+      terrainDescription: "A short loop in the Val Sarmassa nature reserve, part of the Parco paleontologico astigiano, in hills where fossil shells of an ancient sea still come out of the sand. White roads and forest tracks lead through the Crova, a wood of tall oaks, and out past vineyards with long views over the Monferrato as far as the Langhe, then down to the little Lago Valtiverno among the trees.",
+      waterDescription: "There is no water point on the loop; the lake is not a place for your dog to swim. Bring water and a bowl.",
+      dogNotes: "Part of the walk is in the Val Sarmassa nature reserve, whose managing body allows dogs only on a lead; outside it the national rule applies: keep your dog on a lead for the whole walk and carry a muzzle.",
+      tips: "Start at the Tre Vescovi car park: 3.9 km and under 100 m of climb, a little over an hour, as measured by ORMA. Good in every season; after rain, take the descent to the lake slowly.",
+      sourceLinks: [
+        { label: "Parco Paleontologico Astigiano: Anello Tre Vescovi – Lago Valtiverno", url: "https://www.astipaleontologico.it/aree-protette/itinerari-alla-scoperta-del-parco-paleontologico/" },
+        { label: "Parco Paleontologico Astigiano, Come comportarsi nel Parco (dogs only on a lead)", url: "https://www.astipaleontologico.it/aree-protette/come-comportarsi-nel-parco/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, protected areas and Natura 2000 layers (WFS)", url: "https://geomap.reteunitaria.piemonte.it/ws/gsareprot/rp-01/areeprotwfs/wfs_gsareprot_1?service=WFS&version=1.1.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.813948, lng: 8.344748, label: "The Tre Vescovi car park and rest area, the published access point" },
+      desc: "A short loop in the Val Sarmassa nature reserve in the Monferrato hills, through the tall oaks of the Crova and past vineyards with views to the Langhe, down to the little Lago Valtiverno and back. 3.9 km, measured by ORMA."
+    },
+    'oa-802918288': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail photo-held walks, Piedmont and Aosta batch 2 (holds-piedmont-aosta-2); route-map picture, owner 10 December).
+      // the Consorzio turistico Gressoney Monterosa on Outdooractive: “Valle dei Principi”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the board gives the route one way only.
+      // Commune: Gressoney-Saint-Jean (no commune dog rule found online: national rule and regional law 37/2010). No park, reserve or Natura 2000 site on the line (Ministero dell’Ambiente PCN layer, checked 14 Dec 2026). Roads: none; path all the way (paths 11 and 11B; part of it is also the Via Alpina). OSM sac_scale: the whole line T2 (mountain_hiking): caution line. Two sets of figures: the header (3.4 km, 745 m, 2:15 h) matches the drawn line (3.37 km one way); the description’s 3,776 m, 703 m and 2 h 10 (the register’s figures for path 11B alone) are quoted and treated as the other set (owner rule of 2 Dec 2026). Published one way with no return: built there and back on the same path (6.8 km, 745 m up and down; time measured, EU-DEM 25 m, DIN 33466: 4:40). Board months June to October. Publisher Consorzio turistico Gressoney Monterosa, OA verified partner. No photo on the walk yet: published with its ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gressoney-Saint-Jean – path 11 – path 11B – Alpe Putzie – Skearpie – Valle dei Principi (Valle di Gressoney)",
+      distance: 6.8,
+      elevation: 745,
+      hours: '4.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Consorzio turistico Gressoney Monterosa publishes this walk one way on Outdooractive, up from Gressoney-Saint-Jean to the Valle dei Principi (3.4 km, 745 m up, 2:15 h), and gives no return. ORMA walks it there and back on the same path: 6.8 km with 745 m up and 745 m down. The time, about 4 h 40, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Take the A5 to the Pont-Saint-Martin exit and the regional road SR 44 up the valley to Gressoney-Saint-Jean; the walk starts at the junction for the Castel Savoia. Vita buses from Pont-Saint-Martin station serve Gressoney.",
+        "sequence": "At the junction for the Castel Savoia turn right, pass beside the houses and take the path that climbs into the wood. It climbs steeply in a few hairpins to a crossroads: here take path 11B on the right, leaving on the left path 11, which goes to the Colle Valdobbia. Still steep, path 11B climbs the slope to another junction; keep left this time and soon reach the Alpe Putzie. Follow a spur up to the summer farms of Skearpie Inferiore and, a little later, Skearpie Superiore. Over a rise you come out into the lovely clearing of the Valle dei Principi, where the waymarks end. Come back the same way.",
+        "switches": "Right at the Castel Savoia junction, past the houses onto the path into the wood; up the hairpins to the crossroads, then right on path 11B (path 11 to the Colle Valdobbia goes left); left at the next junction to the Alpe Putzie; up the spur by Skearpie Inferiore and Superiore; over the rise into the Valle dei Principi; back the same way.",
+        "sources": [
+          {
+            "label": "Consorzio turistico Gressoney Monterosa, Valle dei Principi (route description)",
+            "url": "https://www.outdooractive.com/it/r/802918288",
+            "authority": "Consorzio turistico Gressoney Monterosa",
+            "tag": "tourist office",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (an in-season photo on path 11B or of the Valle dei Principi clearing): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from The junction for the Castel Savoia on the regional road, Gressoney-Saint-Jean, as the Consorzio turistico Gressoney Monterosa on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Castel Savoia junction in Gressoney-Saint-Jean up path 11 to the crossroads, then path 11B by the Alpe Putzie and the Skearpie farms to the Valle dei Principi, and back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.4 km, 745 m up, 2:15 h (Consorzio turistico Gressoney Monterosa on Outdooractive; the description also gives path 11B’s register figures, 3,776 m, 703 m and 2 h 10). There and back on the same path: 6.8 km, 745 m up and 745 m down, from 1,549 m to 2,293 m; about 4 h 40 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times it one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Consorzio turistico Gressoney Monterosa, Valle dei Principi (its Outdooractive tour)",
+          "No dog rule found online for the Comune di Gressoney-Saint-Jean, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "Ministero dell’Ambiente PCN layer (Natura 2000 SIC/ZSC/ZPS): no Natura 2000 site on the line; no park or reserve (checked 14 Dec 2026)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole walk is a mountain path (T2), steep for most of the climb, as the board says: take it slowly with your dog, especially coming down","The waymarks end in the Valle dei Principi: turn back there","Cows may graze the Putzie and Skearpie farms in summer: keep your dog on a short lead near them"],
+      terrainType: "Steep mountain path",
+      shadeDescription: "Shade in the wood on the lower half of the climb; from the Alpe Putzie up the spur and the clearing are open.",
+      terrainDescription: "A steep climb on the west side of the Valle di Gressoney, from Gressoney-Saint-Jean through the forest on path 11 and then path 11B, past the summer farms of Putzie and Skearpie, to the Valle dei Principi: a hidden high clearing at about 2,150 m, open and quiet, where the waymarking ends. From there the Alpe Bronne can be reached higher up, but this walk turns back.",
+      waterDescription: "There is no water point or hut on the way: carry water for you and your dog. Gressoney-Saint-Jean has shops and bars at the start.",
+      dogNotes: "Gressoney-Saint-Jean publishes no dog rule of its own online, so the national rule applies, and the Valle d’Aosta regional law asks for a lead in places open to the public: keep your dog on a lead and carry a muzzle. Keep it close near grazing cattle at the farms.",
+      tips: "Start at the Castel Savoia junction in Gressoney-Saint-Jean: 6.8 km there and back and 745 m up, about 4¾ hours measured by ORMA. Go between June and October, as the board recommends, and keep some energy for the steep way down.",
+      sourceLinks: [
+        { label: "Consorzio turistico Gressoney Monterosa, Valle dei Principi", url: "https://www.outdooractive.com/it/r/802918288" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.772555, lng: 7.835235, label: "The junction for the Castel Savoia on the regional road, Gressoney-Saint-Jean, the published start" },
+      desc: "A steep climb from Gressoney-Saint-Jean on paths 11 and 11B, past the summer farms of Putzie and Skearpie, to the Valle dei Principi, a quiet high clearing, and back the same way. The board lists 3.4 km and 745 m up one way."
     }
   };
 

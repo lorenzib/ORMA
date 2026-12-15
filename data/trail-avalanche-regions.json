@@ -1396,6 +1396,13 @@
       ],
       "highPoint": 506
     },
+    "canavese-oa-305298442": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1064
+    },
     "canavese-oa-305312972": {
       "regions": [
         "IT-21-TO-03",
@@ -4085,6 +4092,12 @@
       ],
       "highPoint": 2524
     },
+    "oa-802918288": {
+      "regions": [
+        "IT-23-AO-08"
+      ],
+      "highPoint": 2274
+    },
     "oetztal-kleblealm-soelden": {
       "regions": [
         "AT-07-22"
@@ -6308,6 +6321,29 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1248
+    },
+    "piedmont-monviso-aleve-4": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 2054
+    },
+    "piedmont-monviso-ostana": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1510
+    },
+    "piedmont-monviso-pra-fiorito": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 2315
     },
     "piedmont-mottera-le-mulere": {
       "regions": [

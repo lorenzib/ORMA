@@ -3454,6 +3454,30 @@
         "highPoint": 506
       }
     },
+    "canavese-oa-305298442": {
+      "highPoint": 1064,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "CANAVESE VILLAGE, Vico Canavese - Tra pascoli e cave (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/305298442",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "canavese-oa-305312972": {
       "highPoint": 778,
       "recommended": {
@@ -11808,6 +11832,23 @@
         "highPoint": 2524
       }
     },
+    "oa-802918288": {
+      "highPoint": 2274,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Consorzio turistico Gressoney Monterosa, Valle dei Principi (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/802918288",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "oetztal-kleblealm-soelden": {
       "highPoint": 1995,
       "recommended": {
@@ -15343,6 +15384,30 @@
         "highPoint": 1013
       }
     },
+    "piedmont-asti-rt-grangiro": {
+      "highPoint": 221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 221
+      }
+    },
+    "piedmont-asti-vs-trevescovi": {
+      "highPoint": 257,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 257
+      }
+    },
     "piedmont-avale-agro-dentro": {
       "highPoint": 1732,
       "snow": {
@@ -17373,6 +17438,62 @@
         ],
         "likelihood": "possible",
         "highPoint": 1248
+      }
+    },
+    "piedmont-monviso-aleve-4": {
+      "highPoint": 2054,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2054
+      }
+    },
+    "piedmont-monviso-ostana": {
+      "highPoint": 1510,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Ente di gestione delle Aree protette del Monviso, La via dei Morti di Ostana (“Il sentiero può essere percorso tutto l’anno”)",
+          "url": "https://www.parcomonviso.eu/visite/sentieri-ed-escursioni/la-via-dei-morti-di-ostana-san-nicolao-salichard-castel-della-soma",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
+    "piedmont-monviso-pra-fiorito": {
+      "highPoint": 2315,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2315
       }
     },
     "piedmont-mottera-le-mulere": {
