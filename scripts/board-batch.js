@@ -594,10 +594,17 @@ function stepGenerate(spec, root, log) {
   // package that cannot be built is left for the scheduled offline workflow.
   const offlineOptional = process.env.ORMA_OFFLINE_OPTIONAL === '1';
   const missing = [];
+  // On a train (ORMA_OFFLINE_OPTIONAL=1) a walk whose rider already carries its
+  // package keeps it: rebuilding ~900 packages one by one took over 12 hours.
+  let kept = 0;
   for (const w of spec.walks) {
+    if (offlineOptional && fs.existsSync(path.join(root, 'offline', 'packages', w.id, 'manifest.json'))) { kept++; continue; }
+    // ORMA_OFFLINE_SKIP=1: build none here; the scheduled offline workflow adds the rest.
+    if (offlineOptional && process.env.ORMA_OFFLINE_SKIP === '1') { missing.push(w.id); continue; }
     const res = run(root, process.execPath, ['scripts/build-offline-packages.js', `--trail=${w.id}`], { quiet: true, allowFail: offlineOptional });
     if (!res.ok) missing.push(w.id);
   }
+  if (kept) { log(`[board-batch] generate: kept ${kept} offline package(s) the riders built`); run(root, process.execPath, ['scripts/build-offline-packages.js', '--registry'], { quiet: true }); }
   if (missing.length) log(`[board-batch] generate: ${missing.length} offline package(s) left for the scheduled offline workflow: ${missing.join(', ')}`);
   run(root, 'npm', ['run', '-s', 'generate:artifacts'], { env: offline, quiet: true });
   run(root, 'npm', ['run', '-s', 'build:trail-page-bundle'], { quiet: true });

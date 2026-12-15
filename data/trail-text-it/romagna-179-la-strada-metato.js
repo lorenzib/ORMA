@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at La Strada: 3.4 km down the forest tracks to the 169 junction, then back up the same way, about 2 h 45 in all, measured by ORMA. The climb comes at the end.": "Parti da La Strada: 3,4 km in discesa sulle piste forestali fino al bivio con il 169, poi risali per la stessa via, circa 2 h 45 in tutto, misurate da ORMA. La salita è alla fine.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "The way out is downhill and the way back climbs about 320 m: keep some energy for the return": "L’andata è in discesa e il ritorno sale di circa 320 m: tieni energie per il rientro",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The hamlet of La Strada in the hills above Bagno di Romagna, where path 179 starts": "La frazione di La Strada sulle colline sopra Bagno di Romagna, dove parte il sentiero 179",
   "Route map of From La Strada along path 179 past Poggio Castellaccio down the forest tracks to Metato: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Strada a Metato per Poggio Castellaccio, sentiero 179: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
