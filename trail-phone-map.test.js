@@ -92,8 +92,11 @@ describe('one column of icons on the map; map type on the full-screen map only',
     expect(page).toContain("detailsBtn.setAttribute('aria-pressed', 'true');");
     expect(page).toContain("tx('Water, huts and food')");
     expect(page).toContain("const DETAIL_GROUPS = ['fountains', 'huts', 'food'];");
-    expect(page).toContain('DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });');
-    expect(page).toContain('const poiStates = { fountains: true, huts: true, food: true, places: false };');
+    expect(page).toContain('applyDetails = on => DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });');
+    // In the column before the map is ready; a tap then is kept.
+    expect(page).toContain('if(applyDetails) applyDetails(on);');
+    expect(page).toContain("const detailsOn = !detailsBtn || detailsBtn.getAttribute('aria-pressed') === 'true';");
+    expect(page).toContain('const poiStates = { fountains: detailsOn, huts: detailsOn, food: detailsOn, places: false };');
     expect(read('detail-pois.js')).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food']);");
     // An icon with its name for screen readers and as a tooltip.
     expect(page).toContain("detailsBtn.setAttribute('aria-label', tx('Water, huts and food'));");

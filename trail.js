@@ -2264,6 +2264,32 @@ function renderTrail(t){
       if(expandBtn) expandBtn.title = tx('Expand map');
       if(reportBtn) reportBtn.title = tx('Report a hazard');
     }
+    // The middle icon: water, huts and food together, on or off. Filled
+    // when on; nothing opens. Its name is for screen readers and the
+    // tooltip. It is in the column from the start, so the column never
+    // changes shape; a tap before the map is ready is kept.
+    const DETAIL_GROUPS = ['fountains', 'huts', 'food'];
+    let applyDetails = null;
+    let detailsBtn = null;
+    if(mapTools){
+      detailsBtn = document.createElement('button');
+      detailsBtn.type = 'button';
+      detailsBtn.id = 'mapDetailsBtn';
+      detailsBtn.className = 'map-details-btn on';
+      detailsBtn.setAttribute('aria-pressed', 'true');
+      detailsBtn.setAttribute('aria-label', tx('Water, huts and food'));
+      detailsBtn.title = tx('Water, huts and food');
+      detailsBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+      detailsBtn.addEventListener('click', () => {
+        const on = detailsBtn.getAttribute('aria-pressed') !== 'true';
+        detailsBtn.classList.toggle('on', on);
+        detailsBtn.setAttribute('aria-pressed', String(on));
+        if(applyDetails) applyDetails(on);
+        if(window.ORMAPlaceAlongLabels) map.once('idle', window.ORMAPlaceAlongLabels);
+      });
+      if(reportBtn && reportBtn.parentNode === mapTools) mapTools.insertBefore(detailsBtn, reportBtn);
+      else mapTools.appendChild(detailsBtn);
+    }
     // Bottom left stays empty on the small map, so the start is never
     // covered. The full-screen map has the map type (Map | Satellite | 3D)
     // there and, on a phone, an Elevation button over it.
@@ -2432,7 +2458,8 @@ function renderTrail(t){
       // the start (owner, 15 Dec 2026, option L). Sights, lifts, contour
       // lines and the other walks nearby have no switch here. Mirrors
       // DEFAULT_VISIBLE_GROUPS in detail-pois.js.
-      const poiStates = { fountains: true, huts: true, food: true, places: false };
+      const detailsOn = !detailsBtn || detailsBtn.getAttribute('aria-pressed') === 'true';
+      const poiStates = { fountains: detailsOn, huts: detailsOn, food: detailsOn, places: false };
       const amenityMarkers = [];       // { marker, group } for curated fallbacks
       if(window.DoloPawsIcons) await window.DoloPawsIcons.registerMapImages(map);
       addTerrainSource(map);
@@ -2471,29 +2498,8 @@ function renderTrail(t){
           item.marker.getElement().style.display = visible ? '' : 'none';
         });
       }
-      // One toggle for the three, the middle icon of the column: filled
-      // when on. Nothing opens. Its name is for screen readers and the
-      // tooltip.
-      if(mapTools){
-        const DETAIL_GROUPS = ['fountains', 'huts', 'food'];
-        const detailsBtn = document.createElement('button');
-        detailsBtn.type = 'button';
-        detailsBtn.id = 'mapDetailsBtn';
-        detailsBtn.className = 'map-details-btn on';
-        detailsBtn.setAttribute('aria-pressed', 'true');
-        detailsBtn.setAttribute('aria-label', tx('Water, huts and food'));
-        detailsBtn.title = tx('Water, huts and food');
-        detailsBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
-        detailsBtn.addEventListener('click', () => {
-          const on = detailsBtn.getAttribute('aria-pressed') !== 'true';
-          detailsBtn.classList.toggle('on', on);
-          detailsBtn.setAttribute('aria-pressed', String(on));
-          DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });
-          if(window.ORMAPlaceAlongLabels) map.once('idle', window.ORMAPlaceAlongLabels);
-        });
-        if(reportBtn && reportBtn.parentNode === mapTools) mapTools.insertBefore(detailsBtn, reportBtn);
-        else mapTools.appendChild(detailsBtn);
-      }
+      // The middle icon of the column now reaches the layers.
+      applyDetails = on => DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });
 
       // No veterinary layer. It showed whatever OpenStreetMap happened to have
       // mapped within a wide radius, and across this catalogue that is thin

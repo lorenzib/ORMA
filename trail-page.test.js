@@ -922,7 +922,7 @@ describe('trail page map controls', () => {
     expect(document.getElementById('mobileMapHikeSlot')).not.toBeNull();
     expect(document.getElementById('routePointToggle')).toBeNull();
     // Water, huts and food start on together, behind one button (15 Dec 2026).
-    expect(trail).toContain('const poiStates = { fountains: true, huts: true, food: true, places: false }');
+    expect(trail).toContain('const poiStates = { fountains: detailsOn, huts: detailsOn, food: detailsOn, places: false }');
     expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food'])");
     // Collision handling on the POI symbols: ~40 identical pins over a 7.5 km
     // route made the route the least visible thing on the map.
