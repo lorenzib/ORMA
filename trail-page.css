@@ -1827,3 +1827,13 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   html .td2 .td2-hero .td2-hero-copy>#trailFacts{margin:10px 0 0;padding:7px 0;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;}
   html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden])~#trailFacts{margin-top:0;border-top:0;border-radius:0 0 14px 14px;}
 }
+
+/* ---- Guests: no heart and no Save on the trail page (owner, 15 Dec 2026) ----
+   trail.js sets html.td-guest while nobody is signed in. Out of season the
+   row is then Directions and More (Record is in More, as for a member). */
+html.td-guest .td2 #detailSaveBtn,
+html.td-guest .td2 #tdSaveForSeason,
+html.td-guest [data-recommendation-save]{display:none!important;}
+@media(max-width:700px){
+  html.td-guest.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn svg{display:inline;}
+}

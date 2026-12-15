@@ -100,6 +100,28 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     expect(block).toContain('.td2-hero-copy>.td2-tags:not(:has(> :not([hidden]):not(.is-empty))){display:none;}');
   });
 
+  test('a guest has no heart and no Save on the trail page; a member keeps them', () => {
+    // Owner, 15 Dec 2026: "hide the heart buttons for guests".
+    const trailJs = read('trail.js');
+    const css = read('trail-page.css');
+    expect(trailJs).toContain("const setGuestSave = member => document.documentElement.classList.toggle('td-guest', !member);");
+    // The account's answer decides; before it, the last sign-in's summary.
+    expect(trailJs).toContain("window.addEventListener('dolopaws-auth-changed', e => { setGuestSave(!!e.detail.user); handleSaveAuth(e.detail.user); });");
+    expect(trailJs).toContain('setGuestSave(!!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) || memberBefore());');
+    expect(trailJs).toContain("localStorage.getItem('dolopaws-profile-summary')");
+    // The heart by the name, the out-of-season Save and the score card's Save.
+    expect(css).toContain('html.td-guest .td2 #detailSaveBtn,\nhtml.td-guest .td2 #tdSaveForSeason,\nhtml.td-guest [data-recommendation-save]{display:none!important;}');
+    // Nothing hides them without the guest class: a member is unchanged.
+    expect(css).not.toMatch(/(^|\n)(?!html\.td-guest)[^\n{]*#tdSaveForSeason\{display:none/);
+    // A guest's earlier hearts on this phone are left alone.
+    expect(trailJs).toContain('paintSaveBtn(guestSaved.has(t.id));');
+    // Behaviour: the class follows the account.
+    const html = { classList: { set: new Set(), toggle(name, on){ on ? this.set.add(name) : this.set.delete(name); } } };
+    const setGuestSave = member => html.classList.toggle('td-guest', !member);
+    setGuestSave(false); expect(html.classList.set.has('td-guest')).toBe(true);
+    setGuestSave(true); expect(html.classList.set.has('td-guest')).toBe(false);
+  });
+
   test('the app map leaves room for the walk facts above the Directions / Record bar', () => {
     expect(appCss).toContain('html.orma-app body .td2.app-trail-map #trailMapBox{height:clamp(260px,calc(100dvh - var(--app-tab) - 64px - var(--app-trail-copy,266px)),calc(520px + env(safe-area-inset-top,0px)));');
     expect(appTrail).toContain("const facts = document.getElementById('trailFacts');");

@@ -3082,6 +3082,19 @@ function renderTrail(t){
     saveBtn.title = saveLabel;
     saveBtn.classList.toggle('saved', isFav);
   }
+  // Guests have no Saved (owner, 10 Dec 2026) and so no way to save from this
+  // page either (owner, 15 Dec: "hide the heart buttons for guests"): the
+  // heart by the name, the out-of-season Save button and the score card's
+  // "Save trail" are hidden by html.td-guest (trail-page.css). What a guest
+  // saved earlier on this phone (guest-favorites.js) is left alone.
+  // Until the account answers, the summary the last sign-in left behind
+  // decides, so a member's heart does not blink out while the page loads.
+  function memberBefore(){
+    const live = window.DoloPawsAuth && window.DoloPawsAuth.profileSummary;
+    if(live !== undefined) return !!(live && typeof live === 'object');
+    try { return !!localStorage.getItem('dolopaws-profile-summary'); } catch(e){ return false; }
+  }
+  const setGuestSave = member => document.documentElement.classList.toggle('td-guest', !member);
   async function handleSaveAuth(user){
     if(!user || !window.DoloPawsAuth){
       // A guest's heart saves on this phone at once (guest-favorites.js);
@@ -3130,7 +3143,8 @@ function renderTrail(t){
       saveBtn.disabled = false;
     };
   }
-  window.addEventListener('dolopaws-auth-changed', e => handleSaveAuth(e.detail.user));
+  window.addEventListener('dolopaws-auth-changed', e => { setGuestSave(!!e.detail.user); handleSaveAuth(e.detail.user); });
+  setGuestSave(!!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser) || memberBefore());
   if(window.DoloPawsAuth) handleSaveAuth(window.DoloPawsAuth.currentUser);
 
   // GPX export is intentionally account-gated. The file contains the ordered
