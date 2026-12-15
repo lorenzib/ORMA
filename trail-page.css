@@ -1720,6 +1720,9 @@ body.map-fs-open #authModal{z-index:320;}
   /* Walks nearby is a switch in the layers sheet, not a chip on the map. */
   .td2 .trail-map-box .map-nearby-btn{display:none!important;}
 
+  /* The map type switch lives in the layers sheet; until the map has loaded
+     and moved it there, it is not shown on the map. */
+  .td2 .trail-map-box>.td-layer-switch{display:none;}
   /* The layers sheet. */
   .td2 .trail-map-box .map-panel.map-panel--sheet{top:auto!important;left:0;right:0;bottom:0;z-index:14;box-sizing:border-box;width:auto;max-width:none;min-width:0;max-height:calc(100% - 8px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;flex-wrap:nowrap;gap:0;padding:16px 18px calc(10px + env(safe-area-inset-bottom));border:0;border-radius:18px 18px 0 0;background:#fff;box-shadow:0 -6px 24px rgba(20,30,24,.22);}
   .td2 .map-panel--sheet .map-sheet-h{display:block;margin:0 0 8px;color:#6B786F;font:700 11.5px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;}

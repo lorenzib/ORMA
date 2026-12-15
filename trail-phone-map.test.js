@@ -54,6 +54,8 @@ describe('the phone trail map: one layers sheet', () => {
     expect(page).toContain("layersPanel.classList.add('map-panel--sheet');");
     expect(page).toContain("layersPanel.insertBefore(typeSwitch, layersPanel.firstChild);");
     expect(page).toContain("heading(tx('Map type'))");
+    // While the map is still loading the switch is not left on the map.
+    expect(phoneCss).toContain('.td2 .trail-map-box>.td-layer-switch{display:none;}');
     expect(page).toContain("heading(tx('Show on the map'))");
   });
 
