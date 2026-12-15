@@ -21171,6 +21171,11 @@ function renderTrail(t){
       });
       typeWrap.addEventListener('click', event => event.stopPropagation());
       document.addEventListener('click', () => setTypeOpen(false));
+      document.addEventListener('keydown', event => {
+        if(event.key !== 'Escape' || layerSwitch.hidden) return;
+        setTypeOpen(false);
+        typeBtn.focus();
+      });
       // After a choice: the button says the new map, and the choices close.
       layerSwitch.addEventListener('click', event => {
         if(!event.target.closest('button')) return;
@@ -21829,7 +21834,13 @@ function renderTrail(t){
         // hazard, map style) cover about 170 px on a phone: the first view
         // keeps the walk above them, not hidden behind them (10 Dec 2026).
         const narrowMap = map.getContainer().clientWidth < 600;
-        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: 180, left: 40 } : 60, maxZoom: 17 });
+        // The map is taller than the box that shows it on a phone, so part of
+        // the bottom padding is out of sight: count that part, then leave
+        // room for the two corner buttons, so the start of the walk never
+        // sits under the map type button (15 Dec 2026).
+        const mapFrame = map.getContainer().closest('.trail-map-box');
+        const outOfSight = mapFrame ? Math.max(0, map.getContainer().clientHeight - mapFrame.clientHeight) : 0;
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 76), left: 40 } : 60, maxZoom: 17 });
 
         setupElevationProfile(map, t);
         addAlongTheWayMarks(map, t, firstLabelId);

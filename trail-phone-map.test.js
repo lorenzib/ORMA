@@ -141,4 +141,10 @@ describe('the phone trail map: fewer buttons', () => {
     expect(general).not.toContain('.along-mark-label{display:none');
     expect(page).toContain("window.matchMedia('(max-width:700px)').matches");
   });
+
+  test('Escape closes the map type choices, and the first view keeps the start clear of the corner buttons', () => {
+    const js = read('trail.js');
+    expect(js).toContain("if(event.key !== 'Escape' || layerSwitch.hidden) return;");
+    expect(js).toContain('bottom: Math.max(180, outOfSight + 76)');
+  });
 });
