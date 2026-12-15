@@ -57,11 +57,9 @@ describe('the simpler trail page', () => {
     expect(trail).toContain("saveBtn.setAttribute('aria-pressed', String(!!isFav));");
   });
 
-  test('Layers stays an icon when opened and closed', () => {
-    expect(html).toContain('class="map-btn map-btn--icon"');
-    expect(trail).not.toContain("tx('Close') + ' ✕'");
-    // A phone's full-screen map has a close button just above, so there the
-    // layers button keeps its icon and shows as pressed (15 Dec 2026).
-    expect(trail).toContain('layersBtn.innerHTML = open && !isPhoneMap() ? closeIcon : layersIcon;');
+  test('no Layers button on the map: the choices are chips in the row under it', () => {
+    // Owner, 15 Dec 2026 ("F, row under map").
+    expect(html).not.toContain('id="detailLayersBtn"');
+    expect(trail).toContain("Array.from(layersPanel.querySelectorAll('.map-chip')).forEach(chip => chipHome.appendChild(chip));");
   });
 });

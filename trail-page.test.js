@@ -190,11 +190,13 @@ describe('trail page map controls', () => {
     expect(hikeMode).toContain("<small>/km</small>");
   });
 
-  test('uses the main-map Layers pattern and removes the redundant map key', () => {
+  test('keeps a chip for every map layer and removes the redundant map key', () => {
     const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
     expect(document.querySelector('.map-key--bar')).toBeNull();
-    expect(document.getElementById('detailLayersBtn')).not.toBeNull();
+    // No Layers button since 15 Dec 2026: trail.js moves these chips into
+    // the row under the map.
+    expect(document.getElementById('detailLayersBtn')).toBeNull();
     const panel = document.getElementById('detailLayersPanel');
     expect(panel).not.toBeNull();
     // Every POI group that is hidden by default has its own chip: things

@@ -1,7 +1,8 @@
 /**
  * The calmer phone map (owner, 15 Dec 2026, "Option A, list"): numbered marks
- * instead of labels, one layers sheet, a list card on the full-screen map,
- * water only near the route, and fewer buttons. A computer keeps its map.
+ * instead of labels, a list card on the full-screen map, water only near
+ * the route, and fewer buttons. Map type and what to show are one row under
+ * the map on every screen (owner, 15 Dec 2026, "F, row under map").
  * @jest-environment node
  */
 const fs = require('fs');
@@ -49,38 +50,66 @@ describe('the phone trail map: numbered marks and a list', () => {
   });
 });
 
-describe('the phone trail map: one layers sheet', () => {
-  test('the layers panel is a titled list of switches on every screen', () => {
-    expect(page).toContain("layersPanel.classList.add('map-panel--sheet');");
-    expect(page).toContain("sheetHeading.textContent = tx('Show on the map');");
-    // The switch rows are styled outside the phone block: a computer has them too.
-    const general = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
-    expect(general).toContain('.td2 .map-panel--sheet .map-chip::after{');
-    expect(general).toContain('.td2 .trail-map-box .map-panel.map-panel--sheet{top:12px;left:66px;z-index:14;');
-    // A computer keeps every row it had; only a phone trims the list.
+describe('map type and what to show: one row under the map', () => {
+  const general = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
+
+  test('the row sits directly under the map and holds the map type switch, then the chips', () => {
+    expect(page).toContain("mapRow.id = 'mapRow';");
+    expect(page).toContain("mapBox.insertAdjacentElement('afterend', mapRow);");
+    expect(page).toContain('if(typeHome) typeHome.insertBefore(layerSwitch, typeHome.firstChild);');
+    expect(page).toContain("Array.from(layersPanel.querySelectorAll('.map-chip')).forEach(chip => chipHome.appendChild(chip));");
+    // The switch is tapped directly and the one showing is filled.
+    expect(general).toContain('.td2 .map-row .td-layer-switch button.on,.td2 .map-row .td-layer-switch button[aria-pressed="true"]{background:#3D5445;color:#fff;}');
+    // Chips are real toggle buttons and show their state.
+    expect(read('trail.html')).toContain('<button id="fountainsToggle" type="button" class="map-chip on" aria-pressed="true"');
+    expect(general).toContain('.td2 .map-row .map-chip.on,.td2 .map-row .map-chip[aria-pressed="true"]{border-color:#A9C6AE;background:#E3EEE4;color:#2F4A38;}');
+  });
+
+  test('nothing for map type or layers is left on the map, and nothing of the sheet or the corner menu is left in the code', () => {
+    expect(page).toContain('layersPanel.remove();');
+    expect(page).toContain('if(layersBtn) layersBtn.remove();');
+    expect(general).toContain('.td2 .trail-map-box :is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}');
+    for(const gone of ['mapTypeBtn', 'map-type-menu', 'map-panel--sheet', 'map-sheet-h', 'setTypeOpen']){
+      expect(page).not.toContain(gone);
+      expect(css).not.toContain(gone);
+    }
+    expect(css).not.toContain('.map-type{');
+  });
+
+  test('a computer keeps all eight choices in the row; only a phone trims and shortens them', () => {
     expect(general).not.toContain('#routesToggle');
-  });
-
-  test('map type is one small button, bottom left, that opens the three choices', () => {
-    expect(page).toContain("typeBtn.id = 'mapTypeBtn';");
-    expect(page).toContain("layerSwitch.classList.add('map-type-menu');");
-    expect(page).toContain('setTypeOpen(false);');
-    const general = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
-    expect(general).toContain('.td2 .trail-map-box .map-type{position:absolute;left:14px;bottom:14px;');
-    // It is not inside the layers panel any more.
-    expect(page).not.toContain('layersPanel.insertBefore(typeSwitch');
-    // On the full-screen phone map it sits above the marks card.
-    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs .map-type{left:max(12px,env(safe-area-inset-left));bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 10px);}');
-  });
-
-  test('three switches: water near the route (on), walks nearby (off), huts and cafés (off)', () => {
-    expect(page).toContain("label:phoneMap ? tx('Water near the route') : tx('Drinking water')");
-    expect(page).toContain("label:phoneMap ? tx('Huts and cafés') : tx('Huts & shelters'), also:phoneMap ? 'food' : null");
+    expect(general).toContain('.td2 .map-row-scroll{display:flex;flex-wrap:wrap;');
+    expect(phoneCss).toContain('.td2 .map-row :is(#routesToggle,#foodToggle,#placesToggle,#liftsToggle,#contoursToggle){display:none;}');
+    // Short words on the chip, the full name for screen readers.
+    expect(page).toContain("label:phoneMap ? tx('Water') : tx('Drinking water'), full:phoneMap ? tx('Water near the route') : ''");
+    expect(page).toContain("label:phoneMap ? tx('Huts') : tx('Huts & shelters'), full:phoneMap ? tx('Huts and cafés') : '', also:phoneMap ? 'food' : null");
+    expect(page).toContain("setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Walks nearby'), tx('Walks nearby ({n})', { n: nearbyTrails.length }));");
+    expect(page).toContain("if(full && full !== label) button.setAttribute('aria-label', full);");
     expect(page).toContain('const poiStates = { fountains: true, huts: !phoneMap, food: false, places: false };');
-    expect(page).toContain("? tx('Walks nearby ({n})', { n: nearbyTrails.length })");
-    expect(phoneCss).toContain(':is(#routesToggle,#foodToggle,#placesToggle,#liftsToggle,#contoursToggle){display:none;}');
-    const pois = read('detail-pois.js');
-    expect(pois).toContain("new Set(PHONE_MAP ? ['water'] : ['water', 'huts'])");
+    expect(read('detail-pois.js')).toContain("new Set(PHONE_MAP ? ['water'] : ['water', 'huts'])");
+  });
+
+  test('on a phone the row scrolls inside itself, with a fade where there is more', () => {
+    expect(phoneCss).toContain('.td2 .map-row-scroll{flex-wrap:nowrap;overflow-x:auto;');
+    expect(phoneCss).toContain('.td2 .map-row.has-more::after{');
+    expect(page).toContain("mapRow.classList.toggle('has-more',");
+    // Order: the switch, then water, walks nearby, huts.
+    expect(phoneCss).toContain('.td2 .map-row #fountainsToggle{order:1;}');
+    expect(phoneCss).toContain('.td2 .map-row #nearbyToggle{order:2;}');
+    expect(phoneCss).toContain('.td2 .map-row #hutsToggle{order:3;}');
+  });
+
+  test('on the full-screen map the row moves onto the map: above the marks card on a phone, the flag above the row', () => {
+    expect(page).toContain('if(on) mapBox.appendChild(mapRow);');
+    expect(page).toContain("else mapBox.insertAdjacentElement('afterend', mapRow);");
+    expect(general).toContain('.td2 .trail-map-box.map-fs>.map-row{position:absolute;z-index:9;left:14px;right:230px;bottom:14px;}');
+    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs>.map-row{left:0;right:0;bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 2px);}');
+    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 64px);}');
+  });
+
+  test('the photo tile takes the top-left corner', () => {
+    expect(general).toContain('html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}');
+    expect(phoneCss).toContain('html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}');
   });
 
   test('water is only what lies within 150 m of the walk', () => {
@@ -91,11 +120,11 @@ describe('the phone trail map: one layers sheet', () => {
 
   test('nearby walks stay off the phone map until switched on', () => {
     expect(page.match(/visibility: isPhoneMap\(\) \? 'none' : 'visible'/g)).toHaveLength(2);
-    expect(phoneCss).toContain('.td2 .trail-map-box .map-nearby-btn{display:none!important;}');
+    expect(phoneCss).toContain(':is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}');
   });
 
   test('the new wording has Italian', () => {
-    for(const phrase of ['Map type', 'Water near the route', 'Huts and cafés', 'Show on the map', 'Walks nearby ({n})', 'Photo of this walk', 'Close']){
+    for(const phrase of ['Water', 'Huts', 'Walks nearby', 'Water near the route', 'Huts and cafés', 'Show on the map', 'Walks nearby ({n})', 'Photo of this walk', 'Close']){
       expect(italian).toContain(`"${phrase}":`);
     }
   });
@@ -117,7 +146,6 @@ describe('the phone trail map: fewer buttons', () => {
     // marks card on the full-screen map. The app no longer hides it.
     expect(css).toContain('.td2 .map-hazard-report-btn{position:absolute;right:14px;bottom:14px;');
     expect(phoneCss).toContain('.td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:12px;}');
-    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 10px);}');
     expect(phoneCss).not.toMatch(/map-hazard-report-btn\{top:/);
     expect(read('app-shell.css')).not.toContain('#addReportBtn{display:none');
   });
@@ -142,9 +170,7 @@ describe('the phone trail map: fewer buttons', () => {
     expect(page).toContain("window.matchMedia('(max-width:700px)').matches");
   });
 
-  test('Escape closes the map type choices, and the first view keeps the start clear of the corner buttons', () => {
-    const js = read('trail.js');
-    expect(js).toContain("if(event.key !== 'Escape' || layerSwitch.hidden) return;");
-    expect(js).toContain('bottom: Math.max(180, outOfSight + 76)');
+  test('the first phone view counts the part of the map that is out of sight', () => {
+    expect(page).toContain('bottom: Math.max(180, outOfSight + 40)');
   });
 });
