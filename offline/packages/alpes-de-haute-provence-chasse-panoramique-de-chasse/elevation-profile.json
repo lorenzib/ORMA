@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
+  "distanceKm": 10.1,
+  "ascentM": 563,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1418
+    },
+    {
+      "km": 0.8,
+      "elev": 1421
+    },
+    {
+      "km": 1.6,
+      "elev": 1566
+    },
+    {
+      "km": 2.3,
+      "elev": 1617
+    },
+    {
+      "km": 3.1,
+      "elev": 1641
+    },
+    {
+      "km": 3.8,
+      "elev": 1579
+    },
+    {
+      "km": 4.6,
+      "elev": 1455
+    },
+    {
+      "km": 5.5,
+      "elev": 1498
+    },
+    {
+      "km": 6.2,
+      "elev": 1634
+    },
+    {
+      "km": 6.3,
+      "elev": 1659
+    },
+    {
+      "km": 6.9,
+      "elev": 1588
+    },
+    {
+      "km": 7.7,
+      "elev": 1538
+    },
+    {
+      "km": 8.4,
+      "elev": 1457
+    },
+    {
+      "km": 9,
+      "elev": 1392
+    },
+    {
+      "km": 9.1,
+      "elev": 1394
+    },
+    {
+      "km": 9.9,
+      "elev": 1422
+    },
+    {
+      "km": 10.1,
+      "elev": 1457
+    }
+  ]
+}

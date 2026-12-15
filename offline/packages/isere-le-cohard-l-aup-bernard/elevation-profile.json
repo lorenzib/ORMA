@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-cohard-l-aup-bernard",
+  "distanceKm": 3.9,
+  "ascentM": 366,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1202
+    },
+    {
+      "km": 0.3,
+      "elev": 1249
+    },
+    {
+      "km": 0.6,
+      "elev": 1283
+    },
+    {
+      "km": 0.9,
+      "elev": 1338
+    },
+    {
+      "km": 1.2,
+      "elev": 1408
+    },
+    {
+      "km": 1.5,
+      "elev": 1477
+    },
+    {
+      "km": 1.8,
+      "elev": 1546
+    },
+    {
+      "km": 1.9,
+      "elev": 1569
+    },
+    {
+      "km": 2.1,
+      "elev": 1546
+    },
+    {
+      "km": 2.4,
+      "elev": 1482
+    },
+    {
+      "km": 2.7,
+      "elev": 1408
+    },
+    {
+      "km": 3,
+      "elev": 1350
+    },
+    {
+      "km": 3.3,
+      "elev": 1284
+    },
+    {
+      "km": 3.6,
+      "elev": 1255
+    },
+    {
+      "km": 3.9,
+      "elev": 1205
+    }
+  ]
+}

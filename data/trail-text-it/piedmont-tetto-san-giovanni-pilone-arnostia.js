@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path L32A from Tetto San Giovanni up through the woods past Tetto Filatur, Tetto Giulia, Tetto Noisa Soprano and Tetto Cin Bianc to Pilone Arnostia, and back the same way: 3.9 km there and back with 240 m of climb, about 1 h 45.": "Il sentiero L32A dal Tetto San Giovanni nel bosco passando per Tetto Filatur, Tetto Giulia, Tetto Noisa Soprano e Tetto Cin Bianc fino al Pilone Arnostia, e ritorno per la stessa via: 3,9 km andata e ritorno con 240 m di dislivello, circa 1 h 45.",
   "Start at Tetto San Giovanni: 1.9 km and about 227 m up to Pilone Arnostia, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Tetto San Giovanni: 1,9 km e circa 227 m di salita fino al Pilone Arnostia, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 41% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 41% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Tetto San Giovanni, Roccavione, where waymarked path L32A starts": "Tetto San Giovanni, Roccavione, dove parte il sentiero L32A",
   "Route map of Pilone Arnostia from Tetto San Giovanni: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto San Giovanni al Pilone Arnostia: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

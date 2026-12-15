@@ -13913,6 +13913,486 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "hautes-alpes-lambourcette-belvedere-du-colombier": {
+      "url": "https://www.openstreetmap.org/relation/18822937",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Clôt Napoléon et Clôt Mélèze - Belvédère du Colombier",
+      "quote": "OpenStreetMap hiking route 18822937 · name Clôt Napoléon et Clôt Mélèze - Belvédère du Colombier · to Belvédère du Colombier · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-montbardon-lousselar": {
+      "url": "https://www.openstreetmap.org/relation/19112524",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "L'Esquillière - Lousselar",
+      "quote": "OpenStreetMap hiking route 19112524 · name L'Esquillière - Lousselar · to Lousselar · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-fontaine-de-l-ours-plat-d-amiens-et-lot-des-ayourriers": {
+      "url": "https://www.openstreetmap.org/relation/18822921",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Fontaine de l'Ours - Plat d'Amiens et Lot des Ayourriers",
+      "quote": "OpenStreetMap hiking route 18822921 · name Fontaine de l'Ours - Plat d'Amiens et Lot des Ayourriers · to Plat d'Amiens et Lot des Ayourriers · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-les-baux-le-peyssier": {
+      "url": "https://www.openstreetmap.org/relation/22771736",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Peyssier - Serre la Gerle",
+      "quote": "OpenStreetMap hiking route 22771736 · name Le Peyssier - Serre la Gerle · to Le Peyssier · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-le-serre-des-chabrands-dessus-ville-vieille": {
+      "url": "https://www.openstreetmap.org/relation/21162030",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Dessus Ville-Vieille - Prise d'eau",
+      "quote": "OpenStreetMap hiking route 21162030 · name Dessus Ville-Vieille - Prise d'eau · to Dessus Ville-Vieille · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-les-gerards-torrent-des-eyssirolles": {
+      "url": "https://www.openstreetmap.org/relation/19428816",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Torrent des Eyssirolles - Les Gérards",
+      "quote": "OpenStreetMap hiking route 19428816 · name Torrent des Eyssirolles - Les Gérards · to Torrent des Eyssirolles · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-freydieres-la-pliou-pre-raymond": {
+      "url": "https://www.openstreetmap.org/relation/14513582",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Freydières – La Pliou - Pré Raymond",
+      "quote": "OpenStreetMap hiking route 14513582 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-taillee-la-combette": {
+      "url": "https://www.openstreetmap.org/relation/13497896",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Taillée – La Combette",
+      "quote": "OpenStreetMap hiking route 13497896 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-serre-piston-le-touret": {
+      "url": "https://www.openstreetmap.org/relation/18910163",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Touret - Sous les Estronques",
+      "quote": "OpenStreetMap hiking route 18910163 · name Le Touret - Sous les Estronques · to Le Touret · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-combe-rouge-col-de-l-allimas": {
+      "url": "https://www.openstreetmap.org/relation/17613235",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Combe Rouge – Col de l'Allimas",
+      "quote": "OpenStreetMap hiking route 17613235 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-le-villard-prevaliere": {
+      "url": "https://www.openstreetmap.org/relation/18768872",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Prévaliere - Serre du Villard",
+      "quote": "OpenStreetMap hiking route 18768872 · name Prévaliere - Serre du Villard · to Prévaliere · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-chiquette-passerelle-de-l-ecuelle": {
+      "url": "https://www.openstreetmap.org/relation/19253513",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Passerelle de l'Écuelle - Col de Vars",
+      "quote": "OpenStreetMap hiking route 19253513 · name Passerelle de l'Écuelle - Col de Vars · to Passerelle de l'Écuelle · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-pointieres-les-cruets": {
+      "url": "https://www.openstreetmap.org/relation/13871090",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Pointières – Les Cruets",
+      "quote": "OpenStreetMap hiking route 13871090 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-le-chargeoir-pres-girardenc": {
+      "url": "https://www.openstreetmap.org/relation/18795151",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Crausas - Les Preynasses",
+      "quote": "OpenStreetMap hiking route 18795151 · name Le Crausas - Les Preynasses · to Le Crausas · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-hery-sur-ugine-la-penne": {
+      "url": "https://www.openstreetmap.org/relation/14386819",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Héry-sur-Ugine – La Penne",
+      "quote": "OpenStreetMap hiking route 14386819 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-les-gontards-jardins-des-gardes": {
+      "url": "https://www.openstreetmap.org/relation/18768425",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Jardins des Gardes - Les Gontards",
+      "quote": "OpenStreetMap hiking route 18768425 · name Jardins des Gardes - Les Gontards · to Jardins des Gardes · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-haute-rua-ruines-cabane-des-chalances": {
+      "url": "https://www.openstreetmap.org/relation/20974005",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Haute Rua - Cabane des Chalances",
+      "quote": "OpenStreetMap hiking route 20974005 · name Haute Rua - Cabane des Chalances · to Haute Rua · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-bois-du-planet-col-du-cros": {
+      "url": "https://www.openstreetmap.org/relation/18895533",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Bois du Planet - Col du Cros",
+      "quote": "OpenStreetMap hiking route 18895533 · name Bois du Planet - Col du Cros · to Col du Cros · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-saint-martin-de-clelles-les-beylloux": {
+      "url": "https://www.openstreetmap.org/relation/17503939",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Saint-Martin-de-Clelles – Les Beylloux",
+      "quote": "OpenStreetMap hiking route 17503939 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-plan-dessert-lac-du-gui": {
+      "url": "https://www.openstreetmap.org/relation/17241833",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Plan Dessert – Lac du Guï",
+      "quote": "OpenStreetMap hiking route 17241833 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-rebrun-combe-chauvet": {
+      "url": "https://www.openstreetmap.org/relation/21419479",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Combe Chauvet - La Barge",
+      "quote": "OpenStreetMap hiking route 21419479 · name Combe Chauvet - La Barge · to Combe Chauvet · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-chapelles-le-bouchet": {
+      "url": "https://www.openstreetmap.org/relation/17450868",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chapelles – Le Bouchet",
+      "quote": "OpenStreetMap hiking route 17450868 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-moulin-de-galvan-l-ubac-des-reynauds": {
+      "url": "https://www.openstreetmap.org/relation/19420529",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "L'Ubac - L'Ubac des Reynauds",
+      "quote": "OpenStreetMap hiking route 19420529 · name L'Ubac - L'Ubac des Reynauds · to L'Ubac des Reynauds · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-pre-rond-super-collet": {
+      "url": "https://www.openstreetmap.org/relation/14524429",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pré Rond – Super Collet",
+      "quote": "OpenStreetMap hiking route 14524429 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-gresse-en-vercors-pas-du-serpaton": {
+      "url": "https://www.openstreetmap.org/relation/17613405",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Gresse-en-Vercors – Pas du Serpaton",
+      "quote": "OpenStreetMap hiking route 17613405 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-pre-des-fauges-les-bonnets": {
+      "url": "https://www.openstreetmap.org/relation/12436502",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pré des Fauges – Les Bonnets",
+      "quote": "OpenStreetMap hiking route 12436502 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-baillenq-torrent-du-sapet": {
+      "url": "https://www.openstreetmap.org/relation/18768311",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Baillenq - Torrent du Sapet",
+      "quote": "OpenStreetMap hiking route 18768311 · name Baillenq - Torrent du Sapet · to Torrent du Sapet · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-pra-mian-bois-des-amoureux": {
+      "url": "https://www.openstreetmap.org/relation/19169322",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Bois des Amoureux - Pra-Mian",
+      "quote": "OpenStreetMap hiking route 19169322 · name Bois des Amoureux - Pra-Mian · to Bois des Amoureux · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-les-meyries-rouet": {
+      "url": "https://www.openstreetmap.org/relation/19099214",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Meyriès - Rouet",
+      "quote": "OpenStreetMap hiking route 19099214 · name Meyriès - Rouet · to Meyriès · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-la-chalp-clot-gauthier": {
+      "url": "https://www.openstreetmap.org/relation/19553631",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pont de Chanterane - Clot Gauthier",
+      "quote": "OpenStreetMap hiking route 19553631 · name Pont de Chanterane - Clot Gauthier · to Clot Gauthier · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-barnes-sur-pont-de-la-balme": {
+      "url": "https://www.openstreetmap.org/relation/12234973",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Barnes – Sur-Pont de la Balme",
+      "quote": "OpenStreetMap hiking route 12234973 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-la-prairie-croix-chabaud": {
+      "url": "https://www.openstreetmap.org/relation/17462260",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Prairie – Croix Chabaud",
+      "quote": "OpenStreetMap hiking route 17462260 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-verneys-pratier": {
+      "url": "https://www.openstreetmap.org/relation/17812719",
+      "publisher": "Communauté de Communes Maurienne Galibier, as mapped on OpenStreetMap",
+      "name": "Chemin de Pierre Grosse",
+      "quote": "OpenStreetMap hiking route 17812719 · name Chemin de Pierre Grosse · operator Communauté de Communes Maurienne Galibier · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-cudray-monslacon": {
+      "url": "https://www.openstreetmap.org/relation/17280101",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Cudray – Monslacon",
+      "quote": "OpenStreetMap hiking route 17280101 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-gerbezet-cascade-de-la-pissoire": {
+      "url": "https://www.openstreetmap.org/relation/14510862",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Gerbezet – Cascade de la Pissoire",
+      "quote": "OpenStreetMap hiking route 14510862 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-rieux-eglise-saint-nicolas": {
+      "url": "https://www.openstreetmap.org/relation/13593997",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Rieux – Église Saint-Nicolas",
+      "quote": "OpenStreetMap hiking route 13593997 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-plagne-1800-plagne-bellecote": {
+      "url": "https://www.openstreetmap.org/relation/12261601",
+      "publisher": "Office de Tourisme de la Plagne, as mapped on OpenStreetMap",
+      "name": "Boucle du Cavard",
+      "quote": "OpenStreetMap hiking route 12261601 · name Boucle du Cavard · to Plagne 1800 · operator Office de Tourisme de la Plagne · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-jaillets-col-du-rousset": {
+      "url": "https://www.openstreetmap.org/relation/14513167",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Jaillets – Col du Rousset",
+      "quote": "OpenStreetMap hiking route 14513167 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-cohard-l-aup-bernard": {
+      "url": "https://www.openstreetmap.org/relation/14095056",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Cohard – L'Aup Bernard",
+      "quote": "OpenStreetMap hiking route 14095056 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-fond-de-france-le-pleynet": {
+      "url": "https://www.openstreetmap.org/relation/13513212",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Fond de France – Le Pleynet",
+      "quote": "OpenStreetMap hiking route 13513212 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-combe-grasse-chalet-du-bout": {
+      "url": "https://www.openstreetmap.org/relation/14522051",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Combe Grasse – Chalet du Bout",
+      "quote": "OpenStreetMap hiking route 14522051 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-chaume-froide-le-collet-d-ancelle": {
+      "url": "https://www.openstreetmap.org/relation/18765430",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Chaume Froide - Le Collet d'Ancelle",
+      "quote": "OpenStreetMap hiking route 18765430 · name Chaume Froide - Le Collet d'Ancelle · to Le Collet d'Ancelle · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-3-maisons-mont-melon": {
+      "url": "https://www.openstreetmap.org/relation/14315417",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les 3 Maisons – Mont Melon",
+      "quote": "OpenStreetMap hiking route 14315417 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-prapic-tombeau-du-poete": {
+      "url": "https://www.openstreetmap.org/relation/21853895",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Prapic - ?",
+      "quote": "OpenStreetMap hiking route 21853895 · name Prapic - ? · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-crozat-le-biollay": {
+      "url": "https://www.openstreetmap.org/relation/15067742",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Crozat – Le Biollay",
+      "quote": "OpenStreetMap hiking route 15067742 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-orellette-dessus-le-bannier": {
+      "url": "https://www.openstreetmap.org/relation/12334450",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Orellette-Dessus – Le Bannier",
+      "quote": "OpenStreetMap hiking route 12334450 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-molines-en-queyras-bois-de-l-eyssard": {
+      "url": "https://www.openstreetmap.org/relation/19346106",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Bois de l'Eyssard - Pizan",
+      "quote": "OpenStreetMap hiking route 19346106 · name Bois de l'Eyssard - Pizan · to Bois de l'Eyssard · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-pres-ronds-fond-de-chaurionde": {
+      "url": "https://www.openstreetmap.org/relation/18795074",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Parking de Chaurionde - Prés Ronds",
+      "quote": "OpenStreetMap hiking route 18795074 · name Parking de Chaurionde - Prés Ronds · to Parking de Chaurionde · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "haute-savoie-le-hameau-de-flaine-tour-de-l-arbaron": {
+      "url": "https://www.openstreetmap.org/relation/15667036",
+      "publisher": "CC Cluses-Arve et Montagnes, as mapped on OpenStreetMap",
+      "name": "Tour de l'Arbaron",
+      "quote": "OpenStreetMap hiking route 15667036 · name Tour de l'Arbaron · operator CC Cluses-Arve et Montagnes · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-pierre-coquin-eglise-saint-sauveur": {
+      "url": "https://www.openstreetmap.org/relation/14407381",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pierre Coquin – Église Saint-Sauveur",
+      "quote": "OpenStreetMap hiking route 14407381 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-aux-bessards-baraque-forestiere-du-veymont": {
+      "url": "https://www.openstreetmap.org/relation/17497391",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Aux Bessards – Baraque forestière du Veymont",
+      "quote": "OpenStreetMap hiking route 17497391 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "alpes-de-haute-provence-chasse-panoramique-de-chasse": {
+      "url": "https://www.openstreetmap.org/relation/21212219",
+      "publisher": "the commune or tourist office that publishes the route, as mapped on OpenStreetMap",
+      "name": "Panoramique de Chasse",
+      "quote": "OpenStreetMap hiking route 21212219 · name Panoramique de Chasse · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-pierres-bonneval": {
+      "url": "https://www.openstreetmap.org/relation/15067774",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Pierres – Bonneval",
+      "quote": "OpenStreetMap hiking route 15067774 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-pont-de-l-alp-l-alpe-du-lauzet": {
+      "url": "https://www.openstreetmap.org/relation/19530492",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pont de l'Alpe - ?",
+      "quote": "OpenStreetMap hiking route 19530492 · name Pont de l'Alpe - ? · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-lard-la-fougere": {
+      "url": "https://www.openstreetmap.org/relation/14749448",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Lard – La Fougère",
+      "quote": "OpenStreetMap hiking route 14749448 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-valpreveyre-malaure": {
+      "url": "https://www.openstreetmap.org/relation/19394829",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Malaure - Valpréveyre",
+      "quote": "OpenStreetMap hiking route 19394829 · name Malaure - Valpréveyre · to Malaure · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-teppes-mont-dessus": {
+      "url": "https://www.openstreetmap.org/relation/14315460",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Teppes – Mont-Dessus",
+      "quote": "OpenStreetMap hiking route 14315460 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-folletiere-col-de-gleize": {
+      "url": "https://www.openstreetmap.org/relation/19478634",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Col de Gleize - Folletière",
+      "quote": "OpenStreetMap hiking route 19478634 · name Col de Gleize - Folletière · to Col de Gleize · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-ailes-le-four": {
+      "url": "https://www.openstreetmap.org/relation/17467686",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Ailes – Le four",
+      "quote": "OpenStreetMap hiking route 17467686 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-clot-la-chalpe-chapelle-sainte-agathe": {
+      "url": "https://www.openstreetmap.org/relation/21161099",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Clot La Chalp - La Chalp de Saint-Véran",
+      "quote": "OpenStreetMap hiking route 21161099 · name Clot La Chalp - La Chalp de Saint-Véran · to Clot La Chalp · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
     }
   }
 }

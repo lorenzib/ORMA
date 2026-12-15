@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pra-mian-bois-des-amoureux",
+  "distanceKm": 2.8,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1970
+    },
+    {
+      "km": 0.2,
+      "elev": 2013
+    },
+    {
+      "km": 0.4,
+      "elev": 2052
+    },
+    {
+      "km": 0.7,
+      "elev": 2082
+    },
+    {
+      "km": 0.8,
+      "elev": 2096
+    },
+    {
+      "km": 1.1,
+      "elev": 2092
+    },
+    {
+      "km": 1.3,
+      "elev": 2090
+    },
+    {
+      "km": 1.5,
+      "elev": 2092
+    },
+    {
+      "km": 1.7,
+      "elev": 2092
+    },
+    {
+      "km": 1.9,
+      "elev": 2094
+    },
+    {
+      "km": 2.1,
+      "elev": 2082
+    },
+    {
+      "km": 2.3,
+      "elev": 2056
+    },
+    {
+      "km": 2.5,
+      "elev": 2013
+    },
+    {
+      "km": 2.8,
+      "elev": 1977
+    }
+  ]
+}
