@@ -776,4 +776,12 @@ describe('the dog prompt stays off pages that score nothing',()=>{
     expect(css).toContain('body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}');
     expect(css).toContain('.dog-profile-banner__kicker,.dog-profile-banner h2{display:none;}');
   });
+  test('the bars mark Explore while the home list is on screen', () => {
+    // The bars are built before the session arrives, so they follow the list.
+    expect(mobileNav).toContain("(function followExploreList(){");
+    expect(mobileNav).toContain("observe(list, { attributes:true, attributeFilter:['hidden'] })");
+    expect(mobileNav).toContain("document.querySelector('.site-tabbar .site-tab--trails')");
+    expect(read('styles.css')).toContain('.li-nav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.12);}');
+    expect(read('index.html')).toContain('<a href="./?view=explore" aria-current="page" data-i18n="topbar.tab.explore">Explore</a>');
+  });
 });

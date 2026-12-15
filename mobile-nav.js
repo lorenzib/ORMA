@@ -1241,6 +1241,35 @@
       }, { once:true });
     }
     installTabbar();
+
+    // Explore is the home list (14 Dec 2026). The bars are built before the
+    // page knows whether it shows that list or the welcome page: a member's
+    // session arrives late, and a guest with a dog sees the list too. So the
+    // bars follow the list itself: while it is on screen they mark Explore.
+    (function followExploreList(){
+      if(pageFile.toLowerCase() !== 'index.html') return;
+      const list = document.getElementById('returningCustomerHomepage');
+      if(!list) return;
+      function sync(){
+        const on = !list.hidden;
+        const tab = document.querySelector('.site-tabbar .site-tab--trails');
+        if(tab){
+          if(on) tab.setAttribute('aria-current', 'page');
+          else tab.removeAttribute('aria-current');
+        }
+        linksEl.querySelectorAll('a[data-i18n="topbar.tab.explore"]').forEach(link => {
+          link.classList.toggle('active', on);
+          if(on) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
+      }
+      sync();
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(sync).observe(list, { attributes:true, attributeFilter:['hidden'] });
+        // The top bar is rebuilt when the session changes; mark it again.
+        new MutationObserver(sync).observe(linksEl, { childList:true });
+      }
+    })();
   }
 
   // The phone menu that used to sit behind a hamburger is gone: phones get
