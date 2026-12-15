@@ -2097,6 +2097,21 @@
       }
     },
     {
+      "id": "arabba-cai-22-varda-cherz",
+      "approvedReviewId": "orma-route-map-arabba-cai-22-varda-cherz",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/arabba-cai-22-varda-cherz-route-map.jpg",
+        "heroImage": "images/trails/arabba-cai-22-varda-cherz-route-map.jpg",
+        "imageAlt": "Route map of CAI path 22 from Varda up to the Cherz plateau: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "arabba-castello-di-andraz-passeggiata-per-famiglie",
       "approvedReviewId": "mapillary-arabba-castello-di-andraz-passeggiata-per-famiglie-on-route",
       "approvedAt": "2026-11-12T18:00:00.000Z",
@@ -3423,6 +3438,21 @@
       }
     },
     {
+      "id": "campiglio-lago-delle-malghette-zeledria",
+      "approvedReviewId": "orma-route-map-campiglio-lago-delle-malghette-zeledria",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/campiglio-lago-delle-malghette-zeledria-route-map.jpg",
+        "heroImage": "images/trails/campiglio-lago-delle-malghette-zeledria-route-map.jpg",
+        "imageAlt": "Route map of Lago delle Malghette from the Malga Zeledria car park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
       "approvedReviewId": "commons-campiglio-lago-ritorto-nel-blu-dipinto-di-blu-on-route",
       "approvedAt": "2026-10-28T08:00:00.000Z",
@@ -4242,6 +4272,21 @@
       }
     },
     {
+      "id": "cembra-roccolo-del-sauch-loop",
+      "approvedReviewId": "orma-route-map-cembra-roccolo-del-sauch-loop",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cembra-roccolo-del-sauch-loop-route-map.jpg",
+        "heroImage": "images/trails/cembra-roccolo-del-sauch-loop-route-map.jpg",
+        "imageAlt": "Route map of The Roccolo del Sauch loop from the Lago Santo road: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "cembra-san-leonardo-lisignago",
       "approvedReviewId": "commons-cembra-san-leonardo-lisignago-on-route",
       "approvedAt": "2026-10-27T12:00:00.000Z",
@@ -4420,6 +4465,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_de_Rémeda_Rósses.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "cortina-cai-449-pianozes-socol",
+      "approvedReviewId": "orma-route-map-cortina-cai-449-pianozes-socol",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-cai-449-pianozes-socol-route-map.jpg",
+        "heroImage": "images/trails/cortina-cai-449-pianozes-socol-route-map.jpg",
+        "imageAlt": "Route map of CAI path 449 along the Boite from the Lago de Pianozes to Socol: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -4795,6 +4855,21 @@
       }
     },
     {
+      "id": "eggental-koesertal-malghe-loop",
+      "approvedReviewId": "orma-route-map-eggental-koesertal-malghe-loop",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-koesertal-malghe-loop-route-map.jpg",
+        "heroImage": "images/trails/eggental-koesertal-malghe-loop-route-map.jpg",
+        "imageAlt": "Route map of The Köser valley alps loop from Maria Weißenstein: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "eggental-lago-di-carezza-anello-lungo",
       "approvedReviewId": "commons-eggental-lago-di-carezza-anello-lungo-on-route",
       "approvedAt": "2026-12-03T18:30:00.000Z",
@@ -4909,6 +4984,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=24293086773657058",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "eggental-woelflhof-winter",
+      "approvedReviewId": "orma-route-map-eggental-woelflhof-winter",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/eggental-woelflhof-winter-route-map.jpg",
+        "heroImage": "images/trails/eggental-woelflhof-winter-route-map.jpg",
+        "imageAlt": "Route map of Path E5 from Deutschnofen to the Wölflhof in winter: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6130,6 +6220,21 @@
       }
     },
     {
+      "id": "fiemme-baite-di-canvere-castelir",
+      "approvedReviewId": "orma-route-map-fiemme-baite-di-canvere-castelir",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-baite-di-canvere-castelir-route-map.jpg",
+        "heroImage": "images/trails/fiemme-baite-di-canvere-castelir-route-map.jpg",
+        "imageAlt": "Route map of The Canvere huts from Castelir above Bellamonte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiemme-cascata-di-cavalese-salanzada",
       "approvedReviewId": "commons-fiemme-cascata-di-cavalese-salanzada-on-route",
       "approvedAt": "2026-12-03T11:00:00.000Z",
@@ -6212,6 +6317,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vista_di_Cavalese_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-giro-di-solombo-carano",
+      "approvedReviewId": "orma-route-map-fiemme-giro-di-solombo-carano",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-giro-di-solombo-carano-route-map.jpg",
+        "heroImage": "images/trails/fiemme-giro-di-solombo-carano-route-map.jpg",
+        "imageAlt": "Route map of The Solombo loop through the woods above Carano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6383,6 +6503,21 @@
       }
     },
     {
+      "id": "fiemme-sat-tresca-casera-vecia",
+      "approvedReviewId": "orma-route-map-fiemme-sat-tresca-casera-vecia",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-sat-tresca-casera-vecia-route-map.jpg",
+        "heroImage": "images/trails/fiemme-sat-tresca-casera-vecia-route-map.jpg",
+        "imageAlt": "Route map of The Troso de Cornon from Pampeago to the Casèra Vecia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiemme-scalata-alle-malghette",
       "approvedReviewId": "commons-fiemme-scalata-alle-malghette-on-route",
       "approvedAt": "2026-10-27T18:00:00.000Z",
@@ -6415,6 +6550,21 @@
       }
     },
     {
+      "id": "fiemme-scritte-dei-pastori-ziano",
+      "approvedReviewId": "orma-route-map-fiemme-scritte-dei-pastori-ziano",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-scritte-dei-pastori-ziano-route-map.jpg",
+        "heroImage": "images/trails/fiemme-scritte-dei-pastori-ziano-route-map.jpg",
+        "imageAlt": "Route map of The shepherds’ rock writings above Ziano di Fiemme: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiemme-sentiero-botanico",
       "approvedReviewId": "commons-fiemme-sentiero-botanico-on-route",
       "approvedAt": "2026-10-26T23:50:00.000Z",
@@ -6429,6 +6579,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grauno_-_Chiesa_di_san_Martino_01.JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fiemme-stava-guagiola-winter",
+      "approvedReviewId": "orma-route-map-fiemme-stava-guagiola-winter",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiemme-stava-guagiola-winter-route-map.jpg",
+        "heroImage": "images/trails/fiemme-stava-guagiola-winter-route-map.jpg",
+        "imageAlt": "Route map of From Stava to the Guagiola meadow through the larches in winter: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -7258,6 +7423,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=838669567007655",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "giudicarie-val-benolina-bocca",
+      "approvedReviewId": "orma-route-map-giudicarie-val-benolina-bocca",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/giudicarie-val-benolina-bocca-route-map.jpg",
+        "heroImage": "images/trails/giudicarie-val-benolina-bocca-route-map.jpg",
+        "imageAlt": "Route map of Val Benolina to the Bocca di Benolina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "giudicarie-val-di-bondone-stabol-fresc-avalina",
+      "approvedReviewId": "orma-route-map-giudicarie-val-di-bondone-stabol-fresc-avalina",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/giudicarie-val-di-bondone-stabol-fresc-avalina-route-map.jpg",
+        "heroImage": "images/trails/giudicarie-val-di-bondone-stabol-fresc-avalina-route-map.jpg",
+        "imageAlt": "Route map of The Val di Bondone loop to the Stabol Fresc and Avalina alps: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -26198,6 +26393,51 @@
       }
     },
     {
+      "id": "valle-del-chiese-battaglia-del-melino",
+      "approvedReviewId": "orma-route-map-valle-del-chiese-battaglia-del-melino",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-del-chiese-battaglia-del-melino-route-map.jpg",
+        "heroImage": "images/trails/valle-del-chiese-battaglia-del-melino-route-map.jpg",
+        "imageAlt": "Route map of The Monte Melino First World War positions from Castel Condino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "valle-del-chiese-cima-pissola-linea-delle-cime",
+      "approvedReviewId": "orma-route-map-valle-del-chiese-cima-pissola-linea-delle-cime",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-del-chiese-cima-pissola-linea-delle-cime-route-map.jpg",
+        "heroImage": "images/trails/valle-del-chiese-cima-pissola-linea-delle-cime-route-map.jpg",
+        "imageAlt": "Route map of Cima Pissola and the First World War line from Malga Table: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "valle-del-chiese-giro-delle-maresse",
+      "approvedReviewId": "orma-route-map-valle-del-chiese-giro-delle-maresse",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valle-del-chiese-giro-delle-maresse-route-map.jpg",
+        "heroImage": "images/trails/valle-del-chiese-giro-delle-maresse-route-map.jpg",
+        "imageAlt": "Route map of The Maresse loop over the Cima Pissola to the Lago delle Maresse: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "valle-gesso-colletto-della-lausa",
       "approvedReviewId": "commons-valle-gesso-colletto-della-lausa-on-route",
       "approvedAt": "2026-11-30T23:00:00.000Z",
@@ -26552,6 +26792,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Biotopo_Fontanazzo_stagno.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "valsugana-vetriolo-malga-masi",
+      "approvedReviewId": "orma-route-map-valsugana-vetriolo-malga-masi",
+      "approvedAt": "2026-12-14T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/valsugana-vetriolo-malga-masi-route-map.jpg",
+        "heroImage": "images/trails/valsugana-vetriolo-malga-masi-route-map.jpg",
+        "imageAlt": "Route map of From Vetriolo to the Malga Masi on the Pian de la Casara road: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

@@ -13913,6 +13913,142 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "eggental-koesertal-malghe-loop": {
+      "url": "https://www.outdooractive.com/it/r/810055897",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione Valle Köser – Malga Lahner – Schmieder – Schönrast/Bel Riposo",
+      "quote": "Media · Distanza 8,1 km · Durata 2:30 h · Salita 283 m · Discesa 283 m · Punto più alto 1.695 m · Punto più basso 1.519 m · “Da Pietralba alle malghe Lahner, Schmieder e Schönrast – escursione tranquilla tra natura, panorami e gusto”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "eggental-woelflhof-winter": {
+      "url": "https://www.outdooractive.com/it/r/19609024",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Escursione invernale al maso Lupicino",
+      "quote": "Escursione invernale · Media · Distanza 5,4 km · Durata 1:39 h · Salita 72 m · Discesa 215 m · Punto più alto 1.428 m · Punto più basso 1.284 m · “Il ritorno avviene per lo stesso sentiero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "giudicarie-val-di-bondone-stabol-fresc-avalina": {
+      "url": "https://www.outdooractive.com/it/r/805957287",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Bondone – Stabol Fresc – Avalina",
+      "quote": "Media · T2 · Distanza 11,9 km · Durata 4:30 h · Salita 773 m · Discesa 773 m · Punto più alto 2.070 m · Punto più basso 1.297 m · “Percorso ad anello che inizia dall’amena valle di Bondone”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "giudicarie-val-benolina-bocca": {
+      "url": "https://www.outdooractive.com/it/r/805078282",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Val Benolina",
+      "quote": "Facile · T2 · Distanza 7,8 km · Durata 3:00 h · Salita 442 m · Discesa 442 m · Punto più alto 1.917 m (Bocca di Benolina) · Punto più basso 1.475 m (Coradure)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "valle-del-chiese-cima-pissola-linea-delle-cime": {
+      "url": "https://www.outdooractive.com/it/r/3478003",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Cima Pissola",
+      "quote": "Media · Distanza 6,1 km · Durata 3:00 h · Salita 446 m · Discesa 445 m · Punto più alto 2.032 m · Punto più basso 1.621 m · “Breve itinerario che permette di percorrere la prima parte del più lungo e complesso percorso ‘La Linea delle Cime’”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "valle-del-chiese-giro-delle-maresse": {
+      "url": "https://www.outdooractive.com/it/r/805958204",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Giro delle Maresse",
+      "quote": "Media · T2 · Distanza 12,4 km · Durata 4:45 h · Salita 712 m · Discesa 712 m · Punto più alto 2.060 m (Cima Pissola) · Punto più basso 1.636 m (Malga Table)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "valle-del-chiese-battaglia-del-melino": {
+      "url": "https://www.outdooractive.com/it/r/808950221",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Battaglia del Melino",
+      "quote": "Media · T2 · Distanza 7,5 km · Durata 3:30 h · Salita 635 m · Discesa 636 m · Punto più alto 1.414 m (Monte Melino) · Punto più basso 824 m (Castel Condino)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "campiglio-lago-delle-malghette-zeledria": {
+      "url": "https://www.outdooractive.com/it/r/1562786",
+      "publisher": "Madonna di Campiglio Azienda per il Turismo (on Outdooractive)",
+      "name": "Lago delle Malghette",
+      "quote": "Facile · Distanza 7,5 km · Durata 1:30 h · Salita 114 m · Discesa 114 m · Punto più alto 1.890 m (Lago delle Malghette) · Punto più basso 1.776 m (Malga Zeledria) · “Si rientra per il percorso di salita”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "fiemme-giro-di-solombo-carano": {
+      "url": "https://www.outdooractive.com/it/r/19382053",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Giro di Solombo",
+      "quote": "Facile · Distanza 8,7 km · Durata 2:45 h · Salita 200 m · Discesa 200 m · Punto più alto 1.348 m (Loc. Ganzaie) · Punto più basso 1.177 m (Loc. Calvello) · “Il percorso potrebbe non essere battuto o sgombero dalla neve”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "fiemme-stava-guagiola-winter": {
+      "url": "https://www.outdooractive.com/it/r/39882529",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Stava – Guagiola",
+      "quote": "Facile · Distanza 4,5 km · Durata 1:20 h · Salita 110 m · Discesa 110 m · Punto più alto 1.339 m · Punto più basso 1.284 m · “Rientro sullo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "fiemme-scritte-dei-pastori-ziano": {
+      "url": "https://www.outdooractive.com/it/r/805812734",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Le scritte dei pastori – Ziano di Fiemme",
+      "quote": "Media · T2 · Distanza 3,6 km · Durata 2:00 h · Salita 253 m · Discesa 253 m · Punto più alto 1.281 m · Punto più basso 1.059 m · “Breve percorso per raggiungere le rocce con le iscrizioni dei pastori della Val di Fiemme”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "cembra-roccolo-del-sauch-loop": {
+      "url": "https://www.outdooractive.com/it/r/54606410",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Al Roccolo del Sauch (estivo)",
+      "quote": "Facile · Distanza 5,3 km · Durata 1:40 h · Salita 213 m · Discesa 213 m · Punto più alto 1.099 m · Punto più basso 920 m · “Giro ad anello con visita al roccolo del Sauch e al rifugio Sauch immersi nel bosco di latifoglie”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "fiemme-baite-di-canvere-castelir": {
+      "url": "https://www.outdooractive.com/it/r/810414043",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Le baite di Canvere da Castelir",
+      "quote": "Media · T1 · Distanza 7 km · Durata 2:30 h · Salita 424 m · Discesa 424 m · Punto più alto 1.976 m · Punto più basso 1.552 m · “Il ritorno avviene sullo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "valsugana-vetriolo-malga-masi": {
+      "url": "https://www.outdooractive.com/it/r/811036754",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Vetriolo – Malga Masi",
+      "quote": "Facile · Distanza 7,3 km · Durata 2:10 h · Salita 281 m · Discesa 281 m · Punto più alto 1.744 m · Punto più basso 1.492 m · “Splendido trekking panoramico tra boschi fitti e aria pura”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "cortina-cai-449-pianozes-socol": {
+      "url": "https://www.openstreetmap.org/relation/6260165",
+      "publisher": "Club Alpino Italiano (CAI) sections, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Socol – Lago di Pianozes",
+      "quote": "CAI path 449 (OpenStreetMap relation 6260165, operator Club Alpino Italiano, cai_scale T, from Socol to the Lago di Pianozes): the path’s line only, with no figures or description",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "arabba-cai-22-varda-cherz": {
+      "url": "https://www.openstreetmap.org/relation/19266004",
+      "publisher": "Club Alpino Italiano (CAI) sections, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Varda – Rifugio Cherz",
+      "quote": "CAI path 22 (OpenStreetMap relation 19266004, operator Club Alpino Italiano, cai_scale E, Veneto alpine path list BBLA022, from Varda to the Rifugio Cherz): signpost figures one way 3.3 km, 421 m up, 1:40 h; Arabba Fodom Turismo names it as the path “che porta dall’altopiano fino alla frazione di Varda”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "fiemme-sat-tresca-casera-vecia": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Troso de Cornon",
+      "quote": "SAT path E514 “Troso de Cornon” (Catasto dei sentieri SAT al 30.11.2025; OpenStreetMap relation 1608538, cai_scale E, from the Tresca car park at Pampeago to the Casèra Vecia, junction with path 510): 5.6 km one way, with no climb or time",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T18:00:00.000Z"
     }
   }
 }

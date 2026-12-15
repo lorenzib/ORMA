@@ -676,6 +676,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "arabba-cai-22-varda-cherz": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -1086,6 +1091,11 @@
       "noSunShare": 0.15,
       "points": 20
     },
+    "campiglio-lago-delle-malghette-zeledria": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "campiglio-lago-ritorto-nel-blu-dipinto-di-blu": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -1341,6 +1351,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cembra-roccolo-del-sauch-loop": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "cembra-san-leonardo-lisignago": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -1398,6 +1413,11 @@
     },
     "cortina-anello-dei-tre-rifugi": {
       "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cortina-cai-449-pianozes-socol": {
+      "hours": 4.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -1511,6 +1531,11 @@
       "noSunShare": 0,
       "points": 7
     },
+    "eggental-koesertal-malghe-loop": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "eggental-lago-di-carezza-anello-lungo": {
       "hours": 1.6,
       "noSunShare": 0.37,
@@ -1543,6 +1568,11 @@
     },
     "eggental-pietralba-petersberger-leger": {
       "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "eggental-woelflhof-winter": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -1926,6 +1956,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fiemme-baite-di-canvere-castelir": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "hours": 3.2,
       "noSunShare": 0.15,
@@ -1948,6 +1983,11 @@
     },
     "fiemme-giro-cavalese-castello": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "fiemme-giro-di-solombo-carano": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -2001,6 +2041,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fiemme-sat-tresca-casera-vecia": {
+      "hours": 4.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "fiemme-scalata-alle-malghette": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -2011,10 +2056,20 @@
       "noSunShare": 0,
       "points": 17
     },
+    "fiemme-scritte-dei-pastori-ziano": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 17
+    },
     "fiemme-sentiero-botanico": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 20
+    },
+    "fiemme-stava-guagiola-winter": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 19
     },
     "fiemme-varena-spianez": {
       "hours": 7.4,
@@ -2270,6 +2325,16 @@
       "hours": 2.7,
       "noSunShare": 0.07,
       "points": 14
+    },
+    "giudicarie-val-benolina-bocca": {
+      "hours": 3.3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "giudicarie-val-di-bondone-stabol-fresc-avalina": {
+      "hours": 1.8,
+      "noSunShare": 0.65,
+      "points": 20
     },
     "goms-kneippweg-blitzingen": {
       "hours": 5.3,
@@ -8246,6 +8311,21 @@
       "noSunShare": 0,
       "points": 10
     },
+    "valle-del-chiese-battaglia-del-melino": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valle-del-chiese-cima-pissola-linea-delle-cime": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "valle-del-chiese-giro-delle-maresse": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "valle-gesso-colletto-della-lausa": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -8350,6 +8430,11 @@
       "hours": 0,
       "noSunShare": 1,
       "points": 9
+    },
+    "valsugana-vetriolo-malga-masi": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "valsugana-vezzena-anello-verle": {
       "hours": 7.2,

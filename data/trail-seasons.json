@@ -2024,6 +2024,22 @@
         "highPoint": 1663
       }
     },
+    "arabba-cai-22-varda-cherz": {
+      "highPoint": 2104,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2104
+      }
+    },
     "arco-sat-o609-monte-velo": {
       "highPoint": 1059,
       "snow": {
@@ -3271,6 +3287,22 @@
         }
       }
     },
+    "campiglio-lago-delle-malghette-zeledria": {
+      "highPoint": 1910,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Lago delle Malghette (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/1562786",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "campiglio-lago-ritorto-nel-blu-dipinto-di-blu": {
       "highPoint": 2060,
       "recommended": {
@@ -4065,6 +4097,26 @@
         }
       }
     },
+    "cembra-roccolo-del-sauch-loop": {
+      "highPoint": 1106,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Al Roccolo del Sauch (estivo) (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/54606410",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "cembra-san-leonardo-lisignago": {
       "highPoint": 577,
       "recommended": {
@@ -4207,6 +4259,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1268
+      }
+    },
+    "cortina-cai-449-pianozes-socol": {
+      "highPoint": 1199,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1199
       }
     },
     "cortina-castello-di-botestagno": {
@@ -4527,6 +4591,24 @@
         }
       }
     },
+    "eggental-koesertal-malghe-loop": {
+      "highPoint": 1728,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione Valle Köser – Malga Lahner – Schmieder – Schönrast/Bel Riposo (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810055897",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "eggental-lago-di-carezza-anello-lungo": {
       "highPoint": 1667,
       "snow": {
@@ -4640,6 +4722,28 @@
           "url": "https://www.outdooractive.com/it/r/810054677",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "eggental-woelflhof-winter": {
+      "highPoint": 1435,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Escursione invernale al maso Lupicino (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/19609024",
+          "accessedAt": "2026-12-14"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-14",
+        "why": "No summer page from the board for path E5 from Deutschnofen to the Wölflhof, so there are no summer months on record; kept to the board’s winter months."
       }
     },
     "eisacktal-raas-raiermoos": {
@@ -5959,6 +6063,23 @@
         "highPoint": 969
       }
     },
+    "fiemme-baite-di-canvere-castelir": {
+      "highPoint": 1978,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Le baite di Canvere da Castelir (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/810414043",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "highPoint": 1090,
       "snow": {
@@ -6036,6 +6157,43 @@
           "url": "https://www.outdooractive.com/it/r/806626824",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-giro-di-solombo-carano": {
+      "highPoint": 1351,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          12
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Giro di Solombo (winter tour, Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/19382053",
+          "accessedAt": "2026-12-14"
+        },
+        "summer": {
+          "months": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "source": {
+            "label": "APT Fiemme Cembra, Giro di Solombo (summer tour, Outdooractive 18832465, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/18832465",
+            "accessedAt": "2026-12-14"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-14",
+        "why": "Forest roads and quiet lanes the whole way (no meadow-only, groomed-only or frozen-lake stretch); no ski run on or beside it; the board publishes the same loop as a summer tour (Outdooractive 18832465, April to November, 89% of this line), and roads (no tertiary or bigger), dog rules and size pass the summer checks."
       }
     },
     "fiemme-giro-larici-pra-del-manz": {
@@ -6188,6 +6346,22 @@
         "highPoint": 2388
       }
     },
+    "fiemme-sat-tresca-casera-vecia": {
+      "highPoint": 2156,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2156
+      }
+    },
     "fiemme-scalata-alle-malghette": {
       "highPoint": 1583,
       "recommended": {
@@ -6218,6 +6392,26 @@
         "highPoint": 1376
       }
     },
+    "fiemme-scritte-dei-pastori-ziano": {
+      "highPoint": 1373,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Le scritte dei pastori – Ziano di Fiemme (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/805812734",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "fiemme-sentiero-botanico": {
       "highPoint": 1308,
       "recommended": {
@@ -6240,6 +6434,26 @@
           "url": "https://www.outdooractive.com/it/r/36860671",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-stava-guagiola-winter": {
+      "highPoint": 1367,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          12
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Stava – Guagiola (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/39882529",
+          "accessedAt": "2026-12-14"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-14",
+        "why": "No summer page from the board for the track from Stava to the Guagiola, so there are no summer months on record; kept to the board’s winter months."
       }
     },
     "fiemme-varena-spianez": {
@@ -7055,6 +7269,42 @@
           "label": "Outdooractive",
           "url": "https://www.outdooractive.com/it/r/805502035",
           "accessedAt": "2026-11-06"
+        }
+      }
+    },
+    "giudicarie-val-benolina-bocca": {
+      "highPoint": 1916,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Val Benolina (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/805078282",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
+    "giudicarie-val-di-bondone-stabol-fresc-avalina": {
+      "highPoint": 2069,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Bondone – Stabol Fresc – Avalina (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/805957287",
+          "accessedAt": "2026-12-14"
         }
       }
     },
@@ -24281,6 +24531,65 @@
         "highPoint": 892
       }
     },
+    "valle-del-chiese-battaglia-del-melino": {
+      "highPoint": 1416,
+      "recommended": {
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Battaglia del Melino (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/808950221",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
+    "valle-del-chiese-cima-pissola-linea-delle-cime": {
+      "highPoint": 2027,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Cima Pissola (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/3478003",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
+    "valle-del-chiese-giro-delle-maresse": {
+      "highPoint": 2084,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Madonna di Campiglio APT, Giro delle Maresse (Outdooractive, recommended months)",
+          "url": "https://www.outdooractive.com/it/r/805958204",
+          "accessedAt": "2026-12-14"
+        }
+      }
+    },
     "valle-gesso-colletto-della-lausa": {
       "highPoint": 1293,
       "snow": {
@@ -24570,6 +24879,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 266
+      }
+    },
+    "valsugana-vetriolo-malga-masi": {
+      "highPoint": 1786,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1786
       }
     },
     "valsugana-vezzena-anello-verle": {

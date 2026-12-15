@@ -8228,6 +8228,91 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "eggental-koesertal-malghe-loop": {
+      "name": "The Köser valley alps loop from Maria Weißenstein",
+      "slug": "koeser-valley-alps-loop-maria-weissenstein",
+      "gloss": "a loop from the pilgrimage church of Maria Weißenstein (Pietralba) on path E5 over the Pichlwiese clearing into the quiet Köser valley, past the Lahner Alm, up path 5 to the Schmieder Alm and the Schönrast, and back on path 15 over the Pichlwiese"
+    },
+    "eggental-woelflhof-winter": {
+      "name": "Path E5 from Deutschnofen to the Wölflhof in winter",
+      "slug": "deutschnofen-woelflhof-winter-e5",
+      "gloss": "a winter walk from the Gibitz square in Deutschnofen (Nova Ponente) on path E5 over gentle snowy slopes and through patches of wood, past the Gattererhof with its view over the Eggental, to the Wölflhof farm inn, and back the same way"
+    },
+    "giudicarie-val-di-bondone-stabol-fresc-avalina": {
+      "name": "The Val di Bondone loop to the Stabol Fresc and Avalina alps",
+      "slug": "val-di-bondone-stabol-fresc-avalina-loop",
+      "gloss": "a loop from the huts of Bondone di Sopra above Roncone up through the meadows to the Malga Fraìn, on a path with many bends under the rock band of the Cengol dal Sal to the wide pastures of the Malga Stabol Fresc, along a level forest road to the Malga Avalina, and down the old Austro-Hungarian military road, the “via dei serbi”"
+    },
+    "giudicarie-val-benolina-bocca": {
+      "name": "Val Benolina to the Bocca di Benolina",
+      "slug": "val-benolina-bocca-di-benolina",
+      "gloss": "a walk from Coradure above Roncone through a wood of huge firs to Larèt, up an old mule track and a pasture path to the little Bait de Balda hut at the head of the Val Benolina, and over the meadow to the Bocca di Benolina, with the Adamello and the Brenta Dolomites in view, and back the same way"
+    },
+    "valle-del-chiese-cima-pissola-linea-delle-cime": {
+      "name": "Cima Pissola and the First World War line from Malga Table",
+      "slug": "cima-pissola-linea-delle-cime-malga-table",
+      "gloss": "a loop from the Malga Table above Castel Condino up the forest road past the Malga Narone, on a path to the long south-east ridge of the Cima Pissola, along the restored First World War positions of the “Linea delle Cime” to the summit cross, and down path SAT 251 and the road back to the malga"
+    },
+    "valle-del-chiese-giro-delle-maresse": {
+      "name": "The Maresse loop over the Cima Pissola to the Lago delle Maresse",
+      "slug": "giro-delle-maresse-cima-pissola-lago",
+      "gloss": "a loop from the Malga Table above Castel Condino up to the First World War positions on the Cima Pissola, along the ridge on path SAT 251 past the Cima Maresse and the Cima Clevet to the Bocca di Bosco, and down path SAT 252 past the Bocca di Clevet to the little Lago delle Maresse and the Malga Maresse, and back on the forest road"
+    },
+    "valle-del-chiese-battaglia-del-melino": {
+      "name": "The Monte Melino First World War positions from Castel Condino",
+      "slug": "monte-melino-battaglia-castel-condino",
+      "gloss": "a walk from Castel Condino past the sports centre to the First World War trenches at Plaze, up a path through a beech wood to a crossroads at 1,040 m and on to the meadows of the Melino and the stone barracks of the Italian positions, back to the crossroads, and down past the Chiesetta dei Morti and the Stations of the Cross lane into the village"
+    },
+    "campiglio-lago-delle-malghette-zeledria": {
+      "name": "Lago delle Malghette from the Malga Zeledria car park",
+      "slug": "lago-delle-malghette-malga-zeledria",
+      "gloss": "a walk from the Malga Zeledria car park near Madonna di Campiglio on a path through a clearing and along forest tracks past Palù della Fava, on path 201 to the Lago delle Malghette and its hut, round the north shore to the Malga Piano, and back the same way"
+    },
+    "fiemme-giro-di-solombo-carano": {
+      "name": "The Solombo loop through the woods above Carano",
+      "slug": "giro-di-solombo-carano",
+      "gloss": "a loop from Località Calvello above Carano on a level forest road through larch, Scots pine and spruce woods round the little Solombo hill to the open Piani di Sedel, with views of the Lagorai, down to Pian de Mezzo and the Maso dello Speck, and back down to the start"
+    },
+    "fiemme-stava-guagiola-winter": {
+      "name": "From Stava to the Guagiola meadow through the larches in winter",
+      "slug": "stava-guagiola-winter-larch-wood",
+      "gloss": "a winter walk from the El Zerilo ranch above Stava on a dirt road through a sparse wood of tall larches up to the lone hut of the Guagiola, with a wide meadow and a view of the Lagorai, down to a picnic area just below, and back the same way"
+    },
+    "fiemme-scritte-dei-pastori-ziano": {
+      "name": "The shepherds’ rock writings above Ziano di Fiemme",
+      "slug": "scritte-dei-pastori-ziano-di-fiemme",
+      "gloss": "a short loop from the road to the Valaverta farm above Ziano di Fiemme up a dirt road and path 509, then on a path that zigzags up through the woods and runs at the foot of rock walls painted with the red initials and dates of the old shepherds, and down to the forest road and back"
+    },
+    "cembra-roccolo-del-sauch-loop": {
+      "name": "The Roccolo del Sauch loop from the Lago Santo road",
+      "slug": "roccolo-del-sauch-loop-lago-santo-road",
+      "gloss": "a loop from the car park on the road to the Lago Santo above Cembra on forest roads through broadleaf woods to Pozze and the Passo della Croccola, to the Roccolo del Sauch, an old bird-catching maze of trees, and the Rifugio Sauch, and back along the forest road by the herb garden to Pozze and the start"
+    },
+    "fiemme-baite-di-canvere-castelir": {
+      "name": "The Canvere huts from Castelir above Bellamonte",
+      "slug": "baite-di-canvere-castelir-bellamonte",
+      "gloss": "a walk from Castelir above Bellamonte on the forest road behind the El Zirmo hut, climbing steadily through a bright wood of spruce and larch past old alpine huts to the open meadows of Canvere, with stone pines and a view of the Pale di San Martino and the Lagorai, and back the same way"
+    },
+    "valsugana-vetriolo-malga-masi": {
+      "name": "From Vetriolo to the Malga Masi on the Pian de la Casara road",
+      "slug": "vetriolo-malga-masi-pian-de-la-casara",
+      "gloss": "a walk from Vetriolo Terme above Levico on the Strada del Pian de la Casara, a gravel forest road that carries SAT path E309, the European path E5, the Sentiero della Pace and the first stage of the TransLagorai, climbing gently through thick woods to the Malga Masi, and back the same way"
+    },
+    "cortina-cai-449-pianozes-socol": {
+      "name": "CAI path 449 along the Boite from the Lago de Pianozes to Socol",
+      "slug": "cortina-cai-449-lago-pianozes-socol",
+      "gloss": "a gentle walk south of Cortina d’Ampezzo on CAI path 449, a forest track through the woods above the Boite from the little Lago de Pianozes to the hamlet of Socol, and back the same way"
+    },
+    "arabba-cai-22-varda-cherz": {
+      "name": "CAI path 22 from Varda up to the Cherz plateau",
+      "slug": "arabba-cai-22-varda-cherz",
+      "gloss": "a climb from the hamlet of Varda near Arabba on CAI path 22, through larch woods and up a steep farm track and path, to the open Cherz plateau and the Ütia Cherz at about 2,090 m, with wide views of the Sella and the Col di Lana, and back the same way"
+    },
+    "fiemme-sat-tresca-casera-vecia": {
+      "name": "The Troso de Cornon from Pampeago to the Casèra Vecia",
+      "slug": "troso-de-cornon-pampeago-casera-vecia",
+      "gloss": "a walk from the Tresca car park at Pampeago on SAT path E514, the Troso de Cornon, along tracks and paths across the pastures and larch woods on the slopes of the Monte Cornon, past the Baito Val Sossoi, to the Casèra Vecia, and back the same way"
     }
   }
 }
