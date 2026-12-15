@@ -708,6 +708,56 @@ function setupElevationProfile(map, t){
 // dog, on the map as on the home page's "How a walk fits your dog" map: the
 // steepest stretch, the lanes and streets, the high point
 // (trail-along-the-way.js). A km on an Overview line shows its stretch here.
+// The walk's photo opens in a pop-up over the page (owner, 15 Dec 2026): a
+// click outside it, the X in its top-right corner or Escape closes it. The
+// photo tile on the map and the photo itself both open it.
+function openPhotoPopup(src, alt, credit){
+  if(!src || document.getElementById('photoPopup')) return;
+  const opener = document.activeElement;
+  const pop = document.createElement('div');
+  pop.id = 'photoPopup';
+  pop.className = 'photo-pop';
+  pop.setAttribute('role', 'dialog');
+  pop.setAttribute('aria-modal', 'true');
+  pop.setAttribute('aria-label', alt || tx('Photo of this walk'));
+  pop.innerHTML = '<figure class="photo-pop-in">' +
+    '<button type="button" class="photo-pop-close" aria-label="' + itinEsc(tx('Close')) + '"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
+    '<img alt="">' + (credit ? '<figcaption></figcaption>' : '') + '</figure>';
+  const img = pop.querySelector('img');
+  img.src = src;
+  img.alt = alt || '';
+  if(credit) pop.querySelector('figcaption').textContent = credit;
+  const close = () => {
+    document.removeEventListener('keydown', onKey, true);
+    pop.remove();
+    if(opener && typeof opener.focus === 'function') opener.focus();
+  };
+  const onKey = event => {
+    if(event.key !== 'Escape') return;
+    event.stopPropagation();
+    close();
+  };
+  // Outside the picture: the dark surround. The picture and its caption stay.
+  pop.addEventListener('click', event => {
+    if(event.target === pop || event.target.closest('.photo-pop-close')) close();
+  });
+  document.addEventListener('keydown', onKey, true);
+  document.body.appendChild(pop);
+  pop.querySelector('.photo-pop-close').focus();
+}
+document.addEventListener('click', event => {
+  const target = event.target.closest && event.target.closest('.tl-phototile, #tdHeroPhoto');
+  if(!target) return;
+  const photo = document.getElementById('tdHeroPhoto');
+  const src = photo && (photo.currentSrc || photo.getAttribute('src'));
+  if(!src) return;
+  // Before the tile's own handler, which opened the photo in a new tab.
+  event.stopPropagation();
+  event.preventDefault();
+  const credit = document.getElementById('tdHeroCreditText');
+  openPhotoPopup(src, photo.alt, credit ? credit.textContent.replace(/\s+/g, ' ').trim() : '');
+}, true);
+
 // Phone widths get the calmer map: numbered marks, one layers sheet, a list
 // card on the full-screen map (owner, 15 Dec 2026).
 function isPhoneMap(){
@@ -2174,6 +2224,49 @@ function renderTrail(t){
     // the route line, POIs and place names stay readable on top of it.
     const layerSwitch = document.getElementById('tdLayerSwitch');
     if (layerSwitch){
+      // One small button in the bottom-left corner says which map is showing
+      // and opens the three choices (owner, 15 Dec 2026). The choices are the
+      // same buttons as before, so everything wired to them still works.
+      const typeWrap = document.createElement('div');
+      typeWrap.className = 'map-type';
+      const typeBtn = document.createElement('button');
+      typeBtn.type = 'button';
+      typeBtn.id = 'mapTypeBtn';
+      typeBtn.className = 'map-type-btn';
+      typeBtn.setAttribute('aria-haspopup', 'true');
+      typeBtn.setAttribute('aria-controls', 'tdLayerSwitch');
+      layerSwitch.parentNode.insertBefore(typeWrap, layerSwitch);
+      typeWrap.appendChild(layerSwitch);
+      typeWrap.appendChild(typeBtn);
+      layerSwitch.classList.add('map-type-menu');
+      const setTypeOpen = open => {
+        layerSwitch.hidden = !open;
+        typeBtn.setAttribute('aria-expanded', String(open));
+      };
+      const paintType = () => {
+        const base = layerSwitch.querySelector('[data-maplayer].on') || layerSwitch.querySelector('[data-maplayer]');
+        const relief = layerSwitch.querySelector('[data-map3d][aria-pressed="true"]');
+        const name = (base ? base.textContent.trim() : tx('Map')) + (relief ? ' · 3D' : '');
+        typeBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2V6z"/><path d="M9 4v14M15 6v14"/></svg><span>' + itinEsc(name) + '</span>';
+        typeBtn.setAttribute('aria-label', tx('Map type') + ': ' + name);
+      };
+      setTypeOpen(false);
+      paintType();
+      typeBtn.addEventListener('click', event => {
+        event.stopPropagation();
+        setTypeOpen(layerSwitch.hidden);
+      });
+      typeWrap.addEventListener('click', event => event.stopPropagation());
+      document.addEventListener('click', () => setTypeOpen(false));
+      // After a choice: the button says the new map, and the choices close.
+      layerSwitch.addEventListener('click', event => {
+        if(!event.target.closest('button')) return;
+        setTimeout(() => { paintType(); setTypeOpen(false); }, 0);
+      });
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(paintType).observe(layerSwitch, { subtree:true, attributes:true, attributeFilter:['aria-pressed', 'class'] });
+      }
+
       const ensureSatelliteLayer = () => {
         if (map.getLayer('satellite-layer')) return true;
         if (!map.isStyleLoaded()) return false;
@@ -2289,23 +2382,14 @@ function renderTrail(t){
           layersPanel.style.display = open ? 'none' : 'flex';
           paintLayers(!open);
         });
-        if(phoneMap){
-          // One sheet for everything the map can show: the map type first
-          // (the Map / Satellite / 3D switch moves in), then the switches.
-          layersPanel.classList.add('map-panel--sheet');
-          const heading = text => {
-            const node = document.createElement('p');
-            node.className = 'map-sheet-h';
-            node.textContent = text;
-            return node;
-          };
-          const typeSwitch = document.getElementById('tdLayerSwitch');
-          layersPanel.insertBefore(heading(tx('Show on the map')), layersPanel.firstChild);
-          if(typeSwitch){
-            layersPanel.insertBefore(typeSwitch, layersPanel.firstChild);
-            layersPanel.insertBefore(heading(tx('Map type')), layersPanel.firstChild);
-          }
-        }
+        // One titled panel of plain rows with on/off switches, on every
+        // screen (owner, 15 Dec 2026): a sheet at the bottom on a phone, a
+        // panel under the button on a computer.
+        layersPanel.classList.add('map-panel--sheet');
+        const sheetHeading = document.createElement('p');
+        sheetHeading.className = 'map-sheet-h';
+        sheetHeading.textContent = tx('Show on the map');
+        layersPanel.insertBefore(sheetHeading, layersPanel.firstChild);
         layersPanel.addEventListener('click', event => event.stopPropagation());
         document.addEventListener('click', () => {
           layersPanel.style.display = 'none';
@@ -2718,12 +2802,11 @@ function renderTrail(t){
               }
               if(showingNearbyOverview){
                 otherTrails.forEach(trail => trail.path.forEach(([lat, lng]) => bounds.extend([lng, lat])));
-                // A phone's switch keeps its name; on and off say the rest.
-                if(!isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'routes', tx('Focus this trail'));
+                // The row is a switch: it keeps its name; on and off say the rest.
                 // Extra room at the top and bottom, where the map's buttons sit.
                 map.fitBounds(bounds, { padding: { top: 64, bottom: isPhoneMap() ? Math.min(320, Math.round(map.getContainer().clientHeight * 0.45)) : 96, left: 48, right: 64 }, maxZoom: 13 });
               } else {
-                if(!isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Nearby trails ({n})', { n: nearbyTrails.length }));
+
                 map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
               }
             });

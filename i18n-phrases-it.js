@@ -1133,6 +1133,7 @@ window.ORMA_PHRASES_IT = {
   "Source:": "Fonte:",
   "Sources:": "Fonti:",
   "Map type": "Tipo di mappa",
+  "Photo of this walk": "Foto di questa passeggiata",
   "Water near the route": "Acqua vicino al percorso",
   "Huts and cafés": "Rifugi e bar",
   "Spring": "Primavera",

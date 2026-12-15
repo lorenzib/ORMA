@@ -60,6 +60,8 @@ describe('the simpler trail page', () => {
   test('Layers stays an icon when opened and closed', () => {
     expect(html).toContain('class="map-btn map-btn--icon"');
     expect(trail).not.toContain("tx('Close') + ' ✕'");
-    expect(trail).toContain('layersBtn.innerHTML = open ? closeIcon : layersIcon;');
+    // A phone's full-screen map has a close button just above, so there the
+    // layers button keeps its icon and shows as pressed (15 Dec 2026).
+    expect(trail).toContain('layersBtn.innerHTML = open && !isPhoneMap() ? closeIcon : layersIcon;');
   });
 });
