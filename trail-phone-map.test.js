@@ -114,6 +114,9 @@ describe('one column of icons on the map; map type on the full-screen map only',
     expect(page).toContain('if(reportBtn && reportBtn.parentNode === mapTools) mapTools.insertBefore(detailsBtn, reportBtn);');
     expect(general).toContain('.td2 .trail-map-box .map-tools{position:absolute;z-index:9;top:12px;right:12px;display:flex;flex-direction:column;overflow:hidden;');
     expect(general).toContain('.td2 .trail-map-box .map-tools>button+button{border-top:1px solid #E6E3D8;}');
+    // A tap on one icon never reaches its neighbour: no enlarged tap area
+    // from the shared phone rule inside the column.
+    expect(general).toContain('.td2 #trailMapBox .map-tools>button::after{content:none;}');
     // Words stay for screen readers, clipped; tooltips name each button.
     expect(general).toContain('.td2 .trail-map-box .map-tools>button span{position:absolute;width:1px;height:1px;');
     expect(template).toContain('<span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>');
