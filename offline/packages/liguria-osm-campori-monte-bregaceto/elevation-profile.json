@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-campori-monte-bregaceto",
+  "distanceKm": 7.9,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 497
+    },
+    {
+      "km": 0.6,
+      "elev": 604
+    },
+    {
+      "km": 1.2,
+      "elev": 664
+    },
+    {
+      "km": 1.8,
+      "elev": 809
+    },
+    {
+      "km": 2.4,
+      "elev": 969
+    },
+    {
+      "km": 3,
+      "elev": 1063
+    },
+    {
+      "km": 3.5,
+      "elev": 1097
+    },
+    {
+      "km": 3.9,
+      "elev": 1122
+    },
+    {
+      "km": 4.1,
+      "elev": 1102
+    },
+    {
+      "km": 4.7,
+      "elev": 1087
+    },
+    {
+      "km": 5.3,
+      "elev": 1009
+    },
+    {
+      "km": 5.9,
+      "elev": 868
+    },
+    {
+      "km": 6.5,
+      "elev": 693
+    },
+    {
+      "km": 7.1,
+      "elev": 643
+    },
+    {
+      "km": 7.7,
+      "elev": 526
+    },
+    {
+      "km": 7.9,
+      "elev": 497
+    }
+  ]
+}

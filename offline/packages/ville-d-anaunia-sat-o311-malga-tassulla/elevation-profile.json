@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ville-d-anaunia-sat-o311-malga-tassulla",
+  "distanceKm": 10,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1747
+    },
+    {
+      "km": 0.8,
+      "elev": 1832
+    },
+    {
+      "km": 1.5,
+      "elev": 1995
+    },
+    {
+      "km": 2.3,
+      "elev": 2018
+    },
+    {
+      "km": 3,
+      "elev": 1977
+    },
+    {
+      "km": 3.8,
+      "elev": 2074
+    },
+    {
+      "km": 4.6,
+      "elev": 2042
+    },
+    {
+      "km": 5,
+      "elev": 2085
+    },
+    {
+      "km": 5.2,
+      "elev": 2062
+    },
+    {
+      "km": 6,
+      "elev": 2064
+    },
+    {
+      "km": 6.7,
+      "elev": 2048
+    },
+    {
+      "km": 7.4,
+      "elev": 1996
+    },
+    {
+      "km": 8.2,
+      "elev": 2003
+    },
+    {
+      "km": 9,
+      "elev": 1882
+    },
+    {
+      "km": 9.7,
+      "elev": 1762
+    },
+    {
+      "km": 10,
+      "elev": 1747
+    }
+  ]
+}

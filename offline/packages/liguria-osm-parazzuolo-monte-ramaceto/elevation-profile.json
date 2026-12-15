@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-parazzuolo-monte-ramaceto",
+  "distanceKm": 14,
+  "ascentM": 462,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 835
+    },
+    {
+      "km": 1.1,
+      "elev": 853
+    },
+    {
+      "km": 2.1,
+      "elev": 855
+    },
+    {
+      "km": 3.2,
+      "elev": 867
+    },
+    {
+      "km": 4.3,
+      "elev": 916
+    },
+    {
+      "km": 5.3,
+      "elev": 1037
+    },
+    {
+      "km": 6.4,
+      "elev": 1145
+    },
+    {
+      "km": 7,
+      "elev": 1279
+    },
+    {
+      "km": 7.3,
+      "elev": 1205
+    },
+    {
+      "km": 8.3,
+      "elev": 1077
+    },
+    {
+      "km": 9.4,
+      "elev": 934
+    },
+    {
+      "km": 10.4,
+      "elev": 879
+    },
+    {
+      "km": 11.5,
+      "elev": 862
+    },
+    {
+      "km": 12.6,
+      "elev": 838
+    },
+    {
+      "km": 13.6,
+      "elev": 837
+    },
+    {
+      "km": 13.8,
+      "elev": 833
+    },
+    {
+      "km": 14,
+      "elev": 835
+    }
+  ]
+}

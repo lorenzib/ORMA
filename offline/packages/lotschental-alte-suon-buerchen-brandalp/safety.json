@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lotschental-alte-suon-buerchen-brandalp",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 260,
+    "highestPointM": 1753,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 46.269188,
+    "lng": 7.826323,
+    "label": "The Bürchen-Gärlich bus stop"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle may graze round the Ronalpe and the Waldstafel in summer: Valais law asks for a lead near livestock.",
+    "The Alte Suon is a working irrigation channel: keep your dog from digging at its banks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the Alte Suon from Bürchen to the Brandalp": "Lungo la Alte Suon da Bürchen alla Brandalp",
+    "The Bürchen-Gärlich bus stop": "La fermata dell’autobus di Bürchen-Gärlich",
+    "Cattle may graze round the Ronalpe and the Waldstafel in summer: Valais law asks for a lead near livestock.": "D’estate le mucche possono pascolare attorno alla Ronalpe e al Waldstafel: la legge vallesana chiede il guinzaglio vicino al bestiame.",
+    "The Alte Suon is a working irrigation channel: keep your dog from digging at its banks.": "La Alte Suon è un canale d’irrigazione in uso: non lasciare che il cane scavi sulle sue sponde."
+  }
+}

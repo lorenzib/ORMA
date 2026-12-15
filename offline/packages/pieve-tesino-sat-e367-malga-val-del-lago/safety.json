@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-sat-e367-malga-val-del-lago",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 735,
+    "highestPointM": 1828,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 46.119206,
+    "lng": 11.607995,
+    "label": "Val Malene, where SAT path 367 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze around Malga Quarazza and Malga Val del Lago in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Val del Lago from Val Malene": "Malga Val del Lago da Val Malene",
+    "Val Malene, where SAT path 367 begins": "La Val Malene, dove inizia il sentiero SAT 367",
+    "Cows may graze around Malga Quarazza and Malga Val del Lago in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Quarazza e alla Malga Val del Lago: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

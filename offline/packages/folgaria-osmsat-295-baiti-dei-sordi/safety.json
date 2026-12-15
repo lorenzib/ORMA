@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-osmsat-295-baiti-dei-sordi",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 305,
+    "highestPointM": 1024,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 45.927568,
+    "lng": 11.259916,
+    "label": "Dazio, where SAT path 295 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9291039,
+      "lng": 11.2604553,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9240693,
+      "lng": 11.2654142,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Folgaria asks for dogs on a lead in places open to the public.",
+    "Pedemonte asks for dogs on a lead in public places, and a muzzle on large dogs.",
+    "About 2.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baiti dei Sordi from Dazio": "Baiti dei Sordi da Dazio",
+    "Dazio, where SAT path 295 begins": "Dazio, dove inizia il sentiero SAT 295",
+    "Folgaria asks for dogs on a lead in places open to the public.": "Folgaria chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Pedemonte asks for dogs on a lead in public places, and a muzzle on large dogs.": "Pedemonte chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
+    "About 2.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

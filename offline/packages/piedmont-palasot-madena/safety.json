@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-palasot-madena",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 142,
+    "highestPointM": 1133,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 39
+  },
+  "trailhead": {
+    "lat": 45.453004,
+    "lng": 7.701943,
+    "label": "Palasot, Castelnuovo Nigra, where CAI path 919 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Madena from Palasot": "Da Palasot a Madena",
+    "Palasot, Castelnuovo Nigra, where CAI path 919 starts": "Palasot, Castelnuovo Nigra, dove parte il sentiero CAI 919",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

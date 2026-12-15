@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-quarti-sella-del-gavo",
+  "distanceKm": 6.3,
+  "ascentM": 290,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1387
+    },
+    {
+      "km": 0.5,
+      "elev": 1467
+    },
+    {
+      "km": 1,
+      "elev": 1528
+    },
+    {
+      "km": 1.5,
+      "elev": 1580
+    },
+    {
+      "km": 1.9,
+      "elev": 1574
+    },
+    {
+      "km": 2.4,
+      "elev": 1587
+    },
+    {
+      "km": 2.9,
+      "elev": 1633
+    },
+    {
+      "km": 3.2,
+      "elev": 1660
+    },
+    {
+      "km": 3.3,
+      "elev": 1647
+    },
+    {
+      "km": 3.8,
+      "elev": 1594
+    },
+    {
+      "km": 4.2,
+      "elev": 1570
+    },
+    {
+      "km": 4.7,
+      "elev": 1591
+    },
+    {
+      "km": 5.2,
+      "elev": 1534
+    },
+    {
+      "km": 5.7,
+      "elev": 1488
+    },
+    {
+      "km": 6.1,
+      "elev": 1402
+    },
+    {
+      "km": 6.3,
+      "elev": 1387
+    }
+  ]
+}

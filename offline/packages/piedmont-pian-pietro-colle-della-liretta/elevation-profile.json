@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pian-pietro-colle-della-liretta",
+  "distanceKm": 6.5,
+  "ascentM": 298,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1345
+    },
+    {
+      "km": 0.2,
+      "elev": 1348
+    },
+    {
+      "km": 0.5,
+      "elev": 1309
+    },
+    {
+      "km": 1,
+      "elev": 1266
+    },
+    {
+      "km": 1.5,
+      "elev": 1207
+    },
+    {
+      "km": 2,
+      "elev": 1155
+    },
+    {
+      "km": 2.5,
+      "elev": 1143
+    },
+    {
+      "km": 3,
+      "elev": 1094
+    },
+    {
+      "km": 3.2,
+      "elev": 1080
+    },
+    {
+      "km": 3.4,
+      "elev": 1093
+    },
+    {
+      "km": 3.9,
+      "elev": 1108
+    },
+    {
+      "km": 4.4,
+      "elev": 1166
+    },
+    {
+      "km": 4.9,
+      "elev": 1195
+    },
+    {
+      "km": 5.3,
+      "elev": 1240
+    },
+    {
+      "km": 5.9,
+      "elev": 1303
+    },
+    {
+      "km": 6.3,
+      "elev": 1348
+    },
+    {
+      "km": 6.5,
+      "elev": 1345
+    }
+  ]
+}
