@@ -65,6 +65,14 @@ describe('map type and what to show: one row under the map', () => {
     expect(general).toContain('.td2 .map-row .map-chip.on,.td2 .map-row .map-chip[aria-pressed="true"]{border-color:#A9C6AE;background:#E3EEE4;color:#2F4A38;}');
   });
 
+  test('a tap on Map or Satellite before the map is ready is kept and applied, and 3D waits greyed', () => {
+    expect(page).toContain('if(applyBase(sat)) { waitingBase = null; return; }');
+    expect(page).toContain("if(!alreadyWaiting) map.once('idle', applyWaitingBase);");
+    expect(page).toContain('if(reliefBtn) reliefBtn.disabled = true;');
+    expect(page).toContain('if(reliefToggle) reliefToggle.disabled = false;');
+    expect(general).toContain('.td2 .map-row .td-layer-switch button:disabled{opacity:.45;cursor:default;}');
+  });
+
   test('nothing for map type or layers is left on the map, and nothing of the sheet or the corner menu is left in the code', () => {
     expect(page).toContain('layersPanel.remove();');
     expect(page).toContain('if(layersBtn) layersBtn.remove();');

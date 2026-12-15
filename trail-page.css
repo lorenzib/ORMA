@@ -1717,6 +1717,7 @@ body.map-fs-open #authModal{z-index:320;}
 .td2 .map-row .td-layer-switch{position:static;flex:none;display:inline-flex;gap:0;padding:3px;border:1px solid #DEDDD0;border-radius:12px;background:#fff;}
 .td2 .map-row .td-layer-switch button{min-height:32px;padding:0 12px;border:0;border-radius:9px;background:none;box-shadow:none;color:#27352B;font:700 13px/1 'Inter',sans-serif;cursor:pointer;}
 .td2 .map-row .td-layer-switch button.on,.td2 .map-row .td-layer-switch button[aria-pressed="true"]{background:#3D5445;color:#fff;}
+.td2 .map-row .td-layer-switch button:disabled{opacity:.45;cursor:default;}
 .td2 .map-row .map-chip{flex:none;display:inline-flex;align-items:center;min-height:36px;margin:0;padding:0 11px;border:1px solid #DEDDD0;border-radius:999px;background:#fff;box-shadow:none;color:#27352B;font:600 12.5px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
 .td2 .map-row .map-chip[hidden]{display:none;}
 .td2 .map-row .map-chip.on,.td2 .map-row .map-chip[aria-pressed="true"]{border-color:#A9C6AE;background:#E3EEE4;color:#2F4A38;}

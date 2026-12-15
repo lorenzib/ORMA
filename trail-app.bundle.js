@@ -21196,10 +21196,8 @@ function renderTrail(t){
         }, belowRoutes);
         return true;
       };
-      layerSwitch.addEventListener('click', (e) => {
-        const btn = e.target.closest('[data-maplayer]');
-        if (!btn || !ensureSatelliteLayer()) return;
-        const sat = btn.getAttribute('data-maplayer') === 'satellite';
+      const applyBase = (sat) => {
+        if(!ensureSatelliteLayer()) return false;
         map.setLayoutProperty('satellite-layer', 'visibility', sat ? 'visible' : 'none');
         // Let the real path in the photo show through the walk.
         window.ORMAMapStyle.setLinesOnImagery(map, 'single-trail-path-line', sat);
@@ -21211,12 +21209,34 @@ function renderTrail(t){
             try { map.setLayoutProperty(layer.id, 'visibility', sat ? 'none' : 'visible'); } catch(err){}
           }
         });
+        return true;
+      };
+      // The row shows before the map is ready. A tap on Map or Satellite in
+      // that window is kept and applied once the map can take it, never
+      // dropped (15 Dec 2026). 3D waits, greyed, until the map has loaded.
+      let waitingBase = null;
+      const applyWaitingBase = () => {
+        if(waitingBase === null) return;
+        if(applyBase(waitingBase)) waitingBase = null;
+        else map.once('idle', applyWaitingBase);
+      };
+      const reliefBtn = layerSwitch.querySelector('[data-map3d]');
+      // Enabled where its click is wired, once the map has loaded.
+      if(reliefBtn) reliefBtn.disabled = true;
+      layerSwitch.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-maplayer]');
+        if (!btn) return;
+        const sat = btn.getAttribute('data-maplayer') === 'satellite';
         // Base buttons only, the 3D toggle keeps its own pressed state.
         layerSwitch.querySelectorAll('[data-maplayer]').forEach(b => {
           const on = b === btn;
           b.classList.toggle('on', on);
           b.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
+        if(applyBase(sat)) { waitingBase = null; return; }
+        const alreadyWaiting = waitingBase !== null;
+        waitingBase = sat;
+        if(!alreadyWaiting) map.once('idle', applyWaitingBase);
       });
     }
 
@@ -21259,8 +21279,9 @@ function renderTrail(t){
       setLayerChipLabel(document.getElementById('contoursToggle'), 'mountain', tx('Contour lines'));
       addTerrainSource(map);
       increaseLabelDensity(map);
-      addTerrainToggle(map, 'trailDetailMap', 1.5, 45,
-        document.querySelector('#tdLayerSwitch [data-map3d]'));
+      const reliefToggle = document.querySelector('#tdLayerSwitch [data-map3d]');
+      addTerrainToggle(map, 'trailDetailMap', 1.5, 45, reliefToggle);
+      if(reliefToggle) reliefToggle.disabled = false;
       const loadSecondaryPois = () => {
         renderAllLifts(map, { visible: liftsVisible });
         if (typeof initDetailPois === 'function') initDetailPois(map, t);
