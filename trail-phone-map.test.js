@@ -91,7 +91,7 @@ describe('map type and what to show: one row under the map', () => {
 
   test('on a phone the row scrolls inside itself, with a fade where there is more', () => {
     expect(phoneCss).toContain('.td2 .map-row-scroll{flex-wrap:nowrap;overflow-x:auto;');
-    expect(phoneCss).toContain('.td2 .map-row.has-more::after{');
+    expect(phoneCss).toContain('.td2 .map-row.has-more .map-row-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);');
     expect(page).toContain("mapRow.classList.toggle('has-more',");
     // Order: the switch, then water, walks nearby, huts.
     expect(phoneCss).toContain('.td2 .map-row #fountainsToggle{order:1;}');

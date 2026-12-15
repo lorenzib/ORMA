@@ -1713,11 +1713,11 @@ body.map-fs-open #authModal{z-index:320;}
    layers button, panel or map type button on the map itself. */
 .td2 .trail-map-box :is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}
 .td2 .map-row{position:relative;min-width:0;}
-.td2 .map-row-scroll{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 0 0;}
+.td2 .map-row-scroll{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;}
 .td2 .map-row .td-layer-switch{position:static;flex:none;display:inline-flex;gap:0;padding:3px;border:1px solid #DEDDD0;border-radius:12px;background:#fff;}
 .td2 .map-row .td-layer-switch button{min-height:32px;padding:0 12px;border:0;border-radius:9px;background:none;box-shadow:none;color:#27352B;font:700 13px/1 'Inter',sans-serif;cursor:pointer;}
 .td2 .map-row .td-layer-switch button.on,.td2 .map-row .td-layer-switch button[aria-pressed="true"]{background:#3D5445;color:#fff;}
-.td2 .map-row .map-chip{flex:none;display:inline-flex;align-items:center;min-height:38px;margin:0;padding:0 14px;border:1px solid #DEDDD0;border-radius:999px;background:#fff;box-shadow:none;color:#27352B;font:600 13px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
+.td2 .map-row .map-chip{flex:none;display:inline-flex;align-items:center;min-height:36px;margin:0;padding:0 11px;border:1px solid #DEDDD0;border-radius:999px;background:#fff;box-shadow:none;color:#27352B;font:600 12.5px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
 .td2 .map-row .map-chip[hidden]{display:none;}
 .td2 .map-row .map-chip.on,.td2 .map-row .map-chip[aria-pressed="true"]{border-color:#A9C6AE;background:#E3EEE4;color:#2F4A38;}
 .td2 .map-row .map-chip svg,.td2 .map-row .map-chip .orma-icon,.td2 .map-row .map-chip img{display:none;}
@@ -1730,6 +1730,8 @@ body.map-fs-open #authModal{z-index:320;}
 .td2 .trail-map-box.map-fs:has(.hk-live) .map-row,.trail-map-box.loop-composer-active .map-row{display:none!important;}
 /* The photo tile takes the top-left corner the layers button left. */
 html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
+/* Not on the full-screen map: the corner is the Record button's there. */
+html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
 
 /* The walk's photo in a pop-up: click outside, the X or Escape closes it. */
 .photo-pop{position:fixed;inset:0;z-index:420;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(20,28,23,.72);}
@@ -1752,20 +1754,20 @@ html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
      at the right edge says there is more. */
   .td2 .map-row-scroll{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:10px 12px;}
   .td2 .map-row-scroll::-webkit-scrollbar{display:none;}
-  .td2 .map-row.has-more::after{content:"";position:absolute;top:0;right:0;bottom:0;width:40px;pointer-events:none;background:linear-gradient(90deg,rgba(244,242,234,0),var(--bg,#F4F2EA));}
+  .td2 .map-row.has-more .map-row-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);}
   .td2 .map-row :is(#routesToggle,#foodToggle,#placesToggle,#liftsToggle,#contoursToggle){display:none;}
   .td2 .map-row .td-layer-switch{order:0;}
   .td2 .map-row #fountainsToggle{order:1;}
   .td2 .map-row #nearbyToggle{order:2;}
   .td2 .map-row #hutsToggle{order:3;}
-  .td2 .map-row .map-chip{font-size:14px;}
+  .td2 .map-row-scroll{gap:8px;}
+  .td2 .map-row .map-chip{min-height:38px;padding:0 14px;font-size:14px;}
   html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}
   /* Report a hazard is an icon on a phone map; its words stay for screen readers. */
   .td2 .trail-map-box .map-hazard-report-btn{display:grid;place-items:center;width:42px;height:42px;min-height:0;padding:0;border-radius:12px;}
   .td2 .trail-map-box .map-hazard-report-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
   /* Full screen: close, then the find-me button under it, top right. */
   .td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 50px);}
-  html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
 
   /* The marks card. */
   .td2 .trail-map-box.map-fs .map-along-card{display:block;position:absolute;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:8;padding:2px 14px;border-radius:16px;background:#fff;box-shadow:0 4px 18px rgba(20,30,24,.22);}
@@ -1788,7 +1790,6 @@ html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
      row, then the hazard flag in the right corner above the row. */
   .td2 .trail-map-box.map-fs>.map-row{left:0;right:0;bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 2px);}
   .td2 .trail-map-box.map-fs>.map-row .map-row-scroll{padding:8px 12px;}
-  .td2 .trail-map-box.map-fs>.map-row::after{display:none;}
   .td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:12px;}
   .td2 .trail-map-box:has(.mobile-map-hike-slot:not(:empty)) .map-hazard-report-btn{bottom:60px;}
   .td2 .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:calc(max(12px,env(safe-area-inset-bottom)) + var(--along-h,0px) + 64px);}
