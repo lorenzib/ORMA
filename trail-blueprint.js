@@ -961,10 +961,12 @@
       if (!r.icon) return `<span class="pill-ring">${icons.line('time')}</span>`;
       return icons.print(r.icon, r.plain ? undefined : { mark: 'care' });
     };
+    // One line per note (owner's compact layout A, 15 Dec 2026): icon, title
+    // and text run on, the km tag sits at the right.
     const rowMarkup = r => `
       <div class="safety-row ${r.plain ? 'is-note' : 'is-caution'}"${r.guideId ? ` data-guide-id="${esc(r.guideId)}"` : ''}>
         <span class="pill${window.ORMAIcons ? ' pill--icon' : ''}">${rowIcon(r)}<span class="pill-word">${r.plain ? '' : tx('Caution')}</span></span>
-        <span class="safety-row-copy"><b>${r.ranges && along ? `<button type="button" class="tp-km" data-stretch="${esc(r.kind || '')}" data-ranges="${esc(JSON.stringify(r.ranges))}" aria-label="${esc(tx('Show on the map'))}: km ${esc(along.kmWords(r.ranges, num))}">km ${esc(along.kmWords(r.ranges, num))}</button> ` : ''}${esc(r.title)}</b><small>${esc(rowText(r))}</small></span>
+        <span class="safety-row-copy"><b>${esc(r.title)}</b> <small>${esc(rowText(r))}</small></span>${r.ranges && along ? `<button type="button" class="tp-km" data-stretch="${esc(r.kind || '')}" data-ranges="${esc(JSON.stringify(r.ranges))}" aria-label="${esc(tx('Show on the map'))}: km ${esc(along.kmWords(r.ranges, num))}">km ${esc(along.kmShort(r.ranges, num))}</button>` : ''}
       </div>`;
     box.innerHTML = rows.map(rowMarkup).join('');
     // With a km on any line the card reads as the walk, start to end.

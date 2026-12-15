@@ -654,7 +654,7 @@ function aboutHtml(t) {
   const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
   const placed = dogLines.some(row => row.ranges);
   const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
-    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmWords(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
+    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmShort(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
   const routeRows = (t.about.rows || []).map(li).join('');
   const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
   return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
