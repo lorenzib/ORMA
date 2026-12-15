@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-champ-fleury-le-mont",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 112,
+    "highestPointM": 690,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 45.327929,
+    "lng": 6.285019,
+    "label": "Champ Fleury, Sainte-Marie-de-Cuines, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.3279033,
+      "lng": 6.2850715,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3266734,
+      "lng": 6.2843728,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3309627,
+      "lng": 6.2958068,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.332583,
+      "lng": 6.2962215,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3331911,
+      "lng": 6.2969591,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Mont from Champ Fleury": "Da Champ Fleury a Le Mont",
+    "Champ Fleury, Sainte-Marie-de-Cuines, where the waymarked path starts": "Champ Fleury, Sainte-Marie-de-Cuines, dove parte il sentiero segnato",
+    "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

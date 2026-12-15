@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-station-de-ski-de-reallon-sous-font-guillarde",
+  "distanceKm": 3,
+  "ascentM": 179,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1560
+    },
+    {
+      "km": 0.2,
+      "elev": 1589
+    },
+    {
+      "km": 0.5,
+      "elev": 1630
+    },
+    {
+      "km": 0.7,
+      "elev": 1646
+    },
+    {
+      "km": 0.9,
+      "elev": 1664
+    },
+    {
+      "km": 1.1,
+      "elev": 1699
+    },
+    {
+      "km": 1.4,
+      "elev": 1726
+    },
+    {
+      "km": 1.5,
+      "elev": 1738
+    },
+    {
+      "km": 1.6,
+      "elev": 1730
+    },
+    {
+      "km": 1.8,
+      "elev": 1705
+    },
+    {
+      "km": 2,
+      "elev": 1670
+    },
+    {
+      "km": 2.2,
+      "elev": 1650
+    },
+    {
+      "km": 2.5,
+      "elev": 1631
+    },
+    {
+      "km": 2.7,
+      "elev": 1598
+    },
+    {
+      "km": 2.9,
+      "elev": 1567
+    },
+    {
+      "km": 3,
+      "elev": 1560
+    }
+  ]
+}

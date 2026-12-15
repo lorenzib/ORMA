@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
+  "distanceKm": 3.9,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1801
+    },
+    {
+      "km": 0.3,
+      "elev": 1799
+    },
+    {
+      "km": 0.7,
+      "elev": 1793
+    },
+    {
+      "km": 0.9,
+      "elev": 1764
+    },
+    {
+      "km": 1,
+      "elev": 1762
+    },
+    {
+      "km": 1.2,
+      "elev": 1764
+    },
+    {
+      "km": 1.5,
+      "elev": 1789
+    },
+    {
+      "km": 1.8,
+      "elev": 1829
+    },
+    {
+      "km": 2.1,
+      "elev": 1851
+    },
+    {
+      "km": 2.4,
+      "elev": 1862
+    },
+    {
+      "km": 2.7,
+      "elev": 1930
+    },
+    {
+      "km": 2.9,
+      "elev": 1954
+    },
+    {
+      "km": 3.2,
+      "elev": 1962
+    },
+    {
+      "km": 3.5,
+      "elev": 2026
+    },
+    {
+      "km": 3.8,
+      "elev": 2011
+    },
+    {
+      "km": 3.9,
+      "elev": 2006
+    }
+  ]
+}

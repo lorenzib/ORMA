@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-grand-villard-eglise-saint-antoine",
+  "distanceKm": 2.9,
+  "ascentM": 171,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 610
+    },
+    {
+      "km": 0.3,
+      "elev": 672
+    },
+    {
+      "km": 0.4,
+      "elev": 688
+    },
+    {
+      "km": 0.7,
+      "elev": 705
+    },
+    {
+      "km": 0.9,
+      "elev": 717
+    },
+    {
+      "km": 1.1,
+      "elev": 695
+    },
+    {
+      "km": 1.3,
+      "elev": 686
+    },
+    {
+      "km": 1.5,
+      "elev": 674
+    },
+    {
+      "km": 1.7,
+      "elev": 695
+    },
+    {
+      "km": 1.9,
+      "elev": 713
+    },
+    {
+      "km": 2.1,
+      "elev": 730
+    },
+    {
+      "km": 2.2,
+      "elev": 721
+    },
+    {
+      "km": 2.4,
+      "elev": 694
+    },
+    {
+      "km": 2.6,
+      "elev": 675
+    },
+    {
+      "km": 2.9,
+      "elev": 618
+    }
+  ]
+}

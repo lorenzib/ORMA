@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-fournel-refuge-de-sornin",
+  "distanceKm": 3.5,
+  "ascentM": 397,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 985
+    },
+    {
+      "km": 0.3,
+      "elev": 1041
+    },
+    {
+      "km": 0.6,
+      "elev": 1108
+    },
+    {
+      "km": 0.8,
+      "elev": 1146
+    },
+    {
+      "km": 1.1,
+      "elev": 1230
+    },
+    {
+      "km": 1.3,
+      "elev": 1294
+    },
+    {
+      "km": 1.6,
+      "elev": 1340
+    },
+    {
+      "km": 1.7,
+      "elev": 1367
+    },
+    {
+      "km": 1.8,
+      "elev": 1352
+    },
+    {
+      "km": 2.1,
+      "elev": 1304
+    },
+    {
+      "km": 2.3,
+      "elev": 1235
+    },
+    {
+      "km": 2.6,
+      "elev": 1155
+    },
+    {
+      "km": 2.9,
+      "elev": 1126
+    },
+    {
+      "km": 3.1,
+      "elev": 1054
+    },
+    {
+      "km": 3.4,
+      "elev": 995
+    },
+    {
+      "km": 3.5,
+      "elev": 985
+    }
+  ]
+}

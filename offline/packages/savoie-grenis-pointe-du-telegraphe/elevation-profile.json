@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-grenis-pointe-du-telegraphe",
+  "distanceKm": 5.9,
+  "ascentM": 397,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1239
+    },
+    {
+      "km": 0.5,
+      "elev": 1351
+    },
+    {
+      "km": 0.9,
+      "elev": 1411
+    },
+    {
+      "km": 1.4,
+      "elev": 1461
+    },
+    {
+      "km": 1.8,
+      "elev": 1483
+    },
+    {
+      "km": 2.2,
+      "elev": 1550
+    },
+    {
+      "km": 2.6,
+      "elev": 1583
+    },
+    {
+      "km": 2.9,
+      "elev": 1636
+    },
+    {
+      "km": 3.1,
+      "elev": 1624
+    },
+    {
+      "km": 3.5,
+      "elev": 1574
+    },
+    {
+      "km": 4,
+      "elev": 1527
+    },
+    {
+      "km": 4.4,
+      "elev": 1462
+    },
+    {
+      "km": 4.9,
+      "elev": 1421
+    },
+    {
+      "km": 5.3,
+      "elev": 1380
+    },
+    {
+      "km": 5.8,
+      "elev": 1275
+    },
+    {
+      "km": 5.9,
+      "elev": 1239
+    }
+  ]
+}
