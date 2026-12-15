@@ -1,9 +1,9 @@
 /**
- * The calmer map (owner, 15 Dec 2026, option L): on a phone numbered dots
- * that carry their label, water only near the route, and fewer buttons. One
- * button on the map, "Water, huts and food", shows or hides the three
- * together; the map type is on the full-screen map only; nothing sits under
- * the map.
+ * The calmer map (owner, 15 Dec 2026): on a phone numbered dots that carry
+ * their label and water only near the route. One column of three icons, top
+ * right: expand, water-huts-food on or off, the hazard flag. The map type is
+ * on the full-screen map only; nothing sits under the map or in the small
+ * map's bottom-left corner.
  * @jest-environment node
  */
 const fs = require('fs');
@@ -34,10 +34,13 @@ describe('the phone trail map: numbered dots with their labels', () => {
     // Right or left first, by which half of the map the dot is in.
     expect(page).toContain("const order = spot.x < frame.left + frame.width / 2 ? ['r', 'l', 't', 'b'] : ['l', 'r', 't', 'b'];");
     // What a label keeps clear of: the photo, the buttons, the other marks.
-    expect(page).toContain(".tl-phototile, .app-trail-thumb, #mapExpandBtn, .maplibregl-ctrl-top-right .maplibregl-ctrl, #addReportBtn, .map-corner > *,");
+    expect(page).toContain(".tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *,");
+    // Softer: the water, hut and café marks and the place names on screen.
+    expect(page).toContain("const marksOn = ['detail-water-layer', 'detail-huts-layer', 'detail-bars-layer'].filter(id => map.getLayer(id));");
+    expect(page).toContain("+ soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;");
     expect(page).toContain('const others = taken.concat(placedLabels, spots.filter(s => s !== spot).map(s => s.rect));');
     // Placed again whenever the map has moved or changed size.
-    expect(page).toContain("map.on('moveend', placeSoon);");
+    expect(page).toContain("map.on('moveend', () => { placeSoon(); map.once('idle', placeSoon); });");
     expect(page).toContain("map.on('resize', placeSoon);");
   });
 
@@ -51,6 +54,8 @@ describe('the phone trail map: numbered dots with their labels', () => {
     const along = require('./trail-along-the-way.js');
     const source = read('trail-along-the-way.js');
     expect(source).toContain("label: tx('Lanes and streets'), km });");
+    // The label on the map says how far, like the other two say how much.
+    expect(page).toContain("const markLabel = p => p.kind === 'road' && p.km ? p.label + ' · ' + num(p.km) + ' km' : p.label;");
     expect(typeof along.marks).toBe('function');
   });
 
@@ -66,7 +71,7 @@ describe('the phone trail map: numbered dots with their labels', () => {
   });
 });
 
-describe('one button on the map; map type on the full-screen map only', () => {
+describe('one column of icons on the map; map type on the full-screen map only', () => {
   const general = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
 
   test('nothing sits under the map', () => {
@@ -82,10 +87,36 @@ describe('one button on the map; map type on the full-screen map only', () => {
     expect(page).toContain('DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });');
     expect(page).toContain('const poiStates = { fountains: true, huts: true, food: true, places: false };');
     expect(read('detail-pois.js')).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food']);");
-    // Bottom left; filled dark green when on, white when off.
-    expect(general).toContain('.td2 .map-corner{position:absolute;z-index:9;left:14px;bottom:14px;display:flex;flex-direction:column-reverse;');
-    expect(general).toContain('.td2 .map-corner-btn.on{border-color:#3D5445;background:#3D5445;color:#fff;}');
-    expect(general).toMatch(/\.td2 \.map-corner-btn\{[^}]*background:#fff;/);
+    // An icon with its name for screen readers and as a tooltip.
+    expect(page).toContain("detailsBtn.setAttribute('aria-label', tx('Water, huts and food'));");
+    expect(page).toContain("detailsBtn.title = tx('Water, huts and food');");
+    // A dark green cell with a white icon when on, white when off.
+    expect(general).toContain('.td2 .trail-map-box .map-tools>.map-details-btn.on{background:#3D5445;color:#fff;}');
+    expect(general).toMatch(/\.td2 \.trail-map-box \.map-tools>button\{[^}]*background:#fff;[^}]*color:#27352B;/);
+  });
+
+  test('expand, the on/off and the hazard flag are one column, top right, icons only', () => {
+    const template = read('trail.html');
+    const column = template.slice(template.indexOf('<div id="mapTools" class="map-tools">'));
+    expect(column.indexOf('id="mapExpandBtn"')).toBeGreaterThan(0);
+    expect(column.indexOf('id="addReportBtn"')).toBeGreaterThan(column.indexOf('id="mapExpandBtn"'));
+    expect(column.indexOf('id="addReportBtn"')).toBeLessThan(column.indexOf('</div>'));
+    // Pages built before this change: the script gathers the two buttons.
+    expect(page).toContain('[expandBtn, reportBtn].forEach(button => { if(button && button.parentNode !== mapTools) mapTools.appendChild(button); });');
+    expect(page).toContain('if(reportBtn && reportBtn.parentNode === mapTools) mapTools.insertBefore(detailsBtn, reportBtn);');
+    expect(general).toContain('.td2 .trail-map-box .map-tools{position:absolute;z-index:9;top:12px;right:12px;display:flex;flex-direction:column;overflow:hidden;');
+    expect(general).toContain('.td2 .trail-map-box .map-tools>button+button{border-top:1px solid #E6E3D8;}');
+    // Words stay for screen readers, clipped; tooltips name each button.
+    expect(general).toContain('.td2 .trail-map-box .map-tools>button span{position:absolute;width:1px;height:1px;');
+    expect(template).toContain('<span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>');
+    expect(page).toContain("if(reportBtn) reportBtn.title = tx('Report a hazard');");
+    expect(page).toContain("if(expandBtn) expandBtn.title = on ? tx('Close map') : tx('Expand map');");
+    // Zoom and find-me sit under the column, never on it.
+    expect(css).toContain('.td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;}');
+    expect(read('app-shell.css')).toContain('#trailMapBox:not(.map-fs) .map-tools{top:calc(12px + env(safe-area-inset-top,0px));}');
+    // Nothing in the small map's bottom-left corner.
+    expect(general).toContain('.td2 .map-corner{display:none;');
+    expect(general).toContain('.td2 .trail-map-box.map-fs .map-corner{display:flex;}');
   });
 
   test('the old choices are gone from the page and the code: no panel, sheet, row or chips', () => {
@@ -103,13 +134,12 @@ describe('one button on the map; map type on the full-screen map only', () => {
     expect(page).toContain('window.ORMAMapStyle.addHikingRoutes(map, {');
   });
 
-  test('the map type is never on the small map; the full-screen map has it bottom left, under the button', () => {
+  test('the map type is never on the small map; the full-screen map has it bottom left', () => {
     expect(general).toContain('.td2 .trail-map-box .td-layer-switch{display:none;}');
     expect(general).toContain('.td2 .trail-map-box.map-fs .map-corner .td-layer-switch{position:static;display:inline-flex;');
     expect(general).toContain('.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button.on,.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button[aria-pressed="true"]{background:#3D5445;color:#fff;}');
     expect(page).toContain('const typeHome = cornerHome();');
     expect(page).toContain('if(typeHome) typeHome.insertBefore(layerSwitch, typeHome.firstChild);');
-    expect(page).toContain("if(typeSwitch) typeSwitch.insertAdjacentElement('afterend', detailsBtn);");
   });
 
   test('a tap on Map or Satellite before the map is ready is kept and applied, and 3D waits greyed', () => {
@@ -120,10 +150,10 @@ describe('one button on the map; map type on the full-screen map only', () => {
     expect(general).toContain('.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button:disabled{opacity:.45;cursor:default;}');
   });
 
-  test('the corner and the flag move up together when the elevation strip is open; neither shows while a hike is live', () => {
-    expect(general).toContain('.td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) :is(.map-corner,.map-hazard-report-btn){bottom:132px;}');
+  test('the corner moves up when the elevation strip is open, and does not show while a hike is live', () => {
+    expect(general).toContain('.td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .map-corner{bottom:132px;}');
     expect(general).toContain('.td2 .trail-map-box.map-fs:has(.hk-live) .map-corner,.trail-map-box.loop-composer-active .map-corner{display:none!important;}');
-    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));}');
+    expect(general).toContain('.td2 .trail-map-box.map-fs:has(.hk-live) .map-details-btn{display:none!important;}');
   });
 
   test('the photo tile takes the top-left corner', () => {
@@ -151,22 +181,11 @@ describe('one button on the map; map type on the full-screen map only', () => {
 });
 
 describe('the phone trail map: fewer buttons', () => {
-  test('no zoom buttons, no photo tile on the full-screen map, the hazard flag is an icon that keeps its name', () => {
+  test('no zoom buttons on a phone, no photo tile on the full-screen map or in the app', () => {
     expect(phoneCss).toContain('.maplibregl-ctrl-zoom-in,.td2 .trail-map-box .maplibregl-ctrl-zoom-out{display:none;}');
     expect(phoneCss).toContain('html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}');
-    // The words stay for screen readers: clipped, not removed.
-    expect(phoneCss).toContain('.td2 .trail-map-box .map-hazard-report-btn span{position:absolute;width:1px;height:1px;');
-    expect(read('trail.html')).toContain('<span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>');
     expect(read('app-shell.css')).toContain('html.orma-app body .td2 .tl-phototile{display:none !important;}');
     expect(read('app-shell.css')).toContain('html.orma-app body .td2.app-trail-map .app-trail-thumb{display:none;}');
-  });
-
-  test('the hazard flag is in the bottom-right corner on every screen', () => {
-    // A computer: the page's own rule. A phone: bottom right, also on the
-    // full-screen map. The app no longer hides it.
-    expect(css).toContain('.td2 .map-hazard-report-btn{position:absolute;right:14px;bottom:14px;');
-    expect(phoneCss).toContain('.td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:12px;}');
-    expect(phoneCss).not.toMatch(/map-hazard-report-btn\{top:/);
     expect(read('app-shell.css')).not.toContain('#addReportBtn{display:none');
   });
 
@@ -191,8 +210,8 @@ describe('the phone trail map: fewer buttons', () => {
   });
 
   test('the first phone view counts the part of the map that is out of sight', () => {
-    // 64 px: the details button, bottom left, and a gap over it.
-    expect(page).toContain('bottom: Math.max(180, outOfSight + 64)');
-    expect(page).toContain(': { top: 60, right: 60, bottom: 76, left: 60 }');
+    expect(page).toContain('bottom: Math.max(180, outOfSight + 40)');
+    // The column, top right, is 54 px of the right edge.
+    expect(page).toContain('right: 64,');
   });
 });

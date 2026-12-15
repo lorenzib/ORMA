@@ -196,13 +196,12 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2.app-trail-map #trailMapBox{height:clamp(260px,calc(100dvh - var(--app-tab) - 64px - var(--app-trail-copy,266px)),calc(520px + env(safe-area-inset-top,0px)));min-height:0;border-radius:0;}
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero-in{padding-top:6px;}
   html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td-season-strip{margin-top:6px;}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersBtn{top:calc(62px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersPanel{top:calc(104px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #mapExpandBtn{top:calc(12px + env(safe-area-inset-top,0px));}
+  /* The column of three icons starts level with the back arrow, top right. */
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .map-tools{top:calc(12px + env(safe-area-inset-top,0px));}
   /* The top row belongs to the back arrow, the Photo/Map switch and the
      full-screen button; the live pill sits a row lower. */
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(114px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(48px + env(safe-area-inset-top,0px));}
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(140px + env(safe-area-inset-top,0px));}
   /* The app has its Photo / Map switch: no photo tile on the map, where it
      sat on the start flag (15 Dec 2026). */
   html.orma-app body .td2 .tl-phototile{display:none !important;}

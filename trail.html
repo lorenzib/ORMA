@@ -219,14 +219,17 @@
         <div id="trailDetailMap"></div>
         <button id="mobileMapLoadBtn" type="button" class="mobile-map-load" data-i18n="page.trail.loadInteractiveMap">Load interactive map</button>
         <p id="routeDataNotice" class="route-data-notice" hidden></p>
-        <button id="addReportBtn" type="button" class="map-hazard-report-btn">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18h2v-7h5l1 2h6V6h-5l-1-2H5z"/></svg>
-          <span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>
-        </button>
         <span id="tdLivePill" class="td-live-pill" hidden data-i18n="page.trail.youAreHereLive"><span class="dot"></span>You are here · live</span>
-        <button id="mapExpandBtn" type="button" class="map-expand-btn" aria-label="Expand map" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Expand map</span></button>
+        <!-- One column, top right: expand, then (added by the script) water, huts and food on or off, then the hazard flag. -->
+        <div id="mapTools" class="map-tools">
+          <button id="mapExpandBtn" type="button" class="map-expand-btn" aria-label="Expand map" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Expand map</span></button>
+          <button id="addReportBtn" type="button" class="map-hazard-report-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18h2v-7h5l1 2h6V6h-5l-1-2H5z"/></svg>
+            <span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>
+          </button>
+        </div>
         <div id="mobileMapHikeSlot" class="mobile-map-hike-slot" aria-label="Hike controls" data-i18n-aria-label="page.trail.hikeControls"></div>
-        <!-- One grouped switch, bottom-left: base style + 3D toggle -->
+        <!-- Map type: shown on the full-screen map only, bottom left -->
         <div class="td-layer-switch" id="tdLayerSwitch" role="group" aria-label="Map style" data-i18n-aria-label="page.trail.mapStyle">
           <button type="button" data-maplayer="map" class="on" aria-pressed="true" data-i18n="browse.view.map">Map</button>
           <button type="button" data-maplayer="satellite" aria-pressed="false" data-i18n="page.trail.satellite">Satellite</button>

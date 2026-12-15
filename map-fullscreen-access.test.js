@@ -25,7 +25,7 @@ describe('map browsing controls', () => {
     expect(css).toContain('.li-map .li-map-expand{top:10px;right:10px;');
     expect(css).toContain('.li-map .maplibregl-ctrl-top-right{top:46px;}');
     expect(trail).toContain('.td2 .map-expand-btn{top:12px;right:12px;');
-    expect(trail).toContain('.td2 .trail-map-box .maplibregl-ctrl-top-right{top:48px;}');
+    expect(trail).toContain('.td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;}');
   });
 
   test('map attribution starts collapsed behind its info button', () => {

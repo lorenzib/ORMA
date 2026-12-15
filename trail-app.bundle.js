@@ -19705,6 +19705,8 @@ function addAlongTheWayMarks(map, t, beforeId){
   const numbered = ['top', 'steep', 'road'].filter(kind => marks.points.some(p => p.kind === kind));
   const box = document.getElementById('trailMapBox');
   const dots = [];
+  // Lanes and streets say how far, like the other two say how high and how steep.
+  const markLabel = p => p.kind === 'road' && p.km ? p.label + ' · ' + num(p.km) + ' km' : p.label;
   // A tap on a dot lights its stretch on the line; a second tap clears it.
   const select = kind => {
     if(box) box.querySelectorAll('.along-mark').forEach(node => {
@@ -19716,7 +19718,7 @@ function addAlongTheWayMarks(map, t, beforeId){
     const el = document.createElement('div');
     el.className = 'along-mark along-mark--' + p.kind;
     el.setAttribute('data-along', p.kind);
-    el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"><span class="along-mark-n">' + (numbered.indexOf(p.kind) + 1) + '</span></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(p.label) + '</span>';
+    el.innerHTML = '<span class="along-mark-dot" style="background:' + COLOURS[p.kind] + '"><span class="along-mark-n">' + (numbered.indexOf(p.kind) + 1) + '</span></span><span class="along-mark-label" style="color:' + COLOURS[p.kind] + '">' + itinEsc(markLabel(p)) + '</span>';
     // A mark in the east half of the walk puts its label to the left, so it
     // stays on the map rather than running off the right edge (10 Dec 2026).
     // Two marks close together point their labels opposite ways.
@@ -19726,7 +19728,7 @@ function addAlongTheWayMarks(map, t, beforeId){
     if(flip && !phone) el.classList.add('along-mark--flip');
     if(phone){
       el.setAttribute('role', 'button');
-      el.setAttribute('aria-label', p.label);
+      el.setAttribute('aria-label', markLabel(p));
       el.addEventListener('click', event => {
         event.stopPropagation();
         select(el.classList.contains('is-on') ? null : p.kind);
@@ -19747,13 +19749,30 @@ function addAlongTheWayMarks(map, t, beforeId){
       const frame = rectOf(box);
       if(!frame.width || !frame.height) return;
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
-      const taken = Array.from(box.querySelectorAll('.tl-phototile, .app-trail-thumb, #mapExpandBtn, .maplibregl-ctrl-top-right .maplibregl-ctrl, #addReportBtn, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+      const taken = Array.from(box.querySelectorAll('.tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
       const spots = dots.map(dot => {
         const at = map.project([dot.at[1], dot.at[0]]);
         const x = frame.left + at.x, y = frame.top + at.y;
         return { dot, x, y, rect:{ left:x - 13, right:x + 13, top:y - 13, bottom:y + 13 } };
       });
+      // Softer things to keep off where a side allows it: the water, hut
+      // and café marks and the place names the map is showing.
+      const soft = [];
+      try {
+        const marksOn = ['detail-water-layer', 'detail-huts-layer', 'detail-bars-layer'].filter(id => map.getLayer(id));
+        if(marksOn.length) map.queryRenderedFeatures({ layers:marksOn }).forEach(f => {
+          if(!f.geometry || f.geometry.type !== 'Point') return;
+          const at = map.project(f.geometry.coordinates);
+          soft.push({ left:frame.left + at.x - 13, right:frame.left + at.x + 13, top:frame.top + at.y - 13, bottom:frame.top + at.y + 13 });
+        });
+        const names = map.getStyle().layers.filter(l => l.type === 'symbol' && l['source-layer'] === 'place').map(l => l.id);
+        if(names.length) map.queryRenderedFeatures({ layers:names }).forEach(f => {
+          if(!f.geometry || f.geometry.type !== 'Point') return;
+          const at = map.project(f.geometry.coordinates);
+          soft.push({ left:frame.left + at.x - 45, right:frame.left + at.x + 45, top:frame.top + at.y - 11, bottom:frame.top + at.y + 11 });
+        });
+      } catch(e) { /* the style is not ready: place without them */ }
       const placedLabels = [];
       spots.forEach(spot => {
         const label = spot.dot.el.querySelector('.along-mark-label');
@@ -19774,7 +19793,7 @@ function addAlongTheWayMarks(map, t, beforeId){
         order.forEach(side => {
           const r = { left:sides[side].left, top:sides[side].top, right:sides[side].left + w, bottom:sides[side].top + h };
           const out = w * h - overlap(r, inside);
-          const cost = out * 4 + others.reduce((sum, o) => sum + overlap(r, o), 0);
+          const cost = out * 4 + others.reduce((sum, o) => sum + overlap(r, o), 0) + soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;
           if(!best || cost < best.cost - 0.5) best = { side, r, cost };
         });
         placedLabels.push(best.r);
@@ -19785,7 +19804,8 @@ function addAlongTheWayMarks(map, t, beforeId){
     };
     let placing = 0;
     const placeSoon = () => { clearTimeout(placing); placing = setTimeout(placeAlongLabels, 40); };
-    map.on('moveend', placeSoon);
+    // After a move the marks and names settle a moment later: place again then.
+    map.on('moveend', () => { placeSoon(); map.once('idle', placeSoon); });
     map.on('resize', placeSoon);
     map.once('idle', placeSoon);
     window.addEventListener('resize', placeSoon);
@@ -21114,10 +21134,26 @@ function renderTrail(t){
     const expandBtn = document.getElementById('mapExpandBtn');
     const elevationPanel = document.getElementById('tdElevationPanel');
     const elevationHome = elevationPanel && elevationPanel.parentNode;
-    // Bottom left of the map (owner, 15 Dec 2026, option L): one button,
-    // "Water, huts and food", on every map. The full-screen map adds the map
-    // type (Map | Satellite | 3D) under it and, on a phone, an Elevation
-    // button over it. Nothing sits under the map.
+    // One column of icons, top right of every map (owner, 15 Dec 2026):
+    // expand or close, water-huts-food on or off, the hazard flag. Pages
+    // built before this change have the two buttons loose on the map.
+    let mapTools = document.getElementById('mapTools');
+    if(mapBox && !mapTools){
+      mapTools = document.createElement('div');
+      mapTools.id = 'mapTools';
+      mapTools.className = 'map-tools';
+      mapBox.appendChild(mapTools);
+    }
+    const reportBtn = document.getElementById('addReportBtn');
+    if(mapTools){
+      [expandBtn, reportBtn].forEach(button => { if(button && button.parentNode !== mapTools) mapTools.appendChild(button); });
+      mapTools.addEventListener('dblclick', event => event.stopPropagation());
+      if(expandBtn) expandBtn.title = tx('Expand map');
+      if(reportBtn) reportBtn.title = tx('Report a hazard');
+    }
+    // Bottom left stays empty on the small map, so the start is never
+    // covered. The full-screen map has the map type (Map | Satellite | 3D)
+    // there and, on a phone, an Elevation button over it.
     let mapCorner = null;
     const cornerHome = () => {
       if(!mapBox) return null;
@@ -21172,6 +21208,7 @@ function renderTrail(t){
         ? '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg> <span>' + tx('Close map') + '</span>'
         : '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span>' + tx('Expand map') + '</span>';
       if(expandBtn) expandBtn.setAttribute('aria-label', on ? tx('Close map') : tx('Expand map'));
+      if(expandBtn) expandBtn.title = on ? tx('Close map') : tx('Expand map');
       if(expandBtn) expandBtn.setAttribute('aria-expanded', String(on));
       setTimeout(() => map.resize(), 60);
       setTimeout(() => { if(window.ORMAPlaceAlongLabels) window.ORMAPlaceAlongLabels(); }, 200);
@@ -21197,8 +21234,8 @@ function renderTrail(t){
     // the route line, POIs and place names stay readable on top of it.
     const layerSwitch = document.getElementById('tdLayerSwitch');
     if (layerSwitch){
-      // The three choices show on the full-screen map only, bottom left,
-      // under the details button; the one showing is filled.
+      // The three choices show on the full-screen map only, bottom left;
+      // the one showing is filled.
       const typeHome = cornerHome();
       if(typeHome) typeHome.insertBefore(layerSwitch, typeHome.firstChild);
 
@@ -21321,26 +21358,28 @@ function renderTrail(t){
           item.marker.getElement().style.display = visible ? '' : 'none';
         });
       }
-      // One toggle for the three: filled when on. Nothing opens.
-      const detailsHome = cornerHome();
-      if(detailsHome){
+      // One toggle for the three, the middle icon of the column: filled
+      // when on. Nothing opens. Its name is for screen readers and the
+      // tooltip.
+      if(mapTools){
         const DETAIL_GROUPS = ['fountains', 'huts', 'food'];
         const detailsBtn = document.createElement('button');
         detailsBtn.type = 'button';
         detailsBtn.id = 'mapDetailsBtn';
-        detailsBtn.className = 'map-corner-btn map-details-btn on';
+        detailsBtn.className = 'map-details-btn on';
         detailsBtn.setAttribute('aria-pressed', 'true');
-        detailsBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>' + tx('Water, huts and food') + '</span>';
+        detailsBtn.setAttribute('aria-label', tx('Water, huts and food'));
+        detailsBtn.title = tx('Water, huts and food');
+        detailsBtn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
         detailsBtn.addEventListener('click', () => {
           const on = detailsBtn.getAttribute('aria-pressed') !== 'true';
           detailsBtn.classList.toggle('on', on);
           detailsBtn.setAttribute('aria-pressed', String(on));
           DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });
+          if(window.ORMAPlaceAlongLabels) map.once('idle', window.ORMAPlaceAlongLabels);
         });
-        // Over the map type switch, under the Elevation button.
-        const typeSwitch = detailsHome.querySelector('.td-layer-switch');
-        if(typeSwitch) typeSwitch.insertAdjacentElement('afterend', detailsBtn);
-        else detailsHome.insertBefore(detailsBtn, detailsHome.firstChild);
+        if(reportBtn && reportBtn.parentNode === mapTools) mapTools.insertBefore(detailsBtn, reportBtn);
+        else mapTools.appendChild(detailsBtn);
       }
 
       // No veterinary layer. It showed whatever OpenStreetMap happened to have
@@ -21719,9 +21758,7 @@ function renderTrail(t){
         // never runs under the map's bottom edge (15 Dec 2026).
         const mapFrame = map.getContainer().closest('.trail-map-box');
         const outOfSight = mapFrame ? Math.max(0, map.getContainer().clientHeight - mapFrame.clientHeight) : 0;
-        // The details button, bottom left, takes about 64 px on a phone and
-        // 52 px on a computer: the walk and its dots stay above it.
-        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 64), left: 40 } : { top: 60, right: 60, bottom: 76, left: 60 }, maxZoom: 17 });
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 64, bottom: Math.max(180, outOfSight + 40), left: 40 } : 60, maxZoom: 17 });
 
         setupElevationProfile(map, t);
         addAlongTheWayMarks(map, t, firstLabelId);

@@ -501,7 +501,7 @@ body{background:#EFECE2;}
    Top-left is the same Layers dropdown used on the main map. */
 .td2 .map-expand-btn{top:12px;right:12px;bottom:auto;height:36px;min-height:36px;}
 .td2 .trail-map-box.hike-status-visible .map-expand-btn{top:12px;bottom:auto;}
-.td2 .trail-map-box .maplibregl-ctrl-top-right{top:48px;}
+.td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;}
 .td2 .map-btn{top:12px;left:12px;bottom:auto;}
 .td2 .map-panel{top:52px;left:12px;bottom:auto;}
 .td2 .td-live-pill{top:12px;left:102px;}
@@ -520,7 +520,7 @@ body{background:#EFECE2;}
 .td2 .trail-map-box.map-fs #mapHikeRejoinBtn{bottom:218px!important;}
 .td2 .trail-map-box.map-fs .td-layer-switch{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));}
 .td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .td-layer-switch{bottom:132px;}
-.td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 36px);right:env(safe-area-inset-right);}
+.td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 128px);right:env(safe-area-inset-right);}
 .td2 .trail-map-box.map-fs .map-expand-btn{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));}
 .td2 .mobile-map-hike-slot{display:none;}
 
@@ -532,7 +532,7 @@ body{background:#EFECE2;}
   .td2 .trail-map-box .map-btn{top:12px;left:12px;}
   .td2 .trail-map-box .map-panel{top:56px;left:12px;max-width:calc(100% - 24px);}
   .td2 .trail-map-box .td-live-pill{top:14px;left:50%;right:auto;transform:translateX(-50%);max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  .td2 .trail-map-box .maplibregl-ctrl-top-right{top:56px;right:0;}
+  .td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;right:0;}
   .td2 .trail-map-box .td-layer-switch{left:12px;bottom:12px;gap:5px;}
   .td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:60px;}
   .td2 .trail-map-box .td-layer-switch button{padding:8px 10px;}
@@ -1699,19 +1699,35 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-route-card{margin-top:10px;}
 }
 
-/* ---- The calmer map (owner, 15 Dec 2026, option L) -------------------------
+/* ---- The calmer map (owner, 15 Dec 2026) ------------------------------------
    On a phone each mark is a numbered dot with its label in a pill. One
-   button on the map, bottom left, shows or hides water, huts and food
-   together. The map type is on the full-screen map only. Nothing sits under
-   the map. */
+   column of three icons, top right: expand, water-huts-food on or off, the
+   hazard flag. The map type is on the full-screen map only. Nothing sits
+   under the map, and nothing in the small map's bottom-left corner. */
 .along-mark-n{display:none;}
 /* The sign-in box opens over the full-screen map, not behind it (the map is
    at 300): a guest who taps the hazard flag there sees it. */
 body.map-fs-open #authModal{z-index:320;}
 .td2 .trail-map-box :is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}
-/* Bottom left of the map: from the bottom up, the map type (full screen
-   only), "Water, huts and food", and Elevation (full-screen phone only). */
-.td2 .map-corner{position:absolute;z-index:9;left:14px;bottom:14px;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:8px;pointer-events:none;}
+/* The column: one white rounded stack with thin dividers. Icons only;
+   each button keeps its name for screen readers and as a tooltip. */
+.td2 .trail-map-box .map-tools{position:absolute;z-index:9;top:12px;right:12px;display:flex;flex-direction:column;overflow:hidden;border:1px solid #DEDDD0;border-radius:13px;background:#fff;box-shadow:0 4px 14px rgba(20,30,24,.2);}
+.td2 .trail-map-box .map-tools>button{position:static;display:grid;place-items:center;width:42px;height:42px;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:#fff;box-shadow:none;color:#27352B;cursor:pointer;}
+.td2 .trail-map-box .map-tools>button[hidden]{display:none;}
+.td2 .trail-map-box .map-tools>button+button{border-top:1px solid #E6E3D8;}
+.td2 .trail-map-box .map-tools>button svg{width:18px;height:18px;}
+.td2 .trail-map-box .map-tools>button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
+.td2 .trail-map-box .map-tools>button:hover{background:#F4F2EA;}
+.td2 .trail-map-box .map-tools>.map-hazard-report-btn{color:#8F3827;}
+/* On: a dark green cell with a white icon. Off: white, dark icon. */
+.td2 .trail-map-box .map-tools>.map-details-btn.on{background:#3D5445;color:#fff;}
+.td2 .trail-map-box .map-tools>button:focus-visible{outline:3px solid #FFD666;outline-offset:-3px;}
+.td2 .trail-map-box.map-fs .map-tools{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));}
+.td2 .trail-map-box.map-fs:has(.hk-live) .map-details-btn{display:none!important;}
+/* Bottom left, full-screen map only: the map type and, on a phone, the
+   Elevation button over it. */
+.td2 .map-corner{display:none;position:absolute;z-index:9;left:14px;bottom:14px;flex-direction:column-reverse;align-items:flex-start;gap:8px;pointer-events:none;}
+.td2 .trail-map-box.map-fs .map-corner{display:flex;}
 .td2 .map-corner>*{pointer-events:auto;}
 .td2 .map-corner-btn{display:inline-flex;align-items:center;gap:8px;min-height:38px;margin:0;padding:0 14px;border:1px solid #DEDDD0;border-radius:11px;background:#fff;color:#27352B;box-shadow:0 4px 14px rgba(20,30,24,.2);font:700 13px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
 .td2 .map-corner-btn[hidden]{display:none!important;}
@@ -1728,8 +1744,8 @@ body.map-fs-open #authModal{z-index:320;}
 .td2 .trail-map-box.map-fs .map-corner .td-layer-switch button:disabled{opacity:.45;cursor:default;}
 .td2 .map-corner :is(.map-corner-btn,.td-layer-switch button):focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
 .td2 .trail-map-box.map-fs .map-corner{left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));}
-/* The elevation strip along the bottom lifts the corner and the flag. */
-.td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) :is(.map-corner,.map-hazard-report-btn){bottom:132px;}
+/* The elevation strip along the bottom lifts the corner. */
+.td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .map-corner{bottom:132px;}
 .td2 .trail-map-box.map-fs:has(.hk-live) .map-corner,.trail-map-box.loop-composer-active .map-corner{display:none!important;}
 /* The photo tile takes the top-left corner the layers button left. */
 html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
@@ -1760,27 +1776,14 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   .td2 .trail-map-box .maplibregl-ctrl-zoom-in,.td2 .trail-map-box .maplibregl-ctrl-zoom-out{display:none;}
   .td2 .trail-map-box .maplibregl-ctrl-group:has(>.maplibregl-ctrl-zoom-in):not(:has(>.maplibregl-ctrl-compass)){display:none;}
   .td2 .map-corner{left:12px;bottom:12px;}
+  .td2 .trail-map-box.map-fs .map-elevation-btn{display:inline-flex;}
   .td2 .map-corner-btn{min-height:40px;border-radius:12px;font-size:14px;}
   .td2 .trail-map-box.map-fs .map-corner{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));}
-  .td2 .trail-map-box.map-fs .map-elevation-btn{display:inline-flex;}
   /* The elevation strip on the full-screen map is the chart alone. */
   .td2 .trail-map-box.map-fs>.td2-elev>.td2-mobile-card-toggle{display:none;}
   .td2 .trail-map-box.map-fs>.td2-elev .td2-mobile-card-body{display:block;}
   html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}
-  /* Report a hazard is an icon on a phone map; its words stay for screen readers. */
-  .td2 .trail-map-box .map-hazard-report-btn{display:grid;place-items:center;width:42px;height:42px;min-height:0;padding:0;border-radius:12px;}
-  .td2 .trail-map-box .map-hazard-report-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
-  /* Full screen: close, then the find-me button under it, top right. */
-  .td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 50px);}
-
-  /* Bottom right: the flag, over the Record button when there is one. */
-  .td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:12px;}
-  .td2 .trail-map-box:has(.mobile-map-hike-slot:not(:empty)) .map-hazard-report-btn{bottom:60px;}
-  .td2 .trail-map-box.map-fs .map-hazard-report-btn{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));}
-  .td2 .trail-map-box.map-fs:has(.mobile-map-hike-slot:not(:empty)) .map-hazard-report-btn{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 48px);}
-  .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) :is(.map-hazard-report-btn,.mobile-map-hike-slot){bottom:132px;}
-  .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])):has(.mobile-map-hike-slot:not(:empty)) .map-hazard-report-btn{bottom:180px;}
-  .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:164px!important;}
-  /* A very narrow phone: the same words, a little tighter. */
-  @media(max-width:359px){ .td2 .map-corner-btn{padding:0 11px;font-size:13px;gap:6px;} }
+  /* The Record button, bottom right, clears the open elevation strip. */
+  .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .mobile-map-hike-slot{bottom:132px;}
+  .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:116px!important;}
 }
