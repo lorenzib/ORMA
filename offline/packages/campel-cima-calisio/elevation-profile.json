@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campel-cima-calisio",
+  "distanceKm": 6.3,
+  "ascentM": 362,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 742
+    },
+    {
+      "km": 0.1,
+      "elev": 741
+    },
+    {
+      "km": 0.5,
+      "elev": 820
+    },
+    {
+      "km": 1,
+      "elev": 868
+    },
+    {
+      "km": 1.5,
+      "elev": 880
+    },
+    {
+      "km": 1.9,
+      "elev": 904
+    },
+    {
+      "km": 2.4,
+      "elev": 992
+    },
+    {
+      "km": 2.9,
+      "elev": 1002
+    },
+    {
+      "km": 3.4,
+      "elev": 1082
+    },
+    {
+      "km": 3.8,
+      "elev": 1071
+    },
+    {
+      "km": 4.3,
+      "elev": 1056
+    },
+    {
+      "km": 4.7,
+      "elev": 970
+    },
+    {
+      "km": 5.2,
+      "elev": 918
+    },
+    {
+      "km": 5.7,
+      "elev": 820
+    },
+    {
+      "km": 6.2,
+      "elev": 766
+    },
+    {
+      "km": 6.3,
+      "elev": 742
+    }
+  ]
+}

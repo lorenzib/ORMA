@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi",
   "The first stretch out of Capriglio is on the road: keep your dog close": "Il primo tratto fuori da Capriglio è su strada: tieni il cane vicino",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Capriglio (Tizzano Val Parma), where path 736 starts": "Capriglio (Tizzano Val Parma), dove parte il sentiero 736",
   "Route map of From Capriglio over Monte Lasarino on path 736 to the Croce del Cardinale and Monte di Botta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Capriglio alla Croce del Cardinale e al Monte di Botta, sentiero 736: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

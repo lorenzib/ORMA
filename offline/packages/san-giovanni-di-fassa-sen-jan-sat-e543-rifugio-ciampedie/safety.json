@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-giovanni-di-fassa-sen-jan-sat-e543-rifugio-ciampedie",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 662,
+    "highestPointM": 1986,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 46.437241,
+    "lng": 11.691533,
+    "label": "The car park at Pera de Sot"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4361436,
+      "lng": 11.691234,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.438593,
+      "lng": 11.6919887,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 274 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Ciampedìe from Pera de Sot": "Rifugio Ciampedìe da Pera de Sot",
+    "The car park at Pera de Sot": "Il parcheggio di Pera de Sot",
+    "About 274 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 274 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

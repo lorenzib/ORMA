@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazzo-chiesa-di-san-rocco",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 764,
+    "highestPointM": 1021,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.761052,
+    "lng": 9.786268,
+    "label": "Piazzo, Albino, where CAI path 515 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Rocco from Piazzo": "Da Piazzo alla Chiesa di San Rocco",
+    "Piazzo, Albino, where CAI path 515 starts": "Piazzo, Albino, dove parte il sentiero CAI 515",
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 17% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bagnella-san-pantaleone",
+  "distanceKm": 3.3,
+  "ascentM": 202,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 0.3,
+      "elev": 669
+    },
+    {
+      "km": 0.5,
+      "elev": 688
+    },
+    {
+      "km": 0.8,
+      "elev": 712
+    },
+    {
+      "km": 1,
+      "elev": 727
+    },
+    {
+      "km": 1.3,
+      "elev": 741
+    },
+    {
+      "km": 1.5,
+      "elev": 795
+    },
+    {
+      "km": 1.7,
+      "elev": 838
+    },
+    {
+      "km": 1.8,
+      "elev": 820
+    },
+    {
+      "km": 2,
+      "elev": 755
+    },
+    {
+      "km": 2.3,
+      "elev": 737
+    },
+    {
+      "km": 2.5,
+      "elev": 715
+    },
+    {
+      "km": 2.8,
+      "elev": 698
+    },
+    {
+      "km": 3,
+      "elev": 674
+    },
+    {
+      "km": 3.3,
+      "elev": 648
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pine-ferrari-montagnaga-ciclabile",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.9,
+    "ascentM": 113,
+    "highestPointM": 945,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.122033,
+    "lng": 11.237985,
+    "label": "The car park at località Ferrari, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0940974,
+      "lng": 11.2301125,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0966508,
+      "lng": 11.2349204,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0963674,
+      "lng": 11.2355732,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.09845,
+      "lng": 11.2365953,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.09838,
+      "lng": 11.2357026,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0979646,
+      "lng": 11.236631,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.099634,
+      "lng": 11.2368116,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The cycle path is shared with bicycles, and the village lanes in Montagnaga with cars: keep your dog on a short lead.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Ferrari to Montagnaga on the Piné cycle path": "Da Ferrari a Montagnaga lungo la ciclabile di Piné",
+    "The car park at località Ferrari, the published start": "Il parcheggio in località Ferrari, la partenza ufficiale",
+    "The cycle path is shared with bicycles, and the village lanes in Montagnaga with cars: keep your dog on a short lead.": "La ciclabile è condivisa con le biciclette e le stradine di Montagnaga con le auto: tieni il cane al guinzaglio corto."
+  }
+}

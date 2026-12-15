@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdastico-osmcai-631-castelletto-di-rotzo",
+  "distanceKm": 6.5,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 328
+    },
+    {
+      "km": 0.5,
+      "elev": 399
+    },
+    {
+      "km": 1,
+      "elev": 445
+    },
+    {
+      "km": 1.5,
+      "elev": 548
+    },
+    {
+      "km": 2,
+      "elev": 646
+    },
+    {
+      "km": 2.5,
+      "elev": 695
+    },
+    {
+      "km": 3,
+      "elev": 776
+    },
+    {
+      "km": 3.2,
+      "elev": 807
+    },
+    {
+      "km": 3.5,
+      "elev": 777
+    },
+    {
+      "km": 4,
+      "elev": 711
+    },
+    {
+      "km": 4.5,
+      "elev": 630
+    },
+    {
+      "km": 5,
+      "elev": 551
+    },
+    {
+      "km": 5.5,
+      "elev": 483
+    },
+    {
+      "km": 6,
+      "elev": 411
+    },
+    {
+      "km": 6.5,
+      "elev": 338
+    }
+  ]
+}

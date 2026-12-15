@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-osmsat-307b-malga-bandalors",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 213,
+    "highestPointM": 1664,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 46.167346,
+    "lng": 10.786445,
+    "label": "Prà Rodont, where SAT path 307B begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1663986,
+      "lng": 10.7855936,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Pinzolo asks for dogs on a lead everywhere that is not fenced.",
+    "Giustino asks for dogs on a lead in places open to the public.",
+    "About 3.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Bandalors from Prà Rodont": "Malga Bandalors da Prà Rodont",
+    "Prà Rodont, where SAT path 307B begins": "Il Prà Rodont, dove inizia il sentiero SAT 307B",
+    "Pinzolo asks for dogs on a lead everywhere that is not fenced.": "Pinzolo chiede i cani al guinzaglio ovunque non sia recintato.",
+    "Giustino asks for dogs on a lead in places open to the public.": "Giustino chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 3.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

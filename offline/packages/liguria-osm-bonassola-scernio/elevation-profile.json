@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bonassola-scernio",
+  "distanceKm": 3.9,
+  "ascentM": 157,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 15
+    },
+    {
+      "km": 0.3,
+      "elev": 53
+    },
+    {
+      "km": 0.6,
+      "elev": 113
+    },
+    {
+      "km": 0.9,
+      "elev": 107
+    },
+    {
+      "km": 1.2,
+      "elev": 151
+    },
+    {
+      "km": 1.5,
+      "elev": 190
+    },
+    {
+      "km": 1.7,
+      "elev": 192
+    },
+    {
+      "km": 1.8,
+      "elev": 173
+    },
+    {
+      "km": 2.1,
+      "elev": 167
+    },
+    {
+      "km": 2.3,
+      "elev": 172
+    },
+    {
+      "km": 2.6,
+      "elev": 154
+    },
+    {
+      "km": 3,
+      "elev": 105
+    },
+    {
+      "km": 3.2,
+      "elev": 113
+    },
+    {
+      "km": 3.5,
+      "elev": 72
+    },
+    {
+      "km": 3.8,
+      "elev": 18
+    },
+    {
+      "km": 3.9,
+      "elev": 15
+    }
+  ]
+}

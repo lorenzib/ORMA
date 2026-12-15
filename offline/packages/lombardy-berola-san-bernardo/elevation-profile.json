@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-berola-san-bernardo",
+  "distanceKm": 7.3,
+  "ascentM": 720,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 574
+    },
+    {
+      "km": 0.6,
+      "elev": 669
+    },
+    {
+      "km": 1.1,
+      "elev": 785
+    },
+    {
+      "km": 1.7,
+      "elev": 889
+    },
+    {
+      "km": 2.2,
+      "elev": 973
+    },
+    {
+      "km": 2.8,
+      "elev": 1097
+    },
+    {
+      "km": 3.3,
+      "elev": 1230
+    },
+    {
+      "km": 3.7,
+      "elev": 1294
+    },
+    {
+      "km": 3.8,
+      "elev": 1254
+    },
+    {
+      "km": 4.4,
+      "elev": 1136
+    },
+    {
+      "km": 4.9,
+      "elev": 991
+    },
+    {
+      "km": 5.5,
+      "elev": 913
+    },
+    {
+      "km": 6,
+      "elev": 809
+    },
+    {
+      "km": 6.6,
+      "elev": 727
+    },
+    {
+      "km": 7.2,
+      "elev": 577
+    },
+    {
+      "km": 7.3,
+      "elev": 574
+    }
+  ]
+}

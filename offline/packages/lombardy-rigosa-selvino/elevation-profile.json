@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rigosa-selvino",
+  "distanceKm": 3.5,
+  "ascentM": 206,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 614
+    },
+    {
+      "km": 0.3,
+      "elev": 646
+    },
+    {
+      "km": 0.5,
+      "elev": 664
+    },
+    {
+      "km": 0.8,
+      "elev": 689
+    },
+    {
+      "km": 1.1,
+      "elev": 722
+    },
+    {
+      "km": 1.3,
+      "elev": 735
+    },
+    {
+      "km": 1.6,
+      "elev": 785
+    },
+    {
+      "km": 1.8,
+      "elev": 820
+    },
+    {
+      "km": 2.1,
+      "elev": 756
+    },
+    {
+      "km": 2.4,
+      "elev": 725
+    },
+    {
+      "km": 2.6,
+      "elev": 698
+    },
+    {
+      "km": 2.9,
+      "elev": 670
+    },
+    {
+      "km": 3.2,
+      "elev": 650
+    },
+    {
+      "km": 3.4,
+      "elev": 615
+    },
+    {
+      "km": 3.5,
+      "elev": 612
+    }
+  ]
+}

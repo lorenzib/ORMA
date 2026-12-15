@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "predaia-sat-o539-pra-grant",
+  "distanceKm": 14.2,
+  "ascentM": 706,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 743
+    },
+    {
+      "km": 1.1,
+      "elev": 790
+    },
+    {
+      "km": 2.2,
+      "elev": 824
+    },
+    {
+      "km": 3.3,
+      "elev": 922
+    },
+    {
+      "km": 4.4,
+      "elev": 981
+    },
+    {
+      "km": 5.4,
+      "elev": 1157
+    },
+    {
+      "km": 6.5,
+      "elev": 1307
+    },
+    {
+      "km": 7.1,
+      "elev": 1387
+    },
+    {
+      "km": 7.4,
+      "elev": 1357
+    },
+    {
+      "km": 8.5,
+      "elev": 1209
+    },
+    {
+      "km": 9.6,
+      "elev": 1015
+    },
+    {
+      "km": 10.6,
+      "elev": 943
+    },
+    {
+      "km": 11.7,
+      "elev": 823
+    },
+    {
+      "km": 12.8,
+      "elev": 787
+    },
+    {
+      "km": 13.9,
+      "elev": 764
+    },
+    {
+      "km": 14.1,
+      "elev": 734
+    },
+    {
+      "km": 14.2,
+      "elev": 743
+    }
+  ]
+}

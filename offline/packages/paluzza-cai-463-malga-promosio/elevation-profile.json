@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paluzza-cai-463-malga-promosio",
+  "distanceKm": 9.3,
+  "ascentM": 689,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 826
+    },
+    {
+      "km": 0.7,
+      "elev": 948
+    },
+    {
+      "km": 1.4,
+      "elev": 1102
+    },
+    {
+      "km": 2.1,
+      "elev": 1255
+    },
+    {
+      "km": 2.8,
+      "elev": 1373
+    },
+    {
+      "km": 3.5,
+      "elev": 1440
+    },
+    {
+      "km": 4.2,
+      "elev": 1504
+    },
+    {
+      "km": 4.6,
+      "elev": 1525
+    },
+    {
+      "km": 4.8,
+      "elev": 1514
+    },
+    {
+      "km": 5.5,
+      "elev": 1456
+    },
+    {
+      "km": 6.2,
+      "elev": 1396
+    },
+    {
+      "km": 6.9,
+      "elev": 1299
+    },
+    {
+      "km": 7.6,
+      "elev": 1138
+    },
+    {
+      "km": 8.4,
+      "elev": 984
+    },
+    {
+      "km": 9,
+      "elev": 851
+    },
+    {
+      "km": 9.3,
+      "elev": 826
+    }
+  ]
+}

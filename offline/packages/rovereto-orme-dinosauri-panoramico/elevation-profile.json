@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rovereto-orme-dinosauri-panoramico",
+  "distanceKm": 3.9,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 486
+    },
+    {
+      "km": 0.2,
+      "elev": 482
+    },
+    {
+      "km": 0.3,
+      "elev": 494
+    },
+    {
+      "km": 0.6,
+      "elev": 557
+    },
+    {
+      "km": 0.9,
+      "elev": 573
+    },
+    {
+      "km": 1.2,
+      "elev": 602
+    },
+    {
+      "km": 1.5,
+      "elev": 671
+    },
+    {
+      "km": 1.6,
+      "elev": 690
+    },
+    {
+      "km": 1.8,
+      "elev": 661
+    },
+    {
+      "km": 2,
+      "elev": 665
+    },
+    {
+      "km": 2.3,
+      "elev": 621
+    },
+    {
+      "km": 2.7,
+      "elev": 605
+    },
+    {
+      "km": 2.9,
+      "elev": 575
+    },
+    {
+      "km": 3.2,
+      "elev": 534
+    },
+    {
+      "km": 3.5,
+      "elev": 513
+    },
+    {
+      "km": 3.8,
+      "elev": 500
+    },
+    {
+      "km": 3.9,
+      "elev": 486
+    }
+  ]
+}

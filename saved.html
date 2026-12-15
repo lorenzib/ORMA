@@ -13,13 +13,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261211-2">
+<link rel="stylesheet" href="styles.css?v=20261214-1">
 <style>
 .saved-on-phone{margin:10px 0 0;color:var(--ink-soft);font-size:13px;line-height:1.45;}
 .saved-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--paper-line);}
 .saved-tabs a{padding:9px 14px;margin-bottom:-1px;border-bottom:2px solid transparent;color:var(--ink-soft);font:700 14px 'Inter',sans-serif;text-decoration:none;}
 .saved-tabs a:hover{color:var(--ink);}
 .saved-tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent);}
+.saved-group{margin:6px 0 -3px;font:700 12px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--safety-safe,#3B7A4F);}
+.saved-group--later{margin-top:14px;color:var(--ink-soft);}
+.trail-card--later .photo,.trail-card--later .companion-match-col{opacity:.6;}
 .saved-tabs a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px;}
 </style>
 </head>
@@ -31,7 +34,7 @@
     <a href="browse-trails.html" class="active" data-i18n="saved.nav.browse">Trails</a>
     <a href="collections.html" data-i18n="saved.nav.collections">Collections</a>
     <a href="safety-guide.html" data-i18n="saved.nav.safety">Dog safety</a>
-    <a href="journal.html" data-i18n="saved.nav.journal">My walks</a>
+    <a href="journal.html" data-i18n="saved.nav.journal">Journal</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Log in</button>
   </div>
 </div>
@@ -43,8 +46,8 @@
   </div>
   <nav class="saved-tabs" aria-label="Saved" data-i18n-aria-label="saved.tabs.label">
     <a href="saved.html" data-saved-tab="trails" aria-current="page" data-i18n="saved.tabs.trails">Trails</a>
-    <a href="saved.html#drafts" data-saved-tab="drafts" data-i18n="saved.tabs.drafts">Drafts</a>
-    <a href="downloads.html" data-saved-tab="phone" data-i18n="saved.tabs.phone">On this phone</a>
+    <a href="saved.html#drafts" data-saved-tab="drafts" data-i18n="saved.tabs.drafts">My routes</a>
+    <a href="downloads.html" data-saved-tab="phone" data-i18n="saved.tabs.phone">Offline maps</a>
   </nav>
 
   <div id="savedTrailsPane">
@@ -81,7 +84,7 @@
 
   <section id="my-routes" hidden style="margin-top:24px;">
     <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
-      <div><h2 style="margin:0;font:700 25px 'Bricolage Grotesque',sans-serif;" data-i18n="page.saved.myRoutes">Drafts</h2><p id="savedRouteWhere" style="margin:6px 0 0;color:var(--ink-soft);font-size:13px;" data-i18n="page.saved.draftRoutesSavedOnThis">Draft routes saved on this device. They are not ORMA-verified trails.</p></div>
+      <div><h2 style="margin:0;font:700 25px 'Bricolage Grotesque',sans-serif;" data-i18n="page.saved.myRoutes">My routes</h2><p id="savedRouteWhere" style="margin:6px 0 0;color:var(--ink-soft);font-size:13px;" data-i18n="page.saved.draftRoutesSavedOnThis">Draft routes saved on this device. They are not ORMA-verified trails.</p></div>
       <a href="route-planner.html" class="empty-state__action" data-i18n="page.saved.createADraftRoute">Draw a route</a>
     </div>
     <div id="savedRouteList" style="display:grid;gap:12px;margin-top:18px;"></div>
@@ -123,9 +126,9 @@
     <div>
       <div class="hp-footer-h">My walks</div>
       <div class="hp-footer-links">
-        <a href="journal.html">My walks</a>
+        <a href="journal.html">Journal</a>
         <a href="saved.html">Saved trails</a>
-        <a href="downloads.html">Downloaded trails</a>
+        <a href="downloads.html">Offline maps</a>
         <a href="walk.html">Record a walk</a>
       </div>
     </div>
@@ -152,8 +155,8 @@
   </div>
 </footer>
 
-<script src="mobile-nav.js?v=20261211-2"></script>
-<script src="i18n.js?v=20261210-2"></script>
+<script src="mobile-nav.js?v=20261214-2"></script>
+<script src="i18n.js?v=20261214-2"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script type="module" src="firebase-init.js"></script>
 <script src="icon-system.js?v=20260815-4" defer></script>
@@ -444,8 +447,28 @@ document.addEventListener('DOMContentLoaded', function(){
     // last month are named at the top, the reminder a saved list is for.
     var words = window.DoloPawsTrailSeasonWords;
     var month = new Date().getMonth() + 1;
-    if(words) saved = words.inSeasonFirst(saved, function(tr){ return tr.season; }, month);
     renderSeasonNote(saved, words, month);
+    // Good today first, then Not today with the reason in a line: the same
+    // two groups as the app's Saved (owner, 14 Dec 2026: one Saved design).
+    var verdicts = window.OrmaMatchVerdict;
+    var decision = window.DoloPawsRecommendationDecision;
+    var subject = name || translate('recommendation.subject.guest', 'a medium dog');
+    saved.forEach(function(tr){
+      var rec = tr.recommendation || {};
+      var declared = rec.category === 'recommended' ? 'strong-option' : rec.category;
+      var verdict = verdicts ? verdicts.verdictFor({ score:rec.score, category:declared }) : { category:declared };
+      if(words && tr.season && words.outOfSeason(tr.season, month)){
+        var best = words.bestTime(tr.season);
+        tr.notToday = best ? tx('Out of season. {best}.', { best:best }) : tx('Out of season this month.');
+      } else if(verdict.category === 'not-recommended'){
+        var item = (rec.cautions || [])[0] || (rec.unknowns || [])[0];
+        tr.notToday = item
+          ? String(decision ? decision.translatedMessage(item, window.t, { name:subject }) : item.message).split('{name}').join(subject)
+          : tx('A low match for your dog today.');
+      }
+    });
+    var goodCount = saved.filter(function(tr){ return !tr.notToday; }).length;
+    saved = saved.filter(function(tr){ return !tr.notToday; }).concat(saved.filter(function(tr){ return tr.notToday; }));
 
     badge.textContent = saved.length;
     badge.hidden = false;
@@ -459,7 +482,12 @@ document.addEventListener('DOMContentLoaded', function(){
       ? translate('saved.unavailable.one', '1 saved trail is temporarily unavailable. It remains in your shortlist.')
       : translate('saved.unavailable.many', '{count} saved trails are temporarily unavailable. They remain in your shortlist.', { count:missingCount });
 
-    listEl.innerHTML = saved.map(function(tr){
+    listEl.innerHTML = saved.map(function(tr, index){
+      var groupHead = index === 0 && goodCount
+        ? '<h2 class="saved-group">' + esc(tx('Good today')) + ' · ' + goodCount + '</h2>'
+        : index === goodCount
+          ? '<h2 class="saved-group saved-group--later">' + esc(tx('Not today')) + ' · ' + (saved.length - goodCount) + '</h2>'
+          : '';
       var s = SAFETY[tr.safetyLevel] || ['', 'var(--ink-soft)'];
       var safetyLabel = tr.safetyLevel === 'low-risk' ? window.t('legend.low')
         : tr.safetyLevel === 'moderate' ? window.t('legend.moderate')
@@ -491,14 +519,14 @@ document.addEventListener('DOMContentLoaded', function(){
         var sunTag = words.winterSunTag ? words.winterSunTag(tr.season, month) : null;
         if(sunTag) seasonTags += '<span class="browse-season browse-season--sun-' + sunTag.kind + '">' + esc(sunTag.label) + '</span>';
       }
-      return '<div class="trail-card" data-id="' + esc(tr.id) + '">' +
+      return groupHead + '<div class="trail-card' + (tr.notToday ? ' trail-card--later' : '') + '" data-id="' + esc(tr.id) + '">' +
         thumb +
         '<div class="body">' +
           '<div class="tc-meta-row">' +
             provenanceBadge + riskBadge + heatBadge + seasonTags +
           '</div>' +
           '<a href="' + esc(savedTrailHref(tr.id)) + '" class="name" style="margin-top:2px;display:block;text-decoration:none;color:inherit;">' + esc(trailDisplayName(tr)) + '</a>' +
-          '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(whyFits(tr.recommendation, name)) + '</span></div>' +
+          '<div class="tc-reason"><span class="mark">&#10022;</span><span class="txt">' + esc(tr.notToday || whyFits(tr.recommendation, name)) + '</span></div>' +
           '<div class="tc-stats">' + esc(tr.area || '') + ' · ' + num(tr.distance) + ' km · ' + num(tr.elevation) + ' m' + (tr.hours ? ' · ' + esc(num(tr.hours)) + ' h' : '') + '</div>' +
           '<div class="tc-actions">' +
             '<a href="' + esc(savedTrailHref(tr.id)) + '">' + esc(window.t('card.details')) + '</a>' +

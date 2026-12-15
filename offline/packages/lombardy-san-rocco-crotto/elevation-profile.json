@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-rocco-crotto",
+  "distanceKm": 7.6,
+  "ascentM": 743,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 454
+    },
+    {
+      "km": 0.6,
+      "elev": 545
+    },
+    {
+      "km": 1.1,
+      "elev": 622
+    },
+    {
+      "km": 1.7,
+      "elev": 724
+    },
+    {
+      "km": 2.3,
+      "elev": 856
+    },
+    {
+      "km": 2.9,
+      "elev": 950
+    },
+    {
+      "km": 3.5,
+      "elev": 1095
+    },
+    {
+      "km": 3.8,
+      "elev": 1195
+    },
+    {
+      "km": 3.9,
+      "elev": 1133
+    },
+    {
+      "km": 4.5,
+      "elev": 1014
+    },
+    {
+      "km": 5.1,
+      "elev": 882
+    },
+    {
+      "km": 5.6,
+      "elev": 785
+    },
+    {
+      "km": 6.2,
+      "elev": 640
+    },
+    {
+      "km": 6.8,
+      "elev": 566
+    },
+    {
+      "km": 7.4,
+      "elev": 475
+    },
+    {
+      "km": 7.6,
+      "elev": 454
+    }
+  ]
+}

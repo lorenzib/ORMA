@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Rifugio Segavecchia: 4.6 km and about 420 m up the forest track to the Sboccata dei Bagnadori, then the same way back, about 4 h by the register’s times.": "Parti dal Rifugio Segavecchia: 4,6 km e circa 420 m di salita sulla pista forestale fino alla Sboccata dei Bagnadori, poi ritorno per la stessa via, circa 4 h secondo i tempi del catasto.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Several streams cross the track: keep your dog close where the banks are steep": "Diversi torrenti attraversano la pista: tieni il cane vicino dove le sponde sono ripide",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The Rifugio Segavecchia and its car park above Pianaccio, where CAI path 123 starts": "Il Rifugio Segavecchia e il suo parcheggio sopra Pianaccio, dove parte il sentiero CAI 123",
   "Route map of From the Rifugio Segavecchia along CAI path 123 through the forest to the Sboccata dei Bagnadori: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rifugio Segavecchia alla Sboccata dei Bagnadori, sentiero CAI 123: il tracciato e la salita, disegnati da ORMA",
   "Shaded all the way in the beech woods.": "All’ombra delle faggete per tutto il percorso.",

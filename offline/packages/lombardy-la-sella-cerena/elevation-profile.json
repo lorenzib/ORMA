@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-sella-cerena",
+  "distanceKm": 6.8,
+  "ascentM": 230,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1759
+    },
+    {
+      "km": 0.5,
+      "elev": 1770
+    },
+    {
+      "km": 1.1,
+      "elev": 1757
+    },
+    {
+      "km": 1.6,
+      "elev": 1761
+    },
+    {
+      "km": 2.1,
+      "elev": 1793
+    },
+    {
+      "km": 2.6,
+      "elev": 1843
+    },
+    {
+      "km": 3,
+      "elev": 1935
+    },
+    {
+      "km": 3.1,
+      "elev": 1912
+    },
+    {
+      "km": 3.5,
+      "elev": 1901
+    },
+    {
+      "km": 4.1,
+      "elev": 1857
+    },
+    {
+      "km": 4.6,
+      "elev": 1804
+    },
+    {
+      "km": 5.1,
+      "elev": 1770
+    },
+    {
+      "km": 5.6,
+      "elev": 1763
+    },
+    {
+      "km": 6,
+      "elev": 1755
+    },
+    {
+      "km": 6.1,
+      "elev": 1769
+    },
+    {
+      "km": 6.7,
+      "elev": 1775
+    },
+    {
+      "km": 6.8,
+      "elev": 1759
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sarmede-osmcai-982b-pian-della-loc",
+  "distanceKm": 3.5,
+  "ascentM": 336,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 797
+    },
+    {
+      "km": 0.3,
+      "elev": 855
+    },
+    {
+      "km": 0.5,
+      "elev": 899
+    },
+    {
+      "km": 0.8,
+      "elev": 950
+    },
+    {
+      "km": 1.1,
+      "elev": 1027
+    },
+    {
+      "km": 1.3,
+      "elev": 1073
+    },
+    {
+      "km": 1.6,
+      "elev": 1114
+    },
+    {
+      "km": 1.7,
+      "elev": 1137
+    },
+    {
+      "km": 1.8,
+      "elev": 1120
+    },
+    {
+      "km": 2.1,
+      "elev": 1075
+    },
+    {
+      "km": 2.4,
+      "elev": 1040
+    },
+    {
+      "km": 2.6,
+      "elev": 953
+    },
+    {
+      "km": 2.9,
+      "elev": 899
+    },
+    {
+      "km": 3.2,
+      "elev": 855
+    },
+    {
+      "km": 3.4,
+      "elev": 802
+    },
+    {
+      "km": 3.5,
+      "elev": 797
+    }
+  ]
+}

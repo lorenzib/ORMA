@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-case-cini-oratorio-di-sant-antonio-di-padova",
+  "distanceKm": 4.1,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 846
+    },
+    {
+      "km": 0.3,
+      "elev": 884
+    },
+    {
+      "km": 0.6,
+      "elev": 1019
+    },
+    {
+      "km": 0.9,
+      "elev": 1149
+    },
+    {
+      "km": 1.2,
+      "elev": 1258
+    },
+    {
+      "km": 1.6,
+      "elev": 1360
+    },
+    {
+      "km": 1.9,
+      "elev": 1421
+    },
+    {
+      "km": 2,
+      "elev": 1440
+    },
+    {
+      "km": 2.1,
+      "elev": 1432
+    },
+    {
+      "km": 2.4,
+      "elev": 1373
+    },
+    {
+      "km": 2.7,
+      "elev": 1297
+    },
+    {
+      "km": 3.1,
+      "elev": 1189
+    },
+    {
+      "km": 3.4,
+      "elev": 1054
+    },
+    {
+      "km": 3.7,
+      "elev": 913
+    },
+    {
+      "km": 4,
+      "elev": 856
+    },
+    {
+      "km": 4.1,
+      "elev": 846
+    }
+  ]
+}

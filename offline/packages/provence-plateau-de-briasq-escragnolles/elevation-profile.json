@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plateau-de-briasq-escragnolles",
+  "distanceKm": 14.3,
+  "ascentM": 582,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1042
+    },
+    {
+      "km": 1.1,
+      "elev": 965
+    },
+    {
+      "km": 2.2,
+      "elev": 918
+    },
+    {
+      "km": 3.3,
+      "elev": 874
+    },
+    {
+      "km": 4.3,
+      "elev": 820
+    },
+    {
+      "km": 5.4,
+      "elev": 767
+    },
+    {
+      "km": 6.1,
+      "elev": 725
+    },
+    {
+      "km": 6.5,
+      "elev": 776
+    },
+    {
+      "km": 7.6,
+      "elev": 884
+    },
+    {
+      "km": 8.5,
+      "elev": 924
+    },
+    {
+      "km": 9.6,
+      "elev": 820
+    },
+    {
+      "km": 10.7,
+      "elev": 845
+    },
+    {
+      "km": 11.7,
+      "elev": 829
+    },
+    {
+      "km": 12.8,
+      "elev": 891
+    },
+    {
+      "km": 13.9,
+      "elev": 1010
+    },
+    {
+      "km": 14.3,
+      "elev": 1042
+    }
+  ]
+}
