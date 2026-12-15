@@ -1794,3 +1794,36 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .mobile-map-hike-slot{bottom:132px;}
   .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:116px!important;}
 }
+
+/* ---- One block under the title (owner, 15 Dec 2026) ----
+   Phone website and app alike: the name, the season notice, then one card
+   with the score on top and the four facts below, then the buttons. The
+   score and the facts were two cards with a gap; joined they give the
+   buttons back about one button's height. A walk whose facts sit with the
+   route-shape switch keeps the score as a card of its own. */
+@media(max-width:700px){
+  html .td2 .td2-hero .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+  html .td2 .td2-hero .td2-hero-copy>*{order:9;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-title-row{order:1;}
+  html .td2 .td2-hero .td2-hero-copy>#heroRating{order:2;}
+  html .td2 .td2-hero .td2-hero-copy>#trailNameGloss,html .td2 .td2-hero .td2-hero-copy>.tl-more{order:3;}
+  html .td2 .td2-hero .td2-hero-copy>#trailNameGloss{margin-top:4px;}
+  html .td2 .td2-hero .td2-hero-copy>#tdSeasonStrip{order:4;margin:8px 0 0;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-tags{order:5;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-tags:not(:has(> :not([hidden]):not(.is-empty))){display:none;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict{order:6;}
+  html .td2 .td2-hero .td2-hero-copy>#trailFacts,html .td2 .td2-hero .td2-hero-copy>.td2-facts-block{order:7;}
+  html .td2 .td2-hero .td2-hero-copy>.td-actions{order:10;margin-top:12px;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden]){display:flex;flex-wrap:nowrap;align-items:center;gap:12px;margin:10px 0 0;padding:7px 14px;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden]):has(~ #trailFacts){border-bottom-color:#ECEADF;border-radius:14px 14px 0 0;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score{flex:none;min-width:0;height:auto;padding:0;border-radius:0;background:none;font:700 26px/1 'Bricolage Grotesque',sans-serif;color:#2C5C34;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="caution"]{color:#8A5A12;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="stop"]{color:#8A2E1C;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="unknown"]{color:#33403A;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-mid{flex:1;min-width:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:2px 8px;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-pill{height:24px;padding:0 10px;font-size:13px;font-weight:600;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-text{font:400 13px/1.2 'Inter',sans-serif;color:#59695D;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-why{flex:none;margin-left:auto;font-size:14px;}
+  html .td2 .td2-hero .td2-hero-copy>#trailFacts{margin:10px 0 0;padding:7px 0;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden])~#trailFacts{margin-top:0;border-top:0;border-radius:0 0 14px 14px;}
+}

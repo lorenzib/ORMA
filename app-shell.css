@@ -157,7 +157,6 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body #trailName .td-title-seal.is-open::after{opacity:1;}
   html.orma-app body .td2-hero .td2-tags>[hidden]{display:none;}
   html.orma-app body .td2-hero .td2-tags:not(:has(> :not([hidden]):not(.is-empty):not(.trail-season-tag--best))){display:none;}
-  html.orma-app body .td2-hero .td2-tags a.trail-season-tag--dog{text-decoration:none;}
 
   /* Four facts, drawn by the page's own card. */
   html.orma-app body .td2-stat .f:nth-child(n+5 of .f:not(.match)){display:none;}

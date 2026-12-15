@@ -475,15 +475,10 @@
     const seasonWords = window.DoloPawsTrailSeasonWords;
     const chip = seasonWords && seasonWords.seasonChip ? seasonWords.seasonChip(t.season, new Date().getMonth() + 1) : null;
     if (chip && tags && !tags.querySelector('.trail-season-tag')) {
-      // Seasonal risks to dogs, only in the months they apply.
-      // Two words did not say what the tag is about (owner, 14 Dec: "Salted
-      // roads, what is this?"), so here the tag also says what to do, and a
-      // tap goes to the sentence that explains it: "For your dog" in the
-      // When card, which every walk with a dog season has. The
-      // short name stays as that sentence's heading and on the walk cards.
-      const DOG_TAG_WORDS = { salt: 'Salted roads in winter: rinse paws' };
-      const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
-        .map(risk => `<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#tdSeasonDog" data-dog-season="${esc(risk.kind)}"><span>${esc(DOG_TAG_WORDS[risk.kind] ? tx(DOG_TAG_WORDS[risk.kind]) : risk.label)}</span></a>`).join('');
+      // Seasonal risks to dogs ("Salted roads in winter: rinse paws") are not
+      // tags here any more (owner, 15 Dec: "shouldn't it be in the overview?").
+      // They are rows in the Overview's "For your dog, along the way" list
+      // (paintSafetyRows) and sentences under "For your dog" in the When card.
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
@@ -495,19 +490,7 @@
         strip.hidden = false;
       }
       const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
-      tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
-      // The page below the sentence is still filling in when the tag is
-      // tapped, and the browser then slides past it. Line it up again once
-      // the page has settled.
-      tags.addEventListener('click', event => {
-        if (!event.target.closest || !event.target.closest('a.trail-season-tag--dog')) return;
-        [500, 1300].forEach(wait => setTimeout(() => {
-          const target = $('tdSeasonDog');
-          if (!target || !target.offsetParent) return;
-          const top = target.getBoundingClientRect().top;
-          if (top < 60 || top > window.innerHeight * 0.6) target.scrollIntoView({ block: 'start' });
-        }, wait));
-      });
+      tags.insertAdjacentHTML('beforeend', `${seasonTag}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
@@ -613,8 +596,10 @@
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
     }
-    // Out of season (21 Nov review): the first action is "Save for June",
-    // which saves the walk, and Record moves into More. In season, Record
+    // Out of season (21 Nov review): the first action is Save, which saves
+    // the walk for its season, and Record moves into More. The label is
+    // "Saved" / "Save", without the month (owner, 15 Dec): the notice above
+    // already says when the walk is back. In season, Record
     // stays first. Same backInSeason rule as the season tag.
     const seasonForActions = window.DoloPawsTrailSeasonWords;
     const backMonth = seasonForActions && seasonForActions.backInSeason
@@ -624,11 +609,10 @@
     const heroRecord = $('heroStartHike');
     const moreRecord = $('tdMoreRecord');
     if (backMonth && saveForSeason && saveHeart) {
-      const month = seasonForActions.monthName(backMonth);
       const heartIcon = (filled) => '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (filled ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
       const paintSaveForSeason = () => {
         const saved = saveHeart.classList.contains('saved');
-        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved for {month}', { month }) : tx('Save for {month}', { month }));
+        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved') : tx('Save'));
         saveForSeason.setAttribute('aria-pressed', String(saved));
       };
       paintSaveForSeason();
@@ -909,6 +893,12 @@
     window.addEventListener('dolopaws-conditions-ready', paint);
   })();
 
+  // A seasonal risk's row title says what to do where two words did not
+  // (owner, 14 Dec: "Salted roads, what is this?").
+  const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };
+  // A walk whose own dog lines already name the risk does not say it twice.
+  const DOG_SEASON_SAID = { salt: /\bsalt/i, cows: /\b(cows?|cattle|herds?)\b/i, ticks: /\bticks?\b/i, caterpillars: /caterpillar/i, heat: /\b(heat|hot)\b/i };
+
   function paintSafetyRows(box, conditions) {
     const text = `${t.tips || ''} ${t.desc || ''} ${(t.surfaceHazards || []).join(' ')}`.toLowerCase();
     const hasWater = Array.isArray(t.waterSources) && t.waterSources.length > 0;
@@ -965,14 +955,18 @@
     }
     // Season, high ground and short days are in "When to go" (whenExtraHtml).
     // Seasonal risks to dogs that apply this month (data/dog-seasons.json),
-    // each with the months and where they come from.
+    // each with the months and where they come from. They used to be tags
+    // under the title; since 15 Dec (owner) they are rows here, on every
+    // walk, unless one of the walk's written lines already says it.
     const seasonWords = window.DoloPawsTrailSeasonWords;
     const month = new Date().getMonth() + 1;
-    if (!card && seasonWords && t.season && (t.season.dogSeasons || []).length) {
+    if (seasonWords && t.season && (t.season.dogSeasons || []).length) {
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
+      const TOPIC = { cows: 'livestock', heat: 'heat', salt: 'paws' };
+      const written = (card || []).map(row => `${row.title} ${row.text}`).join(' ');
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
-        if (!now.includes(risk.kind)) continue;
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
+        if (!now.includes(risk.kind) || (DOG_SEASON_SAID[risk.kind] && DOG_SEASON_SAID[risk.kind].test(written))) continue;
+        caution(tx(DOG_SEASON_ROW_TITLES[risk.kind] || seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, TOPIC[risk.kind] || null, null, TOPIC[risk.kind] || 'paws');
       }
     }
     if (!rows.length) {

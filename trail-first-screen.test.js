@@ -41,14 +41,23 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     expect(appCss).toContain('html.orma-app body .td2-hero .td2-tags:not(:has(> :not([hidden]):not(.is-empty):not(.trail-season-tag--best))){display:none;}');
   });
 
-  test('the salt tag says what to do and links to its explanation, in both languages', () => {
-    expect(blueprint).toContain("const DOG_TAG_WORDS = { salt: 'Salted roads in winter: rinse paws' };");
-    // The sentence is under "For your dog" in the When card on every walk
-    // with a dog season; the overview card only repeats it on some walks.
-    expect(blueprint).toContain('<a class="dp-badge trail-season-tag trail-season-tag--dog" href="#tdSeasonDog"');
+  test('the salt note is a row in the Overview dog list, not a tag under the title', () => {
+    // Owner, 15 Dec 2026: "why do we have it there? shouldn't it be in the overview?"
+    expect(blueprint).not.toContain('trail-season-tag--dog');
+    expect(blueprint).not.toContain('DOG_TAG_WORDS');
+    expect(blueprint).toContain("tags.insertAdjacentHTML('beforeend', `${seasonTag}${sun}`);");
+    expect(layoutCss).not.toContain('trail-season-tag--dog');
+    expect(appCss).not.toContain('trail-season-tag--dog');
+    // The row keeps the full wording, on every walk the risk applies to this
+    // month, with or without written dog lines.
+    expect(blueprint).toContain("const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };");
+    expect(blueprint).toContain('if (seasonWords && t.season && (t.season.dogSeasons || []).length) {');
+    expect(blueprint).not.toContain('if (!card && seasonWords && t.season');
+    expect(blueprint).toContain('caution(tx(DOG_SEASON_ROW_TITLES[risk.kind] || seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line,');
+    // A walk whose own lines already name the risk does not say it twice.
+    expect(blueprint).toContain('DOG_SEASON_SAID[risk.kind].test(written)');
+    // The sentence stays under "For your dog" in the When card.
     expect(blueprint).toContain('<h3 class="sp-season-dog" id="tdSeasonDog" style="scroll-margin-top:110px">');
-    // The jump is lined up again once the page below has finished loading.
-    expect(blueprint).toContain("if (top < 60 || top > window.innerHeight * 0.6) target.scrollIntoView({ block: 'start' });");
     const context = { window: {} };
     vm.createContext(context);
     vm.runInContext(read('i18n-phrases-it.js'), context);
@@ -56,6 +65,30 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     expect(italian).toBe('Strade con sale d’inverno: sciacqua le zampe');
     // The short name stays: it heads the sentence under "For your dog".
     expect(context.window.ORMA_PHRASES_IT['Salted roads']).toBe('Strade con sale');
+  });
+
+  test('phone and app: the score and the four facts are one card under the season notice', () => {
+    const css = read('trail-page.css');
+    const block = css.slice(css.indexOf('One block under the title (owner, 15 Dec 2026)'));
+    expect(block).toContain('@media(max-width:700px){');
+    // Name, rating, description, season notice, tags, the card, the buttons.
+    expect(block).toContain('html .td2 .td2-hero .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;}');
+    expect(block).toContain('.td2-hero-copy>.td2-title-row{order:1;}');
+    expect(block).toContain('.td2-hero-copy>#tdSeasonStrip{order:4;margin:8px 0 0;}');
+    expect(block).toContain('.td2-hero-copy>#heroVerdict{order:6;}');
+    expect(block).toContain('.td2-hero-copy>#trailFacts,html .td2 .td2-hero .td2-hero-copy>.td2-facts-block{order:7;}');
+    expect(block).toContain('.td2-hero-copy>.td-actions{order:10;margin-top:12px;}');
+    // One white card: the score row on top, a thin line, the facts below.
+    expect(block).toMatch(/>#heroVerdict:not\(\[hidden\]\)\{display:flex;flex-wrap:nowrap;align-items:center;gap:12px;margin:10px 0 0;padding:7px 14px;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;\}/);
+    expect(block).toContain('>#heroVerdict:not([hidden]):has(~ #trailFacts){border-bottom-color:#ECEADF;border-radius:14px 14px 0 0;}');
+    expect(block).toContain('>#heroVerdict:not([hidden])~#trailFacts{margin-top:0;border-top:0;border-radius:0 0 14px 14px;}');
+    // The score is a plain number in its tone's colour; "for Teo" sits beside
+    // the pill and wraps under it when it is long; Why stays at the right.
+    expect(block).toContain("#heroVerdict .td2-verdict-score{flex:none;min-width:0;height:auto;padding:0;border-radius:0;background:none;font:700 26px/1 'Bricolage Grotesque',sans-serif;color:#2C5C34;}");
+    expect(block).toContain('#heroVerdict .td2-verdict-mid{flex:1;min-width:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:2px 8px;}');
+    expect(block).toContain('#heroVerdict .td2-verdict-why{flex:none;margin-left:auto;font-size:14px;}');
+    // An empty tag line takes no room.
+    expect(block).toContain('.td2-hero-copy>.td2-tags:not(:has(> :not([hidden]):not(.is-empty))){display:none;}');
   });
 
   test('the app map leaves room for the walk facts above the Directions / Record bar', () => {
