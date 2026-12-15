@@ -39,6 +39,9 @@ describe('the phone trail map: numbered dots with their labels', () => {
     expect(page).toContain("const marksOn = ['detail-water-layer', 'detail-huts-layer', 'detail-bars-layer'].filter(id => map.getLayer(id));");
     expect(page).toContain("+ soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;");
     expect(page).toContain('const dotsElsewhere = spots.filter(s => s !== spot).map(s => s.rect);');
+    // The dot's place is read from the dot as drawn, not worked out from the map.
+    expect(page).toContain("const drawn = rectOf(dot.el.querySelector('.along-mark-dot') || dot.el);");
+    expect(page).not.toContain('map.project([dot.at[1], dot.at[0]])');
     // Two labels never cover each other: the set is chosen together, and
     // where no side is free the lower mark keeps its number only.
     expect(page).toContain('if(chosen.some(other => clash(choice.r, other.r))) return;');

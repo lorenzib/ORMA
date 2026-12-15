@@ -821,7 +821,7 @@ function addAlongTheWayMarks(map, t, beforeId){
         event.stopPropagation();
         select(el.classList.contains('is-on') ? null : p.kind);
       });
-      dots.push({ el, at:p.at });
+      dots.push({ el });
     }
     new maplibregl.Marker(phone ? { element:el, anchor:'center' } : { element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] })
       .setLngLat([p.at[1], p.at[0]]).addTo(map);
@@ -839,9 +839,11 @@ function addAlongTheWayMarks(map, t, beforeId){
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
       const taken = Array.from(box.querySelectorAll('.tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
+      // Where each dot is drawn, read from the dot itself: the map's own
+      // arithmetic can differ from where the marker sits by tens of pixels.
       const spots = dots.map(dot => {
-        const at = map.project([dot.at[1], dot.at[0]]);
-        const x = frame.left + at.x, y = frame.top + at.y;
+        const drawn = rectOf(dot.el.querySelector('.along-mark-dot') || dot.el);
+        const x = drawn.left + drawn.width / 2, y = drawn.top + drawn.height / 2;
         return { dot, x, y, rect:{ left:x - 13, right:x + 13, top:y - 13, bottom:y + 13 } };
       });
       // Softer things to keep off where a side allows it: the water, hut
