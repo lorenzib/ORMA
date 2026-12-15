@@ -1044,7 +1044,7 @@
     });
     if(record){
       editingId = record.id;
-      status.textContent = tx('Draft saved on this device. You can walk it, rename it or reopen it from Saved → Drafts.');
+      status.textContent = tx('Draft saved on this device. You can walk it, rename it or reopen it from Saved → My routes.');
       savedLink.hidden = false;
       // Logged in, the draft also goes to the account. Say so once it has
       // arrived there, or that it is waiting for a connection.
@@ -1053,7 +1053,7 @@
         (drafts.pending() || drafts.sync()).then(result => {
           if(editingId !== savedId || !result || result.guest) return;
           status.textContent = result.ok
-            ? tx('Draft saved to your account. You can walk it on your phone, rename it or reopen it from Saved → Drafts.')
+            ? tx('Draft saved to your account. You can walk it on your phone, rename it or reopen it from Saved → My routes.')
             : tx('Draft saved on this device. It will reach your account the next time you are online.');
         });
       }

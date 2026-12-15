@@ -279,7 +279,7 @@ describe('the app has a bottom tab bar', () => {
     // the list on the homepage; in the app it is index.html itself.
     expect(nav).toContain("const EXPLORE_HREF = './?view=explore';");
     const tabs = [...nav.matchAll(/\['\w+', (EXPLORE_HREF|'[\w-]+\.html'), '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1].replace(/'/g, ''));
-    expect(tabs).toEqual(['EXPLORE_HREF', 'saved.html', 'walk.html', 'dog.html']);
+    expect(tabs).toEqual(['EXPLORE_HREF', 'saved.html', 'walk.html', 'journal.html']);
     const targets = tabs.slice(1);
     expect(nav).toContain("inApp && key === 'trails' ? 'index.html' : href");
     expect([...targets, 'index.html'].filter(target => !files.has(target))).toEqual([]);

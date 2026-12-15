@@ -5,7 +5,7 @@ const mobileNav = fs.readFileSync(path.join(__dirname, 'mobile-nav.js'), 'utf8')
 
 describe('shared navigation hardening', () => {
   test('loads the shared send-to-phone behavior on public pages', () => {
-    expect(mobileNav).toContain("new URL('device-handoff.js?v=20261208-2',navigationScript.src)");
+    expect(mobileNav).toContain("new URL('device-handoff.js?v=20261214-1',navigationScript.src)");
   });
 
   beforeEach(() => {
@@ -51,7 +51,7 @@ describe('shared navigation hardening', () => {
       ['Explore', './?view=explore'],
       ['Saved', 'saved.html'],
       ['Record', 'walk.html'],
-      ['Journal', 'dog.html'],
+      ['Journal', 'journal.html'],
     ]);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
     // Owner, 10 Dec 2026: Saved is a member's tab, so a guest sees three.
@@ -72,7 +72,7 @@ describe('shared navigation hardening', () => {
         <div></div><div></div><div></div>
         <div><div class="hp-footer-h">My walks</div><div class="hp-footer-links">
           <a href="journal.html">My walks</a><a href="saved.html">Saved trails</a>
-          <a href="downloads.html">Downloaded trails</a><a href="walk.html">Record a walk</a>
+          <a href="downloads.html">Offline maps</a><a href="walk.html">Record a walk</a>
         </div></div>
         <div></div>
       </div></footer>`;
@@ -98,7 +98,7 @@ describe('shared navigation hardening', () => {
     isolated.localStorage.setItem('dolopaws-profile-summary', JSON.stringify({ uid:'u1', name:'Eddie' }));
     isolated.dispatchEvent(new isolated.CustomEvent('dolopaws-auth-changed', { detail:{ user:{ uid:'u1' } } }));
     expect(heading()).toBe('My walks');
-    expect(shown()).toEqual(['My walks', 'Saved trails', 'Downloaded trails', 'Record a walk', 'Draw a route']);
+    expect(shown()).toEqual(['My walks', 'Saved trails', 'Offline maps', 'Record a walk', 'Draw a route']);
     expect(tabs()).toContain('Saved');
     expect([...doc.querySelectorAll('.topnav .links > a')].map(a => a.textContent)).toContain('Saved');
   });
@@ -107,7 +107,7 @@ describe('shared navigation hardening', () => {
   test('a guest sees four sections and Log in, with no Saved, Record button or dog pill', () => {
     const links = document.querySelector('.topnav .links');
     expect([...links.querySelectorAll(':scope > a')].map(a => a.textContent))
-      .toEqual(['Explore','Collections','Dog safety','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','Journal']);
     const explore = links.querySelector(':scope > a');
     expect(explore.getAttribute('href')).toBe('./?view=explore');
     expect(explore.getAttribute('data-i18n')).toBe('topbar.tab.explore');
@@ -336,7 +336,7 @@ describe('shared navigation hardening', () => {
     const links = isolated.document.querySelector('.topnav .links');
     expect(links.querySelector('.nav-explore')).toBeNull();
     expect([...links.querySelectorAll(':scope > a:not(.topnav-record)')].map(a => a.textContent))
-      .toEqual(['Explore','Collections','Dog safety','Saved','My walks']);
+      .toEqual(['Explore','Collections','Dog safety','Saved','Journal']);
 
     // Record a walk and Draw a route are reachable from the menu, and log
     // out goes through the one dialog on the Account page.
@@ -455,7 +455,7 @@ describe('shared navigation hardening', () => {
     expect(pages.length).toBeGreaterThan(150);
     pages.forEach(file => {
       expect(fs.readFileSync(file, 'utf8')).toMatch(
-        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261211-[12]|20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
+        /src="(?:\.\.\/|\/)?mobile-nav\.js\?v=(?:20261214-[12]|20261211-[12]|20261210-2|20261210-1|20261207-1|20260823-[12]|20260831-1|20260901-[245]|20260905-[123]|20260908-1|20260909-1|20260910-[123]|20260916-1|20260917-1|20261006-1|20261007-1|20261030-1|20261202-70|20261201-30|20261201-53|20261204-1)"/
       );
     });
   });
@@ -551,7 +551,7 @@ describe('shared navigation hardening', () => {
     expect(guest.links.querySelectorAll('.nav-menubtn')).toHaveLength(1);
     expect(guestMenu.hidden).toBe(true);
     expect([...guestMenu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html']);
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html', 'downloads.html']);
     expect(guestMenu.querySelector('[aria-current="page"]').getAttribute('href')).toBe('collections.html');
     guest.links.querySelector('.nav-menubtn').click();
     expect(guestMenu.hidden).toBe(false);
@@ -560,7 +560,7 @@ describe('shared navigation hardening', () => {
 
     const member = freshNav('/saved.html', { name:'Eddie', dogs:[] });
     expect([...member.links.querySelectorAll('.nav-phonemenu a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html',
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html', 'downloads.html',
         'account.html#notifications', 'account.html#details', 'account.html?logout=1']);
     member.frame.remove();
 
@@ -709,7 +709,7 @@ describe('shared navigation hardening', () => {
     const bar = isolated.document.querySelector('.site-tabbar');
     expect(bar).not.toBeNull();
     expect([...bar.querySelectorAll('a')].map(link => link.getAttribute('href').replace(/^.*\//, '')))
-      .toEqual(['index.html', 'saved.html', 'walk.html', 'dog.html']);
+      .toEqual(['index.html', 'saved.html', 'walk.html', 'journal.html']);
     expect(isolated.document.body.classList.contains('app-tabs')).toBe(true);
   });
 
@@ -730,7 +730,8 @@ describe('shared navigation hardening', () => {
   });
 
   test('the journal, offline trails and collections light the right tab', () => {
-    expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';");
+    expect(mobileNav).toContain("if(f === 'saved.html' || f === 'downloads.html') return 'saved';");
+    expect(mobileNav).toContain("if(f === 'dog.html' || f === 'journal.html') return 'dog';");
     expect(mobileNav).toContain("return tabbarMode ? 'trails' : 'collections';");
     expect(mobileNav).toContain("(file === 'walk.html' || file === 'route-planner.html') ? 'record'");
   });
