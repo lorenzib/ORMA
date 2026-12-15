@@ -215,6 +215,10 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .app-trail-switch button[aria-pressed="true"]{background:#F5F2E8;color:#2E4034;}
   html.orma-app body .app-trail-thumb{position:absolute;z-index:6;left:16px;bottom:64px;width:76px;height:76px;padding:0;border:3px solid #FFFFFF;border-radius:12px;background:#26352A center/cover no-repeat;box-shadow:0 6px 16px rgba(0,0,0,.25);}
   html.orma-app body .app-trail-thumb[hidden]{display:none;}
+  /* Off the map since 15 Dec 2026 (owner: no photo thumbnail on the phone
+     map): the Photo / Map switch at the top opens the photo, and the thumb
+     sat on the start of the walk. */
+  html.orma-app body .td2.app-trail-map .app-trail-thumb{display:none;}
 
   /* Map view: the map stands in for the photo, and the header keeps the
      page's light background so the name and facts stay readable. */
