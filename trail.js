@@ -2274,7 +2274,10 @@ function renderTrail(t){
         const layersIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>';
         const closeIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
         const paintLayers = (open) => {
-          layersBtn.innerHTML = open ? closeIcon : layersIcon;
+          // On a phone the full-screen map already has a close button just
+          // above: the layers button keeps its icon and shows it is pressed.
+          layersBtn.innerHTML = open && !isPhoneMap() ? closeIcon : layersIcon;
+          layersBtn.classList.toggle('is-open', open);
           const label = open ? tx('Close') : tx('Layers');
           layersBtn.setAttribute('aria-label', label);
           layersBtn.title = label;
@@ -2718,7 +2721,7 @@ function renderTrail(t){
                 // A phone's switch keeps its name; on and off say the rest.
                 if(!isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'routes', tx('Focus this trail'));
                 // Extra room at the top and bottom, where the map's buttons sit.
-                map.fitBounds(bounds, { padding: { top: 64, bottom: 96, left: 48, right: 64 }, maxZoom: 13 });
+                map.fitBounds(bounds, { padding: { top: 64, bottom: isPhoneMap() ? Math.min(320, Math.round(map.getContainer().clientHeight * 0.45)) : 96, left: 48, right: 64 }, maxZoom: 13 });
               } else {
                 if(!isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Nearby trails ({n})', { n: nearbyTrails.length }));
                 map.fitBounds(bounds, { padding: 60, maxZoom: 17 });

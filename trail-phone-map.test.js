@@ -90,7 +90,7 @@ describe('the phone trail map: fewer buttons', () => {
     expect(phoneCss).toContain('.maplibregl-ctrl-zoom-in,.td2 .trail-map-box .maplibregl-ctrl-zoom-out{display:none;}');
     expect(phoneCss).toContain('html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}');
     // The words stay for screen readers: clipped, not removed.
-    expect(phoneCss).toContain('.td2 .trail-map-box.map-fs .map-hazard-report-btn span{position:absolute;width:1px;height:1px;');
+    expect(phoneCss).toContain('.td2 .trail-map-box .map-hazard-report-btn span{position:absolute;width:1px;height:1px;');
     expect(read('trail.html')).toContain('<span data-i18n="page.trailReport.reportAHazard">Report a hazard</span>');
     expect(read('app-shell.css')).toContain('#trailMapBox:not(.map-fs) #addReportBtn{display:none !important;}');
   });

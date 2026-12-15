@@ -1730,12 +1730,17 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .map-panel--sheet .map-chip[aria-pressed="true"]::after{background:#3D5445 radial-gradient(circle at 32px 14px,#fff 10.5px,transparent 11px);}
   .td2 .map-panel--sheet .map-chip[hidden],
   .td2 .map-panel--sheet :is(#routesToggle,#foodToggle,#placesToggle,#liftsToggle,#contoursToggle){display:none;}
-  .td2 .map-panel--sheet .map-chip:last-of-type{border-bottom:0;}
 
+  .td2 .map-panel--sheet #fountainsToggle{order:1;}
+  .td2 .map-panel--sheet #nearbyToggle{order:2;}
+  .td2 .map-panel--sheet #hutsToggle{order:3;border-bottom:0;}
+  .td2 .trail-map-box #detailLayersBtn.is-open{background:#3D5445;color:#fff;}
+  /* Report a hazard is an icon on a phone map; its words stay for screen readers. */
+  .td2 .trail-map-box .map-hazard-report-btn{display:grid;place-items:center;width:42px;height:42px;min-height:0;padding:0;border-radius:12px;}
+  .td2 .trail-map-box .map-hazard-report-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
   /* Full screen: close, layers and the hazard flag in one column, top right. */
   .td2 .trail-map-box.map-fs #detailLayersBtn{left:auto;right:max(12px,env(safe-area-inset-right));top:calc(max(12px,env(safe-area-inset-top)) + 50px);}
-  .td2 .trail-map-box.map-fs .map-hazard-report-btn{top:calc(max(12px,env(safe-area-inset-top)) + 100px);right:max(12px,env(safe-area-inset-right));bottom:auto;left:auto;display:grid;place-items:center;width:42px;height:42px;min-height:0;padding:0;border-radius:12px;}
-  .td2 .trail-map-box.map-fs .map-hazard-report-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
+  .td2 .trail-map-box.map-fs .map-hazard-report-btn{top:calc(max(12px,env(safe-area-inset-top)) + 100px);right:max(12px,env(safe-area-inset-right));bottom:auto;left:auto;}
   .td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 146px);}
   html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
 
