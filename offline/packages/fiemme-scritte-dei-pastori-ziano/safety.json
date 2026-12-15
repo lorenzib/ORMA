@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-scritte-dei-pastori-ziano",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 253,
+    "highestPointM": 1373,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.293804,
+    "lng": 11.571326,
+    "label": "The roadside clearing on the road to the Valaverta farm above Ziano di Fiemme, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.3 km of the loop is mountain path (T2), climbing in zigzags and then running at the foot of rock walls, with a steep descent to the forest road: wear walking boots and keep your dog close.",
+    "Don’t touch the rock writings, and keep your dog from scratching or marking the painted rocks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The shepherds’ rock writings above Ziano di Fiemme": "Le scritte dei pastori sopra Ziano di Fiemme",
+    "The roadside clearing on the road to the Valaverta farm above Ziano di Fiemme, the published start": "Lo slargo sulla strada per l’agritur Valaverta sopra Ziano di Fiemme, la partenza indicata",
+    "About 1.3 km of the loop is mountain path (T2), climbing in zigzags and then running at the foot of rock walls, with a steep descent to the forest road: wear walking boots and keep your dog close.": "Circa 1,3 km del giro sono sentiero di montagna (T2), che sale a zig zag e poi corre ai piedi delle pareti rocciose, con una discesa ripida fino alla strada forestale: indossa scarponi da escursione e tieni il cane vicino.",
+    "Don’t touch the rock writings, and keep your dog from scratching or marking the painted rocks.": "Non toccare le scritte sulle rocce, e non lasciare che il cane graffi o marchi le rocce dipinte."
+  }
+}

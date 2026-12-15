@@ -827,12 +827,12 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    // Then 1780 and 1778 with more photo-held South Tyrol, Trentino and
+    // Then 1779 and 1777 with more photo-held South Tyrol, Trentino and
     // Belluno walks built with their route map as the picture (owner, 10
     // December 2026), and two walks the coordinator settled on 14 December
     // 2026.
-    expect(catalogue).toHaveLength(1780);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1778);
+    expect(catalogue).toHaveLength(1779);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1777);
   });
 
   test('requires the artwork the public trail page needs',()=>{

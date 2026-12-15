@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T10:10:33.197Z",
+  "generatedAt": "2026-12-15T18:15:17.522Z",
   "regions": {
     "dolomites": {
-      "trailCount": 624,
-      "trails": "data/regions/dolomites-trails.js?v=baeb088b1836",
+      "trailCount": 623,
+      "trails": "data/regions/dolomites-trails.js?v=5c8531fd763b",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -627,7 +627,6 @@
         "fiemme-baite-di-canvere-castelir": "data/trail-details/fiemme-baite-di-canvere-castelir.js?v=c16a04ee0e2b",
         "valsugana-vetriolo-malga-masi": "data/trail-details/valsugana-vetriolo-malga-masi.js?v=243491c37f27",
         "cortina-cai-449-pianozes-socol": "data/trail-details/cortina-cai-449-pianozes-socol.js?v=f12334c02c65",
-        "arabba-cai-22-varda-cherz": "data/trail-details/arabba-cai-22-varda-cherz.js?v=303ee72c5dd6",
         "fiemme-sat-tresca-casera-vecia": "data/trail-details/fiemme-sat-tresca-casera-vecia.js?v=3d3fa4571862",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
@@ -2545,7 +2544,6 @@
     "fiemme-baite-di-canvere-castelir": "dolomites",
     "valsugana-vetriolo-malga-masi": "dolomites",
     "cortina-cai-449-pianozes-socol": "dolomites",
-    "arabba-cai-22-varda-cherz": "dolomites",
     "fiemme-sat-tresca-casera-vecia": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
@@ -5483,7 +5481,6 @@
     "fiemme-baite-di-canvere-castelir": "baite-di-canvere-castelir-bellamonte",
     "valsugana-vetriolo-malga-masi": "vetriolo-malga-masi-pian-de-la-casara",
     "cortina-cai-449-pianozes-socol": "cortina-cai-449-lago-pianozes-socol",
-    "arabba-cai-22-varda-cherz": "arabba-cai-22-varda-cherz",
     "fiemme-sat-tresca-casera-vecia": "troso-de-cornon-pampeago-casera-vecia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
@@ -7265,7 +7262,6 @@
     "baite-di-canvere-castelir-bellamonte": "fiemme-baite-di-canvere-castelir",
     "vetriolo-malga-masi-pian-de-la-casara": "valsugana-vetriolo-malga-masi",
     "cortina-cai-449-lago-pianozes-socol": "cortina-cai-449-pianozes-socol",
-    "arabba-cai-22-varda-cherz": "arabba-cai-22-varda-cherz",
     "troso-de-cornon-pampeago-casera-vecia": "fiemme-sat-tresca-casera-vecia",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
