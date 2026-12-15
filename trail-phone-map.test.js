@@ -56,7 +56,7 @@ describe('the phone trail map: one layers sheet', () => {
     // The switch rows are styled outside the phone block: a computer has them too.
     const general = phoneCss.slice(0, phoneCss.indexOf('@media(max-width:700px){'));
     expect(general).toContain('.td2 .map-panel--sheet .map-chip::after{');
-    expect(general).toContain('.td2 .trail-map-box .map-panel.map-panel--sheet{z-index:14;');
+    expect(general).toContain('.td2 .trail-map-box .map-panel.map-panel--sheet{top:12px;left:66px;z-index:14;');
     // A computer keeps every row it had; only a phone trims the list.
     expect(general).not.toContain('#routesToggle');
   });
