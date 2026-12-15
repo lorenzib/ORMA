@@ -194,42 +194,30 @@ describe('trail page map controls', () => {
     const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
     expect(document.querySelector('.map-key--bar')).toBeNull();
-    // No Layers button since 15 Dec 2026: trail.js moves these chips into
-    // the row under the map.
+    // One button on the map since 15 Dec 2026 (option L): no Layers button,
+    // no panel and no chips in the page; trail.js adds "Water, huts and food".
     expect(document.getElementById('detailLayersBtn')).toBeNull();
-    const panel = document.getElementById('detailLayersPanel');
-    expect(panel).not.toBeNull();
-    // Every POI group that is hidden by default has its own chip: things
-    // that used to be visible must be reachable, not merely gone.
-    expect([...panel.querySelectorAll('button')].map(button => button.id)).toEqual([
-      'routesToggle', 'fountainsToggle', 'hutsToggle', 'foodToggle',
-      'placesToggle', 'liftsToggle', 'contoursToggle', 'nearbyToggle',
-    ]);
-    expect(document.getElementById('fountainsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('hutsToggle').getAttribute('aria-pressed')).toBe('true');
+    expect(document.getElementById('detailLayersPanel')).toBeNull();
+    expect(document.querySelector('.map-chip')).toBeNull();
     // No veterinary chip: the OSM coverage behind it was too thin to show
     // someone deciding where to walk a dog, and an empty map read as "no vet
     // nearby" rather than "nobody has mapped one". Removed 2026-10-15.
     expect(document.getElementById('veterinaryToggle')).toBeNull();
-    expect(document.getElementById('foodToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(document.getElementById('placesToggle').getAttribute('aria-pressed')).toBe('false');
     expect(document.getElementById('routePointToggle')).toBeNull();
     expect(html).not.toContain('Route to a mapped point');
   });
 
-  test('marked routes and relief are on by default, opt-out via the toggle', () => {
+  test('marked routes and relief are on by default', () => {
     const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const home = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'explore-map.js'), 'utf8');
     document.body.innerHTML = html;
-    const toggle = document.getElementById('routesToggle');
-    expect(toggle.getAttribute('aria-pressed')).toBe('true');
-    expect(toggle.className).toContain('on');
     // The hiking network starts visible on both interactive maps (our own
     // routes via the shared map-style.js helper, Waymarked as the fallback),
-    // and both carry the always-on hillshade. The chip hides whichever is drawn.
+    // and both carry the always-on hillshade. The trail page has no switch
+    // for it since 15 Dec 2026: the routes are always on there.
     expect(trail).toContain('ORMAMapStyle.addHikingRoutes(map');
-    expect(trail).toContain('window.ORMAMapStyle.setHikingRoutesVisible(map, showing);');
+    expect(trail).not.toContain('setHikingRoutesVisible');
     expect(home).toContain('style.addHikingRoutes(map, {');
     expect(fs.readFileSync(path.join(__dirname, 'map-style.js'), 'utf8'))
       .toContain("visibility: config.visible === false ? 'none' : 'visible'");
@@ -249,7 +237,7 @@ describe('trail page map controls', () => {
     const nearbyWrap = document.getElementById('nearbyTrails');
     expect(nearbyWrap).not.toBeNull();
     expect(nearbyWrap.querySelector('h3').textContent).toMatch(/Similar trails/i);
-    expect(document.getElementById('nearbyToggle')).not.toBeNull();
+    expect(document.getElementById('nearbyToggle')).toBeNull();
 
     expect(document.getElementById('decisionBar')).toBeNull();
     expect(html).not.toContain('Gentler nearby');
@@ -906,7 +894,7 @@ describe('trail page map controls', () => {
     expect(document.querySelector('[data-maplayer="map"]').textContent).toBe('Map');
     expect(document.querySelector('[data-maplayer="satellite"]').textContent).toBe('Satellite');
     expect(document.querySelector('[data-map3d]').textContent).toBe('3D');
-    expect(trail).toContain('|| mapBox).appendChild(elevationPanel)');
+    expect(trail).toContain('if(elevationPanel.parentNode !== mapBox) mapBox.appendChild(elevationPanel);');
     expect(trail).toContain('route elevation`');
     expect(trail).toContain("'hillshade-method': 'igor'");
     expect(trail).toContain("on ? tx('Close map') : tx('Expand map')");
@@ -932,16 +920,10 @@ describe('trail page map controls', () => {
     document.body.innerHTML = html;
 
     expect(document.getElementById('mobileMapHikeSlot')).not.toBeNull();
-    expect(document.getElementById('routesToggle').getAttribute('aria-pressed')).toBe('true');
     expect(document.getElementById('routePointToggle')).toBeNull();
-    // Water and huts start on; food and points of interest are one tap away.
-    expect(document.getElementById('fountainsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('hutsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('foodToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(document.getElementById('placesToggle').getAttribute('aria-pressed')).toBe('false');
-    // A phone starts with water only (15 Dec 2026); a computer as before.
-    expect(trail).toContain('const poiStates = { fountains: true, huts: !phoneMap, food: false, places: false }');
-    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(PHONE_MAP ? ['water'] : ['water', 'huts'])");
+    // Water, huts and food start on together, behind one button (15 Dec 2026).
+    expect(trail).toContain('const poiStates = { fountains: true, huts: true, food: true, places: false }');
+    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food'])");
     // Collision handling on the POI symbols: ~40 identical pins over a 7.5 km
     // route made the route the least visible thing on the map.
     expect(detailPois).toContain("'icon-allow-overlap': false");

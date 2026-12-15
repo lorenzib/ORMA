@@ -758,29 +758,10 @@ document.addEventListener('click', event => {
   openPhotoPopup(src, photo.alt, credit ? credit.textContent.replace(/\s+/g, ' ').trim() : '');
 }, true);
 
-// Phone widths get the calmer map: numbered marks, one layers sheet, a list
-// card on the full-screen map (owner, 15 Dec 2026).
+// Phone widths get the calmer map: numbered dots, each with its label
+// (owner, 15 Dec 2026, option L).
 function isPhoneMap(){
   return !!(typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width:700px)').matches);
-}
-// The white card at the bottom of the full-screen phone map: the numbered
-// marks, then Elevation as its last row.
-function alongCard(){
-  const box = document.getElementById('trailMapBox');
-  if(!box) return null;
-  let card = document.getElementById('mapAlongCard');
-  if(!card){
-    card = document.createElement('div');
-    card.id = 'mapAlongCard';
-    card.className = 'map-along-card';
-    card.addEventListener('click', event => event.stopPropagation());
-    box.appendChild(card);
-    // The hike button and status sit just above the card, however tall it is.
-    if(typeof ResizeObserver === 'function'){
-      new ResizeObserver(() => box.style.setProperty('--along-h', card.offsetHeight + 'px')).observe(card);
-    }
-  }
-  return card;
 }
 let pendingStretch = null;
 let showStretch = null;
@@ -803,25 +784,21 @@ function addAlongTheWayMarks(map, t, beforeId){
   const lngs = t.path.map(q => q[1]);
   const midLng = (Math.min(...lngs) + Math.max(...lngs)) / 2;
   const placed = [];
-  // A phone has no room for three labels on the line (owner, 15 Dec 2026):
-  // there each mark is a numbered dot, 1 2 3 in this order for the marks the
-  // walk has, and the full-screen map lists them in a card at the bottom.
-  // A computer keeps the labels; the numbers are in the markup for both.
+  // On a phone each mark is a numbered dot, 1 2 3 in this order for the
+  // marks the walk has, with its label in a pill beside it; the side is
+  // chosen on screen (placeAlongLabels) so the pill stays inside the map and
+  // clear of the photo, the buttons and the other pills. A computer keeps
+  // its labels on a fixed side; the numbers are in the markup for both.
   const phone = isPhoneMap();
   const numbered = ['top', 'steep', 'road'].filter(kind => marks.points.some(p => p.kind === kind));
   const box = document.getElementById('trailMapBox');
-  const card = alongCard();
-  const select = (kind, fromRow) => {
-    if(box) box.querySelectorAll('.along-mark, .map-along-row').forEach(node => {
+  const dots = [];
+  // A tap on a dot lights its stretch on the line; a second tap clears it.
+  const select = kind => {
+    if(box) box.querySelectorAll('.along-mark').forEach(node => {
       node.classList.toggle('is-on', !!kind && node.getAttribute('data-along') === kind);
     });
-    if(!kind) return;
     if(map.getSource('along-focus')) map.getSource('along-focus').setData(lines(kind === 'steep' ? marks.steep : kind === 'road' ? marks.roads : []));
-    if(!fromRow) return;
-    const points = marks.points.filter(p => p.kind === kind);
-    if(!points.length) return;
-    // The card covers the bottom of the map: the mark is centred in what is left.
-    map.easeTo({ center:[points[0].at[1], points[0].at[0]], zoom:Math.max(map.getZoom(), 14), offset:[0, -(card ? card.offsetHeight : 0) / 2], duration:500 });
   };
   marks.points.forEach(p => {
     const el = document.createElement('div');
@@ -836,36 +813,74 @@ function addAlongTheWayMarks(map, t, beforeId){
     placed.push({ at:p.at, flip });
     if(flip && !phone) el.classList.add('along-mark--flip');
     if(phone){
-      // A tap on a dot lights its row; on the small map it opens the full
-      // map first, where the list is.
       el.setAttribute('role', 'button');
       el.setAttribute('aria-label', p.label);
       el.addEventListener('click', event => {
         event.stopPropagation();
-        if(box && !box.classList.contains('map-fs') && window.DoloPawsMapFS) window.DoloPawsMapFS.enter();
-        select(p.kind, false);
+        select(el.classList.contains('is-on') ? null : p.kind);
       });
+      dots.push({ el, at:p.at });
     }
     new maplibregl.Marker(phone ? { element:el, anchor:'center' } : { element:el, anchor:flip ? 'right' : 'left', offset:[flip ? 8 : -8, 0] })
       .setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
-  if(card && numbered.length){
-    const list = document.createElement('ul');
-    list.className = 'map-along-list';
-    list.innerHTML = numbered.map((kind, index) => {
-      const point = marks.points.find(p => p.kind === kind);
-      const parts = String(point.label).split(' · ');
-      const value = parts[1] || (point.km ? num(point.km) + ' km' : '');
-      return '<li><button type="button" class="map-along-row" data-along="' + kind + '">' +
-        '<span class="map-along-n" style="background:' + COLOURS[kind] + '">' + (index + 1) + '</span>' +
-        '<span class="map-along-name">' + itinEsc(parts[0]) + '</span>' +
-        (value ? '<span class="map-along-val">' + itinEsc(value) + '</span>' : '') + '</button></li>';
-    }).join('');
-    card.insertBefore(list, card.firstChild);
-    list.addEventListener('click', event => {
-      const row = event.target.closest('.map-along-row');
-      if(row) select(row.getAttribute('data-along'), true);
-    });
+  if(phone && box && dots.length){
+    // Each pill goes right, left, above or below its dot: the first side
+    // where it is inside the part of the map that shows and touches nothing
+    // else; failing that, the side that covers least.
+    const GAP = 6;
+    const rectOf = node => node.getBoundingClientRect();
+    const overlap = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
+    const placeAlongLabels = () => {
+      const frame = rectOf(box);
+      if(!frame.width || !frame.height) return;
+      const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
+      const taken = Array.from(box.querySelectorAll('.tl-phototile, .app-trail-thumb, #mapExpandBtn, .maplibregl-ctrl-top-right .maplibregl-ctrl, #addReportBtn, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+        .map(rectOf).filter(r => r.width && r.height);
+      const spots = dots.map(dot => {
+        const at = map.project([dot.at[1], dot.at[0]]);
+        const x = frame.left + at.x, y = frame.top + at.y;
+        return { dot, x, y, rect:{ left:x - 13, right:x + 13, top:y - 13, bottom:y + 13 } };
+      });
+      const placedLabels = [];
+      spots.forEach(spot => {
+        const label = spot.dot.el.querySelector('.along-mark-label');
+        if(!label) return;
+        const w = label.offsetWidth, h = label.offsetHeight;
+        if(!w || !h) return;
+        const reach = 11 + GAP;
+        const clampLeft = Math.min(Math.max(spot.x - w / 2, inside.left), Math.max(inside.left, inside.right - w));
+        const sides = {
+          r:{ left:spot.x + reach, top:spot.y - h / 2 },
+          l:{ left:spot.x - reach - w, top:spot.y - h / 2 },
+          t:{ left:clampLeft, top:spot.y - reach - h },
+          b:{ left:clampLeft, top:spot.y + reach },
+        };
+        const order = spot.x < frame.left + frame.width / 2 ? ['r', 'l', 't', 'b'] : ['l', 'r', 't', 'b'];
+        const others = taken.concat(placedLabels, spots.filter(s => s !== spot).map(s => s.rect));
+        let best = null;
+        order.forEach(side => {
+          const r = { left:sides[side].left, top:sides[side].top, right:sides[side].left + w, bottom:sides[side].top + h };
+          const out = w * h - overlap(r, inside);
+          const cost = out * 4 + others.reduce((sum, o) => sum + overlap(r, o), 0);
+          if(!best || cost < best.cost - 0.5) best = { side, r, cost };
+        });
+        placedLabels.push(best.r);
+        ['r', 'l', 't', 'b'].forEach(side => spot.dot.el.classList.toggle('along-mark--' + side, side === best.side));
+        const dx = (best.side === 't' || best.side === 'b') ? Math.round(best.r.left - (spot.x - w / 2)) : 0;
+        spot.dot.el.style.setProperty('--along-dx', dx + 'px');
+      });
+    };
+    let placing = 0;
+    const placeSoon = () => { clearTimeout(placing); placing = setTimeout(placeAlongLabels, 40); };
+    map.on('moveend', placeSoon);
+    map.on('resize', placeSoon);
+    map.once('idle', placeSoon);
+    window.addEventListener('resize', placeSoon);
+    window.ORMAPlaceAlongLabels = placeSoon;
+    // The photo tile and the buttons arrive after the map.
+    [300, 1200, 2500].forEach(ms => setTimeout(placeAlongLabels, ms));
+    placeAlongLabels();
   }
   showStretch = ranges => {
     const pieces = along.pieces(t, ranges);
@@ -2187,53 +2202,67 @@ function renderTrail(t){
     const expandBtn = document.getElementById('mapExpandBtn');
     const elevationPanel = document.getElementById('tdElevationPanel');
     const elevationHome = elevationPanel && elevationPanel.parentNode;
-    // One slim row directly under the map holds the map type (Map |
-    // Satellite | 3D) and the chips for what to show; nothing for either sits
-    // on the map itself (owner, 15 Dec 2026, "F, row under map"). On the
-    // full-screen map the same row moves onto the map's bottom edge.
-    let mapRow = null;
-    let paintMapRowFade = () => {};
-    const mapRowScroll = () => {
+    // Bottom left of the map (owner, 15 Dec 2026, option L): one button,
+    // "Water, huts and food", on every map. The full-screen map adds the map
+    // type (Map | Satellite | 3D) under it and, on a phone, an Elevation
+    // button over it. Nothing sits under the map.
+    let mapCorner = null;
+    const cornerHome = () => {
       if(!mapBox) return null;
-      if(!mapRow){
-        mapRow = document.createElement('div');
-        mapRow.id = 'mapRow';
-        mapRow.className = 'map-row';
-        const scroller = document.createElement('div');
-        scroller.className = 'map-row-scroll';
-        scroller.setAttribute('role', 'group');
-        scroller.setAttribute('aria-label', tx('Show on the map'));
-        mapRow.appendChild(scroller);
-        mapBox.insertAdjacentElement('afterend', mapRow);
-        // A fade at the right edge says there is more to scroll to.
-        paintMapRowFade = () => mapRow.classList.toggle('has-more',
-          scroller.scrollWidth - scroller.clientWidth - scroller.scrollLeft > 4);
-        scroller.addEventListener('scroll', paintMapRowFade, { passive:true });
-        window.addEventListener('resize', paintMapRowFade);
-        if(typeof ResizeObserver === 'function') new ResizeObserver(paintMapRowFade).observe(scroller);
+      if(!mapCorner){
+        mapCorner = document.createElement('div');
+        mapCorner.id = 'mapCorner';
+        mapCorner.className = 'map-corner';
+        mapCorner.addEventListener('click', event => event.stopPropagation());
+        mapBox.appendChild(mapCorner);
       }
-      return mapRow.firstChild;
+      return mapCorner;
     };
+    // On a phone the elevation strip opens from its own button on the
+    // full-screen map; a computer shows it there all the time.
+    let elevationOpen = false;
+    let elevationBtn = null;
+    const placeElevation = () => {
+      if(!elevationPanel) return;
+      const full = mapBox.classList.contains('map-fs');
+      const usable = !elevationPanel.hidden;
+      const show = usable && full && (!isPhoneMap() || elevationOpen);
+      if(show){
+        if(elevationPanel.parentNode !== mapBox) mapBox.appendChild(elevationPanel);
+      } else if(elevationHome && elevationPanel.parentNode !== elevationHome){
+        elevationHome.appendChild(elevationPanel);
+      }
+      if(elevationBtn){
+        elevationBtn.hidden = !usable;
+        elevationBtn.classList.toggle('on', show);
+        elevationBtn.setAttribute('aria-expanded', String(show));
+      }
+      if(window.ORMAPlaceAlongLabels) window.ORMAPlaceAlongLabels();
+    };
+    if(elevationPanel && cornerHome()){
+      elevationBtn = document.createElement('button');
+      elevationBtn.type = 'button';
+      elevationBtn.id = 'mapElevationBtn';
+      elevationBtn.className = 'map-corner-btn map-elevation-btn';
+      elevationBtn.setAttribute('aria-expanded', 'false');
+      elevationBtn.setAttribute('aria-controls', 'tdElevationPanel');
+      elevationBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19l6-9 4 5 3-4 5 8z"/></svg><span>' + tx('Elevation') + '</span>';
+      elevationBtn.addEventListener('click', () => { elevationOpen = !elevationOpen; placeElevation(); });
+      mapCorner.appendChild(elevationBtn);
+    }
     function setMapFS(on){
       if(!mapBox) return;
-      if(mapRow){
-        if(on) mapBox.appendChild(mapRow);
-        else mapBox.insertAdjacentElement('afterend', mapRow);
-        setTimeout(paintMapRowFade, 80);
-      }
       mapBox.classList.toggle('map-fs', on);
       document.body.classList.toggle('map-fs-open', on);
-      if(elevationPanel && !elevationPanel.hidden){
-        // On a phone Elevation is the last row of the marks card.
-        if(on) ((isPhoneMap() && alongCard()) || mapBox).appendChild(elevationPanel);
-        else if(elevationHome) elevationHome.appendChild(elevationPanel);
-      }
+      if(!on) elevationOpen = false;
+      placeElevation();
       if(expandBtn) expandBtn.innerHTML = on
         ? '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg> <span>' + tx('Close map') + '</span>'
         : '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span>' + tx('Expand map') + '</span>';
       if(expandBtn) expandBtn.setAttribute('aria-label', on ? tx('Close map') : tx('Expand map'));
       if(expandBtn) expandBtn.setAttribute('aria-expanded', String(on));
       setTimeout(() => map.resize(), 60);
+      setTimeout(() => { if(window.ORMAPlaceAlongLabels) window.ORMAPlaceAlongLabels(); }, 200);
     }
     window.DoloPawsMapFS = { enter: () => setMapFS(true), exit: () => setMapFS(false) };
     if(expandBtn) expandBtn.addEventListener('click', () => setMapFS(!mapBox.classList.contains('map-fs')));
@@ -2256,9 +2285,9 @@ function renderTrail(t){
     // the route line, POIs and place names stay readable on top of it.
     const layerSwitch = document.getElementById('tdLayerSwitch');
     if (layerSwitch){
-      // The three choices sit first in the row under the map and are tapped
-      // directly; the one showing is filled.
-      const typeHome = mapRowScroll();
+      // The three choices show on the full-screen map only, bottom left,
+      // under the details button; the one showing is filled.
+      const typeHome = cornerHome();
       if(typeHome) typeHome.insertBefore(layerSwitch, typeHome.firstChild);
 
       const ensureSatelliteLayer = () => {
@@ -2298,7 +2327,7 @@ function renderTrail(t){
         });
         return true;
       };
-      // The row shows before the map is ready. A tap on Map or Satellite in
+      // The switch can be reached before the map is ready. A tap on Map or Satellite in
       // that window is kept and applied once the map can take it, never
       // dropped (15 Dec 2026). 3D waits, greyed, until the map has loaded.
       let waitingBase = null;
@@ -2337,56 +2366,31 @@ function renderTrail(t){
         const toggle = attribution.querySelector('.maplibregl-ctrl-attrib-button');
         if(toggle) toggle.setAttribute('aria-expanded', 'false');
       }
-      let liftsVisible = false;        // Lifts are optional planning context
-      // Everyday trail context is visible immediately; only optional planning
-      // overlays remain in Layers.
-      // Water and huts are what a dog walker needs without asking; food and
-      // sights are planning extras and stay behind Layers so the route, not a
-      // field of identical pins, is what you see first. Mirrors
+      // Water, huts and places to eat are one choice on this map, on from
+      // the start (owner, 15 Dec 2026, option L). Sights, lifts, contour
+      // lines and the other walks nearby have no switch here. Mirrors
       // DEFAULT_VISIBLE_GROUPS in detail-pois.js.
-      // A phone starts with water only; huts wait behind "Huts and cafés".
-      const phoneMap = isPhoneMap();
-      const poiStates = { fountains: true, huts: !phoneMap, food: false, places: false };
+      const poiStates = { fountains: true, huts: true, food: true, places: false };
       const amenityMarkers = [];       // { marker, group } for curated fallbacks
       if(window.DoloPawsIcons) await window.DoloPawsIcons.registerMapImages(map);
-      // `full` is the chip's whole name for screen readers when the chip
-      // itself shows a shorter word (a phone).
-      const setLayerChipLabel = (button, iconKey, label, full) => {
-        if(!button) return;
-        button.innerHTML = window.DoloPawsIcons
-          ? window.DoloPawsIcons.chipHtml(iconKey, label)
-          : label;
-        if(full && full !== label) button.setAttribute('aria-label', full);
-        else button.removeAttribute('aria-label');
-        paintMapRowFade();
-      };
-      setLayerChipLabel(document.getElementById('routesToggle'), 'routes', tx('Trail routes'));
-      setLayerChipLabel(document.getElementById('liftsToggle'), 'lifts', tx('Lift stations'));
-      setLayerChipLabel(document.getElementById('nearbyToggle'), 'nearby', tx('Nearby trails'));
-      setLayerChipLabel(document.getElementById('contoursToggle'), 'mountain', tx('Contour lines'));
       addTerrainSource(map);
       increaseLabelDensity(map);
       const reliefToggle = document.querySelector('#tdLayerSwitch [data-map3d]');
       addTerrainToggle(map, 'trailDetailMap', 1.5, 45, reliefToggle);
       if(reliefToggle) reliefToggle.disabled = false;
       const loadSecondaryPois = () => {
-        renderAllLifts(map, { visible: liftsVisible });
         if (typeof initDetailPois === 'function') initDetailPois(map, t);
       };
       if(window.DoloPawsMapRuntime) window.DoloPawsMapRuntime.onIdle(loadSecondaryPois, 1400);
       else setTimeout(loadSecondaryPois, 900);
 
       // ---- What to show ----------------------------------------------------
-      const layersBtn = document.getElementById('detailLayersBtn');
-      const layersPanel = document.getElementById('detailLayersPanel');
-      // No layers button and no panel: every choice is a chip in the row
-      // under the map.
-      const chipHome = mapRowScroll();
-      if(layersPanel && chipHome){
-        Array.from(layersPanel.querySelectorAll('.map-chip')).forEach(chip => chipHome.appendChild(chip));
-        layersPanel.remove();
-      }
-      if(layersBtn) layersBtn.remove();
+      // The old chips, their panel and the nearby button are not used: pages
+      // built before this change still carry them, so they are taken out.
+      ['detailLayersBtn', 'detailLayersPanel', 'nearbyMapBtn'].forEach(id => {
+        const old = document.getElementById(id);
+        if(old) old.remove();
+      });
 
       const POI_SOURCES = {
         fountains: ['detail-water'],
@@ -2405,33 +2409,27 @@ function renderTrail(t){
           item.marker.getElement().style.display = visible ? '' : 'none';
         });
       }
-      // Water / huts / food / places each get their own chip so nothing that
-      // used to be visible is merely gone, it moved behind a control.
-      const POI_CHIPS = [
-        { id:'fountainsToggle', group:'fountains', icon:'water', label:phoneMap ? tx('Water') : tx('Drinking water'), full:phoneMap ? tx('Water near the route') : '' },
-        // On a phone one chip covers huts and places to eat.
-        { id:'hutsToggle', group:'huts', icon:'hut', label:phoneMap ? tx('Huts') : tx('Huts & shelters'), full:phoneMap ? tx('Huts and cafés') : '', also:phoneMap ? 'food' : null },
-        { id:'foodToggle', group:'food', icon:'food', label:tx('Food & drink') },
-        { id:'placesToggle', group:'places', icon:'sight', label:tx('Points of interest') },
-      ];
-      POI_CHIPS.forEach(chip => {
-        const button = document.getElementById(chip.id);
-        if(!button) return;
-        setLayerChipLabel(button, chip.icon, chip.label, chip.full);
-        const on = !!poiStates[chip.group];
-        button.classList.toggle('on', on);
-        button.setAttribute('aria-pressed', String(on));
-        button.addEventListener('click', () => {
-          poiStates[chip.group] = !poiStates[chip.group];
-          button.classList.toggle('on', poiStates[chip.group]);
-          button.setAttribute('aria-pressed', String(poiStates[chip.group]));
-          applyPoiVisibility(chip.group);
-          if(chip.also){
-            poiStates[chip.also] = poiStates[chip.group];
-            applyPoiVisibility(chip.also);
-          }
+      // One toggle for the three: filled when on. Nothing opens.
+      const detailsHome = cornerHome();
+      if(detailsHome){
+        const DETAIL_GROUPS = ['fountains', 'huts', 'food'];
+        const detailsBtn = document.createElement('button');
+        detailsBtn.type = 'button';
+        detailsBtn.id = 'mapDetailsBtn';
+        detailsBtn.className = 'map-corner-btn map-details-btn on';
+        detailsBtn.setAttribute('aria-pressed', 'true');
+        detailsBtn.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>' + tx('Water, huts and food') + '</span>';
+        detailsBtn.addEventListener('click', () => {
+          const on = detailsBtn.getAttribute('aria-pressed') !== 'true';
+          detailsBtn.classList.toggle('on', on);
+          detailsBtn.setAttribute('aria-pressed', String(on));
+          DETAIL_GROUPS.forEach(group => { poiStates[group] = on; applyPoiVisibility(group); });
         });
-      });
+        // Over the map type switch, under the Elevation button.
+        const typeSwitch = detailsHome.querySelector('.td-layer-switch');
+        if(typeSwitch) typeSwitch.insertAdjacentElement('afterend', detailsBtn);
+        else detailsHome.insertBefore(detailsBtn, detailsHome.firstChild);
+      }
 
       // No veterinary layer. It showed whatever OpenStreetMap happened to have
       // mapped within a wide radius, and across this catalogue that is thin
@@ -2449,27 +2447,6 @@ function renderTrail(t){
         });
       });
 
-      // ---- Lifts toggle -------------------------------------------------
-      // Lift lines and stations start hidden, then remain available as an
-      // explicit planning layer. The state also applies if the deferred lift
-      // data finishes loading after the customer has pressed the control.
-      function applyLiftVisibility(){
-        const visibility = liftsVisible ? 'visible' : 'none';
-        ['detail-gondolas-line', 'detail-gondola-stations-layer'].forEach(id => {
-          if(map.getLayer(id)) map.setLayoutProperty(id, 'visibility', visibility);
-        });
-      }
-      const liftsToggleBtn = document.getElementById('liftsToggle');
-      if(liftsToggleBtn){
-        liftsToggleBtn.addEventListener('click', () => {
-          liftsVisible = !liftsVisible;
-          liftsToggleBtn.classList.toggle('on', liftsVisible);
-          liftsToggleBtn.setAttribute('aria-pressed', liftsVisible ? 'true' : 'false');
-          applyLiftVisibility();
-        });
-      }
-
-
       // The marked hiking network, drawn by us from OSM route data: every
       // route a solid grey line on a white edge with its number, so the walk is the only
       // coloured line on the map. Waymarked's raster used to sit here in its
@@ -2484,40 +2461,7 @@ function renderTrail(t){
         walk: Array.isArray(t.path) ? t.path.map(([lat, lng]) => [lng, lat]) : null,
       });
       if (typeof addBaseHillshade === 'function') addBaseHillshade(map, window.ORMAMapStyle.networkLayerId(map));
-      // Elevation contours from the same DEM, now a Layers chip that starts
-      // off: drawn by default they read as a second, dashed path network and
-      // the map did not look like the homepage map (owner, 19 Nov).
-      // Lazy-loaded on the first press and fully guarded: if the plugin
-      // fails, the map is unchanged.
-      const contoursToggleBtn = document.getElementById('contoursToggle');
-      if (contoursToggleBtn && window.DoloPawsMapRuntime && window.DoloPawsMapRuntime.loadContour) {
-        contoursToggleBtn.hidden = false;
-        let contoursReady = null;
-        contoursToggleBtn.addEventListener('click', () => {
-          const showing = contoursToggleBtn.classList.toggle('on');
-          contoursToggleBtn.setAttribute('aria-pressed', showing ? 'true' : 'false');
-          if (!contoursReady) {
-            contoursReady = window.DoloPawsMapRuntime.loadContour()
-              .then(() => window.ORMAMapStyle.addContours(map))
-              .catch(() => null);
-          }
-          contoursReady.then(() => {
-            ['contour-lines', 'contour-labels'].forEach(id => {
-              if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', contoursToggleBtn.classList.contains('on') ? 'visible' : 'none');
-            });
-          });
-        });
-      }
-      const routesToggleBtn = document.getElementById('routesToggle');
-      if (routesToggleBtn){
-        routesToggleBtn.classList.add('on');
-        routesToggleBtn.setAttribute('aria-pressed', 'true');
-        routesToggleBtn.addEventListener('click', () => {
-          const showing = routesToggleBtn.classList.toggle('on');
-          routesToggleBtn.setAttribute('aria-pressed', showing ? 'true' : 'false');
-          window.ORMAMapStyle.setHikingRoutesVisible(map, showing);
-        });
-      }
+      // The marked routes are always on; contour lines are not drawn here.
 
       // ---- Other trails' routes, browse and switch without going back ----
       // Every other trail with a real GPS route renders as a secondary line;
@@ -2545,22 +2489,6 @@ function renderTrail(t){
         // the next styledata rather than predicted.
         const nearbyTrails = nearbyWalkSets(t, typeof trails !== 'undefined' ? trails : []).pinned;
         const otherTrails = nearbyTrails.map(item => item.trail);
-        const nearbyToggleBtn = document.getElementById('nearbyToggle');
-        const nearbyMapBtn = document.getElementById('nearbyMapBtn');
-        const nearbyMapLabel = on => on
-          ? tx('Back to this walk')
-          : tx('Walks nearby ({n})', { n: nearbyTrails.length });
-        if(nearbyMapBtn){
-          nearbyMapBtn.hidden = nearbyTrails.length === 0;
-          if(nearbyTrails.length) nearbyMapBtn.textContent = nearbyMapLabel(false);
-        }
-        if(nearbyToggleBtn){
-          nearbyToggleBtn.hidden = nearbyTrails.length === 0;
-          if(nearbyTrails.length){
-            if(isPhoneMap()) setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Walks nearby'), tx('Walks nearby ({n})', { n: nearbyTrails.length }));
-            else setLayerChipLabel(nearbyToggleBtn, 'nearby', tx('Nearby trails ({n})', { n: nearbyTrails.length }));
-          }
-        }
         if(otherTrails.length){
           // Set before the adds, so a retry cannot double-add; cleared again if
           // the style refuses them.
@@ -2676,21 +2604,20 @@ function renderTrail(t){
             },
           });
           const NEIGHBOUR_LINES = ['other-trails-casing', 'other-trails-line', 'other-trails-hit'];
-          let showingNearbyOverview = false;
           let nearbyPopup = null;
           const showNeighbourLines = id => {
             const filter = id ? ['==', ['get', 'id'], id] : null;
             NEIGHBOUR_LINES.forEach(layer => {
               if(!map.getLayer(layer)) return;
               map.setFilter(layer, filter);
-              map.setLayoutProperty(layer, 'visibility', id || showingNearbyOverview ? 'visible' : 'none');
+              map.setLayoutProperty(layer, 'visibility', id ? 'visible' : 'none');
             });
             // On a phone the neighbours' dots and names stay off the map
-            // until "Walks nearby" is switched on, or one walk is picked.
+            // until one walk is picked from the list under the map.
             if(isPhoneMap()) ['nearby-trail-points-circle', 'nearby-trail-points-label'].forEach(layer => {
               if(!map.getLayer(layer)) return;
-              map.setFilter(layer, showingNearbyOverview ? null : filter);
-              map.setLayoutProperty(layer, 'visibility', id || showingNearbyOverview ? 'visible' : 'none');
+              map.setFilter(layer, filter);
+              map.setLayoutProperty(layer, 'visibility', id ? 'visible' : 'none');
             });
           };
           const popupHtml = item => {
@@ -2770,37 +2697,6 @@ function renderTrail(t){
           map.on('mouseenter', 'nearby-trail-points-circle', () => { map.getCanvas().style.cursor = 'pointer'; });
           map.on('mouseleave', 'nearby-trail-points-circle', () => { map.getCanvas().style.cursor = ''; });
 
-          // The map's own button does what the Layers chip does.
-          if(nearbyMapBtn && nearbyToggleBtn){
-            nearbyMapBtn.addEventListener('click', event => {
-              event.stopPropagation();
-              nearbyToggleBtn.click();
-            });
-          }
-          if(nearbyToggleBtn){
-            nearbyToggleBtn.addEventListener('click', () => {
-              showingNearbyOverview = !showingNearbyOverview;
-              nearbyToggleBtn.classList.toggle('on', showingNearbyOverview);
-              nearbyToggleBtn.setAttribute('aria-pressed', showingNearbyOverview ? 'true' : 'false');
-              if(nearbyPopup) nearbyPopup.remove();
-              showNeighbourLines(null);
-              const bounds = new maplibregl.LngLatBounds();
-              t.path.forEach(([lat, lng]) => bounds.extend([lng, lat]));
-              if(nearbyMapBtn){
-                nearbyMapBtn.textContent = nearbyMapLabel(showingNearbyOverview);
-                nearbyMapBtn.setAttribute('aria-pressed', showingNearbyOverview ? 'true' : 'false');
-              }
-              if(showingNearbyOverview){
-                otherTrails.forEach(trail => trail.path.forEach(([lat, lng]) => bounds.extend([lng, lat])));
-                // The row is a switch: it keeps its name; on and off say the rest.
-                // Extra room at the top and bottom, where the map's buttons sit.
-                map.fitBounds(bounds, { padding: { top: 64, bottom: isPhoneMap() ? Math.min(320, Math.round(map.getContainer().clientHeight * 0.45)) : 96, left: 48, right: 64 }, maxZoom: 13 });
-              } else {
-
-                map.fitBounds(bounds, { padding: 60, maxZoom: 17 });
-              }
-            });
-          }
           } catch (error) {
             // The style was not ready to take these layers. Undo the flag and
             // try again when more style data lands; the adds above are the only
@@ -2911,7 +2807,9 @@ function renderTrail(t){
         // never runs under the map's bottom edge (15 Dec 2026).
         const mapFrame = map.getContainer().closest('.trail-map-box');
         const outOfSight = mapFrame ? Math.max(0, map.getContainer().clientHeight - mapFrame.clientHeight) : 0;
-        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 40), left: 40 } : 60, maxZoom: 17 });
+        // The details button, bottom left, takes about 64 px on a phone and
+        // 52 px on a computer: the walk and its dots stay above it.
+        map.fitBounds(bounds, { padding: narrowMap ? { top: 70, right: 56, bottom: Math.max(180, outOfSight + 64), left: 40 } : { top: 60, right: 60, bottom: 76, left: 60 }, maxZoom: 17 });
 
         setupElevationProfile(map, t);
         addAlongTheWayMarks(map, t, firstLabelId);

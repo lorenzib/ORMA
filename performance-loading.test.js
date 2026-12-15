@@ -60,9 +60,8 @@ describe('PERF-02 asset and regional loading contract', () => {
     // defer briefly for map interactivity, but do not leave them absent for
     // several seconds on a phone.
     expect(detail).toContain('onIdle(loadSecondaryPois, 1400)');
-    expect(detail).toContain("const liftsToggleBtn = document.getElementById('liftsToggle')");
-    expect(detail.indexOf('renderAllLifts(map, { visible: liftsVisible });'))
-      .toBeGreaterThan(detail.indexOf('const loadSecondaryPois = () =>'));
+    // No lift layer on the trail page map since 15 Dec 2026: nothing to load.
+    expect(detail).not.toContain('renderAllLifts(map, {');
   });
 
   test('trail loaders keep default and requested regions explicit', () => {

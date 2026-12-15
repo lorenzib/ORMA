@@ -65,10 +65,10 @@ describe('the trail page map', () => {
     expect(read('detail-pois.js')).not.toContain("'-layer-lowzoom'");
   });
 
-  test('contours sit behind a Layers chip that starts off', () => {
-    expect(read('trail.html')).toMatch(/id="contoursToggle"[^>]*aria-pressed="false"/);
+  test('contour lines are not drawn on the trail page map, and have no switch there', () => {
+    expect(read('trail.html')).not.toContain('contoursToggle');
     const trail = read('trail.js');
-    expect(trail).toContain("document.getElementById('contoursToggle')");
-    expect(trail).not.toMatch(/loadContour\(\)\s*\n\s*\.then\(\(\) => window\.ORMAMapStyle\.addContours\(map\)\)\s*\n\s*\.catch\(\(\) => \{\}\);/);
+    expect(trail).not.toContain('contoursToggle');
+    expect(trail).not.toContain('loadContour');
   });
 });

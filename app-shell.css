@@ -199,10 +199,8 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersBtn{top:calc(62px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersPanel{top:calc(104px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #mapExpandBtn{top:calc(12px + env(safe-area-inset-top,0px));}
-  /* Walks nearby sits beside the layers button: the top row belongs to the
-     back arrow, the Photo/Map switch and the full-screen button. The live
-     pill goes one row lower so the two never meet. */
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #nearbyMapBtn{top:calc(70px + env(safe-area-inset-top,0px));left:68px;}
+  /* The top row belongs to the back arrow, the Photo/Map switch and the
+     full-screen button; the live pill sits a row lower. */
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(114px + env(safe-area-inset-top,0px));}
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(48px + env(safe-area-inset-top,0px));}
   /* The app has its Photo / Map switch: no photo tile on the map, where it

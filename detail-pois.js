@@ -16,15 +16,14 @@
  */
 
 function initDetailPois(map, trail){
-  // What a dog walker needs unprompted is water and shelter. Food and
-  // sightseeing are planning extras and now start behind the Layers control
-  // rather than covering the route on first paint.
+  // One button on the map, "Water, huts and food", shows these three
+  // together and starts on (owner, 15 Dec 2026, option L). Sights have no
+  // switch on this map and stay off.
   // Group names here match the icon-system's ('water'), not trail.js's
-  // chip key for the same layer ('fountains').
-  // On a phone the map starts calmer (owner, 15 Dec 2026): only the water
-  // close to the walk, and huts behind the layers switch "Huts and cafés".
+  // key for the same layer ('fountains').
+  // On a phone only the water close to the walk is drawn.
   const PHONE_MAP = !!(typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width:700px)').matches);
-  const DEFAULT_VISIBLE_GROUPS = new Set(PHONE_MAP ? ['water'] : ['water', 'huts']);
+  const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food']);
   if (!trail || typeof trail.lat !== 'number' || typeof trail.lng !== 'number') return;
   const icons = window.DoloPawsIcons;
   const iconMinZoom = icons ? icons.ICON_MIN_ZOOM : 12;

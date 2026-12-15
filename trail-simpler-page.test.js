@@ -57,9 +57,10 @@ describe('the simpler trail page', () => {
     expect(trail).toContain("saveBtn.setAttribute('aria-pressed', String(!!isFav));");
   });
 
-  test('no Layers button on the map: the choices are chips in the row under it', () => {
-    // Owner, 15 Dec 2026 ("F, row under map").
+  test('no Layers button on the map: one button shows water, huts and food', () => {
+    // Owner, 15 Dec 2026 (option L).
     expect(html).not.toContain('id="detailLayersBtn"');
-    expect(trail).toContain("Array.from(layersPanel.querySelectorAll('.map-chip')).forEach(chip => chipHome.appendChild(chip));");
+    expect(html).not.toContain('id="detailLayersPanel"');
+    expect(trail).toContain("detailsBtn.id = 'mapDetailsBtn';");
   });
 });
