@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T12:19:56.286Z",
+  "generatedAt": "2026-12-15T17:19:50.086Z",
   "regions": {
     "dolomites": {
       "trailCount": 607,
-      "trails": "data/regions/dolomites-trails.js?v=d2cb2671e4b1",
+      "trails": "data/regions/dolomites-trails.js?v=03cdb979284d",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=38e44fb603f9",
@@ -345,7 +345,7 @@
         "primiero-laghi-di-colbricon": "data/trail-details/primiero-laghi-di-colbricon.js?v=898d15ee0b4d",
         "altabadia-colfosco-rifugio-puez": "data/trail-details/altabadia-colfosco-rifugio-puez.js?v=77b9cdf68bfc",
         "trecime-moso-monte-arnese": "data/trail-details/trecime-moso-monte-arnese.js?v=d5daa339acf2",
-        "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=eecea6999df3",
+        "winter-voels-voelser-weiher": "data/trail-details/winter-voels-voelser-weiher.js?v=1e01da641b76",
         "winter-pozza-canto-acqua": "data/trail-details/winter-pozza-canto-acqua.js?v=9c2244eddc26",
         "winter-steinegg-osservatorio": "data/trail-details/winter-steinegg-osservatorio.js?v=f1483ae32101",
         "cortina-zumeles-val-padeon": "data/trail-details/cortina-zumeles-val-padeon.js?v=4d94a37332ae",
