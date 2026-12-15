@@ -13,7 +13,19 @@
 // Run after generate:artifacts (which writes data/trail-details/) and before
 // the tests. Nothing missing means no request is made.
 
+const fs = require('fs');
+const path = require('path');
 const trailText = require('../../scripts/trail-text-it');
+
+// Italian written by hand for words a publication has not landed yet, keyed by
+// the English. Read first, so a publication can pass with no model at all
+// (on 14 December the OpenAI account ran out of credit mid-retry).
+const PENDING = path.resolve(__dirname, '../../data/trail-text-it-pending.json');
+
+function readPending(file = PENDING){
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
+  catch(error){ if(error.code === 'ENOENT') return {}; throw error; }
+}
 const { createStructuredResponse } = require('../services/openai-responses-client');
 
 const CHUNK = 40;
@@ -62,15 +74,31 @@ async function main(options = {}){
     console.log('[orma-italian] Every trail sentence already has its Italian.');
     return { translated:0, untranslated:[] };
   }
-  const { dictionary, untranslated } = await translate(sentences, options);
-  text.apply(dictionary);
-  console.log(`[orma-italian] Translated ${Object.keys(dictionary).length} of ${sentences.length} sentence(s) without Italian.`);
-  // Left for the tests to name: a sentence still without Italian fails
-  // italian-everywhere.test.js, which says which walk and which words.
-  untranslated.forEach(sentence => console.log(`[orma-italian] Still untranslated (${missing.get(sentence)}): ${sentence.slice(0, 80)}`));
-  return { translated:Object.keys(dictionary).length, untranslated };
+  const pending = options.pending || readPending();
+  const dictionary = {};
+  sentences.forEach(sentence => { if(pending[sentence]) dictionary[sentence] = pending[sentence]; });
+  let rest = sentences.filter(sentence => !dictionary[sentence]);
+  if(rest.length){
+    try {
+      const result = await translate(rest, options);
+      Object.assign(dictionary, result.dictionary);
+      rest = result.untranslated;
+    } catch(error){
+      // No model (no key, no credit): the walks still publish once someone
+      // writes their Italian into the pending file, so name every sentence in
+      // full rather than stop here.
+      console.log(`[orma-italian] Model translation unavailable: ${error.message}`);
+    }
+  }
+  if(Object.keys(dictionary).length) text.apply(dictionary);
+  console.log(`[orma-italian] Wrote Italian for ${Object.keys(dictionary).length} of ${sentences.length} sentence(s) without it.`);
+  // One JSON line per sentence still without Italian, in full, so it can be
+  // translated by hand into data/trail-text-it-pending.json. The tests then
+  // fail on italian-everywhere.test.js and name the walk.
+  rest.forEach(sentence => console.log(`[orma-italian] MISSING ${JSON.stringify({ trail:missing.get(sentence), en:sentence })}`));
+  return { translated:Object.keys(dictionary).length, untranslated:rest };
 }
 
 if(require.main === module) main().catch(error => { console.error(`[orma-italian] ${error.stack || error.message}`); process.exitCode = 1; });
 
-module.exports = { translate, main, CHUNK };
+module.exports = { translate, main, readPending, CHUNK };
