@@ -2097,21 +2097,6 @@
       }
     },
     {
-      "id": "arabba-cai-22-varda-cherz",
-      "approvedReviewId": "orma-route-map-arabba-cai-22-varda-cherz",
-      "approvedAt": "2026-12-14T18:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/arabba-cai-22-varda-cherz-route-map.jpg",
-        "heroImage": "images/trails/arabba-cai-22-varda-cherz-route-map.jpg",
-        "imageAlt": "Route map of CAI path 22 from Varda up to the Cherz plateau: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "arabba-castello-di-andraz-passeggiata-per-famiglie",
       "approvedReviewId": "mapillary-arabba-castello-di-andraz-passeggiata-per-famiglie-on-route",
       "approvedAt": "2026-11-12T18:00:00.000Z",

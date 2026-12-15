@@ -824,12 +824,6 @@
       ],
       "highPoint": 1663
     },
-    "arabba-cai-22-varda-cherz": {
-      "regions": [
-        "IT-34-BL-01"
-      ],
-      "highPoint": 2104
-    },
     "arabba-castello-di-andraz-passeggiata-per-famiglie": {
       "regions": [
         "IT-34-BL-01"
@@ -1336,12 +1330,6 @@
       ],
       "highPoint": 2148
     },
-    "campiglio-lago-delle-malghette-zeledria": {
-      "regions": [
-        "IT-32-TN-04"
-      ],
-      "highPoint": 1910
-    },
     "campiglio-lago-ritorto-nel-blu-dipinto-di-blu": {
       "regions": [
         "IT-32-TN-04"
@@ -1568,12 +1556,6 @@
       ],
       "highPoint": 1376
     },
-    "cembra-roccolo-del-sauch-loop": {
-      "regions": [
-        "IT-32-TN-15"
-      ],
-      "highPoint": 1106
-    },
     "cembra-san-leonardo-lisignago": {
       "regions": [
         "IT-32-TN-15"
@@ -1650,12 +1632,6 @@
         "IT-34-BL-02"
       ],
       "highPoint": 2324
-    },
-    "cortina-cai-449-pianozes-socol": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1199
     },
     "cortina-castello-di-botestagno": {
       "regions": [
@@ -1798,12 +1774,6 @@
       ],
       "highPoint": 1922
     },
-    "eggental-koesertal-malghe-loop": {
-      "regions": [
-        "IT-32-BZ-17"
-      ],
-      "highPoint": 1728
-    },
     "eggental-lago-di-carezza-anello-lungo": {
       "regions": [
         "IT-32-BZ-17",
@@ -1851,12 +1821,6 @@
         "IT-32-BZ-17"
       ],
       "highPoint": 1523
-    },
-    "eggental-woelflhof-winter": {
-      "regions": [
-        "IT-32-BZ-17"
-      ],
-      "highPoint": 1435
     },
     "eisacktal-raas-raiermoos": {
       "regions": [
@@ -2182,12 +2146,6 @@
       ],
       "highPoint": 969
     },
-    "fiemme-baite-di-canvere-castelir": {
-      "regions": [
-        "IT-32-TN-13"
-      ],
-      "highPoint": 1978
-    },
     "fiemme-cascata-di-cavalese-salanzada": {
       "regions": [
         "IT-32-TN-07"
@@ -2217,12 +2175,6 @@
         "IT-32-TN-09"
       ],
       "highPoint": 1024
-    },
-    "fiemme-giro-di-solombo-carano": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 1351
     },
     "fiemme-giro-larici-pra-del-manz": {
       "regions": [
@@ -2287,12 +2239,6 @@
       ],
       "highPoint": 2388
     },
-    "fiemme-sat-tresca-casera-vecia": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 2156
-    },
     "fiemme-scalata-alle-malghette": {
       "regions": [
         "IT-32-BZ-17",
@@ -2306,23 +2252,11 @@
       ],
       "highPoint": 1376
     },
-    "fiemme-scritte-dei-pastori-ziano": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 1373
-    },
     "fiemme-sentiero-botanico": {
       "regions": [
         "IT-32-TN-15"
       ],
       "highPoint": 1308
-    },
-    "fiemme-stava-guagiola-winter": {
-      "regions": [
-        "IT-32-TN-09"
-      ],
-      "highPoint": 1367
     },
     "fiemme-varena-spianez": {
       "regions": [
@@ -2635,18 +2569,6 @@
         "IT-32-TN-18"
       ],
       "highPoint": 790
-    },
-    "giudicarie-val-benolina-bocca": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 1916
-    },
-    "giudicarie-val-di-bondone-stabol-fresc-avalina": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 2069
     },
     "goms-kneippweg-blitzingen": {
       "regions": [
@@ -8768,24 +8690,6 @@
       ],
       "highPoint": 892
     },
-    "valle-del-chiese-battaglia-del-melino": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 1416
-    },
-    "valle-del-chiese-cima-pissola-linea-delle-cime": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 2027
-    },
-    "valle-del-chiese-giro-delle-maresse": {
-      "regions": [
-        "IT-32-TN-02"
-      ],
-      "highPoint": 2084
-    },
     "valle-gesso-colletto-della-lausa": {
       "regions": [
         "IT-21-CN-02",
@@ -8921,13 +8825,6 @@
         "IT-32-TN-10"
       ],
       "highPoint": 266
-    },
-    "valsugana-vetriolo-malga-masi": {
-      "regions": [
-        "IT-32-TN-08",
-        "IT-32-TN-10"
-      ],
-      "highPoint": 1786
     },
     "valsugana-vezzena-anello-verle": {
       "regions": [

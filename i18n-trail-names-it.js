@@ -138,7 +138,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "aosta-villair-damon-trou-des-romains": "Da Villair Damon a Trou des Romains",
   "aosta-verrogne-vetan-dessous": "Da Verrogne a Vetan Dessous",
   "aosta-vollon-salomon": "Da Vollon a Salomon",
-  "arabba-cai-22-varda-cherz": "Il sentiero CAI 22 da Varda all’altopiano del Cherz",
   "arabba-castello-di-andraz-passeggiata-per-famiglie": "Al Castello di Andraz, andata e ritorno",
   "arco-sat-o609-monte-velo": "Monte Velo da Salve Regina",
   "arco-sentiero-dell-olivo": "Il Sentiero dell’Olivo ad Arco",

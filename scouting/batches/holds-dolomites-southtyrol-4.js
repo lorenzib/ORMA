@@ -11,7 +11,11 @@
 // DIN 33466). Road and grade figures come from the OSM tags of the drawn line (OSM API, 14 December 2026); parks,
 // reserves and Natura 2000 sites from the Ministero dell’Ambiente PCN layers (EUAP and SIC/ZSC/ZPS) sampled every 300 m
 // along each line, and for South Tyrol also the Province of Bolzano landscape-plan layers (WFS).
-// Sheet rows dropped, with the reason, are listed in the PR.
+// Sheet rows dropped, with the reason, are listed in the PR. Coordinator, 15 December 2026: row 515 (CAI 22 Varda –
+// Rifugio Cherz) dropped as a duplicate of the live Roda de Cherz (osm-11855879, 59% of it on this line, over the
+// coordinator’s 50% line); row 439 (Malga Costa winter, OA 55664598) needs no owner call (an unanswered visitor
+// question about snowshoes is not the page’s own equipment list or advice) but is not built this run, as the
+// Outdooractive pages could not be fetched again: it goes into the next batch.
 // The spec node scripts/board-batch.js builds from; scouting/BATCH.md explains every field.
 'use strict';
 
@@ -1198,76 +1202,6 @@ const walksD = [
       hazards: [
         'Sulla strada forestale possono passare mezzi forestali e mountain bike: tieni il cane vicino e fatti da parte quando ne arriva uno',
         'Il Boite scorre sotto il sentiero: dopo forti piogge o con acqua alta tieni il cane fuori dal torrente',
-      ],
-    },
-  },
-  // ------------------------------------------------------------ row 515: CAI 22 Varda – Rifugio Cherz (Arabba)
-  {
-    id: 'arabba-cai-22-varda-cherz',
-    rel: 19266004,
-    code: '22',
-    row: 515,
-    source: D_OSM,
-    page: REL(19266004),
-    name: 'CAI path 22 from Varda up to the Cherz plateau',
-    slug: 'arabba-cai-22-varda-cherz',
-    gloss: 'a climb from the hamlet of Varda near Arabba on CAI path 22, through larch woods and up a steep farm track and path, to the open Cherz plateau and the Ütia Cherz at about 2,090 m, with wide views of the Sella and the Col di Lana, and back the same way',
-    pageName: 'Varda – Rifugio Cherz',
-    loop: false,
-    photo: null,
-    photoWanted: 'a snow-free colour photo of the path between Varda and the Cherz plateau, or of the Ütia Cherz',
-    quote: 'CAI path 22 (OpenStreetMap relation 19266004, operator Club Alpino Italiano, cai_scale E, Veneto alpine path list BBLA022, from Varda to the Rifugio Cherz): signpost figures one way 3.3 km, 421 m up, 1:40 h; Arabba Fodom Turismo names it as the path “che porta dall’altopiano fino alla frazione di Varda”',
-    area: 'Varda – CAI path 22 – Cherz plateau – Ütia Cherz (Livinallongo del Col di Lana, Arabba)',
-    km1: 6.6,
-    distance: 6.6,
-    elevation: 404,
-    hours: '3',
-    comment: `Line: CAI path 22 as mapped in OpenStreetMap (relation 19266004, operator Club Alpino Italiano, cai_scale E, source survey:CAI, ref:REI BBLA022 in the Veneto list of alpine paths, from Varda to the Rifugio Cherz), an officially kept waymarked route (owner, 3 December 2026); Arabba Fodom Turismo names it on its Cherz page (Outdooractive 67135782). The relation carries the signpost figures one way (3.3 km, 421 m, 1:40 h); ORMA walks the path there and back on the same line (${ONE_WAY_RULE}) and measures the figures on it: 6.6 km (6.63 km drawn), 404 m up and down, about 3 h (EU-DEM 25 m, DIN 33466). Commune: Livinallongo del Col di Lana (no dog rule online: national rule); Arabba Fodom Turismo asks for a lead on all paths because of grazing. Protected areas (${PCN}): no park, reserve or Natura 2000 site on the line. Roads (OSM on the line): none; the start is on the edge of Varda by the SR48; path about 3.8 km and farm track about 2.8 km (grade 3–5). OSM sac_scale not set; cai_scale E (T1–T2): ordinary mountain path. Ski area: the top of the path is on the Cherz plateau among the chairlifts and pistes of the Arabba ski area; the walk uses no lift. The live walk osm-11855879 (Roda de Cherz, a loop on the plateau) shares about 41% of this line (59% of its own): under the 70% duplicate limit. Between 1,706 m and 2,095 m; no months published: the season is the snow estimate from the high point. ${MAP_ONLY}`,
-    startLabel: 'The hamlet of Varda, west of Arabba, where CAI path 22 begins',
-    guidance: {
-      mode: 'numbered',
-      start: 'Start at the hamlet of Varda (about 1,700 m), just west of Arabba on the road to the Passo Pordoi, where CAI path 22 begins; buses between Agordo, Arabba and Corvara stop at Varda. This is ORMA’s reading of the path’s waymarked line, which has no written directions.',
-      sequence: 'Leave Varda on CAI path 22, marked with red and white waymarks, and climb north through larch woods and meadows. The path joins a steep farm track higher up and climbs on, with path and track in turn, to the open Cherz plateau at about 2,090 m and the Ütia Cherz, with wide views of the Sella group, the Col di Lana and the Marmolada. Come back the same way.',
-      switches: 'CAI path 22 from Varda through the larch woods; the steep farm track and path up to the Cherz plateau; the Ütia Cherz; back the same way.',
-    },
-    routeNumbers: 'CAI path 22 from Varda to the Cherz plateau and the Ütia Cherz, as mapped in OpenStreetMap, and back the same way.',
-    shapeNote: 'CAI path 22 is waymarked one way, from Varda to the Rifugio Cherz. ORMA walks it there and back on the same path: 6.6 km with 404 m of climb, about 3 h, measured by ORMA (DIN 33466); the signposts give 3.3 km, 421 m and 1:40 h one way.',
-    elevationText: 'Signposts (OSM relation 19266004): 3.3 km, 421 m up, 1:40 h one way. Measured by ORMA on the there-and-back line: 6.6 km, 404 m up and down, about 3 h, between 1,706 m and 2,095 m (EU-DEM 25 m, DIN 33466).',
-    shade: 30,
-    heat: 'moderate',
-    hazards: [
-      'The farm track in the upper part is steep and loose in places: take it slowly on the way down and keep your dog close',
-      'Cows and horses graze on the Cherz plateau in summer, and the tourist board asks for a lead on all paths: keep your dog on a short lead',
-      'On the plateau the path crosses ski pistes and passes the chairlift stations, where service vehicles drive in summer: keep your dog close there',
-    ],
-    terrainType: 'Mountain path and a steep farm track',
-    shadeDesc: 'Some shade in the larch woods above Varda; the upper slopes and the Cherz plateau are open and sunny.',
-    terrainDesc: 'A steady climb from the quiet hamlet of Varda, near Arabba, through larch woods and mountain meadows to the Cherz plateau, a wide, open grassland at about 2,090 m with alpenrose and some of the best views in the Dolomites: the Sella group, the Col di Lana and the glacier of the Marmolada.',
-    waterDesc: 'No spring is mapped on the path (OSM). The Ütia Cherz at the top serves food and drink in season. Carry enough water for your dog; there is no shade on the upper part.',
-    dogNotes: 'Livinallongo del Col di Lana has no dog rule of its own, so the Italian national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Arabba Fodom Turismo asks for dogs on a lead on all paths, as animals graze on the slopes: keep your dog on a lead.',
-    tips: 'Start at Varda near Arabba: 6.6 km there and back with 404 m of climb, about 3 h by ORMA’s measure. Go in summer, once the snow has gone from the plateau, and start early on hot days.',
-    desc: 'A climb from Varda near Arabba on CAI path 22 through larch woods to the open Cherz plateau and the Ütia Cherz, with wide views of the Sella and the Marmolada, and back the same way: 6.6 km, 404 m of climb, about 3 h.',
-    sources: [`Comune di Livinallongo del Col di Lana: no dog rule found online, so the national rule applies: ${NATIONAL}; Arabba Fodom Turismo asks for a lead on all paths because of grazing`, `${PCN}: no park, reserve or Natura 2000 site on the line; ${D_VENETO_N2000}`],
-    links: [NATIONAL_LINK, PCN_LINK, { label: 'Arabba Fodom Turismo, the Cherz plateau and CAI path 22 (Outdooractive)', url: OA(67135782) }],
-    line: { km: 6.6, ascent: 404, time: '3:00', guidefile: 'holds-dolomites-southtyrol-4/cai-22-19266004.gpx' },
-    itName: 'Il sentiero CAI 22 da Varda all’altopiano del Cherz',
-    it: {
-      gloss: 'una salita dalla frazione di Varda vicino ad Arabba sul sentiero CAI 22, tra boschi di larici e su per una ripida strada poderale e un sentiero, fino all’aperto altopiano del Cherz e all’Ütia Cherz a circa 2090 m, con ampie vedute sul Sella e sul Col di Lana, e ritorno per la stessa via',
-      desc: 'Una salita da Varda vicino ad Arabba sul sentiero CAI 22 tra boschi di larici fino all’aperto altopiano del Cherz e all’Ütia Cherz, con ampie vedute sul Sella e sulla Marmolada, e ritorno per la stessa via: 6,6 km, 404 m di dislivello, circa 3 h.',
-      tips: 'Parti da Varda vicino ad Arabba: 6,6 km andata e ritorno con 404 m di dislivello, circa 3 h secondo la misura di ORMA. Vai d’estate, quando la neve ha lasciato l’altopiano, e parti presto nelle giornate calde.',
-      terrainType: 'Sentiero di montagna e una ripida strada poderale',
-      shadeDesc: 'Un po’ d’ombra nei boschi di larici sopra Varda; i pendii alti e l’altopiano del Cherz sono aperti e soleggiati.',
-      terrainDesc: 'Una salita costante dalla tranquilla frazione di Varda, vicino ad Arabba, tra boschi di larici e prati di montagna fino all’altopiano del Cherz, un’ampia prateria aperta a circa 2090 m con rododendri e alcune delle vedute più belle delle Dolomiti: il gruppo del Sella, il Col di Lana e il ghiacciaio della Marmolada.',
-      waterDesc: 'Lungo il sentiero non sono segnate sorgenti (OSM). L’Ütia Cherz in cima serve cibo e bevande in stagione. Porta acqua a sufficienza per il cane; nella parte alta non c’è ombra.',
-      dogNotes: 'Livinallongo del Col di Lana non ha un proprio regolamento sui cani, quindi vale la norma nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito. Arabba Fodom Turismo chiede i cani al guinzaglio su tutti i sentieri, perché sui pendii pascolano gli animali: tieni il cane al guinzaglio.',
-      startLabel: 'La frazione di Varda, a ovest di Arabba, dove inizia il sentiero CAI 22',
-      start: 'Parti dalla frazione di Varda (circa 1700 m), appena a ovest di Arabba sulla strada per il Passo Pordoi, dove inizia il sentiero CAI 22; gli autobus tra Agordo, Arabba e Corvara fermano a Varda. È la lettura di ORMA della traccia segnata del sentiero, che non ha indicazioni scritte.',
-      sequence: 'Lascia Varda sul sentiero CAI 22, segnato con i segnavia bianchi e rossi, e sali verso nord tra boschi di larici e prati. Più in alto il sentiero si unisce a una ripida strada poderale e continua a salire, alternando sentiero e strada, fino all’aperto altopiano del Cherz a circa 2090 m e all’Ütia Cherz, con ampie vedute sul gruppo del Sella, sul Col di Lana e sulla Marmolada. Torna per la stessa via.',
-      switches: 'Il sentiero CAI 22 da Varda tra i boschi di larici; la ripida strada poderale e il sentiero fino all’altopiano del Cherz; l’Ütia Cherz; ritorno per la stessa via.',
-      hazards: [
-        'La strada poderale nella parte alta è ripida e a tratti con fondo smosso: in discesa vai piano e tieni il cane vicino',
-        'D’estate sull’altopiano del Cherz pascolano vacche e cavalli, e l’ente turistico chiede il guinzaglio su tutti i sentieri: tieni il cane al guinzaglio corto',
-        'Sull’altopiano il sentiero attraversa piste da sci e passa vicino alle stazioni delle seggiovie, dove d’estate circolano mezzi di servizio: lì tieni il cane vicino',
       ],
     },
   },

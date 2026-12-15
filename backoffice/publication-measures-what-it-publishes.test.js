@@ -95,11 +95,24 @@ describe('a publication does not write a distance its own line contradicts',()=>
     expect(Math.abs(fields.distance/lineKm(fields.path)-1)).toBeLessThan(0.2);
   });
 
-  test('a line far short of the published distance is refused and named',()=>{
-    // Half the points: the same walk traced to its midpoint, which is what a
-    // partial relation answer looks like.
+  // 14 December: nine live walks were stuck behind fragment proposals while
+  // their pages were sound. A reviewed publication keeps the live line.
+  test('a fragment line on a live walk that agrees keeps the live line',()=>{
     const half=trail.path.slice(0,Math.ceil(trail.path.length*0.55));
     const result=publish(trail,{path:half});
+    expect(result.refused).toEqual([]);
+    expect(result.materialized).toBe(1);
+    const fields=result.entries[0].fields;
+    expect(fields.path).toEqual(trail.path);
+    expect(Math.abs(fields.distance/lineKm(fields.path)-1)).toBeLessThan(0.2);
+  });
+
+  test('a line far short of the published distance is refused and named',()=>{
+    // Half the points: the same walk traced to its midpoint, which is what a
+    // partial relation answer looks like. With no sound live line to fall back
+    // on, the publication is refused.
+    const half=trail.path.slice(0,Math.ceil(trail.path.length*0.55));
+    const result=publish(trail,{path:half,priorTrails:[]});
     expect(result.materialized).toBe(0);
     expect(result.refused).toHaveLength(1);
     const [refusal]=result.refused;
