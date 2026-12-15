@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-clot-bernard-le-fugeret",
+  "distanceKm": 12.9,
+  "ascentM": 669,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 837
+    },
+    {
+      "km": 1,
+      "elev": 969
+    },
+    {
+      "km": 2,
+      "elev": 1119
+    },
+    {
+      "km": 3,
+      "elev": 1278
+    },
+    {
+      "km": 3.9,
+      "elev": 1386
+    },
+    {
+      "km": 4.9,
+      "elev": 1432
+    },
+    {
+      "km": 5.3,
+      "elev": 1471
+    },
+    {
+      "km": 5.7,
+      "elev": 1442
+    },
+    {
+      "km": 6.7,
+      "elev": 1379
+    },
+    {
+      "km": 7.7,
+      "elev": 1309
+    },
+    {
+      "km": 8.7,
+      "elev": 1255
+    },
+    {
+      "km": 9.7,
+      "elev": 1272
+    },
+    {
+      "km": 10.7,
+      "elev": 1153
+    },
+    {
+      "km": 11.6,
+      "elev": 983
+    },
+    {
+      "km": 12.6,
+      "elev": 861
+    },
+    {
+      "km": 12.9,
+      "elev": 834
+    }
+  ]
+}

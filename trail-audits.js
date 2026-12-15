@@ -160952,6 +160952,2116 @@
       ],
       startPoint: { lat: 44.115614, lng: 10.959656, label: "The village of Granaglione in the upper Reno valley, where CAI path 133 starts" },
       desc: "CAI path 133 from Granaglione past an old lime kiln up the woods of Monte di Granaglione: 4.8 km there and back with 447 m of climb, about 2 h."
+    },
+    'provence-tour-de-la-roche-fontienne': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Tour de la Roche”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. Communes: Fontienne, Forcalquier. No protected area on the line. Roads: 190 m of tertiary in all (Route de Lure 60 m, Route de Forcalquier 60 m, Route de Sigonce 70 m, the D12 and D116 at the village ends), under the 300 m limit; quiet lanes 380 m of 6.0 km (6%: Chemin de Fayet, a service lane), pedestrian 90 m; forest tracks 2.98 km and paths 2.36 km. OSM sac_scale: unclassed; no T2. Rocky in places (board advice). Geotrek label “chiens de protection”: patou line. GR6 from the church to Roche Ruine. Dog line: the Département has no lead rule; no protected area.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Église Saint-Pierre – Roche Ruine – Clot de Melly – Fontienne (Fontienne, Forcalquier)",
+      distance: 6,
+      elevation: 193,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Fontienne up forest tracks to Roche Ruine and the Clot de Melly and down through an oak wood back to the village, as the board publishes it (6.0 km, 193 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Église Saint-Pierre in Fontienne (720 m), the board’s start.",
+        "sequence": "Take the small road that leaves in front of the church towards Roche Ruine (GR6). Pass the cemetery and carry on along the forest track. At a fork go right, then left at the next junction. The track narrows to a path. After the electricity pylon turn right on the forest track, then carry on up the rocky track that climbs gradually to Roche Ruine (879 m). There follow the sign for the Clot de Melly, going left on a wide track. At the Clot de Melly (887 m) go left on the wide open track along a meadow. At the field of solar panels turn right under the power lines. The track turns rocky and starts down towards Fontienne, slowly narrowing as it crosses an oak wood. Pass a sheepfold; the path comes out on the departmental road, which leads back into the centre of Fontienne. In the village, go right to see the Fontaine de Diane.",
+        "switches": "Small road from the church towards Roche Ruine (GR6), past the cemetery onto the forest track; right at the fork, left at the next junction; right on the forest track after the pylon, up the rocky track to Roche Ruine; left on the wide track to the Clot de Melly; left along the meadow; right under the power lines at the solar panels; down through the oak wood past a sheepfold; departmental road back into Fontienne.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Tour de la Roche (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/239444",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track near Roche Ruine with the Montagne de Lure behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The Église Saint-Pierre (Fontienne), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 17 OSM ways along the published line, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Église Saint-Pierre in Fontienne, follow the GR6 up the small road past the cemetery and along the forest tracks to Roche Ruine, then left to the Clot de Melly and down past the solar panels through the oak wood back to the village, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.0 km loop, 193 m of climb, 2:00 h, Facile, between 710 m and 901 m (Département des Alpes-de-Haute-Provence, Geotrek record 239444 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Tour de la Roche” (Rando Alpes de Haute-Provence, Geotrek record 239444)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 239444 «Tour de la Roche»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The path is rocky in places: wear walking shoes, as the board advises","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks and paths, short village lanes",
+      shadeDescription: "Part shaded (about 55%): the oak wood on the way down is shaded; the tracks near Roche Ruine and along the meadow are open.",
+      terrainDescription: "From the village of Fontienne, with its Fontaine de Diane and castle rampart, the walk leaves on forest tracks for the hill of Roche Ruine, which faces the Montagne de Lure, with a view towards the Mont Ventoux. The way back runs along a meadow and down through an oak wood: a sunny slope and a shaded slope of the Forcalquier country.",
+      waterDescription: "No drinking-water point is given by the Département, which asks walkers to carry enough water. Bring water and a bowl for your dog.",
+      dogNotes: "The route crosses or runs beside private land: keep your dog on the waymarked line, as the board asks.",
+      tips: "Start at the church in Fontienne, 8 km from Forcalquier by the D12: 6.0 km with 193 m of climb, 2 h as the Département lists. Carry enough water, as the board advises.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Tour de la Roche", url: "https://www.rando-alpes-haute-provence.fr/trek/239444" },
+        { label: "Rando Alpes de Haute-Provence: Tour de la Roche", url: "https://www.rando-alpes-haute-provence.fr/trek/239444" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.009426, lng: 5.793674, label: "The Église Saint-Pierre (Fontienne), the published start" },
+      desc: "A loop from Fontienne on forest tracks to the hill of Roche Ruine facing the Montagne de Lure, and down through an oak wood back to the village: 6.0 km, 2 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-refuge-art-la-forest-saint-geniez': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Refuge d'Art La Forest”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 3.58 km, 246 m and 2 h already include the way back on the same path. Commune: Saint-Geniez. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (nearly the whole line), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. Roads: none; forest track 0.75 km and paths 2.88 km. OSM sac_scale: unclassed; no T2. A ford over the Vançon at the start, which the board says is hard after storms or heavy rain (damaged in autumn 2019; turn back if the flow is high). The start is reached by car: the D217 to the Pont de la Reine Jeanne, then 5 km of track. The refuge building is closed (keys from the Maison Alexandra David-Neel, booking required). Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Vançon – Ravin de David – La Forest (Saint-Geniez)",
+      distance: 3.6,
+      elevation: 246,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Vançon over the ford and up through the woods to the art refuge at La Forest, as the board publishes it (3.6 km, 246 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park beside the Vançon torrent after Abros (705 m), at the end of the track from the Pont de la Reine Jeanne, the board’s start.",
+        "sequence": "From the car park take the track on the right, crossing the Vançon at a ford (turn back if the water is high), and walk 400 m to the start of the path to the refuge at the Ravin de David (730 m). At the junction take the path on the left that climbs through the woods. It carries on along a shoulder with views of the mountains on both sides. Further on, dry-stone walls hold up the path above a forest of tall pines, and it reaches pretty ruins covered in vegetation. Cross the clearing to Andy Goldsworthy’s art refuge at La Forest. Come back the same way.",
+        "switches": "Right-hand track from the car park, ford over the Vançon, 400 m to the Ravin de David; left on the path up through the woods; along the shoulder; dry-stone walls above the tall pines to the ruins; across the clearing to the refuge at La Forest; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Refuge d'Art La Forest (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/297087",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path held up by dry-stone walls above the tall pines, or the ruins and the refuge at La Forest): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from The car park beside the Vançon after Abros (Saint-Geniez), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 11 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Vançon, take the track to the right over the ford to the Ravin de David, then the waymarked path left up through the woods and along the shoulder to the ruins and the art refuge at La Forest, and back the same way, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.6 km there and back, 246 m of climb, 2:00 h, Facile, between 709 m and 949 m (Département des Alpes-de-Haute-Provence, Geotrek record 297087 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Refuge d'Art La Forest” (Rando Alpes de Haute-Provence, Geotrek record 297087)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 297087 «Refuge d'Art La Forest»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The walk starts with a ford over the Vançon, which the board says is hard after storms or heavy rain: turn back if the water is high, and don’t let your dog into a fast current","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest track and woodland path",
+      shadeDescription: "Almost all in the shade: the path climbs through woods and pine forest.",
+      terrainDescription: "A short walk to one of Andy Goldsworthy’s art refuges. After a track and a ford over the Vançon, a path climbs through the woods onto a shoulder with views on both sides, then runs on dry-stone walls above a forest of tall pines to overgrown ruins and the refuge in its clearing.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Help your dog across the ford if it is not used to running water, and keep it close on the stretch above the dry-stone walls. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the car park by the Vançon: from Sisteron cross the Durance, take the D4 towards Volonne, then the D217 towards Saint-Symphorien and, where the road ends at the Pont de la Reine Jeanne, 5 km of track. 3.6 km with 246 m of climb, 2 h as the Département lists. The refuge itself is closed; the keys are kept at the Maison Alexandra David-Neel (booking required).",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Refuge d'Art La Forest", url: "https://www.rando-alpes-haute-provence.fr/trek/297087" },
+        { label: "Rando Alpes de Haute-Provence: Refuge d'Art La Forest", url: "https://www.rando-alpes-haute-provence.fr/trek/297087" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.21795, lng: 6.079424, label: "The car park beside the Vançon after Abros (Saint-Geniez), the published start" },
+      desc: "A short forest walk from the Vançon over a ford and up a shoulder to the overgrown ruins of La Forest and Andy Goldsworthy’s art refuge, and back the same way: 3.6 km, 2 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-chapelle-saint-pons-valbelle': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Chapelle Saint-Pons”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 4.75 km, 273 m and 1:30 h already include the way back on the same path. Commune: Valbelle. No protected area on the line (the Valbelle biological reserve is not crossed). Roads: none of tertiary or bigger; quiet lanes 260 m of 4.84 km (5%: Rue du Village, Traverse de la Santonnière, Chemin de Sant Pons) through the village at the start; tracks 2.74 km and paths 1.84 km. OSM sac_scale: unclassed all the way; no T2 or T3 on the line. The board warns that the last part is uneven and can be slippery, with a scree crossing and a last steep stretch of zigzags; no cables, chains or delicate passage are named. GR6 from the village to the junction below the chapel. Dog line: the Département has no lead rule; no protected area.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mairie de Valbelle – Chapelle Saint-Honoré – Chemin de la chapelle Saint-Pons – Chapelle Saint-Pons (Valbelle)",
+      distance: 4.8,
+      elevation: 273,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Valbelle up the GR6 through the badlands and woods to the Chapelle Saint-Pons on its cliff, as the board publishes it (4.8 km, 273 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the town hall car park in Valbelle (558 m), the board’s start.",
+        "sequence": "From the town hall car park, cross the village and follow the GR6. Go straight on along the path that climbs in big successive steps through the badlands (the board recommends a short there-and-back to see the main street of the Escoffiers, on your left down the small car park across the road). At the Chapelle Saint-Honoré (643 m) make a short detour to the chapel, which has a good view of the Chapelle Saint-Pons on its cliff, then carry on along the GR6 towards the Chapelle Saint-Pons. At the junction (671 m) leave the GR6 and take the path on your right, which goes down and soon climbs again in a traverse towards the chapel. After a few zigzags, leave the woods, cross a scree slope and climb the last fairly steep zigzags to the chapel. Come back the same way to the car park.",
+        "switches": "Through the village on the GR6; straight on up the big steps through the badlands; short detour at the Chapelle Saint-Honoré; GR6 towards Saint-Pons; right off the GR6 at the junction, down and up in a traverse; zigzags out of the woods, across the scree, last steep zigzags to the chapel; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Chapelle Saint-Pons (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/327663",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chapelle Saint-Pons on its cliff seen from the path or from the Chapelle Saint-Honoré): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from The town hall car park (Valbelle), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 19 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall car park in Valbelle, follow the GR6 through the village and up through the badlands past the Chapelle Saint-Honoré, then right off the GR6 at the junction up to the Chapelle Saint-Pons, and back the same way, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km there and back, 273 m of climb, 1:30 h, Facile, between 563 m and 836 m (Département des Alpes-de-Haute-Provence, Geotrek record 327663 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Chapelle Saint-Pons” (Rando Alpes de Haute-Provence, Geotrek record 327663)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 327663 «Chapelle Saint-Pons»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The last part is uneven and can be slippery, with a scree crossing and a steep stretch of zigzags up to the chapel: wear walking shoes, as the board advises, and keep your dog close","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Stony path and tracks through badlands and woods",
+      shadeDescription: "Mostly shaded (about 70%): the climb runs under the trees after the open badlands above the village.",
+      terrainDescription: "A short family walk from the village of Valbelle on a wide stony path that climbs in steps through the grey badlands (robines), then under the trees past the Chapelle Saint-Honoré to the Chapelle Saint-Pons, set against a cliff. The last part crosses a scree slope and climbs in tight zigzags to a fine view over the commune.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the scree crossing and the steep last zigzags, where the path can be slippery.",
+      tips: "Start at the town hall car park in Valbelle, reached from Sisteron by the D4085, the D946 towards Noyers-sur-Jabron and the D53: 4.8 km with 273 m of climb, 1 h 30 as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Chapelle Saint-Pons", url: "https://www.rando-alpes-haute-provence.fr/trek/327663" },
+        { label: "Rando Alpes de Haute-Provence: Chapelle Saint-Pons", url: "https://www.rando-alpes-haute-provence.fr/trek/327663" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.14781, lng: 5.8811, label: "The town hall car park (Valbelle), the published start" },
+      desc: "A short climb from Valbelle on the GR6 through the badlands and woods, past the Chapelle Saint-Honoré to the Chapelle Saint-Pons on its cliff, and back the same way: 4.8 km, 1 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-saint-pierre-l-escale': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Circuit de Saint-Pierre”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”; the board publishes no step list, only the route outline (ambiance), which the guidance follows with the drawn line. Communes: L’Escale, Malijai. No protected area on the line. Roads: none of tertiary or bigger; quiet lanes 1.85 km of 6.63 km (28%: Rue des Écoles, Chemin de l’Oratoire, Route des Chemins, Traverse des Graves, Route de la Pause, a service lane), under half the walk, the same village streets out and back at the start (lollipop); tracks 4.52 km and paths 0.26 km. OSM sac_scale: unclassed; no T2. Forêt domaniale des Pénitents (ONF black-pine planting). Dog line: the Département has no lead rule; no protected area.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "École de L’Escale – Les Girauds – Saint-Pierre – Col des Pénitents – Ravin de Besaudun (L’Escale, Malijai)",
+      distance: 6.6,
+      elevation: 336,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from L’Escale through the village into the Pénitents forest, round the summit of Saint-Pierre to the Col des Pénitents and back by the Besaudun ravine, with the village streets walked out and back, as the board publishes it (6.6 km, 336 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in front of the primary school in L’Escale, the board’s start.",
+        "sequence": "From the school, walk up through the village streets to the Girauds quarter. There the route carries on along a path into the forest. It goes round the summit of Saint-Pierre and on to the Col des Pénitents. From the col, come back along a forest track, then join a path along the Besaudun ravine, and return through the village to the school.",
+        "switches": "Village streets from the school to the Girauds; path into the forest; round the summit of Saint-Pierre to the Col des Pénitents; forest track back; path along the Besaudun ravine; village streets to the school.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Circuit de Saint-Pierre (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328542",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track among the black pines of the Pénitents forest near the Col des Pénitents): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.6 km from In front of the primary school (L’Escale), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 31 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the primary school in L’Escale, walk up through the village to the Girauds, then along the path into the Pénitents forest round Saint-Pierre to the Col des Pénitents, and back down the track and the Besaudun ravine path, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.6 km loop, 336 m of climb, 2:30 h, Facile, between 452 m and 781 m (Département des Alpes-de-Haute-Provence, Geotrek record 328542 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Circuit de Saint-Pierre” (Rando Alpes de Haute-Provence, Geotrek record 328542)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328542 «Circuit de Saint-Pierre»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village lanes, forest tracks and paths",
+      shadeDescription: "Mostly shaded (about 70%): the tracks run through the pine forest; the village streets are open.",
+      terrainDescription: "An easy loop that starts in the village, then leaves the Girauds quarter for the forêt domaniale des Pénitents, where the ONF has planted many black pines. It goes round the summit of Saint-Pierre to the Col des Pénitents and comes back on a forest track and a path along the Besaudun ravine.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the village streets at the start and end, which carry local traffic.",
+      tips: "Start at the primary school in L’Escale, on the N85 24 km from Digne-les-Bains or 15 km from Sisteron: 6.6 km with 336 m of climb, 2 h 30 as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Circuit de Saint-Pierre", url: "https://www.rando-alpes-haute-provence.fr/trek/328542" },
+        { label: "Rando Alpes de Haute-Provence: Circuit de Saint-Pierre", url: "https://www.rando-alpes-haute-provence.fr/trek/328542" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.084506, lng: 6.023367, label: "In front of the primary school (L’Escale), the published start" },
+      desc: "An easy loop from L’Escale into the black-pine forest of the Pénitents, round the summit of Saint-Pierre to the Col des Pénitents and back along the Besaudun ravine: 6.6 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-puy-de-rent-thorame-haute': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 6.76 km, 555 m and 3:30 h already include the way back on the same path. The board publishes no step list, only the route outline (from the Colle Saint-Michel up through the forest, then the pastures, to the summit), which the guidance follows with the drawn line. Communes: Thorame-Haute, Méailles, Allons. No protected area on the line. Roads: none (the D908 only at the start); tracks 3.55 km and paths 3.23 km. OSM sac_scale: unclassed; no T2. Geotrek label “chiens de protection”: patou line. Dog line: the Département has no lead rule; no protected area.
+      // The stored line follows the board’s own line, 98% and 99%.
+      area: "La Colle Saint-Michel – larch forest – alpages – Puy de Rent (Thorame-Haute, Méailles, Allons)",
+      distance: 6.8,
+      elevation: 555,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Colle Saint-Michel up through the larches and the pastures to the summit of the Puy de Rent, as the board publishes it (6.8 km, 555 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colle Saint-Michel on the D908, the board’s start.",
+        "sequence": "From the Colle Saint-Michel, follow the route up into the larch forest, where a small path winds through the trees. Above the forest it climbs through the high pastures to the summit of the Puy de Rent, open on all four sides. Come back the same way.",
+        "switches": "Up from the Colle Saint-Michel into the larch forest; small path through the trees; up through the high pastures to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328699",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the open summit of the Puy de Rent with the Vaïre and Verdon valleys below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.8 km from La Colle Saint-Michel (Thorame-Haute), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 19 OSM ways along the published line, 6.8 km, with 98% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Colle Saint-Michel, follow the route the Département publishes up through the larch forest and then the pastures to the summit of the Puy de Rent, and back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.8 km there and back, 555 m of climb, 3:30 h, Moyen, between 1,429 m and 1,984 m (Département des Alpes-de-Haute-Provence, Geotrek record 328699 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel” (Rando Alpes de Haute-Provence, Geotrek record 328699)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328699 «Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The summit is open at nearly 2,000 m: turn back in thunderstorms or mist, and expect snow late into spring"],
+      terrainType: "Forest track and path, high pastures",
+      shadeDescription: "Little shade (about 25%): the larch forest at the start, then open pastures to the summit.",
+      terrainDescription: "A summit at nearly 2,000 m within easy reach: a small path winds through a larch forest above the Colle Saint-Michel and comes out in high pastures below a top open to all four points of the compass, with a wide view over the Vaïre and Verdon valleys.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep may graze the pastures in summer: put your dog on a short lead before you leave the forest.",
+      tips: "Start at the Colle Saint-Michel, 25 km from Saint-André-les-Alpes by the D955 towards Allos and the D908: 6.8 km with 555 m of climb, 3 h 30 as the Département lists. Best from late spring to autumn, when the pastures are clear of snow.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel", url: "https://www.rando-alpes-haute-provence.fr/trek/328699" },
+        { label: "Rando Alpes de Haute-Provence: Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel", url: "https://www.rando-alpes-haute-provence.fr/trek/328699" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.046818, lng: 6.593312, label: "La Colle Saint-Michel (Thorame-Haute), the published start" },
+      desc: "A small path from the Colle Saint-Michel through a larch forest and high pastures to the open summit of the Puy de Rent, above the Vaïre and Verdon valleys, and back the same way: 6.8 km, 3 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-fissac-seyne': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Fissac”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. The board publishes no step list, only the route outline (to the clearing of Fissac, with a shelter and picnic area, and back to the Col du Fanget along a ridge), which the guidance follows with the drawn line; its “possibilité de rallonger par le col de Grangeasse et le Clot des Étables” is an onward extension, not a variant of the walk. Communes: Seyne, Auzet. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (the whole line), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. Roads: none; tracks 4.18 km and paths 2.34 km. OSM sac_scale: unclassed; no T2. Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col du Fanget – Clairière de Fissac – crest – Col du Fanget (Seyne, Auzet)",
+      distance: 6.6,
+      elevation: 202,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Col du Fanget through the forest to the clearing of Fissac and back along the ridge, as the board publishes it (6.6 km, 202 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Col du Fanget on the D7 above Seyne, the board’s start.",
+        "sequence": "From the Col du Fanget, follow the route through the forest to the clearing of Fissac, with its shelter and picnic area. From the clearing, come back to the Col du Fanget along the ridge, with a wide view over the Blanche massif.",
+        "switches": "Col du Fanget; through the forest to the clearing of Fissac (shelter, picnic area); back along the ridge to the col.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Fissac (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328723",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ridge path back to the Col du Fanget with the Blanche massif behind, or the clearing of Fissac): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.6 km from The Col du Fanget (Seyne, Auzet), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 8 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col du Fanget, follow the route the Département publishes through the forest to the clearing of Fissac, then back to the col along the ridge above the forest.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.6 km loop, 202 m of climb, 2:30 h, Facile, between 1,457 m and 1,610 m (Département des Alpes-de-Haute-Provence, Geotrek record 328723 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Fissac” (Rando Alpes de Haute-Provence, Geotrek record 328723)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328723 «Fissac»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Forest tracks and paths, a wooded ridge",
+      shadeDescription: "Mostly in the shade (about 80%): the walk is in the forest, with open views from the ridge.",
+      terrainDescription: "A family walk in the forest above Seyne: tracks and paths lead to the clearing of Fissac, with a shelter and a picnic area, and the way back follows a ridge with a wide view over the Blanche massif.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A gentle forest loop with little climb, good for young or older dogs. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Col du Fanget, 6 km from Seyne-les-Alpes by the D7: 6.6 km with 202 m of climb, 2 h 30 as the Département lists. The clearing of Fissac is a good picnic stop; the board adds that you can lengthen the walk by the Col de Grangeasse and the Clot des Étables.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Fissac", url: "https://www.rando-alpes-haute-provence.fr/trek/328723" },
+        { label: "Rando Alpes de Haute-Provence: Fissac", url: "https://www.rando-alpes-haute-provence.fr/trek/328723" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.328525, lng: 6.327566, label: "The Col du Fanget (Seyne, Auzet), the published start" },
+      desc: "A family loop from the Col du Fanget through the forest to the clearing of Fissac and back along a ridge over the Blanche massif: 6.6 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-sommet-des-monges-bayons': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Sommet des Monges (2 115 m) par le lac des Monges”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (lollipop: the start track to the Lac des Monges is walked out and back). The board publishes no step list, only the route outline (up the Communaresse ravine in the forest, the pastures and the ridge to the summit; back across the pastures, through the forest and down the start track to the lake), which the guidance follows with the drawn line. Communes: Bayons, Barles, Authon. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (4.75 km of 12.90 km), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. Roads: none; tracks 4.90 km and paths 8.00 km. OSM sac_scale: hiking (T1) 2.55 km, the rest unclassed; no T2. Geotrek label “chiens de protection”: patou line. Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Lac des Monges – Ravin de Communaresse – alpages – Sommet des Monges (Bayons, Barles, Authon)",
+      distance: 12.9,
+      elevation: 594,
+      hours: '6',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Lac des Monges up the Communaresse ravine and the ridge to the Sommet des Monges and back across the pastures, with the start track walked out and back, as the board publishes it (12.9 km, 594 m of climb, 6:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Lac des Monges, 7 km beyond Esparron-la-Bâtie, the board’s start.",
+        "sequence": "From the Lac des Monges, follow the start track, then climb through the forest in the ravine of Communaresse. Above the trees the route reaches the high pastures and the ridge before the summit, and follows it to the Sommet des Monges. Come back across the pastures, then down through the forest to the start track and along it to the Lac des Monges.",
+        "switches": "Start track from the Lac des Monges; up through the forest in the Communaresse ravine; pastures and the ridge to the summit; back across the pastures; down through the forest to the start track; track back to the lake.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Sommet des Monges (2 115 m) par le lac des Monges (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328932",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit ridge of the Monges with the 360° view, or the Lac des Monges at the start): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.9 km from The Lac des Monges car park (Bayons), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 22 OSM ways along the published line, 12.9 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Lac des Monges, follow the route the Département publishes up the forested Communaresse ravine to the pastures and along the ridge to the summit, then back across the pastures and down through the forest to the lake.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.9 km loop, 594 m of climb, 6:00 h, Difficile, between 1,537 m and 2,097 m (Département des Alpes-de-Haute-Provence, Geotrek record 328932 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Sommet des Monges (2 115 m) par le lac des Monges” (Rando Alpes de Haute-Provence, Geotrek record 328932)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328932 «Sommet des Monges (2 115 m) par le lac des Monges»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The ridge and summit are open at over 2,000 m and the walk takes 6 h: start early, turn back in thunderstorms or mist, and expect snow late into spring"],
+      terrainType: "Forest track and paths, high pastures and a ridge",
+      shadeDescription: "About half in the shade: the forest in the ravine and on the way down; the pastures and the ridge are open.",
+      terrainDescription: "The highest point of the Monges massif, with a 360° view from the Mercantour to the Mont Ventoux. The walk climbs through the forest in the ravine of Communaresse, comes out in the high pastures and follows the ridge to the summit, then crosses the pastures and goes back through the forest to the lake.",
+      waterDescription: "The walk starts at the Lac des Monges; no drinking-water point is given by the Département. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep graze the pastures in summer: put your dog on a short lead before you leave the forest. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Lac des Monges car park: from Sisteron (38 km) take the D951 and the D1 towards Clamensane, turn right before Bayons towards Esparron-la-Bâtie and go 7 km beyond it. 12.9 km with 594 m of climb, 6 h as the Département lists. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Sommet des Monges (2 115 m) par le lac des Monges", url: "https://www.rando-alpes-haute-provence.fr/trek/328932" },
+        { label: "Rando Alpes de Haute-Provence: Sommet des Monges (2 115 m) par le lac des Monges", url: "https://www.rando-alpes-haute-provence.fr/trek/328932" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.28605, lng: 6.181727, label: "The Lac des Monges car park (Bayons), the published start" },
+      desc: "A loop from the Lac des Monges up a forested ravine and the ridge to the highest summit of the Monges massif, with a 360° view, and back across the pastures: 12.9 km, 6 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-la-rouerie-l-escale': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “La Rouerie”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. The board publishes no step list, only the route outline (from the hamlet of the Cléments up to the ruins of Vière, a woodland path to the Pailleroux ridge, down to L’Escale through woods, farmland and dry garrigue), which the guidance follows with the drawn line. Communes: L’Escale, Volonne. No protected area on the line. Roads: none of tertiary or bigger; quiet lanes 1.38 km of 12.92 km (11%: Rue des Écoles, Chemin du Pavillon, Chemin de Vierre, Montée des Bassins and short village streets); tracks 6.83 km and paths 4.71 km. OSM sac_scale: unclassed; no T2. Mostly woods and garrigue on the hills above the Durance, not lowland farmland. Dog line: the Département has no lead rule; no protected area.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "École de L’Escale – Les Cléments – ruines de Vière – Crête de Pailleroux (L’Escale, Volonne)",
+      distance: 12.8,
+      elevation: 663,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from L’Escale up to the ruins of Vière and the Pailleroux ridge and down through woods and garrigue, as the board publishes it (12.8 km, 663 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in front of the primary school in L’Escale, the board’s start.",
+        "sequence": "From the school, walk out through L’Escale to the hamlet of the Cléments. From there the route climbs to the ruins of the abandoned village of Vière, then joins the Pailleroux ridge on a path under the trees. The way down to L’Escale crosses woods, then farmland and dry garrigue, back to the village and the school.",
+        "switches": "From the school to the hamlet of the Cléments; up to the ruins of Vière; woodland path to the Pailleroux ridge; down through woods, fields and garrigue to L’Escale.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, La Rouerie (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328968",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruins of the abandoned village of Vière, or the view over the Durance valley from the Pailleroux ridge): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.8 km from In front of the primary school (L’Escale), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 27 OSM ways along the published line, 12.9 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the primary school in L’Escale, follow the route the Département publishes to the Cléments, then up to the ruins of Vière and along the Pailleroux ridge, and back down through the woods and garrigue to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.8 km loop, 663 m of climb, 4:30 h, Moyen, between 450 m and 1,070 m (Département des Alpes-de-Haute-Provence, Geotrek record 328968 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “La Rouerie” (Rando Alpes de Haute-Provence, Geotrek record 328968)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328968 «La Rouerie»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The way down crosses dry, open garrigue: in summer start early and carry plenty of water for your dog"],
+      terrainType: "Forest tracks and paths, garrigue, village lanes",
+      shadeDescription: "Mostly shaded (about 80%): oak and beech woods on the climb and the ridge; the garrigue and fields on the way down are open.",
+      terrainDescription: "A walk through the typical landscapes of Haute-Provence: garrigue, oak and beech woods and the ruins of the abandoned village of Vière, with views over the Durance valley. From the hamlet of the Cléments it climbs to the ruins and on to the Pailleroux ridge under the trees, then comes down through woods, fields and dry garrigue.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close past the fields and farm buildings on the way down.",
+      tips: "Start at the primary school in L’Escale, on the N85 24 km from Digne-les-Bains or 15 km from Sisteron: 12.8 km with 663 m of climb, 4 h 30 as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: La Rouerie", url: "https://www.rando-alpes-haute-provence.fr/trek/328968" },
+        { label: "Rando Alpes de Haute-Provence: La Rouerie", url: "https://www.rando-alpes-haute-provence.fr/trek/328968" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.084426, lng: 6.023391, label: "In front of the primary school (L’Escale), the published start" },
+      desc: "A loop from L’Escale up to the ruins of Vière and the wooded Pailleroux ridge above the Durance, and down through woods, fields and garrigue: 12.8 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-crete-de-pierre-mont-authon': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Crête de Pierre-Mont”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”. The board publishes no step list, only the route outline (a track up the Vançon ravine to Feissal, an open path over the Pierre-Mont ridge, a track along the Bastié ravine back to Authon), which the guidance follows with the drawn line. Commune: Authon. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (the whole line), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. Roads: none of tertiary or bigger (the D3 only crossed in the village); quiet lanes 680 m of 11.90 km (6%: Route du Vivier, Route de Feissal, Chemin du Vanson, village streets); tracks 6.90 km and paths 4.29 km. OSM mountain_hiking (T2) 1.26 km: caution line. Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Authon – Ravin de Vançon – Feissal – Crête de Pierre-Mont – Ravin de la Bastié (Authon)",
+      distance: 11.9,
+      elevation: 467,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Authon up the Vançon ravine to Feissal, over the Pierre-Mont ridge and back down the Bastié ravine, as the board publishes it (11.9 km, 467 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of the village of Authon, the board’s start.",
+        "sequence": "From the centre of Authon, climb along the Vançon ravine on a track to the hamlet of Feissal. From Feissal the route follows a path through open country over the Pierre-Mont ridge. It then joins a track again along the Bastié ravine, back down to the village of Authon.",
+        "switches": "Track up the Vançon ravine to Feissal; open path over the Pierre-Mont ridge; track down the Bastié ravine to Authon.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Crête de Pierre-Mont (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328984",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the open path on the Pierre-Mont ridge with the Montagne de Géruen behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.9 km from The village centre (Authon), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 29 OSM ways along the published line, 11.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Authon, follow the route the Département publishes up the track beside the Vançon ravine to Feissal, then along the path over the Pierre-Mont ridge and back down the Bastié ravine track to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.9 km loop, 467 m of climb, 4:00 h, Moyen, between 1,128 m and 1,559 m (Département des Alpes-de-Haute-Provence, Geotrek record 328984 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Crête de Pierre-Mont” (Rando Alpes de Haute-Provence, Geotrek record 328984)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328984 «Crête de Pierre-Mont»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 1.3 km is a mountain path (T2) on the ridge: watch your footing, keep your dog close and turn back in storms or mist"],
+      terrainType: "Tracks, an open ridge path, short village lanes",
+      shadeDescription: "About half in the shade: the tracks in the ravines have trees; the ridge is open.",
+      terrainDescription: "A walk over the Pierre-Mont ridge with views over the Montagne de Géruen and the Thoard valley. It climbs beside the Vançon ravine on a track to the hamlet of Feissal, follows a path through open country over the ridge, and comes back on a track along the Bastié ravine.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the mountain-path stretch on the ridge. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start in the centre of Authon, 24 km from Sisteron by the D951 and the D3: 11.9 km with 467 m of climb, 4 h as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Crête de Pierre-Mont", url: "https://www.rando-alpes-haute-provence.fr/trek/328984" },
+        { label: "Rando Alpes de Haute-Provence: Crête de Pierre-Mont", url: "https://www.rando-alpes-haute-provence.fr/trek/328984" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.238088, lng: 6.126473, label: "The village centre (Authon), the published start" },
+      desc: "A loop from Authon up the Vançon ravine to Feissal and over the open Pierre-Mont ridge, with views of the Montagne de Géruen, and back down the Bastié ravine: 11.9 km, 4 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-brandis-castellane': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Brandis depuis le Col des Lèques”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 11.34 km, 627 m and 4:30 h already include the way back on the same path. The board publishes no step list, only the route outline (a track up through pine forest, over to the drier south side, down to the edge of Villars and across to the hamlet of Brandis, back the same way), which the guidance follows with the drawn line. Commune: Castellane. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (the whole line), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. The board also names the Parc naturel régional du Verdon and asks walkers to read the rules posted at the start; the park is not the publisher and no park dog sentence is in this record. Roads: none of tertiary or bigger (the start is at the Col des Lèques on the D4085); quiet lanes 300 m (3%) at Villars; tracks 6.12 km and paths 4.84 km. OSM sac_scale: hiking (T1) 0.60 km, the rest unclassed; no T2. Geotrek label “chiens de protection”: patou line. Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Col des Lèques – Villars – Brandis (Castellane)",
+      distance: 11.3,
+      elevation: 627,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Col des Lèques through the pines and over the south slope by Villars to the hamlet of Brandis, as the board publishes it (11.3 km, 627 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Col des Lèques on the D4085 between Barrême and Castellane, the board’s start.",
+        "sequence": "From the Col des Lèques, climb on a track through a pine forest. The route then crosses to the drier south side and goes down to the edge of Villars. Carry on across the slope to the hamlet of Brandis and its view of the Cadières de Brandis. Come back the same way.",
+        "switches": "Track up through the pine forest from the Col des Lèques; over to the south side; down to the edge of Villars; across to the hamlet of Brandis; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Brandis depuis le Col des Lèques (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/329152",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Cadières de Brandis seen from the hamlet of Brandis): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.3 km from The Col des Lèques (Castellane), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 21 OSM ways along the published line, 11.3 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Col des Lèques, follow the route the Département publishes up the track through the pines, over to the south side and down to Villars, then across to the hamlet of Brandis, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.3 km there and back, 627 m of climb, 4:30 h, Difficile, between 1,037 m and 1,381 m (Département des Alpes-de-Haute-Provence, Geotrek record 329152 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Brandis depuis le Col des Lèques” (Rando Alpes de Haute-Provence, Geotrek record 329152)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 329152 «Brandis depuis le Col des Lèques»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The south slope is dry and open: in summer start early and carry plenty of water for your dog, remembering the climb back to the col"],
+      terrainType: "Forest tracks and paths, an open south slope",
+      shadeDescription: "Partly shaded (about 35%): the pine forest near the col; the south slope towards Villars and Brandis is open.",
+      terrainDescription: "From the Col des Lèques a track climbs through a pine forest, then the route crosses onto the drier south side, goes down to the edge of Villars and traverses to the hamlet of Brandis, with a striking view of the rock walls of the Cadières de Brandis.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep may graze along the way, guarded by patous: keep your dog on a short lead near flocks. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Col des Lèques, 44 km from Digne-les-Bains by the N85 to Barrême and the D4085 towards Castellane: 11.3 km with 627 m of climb, 4 h 30 as the Département lists. Read the reserve rules on the board at the start, as the Département asks.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Brandis depuis le Col des Lèques", url: "https://www.rando-alpes-haute-provence.fr/trek/329152" },
+        { label: "Rando Alpes de Haute-Provence: Brandis depuis le Col des Lèques", url: "https://www.rando-alpes-haute-provence.fr/trek/329152" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.865352, lng: 6.463811, label: "The Col des Lèques (Castellane), the published start" },
+      desc: "A track through pine forest from the Col des Lèques over the dry south slope to the hamlet of Brandis, under the rock walls of the Cadières de Brandis, and back the same way: 11.3 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-sommet-du-chiran-la-palud-sur-verdon': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Sommet du Chiran par les Chauvets (1 905 m)”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 11.83 km, 638 m and 5 h already include the way back on the same path. The board publishes no step list; the guidance follows the drawn line with the OSM landmarks on it (Chapelle Saint-Pierre at the start, Source du Champ Vièlh at km 1.3, Portail de Blieux at km 3.1, the Cabane and Observatoire-Refuge du Mont Chiran at the summit, km 5.8) and its ways (track, path, track, path to the top). Communes: La Palud-sur-Verdon, Blieux. Protected areas: the line lies inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence (the whole line), where only taking or damaging fossils, minerals and concretions is banned; no rule on dogs. Roads: none (the D17 only at the start); tracks 6.37 km and paths 5.28 km. OSM sac_scale: hiking (T1) 5.28 km, the rest unclassed; no T2. Geotrek label “chiens de protection”: patou line. Dog line: the Département has no lead rule; the reserve perimeter has no dog rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Chauvets – Source du Champ Vièlh – Portail de Blieux – Le Chiran (La Palud-sur-Verdon, Blieux)",
+      distance: 11.8,
+      elevation: 638,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Les Chauvets up the grassy slopes by the Portail de Blieux to the summit of the Chiran, as the board publishes it (11.8 km, 638 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Les Chauvets, by the Chapelle Saint-Pierre at the end of the D17, the board’s start.",
+        "sequence": "From the Chapelle Saint-Pierre at Les Chauvets, follow the track past the ruins of Périer for about 700 m, then take the path that climbs the grassy slopes past the Source du Champ Vièlh (km 1.3) to the saddle of the Portail de Blieux (km 3.1). From the saddle follow the track, and for the last stretch the path, up to the summit of the Chiran, with the Cabane du Mont Chiran and the Observatoire-Refuge du Mont Chiran (km 5.8). Come back the same way.",
+        "switches": "Track from the Chapelle Saint-Pierre past the ruins of Périer; path up the grassy slopes past the Source du Champ Vièlh to the Portail de Blieux; track, then path to the summit, the cabin and the observatory-refuge; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Sommet du Chiran par les Chauvets (1 905 m) (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328662",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the grassy slopes of the Chiran with the observatory-refuge on the summit): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.8 km from The hamlet of Les Chauvets (La Palud-sur-Verdon), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 7 OSM ways along the published line, 11.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chapelle Saint-Pierre at Les Chauvets, follow the track and then the path up past the Source du Champ Vièlh to the Portail de Blieux, then the track and path up to the summit of the Chiran (km 5.8), and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.8 km there and back, 638 m of climb, 5:00 h, Difficile, between 1,254 m and 1,880 m (Département des Alpes-de-Haute-Provence, Geotrek record 328662 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Sommet du Chiran par les Chauvets (1 905 m)” (Rando Alpes de Haute-Provence, Geotrek record 328662)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328662 «Sommet du Chiran par les Chauvets (1 905 m)»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","A sustained climb on open grassy slopes with no shade, to a summit at nearly 1,900 m: turn back in thunderstorms or mist, and carry water for your dog"],
+      terrainType: "Tracks and paths on open grassy slopes",
+      shadeDescription: "No shade: open grassy slopes all the way to the summit.",
+      terrainDescription: "A sustained walk on the grassy slopes of the Chiran, an imposing mountain above the Verdon country. From the hamlet of Les Chauvets tracks and paths climb past a spring and a saddle, the Portail de Blieux, to the summit with its observatory-refuge and a 360° view.",
+      waterDescription: "The line passes the Source du Champ Vièlh (OSM), a spring the Département does not mention as drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep may graze the slopes in summer, guarded by patous: keep your dog on a short lead near flocks. The line is inside the protection perimeter of the Haute-Provence geological reserve: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at Les Chauvets: from Castellane (30 km) take the D952 and the D17 towards Rougon, then 10 km on the D17 towards Les Chauvets. 11.8 km with 638 m of climb, 5 h as the Département lists. Go on a clear day for the view; avoid hot summer afternoons, as there is no shade.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Sommet du Chiran par les Chauvets (1 905 m)", url: "https://www.rando-alpes-haute-provence.fr/trek/328662" },
+        { label: "Rando Alpes de Haute-Provence: Sommet du Chiran par les Chauvets (1 905 m)", url: "https://www.rando-alpes-haute-provence.fr/trek/328662" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.840507, lng: 6.322325, label: "The hamlet of Les Chauvets (La Palud-sur-Verdon), the published start" },
+      desc: "A sustained climb from Les Chauvets up the open grassy slopes past the Portail de Blieux to the observatory-refuge on the summit of the Chiran, with a 360° view, and back the same way: 11.8 km, 5 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-saut-du-moine-simiane-la-rotonde': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Saut du Moine”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop from the Abbaye de Valsaintes (Boulinette) and back; the published 6.28 km, 152 m and 2 h 30 cover the whole walk (drawn 6.39 km). Commune: Simiane-la-Rotonde. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence), route on the Plan Départemental de la Randonnée. Protected areas: none on the line. Roads: 130 m of the Route d’Oppedette (tertiary, the 100 m to the bridge on the GR4 and GR6 the board names) and a crossing of the D201; quiet lanes 0.99 km of 6.38 km (16%, mostly the Route du Château de Valsaintes / D451 down to Valsaintes); tracks 3.27 km, paths 1.99 km. OSM mountain_hiking (T2) 0.87 km: caution line. The Calavon is forded at the Saut du Moine; the board says it runs high in spring. L’Abbadie is private: the board asks walkers not to enter. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Simiane-la-Rotonde.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Abbaye de Valsaintes – Valsaintes – Les Plaines – Saut du Moine – Les Gamattes (Simiane-la-Rotonde)",
+      distance: 6.3,
+      elevation: 152,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Abbaye de Valsaintes down to Valsaintes, through the woods to the Saut du Moine on the Calavon and back up the small valley of Les Gamattes, as the board publishes it (6.28 km, 152 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the oratory by the Abbaye de Valsaintes at Boulinette (585 m), the board’s start.",
+        "sequence": "From the oratory, take the GR6 towards Valsaintes, pass close to an old dovecote and carry on in the same direction to the D201. Cross the road and take the D451 opposite, down to Valsaintes (500 m). At the start of the avenue of plane trees, leave the GR6, which carries on to the left. Cross the bridge on the right and take the path that climbs into the woods; follow it to the next junction (Les Plaines, 540 m). Turn right, walk along big meadows and go down towards L’Abbadie, an old abbey: it is private property, so don’t go inside the walls. Carry on along the path that leaves on the right and follow it to the river (Saut du Moine, 490 m). Ford the torrent, then turn left on the path along the right bank of the Calavon to the road (Chemin du Saut du Moine, 470 m). Turn right on the road (GR4 and GR6) and follow it for 100 m to the bridge. Take the path on the left that climbs the small valley to Les Gamattes (490 m). Go down to the right, cross the stream and climb back to the Abbaye de Valsaintes.",
+        "switches": "GR6 towards Valsaintes past the dovecote to the D201; across, down the D451 to Valsaintes; leave the GR6 at the plane trees, right over the bridge and up the path through the woods to Les Plaines; right along the meadows and down past L’Abbadie (private); right on the path to the Saut du Moine; ford the Calavon, left along its right bank to the road; right 100 m on the GR4 and GR6 to the bridge; left up the small valley to Les Gamattes; right down over the stream and up to the abbey.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Saut du Moine (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/239590",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the rock pools of the Saut du Moine in the limestone bed of the Calavon, with the path beside them): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from The oratory at the Abbaye de Valsaintes, Boulinette (Simiane-la-Rotonde), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 28 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the oratory at the Abbaye de Valsaintes, follow the GR6 down past the dovecote to Valsaintes, then right over the bridge on the local path past Les Plaines and L’Abbadie to the Saut du Moine, along the Calavon and back up past Les Gamattes on the GR4 and GR6 to the abbey, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.28 km loop, 152 m of climb, 2:30 h, Facile, between 466 m and 578 m (Département des Alpes-de-Haute-Provence, Geotrek record 239590 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Saut du Moine” (Rando Alpes de Haute-Provence, Geotrek record 239590)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 239590 «Saut du Moine»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 0.9 km is a mountain path (T2) in OSM: take care on the rocky stretches and help your dog where needed","At the Saut du Moine you ford the Calavon, a lively torrent in spring: check the water before crossing and help your dog over","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Woodland paths, tracks and a ford",
+      shadeDescription: "Mostly shaded: nearly three quarters of the walk runs through woods; the meadows of Les Plaines and the lane down to Valsaintes are open.",
+      terrainDescription: "From the abbey of Valsaintes the walk goes gently down into a green valley to the chapel of Valsaintes (private), then through a forest to the Saut du Moine, where natural pools are hollowed into the limestone bed of the Calavon. The torrent is lively in spring and often a timid stream in summer. A last climb, shared with the GR6, leads back to Boulinette.",
+      waterDescription: "The Calavon flows at the Saut du Moine, though it is often low in summer; no drinking water point is given by the Département. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog with you past L’Abbadie, a private property the board asks walkers not to enter, and on a short lead on the 100 m of road to the bridge.",
+      tips: "Start at the Abbaye de Valsaintes, reached from Simiane-la-Rotonde by the D18 towards Carniol and then the D451: 6.28 km with 152 m of climb, 2 h 30 as the Département lists. The board suggests spring, when the abbey’s garden and rose garden are at their best.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Saut du Moine", url: "https://www.rando-alpes-haute-provence.fr/trek/239590" },
+        { label: "Rando Alpes de Haute-Provence: Saut du Moine", url: "https://www.rando-alpes-haute-provence.fr/trek/239590" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.958495, lng: 5.591099, label: "The oratory at the Abbaye de Valsaintes, Boulinette (Simiane-la-Rotonde), the published start" },
+      desc: "A loop from the Abbaye de Valsaintes down a green valley and through the woods to the rock pools of the Saut du Moine on the Calavon, back up beside the GR6: 6.3 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-piedblacun-montfroc': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Piedblacun”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop from the car park at the entrance to Montfroc and back; the published 4.56 km, 160 m and 1 h 30 cover the whole walk (drawn 4.61 km). Start: Montfroc; commune on the line in the facts: Les Omergues (Alpes-de-Haute-Provence). Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence), route on the Plan Départemental de la Randonnée. Protected areas: none on the line. Roads: the RD946 (secondary) crossed twice, 10 m; quiet lanes 0.27 km of 4.61 km (6%: Rue de la Chapelle, Rue de la Mairie, Allée du Château); paths 3.96 km, tracks 0.37 km. OSM: no mountain_hiking (T2) on the line. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Montfroc – Les Ricoux – Piedblacun – Col de Lun – Place de la Fontaine (Les Omergues)",
+      distance: 4.6,
+      elevation: 160,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Montfroc up past the church at Les Ricoux, across the hillside to the Piedblacun ridge and down through the woods from the Col de Lun, as the board publishes it (4.56 km, 160 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the entrance to the village of Montfroc (747 m), the board’s start.",
+        "sequence": "From the car park, cross the RD946 and follow the small road for 30 m, then turn right onto the track. Follow it for 400 m, then at a junction of tracks take the path that climbs on the left. At Les Ricoux (810 m), go round the church by the road below it and take the path that leaves from the outside of the next bend. It soon joins a track that crosses the hillside, staying fairly level. After a small ravine, the route turns towards the wooded slope for the way back and the path comes out on a ridge (Piedblacun, 892 m). Ignore the path going down on the right and keep straight on along the ridge. At the Col de Lun (866 m), leave the path going down on the right and take the way straight on, downhill through the woods. In the village, cross the RD946 and take the street opposite, down to the second crossroads (Place de la Fontaine, 757 m). Turn left there, back to the car park.",
+        "switches": "Across the RD946, 30 m up the small road, right on the track; after 400 m left up the path; round the church at Les Ricoux by the road below, path from the next bend; level track across the hillside, over a small ravine; up onto the Piedblacun ridge; straight on along the ridge, ignoring the path on the right; at the Col de Lun straight on down through the woods; across the RD946, down the street to the Place de la Fontaine; left to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Piedblacun (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/327715",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path along the Piedblacun ridge above Montfroc, with the Jabron valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.6 km from The car park at the entrance to Montfroc, as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the entrance to Montfroc, cross the RD946 and go up the track and path to the church at Les Ricoux, then along the level track to the Piedblacun ridge, straight on to the Col de Lun and down through the woods back to the village, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.56 km loop, 160 m of climb, 1:30 h, Très facile, between 747 m and 900 m (Département des Alpes-de-Haute-Provence, Geotrek record 327715 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Piedblacun” (Rando Alpes de Haute-Provence, Geotrek record 327715)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 327715 «Piedblacun»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","You cross the RD946 at the start and again on the way back into the village: keep your dog on a short lead and cross with care","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Paths, a level track and a wooded ridge",
+      shadeDescription: "Little shade: about a quarter of the walk, mostly the thin woodland on the ridge and the way down from the Col de Lun.",
+      terrainDescription: "From Montfroc a track and a small path climb to the church, then the route runs through open, fairly level country across old fields. After a climb up a small ravine it crosses a thin woodland onto the Piedblacun ridge, then goes back down to the village.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead for the two crossings of the RD946 and the village streets at the end.",
+      tips: "Start at the car park at the entrance to Montfroc, 28 km from Sisteron by the D53 and the D946: 4.56 km with 160 m of climb, 1 h 30 as the Département lists. A short walk for a cool morning.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Piedblacun", url: "https://www.rando-alpes-haute-provence.fr/trek/327715" },
+        { label: "Rando Alpes de Haute-Provence: Piedblacun", url: "https://www.rando-alpes-haute-provence.fr/trek/327715" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.175502, lng: 5.638523, label: "The car park at the entrance to Montfroc, the published start" },
+      desc: "A short loop from Montfroc past the church at Les Ricoux, across old fields to the Piedblacun ridge and down through the woods from the Col de Lun: 4.6 km, 1 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-ravin-de-la-piche-faucon-du-caire': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Ravin de la Piche”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop from the church car park in Faucon-du-Caire and back; the published 3.59 km, 286 m and 2 h 30 cover the whole walk (drawn 3.77 km). Commune: Faucon-du-Caire. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence), route on the Plan Départemental de la Randonnée. Protected areas: none on the line. Roads: no tertiary or bigger (the D651 passes 10 m from the start); village lanes 0.17 km of 3.77 km (5%: Place de la Mairie, Montée du Château); paths 3.60 km. OSM: no mountain_hiking (T2) on the line. The board names a narrow path across a scree slope (“une sente dans un éboulis”) and a rocky chaos on the descent: caution line; no cables or exposed passages named. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Faucon-du-Caire.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Faucon-du-Caire – Ravin de la Bouchouse – crête – Ravin de la Piche – Rocher-qui-Parle (Faucon-du-Caire)",
+      distance: 3.6,
+      elevation: 286,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from Faucon-du-Caire up the Ravin de la Bouchouse to a shoulder on the ridge and down the Ravin de la Piche, as the board publishes it (3.59 km, 286 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the church square in Faucon-du-Caire (880 m), the board’s start.",
+        "sequence": "From the church square, climb to the top of the village, behind the last house. At the junction take the path on the right, which straight away crosses the Ruisseau de la Piche. A shady path through a fine beech wood leads to an old track. Turn left on it. Cross a ford, then follow a narrow path across a scree slope up to a shoulder on a ridge. At a junction, start the descent down to the foot of the rocky chaos. Carry on down the small valley, crossing the Ruisseau de la Piche lower down, to the Rocher-qui-Parle above the village (press its button to hear a tale). A short zigzag path leads back to the village.",
+        "switches": "Up to the top of the village behind the last house; right at the junction, across the Ruisseau de la Piche; through the beech wood to an old track; left, across a ford; narrow path over the scree to the shoulder on the ridge; down at the junction to the foot of the rocky chaos; down the valley, across the stream, to the Rocher-qui-Parle; zigzags back to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Ravin de la Piche (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328162",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shady path through the beech wood above Faucon-du-Caire, or the Rocher-qui-Parle above the village): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from The church car park in Faucon-du-Caire (Faucon-du-Caire), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 6 OSM ways along the published line, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church square in Faucon-du-Caire, climb behind the last house and right across the Ruisseau de la Piche, then left on the old track up over the scree to the ridge and down the Ravin de la Piche past the Rocher-qui-Parle to the village, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.59 km loop, 286 m of climb, 2:30 h, Facile, between 887 m and 1,173 m (Département des Alpes-de-Haute-Provence, Geotrek record 328162 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Ravin de la Piche” (Rando Alpes de Haute-Provence, Geotrek record 328162)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328162 «Ravin de la Piche»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Above the ford a narrow path crosses a scree slope to the ridge, and the descent passes below a rocky chaos: go slowly and keep your dog close on the loose stones"],
+      terrainType: "Woodland paths and a scree crossing",
+      shadeDescription: "Mostly shaded: nearly nine tenths of the walk is under trees, with a fine beech wood on the way up.",
+      terrainDescription: "From Faucon-du-Caire the path climbs the Ravin de la Bouchouse through a shady beech wood, crosses a scree slope to a shoulder on the ridge, then goes down the Ravin de la Piche below a rocky chaos. The last stretch passes the Rocher-qui-Parle, a rock above the village where a button plays a tale.",
+      waterDescription: "The path crosses the Ruisseau de la Piche and a ford; no drinking water point is given by the Département. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the scree slope and below the rocky chaos, where stones can roll.",
+      tips: "Start at the church in Faucon-du-Caire, 30 km from Sisteron by La Motte-du-Caire and the D951: 3.59 km with 286 m of climb, 2 h 30 as the Département lists. The beech wood keeps it cool in summer.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Ravin de la Piche", url: "https://www.rando-alpes-haute-provence.fr/trek/328162" },
+        { label: "Rando Alpes de Haute-Provence: Ravin de la Piche", url: "https://www.rando-alpes-haute-provence.fr/trek/328162" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.396929, lng: 6.091181, label: "The church car park in Faucon-du-Caire (Faucon-du-Caire), the published start" },
+      desc: "A short loop from Faucon-du-Caire through a beech wood and over a scree slope to the ridge, then down the Ravin de la Piche past the Rocher-qui-Parle: 3.6 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-trou-du-loup-peipin': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Trou du Loup”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop from the town hall car park in Peipin, the stretch through the village walked both ways; the published 8.57 km, 602 m and 3 h 30 cover the whole walk (drawn 8.58 km). Communes: Peipin (start), Valbelle. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence), route on the Plan Départemental de la Randonnée. The board gives only an outline (steady climb on a stony track, traverse below the ridge of Lure, descent on a woodland path in a small valley) and no step list; the guidance follows that outline and the board’s line. Protected areas: none on the line. Roads: no tertiary or bigger (the D951 passes 40 m away); quiet lanes 1.16 km of 8.57 km (14%: Route des Granges 0.59 km, Grand Rue 0.33 km, Chemin de Valbelle 0.15 km); tracks 4.18 km, paths 3.23 km. OSM: no mountain_hiking (T2) on the line. Patou label (chiens de protection) on the Geotrek record. The board warns the climb can be steep and the descent slippery. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Peipin or Valbelle.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Peipin – crête de Lure – vallon (Peipin, Valbelle)",
+      distance: 8.6,
+      elevation: 602,
+      hours: '3.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from Peipin up a stony track to a traverse below the ridge of Lure and down a woodland valley, as the board publishes it (8.57 km, 602 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the town hall car park in Peipin (491 m), the board’s start.",
+        "sequence": "From the town hall car park, walk out of the village of Peipin and climb steadily on a stony track. At the top, the route traverses below the ridge of Lure, the high point of the walk (1,084 m). Then go down on a path through the woods in a small valley, back to the village of Peipin and the car park.",
+        "switches": "Out of Peipin; steady climb on the stony track; traverse below the ridge of Lure; down the woodland path in the small valley; back through the village to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Trou du Loup (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328549",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the stony track on the traverse below the ridge of Lure above Peipin, with the Durance valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.6 km from The town hall car park in Peipin (Peipin), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 24 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall car park in Peipin, climb the stony track up to the traverse below the ridge of Lure, then go down the woodland path through a small valley back to the village, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.57 km loop, 602 m of climb, 3:30 h, Moyen, between 491 m and 1,084 m (Département des Alpes-de-Haute-Provence, Geotrek record 328549 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Trou du Loup” (Rando Alpes de Haute-Provence, Geotrek record 328549)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328549 «Trou du Loup»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The climb can be steep and the descent slippery in bad weather, as the Département warns: wear walking shoes and keep your dog close on the way down"],
+      terrainType: "Stony track and woodland path",
+      shadeDescription: "About half shaded: the descent through the woods is shaded, the stony track up is more open.",
+      terrainDescription: "An accessible loop with a steady climb on a stony track to a traverse below the ridge of Lure, the high point of the walk. The descent follows a path through the woods in a small valley down to the village of Peipin.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep with protection dogs may graze along the way, the board’s record says: keep your dog on a short lead near any flock.",
+      tips: "Start at the town hall car park in Peipin, 7.5 km from Sisteron by the D4085: 8.57 km with 602 m of climb, 3 h 30 as the Département lists. Wear proper walking shoes, as the board advises.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Trou du Loup", url: "https://www.rando-alpes-haute-provence.fr/trek/328549" },
+        { label: "Rando Alpes de Haute-Provence: Trou du Loup", url: "https://www.rando-alpes-haute-provence.fr/trek/328549" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.136139, lng: 5.955989, label: "The town hall car park in Peipin (Peipin), the published start" },
+      desc: "A loop from Peipin with a steady climb on a stony track to a traverse below the ridge of Lure, and a descent on a woodland path through a small valley: 8.6 km, 3 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-negron-col-du-fanget-auzet': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Négron (par le col du Fanget)”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the board’s line goes from the Col du Fanget to Négron and back; the published 8.01 km, 247 m and 2 h 30 cover the whole walk (drawn 7.93 km). Communes: Auzet (start), Seyne. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives only an outline (a track through the summer pastures to Négron by the Plateau d’Iroire, back the same way); the guidance follows it and the board’s line. Protected areas: the protection perimeter of the Réserve naturelle géologique de Haute-Provence (8.0 km of the line): fossils only, no dog rule. Roads: 190 m of the Route du Col du Fanget (D7, tertiary) at the col, both ways counted, under the 300 m limit; quiet lane 0.61 km (Route de Négron, 8%); tracks 7.05 km. OSM: no mountain_hiking (T2) on the line. Patou label (chiens de protection) on the Geotrek record. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Auzet or Seyne.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col du Fanget – Plateau d’Iroire – Négron (Auzet, Seyne)",
+      distance: 8,
+      elevation: 247,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back from the Col du Fanget along a pasture track over the Plateau d’Iroire to Négron, as the board publishes it (8.01 km, 247 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Col du Fanget on the D7 between Seyne and Auzet, the board’s start.",
+        "sequence": "From the Col du Fanget, walk a short way along the D7 and take the Route de Négron, which soon becomes a track. Follow the track across the summer pastures and over the Plateau d’Iroire to Négron, with fine views of the Monges and the Blanche massifs. Come back to the Col du Fanget the same way.",
+        "switches": "Short way along the D7 from the col; Route de Négron, then the track across the pastures; over the Plateau d’Iroire to Négron; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Négron (par le col du Fanget) (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328724",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the pasture track on the Plateau d’Iroire with the Monges massif behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The Col du Fanget on the D7 (Auzet), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 23 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col du Fanget, follow the D7 briefly and then the Route de Négron track across the pastures and the Plateau d’Iroire to Négron, then back along the same track to the col, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.01 km there and back, 247 m of climb, 2:30 h, Facile, between 1,455 m and 1,687 m (Département des Alpes-de-Haute-Provence, Geotrek record 328724 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Négron (par le col du Fanget)” (Rando Alpes de Haute-Provence, Geotrek record 328724)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328724 «Négron (par le col du Fanget)»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The walk starts and ends with a short stretch of the D7 at the Col du Fanget: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Pasture track",
+      shadeDescription: "Mostly open: about a third of the walk has trees, the pastures and the Plateau d’Iroire are in full sun.",
+      terrainDescription: "A wide track across the summer pastures above the Col du Fanget, over the Plateau d’Iroire to Négron, with fine views of the Monges and the Blanche massifs. The way back is the same track.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep with protection dogs graze these summer pastures, the board’s record says: keep your dog on a short lead near any flock. The walk lies in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Col du Fanget, 6 km from Seyne-les-Alpes by the D7: 8.01 km with 247 m of climb, 2 h 30 as the Département lists. An easy high walk for summer, when the valleys are hot.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Négron (par le col du Fanget)", url: "https://www.rando-alpes-haute-provence.fr/trek/328724" },
+        { label: "Rando Alpes de Haute-Provence: Négron (par le col du Fanget)", url: "https://www.rando-alpes-haute-provence.fr/trek/328724" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.327957, lng: 6.327343, label: "The Col du Fanget on the D7 (Auzet), the published start" },
+      desc: "A there-and-back from the Col du Fanget on a pasture track over the Plateau d’Iroire to Négron, with views of the Monges and the Blanche: 8 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-rocher-de-neuf-heures-digne-les-bains': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Rocher de Neuf Heures”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the board’s line goes from the Rue de Pied Cocu up to the Rocher de Neuf Heures and back; the published 2.19 km, 235 m and 1 h 30 cover the whole walk (drawn 2.12 km). Commune: Digne-les-Bains. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives only an outline (a forest path up to the summit, back the same way); the guidance follows it and the board’s line. Protected areas: the protection perimeter of the Réserve naturelle géologique de Haute-Provence (2.2 km of the line): fossils only, no dog rule. Roads: none on the line; path 2.08 km and 40 m of steps. OSM mountain_hiking (T2) 2.08 km, both ways counted, nearly the whole walk: caution line. Steep: 235 m of climb in about 1.1 km. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Digne-les-Bains.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Rue de Pied Cocu – Rocher de Neuf Heures (Digne-les-Bains)",
+      distance: 2.2,
+      elevation: 235,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A short, steep there-and-back from Digne-les-Bains up to the Rocher de Neuf Heures on the same path, as the board publishes it (2.19 km, 235 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the Rue de Pied Cocu in Digne-les-Bains (632 m), the board’s start.",
+        "sequence": "From the Rue de Pied Cocu, climb a few steps and take the path that goes up through the forest. Higher up the trees thin out and the view opens. At the top of the Rocher de Neuf Heures (867 m) there is a wide view over Digne-les-Bains and the Bléone valley. Come back down the same way.",
+        "switches": "Steps from the Rue de Pied Cocu; path up through the forest; open slopes to the Rocher de Neuf Heures; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Rocher de Neuf Heures (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328933",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Rocher de Neuf Heures over Digne-les-Bains and the Bléone valley): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.2 km from The Rue de Pied Cocu in Digne-les-Bains (Digne-les-Bains), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 11 OSM ways along the published line, 2.1 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rue de Pied Cocu in Digne-les-Bains, climb the forest path up to the summit of the Rocher de Neuf Heures, then come back down the same path to the start, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.19 km there and back, 235 m of climb, 1:30 h, Facile, between 632 m and 867 m (Département des Alpes-de-Haute-Provence, Geotrek record 328933 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Rocher de Neuf Heures” (Rando Alpes de Haute-Provence, Geotrek record 328933)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328933 «Rocher de Neuf Heures»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 37,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The whole path, about 2.1 km both ways, is a steep mountain path (T2) in OSM: take care on the rocky stretches, especially coming down, and help your dog where needed","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Steep forest and mountain path",
+      shadeDescription: "Partly shaded: the forest at the bottom gives shade, the upper slopes and the summit are open.",
+      terrainDescription: "A short climb straight from the town: the path starts in the forest, the trees thin out as you gain height and the landscape opens up. The summit of the Rocher de Neuf Heures has a very open view over Digne-les-Bains and the Bléone valley.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The path is steep all the way: keep your dog close on the way down so it doesn’t pull you on loose stones. The walk lies in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start in the Rue de Pied Cocu in the centre of Digne-les-Bains: 2.19 km with 235 m of climb, 1 h 30 as the Département lists. Go early on summer days: the upper slopes face the sun.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Rocher de Neuf Heures", url: "https://www.rando-alpes-haute-provence.fr/trek/328933" },
+        { label: "Rando Alpes de Haute-Provence: Rocher de Neuf Heures", url: "https://www.rando-alpes-haute-provence.fr/trek/328933" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.093186, lng: 6.238928, label: "The Rue de Pied Cocu in Digne-les-Bains (Digne-les-Bains), the published start" },
+      desc: "A short, steep there-and-back from the centre of Digne-les-Bains through the forest to the Rocher de Neuf Heures, with a wide view over the town and the Bléone valley: 2.2 km, 1 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-tour-de-la-magdeleine-volonne': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Tour de la Magdeleine”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop from the Place de la Mairie in Volonne and back; the published 10.45 km, 431 m and 3 h cover the whole walk (drawn 10.55 km). Commune: Volonne. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives only an outline (track past farmland, climb through black pines, along the ridge, back down a ravine on a track and a small tarmac road); the guidance follows it and the board’s line. Protected areas: none on the line. Roads: no tertiary or bigger (the Cours Jacques Paulon passes 30 m away); quiet lanes and village streets 3.75 km of 10.54 km (36%: Route de la Calade 1.03 km, Chemin des Trois Bastides 1.19 km, village streets), under half; tracks 6.34 km, paths 0.45 km. OSM: no mountain_hiking (T2) on the line. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Volonne.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Volonne – bois de pins noirs – crête – ravin (Volonne)",
+      distance: 10.5,
+      elevation: 431,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Volonne up through a black pine wood to a ridge and back down a ravine, as the board publishes it (10.45 km, 431 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Place de la Mairie in Volonne (451 m), the board’s start.",
+        "sequence": "From the Place de la Mairie, leave the village and follow a track along a few fields, then climb through a wood of black pines. The route carries on along the ridge, the high point of the walk (880 m). The way back goes down the bottom of a ravine, first on a track, then on a small tarmac road back to the village of Volonne.",
+        "switches": "Out of Volonne; track past the fields; up through the black pine wood; along the ridge; down the ravine on a track; small tarmac road back to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Tour de la Magdeleine (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328970",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track along the ridge through the black pines above Volonne, with the Durance valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.5 km from The Place de la Mairie in Volonne (Volonne), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 33 OSM ways along the published line, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Mairie in Volonne, follow the track past the fields and up through the black pines to the ridge, then along it and back down the ravine on a track and a small lane to the village, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.45 km loop, 431 m of climb, 3:00 h, Facile, between 451 m and 880 m (Département des Alpes-de-Haute-Provence, Geotrek record 328970 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Tour de la Magdeleine” (Rando Alpes de Haute-Provence, Geotrek record 328970)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328970 «Tour de la Magdeleine»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About a third of the walk is on quiet lanes and village streets, mostly on the way back: keep your dog on a short lead there and watch for cars","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks, pine woods and quiet lanes",
+      shadeDescription: "About half shaded: the black pine wood and the ridge give shade, the fields at the start and the lane at the end are open.",
+      terrainDescription: "From Volonne a track runs past a few fields, then climbs through a wood of black pines and follows the ridge. The way back goes down the bottom of a ravine, first on a track and then on a small tarmac road into the village.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the small tarmac road and the village streets at the end of the walk.",
+      tips: "Start on the Place de la Mairie in Volonne, 12 km from Sisteron by the D4 or 27 km from Digne-les-Bains: 10.45 km with 431 m of climb, 3 h as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Tour de la Magdeleine", url: "https://www.rando-alpes-haute-provence.fr/trek/328970" },
+        { label: "Rando Alpes de Haute-Provence: Tour de la Magdeleine", url: "https://www.rando-alpes-haute-provence.fr/trek/328970" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.111275, lng: 6.014124, label: "The Place de la Mairie in Volonne (Volonne), the published start" },
+      desc: "A loop from Volonne on a track past farmland and up through a black pine wood to a ridge, back down a ravine to the village: 10.5 km, 3 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Lac de Sainte-Croix par les plaines”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a lollipop from the car-sharing car park below Moustiers-Sainte-Marie, the first 0.8 km of the Chemin de Quinson walked both ways; the published 12.51 km, 343 m and 4 h 30 cover the whole walk (drawn 12.55 km). Commune: Moustiers-Sainte-Marie. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives no step list; the guidance follows its outline (Chemin de Quinson, climb after L’Hert, Chaudon promontory, steep zigzag descent towards Marzols, gentle rise back) and the OSM ways of the board’s line. Protected areas: the protection perimeter of the Réserve naturelle géologique de Haute-Provence (12.5 km of the line): fossils only, no dog rule. Roads: 110 m of the Route de Sainte-Croix (tertiary) at about km 3.2; quiet lanes 1.90 km of 12.51 km (15%: Chemin de Quinson 1.22 km both ways, Chemin de l’Hert 0.32 km, Chemin de Peyrengue 0.21 km); tracks 9.96 km, paths 0.54 km. OSM: no mountain_hiking (T2) on the line. The walk looks down on the lake and does not reach its shore. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Moustiers-Sainte-Marie.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Moustiers-Sainte-Marie – Chemin de Quinson – L’Hert – Chaudon – Marzols (Moustiers-Sainte-Marie)",
+      distance: 12.5,
+      elevation: 343,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop loop from Moustiers-Sainte-Marie up past L’Hert to the Chaudon promontory over the Lac de Sainte-Croix and back down towards Marzols, the first stretch of the Chemin de Quinson walked both ways, as the board publishes it (12.51 km, 343 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car-sharing car park at the foot of the village of Moustiers-Sainte-Marie, the board’s start.",
+        "sequence": "From the car park, follow the Chemin de Quinson, a lane and then a track, for about 0.8 km, and turn onto the Chemin de l’Hert. Past the place called L’Hert, a track climbs for about 2 km. Cross the Route de Sainte-Croix with care (about 100 m along it) and carry on along tracks to the Chaudon promontory, with a fine view over the Lac de Sainte-Croix. Then head down towards Marzols: the first part of the descent, on a path at about km 9, is quite steep, on zigzags. Tracks lead on to the Chemin de Peyrengue; the end is a gentle rise back onto the Chemin de Quinson and the car park.",
+        "switches": "Chemin de Quinson about 0.8 km; Chemin de l’Hert; track up past L’Hert; across and briefly along the Route de Sainte-Croix; tracks to the Chaudon promontory; steep zigzag path down towards Marzols; tracks to the Chemin de Peyrengue; gentle rise back along the Chemin de Quinson to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Lac de Sainte-Croix par les plaines (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/329059",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Chaudon promontory over the turquoise Lac de Sainte-Croix): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.5 km from The car-sharing car park at the foot of the village (Moustiers-Sainte-Marie), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 39 OSM ways along the published line, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car-sharing car park below Moustiers-Sainte-Marie, follow the Chemin de Quinson and the Chemin de l’Hert, then the tracks up past L’Hert to the Chaudon promontory, down the zigzags towards Marzols and back along the Chemin de Quinson, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.51 km loop, 343 m of climb, 4:30 h, Moyen, between 476 m and 773 m (Département des Alpes-de-Haute-Provence, Geotrek record 329059 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Lac de Sainte-Croix par les plaines” (Rando Alpes de Haute-Provence, Geotrek record 329059)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 329059 «Lac de Sainte-Croix par les plaines»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The first part of the descent towards Marzols is quite steep, on zigzags, as the board says: take it slowly and keep your dog close","You cross and briefly follow the Route de Sainte-Croix (about 100 m): keep your dog on a short lead there and watch for cars","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks, lanes and a zigzag path",
+      shadeDescription: "Patchy shade: about a third of the walk is under trees; the tracks across the plains are open.",
+      terrainDescription: "From the foot of Moustiers-Sainte-Marie the walk follows the old Chemin de Quinson, then climbs on tracks after L’Hert to the Chaudon promontory, with a fine view over the Lac de Sainte-Croix. A steep zigzag path starts the descent towards Marzols, and the end is a gentle rise back to the start.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the Chemin de Quinson lane and where you cross the Route de Sainte-Croix. The walk lies in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the car-sharing car park at the foot of Moustiers-Sainte-Marie, 15 km from Riez by the D952; the board links a village parking plan: 12.51 km with 343 m of climb, 4 h 30 as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Lac de Sainte-Croix par les plaines", url: "https://www.rando-alpes-haute-provence.fr/trek/329059" },
+        { label: "Rando Alpes de Haute-Provence: Lac de Sainte-Croix par les plaines", url: "https://www.rando-alpes-haute-provence.fr/trek/329059" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.843508, lng: 6.219494, label: "The car-sharing car park at the foot of the village (Moustiers-Sainte-Marie), the published start" },
+      desc: "A loop from the foot of Moustiers-Sainte-Marie along the Chemin de Quinson and up on tracks to the Chaudon promontory over the Lac de Sainte-Croix, down a zigzag path towards Marzols and back: 12.5 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-saint-colomban-piegut': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Saint Collomban”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: a loop from the hamlet of Neyrac and back; the published 5.94 km, 458 m and 3 h cover the whole walk (drawn 6.11 km). Commune: Piégut. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives no step list; the guidance follows its outline (shady path up to the Saint-Colomban, open summit, down to Piégut, back through the Bois de Piégut along the Ravin de Neyrac) and the OSM ways of the board’s line. Protected areas: none on the line. Roads: 160 m of the Rue des Coudouniers through Piégut (tertiary), under the 300 m limit; lanes 0.44 km of 6.09 km (7%, at Neyrac and in Piégut); paths 4.52 km, tracks 0.97 km. OSM: no mountain_hiking (T2) on the line. No flocks in the board text. Dog rule: none; the Département has no general lead rule and no commune dog order was found for Piégut.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Neyrac – Saint-Colomban – Piégut – Bois de Piégut – Ravin de Neyrac (Piégut)",
+      distance: 5.9,
+      elevation: 458,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Neyrac up to the summit of the Saint-Colomban, down to Piégut and back through the Bois de Piégut, as the board publishes it (5.94 km, 458 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Neyrac (Piégut), on the Route des 3 Lacs, the board’s start.",
+        "sequence": "From the hamlet of Neyrac, follow the lane for about 200 m, then take the path that climbs through the shade to the summit of the Saint-Colomban (1,111 m), about 1.8 km. At the top the landscape opens up. Go down on a track to the village of Piégut and walk about 160 m along the Rue des Coudouniers through the village. Leave it on a track, then take the path through the Bois de Piégut, which runs beside the Ravin de Neyrac back to the hamlet.",
+        "switches": "Lane out of Neyrac; shady path up to the summit of the Saint-Colomban; track down to Piégut; 160 m along the Rue des Coudouniers; track, then the path through the Bois de Piégut beside the Ravin de Neyrac back to Neyrac.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Saint Collomban (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/329132",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the open summit of the Saint-Colomban above Piégut, with the Durance valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The hamlet of Neyrac (Piégut), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 11 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the hamlet of Neyrac, climb the shady path to the summit of the Saint-Colomban, then go down the track to Piégut, along the Rue des Coudouniers and back through the Bois de Piégut beside the Ravin de Neyrac, on the Département’s waymarked route as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.94 km loop, 458 m of climb, 3:00 h, Moyen, between 654 m and 1,111 m (Département des Alpes-de-Haute-Provence, Geotrek record 329132 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Saint Collomban” (Rando Alpes de Haute-Provence, Geotrek record 329132)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 329132 «Saint Collomban»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","In Piégut you walk about 160 m along the Rue des Coudouniers, a through road: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Woodland paths and a short village road",
+      shadeDescription: "About half shaded: the climb and the Bois de Piégut are under trees, the summit is open.",
+      terrainDescription: "A shady path climbs from Neyrac to the summit of the Saint-Colomban, where the view opens out. The walk then goes down to the village of Piégut and back through the Bois de Piégut along the Ravin de Neyrac.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead on the road through Piégut.",
+      tips: "Start in the hamlet of Neyrac, 47 km from Sisteron by the D4085, the D1085, the D942, the D900B and the Route des 3 Lacs: 5.94 km with 458 m of climb, 3 h as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Saint Collomban", url: "https://www.rando-alpes-haute-provence.fr/trek/329132" },
+        { label: "Rando Alpes de Haute-Provence: Saint Collomban", url: "https://www.rando-alpes-haute-provence.fr/trek/329132" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.462837, lng: 6.137638, label: "The hamlet of Neyrac (Piégut), the published start" },
+      desc: "A loop from the hamlet of Neyrac up a shady path to the open summit of the Saint-Colomban, down to Piégut and back through the Bois de Piégut beside the Ravin de Neyrac: 5.9 km, 3 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-lardiers-l-hospitalet': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Liaison l’Hospitalet - Lardiers (GRP)”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the board’s line goes from L’Hospitalet to Lardiers and back on the same GRP link; the published 9.71 km, 325 m and 2 h 30 cover the whole walk (drawn 9.66 km). Communes: L’Hospitalet (start), Lardiers. Board: Département des Alpes-de-Haute-Provence (Rando Alpes de Haute-Provence). The board gives no step list; the guidance follows its teaser and ambiance (countryside and woods along the Ravin de Champ Lombard to Lardiers, past a dry-stone sheepfold, an old wash-house and the ruins of Girons) and the OSM ways of the board’s line. Protected areas: none on the line. Roads: no tertiary or bigger; quiet lanes 3.14 km of 9.64 km (33%, both ways: an unnamed lane out of L’Hospitalet, the Chemin de Champ Lombard and the Montée de la Garouyère up to Lardiers), under half; tracks 5.82 km, paths 0.68 km. OSM: no mountain_hiking (T2) on the line. Patou label (chiens de protection) on the Geotrek record. Dog rule: none; the Département has no general lead rule and no commune dog order was found for L’Hospitalet or Lardiers.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "L’Hospitalet – Ravin de Champ Lombard – Montée de la Garouyère – Lardiers (L’Hospitalet, Lardiers)",
+      distance: 9.7,
+      elevation: 325,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on the GRP link from L’Hospitalet to Lardiers along the Ravin de Champ Lombard, as the board publishes it (9.71 km, 325 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Place de la Mairie in L’Hospitalet, by the Église Saint-Jean-Baptiste, the board’s start.",
+        "sequence": "From the Place de la Mairie in L’Hospitalet, follow a lane out of the village for about 0.5 km, then a short path, and carry on along a track for nearly 3 km through countryside and woods beside the Ravin de Champ Lombard. Join the Chemin de Champ Lombard, then climb the Montée de la Garouyère up to the village of Lardiers. Along the way the board points out a dry-stone sheepfold, an old wash-house and the ruins of Girons. Come back to L’Hospitalet the same way.",
+        "switches": "Lane out of L’Hospitalet about 0.5 km; short path; track nearly 3 km beside the Ravin de Champ Lombard; Chemin de Champ Lombard; Montée de la Garouyère up to Lardiers; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Liaison l’Hospitalet - Lardiers (GRP) (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/329001",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track through the woods beside the Ravin de Champ Lombard, or the dry-stone sheepfold on the way to Lardiers): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.7 km from The Place de la Mairie in L’Hospitalet (L’Hospitalet), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 21 OSM ways along the published line, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Mairie in L’Hospitalet, follow the GRP waymarks along the lane, path and track beside the Ravin de Champ Lombard, then up the Montée de la Garouyère to Lardiers, and come back the same way, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.71 km there and back, 325 m of climb, 2:30 h, Moyen, between 780 m and 971 m (Département des Alpes-de-Haute-Provence, Geotrek record 329001 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Liaison l’Hospitalet - Lardiers (GRP)” (Rando Alpes de Haute-Provence, Geotrek record 329001)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 329001 «Liaison l’Hospitalet - Lardiers (GRP)»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","About a third of the walk is on quiet lanes, mostly the Chemin de Champ Lombard and the Montée de la Garouyère up to Lardiers: keep your dog on a short lead there and watch for cars","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks, quiet lanes and woods",
+      shadeDescription: "Mostly shaded: about three fifths of the walk runs through woods along the Ravin de Champ Lombard; the lanes near the villages are open.",
+      terrainDescription: "An easy walk through countryside and woods along the Ravin de Champ Lombard to the village of Lardiers. The board points out Provençal rural heritage on the way: a dry-stone sheepfold, an old wash-house and the ruins of Girons.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep with protection dogs may graze along the way, the board’s record says: keep your dog on a short lead near any flock, and on the lanes near the villages.",
+      tips: "Start on the Place de la Mairie in L’Hospitalet, 23 km from Forcalquier by the D950 and the D12: 9.71 km with 325 m of climb, 2 h 30 as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Liaison l’Hospitalet - Lardiers (GRP)", url: "https://www.rando-alpes-haute-provence.fr/trek/329001" },
+        { label: "Rando Alpes de Haute-Provence: Liaison l’Hospitalet - Lardiers (GRP)", url: "https://www.rando-alpes-haute-provence.fr/trek/329001" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.087326, lng: 5.699253, label: "The Place de la Mairie in L’Hospitalet (L’Hospitalet), the published start" },
+      desc: "A there-and-back on the GRP link from L’Hospitalet through countryside and woods along the Ravin de Champ Lombard to the village of Lardiers: 9.7 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-sommet-du-cousson-entrages': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Sommet du Cousson (1 512 m)”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 11.68 km, 743 m and 4 h 30 cover the whole walk, a loop over the Cousson with the stretch between Entrages and the Pas d’Entrages walked both ways (a lollipop). Communes: Entrages, Châteauredon. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: 10 m of the D120 (tertiary) at the village exit and 120 m of residential lane (1%); tracks 2.8 km, paths 9.0 km. OSM mountain_hiking (T2) 6.7 km of 11.9 km: caution line. The board warns that the chapel stands on the edge of a sheer cliff. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Entrages – Pas d’Entrages – Hautes Bâties de Cousson – Le Cousson – Le Merle (Entrages)",
+      distance: 11.7,
+      elevation: 743,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop over the Cousson summit from Entrages, with the stretch between the village and the Pas d’Entrages walked both ways, as the board publishes it (11.7 km, 743 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the exit of the village of Entrages (960 m), the board’s start.",
+        "sequence": "At the end of the car park take the path that heads west across the fields. At the first junction go up to the left; the track becomes a path at the last meadow. Climb to the ridge and the Pas d’Entrages junction (1,215 m). Go down to the right to the floor of the Richelme valley and follow it downhill. Then take the path on the left, join a vehicle track and carry on to the Hautes Bâties de Cousson. Climb behind the fountain to a junction (1,080 m). Take the path on the left that climbs onto the ridge line. After passing near an oratory, turn right into the beech wood on a gently sloping path. It goes round the Cousson summit on the right, crosses the Pas de Boudillon and joins a ridge. Follow it to the right, pass the Les Estourons junction and climb straight up the slope to the summit (1,512 m). Follow the ridge to the left, past the chapel of Saint-Michel-de-Cousson, and keep the same direction down to a small col, Le Merle (1,395 m). Take the path bearing left back to the Pas d’Entrages, turn right and return to Entrages the way you came.",
+        "switches": "West across the fields from the car park; left at the first junction, up to the Pas d’Entrages; right down the Richelme valley; left on the path to the track and the Hautes Bâties de Cousson; up behind the fountain, left on the ridge path past an oratory; right into the beech wood, round the summit by the Pas de Boudillon; right along the ridge past Les Estourons up to the summit; left along the ridge past the chapel down to Le Merle; left back to the Pas d’Entrages; right, same way down to Entrages.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Sommet du Cousson (1 512 m) (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/235819",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ridge path to the chapel of Saint-Michel-de-Cousson with the Digne valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.7 km from The car park at the exit of the village of Entrages (Entrages), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 28 OSM ways along the published line, 11.9 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Entrages, up across the fields to the Pas d’Entrages, then down the Richelme valley to the Hautes Bâties de Cousson, up the ridge to the summit, past the chapel to Le Merle and back down the same way from the Pas d’Entrages, on the yellow waymarks of the departmental walking plan, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 11.7 km loop, 743 m of climb, 4:30 h, Moyen, between 958 m and 1,468 m (Département des Alpes-de-Haute-Provence, Geotrek record 235819 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Sommet du Cousson (1 512 m)” (Rando Alpes de Haute-Provence, Geotrek record 235819)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 235819 «Sommet du Cousson (1 512 m)»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6.7 km of the walk is a mountain path (T2), with a steep climb straight up the slope to the summit: wear proper shoes and give your dog rests and water","The chapel of Saint-Michel-de-Cousson stands on the edge of a sheer cliff, as the board warns: keep your dog on a short lead round the chapel and stay back from the edge","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Field tracks and mountain paths over a ridge",
+      shadeDescription: "Some shade in the Richelme valley, the pine wood and the beech wood; the summit ridge is open grass.",
+      terrainDescription: "The favourite summit of the people round Digne: from Entrages over a pass and down the wooded Richelme valley to the old farm of the Hautes Bâties de Cousson, then up through a pine wood and across a beech wood to the open grass of the summit ridge and the chapel of Saint-Michel-de-Cousson, perched on a rocky spur with a wide view.",
+      waterDescription: "The board mentions a fountain at the Hautes Bâties de Cousson, at the foot of the climb. Bring water and a bowl for your dog all the same.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. Keep your dog close on the summit ridge and by the chapel, which stands on a cliff edge.",
+      tips: "Start at the car park at the exit of Entrages, 10 km from Digne-les-Bains: 11.7 km with 743 m of climb, 4 h 30 as the Département lists. Spring and autumn are the best seasons on this south-facing ridge.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Sommet du Cousson (1 512 m)", url: "https://www.rando-alpes-haute-provence.fr/trek/235819" },
+        { label: "Rando Alpes de Haute-Provence: Sommet du Cousson (1 512 m)", url: "https://www.rando-alpes-haute-provence.fr/trek/235819" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.045705, lng: 6.265789, label: "The car park at the exit of the village of Entrages (Entrages), the published start" },
+      desc: "A loop from Entrages over the Pas d’Entrages and through the Richelme valley, up through pines and beeches to the Cousson summit and the chapel of Saint-Michel-de-Cousson: 11.7 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-tour-du-courradour-thorame-haute': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Tour du Courradour”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 10.17 km, 552 m and 5 h cover the whole loop. Commune: Thorame-Haute. Protected areas: none on the line. Roads: 260 m of the D32 (tertiary) on the way back into Peyresq, under the 300 m limit; 210 m of lanes in the hamlet (2%); paths 9.4 km, tracks 0.3 km. OSM: no mountain_hiking (T2) on the line. Geotrek label “chiens de protection” (patou line). The board names a fairly steep slope crossed on the way up. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Lauves – Peyresq – Plan du Rieu – Pré de Thorame (Thorame-Haute)",
+      distance: 10.2,
+      elevation: 552,
+      hours: '5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Peyresq up through pines to the Courradour pastures and the Plan du Rieu, down through larches to the Pré de Thorame and back on the GRP Tour du Haut Verdon, as the board publishes it (10.2 km, 552 m of climb, 5:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Les Lauves car park below the hamlet of Peyresq (1,520 m), the board’s start.",
+        "sequence": "From the car park head for the village and walk through it to a junction at the far end of the hamlet (1,525 m). Climb to the left. The path leaves the village and climbs the south-facing slope through a pine wood. It then leaves the forest, crosses a ridge and traverses a fairly steep slope to a junction in the middle of the high pastures, the Plan du Rieu (2,040 m). Go left: the path enters a larch forest. After a descending traverse, reach a ridge, follow it for 200 m and then go left to a small col, the Pré de Thorame (1,779 m). Go down to the left, due south, on a track and soon reach a junction. Carry straight on, then take the path on the right just after the shepherds’ hut. It goes down through a pine wood to a road; follow the road to the left back to Peyresq.",
+        "switches": "Through Peyresq to the junction at the far end; left up through the pine wood; over a ridge and across a steep slope to the Plan du Rieu; left into the larch forest, down to a ridge, 200 m along it, left to the Pré de Thorame; left down the track, straight on at the junction; right on the path after the shepherds’ hut down through the pines; left along the road back to Peyresq.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Tour du Courradour (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/327721",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path across the Courradour high pastures near the Plan du Rieu): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.2 km from The Les Lauves car park below Peyresq (Thorame-Haute), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 17 OSM ways along the published line, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Les Lauves car park, through Peyresq and left up to the Plan du Rieu, then left through the larches to the Pré de Thorame and back down on the GRP Tour du Haut Verdon, past the shepherds’ hut and along the road to Peyresq, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.2 km loop, 552 m of climb, 5:00 h, Moyen, between 1,529 m and 2,052 m (Département des Alpes-de-Haute-Provence, Geotrek record 327721 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Tour du Courradour” (Rando Alpes de Haute-Provence, Geotrek record 327721)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 327721 «Tour du Courradour»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","On the way up the path crosses a fairly steep slope below the Plan du Rieu: keep your dog close and watch your footing","The last 260 m back into Peyresq follow the D32 road: keep your dog on a lead there","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Mountain paths through pine and larch woods and high pastures",
+      shadeDescription: "Half shaded: pine woods on the way up and a larch forest on the north side; the Courradour pastures are open.",
+      terrainDescription: "A varied walk from the old hamlet of Peyresq: up the south-facing slope through a pine wood to the open pastures of the Courradour and the Plan du Rieu, then over to the cooler north side through a larch forest, down to the Pré de Thorame and back to Peyresq on the GRP Tour du Haut Verdon.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep graze the high pastures, guarded by patous: keep your dog on a short lead round the Plan du Rieu. Keep it on a lead too on the stretch of road back into Peyresq.",
+      tips: "Start at the Les Lauves car park below Peyresq, 25 km from Saint-André-les-Alpes: 10.2 km with 552 m of climb, 5 h as the Département lists. Best from late spring to autumn, when the pastures are clear of snow.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Tour du Courradour", url: "https://www.rando-alpes-haute-provence.fr/trek/327721" },
+        { label: "Rando Alpes de Haute-Provence: Tour du Courradour", url: "https://www.rando-alpes-haute-provence.fr/trek/327721" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.068144, lng: 6.616673, label: "The Les Lauves car park below Peyresq (Thorame-Haute), the published start" },
+      desc: "A loop from the hamlet of Peyresq up through pine woods to the Courradour high pastures, down through larches to the Pré de Thorame and back on the GRP Tour du Haut Verdon: 10.2 km, 5 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-bois-de-la-fayee-valbelle': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Bois de la Fayée”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 7.21 km, 627 m and 4 h 30 cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line (a lollipop). Communes: Valbelle, Châteauneuf-Val-Saint-Donat, Mallefougasse-Augès. Protected areas: none on the line (the Valbelle and Montagne de Lure biological reserves are not crossed). Roads: none; paths 3.4 km, tracks 3.6 km. OSM: no mountain_hiking (T2) on the line. Geotrek label “chiens de protection” (patou line). The board calls the climb steep and demanding. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire de St Robert – Pas de Jean Richaud – Pas de la Croix (Valbelle)",
+      distance: 7.2,
+      elevation: 627,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Aire de St Robert up the north side of the Montagne de Lure to the Pas de Jean Richaud and along the crest to the Pas de la Croix, with the first stretch from the car park walked both ways, as the board publishes it (7.2 km, 627 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Aire de St Robert, 7 km beyond the village of Valbelle on the road towards Saint-Étienne-les-Orgues, the board’s start.",
+        "sequence": "From the Aire de St Robert the path climbs straight away through woodland that gets steeper and steeper. After a short stretch on a track you reach a junction. The second part of the climb is steep, still in the woods, and brings you to the Pas de Jean Richaud on the crest of the Montagne de Lure, with a view over both of its very different sides. Follow the crest of the Montagne de Lure to the Pas de la Croix. From there a small path goes down and brings you back to the Aire de St Robert.",
+        "switches": "Up through the woods from the Aire de St Robert; short stretch of track to a junction; steep climb in the woods to the Pas de Jean Richaud; along the crest of the Montagne de Lure to the Pas de la Croix; small path down to the Aire de St Robert.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Bois de la Fayée (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328164",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Pas de Jean Richaud along the crest of the Montagne de Lure, with the larch woods of the north side below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from The Aire de St Robert on the road from Valbelle to Saint-Étienne-les-Orgues (Valbelle), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 15 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aire de St Robert, up through the woods and along a short track to a junction, then steeply up to the Pas de Jean Richaud, along the crest of the Montagne de Lure to the Pas de la Croix and down the small path back to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.2 km loop, 627 m of climb, 4:30 h, Moyen, between 917 m and 1,538 m (Département des Alpes-de-Haute-Provence, Geotrek record 328164 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Bois de la Fayée” (Rando Alpes de Haute-Provence, Geotrek record 328164)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328164 «Bois de la Fayée»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb to the Pas de Jean Richaud is steep and gets steeper, as the board says: take it slowly and give your dog rests and water","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Woodland paths and tracks up to a mountain crest",
+      shadeDescription: "Mostly shaded: the climb runs through larch woods; the crest between the two passes is open.",
+      terrainDescription: "A fine and demanding walk on the north side of the Montagne de Lure, through rock and larch woods. The small path climbs steeply in the woods to the Pas de Jean Richaud on the crest, with a view over both sides of the mountain, the wooded north and the dry south, then follows the crest to the Pas de la Croix before dropping back down.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep may graze on the crest, guarded by patous: keep your dog on a short lead between the Pas de Jean Richaud and the Pas de la Croix. The climb is long and steep, so let your dog set the pace.",
+      tips: "Start at the Aire de St Robert, 7 km past Valbelle towards Saint-Étienne-les-Orgues: 7.2 km with 627 m of climb, 4 h 30 as the Département lists. The shaded north side is good on warm days.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Bois de la Fayée", url: "https://www.rando-alpes-haute-provence.fr/trek/328164" },
+        { label: "Rando Alpes de Haute-Provence: Bois de la Fayée", url: "https://www.rando-alpes-haute-provence.fr/trek/328164" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.12535, lng: 5.870388, label: "The Aire de St Robert on the road from Valbelle to Saint-Étienne-les-Orgues (Valbelle), the published start" },
+      desc: "A loop from the Aire de St Robert up through the larch woods of the Montagne de Lure to the Pas de Jean Richaud, along the crest to the Pas de la Croix and back down: 7.2 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-clot-bernard-le-fugeret': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Clot Bernard - La Rate”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 12.92 km, 669 m and 4 h 30 cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line. Commune: Le Fugeret. Protected areas: none on the line. Roads: 90 m of the Grand Rue (secondary) in the village; quiet lanes 660 m (residential 620 m, service 40 m, 5%); paths 6.1 km, tracks 6.0 km. OSM: no mountain_hiking (T2) on the line. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Le Fugeret – Col d’Argenton – Clot Bernard – Chapelle St-Pierre – Oratoire Ste-Madeleine (Le Fugeret)",
+      distance: 12.9,
+      elevation: 669,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Le Fugeret up the GRP Grande Traversée des Préalpes to the Col d’Argenton and back down by the Clot Bernard and the Chapelle St-Pierre, as the board publishes it (12.9 km, 669 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Le Fugeret, on the D908 above Annot, the board’s start.",
+        "sequence": "From Le Fugeret climb on the GRP Grande Traversée des Préalpes up to the Col d’Argenton (km 5.4). The descent starts by passing the Clot Bernard and carries on past the Chapelle St-Pierre, then the oratory of Ste-Madeleine, before the return to the village of Le Fugeret.",
+        "switches": "Up from Le Fugeret on the GRP Grande Traversée des Préalpes to the Col d’Argenton; down by the Clot Bernard; past the Chapelle St-Pierre; past the oratory of Ste-Madeleine; back to Le Fugeret.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Clot Bernard - La Rate (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328618",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the mixed forest on the way down from the Col d’Argenton towards the Chapelle St-Pierre): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.9 km from The village of Le Fugeret (Le Fugeret), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 42 OSM ways along the published line, 12.9 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the village of Le Fugeret, up the GRP Grande Traversée des Préalpes to the Col d’Argenton, then down past the Clot Bernard, the Chapelle St-Pierre and the oratory of Ste-Madeleine back to the village, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12.9 km loop, 669 m of climb, 4:30 h, Moyen, between 836 m and 1,459 m (Département des Alpes-de-Haute-Provence, Geotrek record 328618 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Clot Bernard - La Rate” (Rando Alpes de Haute-Provence, Geotrek record 328618)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328618 «Clot Bernard - La Rate»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The walk starts and ends on the Grand Rue of Le Fugeret: keep your dog on a lead through the village","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Forest tracks and paths over a col",
+      shadeDescription: "Mostly shaded: the loop runs through mixed forest.",
+      terrainDescription: "A loop through a forest of many kinds of trees, where Mediterranean plants grow far from their usual home. It climbs from Le Fugeret on the GRP Grande Traversée des Préalpes to the Col d’Argenton, then comes down by the Clot Bernard, the Chapelle St-Pierre and the oratory of Ste-Madeleine.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the village street at the start and the end. Half the loop is on forest tracks, where you may meet forestry or farm vehicles.",
+      tips: "Start in Le Fugeret, on the D908 just above Annot: 12.9 km with 669 m of climb, 4 h 30 as the Département lists. The forest gives shade in summer; spring and autumn are the most pleasant.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Clot Bernard - La Rate", url: "https://www.rando-alpes-haute-provence.fr/trek/328618" },
+        { label: "Rando Alpes de Haute-Provence: Clot Bernard - La Rate", url: "https://www.rando-alpes-haute-provence.fr/trek/328618" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.0031, lng: 6.642131, label: "The village of Le Fugeret (Le Fugeret), the published start" },
+      desc: "A loop from Le Fugeret up the GRP Grande Traversée des Préalpes to the Col d’Argenton and back down through the forest past the Clot Bernard and the Chapelle St-Pierre: 12.9 km, 4 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-clue-de-la-melle-senez': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Clue et chapelle de la Melle”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 14.13 km, 466 m and 3 h 45 already include the way back; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line, out and back the same way. Communes: Senez, Blieux. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: 30 m of unclassified lane; tracks 12.1 km, paths 2.0 km. OSM: no mountain_hiking (T2) on the line. Geotrek label “chiens de protection” (patou line). Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Senez – Ravin du Riou d’Ourgeas – Clue de la Melle – Chapelle de la Melle (Senez, Blieux)",
+      distance: 14.1,
+      elevation: 466,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from Senez along the forest track to the Clue de la Melle and on by path to the Chapelle de la Melle, and back, as the board publishes it (14.1 km, 466 m of climb, 3:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Senez, on the D21 between Castellane and Digne-les-Bains, the board’s start.",
+        "sequence": "From Senez follow the shaded forest track above the ravine of the Riou d’Ourgeas as far as the Clue de la Melle (km 6.2), where the ravine narrows into deep gorges. The path that follows soon brings you to the Chapelle de la Melle (km 7.1), near the Bergerie de Haute Melle, a Resistance site. Come back the same way.",
+        "switches": "Shaded forest track from Senez above the Riou d’Ourgeas ravine to the Clue de la Melle; path to the Chapelle de la Melle; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Clue et chapelle de la Melle (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328670",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track above the narrow gorge of the Clue de la Melle): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.1 km from The village of Senez (Senez), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 19 OSM ways along the published line, 14.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village of Senez, along the shaded forest track above the Riou d’Ourgeas ravine to the Clue de la Melle, then up the path to the Chapelle de la Melle and back the same way to Senez, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 14.1 km there and back, 466 m of climb, 3:45 h, Moyen, between 782 m and 1,158 m (Département des Alpes-de-Haute-Provence, Geotrek record 328670 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Clue et chapelle de la Melle” (Rando Alpes de Haute-Provence, Geotrek record 328670)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328670 «Clue et chapelle de la Melle»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The track runs above the ravine of the Riou d’Ourgeas, which narrows into deep gorges at the Clue de la Melle: keep your dog close where the edge is near","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Forest track, then a short path",
+      shadeDescription: "Mostly shaded: the board calls the track shaded and it runs through forest.",
+      terrainDescription: "A walk above the ravine of the Riou d’Ourgeas, which narrows into narrow, deep gorges just before the Chapelle de la Melle and the Bergerie de Haute Melle, a key Resistance site of the Alpes-de-Haute-Provence. Almost all of it is on a shaded forest track, with a short path at the end.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. Sheep may graze near the Bergerie de Haute Melle, guarded by patous: keep your dog on a short lead there.",
+      tips: "Start in Senez, 19 km from Castellane: 14.1 km there and back with 466 m of climb, 3 h 45 as the Département lists. A long but easy walk on a shaded track, good from spring to autumn.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Clue et chapelle de la Melle", url: "https://www.rando-alpes-haute-provence.fr/trek/328670" },
+        { label: "Rando Alpes de Haute-Provence: Clue et chapelle de la Melle", url: "https://www.rando-alpes-haute-provence.fr/trek/328670" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.9142, lng: 6.406622, label: "The village of Senez (Senez), the published start" },
+      desc: "A forest track from Senez above the ravine of the Riou d’Ourgeas to the gorge of the Clue de la Melle and the Chapelle de la Melle, and back the same way: 14.1 km, 3 h 45 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-la-forestiere-seyne': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “La Forestière”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 4.28 km, 79 m and 2 h already include the way back; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line, out and back the same way. Commune: Seyne. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: 340 m of service road at the start (8%); forest track 3.9 km. OSM: no mountain_hiking (T2) on the line. The access road, the route forestière du Col Bas, is open from May to October, as the board says. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison forestière de Bellevue – Source des Matous – Ravin des Clapes (Seyne)",
+      distance: 4.3,
+      elevation: 79,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Maison forestière de Bellevue along the forest track to the Ravin des Clapes, and back, as the board publishes it (4.3 km, 79 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the junction by the Maison forestière de Bellevue, on the route forestière du Col Bas above Saint-Pons and Seyne, the board’s start.",
+        "sequence": "From the Maison forestière de Bellevue follow the forest track through the larch forest of the Forêt domaniale de la Blanche. It passes close to a spring, the Source des Matous, and goes on as far as the Ravin des Clapes. Come back the same way.",
+        "switches": "Forest track from the Maison forestière de Bellevue through the larches; past the Source des Matous; to the Ravin des Clapes; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, La Forestière (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328707",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track under the larches of the Forêt domaniale de la Blanche): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.3 km from The junction at the Maison forestière de Bellevue above Seyne (Seyne), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 9 OSM ways along the published line, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Maison forestière de Bellevue, along the forest track through the larches past the Source des Matous to the Ravin des Clapes, then back the same way to the forester’s house, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.3 km there and back, 79 m of climb, 2:00 h, Très facile, between 1,587 m and 1,650 m (Département des Alpes-de-Haute-Provence, Geotrek record 328707 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “La Forestière” (Rando Alpes de Haute-Provence, Geotrek record 328707)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328707 «La Forestière»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The route forestière du Col Bas to the start is open only from May to October, as the board says: outside those months the start can’t be reached by car","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Level forest track",
+      shadeDescription: "All in shade, under the larches.",
+      terrainDescription: "A family walk in the shade of the larches of the Forêt domaniale de la Blanche, on a nearly level forest track from the Maison forestière de Bellevue to the Ravin des Clapes, passing close to the Source des Matous.",
+      waterDescription: "The board says the track passes close to a spring, the Source des Matous. Bring water and a bowl for your dog all the same.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. An easy, level and shaded track: a good walk for young or older dogs.",
+      tips: "Drive from Seyne-les-Alpes to Saint-Pons, then up towards Les Silves and right on the route forestière du Col Bas (open May to October) to the Maison forestière de Bellevue: 4.3 km there and back with 79 m of climb, 2 h as the Département lists.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: La Forestière", url: "https://www.rando-alpes-haute-provence.fr/trek/328707" },
+        { label: "Rando Alpes de Haute-Provence: La Forestière", url: "https://www.rando-alpes-haute-provence.fr/trek/328707" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.358468, lng: 6.391197, label: "The junction at the Maison forestière de Bellevue above Seyne (Seyne), the published start" },
+      desc: "A family walk on a shaded forest track from the Maison forestière de Bellevue through the larches past the Source des Matous to the Ravin des Clapes, and back the same way: 4.3 km, 2 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-caramantran-digne-les-bains': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Chemins de Caramantran et des Oreilles d'âne”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 4.62 km, 343 m and 2 h cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line. Commune: Digne-les-Bains. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: quiet lanes 300 m (Chemin du Cousson, residential 230 m; service 70 m; 7%); paths 3.8 km, tracks 0.4 km. OSM: no mountain_hiking (T2) on the line. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Avenue François Cuzin – Basses Bâties – Chemin des Oreilles d’Âne (Digne-les-Bains)",
+      distance: 4.6,
+      elevation: 343,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the centre of Digne-les-Bains up through the forest above the town and down past the Basses Bâties, as the board publishes it (4.6 km, 343 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Avenue François Cuzin in the centre of Digne-les-Bains, the board’s start.",
+        "sequence": "From the Avenue François Cuzin the route begins with a gradual climb through the forest. A short level stretch at the top lets you enjoy the view over the town and its valley. The way down passes the ruined hamlet of the Basses Bâties (km 2.7), a good place for a stop. The route then follows the Chemin des Oreilles d’Âne back to the start.",
+        "switches": "Gradual climb through the forest from the Avenue François Cuzin; level stretch at the top with the view; down past the ruined hamlet of the Basses Bâties; Chemin des Oreilles d’Âne back to the start.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Chemins de Caramantran et des Oreilles d'âne (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328938",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruined houses of the Basses Bâties hamlet on the path above Digne-les-Bains): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.6 km from The Avenue François Cuzin in the centre of Digne-les-Bains (Digne-les-Bains), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 12 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Avenue François Cuzin in Digne-les-Bains, up the Chemin de Caramantran through the forest to the level top, then down past the ruins of the Basses Bâties and back along the Chemin des Oreilles d’Âne to the start, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.6 km loop, 343 m of climb, 2:00 h, Facile, between 592 m and 933 m (Département des Alpes-de-Haute-Provence, Geotrek record 328938 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Chemins de Caramantran et des Oreilles d'âne” (Rando Alpes de Haute-Provence, Geotrek record 328938)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328938 «Chemins de Caramantran et des Oreilles d'âne»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Forest paths above the town",
+      shadeDescription: "Mostly shaded: the climb and the way down are in the forest.",
+      terrainDescription: "A walk straight from the centre of Digne-les-Bains: a gradual climb through the forest to a short level stretch with views over the town and its valley, then down past the ruined hamlet of the Basses Bâties and back on the Chemin des Oreilles d’Âne.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. Keep your dog on a lead in the town streets at the start and the end.",
+      tips: "Start on the Avenue François Cuzin in the centre of Digne-les-Bains: 4.6 km with 343 m of climb, 2 h as the Département lists. Stop at the ruins of the Basses Bâties, as the board suggests.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Chemins de Caramantran et des Oreilles d'âne", url: "https://www.rando-alpes-haute-provence.fr/trek/328938" },
+        { label: "Rando Alpes de Haute-Provence: Chemins de Caramantran et des Oreilles d'âne", url: "https://www.rando-alpes-haute-provence.fr/trek/328938" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.088682, lng: 6.231708, label: "The Avenue François Cuzin in the centre of Digne-les-Bains (Digne-les-Bains), the published start" },
+      desc: "A loop from the centre of Digne-les-Bains up through the forest to a viewpoint over the town, down past the ruined hamlet of the Basses Bâties and back on the Chemin des Oreilles d’Âne: 4.6 km, 2 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-circuit-des-bruyeres-chateau-arnoux': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Circuit des Bruyères”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 5.33 km, 186 m and 2 h cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line. Communes: Château-Arnoux-Saint-Auban, Aubignosc, Châteauneuf-Val-Saint-Donat. Protected areas: none on the line. Roads: 40 m of unclassified lane; tracks 2.9 km, paths 2.2 km. OSM: no mountain_hiking (T2) on the line. Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Les Deux Ponts – Les Grandes Côtes – crest towards Aubignosc (Château-Arnoux-Saint-Auban)",
+      distance: 5.3,
+      elevation: 186,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Les Deux Ponts up to the Grandes Côtes and along a ridge above the Durance valley, as the board publishes it (5.3 km, 186 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the place called Les Deux Ponts at Château-Arnoux-Saint-Auban, the board’s start.",
+        "sequence": "From Les Deux Ponts the route starts on a track, then a path, up to the Grandes Côtes. It carries on towards Aubignosc along a fine ridge line with views over the Durance valley, then crosses open ground. A path and then a track bring you back to Les Deux Ponts.",
+        "switches": "Track, then path, from Les Deux Ponts up to the Grandes Côtes; along the ridge towards Aubignosc; across open ground; path, then track, back to Les Deux Ponts.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Circuit des Bruyères (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328974",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ridge path through flowering heather with the Durance valley below, in autumn): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.3 km from The place called Les Deux Ponts (Château-Arnoux-Saint-Auban), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 24 OSM ways along the published line, 5.2 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Les Deux Ponts, up a track and a path to the Grandes Côtes, then along the ridge towards Aubignosc and back down by a path and a track to Les Deux Ponts, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.3 km loop, 186 m of climb, 2:00 h, Facile, between 538 m and 723 m (Département des Alpes-de-Haute-Provence, Geotrek record 328974 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Circuit des Bruyères” (Rando Alpes de Haute-Provence, Geotrek record 328974)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328974 «Circuit des Bruyères»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Tracks and paths along a wooded ridge",
+      shadeDescription: "Mostly shaded: tracks and paths through woodland, with a more open stretch after the ridge.",
+      terrainDescription: "An easy walk through the heather above Château-Arnoux: a track and a path up to the Grandes Côtes, then a fine ridge line towards Aubignosc with views over the Durance valley, an open stretch, and a path and a track back down.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy loop with no real difficulty, as the board says: good for most dogs. Keep your dog close on the ridge so it doesn’t trample the heather.",
+      tips: "Start at Les Deux Ponts at Château-Arnoux-Saint-Auban: 5.3 km with 186 m of climb, 2 h as the Département lists. The board recommends autumn, when the heather is in flower.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Circuit des Bruyères", url: "https://www.rando-alpes-haute-provence.fr/trek/328974" },
+        { label: "Rando Alpes de Haute-Provence: Circuit des Bruyères", url: "https://www.rando-alpes-haute-provence.fr/trek/328974" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.09273, lng: 5.989449, label: "The place called Les Deux Ponts (Château-Arnoux-Saint-Auban), the published start" },
+      desc: "A loop from Les Deux Ponts above Château-Arnoux up to the Grandes Côtes and along a ridge with views over the Durance valley, through heather that flowers in autumn: 5.3 km, 2 h as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-negron-selonnet': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Négron (par la station de Chabanon)”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Aller-retour”: the published 6.99 km, 136 m and 2 h 30 already include the way back; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line, out and back the same way. Communes: Selonnet, Seyne, Auzet. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: 440 m of service road in the resort (6%); tracks 6.2 km, paths 0.5 km. OSM: no mountain_hiking (T2) on the line. The start is the Chabanon ski resort, reached by road; no lift is used. Geotrek label “chiens de protection” (patou line). Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Station de Chabanon – Négron (Selonnet, Seyne, Auzet)",
+      distance: 7,
+      elevation: 136,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back the same way: from the Station de Chabanon up the track towards Négron, and back, as the board publishes it (7 km, 136 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Station de Chabanon, the small resort above the village of Selonnet, the board’s start.",
+        "sequence": "From the Station de Chabanon follow the track that gains height above the resort towards Négron (km 3.6, the turning point). There are many views of the Monges massif and the Blanche range along the way. Come back the same way.",
+        "switches": "Track up above the Station de Chabanon towards Négron, with views of the Monges and the Blanche; back the same way.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Négron (par la station de Chabanon) (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/329024",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track above the Station de Chabanon with the Monges massif in view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The Station de Chabanon above Selonnet (Selonnet), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 17 OSM ways along the published line, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Station de Chabanon, up the track above the resort towards Négron, with views of the Monges and the Blanche range, then back down the same track to the resort, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km there and back, 136 m of climb, 2:30 h, Facile, between 1,587 m and 1,676 m (Département des Alpes-de-Haute-Provence, Geotrek record 329024 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Négron (par la station de Chabanon)” (Rando Alpes de Haute-Provence, Geotrek record 329024)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 329024 «Négron (par la station de Chabanon)»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Mountain track",
+      shadeDescription: "Partly shaded: about two thirds of the track runs through woodland.",
+      terrainDescription: "A family there-and-back on a track above the Chabanon resort, gaining a little height for wide views of the Monges massif and the Blanche range.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. Sheep may graze along the track in summer, guarded by patous: keep your dog on a short lead when you see a flock.",
+      tips: "Start at the Station de Chabanon, 13 km from Seyne-les-Alpes through Selonnet: 7 km there and back with 136 m of climb, 2 h 30 as the Département lists. Best from late spring to autumn, when the resort is clear of snow.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Négron (par la station de Chabanon)", url: "https://www.rando-alpes-haute-provence.fr/trek/329024" },
+        { label: "Rando Alpes de Haute-Provence: Négron (par la station de Chabanon)", url: "https://www.rando-alpes-haute-provence.fr/trek/329024" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.347352, lng: 6.294059, label: "The Station de Chabanon above Selonnet (Selonnet), the published start" },
+      desc: "A family track from the Station de Chabanon above Selonnet towards Négron, with views of the Monges and the Blanche range, and back the same way: 7 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-pied-marcellin-saint-jacques': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Pied Marcellin”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 6.8 km, 388 m and 2 h 30 cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line (a lollipop, the lane and track out of the village walked both ways). Communes: Saint-Jacques, Chaudon-Norante. Protected area: protection perimeter of the Réserve naturelle géologique de Haute-Provence (Digne-les-Bains), fossils only, no dog rule. Roads: 310 m of service lane at the start and end (5%); tracks 1.7 km, paths 4.8 km. OSM: no mountain_hiking (T2) on the line. Geotrek label “chiens de protection” (patou line). Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Jacques – Pied Marcellin – Voie Impériale (Saint-Jacques)",
+      distance: 6.8,
+      elevation: 388,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop round the hill of Pied Marcellin from Saint-Jacques, with the lane and track out of the village walked both ways, as the board publishes it (6.8 km, 388 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Saint-Jacques, on the D119 above Barrême, the board’s start.",
+        "sequence": "From Saint-Jacques follow the lane out of the village, then a track (from about km 0.4). At about km 1.1 a path takes over and leads round the hill of Pied Marcellin, partly on the Voie Impériale, the route Napoleon took, and partly on the wilder paths of Saint-Jacques among broom, lavender, juniper and serviceberry, past some remarkable geological sites. A short track (km 3.8 to 4.5) and another path bring you round the hill to the track you came out on (about km 6.6); follow it and the lane back to the village.",
+        "switches": "Lane, then track, out of Saint-Jacques; path round the hill of Pied Marcellin, partly on the Voie Impériale; short track, then path, round the hill; back on the outward track and lane to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Pied Marcellin (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328757",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path round the hill of Pied Marcellin through broom and lavender, with the Barre des Dourbes behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.8 km from The village of Saint-Jacques (Saint-Jacques), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 12 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village of Saint-Jacques, out on the lane and a track, then round the hill of Pied Marcellin on paths and a stretch of the Voie Impériale, and back to the village on the same track and lane, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.8 km loop, 388 m of climb, 2:30 h, Moyen, between 862 m and 1,226 m (Département des Alpes-de-Haute-Provence, Geotrek record 328757 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Pied Marcellin” (Rando Alpes de Haute-Provence, Geotrek record 328757)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328757 «Pied Marcellin»: route, figures, signposts and the drawn line",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Shade is patchy on this open hillside of broom and lavender: on warm days go early and carry water for your dog","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Paths and tracks on an open hillside",
+      shadeDescription: "Little shade: about a third of the loop is under trees, the rest is open scrub.",
+      terrainDescription: "An easy, pleasant walk at the end of the Barre des Dourbes, in Napoleon’s footsteps: a loop round the hill of Pied Marcellin that follows part of the Voie Impériale and the wilder paths of Saint-Jacques, among broom, lavender, juniper and serviceberry, past some remarkable geological sites.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk is inside the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils where they lie. Sheep may graze round the hill, guarded by patous: keep your dog on a short lead when you see a flock.",
+      tips: "Start in Saint-Jacques, on the D119 just beyond Barrême: 6.8 km with 388 m of climb, 2 h 30 as the Département lists. Early summer, when the broom and lavender flower, is a good time.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Pied Marcellin", url: "https://www.rando-alpes-haute-provence.fr/trek/328757" },
+        { label: "Rando Alpes de Haute-Provence: Pied Marcellin", url: "https://www.rando-alpes-haute-provence.fr/trek/328757" },
+        { label: "DREAL PACA: scientific council opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.970666, lng: 6.374678, label: "The village of Saint-Jacques (Saint-Jacques), the published start" },
+      desc: "A loop from Saint-Jacques round the hill of Pied Marcellin at the end of the Barre des Dourbes, partly on the Voie Impériale, through broom and lavender: 6.8 km, 2 h 30 as the Département des Alpes-de-Haute-Provence lists."
+    },
+    'provence-circuit-de-la-tour-saumane': {
+      // Hand audit: 14 December 2026, verified on arrival (new-trail Provence batch 7, Rando Alpes de Haute-Provence, Provence & Côte d’Azur).
+      // Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence: “Circuit de la tour”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle”: the published 10.81 km, 383 m and 3 h cover the whole loop; the board gives no step list, only its summary, and the stored line is the board’s own Geotrek line. Communes: Saumane, L’Hospitalet, La Rochegiron. Protected areas: none on the line. Roads: the last stretch on the Chemin des Chaumettes is tertiary for 170 m by the road count (251 m in the way list), under the 300 m limit either way; quiet lanes 950 m (unclassified, 9%), out of and back into the village; tracks 9.4 km, paths 0.3 km. OSM: no mountain_hiking (T2) on the line. Geotrek label “chiens de protection” (patou line). Dog rule: the Département has no lead rule on its walks; no commune order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saumane – Église Saint-Pierre-ès-Liens – upper part of the commune (Saumane)",
+      distance: 10.8,
+      elevation: 383,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Saumane round the whole commune on tracks, up to its high part and back, as the board publishes it (10.8 km, 383 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Place de la Mairie in Saumane, by the church of Saint-Pierre-ès-Liens, the board’s start.",
+        "sequence": "From the Place de la Mairie follow the Route du Pont and the Rue du Pré de l’Amant out of the village. At about km 0.5 a track takes over, then a short path (km 1.8 to 2.1). From there a long track climbs to the high part of the commune and goes past a sheepfold, then comes back down, still on a good track, for about 8 km in all. At about km 10.3 a lane and then the Chemin des Chaumettes lead back into Saumane.",
+        "switches": "Route du Pont and Rue du Pré de l’Amant out of Saumane; track, then short path; long track up to the high part of the commune and past a sheepfold; down on the track; lane and Chemin des Chaumettes back to the Place de la Mairie.",
+        "sources": [
+          {
+            "label": "Département des Alpes-de-Haute-Provence, Circuit de la tour (route description, Rando Alpes de Haute-Provence)",
+            "url": "https://www.rando-alpes-haute-provence.fr/trek/328816",
+            "authority": "Département des Alpes-de-Haute-Provence",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-14"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-14',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track across the high part of Saumane with the sheepfold in view): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.8 km from The Place de la Mairie in Saumane (Saumane), as Rando Alpes de Haute-Provence, the Geotrek walking portal of the Département des Alpes-de-Haute-Provence publishes it; the stored line is drawn on 14 OSM ways along the published line, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Mairie in Saumane, out along the Route du Pont and the Rue du Pré de l’Amant, then up the tracks to the high part of the commune, past a sheepfold and back down the tracks and the Chemin des Chaumettes to the village, as the Département describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.8 km loop, 383 m of climb, 3:00 h, Moyen, between 875 m and 1,245 m (Département des Alpes-de-Haute-Provence, Geotrek record 328816 on Rando Alpes de Haute-Provence). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-de-Haute-Provence, “Circuit de la tour” (Rando Alpes de Haute-Provence, Geotrek record 328816)",
+          "Département des Alpes-de-Haute-Provence, Rando Alpes de Haute-Provence, Geotrek record 328816 «Circuit de la tour»: route, figures, signposts and the drawn line",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-14'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Shade is patchy on these open tracks: on warm days go early and carry water for your dog","The last stretch back into Saumane is on the Chemin des Chaumettes, a road with traffic: keep your dog on a lead there","In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Farm and forest tracks",
+      shadeDescription: "Little shade: about a fifth of the loop is under trees.",
+      terrainDescription: "A tour of the whole small commune of Saumane, almost all on good tracks: up from the village to the high part of the commune, past a sheepfold, and back down on tracks with some fine surprises along the way.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Sheep graze round the sheepfold, guarded by patous: keep your dog on a short lead there and walk round the flock calmly. Keep it on a lead too on the lanes and the road in and out of the village.",
+      tips: "Start at the Place de la Mairie in Saumane, 7 km off the Forcalquier–Banon road: 10.8 km with 383 m of climb, 3 h as the Département lists. The tracks are easy going; spring and autumn are the best seasons.",
+      sourceLinks: [
+        { label: "Rando Alpes de Haute-Provence: Circuit de la tour", url: "https://www.rando-alpes-haute-provence.fr/trek/328816" },
+        { label: "Rando Alpes de Haute-Provence: Circuit de la tour", url: "https://www.rando-alpes-haute-provence.fr/trek/328816" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.090039, lng: 5.690905, label: "The Place de la Mairie in Saumane (Saumane), the published start" },
+      desc: "A loop from Saumane on farm and forest tracks round the whole commune, up to its high part and past a sheepfold: 10.8 km, 3 h as the Département des Alpes-de-Haute-Provence lists."
     }
   };
 

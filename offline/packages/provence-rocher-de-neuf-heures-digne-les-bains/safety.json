@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rocher-de-neuf-heures-digne-les-bains",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.2,
+    "ascentM": 235,
+    "highestPointM": 847,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 44.093186,
+    "lng": 6.238928,
+    "label": "The Rue de Pied Cocu in Digne-les-Bains (Digne-les-Bains), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The whole path, about 2.1 km both ways, is a steep mountain path (T2) in OSM: take care on the rocky stretches, especially coming down, and help your dog where needed.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rocher de Neuf Heures from Digne-les-Bains": "Rocher de Neuf Heures da Digne-les-Bains",
+    "The Rue de Pied Cocu in Digne-les-Bains (Digne-les-Bains), the published start": "La Rue de Pied Cocu a Digne-les-Bains (Digne-les-Bains), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The whole path, about 2.1 km both ways, is a steep mountain path (T2) in OSM: take care on the rocky stretches, especially coming down, and help your dog where needed.": "Tutto il sentiero, circa 2,1 km tra andata e ritorno, è un ripido sentiero di montagna (T2) secondo OSM: fai attenzione nei tratti rocciosi, soprattutto in discesa, e aiuta il cane dove serve.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

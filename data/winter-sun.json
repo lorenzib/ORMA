@@ -6906,10 +6906,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-bois-de-la-fayee-valbelle": {
+      "hours": 2.4,
+      "noSunShare": 0.7,
+      "points": 20
+    },
     "provence-bois-du-defends-sault": {
       "hours": 8.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "provence-brandis-castellane": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-cabredor-les-arcs": {
       "hours": 5.8,
@@ -6919,6 +6929,16 @@
     "provence-cales-lamanon": {
       "hours": 7.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "provence-caramantran-digne-les-bains": {
+      "hours": 6,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "provence-chapelle-saint-pons-valbelle": {
+      "hours": 3.6,
+      "noSunShare": 0.2,
       "points": 20
     },
     "provence-chapelle-saint-probace-tourves": {
@@ -6946,6 +6966,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-circuit-de-la-tour-saumane": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-des-bruyeres-chateau-arnoux": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-clot-bernard-le-fugeret": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-clue-de-la-melle-senez": {
+      "hours": 3.2,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "provence-col-de-coursegoules": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -6960,6 +7000,11 @@
       "hours": 8.3,
       "noSunShare": 0,
       "points": 13
+    },
+    "provence-crete-de-pierre-mont-authon": {
+      "hours": 5,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "provence-dalle-a-empreintes-viens": {
       "hours": 7.9,
@@ -6981,6 +7026,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-fissac-seyne": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-foret-du-pelenc": {
       "hours": 8.5,
       "noSunShare": 0,
@@ -6991,8 +7041,23 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-la-forestiere-seyne": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 19
+    },
     "provence-la-lebriere": {
       "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-la-rouerie-l-escale": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie": {
+      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -7000,6 +7065,11 @@
       "hours": 7.6,
       "noSunShare": 0,
       "points": 17
+    },
+    "provence-lardiers-l-hospitalet": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-le-fayet-comps": {
       "hours": 6.8,
@@ -7046,6 +7116,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-negron-col-du-fanget-auzet": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-negron-selonnet": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-ocres-des-blaces": {
       "hours": 7.5,
       "noSunShare": 0,
@@ -7056,10 +7136,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-pied-marcellin-saint-jacques": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-piedblacun-montfroc": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pont-des-fees-grimaud": {
       "hours": 7.2,
       "noSunShare": 0,
       "points": 9
+    },
+    "provence-puy-de-rent-thorame-haute": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-quatre-freres-decouverte": {
       "hours": 8.5,
@@ -7071,8 +7166,38 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-ravin-de-la-piche-faucon-du-caire": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "provence-refuge-art-la-forest-saint-geniez": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "provence-rocher-de-neuf-heures-digne-les-bains": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 10
+    },
     "provence-saint-amas-viens": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-saint-colomban-piegut": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-saint-pierre-l-escale": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-saut-du-moine-simiane-la-rotonde": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -7091,13 +7216,48 @@
       "noSunShare": 0,
       "points": 17
     },
+    "provence-sommet-des-monges-bayons": {
+      "hours": 5.4,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "provence-sommet-du-chiran-la-palud-sur-verdon": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sommet-du-cousson-entrages": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-tete-de-cade": {
       "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },
+    "provence-tour-de-la-magdeleine-volonne": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-de-la-roche-fontienne": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-courradour-thorame-haute": {
+      "hours": 7.1,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-trou-du-loup-peipin": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },

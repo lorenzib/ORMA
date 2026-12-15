@@ -13913,6 +13913,262 @@
       "quote": "REER CAIHBOE1330 · 133 · Granaglione - Percorso 103 · Difficoltà: E · Lunghezza: 2421 m · Dislivello salita/discesa: 405/42 m · Tempo andata 01:10, ritorno 00:55 · Gestore: CAI Porretta Terme",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T09:00:00.000Z"
+    },
+    "provence-tour-de-la-roche-fontienne": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/239444",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour de la Roche",
+      "quote": "Départ : Eglise Saint-Pierre, Fontienne · Boucle · Distance : 6,0 km · Dénivelé positif : 193 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-refuge-art-la-forest-saint-geniez": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/297087",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Refuge d'Art La Forest",
+      "quote": "Départ : Après Abros, parking au bord du torrent, Saint-Geniez · Aller-retour · Distance : 3,6 km · Dénivelé positif : 246 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-chapelle-saint-pons-valbelle": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/327663",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Chapelle Saint-Pons",
+      "quote": "Départ : Parking de la mairie, Valbelle · Aller-retour · Distance : 4,8 km · Dénivelé positif : 273 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-saint-pierre-l-escale": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328542",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit de Saint-Pierre",
+      "quote": "Départ : Devant l'école primaire, l'Escale · Boucle · Distance : 6,6 km · Dénivelé positif : 336 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-puy-de-rent-thorame-haute": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328699",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet du Puy de Rent (1 996 m) depuis la Colle Saint Michel",
+      "quote": "Départ : La Colle Saint Michel, Thorame haute · Aller-retour · Distance : 6,8 km · Dénivelé positif : 555 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-fissac-seyne": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328723",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Fissac",
+      "quote": "Départ : Col du Fanget, Auzet · Boucle · Distance : 6,6 km · Dénivelé positif : 202 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-sommet-des-monges-bayons": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328932",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet des Monges (2 115 m) par le lac des Monges",
+      "quote": "Départ : Lac des Monges, Bayons · Boucle · Distance : 12,9 km · Dénivelé positif : 594 m · Durée : 6 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-la-rouerie-l-escale": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328968",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "La Rouerie",
+      "quote": "Départ : Devant l'école primaire, l'Escale · Boucle · Distance : 12,8 km · Dénivelé positif : 663 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-crete-de-pierre-mont-authon": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328984",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Crête de Pierre-Mont",
+      "quote": "Départ : Centre du village, Authon · Boucle · Distance : 11,9 km · Dénivelé positif : 467 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-brandis-castellane": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329152",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Brandis depuis le Col des Lèques",
+      "quote": "Départ : Col des Lèques, Castellane · Aller-retour · Distance : 11,3 km · Dénivelé positif : 627 m · Durée : 4 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-sommet-du-chiran-la-palud-sur-verdon": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328662",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet du Chiran par les Chauvets (1 905 m)",
+      "quote": "Départ : Hameau des Chauvets, La Palud-sur-Verdon · Aller-retour · Distance : 11,8 km · Dénivelé positif : 638 m · Durée : 5 h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-saut-du-moine-simiane-la-rotonde": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/239590",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Saut du Moine",
+      "quote": "Départ : Abbaye de Valsaintes (Boulinette), Simiane-la-Rotonde · Boucle · Distance : 6,28 km · Dénivelé positif : 152 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-piedblacun-montfroc": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/327715",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Piedblacun",
+      "quote": "Départ : Entrée du Village, Montfroc · Boucle · Distance : 4,56 km · Dénivelé positif : 160 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-ravin-de-la-piche-faucon-du-caire": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328162",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Ravin de la Piche",
+      "quote": "Départ : Parking de l’église, Faucon-du-Caire. · Boucle · Distance : 3,59 km · Dénivelé positif : 286 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-trou-du-loup-peipin": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328549",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Trou du Loup",
+      "quote": "Départ : Parking de la mairie, Peipin · Boucle · Distance : 8,57 km · Dénivelé positif : 602 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-negron-col-du-fanget-auzet": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328724",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Négron (par le col du Fanget)",
+      "quote": "Départ : Col du Fanget, Auzet · Aller-retour · Distance : 8,01 km · Dénivelé positif : 247 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-rocher-de-neuf-heures-digne-les-bains": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328933",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Rocher de Neuf Heures",
+      "quote": "Départ : Rue de Pied Cocu, Digne-les-Bains · Aller-retour · Distance : 2,19 km · Dénivelé positif : 235 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-de-la-magdeleine-volonne": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328970",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour de la Magdeleine",
+      "quote": "Départ : Place de la Mairie, Volonne · Boucle · Distance : 10,45 km · Dénivelé positif : 431 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329059",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Lac de Sainte-Croix par les plaines",
+      "quote": "Départ : Parking covoiturage au pied du village, Moustiers-Sainte-Marie · Boucle · Distance : 12,51 km · Dénivelé positif : 343 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-saint-colomban-piegut": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329132",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Saint Collomban",
+      "quote": "Départ : Hameau de Neyrac, Piégut · Boucle · Distance : 5,94 km · Dénivelé positif : 458 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-lardiers-l-hospitalet": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329001",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Liaison l’Hospitalet - Lardiers (GRP)",
+      "quote": "Départ : Place de la mairie, l’Hospitalet · Aller-retour · Distance : 9,71 km · Dénivelé positif : 325 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-sommet-du-cousson-entrages": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/235819",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Sommet du Cousson (1 512 m)",
+      "quote": "Départ : Sortie du village d’Entrages, Entrages · Boucle · Distance : 11,7 km · Dénivelé positif : 743 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-tour-du-courradour-thorame-haute": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/327721",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Tour du Courradour",
+      "quote": "Départ : Peyresq, Thorame-Haute. · Boucle · Distance : 10,2 km · Dénivelé positif : 552 m · Durée : 5 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-bois-de-la-fayee-valbelle": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328164",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Bois de la Fayée",
+      "quote": "Départ : Aire de St Robert, Valbelle · Boucle · Distance : 7,2 km · Dénivelé positif : 627 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-clot-bernard-le-fugeret": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328618",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Clot Bernard - La Rate",
+      "quote": "Départ : Le Fugeret · Boucle · Distance : 12,9 km · Dénivelé positif : 669 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-clue-de-la-melle-senez": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328670",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Clue et chapelle de la Melle",
+      "quote": "Départ : Senez · Aller-retour · Distance : 14,1 km · Dénivelé positif : 466 m · Durée : 3 h 45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-la-forestiere-seyne": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328707",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "La Forestière",
+      "quote": "Départ : Seyne les Alpes, maison forestière de Bellevue · Aller-retour · Distance : 4,3 km · Dénivelé positif : 79 m · Durée : 2 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-caramantran-digne-les-bains": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328938",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Chemins de Caramantran et des Oreilles d'âne",
+      "quote": "Départ : Avenue François Cuzin, Digne-les-Bains · Boucle · Distance : 4,6 km · Dénivelé positif : 343 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-des-bruyeres-chateau-arnoux": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328974",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit des Bruyères",
+      "quote": "Départ : Lieu-dit \"les 2 ponts\", Château-Arnoux-Saint-Auban · Boucle · Distance : 5,3 km · Dénivelé positif : 186 m · Durée : 2 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-negron-selonnet": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329024",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Négron (par la station de Chabanon)",
+      "quote": "Départ : Station de Chabanon, Selonnet · Aller-retour · Distance : 7 km · Dénivelé positif : 136 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-pied-marcellin-saint-jacques": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328757",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Pied Marcellin",
+      "quote": "Départ : Saint-Jacques · Boucle · Distance : 6,8 km · Dénivelé positif : 388 m · Durée : 2 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "provence-circuit-de-la-tour-saumane": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328816",
+      "publisher": "Département des Alpes-de-Haute-Provence",
+      "name": "Circuit de la tour",
+      "quote": "Départ : Place de la Mairie, Saumane · Boucle · Distance : 10,8 km · Dénivelé positif : 383 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-14T12:00:00.000Z"
     }
   }
 }
