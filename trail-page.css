@@ -1711,15 +1711,15 @@ body.map-fs-open #authModal{z-index:320;}
 /* The layers panel, on every screen: a title, then plain rows with on/off
    switches. A computer shows it under the layers button, above everything
    else on the map; a phone as a sheet at the bottom. */
-.td2 .trail-map-box .map-panel.map-panel--sheet{z-index:14;box-sizing:border-box;width:280px;max-width:calc(100% - 24px);max-height:calc(100% - 68px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;flex-wrap:nowrap;gap:0;padding:14px 16px 6px;border:0;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(20,30,24,.24);}
+.td2 .trail-map-box .map-panel.map-panel--sheet{top:12px;left:66px;z-index:14;box-sizing:border-box;width:280px;max-width:calc(100% - 78px);max-height:calc(100% - 24px);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;flex-wrap:nowrap;gap:0;padding:14px 16px 6px;border:0;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(20,30,24,.24);}
 .td2 .map-panel--sheet .map-chip[hidden]{display:none;}
 .td2 .map-panel--sheet .map-chip:last-of-type{border-bottom:0;}
 .td2 .map-panel--sheet .map-sheet-h{display:block;margin:0 0 4px;color:#6B786F;font:700 11.5px/1.3 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;}
-.td2 .map-panel--sheet .map-chip{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:50px;padding:0;border:0;border-bottom:1px solid #E9E6DB;border-radius:0;background:none;color:#27352B;font:600 15px/1.3 'Inter',sans-serif;text-align:left;}
+.td2 .map-panel--sheet .map-chip{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:36px;padding:0;border:0;border-bottom:1px solid #E9E6DB;border-radius:0;background:none;color:#27352B;font:600 13.5px/1.3 'Inter',sans-serif;text-align:left;}
 .td2 .map-panel--sheet .map-chip.on{background:none;color:#27352B;}
 .td2 .map-panel--sheet .map-chip svg,.td2 .map-panel--sheet .map-chip .orma-icon,.td2 .map-panel--sheet .map-chip img{display:none;}
-.td2 .map-panel--sheet .map-chip::after{content:"";flex:none;width:46px;height:28px;border-radius:14px;background:#D8D5C8 radial-gradient(circle at 14px 14px,#fff 10.5px,transparent 11px);transition:background-color .15s;}
-.td2 .map-panel--sheet .map-chip[aria-pressed="true"]::after{background:#3D5445 radial-gradient(circle at 32px 14px,#fff 10.5px,transparent 11px);}
+.td2 .map-panel--sheet .map-chip::after{content:"";flex:none;width:40px;height:24px;border-radius:12px;background:#D8D5C8 radial-gradient(circle at 12px 12px,#fff 9px,transparent 9.5px);transition:background-color .15s;}
+.td2 .map-panel--sheet .map-chip[aria-pressed="true"]::after{background:#3D5445 radial-gradient(circle at 28px 12px,#fff 9px,transparent 9.5px);}
 .td2 .trail-map-box #detailLayersBtn.is-open{background:#3D5445;color:#fff;}
 
 /* Map type: one small button, bottom left; its three choices open above it. */
@@ -1759,6 +1759,7 @@ body.map-fs-open #authModal{z-index:320;}
   .td2 .trail-map-box .map-panel.map-panel--sheet{top:auto!important;left:0;right:0;bottom:0;width:auto;max-width:none;max-height:calc(100% - 8px);padding:16px 18px calc(10px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(20,30,24,.22);}
   .td2 .map-panel--sheet :is(#routesToggle,#foodToggle,#placesToggle,#liftsToggle,#contoursToggle){display:none;}
 
+  .td2 .map-panel--sheet .map-chip{min-height:50px;font-size:15px;}
   .td2 .map-panel--sheet #fountainsToggle{order:1;}
   .td2 .map-panel--sheet #nearbyToggle{order:2;}
   .td2 .map-panel--sheet #hutsToggle{order:3;border-bottom:0;}
