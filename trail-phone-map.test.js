@@ -32,13 +32,18 @@ describe('the phone trail map: numbered dots with their labels', () => {
     expect(phoneCss).toContain('.td2 .along-mark--t .along-mark-label{top:auto;bottom:calc(100% + 6px);');
     expect(phoneCss).toContain('.td2 .along-mark--b .along-mark-label{top:calc(100% + 6px);');
     // Right or left first, by which half of the map the dot is in.
-    expect(page).toContain("const order = spot.x < frame.left + frame.width / 2 ? ['r', 'l', 't', 'b'] : ['l', 'r', 't', 'b'];");
+    expect(page).toContain("const firstSide = spot.x < frame.left + frame.width / 2 ? ['r', 'l'] : ['l', 'r'];");
     // What a label keeps clear of: the photo, the buttons, the other marks.
     expect(page).toContain(".tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *,");
     // Softer: the water, hut and café marks and the place names on screen.
     expect(page).toContain("const marksOn = ['detail-water-layer', 'detail-huts-layer', 'detail-bars-layer'].filter(id => map.getLayer(id));");
     expect(page).toContain("+ soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;");
-    expect(page).toContain('const others = taken.concat(placedLabels, spots.filter(s => s !== spot).map(s => s.rect));');
+    expect(page).toContain('const dotsElsewhere = spots.filter(s => s !== spot).map(s => s.rect);');
+    // Two labels never cover each other: the set is chosen together, and
+    // where no side is free the lower mark keeps its number only.
+    expect(page).toContain('if(chosen.some(other => clash(choice.r, other.r))) return;');
+    expect(page).toContain("const bare = { side:'bare', r:null, dx:0, cost:6000 - index * 1000 };");
+    expect(phoneCss).toContain('.td2 .along-mark--bare .along-mark-label{visibility:hidden;}');
     // Placed again whenever the map has moved or changed size.
     expect(page).toContain("map.on('moveend', () => { placeSoon(); map.once('idle', placeSoon); });");
     expect(page).toContain("map.on('resize', placeSoon);");

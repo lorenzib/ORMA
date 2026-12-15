@@ -1772,6 +1772,8 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   .td2 .along-mark--l .along-mark-label{left:auto;right:calc(100% + 6px);}
   .td2 .along-mark--t .along-mark-label{top:auto;bottom:calc(100% + 6px);left:50%;transform:translateX(calc(-50% + var(--along-dx,0px)));}
   .td2 .along-mark--b .along-mark-label{top:calc(100% + 6px);left:50%;transform:translateX(calc(-50% + var(--along-dx,0px)));}
+  /* No free side: the dot keeps its number, the label is not drawn. */
+  .td2 .along-mark--bare .along-mark-label{visibility:hidden;}
   /* Pinch zooms: no +/- buttons. The locate button stays. */
   .td2 .trail-map-box .maplibregl-ctrl-zoom-in,.td2 .trail-map-box .maplibregl-ctrl-zoom-out{display:none;}
   .td2 .trail-map-box .maplibregl-ctrl-group:has(>.maplibregl-ctrl-zoom-in):not(:has(>.maplibregl-ctrl-compass)){display:none;}

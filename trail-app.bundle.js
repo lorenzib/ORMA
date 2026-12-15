@@ -19739,9 +19739,9 @@ function addAlongTheWayMarks(map, t, beforeId){
       .setLngLat([p.at[1], p.at[0]]).addTo(map);
   });
   if(phone && box && dots.length){
-    // Each pill goes right, left, above or below its dot: the first side
-    // where it is inside the part of the map that shows and touches nothing
-    // else; failing that, the side that covers least.
+    // Each pill goes right, left, above or below its dot, inside the part
+    // of the map that shows, on the side that covers least of what else is
+    // there; never on another pill.
     const GAP = 6;
     const rectOf = node => node.getBoundingClientRect();
     const overlap = (a, b) => Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left)) * Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
@@ -19773,33 +19773,56 @@ function addAlongTheWayMarks(map, t, beforeId){
           soft.push({ left:frame.left + at.x - 45, right:frame.left + at.x + 45, top:frame.top + at.y - 11, bottom:frame.top + at.y + 11 });
         });
       } catch(e) { /* the style is not ready: place without them */ }
-      const placedLabels = [];
-      spots.forEach(spot => {
+      // Every label has nine choices: right, left, above or below its dot
+      // (above and below also pushed to either side), or no label at all.
+      // The set is chosen together, so two labels never cover each other:
+      // where no side is free the lower mark keeps its number only.
+      const reach = 11 + GAP;
+      const choices = spots.map((spot, index) => {
         const label = spot.dot.el.querySelector('.along-mark-label');
-        if(!label) return;
-        const w = label.offsetWidth, h = label.offsetHeight;
-        if(!w || !h) return;
-        const reach = 11 + GAP;
-        const clampLeft = Math.min(Math.max(spot.x - w / 2, inside.left), Math.max(inside.left, inside.right - w));
-        const sides = {
+        const w = label ? label.offsetWidth : 0, h = label ? label.offsetHeight : 0;
+        const bare = { side:'bare', r:null, dx:0, cost:6000 - index * 1000 };
+        if(!w || !h) return [bare];
+        const clamp = left => Math.min(Math.max(left, inside.left), Math.max(inside.left, inside.right - w));
+        const centre = spot.x - w / 2;
+        const firstSide = spot.x < frame.left + frame.width / 2 ? ['r', 'l'] : ['l', 'r'];
+        const at = {
           r:{ left:spot.x + reach, top:spot.y - h / 2 },
           l:{ left:spot.x - reach - w, top:spot.y - h / 2 },
-          t:{ left:clampLeft, top:spot.y - reach - h },
-          b:{ left:clampLeft, top:spot.y + reach },
         };
-        const order = spot.x < frame.left + frame.width / 2 ? ['r', 'l', 't', 'b'] : ['l', 'r', 't', 'b'];
-        const others = taken.concat(placedLabels, spots.filter(s => s !== spot).map(s => s.rect));
-        let best = null;
-        order.forEach(side => {
-          const r = { left:sides[side].left, top:sides[side].top, right:sides[side].left + w, bottom:sides[side].top + h };
-          const out = w * h - overlap(r, inside);
-          const cost = out * 4 + others.reduce((sum, o) => sum + overlap(r, o), 0) + soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;
-          if(!best || cost < best.cost - 0.5) best = { side, r, cost };
+        const list = firstSide.map(side => ({ side, left:at[side].left, top:at[side].top }));
+        [['t', spot.y - reach - h], ['b', spot.y + reach]].forEach(([side, top]) => {
+          [clamp(centre), clamp(spot.x - 11), clamp(spot.x + 11 - w)].forEach(left => list.push({ side, left, top }));
         });
-        placedLabels.push(best.r);
-        ['r', 'l', 't', 'b'].forEach(side => spot.dot.el.classList.toggle('along-mark--' + side, side === best.side));
-        const dx = (best.side === 't' || best.side === 'b') ? Math.round(best.r.left - (spot.x - w / 2)) : 0;
-        spot.dot.el.style.setProperty('--along-dx', dx + 'px');
+        const dotsElsewhere = spots.filter(s => s !== spot).map(s => s.rect);
+        return list.map((c, order) => {
+          const r = { left:c.left, top:c.top, right:c.left + w, bottom:c.top + h };
+          const out = w * h - overlap(r, inside);
+          const cost = out * 4 + order
+            + taken.reduce((sum, o) => sum + overlap(r, o), 0)
+            + dotsElsewhere.reduce((sum, o) => sum + overlap(r, o), 0) * 3
+            + soft.reduce((sum, o) => sum + overlap(r, o), 0) * 0.5;
+          return { side:c.side, r, dx:(c.side === 't' || c.side === 'b') ? Math.round(c.left - centre) : 0, cost };
+        }).concat(bare);
+      });
+      const clash = (a, b) => !!(a && b) && overlap({ left:a.left - 3, top:a.top - 3, right:a.right + 3, bottom:a.bottom + 3 }, b) > 0;
+      let best = null;
+      const pick = (index, chosen, cost) => {
+        if(best && cost >= best.cost) return;
+        if(index === choices.length){ best = { chosen:chosen.slice(), cost }; return; }
+        choices[index].forEach(choice => {
+          if(chosen.some(other => clash(choice.r, other.r))) return;
+          chosen.push(choice);
+          pick(index + 1, chosen, cost + choice.cost);
+          chosen.pop();
+        });
+      };
+      pick(0, [], 0);
+      if(!best) return;
+      spots.forEach((spot, index) => {
+        const choice = best.chosen[index];
+        ['r', 'l', 't', 'b', 'bare'].forEach(side => spot.dot.el.classList.toggle('along-mark--' + side, side === choice.side));
+        spot.dot.el.style.setProperty('--along-dx', choice.dx + 'px');
       });
     };
     let placing = 0;
