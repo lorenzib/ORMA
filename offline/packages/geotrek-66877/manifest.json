@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "geotrek-66877",
   "name": "L’Avancheraine loop from Valmorel",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:57:53.713Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T21:20:10.725Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1279833,
@@ -225,7 +225,7 @@
       "label": "L’Avancheraine loop from Valmorel stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 973,
-      "sha256": "f0f471f1fc0359f7e49b80d338b9741dbbc13e2dfcd93ecc1073edec5b4c0236"
+      "sha256": "04b7fca3ccf145c2c34b124a5ef79ca6c58fe3c9328cf891e0733fa7fd1cdfd6"
     },
     {
       "role": "safety",
