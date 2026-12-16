@@ -14608,6 +14608,136 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "isere-la-cote-croix-chabaud": {
+      "name": "Croix Chabaud from La Côte",
+      "slug": "croix-chabaud-from-la-cote",
+      "gloss": "the waymarked path from La Côte up through the woods to Croix Chabaud, and back the same way"
+    },
+    "isere-premol-lac-luitel": {
+      "name": "Lac Luitel from Prémol",
+      "slug": "lac-luitel-from-premol",
+      "gloss": "the waymarked path from Prémol up through the woods to Lac Luitel, and back the same way"
+    },
+    "savoie-la-cochette-les-crozets": {
+      "name": "Les Crozets from La Cochette",
+      "slug": "les-crozets-from-la-cochette",
+      "gloss": "the waymarked path from La Cochette up across open slopes and pastures to Les Crozets, and back the same way"
+    },
+    "hautes-alpes-les-tancs-merdarel": {
+      "name": "Merdarel",
+      "slug": "merdarel",
+      "gloss": "a waymarked loop from Les Tancs through woods and clearings, back to the start"
+    },
+    "hautes-alpes-pont-premier-chapelle-sainte-barbe": {
+      "name": "Chapelle Sainte-Barbe from Pont Premier",
+      "slug": "chapelle-sainte-barbe-from-pont-premier",
+      "gloss": "the waymarked path from Pont Premier up across open slopes and pastures past Les Martins and Le Villard to Chapelle Sainte-Barbe, and back the same way"
+    },
+    "savoie-les-petites-seignieres-combe-richard": {
+      "name": "Combe Richard from Les Petites Seignières",
+      "slug": "combe-richard-from-les-petites-seignieres",
+      "gloss": "the waymarked path from Les Petites Seignières up through the woods past La Tour to Combe Richard, and back the same way"
+    },
+    "hautes-alpes-le-pontet-chalets-de-bramousse": {
+      "name": "Chalets de Bramousse from Le Pontet",
+      "slug": "chalets-de-bramousse-from-le-pontet",
+      "gloss": "the waymarked path from Le Pontet up through woods and clearings past Chapelle Notre-Dame du Pontet and Gîte d'étape Le Riou Vert to Chalets de Bramousse, and back the same way"
+    },
+    "hautes-alpes-souliers-lac-de-roue": {
+      "name": "Lac de Roue from Souliers",
+      "slug": "lac-de-roue-from-souliers",
+      "gloss": "the waymarked path from Souliers along across open slopes and pastures past Chapelle Saint-Pierre to Lac de Roue, and back the same way"
+    },
+    "hautes-alpes-prats-hauts-prats-hauts-jourdanne": {
+      "name": "Prats Hauts Jourdanne from Prats Hauts",
+      "slug": "prats-hauts-jourdanne-from-prats-hauts",
+      "gloss": "the waymarked path from Prats Hauts along through the woods past Chapelle de Pénitents to Prats Hauts Jourdanne, and back the same way"
+    },
+    "hautes-alpes-gouas-le-ponteil": {
+      "name": "Le Ponteil from Gouas",
+      "slug": "le-ponteil-from-gouas",
+      "gloss": "the waymarked path from Gouas up through the woods to Le Ponteil, and back the same way"
+    },
+    "savoie-teurret-le-mollard": {
+      "name": "Le Mollard from Teurret",
+      "slug": "le-mollard-from-teurret",
+      "gloss": "the waymarked path from Teurret up through the woods to Le Mollard, and back the same way"
+    },
+    "hautes-alpes-clot-des-vernes-les-chevalets": {
+      "name": "Les Chevalets from Clot des Vernes",
+      "slug": "les-chevalets-from-clot-des-vernes",
+      "gloss": "the waymarked path from Clot des Vernes up through the woods to Les Chevalets, and back the same way"
+    },
+    "savoie-benetant-col-de-la-torche": {
+      "name": "Col de la Torche from Bénétant",
+      "slug": "col-de-la-torche-from-benetant",
+      "gloss": "the waymarked path from Bénétant up through the woods past Le priolet to Col de la Torche, and back the same way"
+    },
+    "savoie-le-cartherin-les-piffets": {
+      "name": "Les Piffets from Le Cartherin",
+      "slug": "les-piffets-from-le-cartherin",
+      "gloss": "the waymarked path from Le Cartherin along across open slopes and pastures to Les Piffets, and back the same way"
+    },
+    "hautes-alpes-clot-napoleon-et-clot-meleze-abri-de-l-ours": {
+      "name": "Abri de l'Ours from Clot Napoléon et Clot Mélèze",
+      "slug": "abri-de-l-ours-from-clot-napoleon-et-clot-meleze",
+      "gloss": "the waymarked path from Clot Napoléon et Clot Mélèze up through the woods to Abri de l'Ours, and back the same way"
+    },
+    "savoie-la-villette-la-plaigne": {
+      "name": "La Plaigne from La Villette",
+      "slug": "la-plaigne-from-la-villette",
+      "gloss": "the waymarked path from La Villette up across open slopes and pastures to La Plaigne, and back the same way"
+    },
+    "savoie-au-teu-a-la-bale": {
+      "name": "A la Bale from Au Teu",
+      "slug": "a-la-bale-from-au-teu",
+      "gloss": "the waymarked path from Au Teu along across open slopes and pastures past Les Ébranchets and La Thuile to A la Bale, and back the same way"
+    },
+    "hautes-alpes-la-chalp-pont-du-moulin": {
+      "name": "Pont du Moulin from La Chalp",
+      "slug": "pont-du-moulin-from-la-chalp",
+      "gloss": "the waymarked path from La Chalp along across open slopes and pastures to Pont du Moulin, and back the same way"
+    },
+    "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
+      "name": "Le Mauvais Pas from Bois de Saint-Hippolyte",
+      "slug": "le-mauvais-pas-from-bois-de-saint-hippolyte",
+      "gloss": "the waymarked path from Bois de Saint-Hippolyte along across open slopes and pastures to Le Mauvais Pas, and back the same way"
+    },
+    "savoie-le-villaron-le-loup-dessous": {
+      "name": "Le Loup dessous from Le Villaron",
+      "slug": "le-loup-dessous-from-le-villaron",
+      "gloss": "the waymarked path from Le Villaron up through the woods to Le Loup dessous, and back the same way"
+    },
+    "isere-la-chapelle-les-pres-mairie": {
+      "name": "Les Près-Mairie from La Chapelle",
+      "slug": "les-pres-mairie-from-la-chapelle",
+      "gloss": "the waymarked path from La Chapelle along through woods and clearings past Sainte-Marie-du-Mont - La Chapelle to Les Près-Mairie, and back the same way"
+    },
+    "savoie-fontcouverte-la-toussuire-champlong": {
+      "name": "Champlong from Fontcouverte-la-Toussuire",
+      "slug": "champlong-from-fontcouverte-la-toussuire",
+      "gloss": "the waymarked path from Fontcouverte-la-Toussuire along through woods and clearings to Champlong, and back the same way"
+    },
+    "hautes-alpes-jigoure-les-faysses": {
+      "name": "Les Faysses from Jigoure",
+      "slug": "les-faysses-from-jigoure",
+      "gloss": "the waymarked path from Jigoure up through the woods to Les Faysses, and back the same way"
+    },
+    "savoie-fontaine-les-balcons-du-morel": {
+      "name": "Les Balcons du Morel",
+      "slug": "les-balcons-du-morel",
+      "gloss": "waymarked path B26, a waymarked loop from Fontaine through woods and clearings past Montolivet and Chapelle Saint-Georges, back to the start"
+    },
+    "hautes-alpes-ancelle-mestrinquier": {
+      "name": "Mestrinquier from Ancelle",
+      "slug": "mestrinquier-from-ancelle",
+      "gloss": "the waymarked path from Ancelle along through the woods to Mestrinquier, and back the same way"
+    },
+    "hautes-alpes-les-chaumasses-serre-gontier": {
+      "name": "Serre Gontier from Les Chaumasses",
+      "slug": "serre-gontier-from-les-chaumasses",
+      "gloss": "the waymarked path from Les Chaumasses up through the woods to Serre Gontier, and back the same way"
     }
   }
 }

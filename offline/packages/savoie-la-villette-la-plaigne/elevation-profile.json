@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-villette-la-plaigne",
+  "distanceKm": 3.4,
+  "ascentM": 188,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1491
+    },
+    {
+      "km": 0.3,
+      "elev": 1518
+    },
+    {
+      "km": 0.5,
+      "elev": 1556
+    },
+    {
+      "km": 0.8,
+      "elev": 1586
+    },
+    {
+      "km": 1.1,
+      "elev": 1616
+    },
+    {
+      "km": 1.4,
+      "elev": 1646
+    },
+    {
+      "km": 1.6,
+      "elev": 1679
+    },
+    {
+      "km": 1.8,
+      "elev": 1679
+    },
+    {
+      "km": 2.1,
+      "elev": 1641
+    },
+    {
+      "km": 2.4,
+      "elev": 1618
+    },
+    {
+      "km": 2.6,
+      "elev": 1586
+    },
+    {
+      "km": 2.9,
+      "elev": 1556
+    },
+    {
+      "km": 3.1,
+      "elev": 1527
+    },
+    {
+      "km": 3.4,
+      "elev": 1497
+    }
+  ]
+}

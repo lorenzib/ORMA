@@ -10426,6 +10426,18 @@
         "highPoint": 1422
       }
     },
+    "hautes-alpes-ancelle-mestrinquier": {
+      "highPoint": 1438,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1438
+      }
+    },
     "hautes-alpes-baillenq-torrent-du-sapet": {
       "highPoint": 1665,
       "snow": {
@@ -10450,6 +10462,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 994
+      }
+    },
+    "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
+      "highPoint": 1800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1800
       }
     },
     "hautes-alpes-bois-du-planet-col-du-cros": {
@@ -10537,6 +10564,18 @@
         "highPoint": 1862
       }
     },
+    "hautes-alpes-clot-des-vernes-les-chevalets": {
+      "highPoint": 1339,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1339
+      }
+    },
     "hautes-alpes-clot-la-chalpe-chapelle-sainte-agathe": {
       "highPoint": 1768,
       "snow": {
@@ -10561,6 +10600,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1579
+      }
+    },
+    "hautes-alpes-clot-napoleon-et-clot-meleze-abri-de-l-ours": {
+      "highPoint": 1594,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1594
       }
     },
     "hautes-alpes-cucha-ravin-des-chalmettes": {
@@ -10645,6 +10696,18 @@
         "highPoint": 956
       }
     },
+    "hautes-alpes-gouas-le-ponteil": {
+      "highPoint": 1465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1465
+      }
+    },
     "hautes-alpes-hameaux-de-vallouise": {
       "highPoint": 1299,
       "snow": {
@@ -10670,6 +10733,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1892
+      }
+    },
+    "hautes-alpes-jigoure-les-faysses": {
+      "highPoint": 1612,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1612
       }
     },
     "hautes-alpes-la-blacasse-le-pain-de-sucre": {
@@ -10711,6 +10788,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1912
+      }
+    },
+    "hautes-alpes-la-chalp-pont-du-moulin": {
+      "highPoint": 1863,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1863
       }
     },
     "hautes-alpes-la-rua-bois-de-l-eyssard": {
@@ -10918,6 +11010,21 @@
         "highPoint": 1951
       }
     },
+    "hautes-alpes-le-pontet-chalets-de-bramousse": {
+      "highPoint": 1846,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1846
+      }
+    },
     "hautes-alpes-le-queyron-larre": {
       "highPoint": 2005,
       "snow": {
@@ -11003,6 +11110,18 @@
         "highPoint": 1161
       }
     },
+    "hautes-alpes-les-chaumasses-serre-gontier": {
+      "highPoint": 1504,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1504
+      }
+    },
     "hautes-alpes-les-escoyeres-les-chabrieres": {
       "highPoint": 1650,
       "snow": {
@@ -11071,6 +11190,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1811
+      }
+    },
+    "hautes-alpes-les-tancs-merdarel": {
+      "highPoint": 901,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 901
       }
     },
     "hautes-alpes-les-terrassettes": {
@@ -11206,6 +11337,21 @@
         "highPoint": 1608
       }
     },
+    "hautes-alpes-pont-premier-chapelle-sainte-barbe": {
+      "highPoint": 1835,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1835
+      }
+    },
     "hautes-alpes-port-st-pierre": {
       "highPoint": 1035,
       "snow": {
@@ -11246,6 +11392,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 1622
+      }
+    },
+    "hautes-alpes-prats-hauts-prats-hauts-jourdanne": {
+      "highPoint": 1859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1859
       }
     },
     "hautes-alpes-pres-ronds-fond-de-chaurionde": {
@@ -11338,6 +11499,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2504
+      }
+    },
+    "hautes-alpes-souliers-lac-de-roue": {
+      "highPoint": 1869,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1869
       }
     },
     "hautes-alpes-station-de-ski-de-reallon-sous-font-guillarde": {
@@ -11784,6 +11960,30 @@
         "highPoint": 1576
       }
     },
+    "isere-la-chapelle-les-pres-mairie": {
+      "highPoint": 939,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 939
+      }
+    },
+    "isere-la-cote-croix-chabaud": {
+      "highPoint": 1219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1219
+      }
+    },
     "isere-la-prairie-croix-chabaud": {
       "highPoint": 1221,
       "snow": {
@@ -12012,6 +12212,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1031
+      }
+    },
+    "isere-premol-lac-luitel": {
+      "highPoint": 1260,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1260
       }
     },
     "isere-saint-martin-de-clelles-les-beylloux": {
@@ -36296,6 +36508,33 @@
         "highPoint": 2066
       }
     },
+    "savoie-au-teu-a-la-bale": {
+      "highPoint": 1424,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1424
+      }
+    },
+    "savoie-benetant-col-de-la-torche": {
+      "highPoint": 1931,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1931
+      }
+    },
     "savoie-boucle-de-la-fullie": {
       "highPoint": 1691,
       "snow": {
@@ -36403,6 +36642,30 @@
         "highPoint": 1542
       }
     },
+    "savoie-fontaine-les-balcons-du-morel": {
+      "highPoint": 1562,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1562
+      }
+    },
+    "savoie-fontcouverte-la-toussuire-champlong": {
+      "highPoint": 1157,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1157
+      }
+    },
     "savoie-gerbezet-cascade-de-la-pissoire": {
       "highPoint": 882,
       "snow": {
@@ -36484,6 +36747,18 @@
         "highPoint": 1517
       }
     },
+    "savoie-la-cochette-les-crozets": {
+      "highPoint": 1490,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1490
+      }
+    },
     "savoie-la-fornache-chateau-bernard": {
       "highPoint": 1769,
       "snow": {
@@ -36510,6 +36785,20 @@
         "highPoint": 1092
       }
     },
+    "savoie-la-villette-la-plaigne": {
+      "highPoint": 1679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1679
+      }
+    },
     "savoie-lac-des-cerces-trois-lacs": {
       "highPoint": 2574,
       "snow": {
@@ -36524,6 +36813,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2574
+      }
+    },
+    "savoie-le-cartherin-les-piffets": {
+      "highPoint": 675,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 675
       }
     },
     "savoie-le-collet-sur-les-brouves": {
@@ -36602,6 +36903,18 @@
         "highPoint": 1727
       }
     },
+    "savoie-le-villaron-le-loup-dessous": {
+      "highPoint": 862,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 862
+      }
+    },
     "savoie-les-3-maisons-mont-melon": {
       "highPoint": 778,
       "snow": {
@@ -36670,6 +36983,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1445
+      }
+    },
+    "savoie-les-petites-seignieres-combe-richard": {
+      "highPoint": 1044,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1044
       }
     },
     "savoie-les-pierres-bonneval": {
@@ -36894,6 +37219,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 926
+      }
+    },
+    "savoie-teurret-le-mollard": {
+      "highPoint": 1605,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1605
       }
     },
     "savoie-tour-villages-montvernier": {
