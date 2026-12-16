@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-serre-elva",
+  "distanceKm": 7.6,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1633
+    },
+    {
+      "km": 0.6,
+      "elev": 1788
+    },
+    {
+      "km": 1.2,
+      "elev": 1869
+    },
+    {
+      "km": 1.7,
+      "elev": 1953
+    },
+    {
+      "km": 2.3,
+      "elev": 2055
+    },
+    {
+      "km": 2.9,
+      "elev": 2140
+    },
+    {
+      "km": 3.5,
+      "elev": 2242
+    },
+    {
+      "km": 3.8,
+      "elev": 2272
+    },
+    {
+      "km": 4.1,
+      "elev": 2254
+    },
+    {
+      "km": 4.7,
+      "elev": 2155
+    },
+    {
+      "km": 5.2,
+      "elev": 2063
+    },
+    {
+      "km": 5.8,
+      "elev": 1979
+    },
+    {
+      "km": 6.4,
+      "elev": 1863
+    },
+    {
+      "km": 7,
+      "elev": 1803
+    },
+    {
+      "km": 7.5,
+      "elev": 1652
+    },
+    {
+      "km": 7.6,
+      "elev": 1633
+    }
+  ]
+}

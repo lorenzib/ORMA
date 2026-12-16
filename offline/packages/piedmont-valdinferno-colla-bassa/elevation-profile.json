@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valdinferno-colla-bassa",
+  "distanceKm": 9.9,
+  "ascentM": 719,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1209
+    },
+    {
+      "km": 0.8,
+      "elev": 1295
+    },
+    {
+      "km": 1.5,
+      "elev": 1425
+    },
+    {
+      "km": 2.3,
+      "elev": 1563
+    },
+    {
+      "km": 3,
+      "elev": 1599
+    },
+    {
+      "km": 3.7,
+      "elev": 1599
+    },
+    {
+      "km": 4.5,
+      "elev": 1769
+    },
+    {
+      "km": 4.9,
+      "elev": 1845
+    },
+    {
+      "km": 5.1,
+      "elev": 1816
+    },
+    {
+      "km": 5.9,
+      "elev": 1642
+    },
+    {
+      "km": 6.6,
+      "elev": 1596
+    },
+    {
+      "km": 7.4,
+      "elev": 1578
+    },
+    {
+      "km": 8.1,
+      "elev": 1466
+    },
+    {
+      "km": 8.9,
+      "elev": 1379
+    },
+    {
+      "km": 9.6,
+      "elev": 1244
+    },
+    {
+      "km": 9.9,
+      "elev": 1209
+    }
+  ]
+}

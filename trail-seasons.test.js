@@ -91,14 +91,17 @@ describe('the season words', () => {
 });
 
 describe('the trail page', () => {
-  test('a walk with a season shows "When to go" with its source', () => {
+  test('a walk with a season shows "When to go" as plain text', () => {
     const html = require('./test-support/trail-summary-page')('col-raiser-seceda');
     expect(html).toContain('<h2>When to go</h2>');
     expect(html).toContain('Recommended from June to October.');
     expect(html).toMatch(/of this walk is a ski run/);
-    // The source is a quiet link on the line itself, not a line of its own (4 Dec).
+    // No hidden links (owner, 14 Dec): the season text is plain, with no
+    // source line under it.
     expect(html).not.toContain('Read off the map (OpenStreetMap).');
-    expect(html).toMatch(/<a class="q-src" href="https:[^"]+" title="Source: [^"]+" rel="noopener">Recommended from June to October\.<\/a>/);
+    expect(html).toContain('>Recommended from June to October.</p>');
+    const season = html.slice(html.indexOf('id="season"'), html.indexOf('</section>', html.indexOf('id="season"')));
+    expect(season.split('<h3 class="sp-season-dog">')[0]).not.toContain('<a ');
   });
 
   test('the Italian page says it in Italian', () => {

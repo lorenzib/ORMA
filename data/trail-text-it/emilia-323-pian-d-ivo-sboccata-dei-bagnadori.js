@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Pian d’Ivo visitor centre: 3.7 km on forest tracks to the Sboccata dei Bagnadori, then the same way back, about 3 h 30 by the register’s times. Water at both ends.": "Parti dal centro visita di Pian d’Ivo: 3,7 km su piste forestali fino alla Sboccata dei Bagnadori, poi ritorno per la stessa via, circa 3 h 30 secondo i tempi del catasto. Acqua a entrambe le estremità.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Other paths branch off towards the ridge: stay on the 323 tracks": "Altri sentieri si staccano verso il crinale: resta sulle piste del 323",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The park visitor centre at Pian d’Ivo near the Madonna dell’Acero, where CAI path 323 starts": "Il centro visita del parco a Pian d’Ivo presso la Madonna dell’Acero, dove parte il sentiero CAI 323",
   "Route map of From Pian d’Ivo along CAI path 323 through the beech woods to the Sboccata dei Bagnadori hut: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pian d’Ivo alla Sboccata dei Bagnadori nelle faggete, sentiero CAI 323: il tracciato e la salita, disegnati da ORMA",
   "Shaded all the way in the beech woods.": "All’ombra delle faggete per tutto il percorso.",

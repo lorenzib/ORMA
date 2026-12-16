@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haslital-kugelweg-reuti-bidmi",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 378,
+    "highestPointM": 1427,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 2
+  },
+  "trailhead": {
+    "lat": 46.732715,
+    "lng": 8.209198,
+    "label": "Hasliberg Reuti, at the bus stop in the village"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts with a few metres on the Hasliberg road through Reuti and a village lane with some traffic: keep your dog on a short lead there.",
+    "Cows graze the meadows round Bidmi in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.",
+    "Families with children play at the marble runs along the path: keep your dog close and away from the rolling marbles.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Kugelweg from Reuti up to Bidmi and back": "Il Kugelweg da Reuti a Bidmi e ritorno",
+    "Hasliberg Reuti, at the bus stop in the village": "Hasliberg Reuti, alla fermata dell’autobus in paese",
+    "The walk starts with a few metres on the Hasliberg road through Reuti and a village lane with some traffic: keep your dog on a short lead there.": "Il percorso parte con pochi metri sulla strada dell’Hasliberg attraverso Reuti e una stradina del paese con un po’ di traffico: lì tieni il cane al guinzaglio corto.",
+    "Cows graze the meadows round Bidmi in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.": "D’estate le mucche pascolano sui prati attorno a Bidmi: tieni il cane al guinzaglio sui pascoli con il bestiame, come chiede la legge bernese, e aggira le mandrie con calma.",
+    "Families with children play at the marble runs along the path: keep your dog close and away from the rolling marbles.": "Lungo il sentiero famiglie con bambini giocano alle piste per le biglie: tieni il cane vicino e lontano dalle biglie che rotolano."
+  }
+}

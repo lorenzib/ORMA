@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-nozarego-molini-di-san-fruttuoso",
+  "distanceKm": 7.3,
+  "ascentM": 446,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 150
+    },
+    {
+      "km": 0.6,
+      "elev": 289
+    },
+    {
+      "km": 1.1,
+      "elev": 357
+    },
+    {
+      "km": 1.7,
+      "elev": 352
+    },
+    {
+      "km": 2.2,
+      "elev": 375
+    },
+    {
+      "km": 2.8,
+      "elev": 398
+    },
+    {
+      "km": 3.4,
+      "elev": 315
+    },
+    {
+      "km": 3.8,
+      "elev": 271
+    },
+    {
+      "km": 4.4,
+      "elev": 401
+    },
+    {
+      "km": 4.9,
+      "elev": 370
+    },
+    {
+      "km": 5.5,
+      "elev": 381
+    },
+    {
+      "km": 6,
+      "elev": 345
+    },
+    {
+      "km": 6.6,
+      "elev": 316
+    },
+    {
+      "km": 7.2,
+      "elev": 193
+    },
+    {
+      "km": 7.3,
+      "elev": 150
+    }
+  ]
+}

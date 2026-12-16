@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-levanto-campodonia",
+  "distanceKm": 9.5,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 17
+    },
+    {
+      "km": 0.7,
+      "elev": 101
+    },
+    {
+      "km": 1.5,
+      "elev": 158
+    },
+    {
+      "km": 2.2,
+      "elev": 286
+    },
+    {
+      "km": 2.9,
+      "elev": 440
+    },
+    {
+      "km": 3.6,
+      "elev": 552
+    },
+    {
+      "km": 4.3,
+      "elev": 550
+    },
+    {
+      "km": 4.9,
+      "elev": 535
+    },
+    {
+      "km": 5.4,
+      "elev": 597
+    },
+    {
+      "km": 5.7,
+      "elev": 589
+    },
+    {
+      "km": 6.4,
+      "elev": 479
+    },
+    {
+      "km": 7.1,
+      "elev": 329
+    },
+    {
+      "km": 7.8,
+      "elev": 186
+    },
+    {
+      "km": 8.6,
+      "elev": 103
+    },
+    {
+      "km": 9.3,
+      "elev": 41
+    },
+    {
+      "km": 9.5,
+      "elev": 17
+    }
+  ]
+}

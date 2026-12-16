@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-otra-oratorio-della-santissima-trinita",
+  "distanceKm": 3.8,
+  "ascentM": 352,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 909
+    },
+    {
+      "km": 0.3,
+      "elev": 969
+    },
+    {
+      "km": 0.6,
+      "elev": 1019
+    },
+    {
+      "km": 0.9,
+      "elev": 1066
+    },
+    {
+      "km": 1.2,
+      "elev": 1089
+    },
+    {
+      "km": 1.5,
+      "elev": 1157
+    },
+    {
+      "km": 1.7,
+      "elev": 1126
+    },
+    {
+      "km": 2,
+      "elev": 1111
+    },
+    {
+      "km": 2.3,
+      "elev": 1166
+    },
+    {
+      "km": 2.6,
+      "elev": 1090
+    },
+    {
+      "km": 2.8,
+      "elev": 1074
+    },
+    {
+      "km": 3.1,
+      "elev": 1041
+    },
+    {
+      "km": 3.4,
+      "elev": 986
+    },
+    {
+      "km": 3.7,
+      "elev": 931
+    },
+    {
+      "km": 3.8,
+      "elev": 909
+    }
+  ]
+}

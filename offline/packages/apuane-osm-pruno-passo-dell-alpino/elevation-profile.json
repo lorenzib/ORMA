@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-pruno-passo-dell-alpino",
+  "distanceKm": 5.6,
+  "ascentM": 601,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 482
+    },
+    {
+      "km": 0.4,
+      "elev": 591
+    },
+    {
+      "km": 0.9,
+      "elev": 704
+    },
+    {
+      "km": 1.3,
+      "elev": 797
+    },
+    {
+      "km": 1.7,
+      "elev": 890
+    },
+    {
+      "km": 2.2,
+      "elev": 978
+    },
+    {
+      "km": 2.6,
+      "elev": 1046
+    },
+    {
+      "km": 2.8,
+      "elev": 1087
+    },
+    {
+      "km": 2.9,
+      "elev": 1067
+    },
+    {
+      "km": 3.4,
+      "elev": 1010
+    },
+    {
+      "km": 3.8,
+      "elev": 916
+    },
+    {
+      "km": 4.2,
+      "elev": 833
+    },
+    {
+      "km": 4.6,
+      "elev": 718
+    },
+    {
+      "km": 5.1,
+      "elev": 626
+    },
+    {
+      "km": 5.5,
+      "elev": 506
+    },
+    {
+      "km": 5.6,
+      "elev": 482
+    }
+  ]
+}

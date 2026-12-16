@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-vierm-cappella-sant-anna",
+  "distanceKm": 3.2,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 695
+    },
+    {
+      "km": 0.1,
+      "elev": 694
+    },
+    {
+      "km": 0.2,
+      "elev": 704
+    },
+    {
+      "km": 0.5,
+      "elev": 738
+    },
+    {
+      "km": 0.7,
+      "elev": 770
+    },
+    {
+      "km": 1,
+      "elev": 804
+    },
+    {
+      "km": 1.2,
+      "elev": 850
+    },
+    {
+      "km": 1.4,
+      "elev": 890
+    },
+    {
+      "km": 1.6,
+      "elev": 907
+    },
+    {
+      "km": 1.7,
+      "elev": 895
+    },
+    {
+      "km": 1.9,
+      "elev": 860
+    },
+    {
+      "km": 2.2,
+      "elev": 804
+    },
+    {
+      "km": 2.4,
+      "elev": 769
+    },
+    {
+      "km": 2.6,
+      "elev": 739
+    },
+    {
+      "km": 2.9,
+      "elev": 709
+    },
+    {
+      "km": 3.1,
+      "elev": 697
+    },
+    {
+      "km": 3.2,
+      "elev": 695
+    }
+  ]
+}

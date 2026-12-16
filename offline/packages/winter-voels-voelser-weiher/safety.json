@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "winter-voels-voelser-weiher",
-  "generatedAt": "2026-12-08T00:00:00Z",
+  "generatedAt": "2026-12-15T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -113,7 +113,7 @@
   "cautions": [
     "Icy patches on lanes and forest paths after a frost.",
     "The Völser Weiher is used for ice skating in winter: keep your dog off the ice.",
-    "Short stretches on the Bozner Straße in Völs at the start and finish: keep your dog on a short lead.",
+    "About 3.2 km in four stretches where cars may pass, including the Bozner Straße in Völs at the start and finish: keep your dog on a short lead.",
     "Carry water even though water points are listed.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -129,7 +129,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-08",
+      "downloadedAt": "2026-12-15",
       "licence": "ODbL"
     }
   ],
@@ -138,6 +138,6 @@
     "The roundabout in Völs am Schlern, the board’s start": "La rotonda di Fiè allo Sciliar, la partenza indicata dall’ente turistico",
     "Icy patches on lanes and forest paths after a frost.": "Tratti ghiacciati su stradine e sentieri nel bosco dopo una gelata.",
     "The Völser Weiher is used for ice skating in winter: keep your dog off the ice.": "In inverno il Laghetto di Fiè si usa per pattinare: tieni il cane lontano dal ghiaccio.",
-    "Short stretches on the Bozner Straße in Völs at the start and finish: keep your dog on a short lead.": "Brevi tratti su via Bolzano a Fiè, all’inizio e alla fine: tieni il cane al guinzaglio corto."
+    "About 3.2 km in four stretches where cars may pass, including the Bozner Straße in Völs at the start and finish: keep your dog on a short lead.": "Circa 3,2 km in quattro tratti dove possono passare auto, tra cui via Bolzano a Fiè all’inizio e alla fine: tieni il cane al guinzaglio corto."
   }
 }

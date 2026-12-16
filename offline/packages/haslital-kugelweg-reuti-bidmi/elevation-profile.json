@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haslital-kugelweg-reuti-bidmi",
+  "distanceKm": 6.5,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1073
+    },
+    {
+      "km": 0.1,
+      "elev": 1061
+    },
+    {
+      "km": 0.5,
+      "elev": 1081
+    },
+    {
+      "km": 1,
+      "elev": 1152
+    },
+    {
+      "km": 1.5,
+      "elev": 1183
+    },
+    {
+      "km": 2,
+      "elev": 1269
+    },
+    {
+      "km": 2.5,
+      "elev": 1310
+    },
+    {
+      "km": 2.9,
+      "elev": 1411
+    },
+    {
+      "km": 3.1,
+      "elev": 1427
+    },
+    {
+      "km": 3.4,
+      "elev": 1427
+    },
+    {
+      "km": 3.8,
+      "elev": 1335
+    },
+    {
+      "km": 4.3,
+      "elev": 1285
+    },
+    {
+      "km": 4.8,
+      "elev": 1208
+    },
+    {
+      "km": 5.3,
+      "elev": 1180
+    },
+    {
+      "km": 5.8,
+      "elev": 1114
+    },
+    {
+      "km": 6.4,
+      "elev": 1061
+    },
+    {
+      "km": 6.5,
+      "elev": 1073
+    }
+  ]
+}

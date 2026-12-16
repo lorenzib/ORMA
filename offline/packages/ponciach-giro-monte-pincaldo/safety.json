@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ponciach-giro-monte-pincaldo",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 290,
+    "highestPointM": 1297,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.203134,
+    "lng": 11.231906,
+    "label": "The two small lakes at Ponciach, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2092192,
+      "lng": 11.2250773,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round Monte Pincaldo from Ponciach": "Giro del Monte Pincaldo da Ponciach",
+    "The two small lakes at Ponciach, the published start": "I due laghetti di Ponciach, la partenza ufficiale",
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.": "Le strade forestali sono percorse da mezzi forestali e agricoli: se ne arriva uno tieni il cane vicino."
+  }
+}

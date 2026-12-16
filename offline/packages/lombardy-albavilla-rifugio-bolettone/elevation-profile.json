@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-albavilla-rifugio-bolettone",
+  "distanceKm": 11.9,
+  "ascentM": 796,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 480
+    },
+    {
+      "km": 0.9,
+      "elev": 606
+    },
+    {
+      "km": 1.8,
+      "elev": 698
+    },
+    {
+      "km": 2.7,
+      "elev": 827
+    },
+    {
+      "km": 3.6,
+      "elev": 898
+    },
+    {
+      "km": 4.5,
+      "elev": 1019
+    },
+    {
+      "km": 5.4,
+      "elev": 1172
+    },
+    {
+      "km": 6,
+      "elev": 1284
+    },
+    {
+      "km": 6.2,
+      "elev": 1253
+    },
+    {
+      "km": 7.2,
+      "elev": 1052
+    },
+    {
+      "km": 8,
+      "elev": 917
+    },
+    {
+      "km": 8.9,
+      "elev": 851
+    },
+    {
+      "km": 9.8,
+      "elev": 740
+    },
+    {
+      "km": 10.7,
+      "elev": 620
+    },
+    {
+      "km": 11.7,
+      "elev": 508
+    },
+    {
+      "km": 11.9,
+      "elev": 480
+    }
+  ]
+}

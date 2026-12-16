@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-santuario-dell-acquasanta-pietra-di-issel",
+  "distanceKm": 12,
+  "ascentM": 523,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 175
+    },
+    {
+      "km": 0.9,
+      "elev": 276
+    },
+    {
+      "km": 1.8,
+      "elev": 369
+    },
+    {
+      "km": 2.7,
+      "elev": 397
+    },
+    {
+      "km": 3.7,
+      "elev": 472
+    },
+    {
+      "km": 4.6,
+      "elev": 421
+    },
+    {
+      "km": 5.5,
+      "elev": 498
+    },
+    {
+      "km": 5.8,
+      "elev": 539
+    },
+    {
+      "km": 6.3,
+      "elev": 538
+    },
+    {
+      "km": 7.2,
+      "elev": 427
+    },
+    {
+      "km": 8.1,
+      "elev": 444
+    },
+    {
+      "km": 9,
+      "elev": 424
+    },
+    {
+      "km": 9.9,
+      "elev": 392
+    },
+    {
+      "km": 10.8,
+      "elev": 329
+    },
+    {
+      "km": 11.7,
+      "elev": 190
+    },
+    {
+      "km": 12,
+      "elev": 175
+    }
+  ]
+}

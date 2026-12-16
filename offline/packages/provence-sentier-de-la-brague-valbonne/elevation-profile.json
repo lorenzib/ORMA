@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-de-la-brague-valbonne",
+  "distanceKm": 7.6,
+  "ascentM": 142,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 201
+    },
+    {
+      "km": 0.6,
+      "elev": 142
+    },
+    {
+      "km": 0.7,
+      "elev": 135
+    },
+    {
+      "km": 1.2,
+      "elev": 148
+    },
+    {
+      "km": 1.7,
+      "elev": 155
+    },
+    {
+      "km": 2.3,
+      "elev": 174
+    },
+    {
+      "km": 2.9,
+      "elev": 211
+    },
+    {
+      "km": 3.5,
+      "elev": 190
+    },
+    {
+      "km": 4,
+      "elev": 194
+    },
+    {
+      "km": 4.6,
+      "elev": 208
+    },
+    {
+      "km": 4.9,
+      "elev": 213
+    },
+    {
+      "km": 5.1,
+      "elev": 190
+    },
+    {
+      "km": 5.7,
+      "elev": 162
+    },
+    {
+      "km": 6.3,
+      "elev": 159
+    },
+    {
+      "km": 6.9,
+      "elev": 142
+    },
+    {
+      "km": 7.5,
+      "elev": 183
+    },
+    {
+      "km": 7.6,
+      "elev": 201
+    }
+  ]
+}

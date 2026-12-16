@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-roncacci-sentiero-dei-cervi",
+  "distanceKm": 11.1,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1146
+    },
+    {
+      "km": 0.7,
+      "elev": 1132
+    },
+    {
+      "km": 0.9,
+      "elev": 1134
+    },
+    {
+      "km": 1.7,
+      "elev": 1249
+    },
+    {
+      "km": 2.6,
+      "elev": 1400
+    },
+    {
+      "km": 3.4,
+      "elev": 1533
+    },
+    {
+      "km": 4.2,
+      "elev": 1658
+    },
+    {
+      "km": 5.1,
+      "elev": 1711
+    },
+    {
+      "km": 5.8,
+      "elev": 1825
+    },
+    {
+      "km": 6,
+      "elev": 1808
+    },
+    {
+      "km": 6.8,
+      "elev": 1680
+    },
+    {
+      "km": 7.6,
+      "elev": 1560
+    },
+    {
+      "km": 8.5,
+      "elev": 1424
+    },
+    {
+      "km": 9.3,
+      "elev": 1310
+    },
+    {
+      "km": 10.1,
+      "elev": 1210
+    },
+    {
+      "km": 11,
+      "elev": 1161
+    },
+    {
+      "km": 11.1,
+      "elev": 1173
+    }
+  ]
+}

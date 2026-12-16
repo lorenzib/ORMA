@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "livinallongo-del-col-di-lana-osmcai-37-castello-di-andraz",
+  "distanceKm": 6.8,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1780
+    },
+    {
+      "km": 0.5,
+      "elev": 1773
+    },
+    {
+      "km": 1,
+      "elev": 1844
+    },
+    {
+      "km": 1.6,
+      "elev": 1913
+    },
+    {
+      "km": 2.1,
+      "elev": 1821
+    },
+    {
+      "km": 2.6,
+      "elev": 1785
+    },
+    {
+      "km": 3.1,
+      "elev": 1768
+    },
+    {
+      "km": 3.6,
+      "elev": 1780
+    },
+    {
+      "km": 4.1,
+      "elev": 1789
+    },
+    {
+      "km": 4.6,
+      "elev": 1809
+    },
+    {
+      "km": 5.1,
+      "elev": 1917
+    },
+    {
+      "km": 5.4,
+      "elev": 1936
+    },
+    {
+      "km": 5.6,
+      "elev": 1869
+    },
+    {
+      "km": 6.2,
+      "elev": 1799
+    },
+    {
+      "km": 6.7,
+      "elev": 1755
+    },
+    {
+      "km": 6.8,
+      "elev": 1736
+    }
+  ]
+}

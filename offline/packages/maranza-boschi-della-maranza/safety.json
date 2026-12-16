@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "maranza-boschi-della-maranza",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 207,
+    "highestPointM": 1258,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.027687,
+    "lng": 11.166223,
+    "label": "The Rifugio Maranza, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.",
+    "First World War trenches and galleries lie beside the path at Secondo Forte: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Through the Maranza woods on the Marzola": "Tra i boschi della Maranza sulla Marzola",
+    "The Rifugio Maranza, the published start": "Il rifugio Maranza, la partenza ufficiale",
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.": "Le strade forestali sono percorse da mezzi forestali e agricoli: se ne arriva uno tieni il cane vicino.",
+    "First World War trenches and galleries lie beside the path at Secondo Forte: keep your dog on the path.": "Al Secondo Forte accanto al sentiero ci sono trincee e gallerie della Grande Guerra: tieni il cane sul sentiero."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pescivivi-di-corio-case-ser",
+  "distanceKm": 7.9,
+  "ascentM": 542,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 655
+    },
+    {
+      "km": 0.6,
+      "elev": 775
+    },
+    {
+      "km": 1.2,
+      "elev": 894
+    },
+    {
+      "km": 1.8,
+      "elev": 1001
+    },
+    {
+      "km": 2.4,
+      "elev": 1055
+    },
+    {
+      "km": 3,
+      "elev": 1125
+    },
+    {
+      "km": 3.6,
+      "elev": 1076
+    },
+    {
+      "km": 4.1,
+      "elev": 1059
+    },
+    {
+      "km": 4.7,
+      "elev": 1086
+    },
+    {
+      "km": 5,
+      "elev": 1136
+    },
+    {
+      "km": 5.3,
+      "elev": 1082
+    },
+    {
+      "km": 5.9,
+      "elev": 1011
+    },
+    {
+      "km": 6.5,
+      "elev": 925
+    },
+    {
+      "km": 7.1,
+      "elev": 799
+    },
+    {
+      "km": 7.7,
+      "elev": 701
+    },
+    {
+      "km": 7.9,
+      "elev": 655
+    }
+  ]
+}

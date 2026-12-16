@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-del-vicere-pian-della-rovere",
+  "distanceKm": 4.8,
+  "ascentM": 194,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 898
+    },
+    {
+      "km": 0.4,
+      "elev": 924
+    },
+    {
+      "km": 0.7,
+      "elev": 916
+    },
+    {
+      "km": 1.1,
+      "elev": 934
+    },
+    {
+      "km": 1.4,
+      "elev": 953
+    },
+    {
+      "km": 1.5,
+      "elev": 935
+    },
+    {
+      "km": 1.8,
+      "elev": 945
+    },
+    {
+      "km": 2.1,
+      "elev": 929
+    },
+    {
+      "km": 2.5,
+      "elev": 928
+    },
+    {
+      "km": 2.9,
+      "elev": 944
+    },
+    {
+      "km": 3.2,
+      "elev": 935
+    },
+    {
+      "km": 3.6,
+      "elev": 930
+    },
+    {
+      "km": 4,
+      "elev": 922
+    },
+    {
+      "km": 4.3,
+      "elev": 909
+    },
+    {
+      "km": 4.7,
+      "elev": 903
+    },
+    {
+      "km": 4.8,
+      "elev": 898
+    }
+  ]
+}

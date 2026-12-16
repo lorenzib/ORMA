@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdobbiadene-osmcai-1011-malga-mariech",
+  "distanceKm": 9.1,
+  "ascentM": 397,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1500
+    },
+    {
+      "km": 0.7,
+      "elev": 1480
+    },
+    {
+      "km": 1.4,
+      "elev": 1420
+    },
+    {
+      "km": 2.1,
+      "elev": 1278
+    },
+    {
+      "km": 2.7,
+      "elev": 1184
+    },
+    {
+      "km": 2.9,
+      "elev": 1184
+    },
+    {
+      "km": 3.5,
+      "elev": 1234
+    },
+    {
+      "km": 4.1,
+      "elev": 1248
+    },
+    {
+      "km": 4.8,
+      "elev": 1267
+    },
+    {
+      "km": 5.4,
+      "elev": 1340
+    },
+    {
+      "km": 6.1,
+      "elev": 1394
+    },
+    {
+      "km": 6.8,
+      "elev": 1406
+    },
+    {
+      "km": 7.5,
+      "elev": 1402
+    },
+    {
+      "km": 8.2,
+      "elev": 1423
+    },
+    {
+      "km": 8.9,
+      "elev": 1494
+    },
+    {
+      "km": 9,
+      "elev": 1500
+    },
+    {
+      "km": 9.1,
+      "elev": 1500
+    }
+  ]
+}
