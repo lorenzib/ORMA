@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-creppo-antichi-ponti-loop",
+  "distanceKm": 4,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 749
+    },
+    {
+      "km": 0.3,
+      "elev": 740
+    },
+    {
+      "km": 0.6,
+      "elev": 690
+    },
+    {
+      "km": 0.9,
+      "elev": 736
+    },
+    {
+      "km": 1.2,
+      "elev": 785
+    },
+    {
+      "km": 1.5,
+      "elev": 823
+    },
+    {
+      "km": 1.8,
+      "elev": 876
+    },
+    {
+      "km": 2.1,
+      "elev": 864
+    },
+    {
+      "km": 2.4,
+      "elev": 845
+    },
+    {
+      "km": 2.7,
+      "elev": 776
+    },
+    {
+      "km": 3,
+      "elev": 729
+    },
+    {
+      "km": 3.3,
+      "elev": 733
+    },
+    {
+      "km": 3.6,
+      "elev": 722
+    },
+    {
+      "km": 3.9,
+      "elev": 726
+    },
+    {
+      "km": 4,
+      "elev": 749
+    }
+  ]
+}

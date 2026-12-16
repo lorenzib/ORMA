@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-cai-449-pianozes-socol",
+  "distanceKm": 4.9,
+  "ascentM": 92,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1192
+    },
+    {
+      "km": 0.1,
+      "elev": 1199
+    },
+    {
+      "km": 0.4,
+      "elev": 1191
+    },
+    {
+      "km": 0.8,
+      "elev": 1190
+    },
+    {
+      "km": 1.1,
+      "elev": 1160
+    },
+    {
+      "km": 1.5,
+      "elev": 1159
+    },
+    {
+      "km": 1.9,
+      "elev": 1138
+    },
+    {
+      "km": 2.2,
+      "elev": 1130
+    },
+    {
+      "km": 2.3,
+      "elev": 1104
+    },
+    {
+      "km": 2.5,
+      "elev": 1105
+    },
+    {
+      "km": 2.9,
+      "elev": 1156
+    },
+    {
+      "km": 3.3,
+      "elev": 1153
+    },
+    {
+      "km": 3.7,
+      "elev": 1159
+    },
+    {
+      "km": 4,
+      "elev": 1173
+    },
+    {
+      "km": 4.4,
+      "elev": 1178
+    },
+    {
+      "km": 4.7,
+      "elev": 1194
+    },
+    {
+      "km": 4.9,
+      "elev": 1192
+    }
+  ]
+}

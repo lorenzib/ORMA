@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-montbardon-lousselar",
+  "distanceKm": 9.1,
+  "ascentM": 658,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1514
+    },
+    {
+      "km": 0.7,
+      "elev": 1708
+    },
+    {
+      "km": 1.4,
+      "elev": 1776
+    },
+    {
+      "km": 2.1,
+      "elev": 1951
+    },
+    {
+      "km": 2.8,
+      "elev": 2075
+    },
+    {
+      "km": 3.5,
+      "elev": 2112
+    },
+    {
+      "km": 4.1,
+      "elev": 2125
+    },
+    {
+      "km": 4.7,
+      "elev": 2128
+    },
+    {
+      "km": 5.4,
+      "elev": 2133
+    },
+    {
+      "km": 6.1,
+      "elev": 2094
+    },
+    {
+      "km": 6.8,
+      "elev": 1991
+    },
+    {
+      "km": 7.5,
+      "elev": 1802
+    },
+    {
+      "km": 8.2,
+      "elev": 1726
+    },
+    {
+      "km": 8.8,
+      "elev": 1574
+    },
+    {
+      "km": 9.1,
+      "elev": 1514
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comelico-superiore-cai-bl150-casera-ciampobon",
+  "distanceKm": 10.2,
+  "ascentM": 664,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1235
+    },
+    {
+      "km": 0.8,
+      "elev": 1328
+    },
+    {
+      "km": 1.5,
+      "elev": 1403
+    },
+    {
+      "km": 2.3,
+      "elev": 1493
+    },
+    {
+      "km": 3.1,
+      "elev": 1629
+    },
+    {
+      "km": 3.9,
+      "elev": 1731
+    },
+    {
+      "km": 4.7,
+      "elev": 1831
+    },
+    {
+      "km": 5.1,
+      "elev": 1897
+    },
+    {
+      "km": 5.3,
+      "elev": 1868
+    },
+    {
+      "km": 6.1,
+      "elev": 1754
+    },
+    {
+      "km": 6.9,
+      "elev": 1685
+    },
+    {
+      "km": 7.7,
+      "elev": 1540
+    },
+    {
+      "km": 8.4,
+      "elev": 1424
+    },
+    {
+      "km": 9.2,
+      "elev": 1374
+    },
+    {
+      "km": 10,
+      "elev": 1279
+    },
+    {
+      "km": 10.2,
+      "elev": 1235
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-panorama-du-velodrome-la-javie",
+  "distanceKm": 4.6,
+  "ascentM": 349,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 804
+    },
+    {
+      "km": 0.4,
+      "elev": 835
+    },
+    {
+      "km": 0.7,
+      "elev": 896
+    },
+    {
+      "km": 1.1,
+      "elev": 963
+    },
+    {
+      "km": 1.4,
+      "elev": 1016
+    },
+    {
+      "km": 1.8,
+      "elev": 1048
+    },
+    {
+      "km": 2.1,
+      "elev": 1095
+    },
+    {
+      "km": 2.3,
+      "elev": 1104
+    },
+    {
+      "km": 2.4,
+      "elev": 1103
+    },
+    {
+      "km": 2.7,
+      "elev": 1054
+    },
+    {
+      "km": 3.1,
+      "elev": 1038
+    },
+    {
+      "km": 3.4,
+      "elev": 989
+    },
+    {
+      "km": 3.8,
+      "elev": 928
+    },
+    {
+      "km": 4.1,
+      "elev": 844
+    },
+    {
+      "km": 4.5,
+      "elev": 802
+    },
+    {
+      "km": 4.6,
+      "elev": 804
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-vallombraia-baracca-costa-di-malanotte-859",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 391,
+    "highestPointM": 1058,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 44.412889,
+    "lng": 9.47838,
+    "label": "Vallombraia, Tornolo, where waymarked path 859 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "The path crosses or follows a road for about 150 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baracca (Costa di Malanotte) from Vallombraia": "Da Vallombraia a Baracca (Costa di Malanotte)",
+    "Vallombraia, Tornolo, where waymarked path 859 starts": "Vallombraia, Tornolo, dove parte il sentiero 859",
+    "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "The path crosses or follows a road for about 150 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

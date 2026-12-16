@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-cretes-du-carton-valbonne",
+  "distanceKm": 10.6,
+  "ascentM": 164,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 229
+    },
+    {
+      "km": 0.2,
+      "elev": 237
+    },
+    {
+      "km": 0.8,
+      "elev": 206
+    },
+    {
+      "km": 1.6,
+      "elev": 214
+    },
+    {
+      "km": 2.4,
+      "elev": 196
+    },
+    {
+      "km": 2.9,
+      "elev": 160
+    },
+    {
+      "km": 3.2,
+      "elev": 179
+    },
+    {
+      "km": 4,
+      "elev": 227
+    },
+    {
+      "km": 4.8,
+      "elev": 191
+    },
+    {
+      "km": 5.6,
+      "elev": 196
+    },
+    {
+      "km": 6.4,
+      "elev": 221
+    },
+    {
+      "km": 7.2,
+      "elev": 189
+    },
+    {
+      "km": 8,
+      "elev": 187
+    },
+    {
+      "km": 8.8,
+      "elev": 217
+    },
+    {
+      "km": 9.6,
+      "elev": 210
+    },
+    {
+      "km": 10.4,
+      "elev": 234
+    },
+    {
+      "km": 10.6,
+      "elev": 229
+    }
+  ]
+}

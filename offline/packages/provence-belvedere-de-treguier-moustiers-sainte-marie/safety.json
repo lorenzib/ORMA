@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-belvedere-de-treguier-moustiers-sainte-marie",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 93,
+    "highestPointM": 738,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 43.845512,
+    "lng": 6.222313,
+    "label": "The chapelle Sainte-Anne car park (Moustiers-Sainte-Marie), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Above the belvedere a rocky, unprepared promontory has exposed passages that the Département strongly advises against: stay on the flat shelf of the belvedere and keep your dog close there.",
+    "Just before the belvedere a short climb is steep and stony: take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Belvédère de Tréguier from Moustiers-Sainte-Marie": "Belvédère de Tréguier da Moustiers-Sainte-Marie",
+    "The chapelle Sainte-Anne car park (Moustiers-Sainte-Marie), the published start": "Il parcheggio della chapelle Sainte-Anne (Moustiers-Sainte-Marie), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Above the belvedere a rocky, unprepared promontory has exposed passages that the Département strongly advises against: stay on the flat shelf of the belvedere and keep your dog close there.": "Sopra il belvedere un promontorio roccioso non attrezzato ha passaggi esposti che il Département sconsiglia vivamente: resta sul ripiano del belvedere e lì tieni il cane vicino.",
+    "Just before the belvedere a short climb is steep and stony: take it slowly with your dog.": "Poco prima del belvedere una breve salita è ripida e sassosa: affrontala con calma insieme al cane."
+  }
+}

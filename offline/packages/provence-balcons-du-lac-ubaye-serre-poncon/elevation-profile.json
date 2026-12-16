@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-balcons-du-lac-ubaye-serre-poncon",
+  "distanceKm": 6.8,
+  "ascentM": 240,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 789
+    },
+    {
+      "km": 0.5,
+      "elev": 846
+    },
+    {
+      "km": 1.1,
+      "elev": 906
+    },
+    {
+      "km": 1.6,
+      "elev": 926
+    },
+    {
+      "km": 2.1,
+      "elev": 992
+    },
+    {
+      "km": 2.6,
+      "elev": 1003
+    },
+    {
+      "km": 2.8,
+      "elev": 1016
+    },
+    {
+      "km": 3.2,
+      "elev": 991
+    },
+    {
+      "km": 3.6,
+      "elev": 985
+    },
+    {
+      "km": 4.2,
+      "elev": 1000
+    },
+    {
+      "km": 4.7,
+      "elev": 994
+    },
+    {
+      "km": 5.1,
+      "elev": 941
+    },
+    {
+      "km": 5.6,
+      "elev": 909
+    },
+    {
+      "km": 6.1,
+      "elev": 854
+    },
+    {
+      "km": 6.7,
+      "elev": 809
+    },
+    {
+      "km": 6.8,
+      "elev": 790
+    }
+  ]
+}

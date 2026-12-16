@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-grou-de-bane-banon",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 281,
+    "highestPointM": 1073,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 44.03958,
+    "lng": 5.628882,
+    "label": "The Place Pierre Martel car park (Banon), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The walk starts up a busy village street: keep your dog on the lead until you are on the path.",
+    "Below the summit the route skirts a paragliding take-off area: keep your dog close and off the cleared slope.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grou de Bane loop from Banon": "Anello del Grou de Bane da Banon",
+    "The Place Pierre Martel car park (Banon), the published start": "Il parcheggio di Place Pierre Martel (Banon), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The walk starts up a busy village street: keep your dog on the lead until you are on the path.": "Il percorso parte su per una via trafficata del paese: tieni il cane al guinzaglio finché non sei sul sentiero.",
+    "Below the summit the route skirts a paragliding take-off area: keep your dog close and off the cleared slope.": "Sotto la cima il percorso aggira una zona di decollo dei parapendii: tieni il cane vicino e lontano dal pendio disboscato."
+  }
+}

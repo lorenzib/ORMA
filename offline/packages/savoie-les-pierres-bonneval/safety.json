@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-pierres-bonneval",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 388,
+    "highestPointM": 1090,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 45.546718,
+    "lng": 6.45485,
+    "label": "Les Pierres, La Léchère, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5476548,
+      "lng": 6.4553556,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5255541,
+      "lng": 6.4584332,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bonneval from Les Pierres": "Da Les Pierres a Bonneval",
+    "Les Pierres, La Léchère, where the waymarked path starts": "Les Pierres, La Léchère, dove parte il sentiero segnato",
+    "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

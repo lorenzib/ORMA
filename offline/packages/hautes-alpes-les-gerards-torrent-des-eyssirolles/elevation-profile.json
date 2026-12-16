@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-gerards-torrent-des-eyssirolles",
+  "distanceKm": 6.8,
+  "ascentM": 269,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1178
+    },
+    {
+      "km": 0.5,
+      "elev": 1200
+    },
+    {
+      "km": 1,
+      "elev": 1221
+    },
+    {
+      "km": 1.6,
+      "elev": 1287
+    },
+    {
+      "km": 2.1,
+      "elev": 1341
+    },
+    {
+      "km": 2.6,
+      "elev": 1374
+    },
+    {
+      "km": 3,
+      "elev": 1406
+    },
+    {
+      "km": 3.1,
+      "elev": 1405
+    },
+    {
+      "km": 3.6,
+      "elev": 1367
+    },
+    {
+      "km": 4.1,
+      "elev": 1387
+    },
+    {
+      "km": 4.6,
+      "elev": 1352
+    },
+    {
+      "km": 5.1,
+      "elev": 1312
+    },
+    {
+      "km": 5.6,
+      "elev": 1230
+    },
+    {
+      "km": 6.2,
+      "elev": 1205
+    },
+    {
+      "km": 6.7,
+      "elev": 1165
+    },
+    {
+      "km": 6.8,
+      "elev": 1178
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pont-de-l-alp-l-alpe-du-lauzet",
+  "distanceKm": 2.8,
+  "ascentM": 222,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1713
+    },
+    {
+      "km": 0.2,
+      "elev": 1751
+    },
+    {
+      "km": 0.4,
+      "elev": 1818
+    },
+    {
+      "km": 0.6,
+      "elev": 1848
+    },
+    {
+      "km": 0.9,
+      "elev": 1876
+    },
+    {
+      "km": 1.1,
+      "elev": 1905
+    },
+    {
+      "km": 1.3,
+      "elev": 1932
+    },
+    {
+      "km": 1.4,
+      "elev": 1943
+    },
+    {
+      "km": 1.5,
+      "elev": 1936
+    },
+    {
+      "km": 1.7,
+      "elev": 1913
+    },
+    {
+      "km": 1.9,
+      "elev": 1892
+    },
+    {
+      "km": 2.1,
+      "elev": 1853
+    },
+    {
+      "km": 2.3,
+      "elev": 1823
+    },
+    {
+      "km": 2.5,
+      "elev": 1763
+    },
+    {
+      "km": 2.7,
+      "elev": 1722
+    },
+    {
+      "km": 2.8,
+      "elev": 1713
+    }
+  ]
+}

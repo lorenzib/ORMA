@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-calanque-de-sormiou-baumettes",
+  "distanceKm": 4,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 96
+    },
+    {
+      "km": 0.3,
+      "elev": 123
+    },
+    {
+      "km": 0.6,
+      "elev": 143
+    },
+    {
+      "km": 0.9,
+      "elev": 177
+    },
+    {
+      "km": 1.2,
+      "elev": 146
+    },
+    {
+      "km": 1.5,
+      "elev": 85
+    },
+    {
+      "km": 1.8,
+      "elev": 47
+    },
+    {
+      "km": 2,
+      "elev": 22
+    },
+    {
+      "km": 2.1,
+      "elev": 29
+    },
+    {
+      "km": 2.4,
+      "elev": 77
+    },
+    {
+      "km": 2.7,
+      "elev": 122
+    },
+    {
+      "km": 3,
+      "elev": 175
+    },
+    {
+      "km": 3.1,
+      "elev": 177
+    },
+    {
+      "km": 3.3,
+      "elev": 150
+    },
+    {
+      "km": 3.6,
+      "elev": 129
+    },
+    {
+      "km": 3.9,
+      "elev": 104
+    },
+    {
+      "km": 4,
+      "elev": 96
+    }
+  ]
+}

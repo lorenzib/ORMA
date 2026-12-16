@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-du-massif-de-marseilleveyre",
+  "distanceKm": 11.7,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 26
+    },
+    {
+      "km": 0.9,
+      "elev": 137
+    },
+    {
+      "km": 1.8,
+      "elev": 140
+    },
+    {
+      "km": 2.7,
+      "elev": 235
+    },
+    {
+      "km": 3.1,
+      "elev": 259
+    },
+    {
+      "km": 3.6,
+      "elev": 208
+    },
+    {
+      "km": 4.5,
+      "elev": 67
+    },
+    {
+      "km": 5.3,
+      "elev": 18
+    },
+    {
+      "km": 6.1,
+      "elev": 7
+    },
+    {
+      "km": 7,
+      "elev": 23
+    },
+    {
+      "km": 7.9,
+      "elev": 19
+    },
+    {
+      "km": 8.7,
+      "elev": 61
+    },
+    {
+      "km": 9.6,
+      "elev": 91
+    },
+    {
+      "km": 10.5,
+      "elev": 121
+    },
+    {
+      "km": 11.4,
+      "elev": 38
+    },
+    {
+      "km": 11.7,
+      "elev": 26
+    }
+  ]
+}

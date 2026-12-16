@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-ostana",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.85,
+    "ascentM": 140,
+    "highestPointM": 1510,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.691284,
+    "lng": 7.20105,
+    "label": "The car park below the church of San Nicolao, just past the hamlet of Bernardi (Ostana), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is in the Monviso park, whose regulation asks for dogs on a lead.",
+    "A narrow mountain path (T2) across a slope, grassy and slippery when wet: keep your dog close.",
+    "In winter snow can lie on the path: the park says it can be walked all year, with minimal gear in deep snow.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Via dei Morti of Ostana, from San Nicolao to Castel della Soma": "La Via dei Morti di Ostana, da San Nicolao a Castel della Soma",
+    "The car park below the church of San Nicolao, just past the hamlet of Bernardi (Ostana), the published start": "Il parcheggio sotto la chiesa di San Nicolao, poco dopo la borgata Bernardi (Ostana), la partenza ufficiale",
+    "Part of the walk is in the Monviso park, whose regulation asks for dogs on a lead.": "Parte della gita è nel Parco del Monviso, il cui regolamento chiede i cani al guinzaglio.",
+    "A narrow mountain path (T2) across a slope, grassy and slippery when wet: keep your dog close.": "Un sentiero di montagna stretto (T2) a mezza costa, erboso e scivoloso quando è bagnato: tieni il cane vicino.",
+    "In winter snow can lie on the path: the park says it can be walked all year, with minimal gear in deep snow.": "D’inverno sul sentiero può esserci neve: il Parco dice che si percorre tutto l’anno, con un’attrezzatura minima in caso di neve abbondante."
+  }
+}
