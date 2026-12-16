@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-fontcouverte-la-toussuire-champlong",
+  "distanceKm": 2.5,
+  "ascentM": 69,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1157
+    },
+    {
+      "km": 0.2,
+      "elev": 1156
+    },
+    {
+      "km": 0.3,
+      "elev": 1157
+    },
+    {
+      "km": 0.4,
+      "elev": 1142
+    },
+    {
+      "km": 0.6,
+      "elev": 1149
+    },
+    {
+      "km": 0.8,
+      "elev": 1148
+    },
+    {
+      "km": 1,
+      "elev": 1138
+    },
+    {
+      "km": 1.2,
+      "elev": 1114
+    },
+    {
+      "km": 1.4,
+      "elev": 1114
+    },
+    {
+      "km": 1.5,
+      "elev": 1135
+    },
+    {
+      "km": 1.7,
+      "elev": 1139
+    },
+    {
+      "km": 1.9,
+      "elev": 1149
+    },
+    {
+      "km": 2.1,
+      "elev": 1142
+    },
+    {
+      "km": 2.3,
+      "elev": 1157
+    },
+    {
+      "km": 2.5,
+      "elev": 1155
+    }
+  ]
+}

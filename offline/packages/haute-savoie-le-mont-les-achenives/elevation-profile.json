@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-le-mont-les-achenives",
+  "distanceKm": 3.5,
+  "ascentM": 256,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 996
+    },
+    {
+      "km": 0.3,
+      "elev": 1037
+    },
+    {
+      "km": 0.5,
+      "elev": 1086
+    },
+    {
+      "km": 0.8,
+      "elev": 1114
+    },
+    {
+      "km": 1.1,
+      "elev": 1160
+    },
+    {
+      "km": 1.3,
+      "elev": 1201
+    },
+    {
+      "km": 1.6,
+      "elev": 1238
+    },
+    {
+      "km": 1.8,
+      "elev": 1260
+    },
+    {
+      "km": 2.1,
+      "elev": 1203
+    },
+    {
+      "km": 2.4,
+      "elev": 1165
+    },
+    {
+      "km": 2.6,
+      "elev": 1128
+    },
+    {
+      "km": 2.9,
+      "elev": 1087
+    },
+    {
+      "km": 3.2,
+      "elev": 1050
+    },
+    {
+      "km": 3.4,
+      "elev": 1010
+    },
+    {
+      "km": 3.5,
+      "elev": 996
+    }
+  ]
+}

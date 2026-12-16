@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Lago Pontini: 5.3 km and about 600 m up to Monte Comero, then the same way back, about 4 h 40 in all, measured by ORMA.": "Parti dal Lago Pontini: 5,3 km e circa 600 m di salita fino al Monte Comero, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurate da ORMA.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "A long climb of about 600 m: carry water for your dog": "Una lunga salita di circa 600 m: porta acqua per il cane",
-  "Woodland path and track": "Sentiero nel bosco e carrareccia",
+  "Woodland path and track": "Sentiero nel bosco e pista",
   "The Lago Pontini above San Piero in Bagno, where CAI path 153 starts": "Il Lago Pontini sopra San Piero in Bagno, dove parte il sentiero CAI 153",
   "Route map of From the Lago Pontini up CAI path 153 through the forest to the top of Monte Comero: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Lago Pontini alla cima del Monte Comero, sentiero CAI 153: il tracciato e la salita, disegnati da ORMA",
   "Shaded almost all the way in the woods.": "All’ombra del bosco quasi per tutto il percorso.",

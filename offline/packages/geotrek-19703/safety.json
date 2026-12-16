@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-19703",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.86,
+    "ascentM": 600,
+    "highestPointM": 1872,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.870354,
+    "lng": 6.628575,
+    "label": "The Centre Montagne car park, Villard-Saint-Pancrace, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first kilometre, out and back, is on the asphalt Route des Ayes (D236t), a narrow mountain road with traffic to Les Ayes and the Orceyrette lake: keep your dog on a short lead there.",
+    "About 5.3 km of the walk, out and back, is a mountain path (T2) that climbs more steeply above the forest track: watch your footing, especially on the way down.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Mélézin from the Centre Montagne, Villard-Saint-Pancrace": "Il Mélézin dal Centre Montagne, Villard-Saint-Pancrace",
+    "The Centre Montagne car park, Villard-Saint-Pancrace, the published start": "Il parcheggio del Centre Montagne, Villard-Saint-Pancrace, la partenza ufficiale",
+    "The first kilometre, out and back, is on the asphalt Route des Ayes (D236t), a narrow mountain road with traffic to Les Ayes and the Orceyrette lake: keep your dog on a short lead there.": "Il primo chilometro, all’andata e al ritorno, è sulla Route des Ayes asfaltata (D236t), una stretta strada di montagna con traffico verso Les Ayes e il lago dell’Orceyrette: lì tieni il cane al guinzaglio corto.",
+    "About 5.3 km of the walk, out and back, is a mountain path (T2) that climbs more steeply above the forest track: watch your footing, especially on the way down.": "Circa 5,3 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2) che sale più ripido sopra la pista forestale: fai attenzione a dove metti i piedi, soprattutto in discesa.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare."
+  }
+}

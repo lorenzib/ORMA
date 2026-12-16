@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-grangeons-le-chapieu",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 149,
+    "highestPointM": 755,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.701282,
+    "lng": 5.841195,
+    "label": "Les Grangeons, Saint-Jean-de-Chevelu, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Chapieu from Les Grangeons": "Da Les Grangeons a Le Chapieu",
+    "Les Grangeons, Saint-Jean-de-Chevelu, where the waymarked path starts": "Les Grangeons, Saint-Jean-de-Chevelu, dove parte il sentiero segnato",
+    "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

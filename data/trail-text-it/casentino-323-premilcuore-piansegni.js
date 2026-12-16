@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Premilcuore: 3.6 km and about 450 m up to Piansegni, then the same way back, about 3 h 45 in all, measured by ORMA.": "Parti da Premilcuore: 3,6 km e circa 450 m di salita fino a Piansegni, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "A steady climb of about 450 m: go at your dog’s pace": "Una salita costante di circa 450 m: segui il ritmo del cane",
-  "Woodland path and track": "Sentiero nel bosco e carrareccia",
+  "Woodland path and track": "Sentiero nel bosco e pista",
   "Via Valbura in Premilcuore, where park path 323 starts": "Via Valbura a Premilcuore, dove parte il sentiero 323 del Parco",
   "Route map of From Premilcuore up park path 323 through the woods of the Rabbi valley to Piansegni: its line and its climb, drawn by ORMA": "Mappa del percorso Da Premilcuore a Piansegni nei boschi della valle del Rabbi, sentiero 323: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

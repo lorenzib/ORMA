@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Pianaccio: 2.8 km and about 450 m up to the Bocca delle Tese, then the same way back, about 2 h 45 by the register’s times. Steep but short and all in the shade.": "Parti da Pianaccio: 2,8 km e circa 450 m di salita fino alla Bocca delle Tese, poi ritorno per la stessa via, circa 2 h 45 secondo i tempi del catasto. Ripido ma breve e tutto all’ombra.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "A steep climb of about 450 m in under 3 km: go at your dog’s pace": "Una salita ripida di circa 450 m in meno di 3 km: segui il ritmo del cane",
-  "Woodland path and track": "Sentiero nel bosco e carrareccia",
+  "Woodland path and track": "Sentiero nel bosco e pista",
   "The village of Pianaccio above Lizzano in Belvedere, where CAI path 151 starts": "Il paese di Pianaccio sopra Lizzano in Belvedere, dove parte il sentiero CAI 151",
   "Route map of From Pianaccio up CAI path 151 past Fiammineda through the beech woods to the Bocca delle Tese: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianaccio alla Bocca delle Tese per Fiammineda, sentiero CAI 151: il tracciato e la salita, disegnati da ORMA",
   "Shaded all the way in the beech woods.": "All’ombra delle faggete per tutto il percorso.",

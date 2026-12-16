@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-masone-bric-la-masca-spada",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.1,
+    "ascentM": 584,
+    "highestPointM": 892,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.50296,
+    "lng": 8.710251,
+    "label": "The car park by the Oratorio in Masone, Valle Stura, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "About a third of the walk is on quiet lanes and village streets in and around Masone, with the odd car: keep your dog close.",
+    "The Spada nella Roccia stands on a natural rock terrace and the viewpoint over the Cascata del Serpente looks down a drop: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bric La Masca and the Spada nella Roccia loop from Masone": "Anello del Bric La Masca e della Spada nella Roccia da Masone",
+    "The car park by the Oratorio in Masone, Valle Stura, the published start": "Il parcheggio dell’Oratorio a Masone, Valle Stura, la partenza indicata",
+    "About 5.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 5,9 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "About a third of the walk is on quiet lanes and village streets in and around Masone, with the odd car: keep your dog close.": "Circa un terzo del percorso è su stradine tranquille e vie del paese dentro e intorno a Masone, con qualche auto: tieni il cane vicino.",
+    "The Spada nella Roccia stands on a natural rock terrace and the viewpoint over the Cascata del Serpente looks down a drop: keep your dog on a lead there.": "La Spada nella Roccia sta su un terrazzino di roccia e il belvedere sulla Cascata del Serpente si affaccia su un salto: lì tieni il cane al guinzaglio."
+  }
+}

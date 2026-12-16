@@ -1,0 +1,15 @@
+// hautes-alpes-forest-les-lagiers-maison-forestiere-de-joubelle in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Forest Les Lagiers up through the woods to Maison forestière de Joubelle, and back the same way": "il sentiero segnato da Forest Les Lagiers nel bosco fino alla Maison forestière de Joubelle, e ritorno per la stessa via",
+  "The waymarked path from Forest Les Lagiers up through the woods to Maison forestière de Joubelle, and back the same way: 6.7 km there and back with 323 m of climb, about 2 h 35.": "Il sentiero segnato da Forest Les Lagiers nel bosco fino alla Maison forestière de Joubelle, e ritorno per la stessa via: 6,7 km andata e ritorno con 323 m di dislivello, circa 2 h 35.",
+  "Start at Forest Les Lagiers: 3.4 km and about 280 m up to Maison forestière de Joubelle, then the same way back, about 2 h 35 in all, measured by ORMA. The top is at about 1,704 m, where snow lies late: a walk for summer and early autumn.": "Parti da Forest Les Lagiers: 3,4 km e circa 280 m di salita fino alla Maison forestière de Joubelle, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Il punto più alto è a circa 1.704 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Forest Les Lagiers, Chorges, where the waymarked path starts": "Forest Les Lagiers, Chorges, dove parte il sentiero segnato",
+  "Route map of Maison forestière de Joubelle from Forest Les Lagiers: its line and its climb, drawn by ORMA": "Mappa del percorso Da Forest Les Lagiers alla Maison forestière de Joubelle: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Forest Les Lagiers (Chorges), at about 1,424 m. The yellow waymarks for the waymarked path start here.": "Parti da Forest Les Lagiers (Chorges), a circa 1.424 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path to Maison forestière de Joubelle. The path climbs about 230 m to Maison forestière de Joubelle, at about 1,655 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Maison forestière de Joubelle. Si sale di circa 230 m fino alla Maison forestière de Joubelle, a circa 1.655 m. Torna per la stessa via.",
+  "The waymarked path signs at Forest Les Lagiers; Maison forestière de Joubelle; back the same way.": "Segnavia del sentiero segnato a Forest Les Lagiers; Maison forestière de Joubelle; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

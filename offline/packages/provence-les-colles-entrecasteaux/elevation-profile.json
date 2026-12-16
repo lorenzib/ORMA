@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-colles-entrecasteaux",
+  "distanceKm": 4.7,
+  "ascentM": 155,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 169
+    },
+    {
+      "km": 0.4,
+      "elev": 160
+    },
+    {
+      "km": 0.7,
+      "elev": 184
+    },
+    {
+      "km": 1.1,
+      "elev": 216
+    },
+    {
+      "km": 1.4,
+      "elev": 243
+    },
+    {
+      "km": 1.8,
+      "elev": 260
+    },
+    {
+      "km": 2.1,
+      "elev": 283
+    },
+    {
+      "km": 2.4,
+      "elev": 295
+    },
+    {
+      "km": 2.5,
+      "elev": 300
+    },
+    {
+      "km": 2.8,
+      "elev": 286
+    },
+    {
+      "km": 3.1,
+      "elev": 277
+    },
+    {
+      "km": 3.5,
+      "elev": 251
+    },
+    {
+      "km": 3.9,
+      "elev": 193
+    },
+    {
+      "km": 4.2,
+      "elev": 157
+    },
+    {
+      "km": 4.5,
+      "elev": 162
+    },
+    {
+      "km": 4.7,
+      "elev": 169
+    }
+  ]
+}

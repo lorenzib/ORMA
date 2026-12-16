@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-vallaccia-alpe-lince",
   "name": "Alpe Lincé from Vallaccia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:12.881Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:13:03.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 491129,
@@ -217,7 +217,7 @@
       "label": "Alpe Lincé from Vallaccia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 131898,
-      "sha256": "5e541e849c5ac00d1667bb682d02faa435ced88894eea1115bc50340ed902b1b"
+      "sha256": "275202c2c716e23672ba9216bc634d138a152387070220e8b1db7b43d60108fc"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Alpe Lincé from Vallaccia safety information",
       "url": "safety.json",
       "bytes": 1967,
-      "sha256": "d50c36ee4e34502c04d0ac14d57d270817298dc28e1cef7af64f83581ddeee89"
+      "sha256": "0797e8a9e75a8089a21b80692729261b1b74f79538d235a6e847cc5cc82cc1a5"
     }
   ]
 }

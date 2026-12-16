@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia",
+  "distanceKm": 3.1,
+  "ascentM": 174,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 599
+    },
+    {
+      "km": 0.2,
+      "elev": 585
+    },
+    {
+      "km": 0.5,
+      "elev": 567
+    },
+    {
+      "km": 0.7,
+      "elev": 545
+    },
+    {
+      "km": 1,
+      "elev": 486
+    },
+    {
+      "km": 1.2,
+      "elev": 474
+    },
+    {
+      "km": 1.4,
+      "elev": 448
+    },
+    {
+      "km": 1.5,
+      "elev": 422
+    },
+    {
+      "km": 1.6,
+      "elev": 431
+    },
+    {
+      "km": 1.8,
+      "elev": 467
+    },
+    {
+      "km": 2.2,
+      "elev": 498
+    },
+    {
+      "km": 2.3,
+      "elev": 526
+    },
+    {
+      "km": 2.5,
+      "elev": 552
+    },
+    {
+      "km": 2.8,
+      "elev": 582
+    },
+    {
+      "km": 3,
+      "elev": 592
+    },
+    {
+      "km": 3.1,
+      "elev": 599
+    }
+  ]
+}

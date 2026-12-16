@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paneveggio-malga-juribello",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 90,
+    "highestPointM": 1859,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.300102,
+    "lng": 11.763563,
+    "label": "The fourth hairpin of the road from Paneveggio up to the Passo Rolle, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start is at a hairpin of the SS50, the main road over the Passo Rolle: keep your dog on a short lead there.",
+    "Cows graze the Malga Juribello pasture in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Malga Juribello below the Pale di San Martino": "A Malga Juribello sotto le Pale di San Martino",
+    "The fourth hairpin of the road from Paneveggio up to the Passo Rolle, the published start": "Il quarto tornante della strada che sale da Paneveggio al Passo Rolle, la partenza indicata",
+    "The start is at a hairpin of the SS50, the main road over the Passo Rolle: keep your dog on a short lead there.": "La partenza è su un tornante della SS50, la strada principale del Passo Rolle: lì tieni il cane al guinzaglio corto.",
+    "Cows graze the Malga Juribello pasture in summer: keep your dog on a short lead near them.": "D’estate le mucche pascolano intorno a Malga Juribello: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

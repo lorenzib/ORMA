@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-urbano-culin",
   "name": "Culin from Urbano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:52.773Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:42:22.908Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 258663,
@@ -217,7 +217,7 @@
       "label": "Culin from Urbano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 51887,
-      "sha256": "f345273853420fb43731fee0b4975a18a0d606a8e00c1b99785750a16e613b87"
+      "sha256": "256ed5c09b1250233a6dd7198297420c8e25c38322b0bca1058f87accebd3af5"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Culin from Urbano safety information",
       "url": "safety.json",
       "bytes": 1622,
-      "sha256": "64aac0d3d3501ddebf66b84684ab8bae17de92cd8d7af6ab2ee33da536c2a352"
+      "sha256": "4cbb8833fad1472c5d945a75ed91b26b202fc49266fb6377be8840643a9e05ea"
     }
   ]
 }

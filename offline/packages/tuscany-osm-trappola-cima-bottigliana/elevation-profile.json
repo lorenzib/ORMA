@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-trappola-cima-bottigliana",
+  "distanceKm": 6.2,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 863
+    },
+    {
+      "km": 0.5,
+      "elev": 984
+    },
+    {
+      "km": 0.9,
+      "elev": 1054
+    },
+    {
+      "km": 1.4,
+      "elev": 1159
+    },
+    {
+      "km": 1.9,
+      "elev": 1243
+    },
+    {
+      "km": 2.4,
+      "elev": 1316
+    },
+    {
+      "km": 2.8,
+      "elev": 1415
+    },
+    {
+      "km": 3.1,
+      "elev": 1433
+    },
+    {
+      "km": 3.2,
+      "elev": 1426
+    },
+    {
+      "km": 3.7,
+      "elev": 1346
+    },
+    {
+      "km": 4.1,
+      "elev": 1252
+    },
+    {
+      "km": 4.6,
+      "elev": 1182
+    },
+    {
+      "km": 5.1,
+      "elev": 1068
+    },
+    {
+      "km": 5.6,
+      "elev": 1002
+    },
+    {
+      "km": 6,
+      "elev": 896
+    },
+    {
+      "km": 6.2,
+      "elev": 863
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-balma-chiesa-dei-santi-rocco-e-grato",
   "name": "Chiesa dei Santi Rocco e Grato from Balma",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:17.400Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:19:13.422Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 540923,
@@ -217,7 +217,7 @@
       "label": "Chiesa dei Santi Rocco e Grato from Balma routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 110773,
-      "sha256": "7aeb877298ef1b655171a5033667686cd878384cfa8fe79074d8497aed480a03"
+      "sha256": "cda65deb0aecc80755a70a245a19e5b539134c7e009f31d0d3f6205157af1b28"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa dei Santi Rocco e Grato from Balma safety information",
       "url": "safety.json",
       "bytes": 2023,
-      "sha256": "a063438eb9586488651b28a3c2b8dff5537df122ae699d8eda75644c7886b79c"
+      "sha256": "aa04250d42fe20fdc57240b97b744589cdcb915d273cf1dc457875f2f39d7a7b"
     }
   ]
 }

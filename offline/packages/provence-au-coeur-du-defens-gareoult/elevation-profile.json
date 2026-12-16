@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-au-coeur-du-defens-gareoult",
+  "distanceKm": 6.9,
+  "ascentM": 240,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 416
+    },
+    {
+      "km": 0.6,
+      "elev": 469
+    },
+    {
+      "km": 1.1,
+      "elev": 504
+    },
+    {
+      "km": 1.6,
+      "elev": 533
+    },
+    {
+      "km": 2.1,
+      "elev": 575
+    },
+    {
+      "km": 2.7,
+      "elev": 600
+    },
+    {
+      "km": 3.2,
+      "elev": 619
+    },
+    {
+      "km": 3.6,
+      "elev": 637
+    },
+    {
+      "km": 3.7,
+      "elev": 632
+    },
+    {
+      "km": 4.2,
+      "elev": 561
+    },
+    {
+      "km": 4.8,
+      "elev": 514
+    },
+    {
+      "km": 5.3,
+      "elev": 492
+    },
+    {
+      "km": 5.8,
+      "elev": 466
+    },
+    {
+      "km": 6.3,
+      "elev": 450
+    },
+    {
+      "km": 6.9,
+      "elev": 426
+    }
+  ]
+}

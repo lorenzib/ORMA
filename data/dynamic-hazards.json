@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-16T05:15:37.893Z",
+  "generatedAt": "2026-12-16T20:16:54.351Z",
   "hazards": [
     {
       "id": "avalanche-euregio:avalanche-3:at-07-26-01",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
@@ -57,7 +57,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-16T02:18:24.033Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "rauris-bucheben-steinalm-feldereralm"
@@ -89,7 +89,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -121,7 +121,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -153,7 +153,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-16T02:18:24.033Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "neukirchen-trattenbachtal-trattenbachalm",
@@ -187,7 +187,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -219,7 +219,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -253,7 +253,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -285,7 +285,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -311,15 +311,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Sur Tasna",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on top of a weakly bonded old snowpack in particular on steep shady slopes. Even single backcountry tourers or freeriders can release avalanches. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "Avalanches can in some cases be released in the old snowpack. Mostly they are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. In addition mostly small wind slabs will form as the day progresses. These are to be evaluated with care and prudence in steep terrain. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "8667155e-90c0-47d1-8a40-7c29cea43544",
-      "effectiveAt": "2026-12-15T16:00:00Z",
-      "expiresAt": "2026-12-16T16:00:00Z",
+      "identifier": "5b1e6a24-1ad8-45c6-8d8a-49ac1a364ee3",
+      "effectiveAt": "2026-12-16T16:00:00Z",
+      "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-scuol-ftan",
@@ -347,15 +347,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Val Suot",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The new snow and wind slabs of the last few days are lying on top of a weakly bonded old snowpack in particular on steep shady slopes. Even single backcountry tourers or freeriders can release avalanches. Mostly avalanches are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
+      "summary": "Avalanches can in some cases be released in the old snowpack. Mostly they are medium-sized. Remotely triggered avalanches are possible. Whumpfing sounds can indicate the danger. In addition mostly small wind slabs will form as the day progresses. These are to be evaluated with care and prudence in steep terrain. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger.",
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "9479e310-f4c1-403b-86f7-395c1fa437bc",
-      "effectiveAt": "2026-12-15T16:00:00Z",
-      "expiresAt": "2026-12-16T16:00:00Z",
+      "identifier": "e011af73-6e96-4c07-8e9f-997bda28d860",
+      "effectiveAt": "2026-12-16T16:00:00Z",
+      "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-vna-ramosch-via-veglia",
@@ -391,7 +391,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bramberg-smaragdweg-habachtal",
@@ -427,7 +427,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -459,7 +459,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -479,12 +479,12 @@
       "message": "An official moderate avalanches warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/4d2b8571-0370-4d82-90b3-a90b7aebe208",
-      "identifier": "2.49.0.0.250.0.FR.20261216060020.526028",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/f51dbcfc-80e4-490b-b49c-a56f372a60b1",
+      "identifier": "2.49.0.0.250.0.FR.20261216160026.075028",
       "effectiveAt": "2026-12-15T15:00:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -545,8 +545,8 @@
         "Boucle des Fournis from Saint-Eustache"
       ],
       "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-france:rain-flood:var",
@@ -558,12 +558,12 @@
       "message": "An official moderate rain-flood warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/92b430a1-cc27-448b-9ff3-755a192c38cf",
-      "identifier": "2.49.0.0.250.0.FR.20261216060019.008022",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/79814027-ebef-4f53-99f2-0f3a5e2d1173",
+      "identifier": "2.49.0.0.250.0.FR.20261216160023.406022",
       "effectiveAt": "2026-12-16T23:00:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -646,7 +646,10 @@
         "Mont Saint-Martin loop from the Chemin de Maure Vieil",
         "Chemin de la Chapelle loop from Gassin",
         "La Citadelle from the Parking du Puits d’Auzon, Vauvenargues"
-      ]
+      ],
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-garmisch-partenkirchen",
@@ -663,7 +666,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T05:09:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -672,8 +675,8 @@
         "From Unternogg to the Niederbleick and the Hohe Bleick"
       ],
       "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-miesbach",
@@ -690,7 +693,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T05:09:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -711,8 +714,8 @@
         "Riederstein chapel and the Galaun from Tegernsee"
       ],
       "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-germany:snowfall:kreis-und-stadt-rosenheim",
@@ -729,7 +732,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T08:04:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
@@ -740,8 +743,8 @@
         "The Bankerlweg bench path above Aschau im Chiemgau"
       ],
       "sourceStatus": "available",
-      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: HTTP 500",
-      "lastCheckedAt": "2026-12-13T11:16:42.885Z"
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-germany: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-france:thunderstorm:bouches-du-rh-ne",
@@ -753,12 +756,12 @@
       "message": "An official moderate thunderstorm warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/9258b307-38a2-4c00-9aa4-03e5990003b8",
-      "identifier": "2.49.0.0.250.0.FR.20261216060019.757023",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/007420e2-0331-4ed8-b38e-9fcaa7b134fe",
+      "identifier": "2.49.0.0.250.0.FR.20261216160024.783023",
       "effectiveAt": "2026-12-16T23:00:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-valmouriane-saint-remy",
@@ -799,7 +802,10 @@
         "Monts de Luminy loop from Luminy",
         "Calanque de Sormiou over the Col des Baumettes from Les Baumettes",
         "Tour of the Marseilleveyre massif from La Madrague-de-Montredon"
-      ]
+      ],
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     },
     {
       "id": "meteoalarm-france:thunderstorm:var",
@@ -811,12 +817,12 @@
       "message": "An official moderate thunderstorm warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-france",
       "sourceLabel": "MeteoAlarm France",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/9258b307-38a2-4c00-9aa4-03e5990003b8",
-      "identifier": "2.49.0.0.250.0.FR.20261216060019.757023",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/007420e2-0331-4ed8-b38e-9fcaa7b134fe",
+      "identifier": "2.49.0.0.250.0.FR.20261216160024.783023",
       "effectiveAt": "2026-12-16T23:00:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-16T05:15:37.893Z",
+      "lastSeenAt": "2026-12-16T20:16:54.351Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -899,7 +905,10 @@
         "Mont Saint-Martin loop from the Chemin de Maure Vieil",
         "Chemin de la Chapelle loop from Gassin",
         "La Citadelle from the Parking du Puits d’Auzon, Vauvenargues"
-      ]
+      ],
+      "sourceStatus": "available",
+      "sourceError": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-france: fetch failed",
+      "lastCheckedAt": "2026-12-16T14:16:58.900Z"
     }
   ]
 }

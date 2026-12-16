@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-passieu-les-sierres",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 244,
+    "highestPointM": 1198,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.802896,
+    "lng": 6.484029,
+    "label": "Le Passieu, Saint-Nicolas-la-Chapelle, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8030989,
+      "lng": 6.4841243,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8025199,
+      "lng": 6.4842034,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Sierres from Le Passieu": "Da Le Passieu a Les Sierres",
+    "Le Passieu, Saint-Nicolas-la-Chapelle, where the waymarked path starts": "Le Passieu, Saint-Nicolas-la-Chapelle, dove parte il sentiero segnato",
+    "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

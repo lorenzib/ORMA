@@ -1,0 +1,2406 @@
+[
+ {
+  "rel": 19465154,
+  "ref": null,
+  "osmName": "Les Fontainiers - Porte de la Forêt",
+  "from_": "Les Fontainiers",
+  "to": "Porte de la Forêt",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Folampelle",
+   "parking": true
+  },
+  "dest": {
+   "name": "Refuge des Fontainiers",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Fontainiers",
+    "it": null,
+    "kind": "place=locality",
+    "at": 63
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Embrun"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.52,
+  "km1": 1.26,
+  "up": 126,
+  "up1": 126,
+  "timeMin": 59,
+  "emin": 1600,
+  "emax": 1726,
+  "e0": 1600,
+  "e1": 1723,
+  "id": "hautes-alpes-folampelle-refuge-des-fontainiers",
+  "slug": "refuge-des-fontainiers-from-folampelle",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Folampelle – Refuge des Fontainiers (Embrun)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Embrun": {
+    "verdict": "village-only",
+    "en": "Commune d'Embrun, arrêté permanent n° 2021.179 (25 May 2021), art. 2 and 4: dogs on a lead in the town centre and at the Embrun lake, banned from its beaches and from swimming; art. 6: on a lead on public roads (“En centre-ville ainsi qu'au plan d'eau, les chiens doivent être tenus en laisse”).",
+    "it": "Comune di Embrun, arrêté permanent n° 2021.179 (25 maggio 2021), art. 2 e 4: cani al guinzaglio in centro e al lago (plan d'eau) di Embrun, vietati sulle spiagge e in acqua; art. 6: al guinzaglio sulle strade pubbliche (“En centre-ville ainsi qu'au plan d'eau, les chiens doivent être tenus en laisse”).",
+    "url": "https://www.ville-embrun.fr/sites/default/files/domaine/ville_embrun_fr/documents/arrete-municipal-divagation-chiens__64713.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14988532,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Landelière",
+   "parking": false
+  },
+  "dest": {
+   "name": "Garbet",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Nicolas-la-Chapelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.32,
+  "km1": 2.16,
+  "up": 347,
+  "up1": 331,
+  "timeMin": 143,
+  "emin": 893,
+  "emax": 1208,
+  "e0": 893,
+  "e1": 1208,
+  "id": "savoie-la-landeliere-garbet",
+  "slug": "garbet-from-la-landeliere",
+  "valley": "Beaufortain",
+  "area": "La Landelière – Garbet (Saint-Nicolas-la-Chapelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17406183,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Creux du Verney",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Suandaz",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Ravine",
+    "it": null,
+    "kind": "place=locality",
+    "at": 42
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Samoëns"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.85,
+  "km1": 1.43,
+  "up": 59,
+  "up1": 29,
+  "timeMin": 52,
+  "emin": 1202,
+  "emax": 1247,
+  "e0": 1241,
+  "e1": 1247,
+  "id": "haute-savoie-le-creux-du-verney-la-suandaz",
+  "slug": "la-suandaz-from-le-creux-du-verney",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Le Creux du Verney – La Suandaz (Samoëns)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18331087,
+  "ref": null,
+  "osmName": "Boucle de Plat Aiguille",
+  "from_": null,
+  "to": null,
+  "op": "Office de Tourisme de Serre-Ponçon",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lcn",
+  "loop": true,
+  "start": {
+   "name": "Pied de Chanchore",
+   "parking": true
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Plat Oreille",
+    "it": null,
+    "kind": "tourism=viewpoint",
+    "at": 360
+   },
+   {
+    "name": "Charamaille",
+    "it": null,
+    "kind": "place=locality",
+    "at": 792
+   },
+   {
+    "name": "L'abri partage",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 1062
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Source de Charamaille",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 74,
+  "lanePct": 12,
+  "mainm": 240,
+  "trackPct": 54,
+  "t2m": 3150,
+  "t3m": 0,
+  "communes": [
+   "Baratier"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 12.01,
+  "km1": 12.01,
+  "up": 707,
+  "up1": 707,
+  "timeMin": 316,
+  "emin": 850,
+  "emax": 1557,
+  "e0": 850,
+  "e1": 850,
+  "id": "hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille",
+  "slug": "boucle-de-plat-aiguille",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Pied de Chanchore (Baratier)",
+  "loopName": "Boucle de Plat Aiguille",
+  "checked": "15 Dec 2026",
+  "official": "operator",
+  "net": "lcn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Baratier": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.baratier.net/publications"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "nameEn": "Boucle de Plat Aiguille",
+  "nameIt": "Boucle de Plat Aiguille"
+ },
+ {
+  "rel": 14286798,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Grand Village",
+   "parking": false
+  },
+  "dest": {
+   "name": "Biorges",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 37,
+  "mainm": 0,
+  "trackPct": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Tours-en-Savoie",
+   "La Bâthie"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.89,
+  "km1": 1.95,
+  "up": 269,
+  "up1": 240,
+  "timeMin": 115,
+  "emin": 420,
+  "emax": 661,
+  "e0": 420,
+  "e1": 622,
+  "id": "savoie-le-grand-village-biorges",
+  "slug": "biorges-from-le-grand-village",
+  "valley": "Beaufortain",
+  "area": "Le Grand Village – Biorges (Tours-en-Savoie)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Tours-en-Savoie": {
+    "verdict": "village-only",
+    "en": "Commune de Tours-en-Savoie, arrêté permanent n° 2022-038 of 11 April 2022, art. 3: dogs on a lead on public roads (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”).",
+    "it": "Comune di Tours-en-Savoie, ordinanza permanente n. 2022-038 dell'11 aprile 2022, art. 3: cani al guinzaglio sulla via pubblica (“tout propriétaire (ou responsable) se promenant avec un chien doit le tenir en laisse sur la voie publique”).",
+    "url": "https://www.toursensavoie.fr/wp-content/uploads/2022/09/ARRETE-PERMANENT-2022-038-INTERDISANT-LA-DIVAGATION-DES-CHIENS.pdf"
+   },
+   "La Bâthie": {
+    "verdict": "village-only",
+    "en": "Commune de La Bâthie, arrêté municipal n° 73/2025 (25 August 2025), art. 5: dogs and other pets banned from the playground next to the nursery school (“Est également interdite l'entrée des animaux domestiques”).",
+    "it": "Comune di La Bâthie, arrêté municipal n° 73/2025 (25 agosto 2025), art. 5: cani e altri animali domestici vietati nell'area giochi accanto alla scuola materna (“Est également interdite l'entrée des animaux domestiques”).",
+    "url": "https://labathie.fr/site/wp-content/uploads/2025/08/Arrete-N%C2%B073_2025-Reglement-interieur-aire-de-jeux.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 12088779,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Au Lion",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Loza",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Au Planay",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 152
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 11,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1760,
+  "t3m": 0,
+  "communes": [
+   "Valmeinier"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.52,
+  "km1": 1.76,
+  "up": 322,
+  "up1": 322,
+  "timeMin": 129,
+  "emin": 1776,
+  "emax": 2098,
+  "e0": 1776,
+  "e1": 2098,
+  "id": "savoie-au-lion-la-loza",
+  "slug": "la-loza-from-au-lion",
+  "valley": "Maurienne",
+  "area": "Au Lion – La Loza (Valmeinier)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Valmeinier": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.valmeinier.fr/bulletin-municipal/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13615002,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Bottieres",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Chavonnerie",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pancrace"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.77,
+  "km1": 1.39,
+  "up": 222,
+  "up1": 222,
+  "timeMin": 92,
+  "emin": 1271,
+  "emax": 1493,
+  "e0": 1271,
+  "e1": 1493,
+  "id": "savoie-les-bottieres-la-chavonnerie",
+  "slug": "la-chavonnerie-from-les-bottieres",
+  "valley": "Maurienne",
+  "area": "Les Bottieres – La Chavonnerie (Saint-Pancrace)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Pancrace": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-saint-pancrace73.fr/fr/il4-mairie,st,pancrace_p135-vivre-ensemble.aspx"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17432146,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Perret",
+   "parking": false
+  },
+  "dest": {
+   "name": "Balme Dessous",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Faix",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 16
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 36,
+  "mainm": 0,
+  "trackPct": 64,
+  "t2m": 910,
+  "t3m": 0,
+  "communes": [
+   "Sixt-Fer-à-Cheval"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.67,
+  "km1": 1.33,
+  "up": 73,
+  "up1": 44,
+  "timeMin": 52,
+  "emin": 736,
+  "emax": 773,
+  "e0": 736,
+  "e1": 751,
+  "id": "haute-savoie-le-perret-balme-dessous",
+  "slug": "balme-dessous-from-le-perret",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Le Perret – Balme Dessous (Sixt-Fer-à-Cheval)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Sixt-Fer-à-Cheval": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-sixtferacheval.fr/les-conseils-municipaux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14755492,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Fracette",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Tournette",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 16,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pierre-d'Entremont"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.38,
+  "km1": 1.19,
+  "up": 257,
+  "up1": 257,
+  "timeMin": 100,
+  "emin": 723,
+  "emax": 981,
+  "e0": 723,
+  "e1": 981,
+  "id": "savoie-la-fracette-la-tournette",
+  "slug": "la-tournette-from-la-fracette",
+  "valley": "Chambéry – Bauges",
+  "area": "La Fracette – La Tournette (Saint-Pierre-d'Entremont)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Pierre-d'Entremont": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17569581,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Paris",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chapelle Saint-Michel",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 84,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Étienne-de-Crossey"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.27,
+  "km1": 1.64,
+  "up": 233,
+  "up1": 137,
+  "timeMin": 99,
+  "emin": 512,
+  "emax": 649,
+  "e0": 512,
+  "e1": 547,
+  "id": "isere-le-paris-chapelle-saint-michel",
+  "slug": "chapelle-saint-michel-from-le-paris",
+  "valley": "Chartreuse",
+  "area": "Le Paris – Chapelle Saint-Michel (Saint-Étienne-de-Crossey)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Étienne-de-Crossey": {
+    "verdict": "village-only",
+    "en": "Commune de Saint-Étienne-de-Crossey, arrêté de police n° 2016-261: dogs banned from the town-hall park (“interdire l'accès aux chiens dans le parc de la mairie”).",
+    "it": "Comune di Saint-Étienne-de-Crossey, arrêté de police n° 2016-261: cani vietati nel parco del municipio (“interdire l'accès aux chiens dans le parc de la mairie”).",
+    "url": "https://www.st-etienne-de-crossey.fr/vie-pratique/bien-vivre-ensemble/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18326348,
+  "ref": null,
+  "osmName": "Boucle de la Cabane de l'Aiguille",
+  "from_": null,
+  "to": null,
+  "op": "Office de Tourisme de Serre-Ponçon",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lcn",
+  "loop": true,
+  "start": {
+   "name": "Folampelle",
+   "parking": true
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Refuge des Fontainiers",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 56
+   },
+   {
+    "name": "Les Fontainiers",
+    "it": null,
+    "kind": "place=locality",
+    "at": 56
+   },
+   {
+    "name": "Refuge de Pré Clos",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 304
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 91,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 70,
+  "t2m": 980,
+  "t3m": 0,
+  "communes": [
+   "Embrun"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.58,
+  "km1": 5.58,
+  "up": 389,
+  "up1": 389,
+  "timeMin": 166,
+  "emin": 1613,
+  "emax": 2009,
+  "e0": 1613,
+  "e1": 1613,
+  "id": "hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille",
+  "slug": "boucle-de-la-cabane-de-l-aiguille",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Folampelle (Embrun)",
+  "loopName": "Boucle de la Cabane de l'Aiguille",
+  "checked": "15 Dec 2026",
+  "official": "operator",
+  "net": "lcn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Embrun": {
+    "verdict": "village-only",
+    "en": "Commune d'Embrun, arrêté permanent n° 2021.179 (25 May 2021), art. 2 and 4: dogs on a lead in the town centre and at the Embrun lake, banned from its beaches and from swimming; art. 6: on a lead on public roads (“En centre-ville ainsi qu'au plan d'eau, les chiens doivent être tenus en laisse”).",
+    "it": "Comune di Embrun, arrêté permanent n° 2021.179 (25 maggio 2021), art. 2 e 4: cani al guinzaglio in centro e al lago (plan d'eau) di Embrun, vietati sulle spiagge e in acqua; art. 6: al guinzaglio sulle strade pubbliche (“En centre-ville ainsi qu'au plan d'eau, les chiens doivent être tenus en laisse”).",
+    "url": "https://www.ville-embrun.fr/sites/default/files/domaine/ville_embrun_fr/documents/arrete-municipal-divagation-chiens__64713.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "nameEn": "Boucle de la Cabane de l'Aiguille",
+  "nameIt": "Boucle de la Cabane de l'Aiguille",
+  "shape": "lollipop"
+ },
+ {
+  "rel": 14236439,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Grandes Mortines",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Stallets",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine",
+   "Saint-Nicolas-la-Chapelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.01,
+  "km1": 2.0,
+  "up": 146,
+  "up1": 135,
+  "timeMin": 84,
+  "emin": 1602,
+  "emax": 1726,
+  "e0": 1602,
+  "e1": 1718,
+  "id": "savoie-les-grandes-mortines-les-stallets",
+  "slug": "les-stallets-from-les-grandes-mortines",
+  "valley": "Beaufortain",
+  "area": "Les Grandes Mortines – Les Stallets (Ugine)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   },
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17434105,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Mont",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Achenives",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Cret",
+    "it": null,
+    "kind": "place=locality",
+    "at": 58
+   },
+   {
+    "name": "La Charrière",
+    "it": null,
+    "kind": "place=locality",
+    "at": 70
+   },
+   {
+    "name": "Lachat",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 84
+   },
+   {
+    "name": "Creux Mouraz",
+    "it": null,
+    "kind": "place=locality",
+    "at": 132
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Sixt-Fer-à-Cheval"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.49,
+  "km1": 1.75,
+  "up": 256,
+  "up1": 256,
+  "timeMin": 108,
+  "emin": 978,
+  "emax": 1241,
+  "e0": 978,
+  "e1": 1241,
+  "id": "haute-savoie-le-mont-les-achenives",
+  "slug": "les-achenives-from-le-mont",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Le Mont – Les Achenives (Sixt-Fer-à-Cheval)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Sixt-Fer-à-Cheval": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-sixtferacheval.fr/les-conseils-municipaux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19541489,
+  "ref": "19bis",
+  "osmName": "Lac de la Portette",
+  "from_": "Hôtel Alberta",
+  "to": null,
+  "op": null,
+  "off": "board page",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Val Thorens",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Lac des Grenouilles",
+    "it": null,
+    "kind": "natural=water",
+    "at": 54
+   },
+   {
+    "name": "Lac de la Portette",
+    "it": null,
+    "kind": "natural=water",
+    "at": 243
+   },
+   {
+    "name": "Lac de Thorens",
+    "it": null,
+    "kind": "natural=water",
+    "at": 432
+   },
+   {
+    "name": "La Combe de Thorens",
+    "it": null,
+    "kind": "place=locality",
+    "at": 486
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Les Belleville"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc national de la Vanoise (aire d'adhésion)"
+  ],
+  "overlap": 15,
+  "why": [],
+  "km": 7.52,
+  "km1": 7.52,
+  "up": 302,
+  "up1": 302,
+  "timeMin": 161,
+  "emin": 2315,
+  "emax": 2620,
+  "e0": 2323,
+  "e1": 2323,
+  "id": "savoie-val-thorens-lac-de-la-portette",
+  "slug": "lac-de-la-portette",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Val Thorens (Les Belleville)",
+  "loopName": "Lac de la Portette",
+  "checked": "15 Dec 2026",
+  "official": "board page",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Les Belleville": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://datahall.mydigilor.fr/web/#/documents/47"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "nameEn": "Lac de la Portette",
+  "nameIt": "Lac de la Portette"
+ },
+ {
+  "rel": 14981538,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Flumet d'Aval",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Sierres",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Coquet",
+    "it": null,
+    "kind": "place=locality",
+    "at": 8
+   },
+   {
+    "name": "Les Voueûlles",
+    "it": null,
+    "kind": "place=locality",
+    "at": 32
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Nicolas-la-Chapelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.55,
+  "km1": 2.27,
+  "up": 297,
+  "up1": 272,
+  "timeMin": 129,
+  "emin": 943,
+  "emax": 1190,
+  "e0": 943,
+  "e1": 1180,
+  "id": "savoie-flumet-d-aval-les-sierres",
+  "slug": "les-sierres-from-flumet-d-aval",
+  "valley": "Beaufortain",
+  "area": "Flumet d'Aval – Les Sierres (Saint-Nicolas-la-Chapelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17431576,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Aires Places",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chalet de Roux",
+   "kind": "building",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 34,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 1535,
+  "t3m": 0,
+  "communes": [
+   "Samoëns"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 9,
+  "why": [],
+  "km": 4.56,
+  "km1": 2.28,
+  "up": 427,
+  "up1": 427,
+  "timeMin": 171,
+  "emin": 900,
+  "emax": 1327,
+  "e0": 900,
+  "e1": 1327,
+  "id": "haute-savoie-les-aires-places-chalet-de-roux",
+  "slug": "chalet-de-roux-from-les-aires-places",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Les Aires Places – Chalet de Roux (Samoëns)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18015728,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "L'Arselle",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lac Achard",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Pont Astragale",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 98,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2015,
+  "t3m": 0,
+  "communes": [
+   "Chamrousse"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.24,
+  "km1": 2.12,
+  "up": 266,
+  "up1": 266,
+  "timeMin": 117,
+  "emin": 1649,
+  "emax": 1925,
+  "e0": 1649,
+  "e1": 1919,
+  "id": "isere-l-arselle-lac-achard",
+  "slug": "lac-achard-from-l-arselle",
+  "valley": "Grenoble – Belledonne",
+  "area": "L'Arselle – Lac Achard (Chamrousse)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Chamrousse": {
+    "verdict": "lead",
+    "en": "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "it": "Comune di Chamrousse, arrêté du maire n° 23-069 (21 giugno 2023), art. 4: cani al guinzaglio nell'area naturale della torbiera dell'Arselle e del Lac Achard e sui suoi sentieri, e divieto di bagno per i cani nel lago (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "url": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [
+   {
+    "name": "Tourbière de l'Arselle",
+    "en": "Isère Département open data (ENS ouverts au public, Apidae) gives the dog condition for Tourbière de l'Arselle: \"Chiens en laisse uniquement\".",
+    "it": "Gli open data del Dipartimento dell'Isère (ENS ouverts au public, Apidae) indicano per Tourbière de l'Arselle la condizione per i cani: \"Chiens en laisse uniquement\".",
+    "url": "https://www.data.gouv.fr/datasets/62a289fa33fdc2bde0364d8a"
+   }
+  ],
+  "ensNames": [
+   "Tourbière de l'Arselle"
+  ],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13615046,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Rochette",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Chavonnerie",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 135,
+  "trackPct": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Fontcouverte-la-Toussuire",
+   "Saint-Pancrace"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.89,
+  "km1": 1.45,
+  "up": 94,
+  "up1": 54,
+  "timeMin": 58,
+  "emin": 1486,
+  "emax": 1534,
+  "e0": 1491,
+  "e1": 1497,
+  "id": "savoie-la-rochette-la-chavonnerie",
+  "slug": "la-chavonnerie-from-la-rochette",
+  "valley": "Maurienne",
+  "area": "La Rochette – La Chavonnerie (Fontcouverte-la-Toussuire)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Fontcouverte-la-Toussuire": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Saint-Pancrace": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-saint-pancrace73.fr/fr/il4-mairie,st,pancrace_p135-vivre-ensemble.aspx"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14755931,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "L'Avalanche",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Bandets",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "lanePct": 24,
+  "mainm": 0,
+  "trackPct": 76,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pierre-d'Entremont"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.61,
+  "km1": 1.3,
+  "up": 104,
+  "up1": 89,
+  "timeMin": 56,
+  "emin": 788,
+  "emax": 866,
+  "e0": 788,
+  "e1": 864,
+  "id": "savoie-l-avalanche-les-bandets",
+  "slug": "les-bandets-from-l-avalanche",
+  "valley": "Chartreuse",
+  "area": "L'Avalanche – Les Bandets (Saint-Pierre-d'Entremont)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Pierre-d'Entremont": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14981536,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Passieu",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Sierres",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chapelle du Passieu",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 0
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 82,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Nicolas-la-Chapelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.79,
+  "km1": 1.4,
+  "up": 244,
+  "up1": 203,
+  "timeMin": 99,
+  "emin": 1025,
+  "emax": 1191,
+  "e0": 1025,
+  "e1": 1177,
+  "id": "savoie-le-passieu-les-sierres",
+  "slug": "les-sierres-from-le-passieu",
+  "valley": "Beaufortain",
+  "area": "Le Passieu – Les Sierres (Saint-Nicolas-la-Chapelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14512840,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Roche Béranger",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de la Balme",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Lac des Vallons",
+    "it": null,
+    "kind": "natural=water",
+    "at": 164
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 6,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 76,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Chamrousse"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.35,
+  "km1": 2.17,
+  "up": 100,
+  "up1": 76,
+  "timeMin": 81,
+  "emin": 1778,
+  "emax": 1845,
+  "e0": 1780,
+  "e1": 1832,
+  "id": "isere-roche-beranger-col-de-la-balme",
+  "slug": "col-de-la-balme-from-roche-beranger",
+  "valley": "Grenoble – Belledonne",
+  "area": "Roche Béranger – Col de la Balme (Chamrousse)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Chamrousse": {
+    "verdict": "area-not-entered",
+    "en": "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "it": "Comune di Chamrousse, arrêté du maire n° 23-069 (21 giugno 2023), art. 4: cani al guinzaglio nell'area naturale della torbiera dell'Arselle e del Lac Achard e sui suoi sentieri, e divieto di bagno per i cani nel lago (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "url": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17380616,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Nanchard",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Glières",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sous les Frasses",
+    "it": null,
+    "kind": "place=locality",
+    "at": 38
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 45,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 56,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Nicolas-la-Chapelle",
+   "La Giettaz"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.04,
+  "km1": 1.52,
+  "up": 50,
+  "up1": 38,
+  "timeMin": 54,
+  "emin": 981,
+  "emax": 1020,
+  "e0": 987,
+  "e1": 1020,
+  "id": "savoie-nanchard-les-glieres",
+  "slug": "les-glieres-from-nanchard",
+  "valley": "Beaufortain",
+  "area": "Nanchard – Les Glières (Saint-Nicolas-la-Chapelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   },
+   "La Giettaz": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17408120,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Communal du Col",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chalets de Mapellet",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 50,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Verchaix",
+   "Samoëns"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.05,
+  "km1": 1.52,
+  "up": 60,
+  "up1": 47,
+  "timeMin": 55,
+  "emin": 1690,
+  "emax": 1740,
+  "e0": 1703,
+  "e1": 1731,
+  "id": "haute-savoie-communal-du-col-chalets-de-mapellet",
+  "slug": "chalets-de-mapellet-from-communal-du-col",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Communal du Col – Chalets de Mapellet (Verchaix)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Verchaix": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairie-verchaix.fr/verchaix-au-quotidien/informations-diverses-bruit-divagation-des-chiens-brulage/"
+   },
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14981537,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Avenières",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Sierres",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cretier",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 60
+   },
+   {
+    "name": "La Mouille (La Moille)",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 70
+   },
+   {
+    "name": "L'Envers - L'Enviére",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 86
+   },
+   {
+    "name": "Le Zet",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 98
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Nicolas-la-Chapelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.92,
+  "km1": 2.46,
+  "up": 351,
+  "up1": 0,
+  "timeMin": 149,
+  "emin": 1184,
+  "emax": 1536,
+  "e0": 1535,
+  "e1": 1184,
+  "id": "savoie-les-avenieres-les-sierres",
+  "slug": "les-sierres-from-les-avenieres",
+  "valley": "Beaufortain",
+  "area": "Les Avenières – Les Sierres (Saint-Nicolas-la-Chapelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Nicolas-la-Chapelle": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+    "it": "Comune di Saint-Nicolas-la-Chapelle, il suo notiziario (Lettre d'information communale n. 1, luglio 2026): i cani vanno tenuti al guinzaglio, dopo una nota sugli spazi pubblici e i sentieri del comune (“les chiens doivent être tenus en laisse”); nessuna ordinanza citata.",
+    "url": "https://www.mairie-saintnicolaslachapelle.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17406173,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Grangiat",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chapelle de Chantemerle",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Samoëns"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.7,
+  "km1": 1.85,
+  "up": 306,
+  "up1": 286,
+  "timeMin": 126,
+  "emin": 841,
+  "emax": 1128,
+  "e0": 841,
+  "e1": 1112,
+  "id": "haute-savoie-la-grangiat-chapelle-de-chantemerle",
+  "slug": "chapelle-de-chantemerle-from-la-grangiat",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "La Grangiat – Chapelle de Chantemerle (Samoëns)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17406181,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Marllys",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Rutines",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 91,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Samoëns"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.5,
+  "km1": 1.75,
+  "up": 200,
+  "up1": 200,
+  "timeMin": 90,
+  "emin": 1179,
+  "emax": 1379,
+  "e0": 1179,
+  "e1": 1379,
+  "id": "haute-savoie-les-marllys-les-rutines",
+  "slug": "les-rutines-from-les-marllys",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Les Marllys – Les Rutines (Samoëns)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Samoëns": {
+    "verdict": "village-only",
+    "en": "Commune de Samoëns, arrêté n° 253/2025 (15 July 2025), art. 4.1: dogs on a lead throughout the Lac aux Dames leisure area, banned from play areas, and no swimming for dogs in the lakes (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "it": "Comune di Samoëns, arrêté n° 253/2025 (15 luglio 2025), art. 4.1: cani al guinzaglio in tutta la base di svago del Lac aux Dames, vietati nelle aree giochi, e divieto di bagno per i cani nei laghi (art. 4.4) (“peuvent être promenés sur l'entièreté de la base de loisirs, sous condition d'être tenus en laisse”).",
+    "url": "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14512581,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Seiglières",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chamrousse 1400",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cabane A. Bonnet",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 44
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 96,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 92,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Martin-d'Uriage",
+   "Chamrousse"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.98,
+  "km1": 2.49,
+  "up": 320,
+  "up1": 320,
+  "timeMin": 140,
+  "emin": 1075,
+  "emax": 1404,
+  "e0": 1075,
+  "e1": 1404,
+  "id": "isere-les-seiglieres-chamrousse-1400",
+  "slug": "chamrousse-1400-from-les-seiglieres",
+  "valley": "Grenoble – Belledonne",
+  "area": "Les Seiglières – Chamrousse 1400 (Saint-Martin-d'Uriage)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Martin-d'Uriage": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairie.saintmartinduriage.fr/connaitre-ma-mairie/publications/actes-reglementaires-delib/"
+   },
+   "Chamrousse": {
+    "verdict": "area-not-entered",
+    "en": "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "it": "Comune di Chamrousse, arrêté du maire n° 23-069 (21 giugno 2023), art. 4: cani al guinzaglio nell'area naturale della torbiera dell'Arselle e del Lac Achard e sui suoi sentieri, e divieto di bagno per i cani nel lago (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+    "url": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14758295,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Au Nan",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Reys",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Préversin",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 48
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 58,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 80,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Pierre-d'Entremont"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.16,
+  "km1": 3.08,
+  "up": 256,
+  "up1": 256,
+  "timeMin": 133,
+  "emin": 682,
+  "emax": 938,
+  "e0": 682,
+  "e1": 938,
+  "id": "isere-au-nan-les-reys",
+  "slug": "les-reys-from-au-nan",
+  "valley": "Chambéry – Bauges",
+  "area": "Au Nan – Les Reys (Saint-Pierre-d'Entremont)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Pierre-d'Entremont": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17878408,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lignières",
+   "parking": false
+  },
+  "dest": {
+   "name": "Morat",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 1,
+  "lanePct": 36,
+  "mainm": 0,
+  "trackPct": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Glières-Val-de-Borne"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 4,
+  "why": [],
+  "km": 4.27,
+  "km1": 2.13,
+  "up": 218,
+  "up1": 138,
+  "timeMin": 102,
+  "emin": 737,
+  "emax": 837,
+  "e0": 755,
+  "e1": 807,
+  "id": "haute-savoie-lignieres-morat",
+  "slug": "morat-from-lignieres",
+  "valley": "Aravis – Annecy",
+  "area": "Lignières – Morat (Glières-Val-de-Borne)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Glières-Val-de-Borne": {
+    "verdict": "area-not-entered",
+    "en": "Commune de Glières-Val-de-Borne, arrêté municipal permanent n° 2025-110 (12 June 2025), art. 1–2: dogs banned, even on a lead, on the whole Sosay alpine pasture (Plateau de Cenise sector) every year from 1 June to 30 September, except herd and rescue dogs (“La présence de chiens, même tenus en laisse, est strictement interdite sur l'ensemble de l'alpage de Sosay”).",
+    "it": "Comune di Glières-Val-de-Borne, arrêté municipal permanent n° 2025-110 (12 giugno 2025), art. 1–2: cani vietati, anche al guinzaglio, su tutto l'alpeggio di Sosay (settore del Plateau de Cenise) ogni anno dal 1° giugno al 30 settembre, salvo cani da pastore e da soccorso (“La présence de chiens, même tenus en laisse, est strictement interdite sur l'ensemble de l'alpage de Sosay”).",
+    "url": "https://www.mairie-glieresvaldeborne.fr/IMG/pdf/2025-110_arrete_perm_interdictions_chiens_sosay-2.pdf"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ }
+]

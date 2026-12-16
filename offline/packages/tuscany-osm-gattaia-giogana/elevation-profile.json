@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-gattaia-giogana",
+  "distanceKm": 13.4,
+  "ascentM": 540,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 368
+    },
+    {
+      "km": 1,
+      "elev": 443
+    },
+    {
+      "km": 2,
+      "elev": 522
+    },
+    {
+      "km": 3.1,
+      "elev": 570
+    },
+    {
+      "km": 4.1,
+      "elev": 618
+    },
+    {
+      "km": 5.1,
+      "elev": 698
+    },
+    {
+      "km": 6.1,
+      "elev": 867
+    },
+    {
+      "km": 6.6,
+      "elev": 890
+    },
+    {
+      "km": 7,
+      "elev": 876
+    },
+    {
+      "km": 8,
+      "elev": 738
+    },
+    {
+      "km": 9,
+      "elev": 661
+    },
+    {
+      "km": 10,
+      "elev": 583
+    },
+    {
+      "km": 11,
+      "elev": 538
+    },
+    {
+      "km": 12,
+      "elev": 482
+    },
+    {
+      "km": 13.1,
+      "elev": 397
+    },
+    {
+      "km": 13.4,
+      "elev": 368
+    }
+  ]
+}

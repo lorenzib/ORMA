@@ -1,10 +1,15 @@
-// The iPhone app's Explore screen: one "Where" button for Country, Region and
-// Valley that opens a sheet, and the season's chips. The header, the tab bar
-// and the Trails list are the website's own (owner, 6 Dec: the app matches the
-// website). scripts/build-app.js adds this script to the app's index.html and
-// browse-trails.html only; the website never loads it. The pickers are the
-// page's own elements, moved, so their handlers keep working. The look is in
-// app-shell.css under .app-where.
+// The Explore screen on a phone, in the iPhone app and on the phone website
+// (owner, 16 Dec 2026: the phone website has the app's Explore): one "Where"
+// button for Country, Region and Valley that opens a sheet, the season's
+// chips, and the page's own search in the header. The header, the tab bar and
+// the Trails list are the website's own (owner, 6 Dec: the app matches the
+// website). index.html loads this script; scripts/build-app.js adds it to the
+// app's copy as well, and it runs once. In the app it always applies. On the
+// website it applies while the phone layout is on (body.mhome-active,
+// homepage-mobile.js) and is undone on a wider screen. The pickers and the
+// search are the page's own elements, moved, so their handlers keep working.
+// The look is in app-shell.css under .app-where, and in homepage-editorial.css
+// for the phone website.
 (function(){
   if(window.__ormaAppScreens) return;
   window.__ormaAppScreens = true;
@@ -122,41 +127,79 @@
     return row;
   }
 
-  // Deferred from the head, this runs before the pages' own deferred scripts
-  // (seasonal-chips.js, the catalogue), so it waits for them.
-  function start(){
-    if(page === 'explore'){
-      document.body.classList.add('app-explore-hub');
-      const pickers = document.getElementById('liAreaPickers');
+  const inApp = document.documentElement.classList.contains('orma-app');
+  const wanted = () => inApp || document.body.classList.contains('mhome-active');
+  let on = false;
+  let pickers = null;
+  let row = null;
+  let search = null;
+  let searchHome = null;
+  let searchNext = null;
+  let pill = null;
+  let ownPlaceholder = null;
+  let ownPlaceholderKey = '';
+  let searchWatch = null;
+  let measured = false;
+
+  // One search on Explore (owner, 6 Dec): the page's own walk-and-place
+  // search takes the header pill's place, so it keeps its suggestions and
+  // stays on this screen instead of opening the website's Trails list.
+  function intoHeader(){
+    const found = document.querySelector('.topnav > .topbar-search');
+    if(!search || !found) return false;
+    pill = found;
+    search.classList.add('app-header-search');
+    const input = search.querySelector('input');
+    if(input){
+      if(ownPlaceholder === null){
+        ownPlaceholder = input.placeholder;
+        ownPlaceholderKey = input.dataset.i18nPh || '';
+      }
+      input.placeholder = tk('topbar.search.ph', 'Search trails');
+      // i18n.js writes the hint again whenever it applies the language.
+      if(ownPlaceholderKey) input.dataset.i18nPh = 'topbar.search.ph';
+    }
+    pill.replaceWith(search);
+    document.body.classList.add('app-search-in-header');
+    return true;
+  }
+
+  function apply(){
+    if(on) return;
+    on = true;
+    document.body.classList.add('app-explore-hub');
+    if(!pickers){
+      pickers = document.getElementById('liAreaPickers');
       if(pickers){
-        const row = document.createElement('div');
+        row = document.createElement('div');
         row.className = 'app-where-row';
         pickers.parentNode.insertBefore(row, pickers);
         row.appendChild(whereControl(pickers, ['liCountrySelect', 'liRegionSelect', 'liValleySelect'].map(id => document.getElementById(id))));
         const chips = seasonChips();
         if(chips) row.appendChild(chips);
       }
-      // One search on Explore (owner, 6 Dec): the page's own walk-and-place
-      // search takes the header pill's place, so it keeps its suggestions and
-      // stays on this screen instead of opening the website's Trails list.
-      const search = toolbar && toolbar.querySelector('.li-search');
-      const intoHeader = () => {
-        const pill = document.querySelector('.topnav > .topbar-search');
-        if(!search || !pill) return false;
-        search.classList.add('app-header-search');
-        const input = search.querySelector('input');
-        if(input) input.placeholder = tk('topbar.search.ph', 'Search trails');
-        pill.replaceWith(search);
-        document.body.classList.add('app-search-in-header');
-        return true;
-      };
-      if(search && !intoHeader()){
-        const watch = new MutationObserver(() => { if(intoHeader()) watch.disconnect(); });
-        watch.observe(document.body, { childList:true, subtree:true });
-      }
-      // homepage-mobile.js places the map under the toolbar by measuring it on
-      // resize; the toolbar's height just changed, and changes again as the
-      // greeting and the location note come and go.
+    } else if(row){
+      row.hidden = false;
+      const panel = document.querySelector('#appWhereSheet .app-sheet-panel');
+      if(panel) panel.appendChild(pickers);
+    }
+    if(!search){
+      search = toolbar.querySelector('.li-search');
+      if(search){ searchHome = search.parentNode; searchNext = search.nextSibling; }
+    }
+    if(search && !intoHeader() && !searchWatch){
+      searchWatch = new MutationObserver(() => {
+        if(!on || !intoHeader()) return;
+        searchWatch.disconnect();
+        searchWatch = null;
+      });
+      searchWatch.observe(document.body, { childList:true, subtree:true });
+    }
+    // homepage-mobile.js places the map under the toolbar by measuring it on
+    // resize; the toolbar's height just changed, and changes again as the
+    // greeting and the location note come and go.
+    if(!measured){
+      measured = true;
       let height = 0;
       const remeasure = () => {
         if(toolbar.offsetHeight === height) return;
@@ -166,8 +209,40 @@
       if(typeof ResizeObserver === 'function') new ResizeObserver(remeasure).observe(toolbar);
       remeasure();
     }
-
   }
+
+  // A wider screen on the website: the pickers and the search go back where
+  // the page had them.
+  function undo(){
+    if(!on) return;
+    on = false;
+    document.body.classList.remove('app-explore-hub', 'app-search-in-header', 'app-sheet-open');
+    if(searchWatch){ searchWatch.disconnect(); searchWatch = null; }
+    const sheet = document.getElementById('appWhereSheet');
+    if(sheet) sheet.hidden = true;
+    if(row && pickers){
+      row.parentNode.insertBefore(pickers, row.nextSibling);
+      row.hidden = true;
+    }
+    if(search && search.classList.contains('app-header-search')){
+      search.classList.remove('app-header-search');
+      const input = search.querySelector('input');
+      if(input && ownPlaceholder !== null){
+        input.placeholder = ownPlaceholder;
+        if(ownPlaceholderKey) input.dataset.i18nPh = ownPlaceholderKey;
+      }
+      if(pill) search.parentNode.insertBefore(pill, search);
+      if(searchHome) searchHome.insertBefore(search, searchNext && searchNext.parentNode === searchHome ? searchNext : null);
+    }
+  }
+
+  // Deferred, this runs before the pages' own deferred scripts
+  // (seasonal-chips.js, the catalogue), so it waits for them.
+  function start(){
+    if(wanted()) apply();
+    else undo();
+  }
+  if(!inApp) window.addEventListener('dolopaws-mobile-layout-change', start);
   // A deferred script runs while readyState is already "interactive", before
   // DOMContentLoaded, so only a finished page starts at once.
   if(document.readyState === 'complete') start();

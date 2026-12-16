@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fassa-sat-e579-paradores",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 221,
+    "highestPointM": 1672,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.447754,
+    "lng": 11.691522,
+    "label": "The hamlet of Ronch above the Val di Fassa, where SAT path 579 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4504086,
+      "lng": 11.6925152,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.450265,
+      "lng": 11.6933282,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.454006,
+      "lng": 11.6924321,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first and last stretch follows the Strada de Cuch past the houses of Ronch: keep your dog on a short lead there.",
+    "Forestry and farm vehicles may use the track: keep your dog close and step aside when one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "SAT path 579 from Ronch to Paradores and the Val de Udai": "Il sentiero SAT 579 da Ronch a Paradores e alla Val de Udai",
+    "The hamlet of Ronch above the Val di Fassa, where SAT path 579 begins": "La frazione di Ronch sopra la Val di Fassa, dove inizia il sentiero SAT 579",
+    "The first and last stretch follows the Strada de Cuch past the houses of Ronch: keep your dog on a short lead there.": "Il primo e l’ultimo tratto seguono la Strada de Cuch tra le case di Ronch: lì tieni il cane al guinzaglio corto.",
+    "Forestry and farm vehicles may use the track: keep your dog close and step aside when one comes.": "Sulla strada forestale possono passare mezzi forestali e agricoli: tieni il cane vicino e fatti da parte quando ne arriva uno."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-calceranica-100-scalini",
+  "distanceKm": 1.7,
+  "ascentM": 119,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 467
+    },
+    {
+      "km": 0.1,
+      "elev": 501
+    },
+    {
+      "km": 0.3,
+      "elev": 496
+    },
+    {
+      "km": 0.4,
+      "elev": 520
+    },
+    {
+      "km": 0.5,
+      "elev": 544
+    },
+    {
+      "km": 0.7,
+      "elev": 573
+    },
+    {
+      "km": 0.8,
+      "elev": 595
+    },
+    {
+      "km": 1,
+      "elev": 580
+    },
+    {
+      "km": 1.1,
+      "elev": 552
+    },
+    {
+      "km": 1.2,
+      "elev": 535
+    },
+    {
+      "km": 1.3,
+      "elev": 521
+    },
+    {
+      "km": 1.4,
+      "elev": 513
+    },
+    {
+      "km": 1.6,
+      "elev": 501
+    },
+    {
+      "km": 1.7,
+      "elev": 476
+    }
+  ]
+}

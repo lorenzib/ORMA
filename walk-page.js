@@ -864,12 +864,47 @@
     } catch(e){ return null; }
   }
 
+  // The website does not record (owner, 16 Dec 2026): a browser stops
+  // tracking when the screen locks. Outside the app this page is one screen
+  // saying where recording lives; no map, no location prompt. A walk left
+  // unfinished in this browser can still be opened and finished.
+  function unfinishedWalkHere(){
+    try {
+      for(var i = 0; i < localStorage.length; i++){
+        var key = localStorage.key(i);
+        if(!key || key.indexOf('dolopaws-walk-draft-') !== 0) continue;
+        var snap = JSON.parse(localStorage.getItem(key) || 'null');
+        if(snap && Array.isArray(snap.points) && snap.points.length) return true;
+      }
+    } catch(e){}
+    return false;
+  }
+  var appOnly = !inApp && !unfinishedWalkHere();
+  function showAppOnly(){
+    var screen = document.getElementById('wrAppOnly');
+    if(!screen || !screen.hidden) return;
+    var copy = window.ORMADeviceHandoff && window.ORMADeviceHandoff.recordingCopy
+      ? window.ORMADeviceHandoff.recordingCopy() : null;
+    var set = function(id, text){ var el = document.getElementById(id); if(el) el.textContent = text; return el; };
+    set('wrAppOnlyKick', copy ? copy.kicker : tx('In the ORMA app'));
+    set('wrAppOnlyTitle', copy ? copy.title : tx('Recording is in the ORMA app'));
+    set('wrAppOnlyText', copy ? copy.text : '');
+    var soon = set('wrAppOnlySoon', copy ? copy.soon : '');
+    if(soon) soon.hidden = !soon.textContent;
+    var store = set('wrAppOnlyStore', copy ? copy.storeLabel : '');
+    if(store && copy && copy.storeUrl){ store.href = copy.storeUrl; store.hidden = false; }
+    set('wrAppOnlyPlan', tx('Draw a route instead'));
+    set('wrAppOnlyBack', tx('Back to Explore'));
+    screen.hidden = false;
+  }
+
   function enterMember(memberUid, summary){
     if(!memberUid) return false;
     els.gate.hidden = true;
     // Mid-walk sign-in keeps recording; the walk is saved to the account.
     uid = memberUid;
     syncGuestSaved();
+    if(appOnly){ showAppOnly(); return true; }
     if(memberUid === GUEST_UID) els.dog.textContent = !window.ORMADeviceHandoff || window.ORMADeviceHandoff.isHandheld()
       ? tx('Recording on this phone') : tx('Recording on this device');
     else if(summary && summary.name) els.dog.textContent = tx('Walking with {name}', { name: summary.name });

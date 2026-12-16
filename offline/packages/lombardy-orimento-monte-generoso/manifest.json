@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-orimento-monte-generoso",
   "name": "Monte Generoso from Orimento",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:36.030Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:48:38.109Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1279167,
+  "packageBytes": 1283920,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92485,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2337,
-    "edgeCount": 2359,
-    "trailNodeCount": 288,
+    "nodeCount": 2382,
+    "edgeCount": 2404,
+    "trailNodeCount": 287,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monte Generoso from Orimento OSM offline map",
       "url": "map.svg",
-      "bytes": 1010558,
-      "sha256": "d41aac2022ea9851d2987267193692389f3487a57129c78c61df527db82e601f"
+      "bytes": 1013158,
+      "sha256": "c11ac76d6e28567c2ff0504fb6443736967e28568d974bf3ce85a017c690762d"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Monte Generoso from Orimento routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 109515,
-      "sha256": "51630fb31969026d69ccfbfd8072a81c5580ba94e490116114af93f06a5adce2"
+      "bytes": 111668,
+      "sha256": "26d0307415179e43b46616bddb2afda4a4c81eb0e9da3ba174da5a611f49e83a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Monte Generoso from Orimento safety information",
       "url": "safety.json",
       "bytes": 1737,
-      "sha256": "c1cf121baf6d6591b1aa269f06a37a54aeb7e4fbd6234d950561c6d7e00bda82"
+      "sha256": "86e1e7149c3d33e34f650e4d29d41ad8c5cb75886d9ece9a42fd69d7680e7ffd"
     }
   ]
 }

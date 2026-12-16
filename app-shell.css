@@ -516,4 +516,14 @@ html.orma-app body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{
 .app-welcome-chip b{font:600 15px/1.2 'Inter',-apple-system,sans-serif;}
 .app-welcome-chip small{font:400 12px/1.2 'Inter',-apple-system,sans-serif;color:#59695D;}
 .app-welcome-chip.is-on small{color:#E4EADF;}
+/* The optional health line, as on the homepage (owner, 16 Dec 2026). */
+.app-welcome-health{margin-top:22px;}
+.app-welcome-health-head{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;box-sizing:border-box;padding:8px 14px;border:1px solid #DEDDD0;border-radius:14px;background:#FFFFFF;color:#2E4034;text-align:left;cursor:pointer;}
+.app-welcome-health-head b{display:block;font:600 15px/1.3 'Inter',-apple-system,sans-serif;}
+.app-welcome-health-head small{display:block;font:400 13px/1.3 'Inter',-apple-system,sans-serif;color:#59695D;}
+.app-welcome-health-head i{flex:none;font:400 22px/1 'Inter',-apple-system,sans-serif;color:#59695D;}
+.app-welcome-conds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.app-welcome-cond{min-height:38px;padding:0 14px;border:1px solid #DEDDD0;border-radius:999px;background:#FFFFFF;color:#2E4034;font:600 14px/1.2 'Inter',-apple-system,sans-serif;cursor:pointer;}
+.app-welcome-cond.is-on{border-color:#2E4034;background:#3D5445;color:#FFFFFF;}
+.app-welcome-effect{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#E8EFE6;color:#2E4034;font:500 13px/1.4 'Inter',-apple-system,sans-serif;}
 .app-welcome.is-light .app-welcome-q{text-transform:none;letter-spacing:0;font-size:17px;font-weight:600;color:#2E4034;}

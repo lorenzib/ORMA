@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-au-teu-a-la-bale",
+  "distanceKm": 3.2,
+  "ascentM": 106,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1327
+    },
+    {
+      "km": 0.2,
+      "elev": 1370
+    },
+    {
+      "km": 0.5,
+      "elev": 1380
+    },
+    {
+      "km": 0.7,
+      "elev": 1393
+    },
+    {
+      "km": 1,
+      "elev": 1413
+    },
+    {
+      "km": 1.2,
+      "elev": 1408
+    },
+    {
+      "km": 1.5,
+      "elev": 1420
+    },
+    {
+      "km": 1.7,
+      "elev": 1420
+    },
+    {
+      "km": 1.9,
+      "elev": 1408
+    },
+    {
+      "km": 2.2,
+      "elev": 1410
+    },
+    {
+      "km": 2.4,
+      "elev": 1393
+    },
+    {
+      "km": 2.7,
+      "elev": 1381
+    },
+    {
+      "km": 2.9,
+      "elev": 1376
+    },
+    {
+      "km": 3.2,
+      "elev": 1327
+    }
+  ]
+}
