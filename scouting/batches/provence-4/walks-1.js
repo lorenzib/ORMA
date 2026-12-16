@@ -43,7 +43,7 @@ module.exports = [
     terrainDesc: 'A wide, even path climbs out of Sospel along a small valley, then a path runs almost level round to the Collet du Mont Agaisen, inside the outer zone of the Parc national du Mercantour. The rounded summit, an army firing range until 1939, carries an old blockhouse and a paragliding take-off, with a view over the Sospel basin watered by the Bévéra. The first and last stretches are on lanes and steps in Sospel.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'Mountain bikers have built a downhill track on the Mont Agaisen and paragliders take off from the summit: keep your dog close on the way down and away from the take-off area.',
-    tips: 'Start at the bridge over the Bévéra in the centre of Sospel (350 m): 9 km with 460 m of climb, 3 h 30 as the Département lists. The Département advises April to November. The national rule asks for a lead off forest tracks from 15 April to 30 June.',
+    tips: 'Start at the bridge over the Bévéra in the centre of Sospel (350 m): 9 km with 460 m of climb, 3 h 30 as the Département lists. The Département advises April to November.',
     desc: 'A loop from Sospel up a wide path to the Collet du Mont Agaisen, a short climb to the summit blockhouse and back down round the north side over the Sospel basin: 9 km, 3 h 30 as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°45 «Boucle du Mont Agaisen»: route, figures and signposts',
@@ -63,7 +63,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Sospel su per il GR GTM fino al Collet du Mont Agaisen, una breve salita al blockhaus in vetta e discesa aggirando il versante nord della montagna',
       desc: 'Un anello da Sospel su per un ampio sentiero fino al Collet du Mont Agaisen, una breve salita al blockhaus in vetta e ritorno aggirando il versante nord sopra la conca di Sospel: 9 km, 3 h 30 come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal ponte sulla Bévéra nel centro di Sospel (350 m): 9 km con 460 m di dislivello, 3 h 30 come indica il Département. Il Département consiglia da aprile a novembre. La regola nazionale chiede il guinzaglio fuori dalle piste forestali dal 15 aprile al 30 giugno.',
+      tips: 'Parti dal ponte sulla Bévéra nel centro di Sospel (350 m): 9 km con 460 m di dislivello, 3 h 30 come indica il Département. Il Département consiglia da aprile a novembre.',
       terrainType: 'Ampi sentieri, stradine e scalinate',
       shadeDesc: 'Poca ombra: solo un quarto circa del percorso è sotto gli alberi.',
       terrainDesc: 'Un sentiero ampio e regolare sale da Sospel lungo un piccolo vallone, poi un sentiero quasi in piano gira fino al Collet du Mont Agaisen, nella zona esterna del Parc national du Mercantour. La vetta arrotondata, poligono di tiro dell’esercito fino al 1939, ha un vecchio blockhaus e un decollo di parapendio, con vista sulla conca di Sospel bagnata dalla Bévéra. Il primo e l’ultimo tratto sono su stradine e scalinate a Sospel.',
@@ -128,7 +128,7 @@ module.exports = [
     terrainDesc: 'A path climbs through a pinewood above the Paillon valley, with the quarries and cement works in view at first, to the small ridge of La Colle and up the deep Vallon de Galembert past old arched bridges. A quiet lane runs almost level across the residential Lacs plateau before a path drops down the Ravin de Saint-Martin, below the limestone cliffs of the Pointe de Lourquière, to the perched village of Peillon among terraces, olive trees and cypresses.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'The 2 km lane across the Lacs plateau runs between private properties: keep your dog close there and in the narrow streets of Peillon.',
-    tips: 'Start at the Grave de Peille railway station (250 m), reached by the RD 21 from the Pont de Peille; trains run from Nice Saint-Roch. 11 km with 520 m of climb, 4 h as the Département lists. Don’t try to drive to Peillon: the guide says access is limited and parking almost impossible. The national rule asks for a lead off forest tracks from 15 April to 30 June.',
+    tips: 'Start at the Grave de Peille railway station (250 m), reached by the RD 21 from the Pont de Peille; trains run from Nice Saint-Roch. 11 km with 520 m of climb, 4 h as the Département lists. Don’t try to drive to Peillon: the guide says access is limited and parking almost impossible.',
     desc: 'A loop from the Grave de Peille station up a pinewood path and the Vallon de Galembert, across the Lacs plateau and down below the cliffs of the Pointe de Lourquière to the perched village of Peillon: 11 km, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°24 «Circuit de Lourquière»: route, figures and signposts',
@@ -148,7 +148,7 @@ module.exports = [
     it: {
       gloss: 'un anello dalla stazione della Grave de Peille su fino a La Colle e al Vallon de Galembert, attraverso l’altopiano dei Lacs fino a Saint-Martin de Peille e giù sotto la Pointe de Lourquière fino a Peillon',
       desc: 'Un anello dalla stazione della Grave de Peille su per un sentiero nella pineta e il Vallon de Galembert, attraverso l’altopiano dei Lacs e giù sotto le falesie della Pointe de Lourquière fino al borgo arroccato di Peillon: 11 km, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla stazione ferroviaria della Grave de Peille (250 m), che raggiungi con la RD 21 dal Pont de Peille; i treni partono da Nice Saint-Roch. 11 km con 520 m di dislivello, 4 h come indica il Département. Non provare ad andare a Peillon in auto: la guida dice che l’accesso è limitato e parcheggiare è quasi impossibile. La regola nazionale chiede il guinzaglio fuori dalle piste forestali dal 15 aprile al 30 giugno.',
+      tips: 'Parti dalla stazione ferroviaria della Grave de Peille (250 m), che raggiungi con la RD 21 dal Pont de Peille; i treni partono da Nice Saint-Roch. 11 km con 520 m di dislivello, 4 h come indica il Département. Non provare ad andare a Peillon in auto: la guida dice che l’accesso è limitato e parcheggiare è quasi impossibile.',
       terrainType: 'Sentieri, mulattiere lastricate e una stradina tranquilla',
       shadeDesc: 'Poca ombra: solo un quarto circa del percorso è sotto gli alberi, soprattutto la pineta della prima salita.',
       terrainDesc: 'Un sentiero sale in una pineta sopra la valle del Paillon, con cave e cementificio in vista all’inizio, fino alla piccola cresta di La Colle e su per il profondo Vallon de Galembert oltre vecchi ponti ad arco. Una stradina tranquilla attraversa quasi in piano l’altopiano residenziale dei Lacs, poi un sentiero scende per il Ravin de Saint-Martin, sotto le falesie calcaree della Pointe de Lourquière, fino al borgo arroccato di Peillon tra terrazze, ulivi e cipressi.',
@@ -213,7 +213,7 @@ module.exports = [
     terrainDesc: 'A level path and a track lead out of Sainte-Agnès, the highest coastal village in Europe, before a wide path climbs the Ravin de Verroux round the Pointe Siricocca to the broad Col de Verroux, where the coast comes into view. A very good old military path climbs the north side, covered in holm-oak coppice, to the fort on the summit, with views over the Menton Riviera and the peaks behind. The way back follows a stony track almost level towards the Col des Banquettes.',
     waterDesc: 'The path passes an abandoned farmhouse below the springs of the Borrigo, but the Département gives no drinking water point. Bring water and a bowl for your dog.',
     dogNotes: 'In winter a flock of ewes often shelters in the old fort on the Pointe Siricocca: keep your dog on a lead near the summit, as the Département’s guide asks near flocks.',
-    tips: 'Start at the big entrance car park of Sainte-Agnès, opposite the Chapelle Saint-Sébastien (600 m), reached from the Menton exit of the A8 by the Cabrolles link road and the RD 22: 10 km with 530 m of climb, 4 h as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.',
+    tips: 'Start at the big entrance car park of Sainte-Agnès, opposite the Chapelle Saint-Sébastien (600 m), reached from the Menton exit of the A8 by the Cabrolles link road and the RD 22: 10 km with 530 m of climb, 4 h as the Département lists. The guide gives it for the whole year.',
     desc: 'A loop from Sainte-Agnès up the wooded Ravin de Verroux to the Col de Verroux and the old fort on the Pointe Siricocca, with the Menton Riviera below: 10 km, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°7 «Pointe Siricocca»: route, figures and signposts',
@@ -231,7 +231,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Sainte-Agnès su per il Ravin de Verroux fino al Col de Verroux e al vecchio forte sulla Pointe Siricocca, ritorno per la pista del Ravin de Merthéa',
       desc: 'Un anello da Sainte-Agnès su per il boscoso Ravin de Verroux fino al Col de Verroux e al vecchio forte sulla Pointe Siricocca, con la Riviera di Mentone sotto: 10 km, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal grande parcheggio all’ingresso di Sainte-Agnès, di fronte alla Chapelle Saint-Sébastien (600 m), che raggiungi dall’uscita Menton dell’A8 con la strada di collegamento delle Cabrolles e la RD 22: 10 km con 530 m di dislivello, 4 h come indica il Département. La guida lo dà per tutto l’anno. La regola nazionale chiede il guinzaglio fuori dalle piste forestali dal 15 aprile al 30 giugno.',
+      tips: 'Parti dal grande parcheggio all’ingresso di Sainte-Agnès, di fronte alla Chapelle Saint-Sébastien (600 m), che raggiungi dall’uscita Menton dell’A8 con la strada di collegamento delle Cabrolles e la RD 22: 10 km con 530 m di dislivello, 4 h come indica il Département. La guida lo dà per tutto l’anno.',
       terrainType: 'Mulattiere, una vecchia strada militare e piste',
       shadeDesc: 'Molto ombreggiato: quasi tutto il percorso passa nel bosco, in gran parte ceduo di lecci.',
       terrainDesc: 'Un sentiero in piano e una pista escono da Sainte-Agnès, il borgo costiero più alto d’Europa, poi un ampio sentiero risale il Ravin de Verroux aggirando la Pointe Siricocca fino all’ampio Col de Verroux, dove compare la costa. Un’ottima vecchia mulattiera militare sale il versante nord, coperto da un ceduo di lecci, fino al forte in vetta, con vista sulla Riviera di Mentone e sulle cime alle spalle. Il ritorno segue una pista sassosa quasi in piano verso il Col des Banquettes.',
@@ -295,7 +295,7 @@ module.exports = [
     terrainDesc: 'Lanes and a short path lead out of Le Rouret over the Vallon de Baume Robert, then a path climbs north among oaks and pines through the Gorge des Trucs to a track up the Bois du Rouret, a long slope of downy oaks. At the top, on a crest above the gorges of the Loup, the low Iron Age walls of the Camp Romain hide in the vegetation, with a wide view over the Loup basin to the Cheiron.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'The first and last stretches follow lanes through the houses of the Saint-Pons quarter: keep your dog close there.',
-    tips: 'Start at the car park behind the town hall in Le Rouret (310 m): 7 km with 240 m of climb, 2 h 30 as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.',
+    tips: 'Start at the car park behind the town hall in Le Rouret (310 m): 7 km with 240 m of climb, 2 h 30 as the Département lists. The guide gives it for the whole year.',
     desc: 'A loop from Le Rouret up through oak and pine woods to the Iron Age walls of the Camp Romain, with a wide view over the Loup basin to the Cheiron: 7 km, 2 h 30 as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°37 «Camp Romain»: route, figures and signposts',
@@ -315,7 +315,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Le Rouret oltre il Vallon de Baume Robert, su per la Gorge des Trucs e il Bois du Rouret fino alle mura dell’età del ferro del Camp Romain',
       desc: 'Un anello da Le Rouret su per boschi di querce e pini fino alle mura dell’età del ferro del Camp Romain, con un’ampia vista sulla conca del Loup fino al Cheiron: 7 km, 2 h 30 come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio dietro il municipio di Le Rouret (310 m): 7 km con 240 m di dislivello, 2 h 30 come indica il Département. La guida lo dà per tutto l’anno. La regola nazionale chiede il guinzaglio fuori dalle piste forestali dal 15 aprile al 30 giugno.',
+      tips: 'Parti dal parcheggio dietro il municipio di Le Rouret (310 m): 7 km con 240 m di dislivello, 2 h 30 come indica il Département. La guida lo dà per tutto l’anno.',
       terrainType: 'Piste forestali, sentieri e stradine tranquille',
       shadeDesc: 'Un po’ d’ombra: circa un terzo del percorso è sotto querce e pini; le stradine e la parte alta della pista sono più aperte.',
       terrainDesc: 'Stradine e un breve sentiero escono da Le Rouret oltre il Vallon de Baume Robert, poi un sentiero sale verso nord tra querce e pini per la Gorge des Trucs fino a una pista che risale il Bois du Rouret, un lungo pendio di roverelle. In cima, su una cresta sopra le gole del Loup, le basse mura dell’età del ferro del Camp Romain si nascondono nella vegetazione, con un’ampia vista sulla conca del Loup fino al Cheiron.',
@@ -381,7 +381,7 @@ module.exports = [
     terrainDesc: 'A track drops from Le Tignet among pines, oaks, mimosas and heather, then a path through lower growth left by the 1986 fire reaches the Siagne. The old Chemin de Saint-Cassien follows the river’s bends on the left bank, past a pillar of the ruined 1889 railway viaduct and through cork oaks, maritime pines, elms, hazels and a gallery forest of hornbeams, before a level path through chestnut woods climbs the Vallon de l’Attelée.',
     waterDesc: 'The walk follows the Siagne, but the Département gives no drinking water point. Bring water and a bowl for your dog.',
     dogNotes: 'Keep your dog away from the current where the path runs along the Siagne, and keep it with you under the old viaduct pillar.',
-    tips: 'Start at the car park opposite the school in the Istre quarter of Le Tignet (250 m), reached from Grasse by the RD 6085 and the RD 2562 through Peymeinade: 7 km with 230 m of climb, 3 h as the Département lists. The guide gives it for the whole year and says it is pleasant even in summer. The national rule asks for a lead off forest tracks from 15 April to 30 June.',
+    tips: 'Start at the car park opposite the school in the Istre quarter of Le Tignet (250 m), reached from Grasse by the RD 6085 and the RD 2562 through Peymeinade: 7 km with 230 m of climb, 3 h as the Département lists. The guide gives it for the whole year and says it is pleasant even in summer.',
     desc: 'A loop from Le Tignet down to the Siagne, along the old Chemin de Saint-Cassien under hornbeams and cork oaks past the ruined viaduct, and back up through chestnut woods: 7 km, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°38 «Val de Siagne»: route, figures and signposts',
@@ -401,7 +401,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Le Tignet giù fino alla Siagne, lungo la riva sinistra sul vecchio Chemin de Saint-Cassien oltre il viadotto in rovina, e ritorno su per il Vallon de l’Attelée tra i castagni',
       desc: 'Un anello da Le Tignet giù fino alla Siagne, lungo il vecchio Chemin de Saint-Cassien sotto carpini e sughere oltre il viadotto in rovina, e ritorno in salita tra i castagneti: 7 km, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio di fronte alla scuola nel quartiere dell’Istre a Le Tignet (250 m), che raggiungi da Grasse con la RD 6085 e la RD 2562 attraverso Peymeinade: 7 km con 230 m di dislivello, 3 h come indica il Département. La guida lo dà per tutto l’anno e dice che è piacevole anche d’estate. La regola nazionale chiede il guinzaglio fuori dalle piste forestali dal 15 aprile al 30 giugno.',
+      tips: 'Parti dal parcheggio di fronte alla scuola nel quartiere dell’Istre a Le Tignet (250 m), che raggiungi da Grasse con la RD 6085 e la RD 2562 attraverso Peymeinade: 7 km con 230 m di dislivello, 3 h come indica il Département. La guida lo dà per tutto l’anno e dice che è piacevole anche d’estate.',
       terrainType: 'Sentieri lungo il fiume, piste forestali e stradine tranquille',
       shadeDesc: 'Quasi tutto all’ombra: circa tre quarti del percorso passano sotto gli alberi, lungo il fiume e nei castagneti.',
       terrainDesc: 'Una pista scende da Le Tignet tra pini, querce, mimose ed eriche, poi un sentiero tra la vegetazione più bassa lasciata dall’incendio del 1986 arriva alla Siagne. Il vecchio Chemin de Saint-Cassien segue i meandri del fiume in riva sinistra, oltre un pilone del viadotto ferroviario del 1889 in rovina e tra sughere, pini marittimi, olmi, noccioli e un bosco-galleria di carpini, prima che un sentiero in piano tra i castagni risalga il Vallon de l’Attelée.',
