@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-val-brazome-cai-444",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 592,
+    "highestPointM": 1407,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 45.759932,
+    "lng": 11.336285,
+    "label": "Bosco di Tretto (about 780 m) above Schio, where CAI path 444 begins, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7671092,
+      "lng": 11.3353409,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4 km of the walk is mountain path (T2 on OSM), steep in places and slippery after rain, as the board warns: wear proper boots and keep your dog close on the way down.",
+    "The first stretch climbs on hamlet lanes in Bosco di Tretto: keep your dog on a short lead there.",
+    "Cows graze around Passo Campedello in summer: keep your dog on the lead and give the herd room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Brazome from Bosco di Tretto to Passo Campedello (CAI 444)": "La Val Brazome dal Bosco di Tretto al Passo Campedello (CAI 444)",
+    "Bosco di Tretto (about 780 m) above Schio, where CAI path 444 begins, the published start": "Bosco di Tretto (circa 780 m) sopra Schio, dove inizia il sentiero CAI 444, la partenza indicata",
+    "About 4 km of the walk is mountain path (T2 on OSM), steep in places and slippery after rain, as the board warns: wear proper boots and keep your dog close on the way down.": "Circa 4 km del percorso sono sentiero di montagna (T2 su OSM), ripido in alcuni punti e scivoloso dopo la pioggia, come avverte l’ente: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "The first stretch climbs on hamlet lanes in Bosco di Tretto: keep your dog on a short lead there.": "Il primo tratto sale su strade di contrada a Bosco di Tretto: lì tieni il cane al guinzaglio corto.",
+    "Cows graze around Passo Campedello in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche pascolano attorno al Passo Campedello: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

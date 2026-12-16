@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sorie-del-caudano-rifugio-balma",
   "name": "Rifugio Balma from Sorie del Caudano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:36.470Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:11:43.399Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 422098,
@@ -217,7 +217,7 @@
       "label": "Rifugio Balma from Sorie del Caudano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101915,
-      "sha256": "8c7358abe6c7347d6e370ebd2eb2a29a44b0a94bcf45c28edaec8924e3d4247b"
+      "sha256": "5e00e8a86d887f1c459dfe317fa812152377208e9befbad17e5718924afc36ad"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Rifugio Balma from Sorie del Caudano safety information",
       "url": "safety.json",
       "bytes": 1775,
-      "sha256": "458c97adae24c3b623c2cc84e8f0befb020b27c838639a8525def1594e0dbb4b"
+      "sha256": "449dfc1d6a94e973c1460328ee7a95466df25495c2a3e51b4b3ea32b125345bd"
     }
   ]
 }

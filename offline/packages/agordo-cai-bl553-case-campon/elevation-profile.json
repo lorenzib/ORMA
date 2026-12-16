@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "agordo-cai-bl553-case-campon",
+  "distanceKm": 8.5,
+  "ascentM": 679,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 617
+    },
+    {
+      "km": 0.7,
+      "elev": 835
+    },
+    {
+      "km": 1.3,
+      "elev": 1040
+    },
+    {
+      "km": 2,
+      "elev": 1153
+    },
+    {
+      "km": 2.6,
+      "elev": 1163
+    },
+    {
+      "km": 3.2,
+      "elev": 1159
+    },
+    {
+      "km": 3.6,
+      "elev": 1231
+    },
+    {
+      "km": 3.9,
+      "elev": 1227
+    },
+    {
+      "km": 4.4,
+      "elev": 1211
+    },
+    {
+      "km": 5.1,
+      "elev": 1194
+    },
+    {
+      "km": 5.7,
+      "elev": 1155
+    },
+    {
+      "km": 6.3,
+      "elev": 1140
+    },
+    {
+      "km": 7,
+      "elev": 1088
+    },
+    {
+      "km": 7.6,
+      "elev": 896
+    },
+    {
+      "km": 8.3,
+      "elev": 661
+    },
+    {
+      "km": 8.5,
+      "elev": 617
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-tour-du-treuil-les-masures",
+  "distanceKm": 4.7,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 546
+    },
+    {
+      "km": 0.4,
+      "elev": 572
+    },
+    {
+      "km": 0.7,
+      "elev": 568
+    },
+    {
+      "km": 1.1,
+      "elev": 594
+    },
+    {
+      "km": 1.2,
+      "elev": 616
+    },
+    {
+      "km": 1.4,
+      "elev": 595
+    },
+    {
+      "km": 1.8,
+      "elev": 607
+    },
+    {
+      "km": 2.2,
+      "elev": 600
+    },
+    {
+      "km": 2.5,
+      "elev": 592
+    },
+    {
+      "km": 2.8,
+      "elev": 606
+    },
+    {
+      "km": 3.2,
+      "elev": 603
+    },
+    {
+      "km": 3.5,
+      "elev": 615
+    },
+    {
+      "km": 3.9,
+      "elev": 568
+    },
+    {
+      "km": 4.3,
+      "elev": 576
+    },
+    {
+      "km": 4.6,
+      "elev": 557
+    },
+    {
+      "km": 4.7,
+      "elev": 546
+    }
+  ]
+}

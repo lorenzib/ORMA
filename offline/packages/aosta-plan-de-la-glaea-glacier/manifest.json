@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-plan-de-la-glaea-glacier",
   "name": "Glacier from Plan de la Glaea",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:03.827Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:07:39.511Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 502104,
+  "packageBytes": 504264,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88268,
@@ -29,7 +29,7 @@
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 2819,
-    "edgeCount": 2849,
+    "edgeCount": 2847,
     "trailNodeCount": 476,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Glacier from Plan de la Glaea OSM offline map",
       "url": "map.svg",
-      "bytes": 182742,
-      "sha256": "62940d3ba1930be91e79f337317c44ef04e9c6f23bedcaa61e834d48fff6eef5"
+      "bytes": 184665,
+      "sha256": "bf0c2f5942972c23c7df2799e133dbb08c72b2b669fd3803e150120438b96d60"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Glacier from Plan de la Glaea routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 135170,
-      "sha256": "3f85a2c6b84d4e88f11f9ed5e7ba7e8fc4139f415bb90792e6befd2d9321c7e4"
+      "bytes": 135407,
+      "sha256": "f7d5f6011c8d590ed0512f38dd71c0f97fe4f9f4a2907ffc4bcb3f65cc2f096f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Glacier from Plan de la Glaea safety information",
       "url": "safety.json",
       "bytes": 2719,
-      "sha256": "e57eedd0727cc6c5348c169958bd774f27bd9461df1a58d514150b0d42c11258"
+      "sha256": "f48adb68fcef6dd6b3d7f95443f0f019106e46c8978ce00f43dfd37d276bd40a"
     }
   ]
 }

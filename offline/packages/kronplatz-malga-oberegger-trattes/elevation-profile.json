@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kronplatz-malga-oberegger-trattes",
+  "distanceKm": 4.5,
+  "ascentM": 135,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1538
+    },
+    {
+      "km": 0.4,
+      "elev": 1598
+    },
+    {
+      "km": 0.7,
+      "elev": 1615
+    },
+    {
+      "km": 1,
+      "elev": 1599
+    },
+    {
+      "km": 1.4,
+      "elev": 1601
+    },
+    {
+      "km": 1.7,
+      "elev": 1580
+    },
+    {
+      "km": 2.1,
+      "elev": 1559
+    },
+    {
+      "km": 2.4,
+      "elev": 1575
+    },
+    {
+      "km": 2.7,
+      "elev": 1575
+    },
+    {
+      "km": 3,
+      "elev": 1578
+    },
+    {
+      "km": 3.4,
+      "elev": 1614
+    },
+    {
+      "km": 3.7,
+      "elev": 1615
+    },
+    {
+      "km": 4,
+      "elev": 1627
+    },
+    {
+      "km": 4.1,
+      "elev": 1607
+    },
+    {
+      "km": 4.4,
+      "elev": 1555
+    },
+    {
+      "km": 4.5,
+      "elev": 1538
+    }
+  ]
+}

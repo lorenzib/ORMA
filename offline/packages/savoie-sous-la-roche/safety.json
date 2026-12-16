@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-sous-la-roche",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 130,
+    "highestPointM": 926,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.240092,
+    "lng": 6.448051,
+    "label": "The church car park, Saint-Martin-la-Porte, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.2411353,
+      "lng": 6.4532547,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Climbers may be on the crags above the path: don’t let your dog wander below the climbing routes, where stones can fall.",
+    "The first part is on village lanes past the cemetery: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sous la Roche loop from Saint-Martin-la-Porte": "Anello Sous la Roche da Saint-Martin-la-Porte",
+    "The church car park, Saint-Martin-la-Porte, the published start": "Il parcheggio della chiesa, Saint-Martin-la-Porte, la partenza ufficiale",
+    "Climbers may be on the crags above the path: don’t let your dog wander below the climbing routes, where stones can fall.": "Sulle pareti sopra il sentiero possono esserci arrampicatori: non lasciare che il cane giri sotto le vie, dove possono cadere sassi.",
+    "The first part is on village lanes past the cemetery: keep your dog on a short lead there.": "La prima parte è su stradine del paese oltre il cimitero: lì tieni il cane al guinzaglio corto."
+  }
+}

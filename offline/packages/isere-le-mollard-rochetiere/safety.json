@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-mollard-rochetiere",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 29,
+    "highestPointM": 1064,
+    "expectedDuration": "40 min",
+    "difficulty": "Easy",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 45.189909,
+    "lng": 5.639729,
+    "label": "Le Mollard, Saint-Nizier-du-Moucherotte, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rochetière from Le Mollard": "Da Le Mollard a Rochetière",
+    "Le Mollard, Saint-Nizier-du-Moucherotte, where the waymarked path starts": "Le Mollard, Saint-Nizier-du-Moucherotte, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

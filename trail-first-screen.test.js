@@ -22,7 +22,13 @@ describe('trail page first screen (owner, 14 Dec)', () => {
   const appCss = read('app-shell.css');
   const appTrail = read('app-trail.js');
 
-  test('Reviewed by ORMA is a mark after the name, not a line of its own', () => {
+  test('Reviewed by ORMA has no mark after the name (owner, 16 Dec): only verified walks carry a seal', () => {
+    expect(blueprint).toContain("if (style === 'neutral') { el.hidden = true; return; }");
+    expect(blueprint.indexOf("if (style === 'neutral') { el.hidden = true; return; }"))
+      .toBeLessThan(blueprint.indexOf("if (style === 'verified' || style === 'neutral') {"));
+  });
+
+  test('the verified seal is a mark after the name, not a line of its own', () => {
     expect(blueprint).toContain("if (style === 'verified' || style === 'neutral') {");
     expect(blueprint).toContain("el.className = style === 'verified' ? 'td-title-seal' : 'td-title-seal td-title-seal--reviewed';");
     // The mark never wraps onto a line of its own: it is tied to the name's last word.
@@ -99,7 +105,7 @@ describe('trail page first screen (owner, 14 Dec)', () => {
     // the pill and wraps under it when it is long; Why stays at the right.
     expect(block).toContain("#heroVerdict .td2-verdict-score{flex:none;min-width:0;height:auto;padding:0;border-radius:0;background:none;font:700 26px/1 'Bricolage Grotesque',sans-serif;color:#2C5C34;}");
     expect(block).toContain('#heroVerdict .td2-verdict-mid{flex:1;min-width:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:2px 8px;}');
-    expect(block).toContain('#heroVerdict .td2-verdict-why{flex:none;margin-left:auto;font-size:14px;}');
+    expect(block).toContain('#heroVerdict .td2-verdict-why{flex:none;margin-left:auto;font-size:13px;}');
     // An empty tag line takes no room.
     expect(block).toContain('.td2-hero-copy>.td2-tags:not(:has(> :not([hidden]):not(.is-empty))){display:none;}');
   });

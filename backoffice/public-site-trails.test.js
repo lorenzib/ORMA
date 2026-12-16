@@ -904,11 +904,62 @@ describe('the existing-site verification boundary',()=>{
     // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
     // winter walk from Niederau (Wildschönau), all with the map picture
     // until a photo comes.
-    // Then 2720 and 2718 with 53 walks on waymarked FFRandonnée and
+    // Then 2685 and 2683 with more photo-held South Tyrol and Trentino
+    // walks built with their route map as the picture (owner, 10 December
+    // 2026) and three walks the owner released on 14 December 2026.
+    // Then 2740 and 2738 with 55 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 1).
+    // Then 2784 and 2782 with more walks in Provence & Côte d’Azur:
+    // Randoxygène routes in the Alpes-Maritimes hills and the hills round
+    // Digne, the Duyes and Asse valleys, the Annot sandstone country and
+    // the Luberon edge of the Alpes-de-Haute-Provence.
+    // Then 2791 and 2789 with seven photo-held Piedmont and Aosta Valley
+    // walks (Canavese, Monviso park, Monferrato Astigiano, Gressoney)
+    // published with their route map (owner, 10 Dec).
+    // Then 2829 and 2827 with 38 walks on CAI paths from Veneto's regional
+    // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
+    // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
+    // waymarked line with figures measured by ORMA (OSM east lane).
+    // Then 2845 and 2843 with more photo-held South Tyrol, Trentino and
+    // Belluno walks built with their route map as the picture (owner, 10
+    // December 2026), and two walks the coordinator settled on 14 December
+    // 2026.
+    // Then 2877 and 2875 with more walks in the Alpes-de-Haute-Provence:
+    // the hills round Digne and Sisteron, the Montagne de Lure foothills,
+    // the Verdon lakes and the Annot sandstone country.
+    // Then 2937 and 2935 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère, Hautes-Alpes and
+    // Alpes-de-Haute-Provence (OSM French Alps lane, batch 1).
+    // Then 2944 and 2942 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2953 and 2951 with more walks in Provence & Côte d’Azur:
+    // waymarked routes in the Verdon, the Var hills, the Pays de Grasse and
+    // the Bouches-du-Rhône.
+    // Then 3013 and 3011 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère, Hautes-Alpes and
+    // Alpes-de-Haute-Provence (OSM French Alps lane, batch 2).
+    // Then 3037 and 3035 with twenty-four photo-held French Alps walks
+    // (Hautes-Alpes, Écrins, Bauges, Tarentaise and Maurienne) published
+    // with their route map (owner, 10 Dec).
+    // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
+    // routes of the Parc national des Calanques above Marseille and Cassis,
+    // and the lavender plateau of Mison.
+    // Then 3021 and 3019 after removing 18 walks that duplicated older live walks;
+    // each old address now opens the walk it repeated (14 and 16 Dec).
+    // Then 3058 and 3056 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    // Then 3117 and 3115 with 59 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 4).
+    // Then 3139 and 3137 with twenty-two photo-held walks from the French
+    // Alps and the Alpi Marittime (Vanoise, Vercors, Haute-Savoie,
+    // Haut-Verdon, Ubaye, Valberg, Valle Gesso, Valle Pesio, Val Tanaro)
+    // published with their route map (owner, 10 Dec).
+    // Then 3192 and 3190 with 53 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 3b).
-    expect(catalogue).toHaveLength(2720);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2718);
+    expect(catalogue).toHaveLength(3192);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3190);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-torrette-san-giovanni",
   "name": "San Giovanni from Torrette",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:24.369Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T07:04:32.700Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 580897,
@@ -217,7 +217,7 @@
       "label": "San Giovanni from Torrette routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102539,
-      "sha256": "e6a2bddf162bfe56d1cbf67498591b433d2111009c3e25100110c9cd3e149b59"
+      "sha256": "f157510a647cd7b92bd3f434b02c691b4a2fe2d80cb1360820e31a474924a100"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Giovanni from Torrette safety information",
       "url": "safety.json",
       "bytes": 2046,
-      "sha256": "56d2353289adcadaf97214ef3d3003891688fa704b5f2fcbfecf78fadc1f554a"
+      "sha256": "46b31d0d063e92fe74e84831a8e1e528830c6ab420fbaa1364546ec17d996b3d"
     }
   ]
 }

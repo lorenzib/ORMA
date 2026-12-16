@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-plan-du-vallon-pied-la-garduere",
+  "distanceKm": 2.9,
+  "ascentM": 154,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2018
+    },
+    {
+      "km": 0.2,
+      "elev": 2011
+    },
+    {
+      "km": 0.4,
+      "elev": 1990
+    },
+    {
+      "km": 0.7,
+      "elev": 1950
+    },
+    {
+      "km": 0.9,
+      "elev": 1930
+    },
+    {
+      "km": 1.1,
+      "elev": 1903
+    },
+    {
+      "km": 1.3,
+      "elev": 1882
+    },
+    {
+      "km": 1.4,
+      "elev": 1871
+    },
+    {
+      "km": 1.5,
+      "elev": 1874
+    },
+    {
+      "km": 1.7,
+      "elev": 1906
+    },
+    {
+      "km": 1.9,
+      "elev": 1917
+    },
+    {
+      "km": 2.2,
+      "elev": 1951
+    },
+    {
+      "km": 2.4,
+      "elev": 1981
+    },
+    {
+      "km": 2.6,
+      "elev": 2004
+    },
+    {
+      "km": 2.8,
+      "elev": 2012
+    },
+    {
+      "km": 2.9,
+      "elev": 2018
+    }
+  ]
+}

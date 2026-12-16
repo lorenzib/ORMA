@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-de-valentin-selonnet",
+  "distanceKm": 5.9,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1600
+    },
+    {
+      "km": 0.5,
+      "elev": 1583
+    },
+    {
+      "km": 0.9,
+      "elev": 1548
+    },
+    {
+      "km": 1.1,
+      "elev": 1517
+    },
+    {
+      "km": 1.4,
+      "elev": 1526
+    },
+    {
+      "km": 1.8,
+      "elev": 1545
+    },
+    {
+      "km": 2.2,
+      "elev": 1561
+    },
+    {
+      "km": 2.7,
+      "elev": 1551
+    },
+    {
+      "km": 3.1,
+      "elev": 1580
+    },
+    {
+      "km": 3.6,
+      "elev": 1600
+    },
+    {
+      "km": 3.9,
+      "elev": 1626
+    },
+    {
+      "km": 4,
+      "elev": 1613
+    },
+    {
+      "km": 4.5,
+      "elev": 1619
+    },
+    {
+      "km": 4.9,
+      "elev": 1569
+    },
+    {
+      "km": 5.4,
+      "elev": 1590
+    },
+    {
+      "km": 5.8,
+      "elev": 1600
+    },
+    {
+      "km": 5.9,
+      "elev": 1600
+    }
+  ]
+}

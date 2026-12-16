@@ -15,6 +15,14 @@ const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 
 function run(){
   delete window.__ormaAppScreens;
+  document.documentElement.classList.add('orma-app');
+  new Function(read('app-screens.js'))();
+}
+// The phone website has the app's Explore (owner, 16 Dec 2026): the same
+// script, on while the phone layout is (body.mhome-active).
+function runOnWebsite(){
+  delete window.__ormaAppScreens;
+  document.documentElement.classList.remove('orma-app');
   new Function(read('app-screens.js'))();
 }
 
@@ -23,6 +31,7 @@ function select(id, options, value){
 }
 
 afterEach(() => {
+  document.documentElement.classList.remove('orma-app');
   document.body.innerHTML = '';
   document.body.className = '';
   delete window.OrmaSeasonalChips;
@@ -152,13 +161,60 @@ describe('the app Trails screen', () => {
 describe('wiring and styles', () => {
   const css = read('app-shell.css');
 
-  test('ships in the app on Explore and Trails only, never on the website', () => {
+  test('ships in the app, and on the website home page for phones (16 Dec 2026)', () => {
     expect(APP_SCREENS_TAG).toBe('<script src="/app-screens.js" defer></script>');
     expect(collectAppFiles().files.has('app-screens.js')).toBe(true);
     expect(read('scripts/build-app.js')).toContain("${r === 'index.html' || r === 'browse-trails.html' ? `${APP_SCREENS_TAG}\\n` : ''}");
-    expect(read('index.html')).not.toContain('app-screens.js');
+    expect(read('index.html')).toContain('<script src="app-screens.js?v=');
     expect(read('browse-trails.html')).not.toContain('app-screens.js');
-    expect(read('_config.yml')).toContain('  - app-screens.js');
+    expect(read('_config.yml')).not.toContain('  - app-screens.js');
+  });
+
+  test('on the website it waits for the phone layout and a wider screen puts everything back', () => {
+    document.body.innerHTML = '<nav class="topnav"><form class="topbar-search"></form></nav><div id="returningCustomerHomepage"><div class="li-toolbar" id="liToolbar">'
+      + '<div id="menu"><div class="li-area-pickers" id="liAreaPickers">' + select('liCountrySelect', [['all', 'All countries']], 'all') + '</div></div>'
+      + '<div class="li-search"><input placeholder="Search walks or places" data-i18n-ph="hp.search.ph"></div><div id="after"></div></div></div>';
+    const changed = () => window.dispatchEvent(new window.CustomEvent('dolopaws-mobile-layout-change'));
+    const search = document.querySelector('.li-search');
+    const pickers = document.getElementById('liAreaPickers');
+    runOnWebsite();
+    document.dispatchEvent(new window.Event('DOMContentLoaded'));
+    // A computer: nothing moves.
+    expect(document.body.classList.contains('app-explore-hub')).toBe(false);
+    expect(search.parentElement.id).toBe('liToolbar');
+    expect(pickers.parentElement.id).toBe('menu');
+
+    document.body.classList.add('mhome-active');
+    changed();
+    expect(document.body.classList.contains('app-explore-hub')).toBe(true);
+    expect(document.body.classList.contains('app-search-in-header')).toBe(true);
+    expect(search.parentElement.className).toBe('topnav');
+    expect(search.querySelector('input').placeholder).toBe('Search trails');
+    expect(search.querySelector('input').dataset.i18nPh).toBe('topbar.search.ph');
+    expect(document.querySelector('.topnav > .topbar-search')).toBeNull();
+    expect(pickers.closest('.app-sheet')).not.toBeNull();
+    expect(document.querySelector('#menu > .app-where-row .app-where')).not.toBeNull();
+
+    document.body.classList.remove('mhome-active');
+    changed();
+    expect(document.body.classList.contains('app-explore-hub')).toBe(false);
+    expect(document.body.classList.contains('app-search-in-header')).toBe(false);
+    expect(search.parentElement.id).toBe('liToolbar');
+    expect(search.nextElementSibling.id).toBe('after');
+    expect(search.classList.contains('app-header-search')).toBe(false);
+    expect(search.querySelector('input').placeholder).toBe('Search walks or places');
+    expect(search.querySelector('input').dataset.i18nPh).toBe('hp.search.ph');
+    expect(document.querySelector('.topnav > .topbar-search')).not.toBeNull();
+    expect(pickers.parentElement.id).toBe('menu');
+    expect(document.querySelector('.app-where-row').hidden).toBe(true);
+
+    // A phone again: one Where row, the pickers back in its sheet.
+    document.body.classList.add('mhome-active');
+    changed();
+    expect(document.querySelectorAll('.app-where-row')).toHaveLength(1);
+    expect(document.querySelector('.app-where-row').hidden).toBe(false);
+    expect(pickers.closest('.app-sheet')).not.toBeNull();
+    expect(search.parentElement.className).toBe('topnav');
   });
 
   test('the website header shows on every app screen (owner, 6 Dec)', () => {

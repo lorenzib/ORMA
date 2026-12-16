@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "posina-cai-vi499-colletto-di-posina",
+  "distanceKm": 5.3,
+  "ascentM": 514,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 537
+    },
+    {
+      "km": 0.4,
+      "elev": 602
+    },
+    {
+      "km": 0.8,
+      "elev": 702
+    },
+    {
+      "km": 1.2,
+      "elev": 779
+    },
+    {
+      "km": 1.6,
+      "elev": 850
+    },
+    {
+      "km": 2,
+      "elev": 898
+    },
+    {
+      "km": 2.4,
+      "elev": 992
+    },
+    {
+      "km": 2.6,
+      "elev": 1055
+    },
+    {
+      "km": 2.8,
+      "elev": 1029
+    },
+    {
+      "km": 3.2,
+      "elev": 924
+    },
+    {
+      "km": 3.6,
+      "elev": 851
+    },
+    {
+      "km": 4,
+      "elev": 790
+    },
+    {
+      "km": 4.4,
+      "elev": 745
+    },
+    {
+      "km": 4.8,
+      "elev": 620
+    },
+    {
+      "km": 5.2,
+      "elev": 538
+    },
+    {
+      "km": 5.3,
+      "elev": 537
+    }
+  ]
+}

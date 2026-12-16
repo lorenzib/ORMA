@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-stava-guagiola-winter",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 110,
+    "highestPointM": 1367,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.319902,
+    "lng": 11.497731,
+    "label": "The roadside parking just before the El Zerilo ranch above Stava, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3196236,
+      "lng": 11.4981142,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3158154,
+      "lng": 11.4985649,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3050201,
+      "lng": 11.4974507,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3026584,
+      "lng": 11.4971117,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather.",
+    "The picnic area at the Guagiola has a small children’s playground, where Tesero does not allow dogs: keep your dog out of it.",
+    "Horses from the riding school graze near the start: keep your dog on a short lead by their paddocks.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Stava to the Guagiola meadow through the larches in winter": "Da Stava al prato della Guagiola tra i larici d’inverno",
+    "The roadside parking just before the El Zerilo ranch above Stava, the published start": "Il parcheggio lungo la strada subito prima del ranch El Zerilo sopra Stava, la partenza indicata",
+    "The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather.": "L’ente avverte che il percorso potrebbe non essere battuto o sgombero dalla neve; con neve fresca consiglia i ramponcini da ghiaccio, e fai attenzione ai tratti ghiacciati in condizioni di gelo.",
+    "The picnic area at the Guagiola has a small children’s playground, where Tesero does not allow dogs: keep your dog out of it.": "L’area picnic della Guagiola ha un piccolo parco giochi per bambini, dove Tesero non ammette i cani: tieni il cane fuori.",
+    "Horses from the riding school graze near the start: keep your dog on a short lead by their paddocks.": "Vicino alla partenza pascolano i cavalli del maneggio: vicino ai loro recinti tieni il cane al guinzaglio corto."
+  }
+}

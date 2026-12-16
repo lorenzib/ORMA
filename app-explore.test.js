@@ -13,8 +13,13 @@ describe('the app Explore map', () => {
   const source = read('app-explore.js');
   function run(){
     delete window.__ormaAppExplore;
+    document.documentElement.classList.add('orma-app');
     new Function(source)();
   }
+  afterEach(() => {
+    document.documentElement.classList.remove('orma-app');
+    document.body.className = '';
+  });
 
   function mapWithControlsAddedLate(){
     document.body.innerHTML = '<div id="trailMap"></div>';
@@ -69,12 +74,57 @@ describe('the app Explore map', () => {
     expect(styles.classList.contains('is-open')).toBe(false);
   });
 
-  test('ships in the app on index.html only, and Draw a route leaves the map', () => {
+  // The phone website has the app's Explore (owner, 16 Dec 2026).
+  function websiteMap(){
+    delete window.__ormaAppExplore;
+    document.body.innerHTML = '<div id="trailMap"><button class="map-btn" aria-expanded="false">Layers</button>'
+      + '<div class="td-layer-switch td-layer-switch--home"><button data-maplayer="map">Map</button></div></div>';
+    new Function(source)();
+    return document.getElementById('trailMap');
+  }
+  const layoutChanged = () => window.dispatchEvent(new window.CustomEvent('dolopaws-mobile-layout-change'));
+
+  test('on the website nothing moves on a computer', () => {
+    const map = websiteMap();
+    layoutChanged();
+    expect(map.querySelector('.app-map-tools')).toBeNull();
+    expect(map.querySelector('.td-layer-switch').classList.contains('app-terrain-panel')).toBe(false);
+  });
+
+  test('on the phone website Layers and Terrain group as in the app, and a wider screen undoes it', () => {
+    const map = websiteMap();
+    const layers = map.querySelector('.map-btn');
+    const styles = map.querySelector('.td-layer-switch');
+    document.body.classList.add('mhome-active');
+    layoutChanged();
+    const tools = map.querySelector(':scope > .app-map-tools');
+    expect(tools).not.toBeNull();
+    expect(tools.firstElementChild).toBe(layers);
+    expect(styles.classList.contains('app-terrain-panel')).toBe(true);
+    tools.querySelector('.app-terrain-btn').click();
+    expect(styles.classList.contains('is-open')).toBe(true);
+
+    document.body.classList.remove('mhome-active');
+    layoutChanged();
+    expect(map.querySelector('.app-map-tools')).toBeNull();
+    expect(layers.parentElement).toBe(map);
+    expect(styles.classList.contains('app-terrain-panel')).toBe(false);
+    expect(styles.classList.contains('is-open')).toBe(false);
+
+    // Back to a phone: one set of buttons, one Terrain.
+    document.body.classList.add('mhome-active');
+    layoutChanged();
+    expect(map.querySelectorAll('.app-map-tools')).toHaveLength(1);
+    expect(map.querySelectorAll('.app-terrain-btn')).toHaveLength(1);
+  });
+
+  test('ships in the app and on the website home page, and Draw a route leaves the map', () => {
     expect(APP_EXPLORE_TAG).toBe('<script src="/app-explore.js" defer></script>');
     expect(collectAppFiles().files.has('app-explore.js')).toBe(true);
     expect(read('scripts/build-app.js')).toContain("${r === 'index.html' ? `${APP_EXPLORE_TAG}\\n` : ''}");
-    expect(read('_config.yml')).toMatch(/^\s+- app-explore\.js$/m);
-    expect(read('index.html')).not.toContain('app-explore.js');
+    // The website publishes it and its home page loads it (16 Dec 2026).
+    expect(read('_config.yml')).not.toMatch(/^\s+- app-explore\.js$/m);
+    expect(read('index.html')).toContain('<script src="app-explore.js?v=');
     const shell = read('app-shell.css');
     expect(shell).toContain('html.orma-app #homeMapDrawBtn{display:none !important;}');
     // Layers leaves the trail list in place, and "Back to <area>" is gone.
@@ -87,8 +137,11 @@ describe('the app Explore filters ask three questions', () => {
   const script = read('script.js');
   const body = script.slice(script.indexOf('function renderLiAppFilterQuestions'), script.indexOf('function renderLiControls'));
 
-  test('only the app takes the three-question branch', () => {
-    expect(script).toMatch(/if\(document\.documentElement\.classList\.contains\('orma-app'\)\)\{\s*renderLiAppFilterQuestions\(\);\s*\} else \{/);
+  test('the app and the phone website take the three-question branch; a computer keeps its chips', () => {
+    expect(script).toMatch(/if\(liAppExplore\(\)\)\{\s*renderLiAppFilterQuestions\(\);\s*\} else \{/);
+    const fn = script.slice(script.indexOf('function liAppExplore'), script.indexOf('// The iPhone app asks three questions'));
+    expect(fn).toContain("if(document.documentElement.classList.contains('orma-app')) return true;");
+    expect(fn).toContain("window.matchMedia('(max-width:700px)').matches");
   });
 
   test('how long, trail level and must have use the existing filter values', () => {
@@ -99,11 +152,12 @@ describe('the app Explore filters ask three questions', () => {
   });
 
   test('the filter badge counts only what you chose, not where the map is looking', () => {
-    expect(script).toContain("- (document.documentElement.classList.contains('orma-app') && liViewIsTheFilter() ? 1 : 0);");
+    expect(script).toContain("- (liAppExplore() && liViewIsTheFilter() ? 1 : 0);");
   });
 
-  test('the app gets Map, Satellite and 3D, not the phone browser\'s 3D only', () => {
-    expect(script).toContain("const terrainOnly = !document.documentElement.classList.contains('orma-app')");
+  test('every phone gets Map, Satellite and 3D; the phone browser\'s 3D-only switch is gone', () => {
+    expect(script).not.toContain('terrainOnly');
+    expect(script).toContain("'<button type=\"button\" data-maplayer=\"satellite\" aria-pressed=\"false\">' + emTx('Satellite') + '</button>'");
   });
 
   test('Satellite does not wait for every tile, which on a busy map never happens', () => {
@@ -193,6 +247,14 @@ describe('the app Explore toolbar grid', () => {
     expect(editorial).toContain('html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar > .li-list-head{');
     expect(read('script.js')).toContain("if(document.documentElement.classList.contains('orma-app')) return;");
     used.delete('listhead');
+    // The Where row (app-screens.js) is named by the template that goes with it.
+    expect(shell).toMatch(/html\.orma-app body\.app-explore-hub\.mhome-active #returningCustomerHomepage #liToolbar\{\s*grid-template-areas:[^;]*"where where"/);
+    used.delete('where');
+    // The phone website says the app's templates again (16 Dec 2026), Where included.
+    const web = editorial.match(/html:not\(\.orma-app\) body\.mhome-active #returningCustomerHomepage #liToolbar\{[^}]*grid-template-areas:([^;]+);/);
+    expect(web).not.toBeNull();
+    const webNamed = new Set(web[1].match(/[a-z]+/g));
+    for (const name of [...used, 'where']) expect([name, webNamed.has(name)]).toEqual([name, true]);
     const rule = shell.match(/html\.orma-app body\.mhome-active #returningCustomerHomepage #liToolbar\{[^}]*grid-template-areas:([^;]+);/);
     expect(rule).not.toBeNull();
     const named = new Set(rule[1].match(/[a-z]+/g));

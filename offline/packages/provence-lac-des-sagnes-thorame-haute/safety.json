@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-des-sagnes-thorame-haute",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 63,
+    "highestPointM": 1160,
+    "expectedDuration": "2 h",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.096602,
+    "lng": 6.554586,
+    "label": "The village of Thorame-Haute (Thorame-Haute), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The first and last 500 m follow the Route du Lac and the Rue de Font Richasse out of the village: keep your dog on a short lead there and watch for cars.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Sagnes from Thorame-Haute": "Lac des Sagnes da Thorame-Haute",
+    "The village of Thorame-Haute (Thorame-Haute), the published start": "Il paese di Thorame-Haute (Thorame-Haute), la partenza ufficiale",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The first and last 500 m follow the Route du Lac and the Rue de Font Richasse out of the village: keep your dog on a short lead there and watch for cars.": "I primi e gli ultimi 500 m seguono la Route du Lac e la Rue de Font Richasse fuori dal paese: lì tieni il cane al guinzaglio corto e fai attenzione alle auto.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

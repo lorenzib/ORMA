@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-costa-monte-punta",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 634,
+    "highestPointM": 1934,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.381804,
+    "lng": 12.142696,
+    "label": "The village of Costa (about 1,425 m), Val di Zoldo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3817779,
+      "lng": 12.1427439,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3811706,
+      "lng": 12.1434867,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3813158,
+      "lng": 12.1435404,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3807566,
+      "lng": 12.1438475,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 6 km is mountain path (T2 on OSM), with a steeper climb to the top: wear proper boots and keep your dog close on the descent.",
+    "Cows and horses may graze on the ridge in summer: keep your dog on the lead and give them room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Punta loop from Costa": "Il Monte Punta dalla frazione di Costa",
+    "The village of Costa (about 1,425 m), Val di Zoldo, the published start": "Il villaggio di Costa (circa 1.425 m), Val di Zoldo, la partenza indicata",
+    "About 6 km is mountain path (T2 on OSM), with a steeper climb to the top: wear proper boots and keep your dog close on the descent.": "Circa 6 km sono sentiero di montagna (T2 su OSM), con una salita più ripida alla cima: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "Cows and horses may graze on the ridge in summer: keep your dog on the lead and give them room.": "D’estate mucche e cavalli possono pascolare sul crinale: tieni il cane al guinzaglio e lascia loro spazio."
+  }
+}

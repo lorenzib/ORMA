@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cicogni-costa-della-rasa-203",
+  "distanceKm": 4.5,
+  "ascentM": 321,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 683
+    },
+    {
+      "km": 0.3,
+      "elev": 708
+    },
+    {
+      "km": 0.7,
+      "elev": 784
+    },
+    {
+      "km": 1,
+      "elev": 832
+    },
+    {
+      "km": 1.4,
+      "elev": 873
+    },
+    {
+      "km": 1.8,
+      "elev": 948
+    },
+    {
+      "km": 2,
+      "elev": 963
+    },
+    {
+      "km": 2.1,
+      "elev": 954
+    },
+    {
+      "km": 2.4,
+      "elev": 929
+    },
+    {
+      "km": 2.7,
+      "elev": 956
+    },
+    {
+      "km": 3,
+      "elev": 886
+    },
+    {
+      "km": 3.4,
+      "elev": 842
+    },
+    {
+      "km": 3.7,
+      "elev": 777
+    },
+    {
+      "km": 4.1,
+      "elev": 734
+    },
+    {
+      "km": 4.4,
+      "elev": 698
+    },
+    {
+      "km": 4.5,
+      "elev": 683
+    }
+  ]
+}
