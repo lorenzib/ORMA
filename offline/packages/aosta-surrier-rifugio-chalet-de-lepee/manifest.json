@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-surrier-rifugio-chalet-de-lepee",
   "name": "Rifugio Chalet de L’Épée from Surrier",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:19.674Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:24:42.767Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 313997,
@@ -217,7 +217,7 @@
       "label": "Rifugio Chalet de L’Épée from Surrier routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53379,
-      "sha256": "38855a8eed5385aa29e168469321bf4ba9bf7159e1a8ee9f06f027180b998117"
+      "sha256": "b5bf596efdb359f296d12498585c215e213a439b32fc653e3bf58933e00dcf4e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Rifugio Chalet de L’Épée from Surrier safety information",
       "url": "safety.json",
       "bytes": 2234,
-      "sha256": "5b2dfe4310010c97811f2d353dbf0d7d0aa351e8340313c9d5bb049289f67650"
+      "sha256": "db02ce048e1e4dc789b20336b93bdb1d8ce43c0353409b46f483bd90ddeed961"
     }
   ]
 }

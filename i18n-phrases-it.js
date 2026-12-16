@@ -1313,6 +1313,7 @@ window.ORMA_PHRASES_IT = {
   "Recording follows you on the trail, so it works in the ORMA app, not on a computer.": "La registrazione ti segue lungo il sentiero: funziona nell’app ORMA, non sul computer.",
   "Recording follows you on the trail, so it works on a phone, not on a computer. Open app-orma.com on your phone and add ORMA to your home screen.": "La registrazione ti segue lungo il sentiero: funziona sul telefono, non sul computer. Apri app-orma.com sul telefono e aggiungi ORMA alla schermata Home.",
   "Download on the App Store": "Scarica su App Store",
+  "OK": "OK",
   "Compare": "Confronta",
   "{n} of 3 selected": "{n} di 3 selezionati",
   "Choose 1 more": "Scegline un altro",

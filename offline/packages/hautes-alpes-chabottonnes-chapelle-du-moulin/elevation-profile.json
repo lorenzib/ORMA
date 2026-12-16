@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-chabottonnes-chapelle-du-moulin",
+  "distanceKm": 7.6,
+  "ascentM": 43,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1097
+    },
+    {
+      "km": 0.2,
+      "elev": 1084
+    },
+    {
+      "km": 0.6,
+      "elev": 1088
+    },
+    {
+      "km": 1.2,
+      "elev": 1100
+    },
+    {
+      "km": 1.7,
+      "elev": 1097
+    },
+    {
+      "km": 2.3,
+      "elev": 1112
+    },
+    {
+      "km": 2.9,
+      "elev": 1120
+    },
+    {
+      "km": 3,
+      "elev": 1122
+    },
+    {
+      "km": 3.4,
+      "elev": 1121
+    },
+    {
+      "km": 3.9,
+      "elev": 1120
+    },
+    {
+      "km": 4.5,
+      "elev": 1120
+    },
+    {
+      "km": 5.1,
+      "elev": 1116
+    },
+    {
+      "km": 5.7,
+      "elev": 1103
+    },
+    {
+      "km": 6.2,
+      "elev": 1102
+    },
+    {
+      "km": 6.8,
+      "elev": 1090
+    },
+    {
+      "km": 7.4,
+      "elev": 1084
+    },
+    {
+      "km": 7.6,
+      "elev": 1097
+    }
+  ]
+}

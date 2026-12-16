@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-brembilla-forcella-di-berbenno",
   "name": "Forcella di Berbenno from Brembilla",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:24.857Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:27:58.778Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 697755,
+  "packageBytes": 673985,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81088,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2207,
-    "edgeCount": 2224,
+    "nodeCount": 2179,
+    "edgeCount": 2197,
     "trailNodeCount": 279,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Forcella di Berbenno from Brembilla OSM offline map",
       "url": "map.svg",
-      "bytes": 430123,
-      "sha256": "f63cd09adf64b53e6311a7690427b576b9212c03c4a4f18dde310b5c3f7a86d5"
+      "bytes": 407710,
+      "sha256": "f17a33ff45d784905f3e11fb586ea4aba6c8c819dfe2d2dba3c97c2485fe64b7"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Forcella di Berbenno from Brembilla routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 108739,
-      "sha256": "f2506beb534b0cd01faad4166308062f59f4fda4741396fd46bfb3460b4be55c"
+      "bytes": 107382,
+      "sha256": "8ded6760770875b0faa3041acd53797ea1400e7c683b654f1037b475e251fccb"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Forcella di Berbenno from Brembilla safety information",
       "url": "safety.json",
       "bytes": 2086,
-      "sha256": "46568abf594c1336ac85fd68b50b9b20401b79738e1d14beaa643ad3934a98c2"
+      "sha256": "2070001ffff2c078b06a504924675536b034474b988aa60164e72c61ab366e7e"
     }
   ]
 }

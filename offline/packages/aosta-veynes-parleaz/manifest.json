@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-veynes-parleaz",
   "name": "Parléaz from Veynes",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:58.966Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:05:31.171Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 534819,
@@ -217,7 +217,7 @@
       "label": "Parléaz from Veynes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 142833,
-      "sha256": "7504c872d2826eedec34d6f4b8987dffc57bd9a8d6c135665cbe2a53caf2bd5c"
+      "sha256": "9367ca2149bc456fd1a8c55599386fe22cc4e86ce5b5fd27eb19e097bbb2071a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Parléaz from Veynes safety information",
       "url": "safety.json",
       "bytes": 2813,
-      "sha256": "8e6f086215579c63c4240612b2910b646c531a9d2d1b476ac6523ac89b7056cf"
+      "sha256": "ae98479d5603d572a1d983f56ee527714508f82b747f4236e5b4cf778f089738"
     }
   ]
 }

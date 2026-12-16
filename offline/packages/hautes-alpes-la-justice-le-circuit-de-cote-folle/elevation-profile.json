@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-la-justice-le-circuit-de-cote-folle",
+  "distanceKm": 13,
+  "ascentM": 199,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 1,
+      "elev": 795
+    },
+    {
+      "km": 2,
+      "elev": 842
+    },
+    {
+      "km": 3,
+      "elev": 830
+    },
+    {
+      "km": 4,
+      "elev": 877
+    },
+    {
+      "km": 4.9,
+      "elev": 895
+    },
+    {
+      "km": 5.9,
+      "elev": 896
+    },
+    {
+      "km": 6.7,
+      "elev": 917
+    },
+    {
+      "km": 7.2,
+      "elev": 948
+    },
+    {
+      "km": 7.7,
+      "elev": 895
+    },
+    {
+      "km": 8.7,
+      "elev": 842
+    },
+    {
+      "km": 9.7,
+      "elev": 839
+    },
+    {
+      "km": 10.7,
+      "elev": 834
+    },
+    {
+      "km": 11.7,
+      "elev": 813
+    },
+    {
+      "km": 12.6,
+      "elev": 756
+    },
+    {
+      "km": 13,
+      "elev": 754
+    }
+  ]
+}

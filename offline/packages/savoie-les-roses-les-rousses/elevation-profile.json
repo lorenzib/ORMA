@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-roses-les-rousses",
+  "distanceKm": 3.3,
+  "ascentM": 128,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 756
+    },
+    {
+      "km": 0.1,
+      "elev": 753
+    },
+    {
+      "km": 0.3,
+      "elev": 787
+    },
+    {
+      "km": 0.5,
+      "elev": 789
+    },
+    {
+      "km": 0.8,
+      "elev": 784
+    },
+    {
+      "km": 1,
+      "elev": 792
+    },
+    {
+      "km": 1.1,
+      "elev": 808
+    },
+    {
+      "km": 1.3,
+      "elev": 793
+    },
+    {
+      "km": 1.5,
+      "elev": 784
+    },
+    {
+      "km": 1.8,
+      "elev": 788
+    },
+    {
+      "km": 2,
+      "elev": 789
+    },
+    {
+      "km": 2.3,
+      "elev": 799
+    },
+    {
+      "km": 2.5,
+      "elev": 763
+    },
+    {
+      "km": 2.7,
+      "elev": 793
+    },
+    {
+      "km": 3,
+      "elev": 774
+    },
+    {
+      "km": 3.2,
+      "elev": 753
+    },
+    {
+      "km": 3.3,
+      "elev": 756
+    }
+  ]
+}
