@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vite-rifugio-alpino-gruppo-di-polaveno",
   "name": "Rifugio Alpino Gruppo di Polaveno from Vite",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:18.520Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:54:01.294Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 875629,
+  "packageBytes": 504410,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65817,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2530,
-    "edgeCount": 2534,
-    "trailNodeCount": 212,
+    "nodeCount": 2389,
+    "edgeCount": 2394,
+    "trailNodeCount": 206,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Rifugio Alpino Gruppo di Polaveno from Vite OSM offline map",
       "url": "map.svg",
-      "bytes": 604951,
-      "sha256": "80f27968e5b4b9e042163ee56d7d5147794910cd03a2a1efad24e17744dca5fa"
+      "bytes": 240329,
+      "sha256": "be6a1b3db427eeb0223128f50ed142652e24d4818f59fcc6465ee648c577e243"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Rifugio Alpino Gruppo di Polaveno from Vite routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 121608,
-      "sha256": "7fd089d734ca22b15ee1b6fdb685157ca204b7334e40cb5c5cd9873be782f0f9"
+      "bytes": 115011,
+      "sha256": "0237fdc30ca9c8f601551f599e3e496a80d2e8107fe433628bfddfcfec054a45"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Rifugio Alpino Gruppo di Polaveno from Vite safety information",
       "url": "safety.json",
       "bytes": 1684,
-      "sha256": "2a48875488bc33f69c38af1cc90b69a1e6bf8e23fda6826d0495a740b4d50b8d"
+      "sha256": "000da7c0f70ba4b85c18d294b59684e32792318068ed60f8afabad73623af6e6"
     }
   ]
 }

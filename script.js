@@ -3214,6 +3214,13 @@ function initLoggedInShell(){
     menu.addEventListener('click', e => e.stopPropagation());
   };
   wireMenu(filtersBtn, document.getElementById('liFiltersMenu'));
+  {
+    const filtersMenu = document.getElementById('liFiltersMenu');
+    const closeFilters = () => { liCloseMenus(); if(filtersBtn) filtersBtn.focus(); };
+    const filtersClose = document.getElementById('liFiltersClose');
+    if(filtersClose) filtersClose.addEventListener('click', closeFilters);
+    if(filtersMenu && window.OrmaSheetPull) window.OrmaSheetPull(filtersMenu, closeFilters);
+  }
   const newBtn = document.getElementById('liNewBtn');
   const newMenu = document.getElementById('liNewMenu');
   if(newBtn && newMenu) wireMenu(newBtn, newMenu);
