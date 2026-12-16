@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marmolada-troi-ronch",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 580,
+    "highestPointM": 1568,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.43242,
+    "lng": 11.975956,
+    "label": "The centre of the hamlet of Troi, Rocca Pietore (about 1,110 m), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4477248,
+      "lng": 11.9767605,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4470592,
+      "lng": 11.9764061,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.3 km is mountain path (T2 on OSM), steady through the wood, with a short flight of steps: wear proper boots and keep your dog close on the way down.",
+    "The walk starts and ends on village lanes in Troi and Ronch: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Troi to the village of Ronch by the Col dei Pioge": "Da Troi al villaggio di Ronch per il Col dei Pioge",
+    "The centre of the hamlet of Troi, Rocca Pietore (about 1,110 m), the published start": "Il centro della frazione di Troi, Rocca Pietore (circa 1.110 m), la partenza indicata",
+    "About 4.3 km is mountain path (T2 on OSM), steady through the wood, with a short flight of steps: wear proper boots and keep your dog close on the way down.": "Circa 4,3 km sono sentiero di montagna (T2 su OSM), costante nel bosco, con una breve scalinata: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "The walk starts and ends on village lanes in Troi and Ronch: keep your dog on a short lead there.": "Il percorso inizia e finisce su strade di paese a Troi e a Ronch: lì tieni il cane al guinzaglio corto."
+  }
+}

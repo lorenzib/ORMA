@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-nona-passo-della-manina",
+  "distanceKm": 6.8,
+  "ascentM": 630,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1382
+    },
+    {
+      "km": 0.2,
+      "elev": 1376
+    },
+    {
+      "km": 0.5,
+      "elev": 1487
+    },
+    {
+      "km": 1.1,
+      "elev": 1485
+    },
+    {
+      "km": 1.6,
+      "elev": 1579
+    },
+    {
+      "km": 2.1,
+      "elev": 1616
+    },
+    {
+      "km": 2.6,
+      "elev": 1691
+    },
+    {
+      "km": 3.1,
+      "elev": 1750
+    },
+    {
+      "km": 3.4,
+      "elev": 1798
+    },
+    {
+      "km": 3.6,
+      "elev": 1766
+    },
+    {
+      "km": 4,
+      "elev": 1712
+    },
+    {
+      "km": 4.6,
+      "elev": 1623
+    },
+    {
+      "km": 5.1,
+      "elev": 1618
+    },
+    {
+      "km": 5.6,
+      "elev": 1522
+    },
+    {
+      "km": 6.1,
+      "elev": 1496
+    },
+    {
+      "km": 6.6,
+      "elev": 1376
+    },
+    {
+      "km": 6.8,
+      "elev": 1382
+    }
+  ]
+}

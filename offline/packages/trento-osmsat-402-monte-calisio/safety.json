@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "trailId": "trento-osmsat-402-monte-calisio",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-16T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
     "distanceKm": 8.6,
     "ascentM": 686,
-    "highestPointM": 1065,
+    "highestPointM": 1082,
     "expectedDuration": "4 h 45 min",
     "difficulty": "Hard",
     "shadePercent": 72
@@ -52,7 +52,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-16",
       "licence": "ODbL"
     }
   ],

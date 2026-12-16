@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-grande-boucle-villarembert",
+  "distanceKm": 7.2,
+  "ascentM": 341,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1564
+    },
+    {
+      "km": 0.6,
+      "elev": 1507
+    },
+    {
+      "km": 1.1,
+      "elev": 1474
+    },
+    {
+      "km": 1.7,
+      "elev": 1456
+    },
+    {
+      "km": 2.2,
+      "elev": 1421
+    },
+    {
+      "km": 2.7,
+      "elev": 1345
+    },
+    {
+      "km": 3.2,
+      "elev": 1302
+    },
+    {
+      "km": 3.8,
+      "elev": 1306
+    },
+    {
+      "km": 4.1,
+      "elev": 1237
+    },
+    {
+      "km": 4.3,
+      "elev": 1266
+    },
+    {
+      "km": 4.9,
+      "elev": 1300
+    },
+    {
+      "km": 5.4,
+      "elev": 1328
+    },
+    {
+      "km": 6,
+      "elev": 1441
+    },
+    {
+      "km": 6.5,
+      "elev": 1519
+    },
+    {
+      "km": 7.1,
+      "elev": 1558
+    },
+    {
+      "km": 7.2,
+      "elev": 1564
+    }
+  ]
+}

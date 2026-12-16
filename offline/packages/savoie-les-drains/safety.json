@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-drains",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 274,
+    "highestPointM": 1760,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.580169,
+    "lng": 6.8944,
+    "label": "The Bonconseil chapel above the Les Noyers car park (P4), Sainte-Foy-Tarentaise resort, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The start runs on the road behind the chapel and through the hamlet of Le Planay Dessus: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Drains loop from Bonconseil, Sainte-Foy-Tarentaise": "Anello Les Drains da Bonconseil, Sainte-Foy-Tarentaise",
+    "The Bonconseil chapel above the Les Noyers car park (P4), Sainte-Foy-Tarentaise resort, the published start": "La cappella di Bonconseil sopra il parcheggio Les Noyers (P4), stazione di Sainte-Foy-Tarentaise, la partenza ufficiale",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "The start runs on the road behind the chapel and through the hamlet of Le Planay Dessus: keep your dog close there.": "L’inizio è sulla strada dietro la cappella e attraverso la frazione di Le Planay Dessus: lì tieni il cane vicino."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fondo-cascata-di-tret",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.7,
+    "ascentM": 350,
+    "highestPointM": 1182,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.443859,
+    "lng": 11.141285,
+    "label": "The car park at the turn for the Lago Smeraldo in Fondo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4452504,
+      "lng": 11.1424137,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4781736,
+      "lng": 11.1384375,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4786793,
+      "lng": 11.1367944,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses the SS238 main road near Fondo and uses about 1.7 km each way of quiet lanes in Fondo and Tret: keep your dog on a short lead there.",
+    "The old road runs along the rim of the Mondino canyon: keep your dog on its lead at the viewpoints.",
+    "The track down to the foot of the waterfall is steep and can be wet: keep your dog close and out of the pool when the water is high.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Fondo to the Cascata di Tret": "Da Fondo alla Cascata di Tret",
+    "The car park at the turn for the Lago Smeraldo in Fondo, the published start": "Il parcheggio al bivio per il Lago Smeraldo a Fondo, la partenza ufficiale",
+    "The walk crosses the SS238 main road near Fondo and uses about 1.7 km each way of quiet lanes in Fondo and Tret: keep your dog on a short lead there.": "La camminata attraversa la statale SS238 vicino a Fondo e percorre circa 1,7 km, a ogni passaggio, di stradine tranquille a Fondo e a Tret: lì tieni il cane al guinzaglio corto.",
+    "The old road runs along the rim of the Mondino canyon: keep your dog on its lead at the viewpoints.": "La vecchia strada corre sul bordo del canyon del Mondino: ai punti panoramici tieni il cane al guinzaglio.",
+    "The track down to the foot of the waterfall is steep and can be wet: keep your dog close and out of the pool when the water is high.": "La traccia che scende alla base della cascata è ripida e può essere bagnata: tieni il cane vicino e fuori dal laghetto quando l’acqua è alta."
+  }
+}

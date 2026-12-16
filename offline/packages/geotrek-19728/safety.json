@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-19728",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.7,
+    "ascentM": 96,
+    "highestPointM": 1286,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.867286,
+    "lng": 6.600119,
+    "label": "The car park of the Maison de la géologie, Puy-Saint-André, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The artworks are fragile: keep your dog from climbing on them or marking them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Art trail loop at Puy-Saint-André": "Anello del sentiero d’arte di Puy-Saint-André",
+    "The car park of the Maison de la géologie, Puy-Saint-André, the published start": "Il parcheggio della Maison de la géologie, Puy-Saint-André, la partenza ufficiale",
+    "The artworks are fragile: keep your dog from climbing on them or marking them.": "Le opere sono fragili: non lasciare che il cane ci salga sopra o le marchi."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-olmo-al-brembo-redivo",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.48,
+    "ascentM": 323,
+    "highestPointM": 752,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.974156,
+    "lng": 9.645944,
+    "label": "Olmo al Brembo, near the fork of the road to Cusio, where the register suggests parking"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk follows the SP8 provincial road for about 40 m each way and crosses it in Olmo: keep your dog on a short lead there.",
+    "About 1.5 km each way is mountain path (T2 on OSM): keep your dog close on the steeper bits.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Olmo al Brembo to Redivo by the Pizzarèla arch (CAI 105B)": "Da Olmo al Brembo a Redivo per l’arco della Pizzarèla (CAI 105B)",
+    "Olmo al Brembo, near the fork of the road to Cusio, where the register suggests parking": "Olmo al Brembo, vicino al bivio della strada per Cusio, dove il catasto suggerisce di parcheggiare",
+    "The walk follows the SP8 provincial road for about 40 m each way and crosses it in Olmo: keep your dog on a short lead there.": "Il percorso segue la provinciale SP8 per circa 40 m per senso e la attraversa a Olmo: lì tieni il cane al guinzaglio corto.",
+    "About 1.5 km each way is mountain path (T2 on OSM): keep your dog close on the steeper bits.": "Circa 1,5 km per senso sono sentiero di montagna (T2 su OSM): tieni il cane vicino nei tratti più ripidi."
+  }
+}
