@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-cantagallo-cerliano",
+  "distanceKm": 5.7,
+  "ascentM": 380,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 552
+    },
+    {
+      "km": 0.5,
+      "elev": 518
+    },
+    {
+      "km": 0.6,
+      "elev": 516
+    },
+    {
+      "km": 0.9,
+      "elev": 552
+    },
+    {
+      "km": 1.4,
+      "elev": 642
+    },
+    {
+      "km": 1.8,
+      "elev": 698
+    },
+    {
+      "km": 2.2,
+      "elev": 732
+    },
+    {
+      "km": 2.6,
+      "elev": 775
+    },
+    {
+      "km": 2.9,
+      "elev": 824
+    },
+    {
+      "km": 3,
+      "elev": 801
+    },
+    {
+      "km": 3.4,
+      "elev": 731
+    },
+    {
+      "km": 3.9,
+      "elev": 692
+    },
+    {
+      "km": 4.3,
+      "elev": 662
+    },
+    {
+      "km": 4.7,
+      "elev": 598
+    },
+    {
+      "km": 5.2,
+      "elev": 517
+    },
+    {
+      "km": 5.6,
+      "elev": 533
+    },
+    {
+      "km": 5.7,
+      "elev": 552
+    }
+  ]
+}
