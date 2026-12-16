@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-costa-san-bernardo-di-mares",
   "name": "San Bernardo di Mares from Costa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:06.011Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:08:32.168Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 326823,
+  "packageBytes": 325781,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.38597,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1851,
-    "edgeCount": 1849,
+    "nodeCount": 1829,
+    "edgeCount": 1828,
     "trailNodeCount": 297,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "San Bernardo di Mares from Costa routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 87899,
-      "sha256": "6c8094ee0878550dd6b6da81bc9a771b6aaf444ed7bcc9062e930ba9388f6672"
+      "bytes": 86857,
+      "sha256": "77cc20d0d9d147b2af4cd8bd5085fcd1d610cd6969a10ec9a0e67e96e2ad5796"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Bernardo di Mares from Costa safety information",
       "url": "safety.json",
       "bytes": 2340,
-      "sha256": "d259ae5e74ecb7cee894e4a809431606a488b98bd6bbb69433fa04baa47c974a"
+      "sha256": "0c4268a966b60b80461441569ac8eec3a221e0e8b09b87885b131a31daccb2a6"
     }
   ]
 }

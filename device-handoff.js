@@ -185,12 +185,12 @@
     style.textContent=`
       .device-handoff{position:fixed;inset:0;z-index:10020;display:grid;place-items:center;padding:24px;background:rgba(27,31,25,.58);backdrop-filter:blur(3px)}
       .device-handoff[hidden]{display:none}.device-handoff__panel{position:relative;width:min(520px,100%);max-height:calc(100vh - 48px);overflow:auto;padding:34px;border-radius:24px;background:#fff;color:#1B1F19;box-shadow:0 24px 80px rgba(20,29,23,.3)}
-      .device-handoff__close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:50%;background:#F0F1ED;color:#1B1F19;font:400 25px/1 sans-serif;cursor:pointer}
+      .device-handoff__ok{display:none;width:100%;min-height:48px;margin:22px 0 0;border:0;border-radius:12px;background:#3D5445;color:#fff;font:700 16px/1 Inter,sans-serif;cursor:pointer}.device-handoff__ok[hidden]{display:none}.device-handoff__close{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:50%;background:#F0F1ED;color:#1B1F19;font:400 25px/1 sans-serif;cursor:pointer}
       .device-handoff__eyebrow{margin:0 48px 8px 0;color:#3E7A91;font:800 10px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}.device-handoff h2{margin:0 48px 10px 0;font:700 34px/1.05 'Bricolage Grotesque',Inter,sans-serif}.device-handoff__intro{margin:0;color:#68736B;font:400 14px/1.55 Inter,sans-serif}
       .device-handoff__body{display:grid;grid-template-columns:210px minmax(0,1fr);gap:24px;align-items:center;margin-top:26px;padding-top:26px;border-top:1px solid #E4E0D3}.device-handoff__qr{display:grid;place-items:center;min-height:210px;padding:10px;border:1px solid #E4E0D3;border-radius:16px;background:#fff}.device-handoff__qr svg{display:block;width:188px;height:188px}.device-handoff__qr-fallback{color:#68736B;font:600 12px/1.4 Inter,sans-serif;text-align:center}
       .device-handoff__instructions{margin:0 0 15px;font:600 14px/1.45 Inter,sans-serif}.device-handoff__url{display:block;max-width:100%;overflow:hidden;margin:0 0 14px;color:#68736B;font:500 11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;text-overflow:ellipsis;white-space:nowrap}.device-handoff__actions{display:grid;gap:9px}.device-handoff__actions button,.device-handoff__actions a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border-radius:10px;font:800 12px/1 Inter,sans-serif;text-decoration:none;cursor:pointer}.device-handoff__copy{border:1px solid #2E4034;background:#3D5445;color:#fff}.device-handoff__share{border:1px solid #D7DDD7;background:#fff;color:#2E4034}
       .device-handoff__note{margin:20px 0 0;color:#68736B;font:400 13.5px/1.55 Inter,sans-serif}.device-handoff__note[hidden],.device-handoff__store[hidden],.device-handoff__body[hidden]{display:none}.device-handoff__store{display:inline-block;margin-top:14px;padding:11px 18px;border-radius:10px;background:#1B1F19;color:#fff;font:700 13.5px/1.2 Inter,sans-serif;text-decoration:none}
-      @media(max-width:620px){.device-handoff{padding:14px}.device-handoff__panel{padding:28px 22px;border-radius:19px}.device-handoff h2{font-size:29px}.device-handoff__body{grid-template-columns:1fr}.device-handoff__qr{width:210px;justify-self:center}}
+      @media(max-width:620px){.device-handoff{padding:0;place-items:end stretch}.device-handoff__panel{width:100%;box-sizing:border-box;max-height:calc(100vh - 40px);padding:28px 22px calc(22px + env(safe-area-inset-bottom));border-radius:18px 18px 0 0}.device-handoff__ok{display:block}.device-handoff h2{font-size:29px}.device-handoff__body{grid-template-columns:1fr}.device-handoff__qr{width:210px;justify-self:center}}
     `;
     document.head.appendChild(style);
   }
@@ -224,10 +224,13 @@
         </div>
         <p class="device-handoff__note" hidden></p>
         <a class="device-handoff__store" hidden target="_blank" rel="noopener">${tx('Download on the App Store')}</a>
+        <button class="device-handoff__ok" type="button">${tx('OK')}</button>
       </section>`;
     document.body.appendChild(dialog);
     const closeButton=dialog.querySelector('.device-handoff__close');
     closeButton.addEventListener('click',close);
+    dialog.querySelector('.device-handoff__ok').addEventListener('click',close);
+    if(window.OrmaSheetPull) window.OrmaSheetPull(dialog.querySelector('.device-handoff__panel'),close);
     dialog.addEventListener('click',event=>{if(event.target===dialog)close();});
     dialog.addEventListener('keydown',event=>{
       if(event.key==='Escape'){event.preventDefault();close();return;}
@@ -266,6 +269,9 @@
     note.hidden=!copy.soon;
     const store=modal.querySelector('.device-handoff__store');
     store.hidden=!copy.storeUrl;
+    // With a store button the panel already has its action; OK is for the
+    // plain message.
+    modal.querySelector('.device-handoff__ok').hidden=!!copy.storeUrl;
     if(copy.storeUrl) store.href=copy.storeUrl;
     // The code is for a computer, and only once there is an App Store page
     // to send the phone to; a phone gets the button.

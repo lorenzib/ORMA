@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-col-de-l-izoard-clot-la-cime",
+  "distanceKm": 4.3,
+  "ascentM": 335,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2364
+    },
+    {
+      "km": 0.1,
+      "elev": 2360
+    },
+    {
+      "km": 0.3,
+      "elev": 2377
+    },
+    {
+      "km": 0.7,
+      "elev": 2421
+    },
+    {
+      "km": 1,
+      "elev": 2472
+    },
+    {
+      "km": 1.3,
+      "elev": 2545
+    },
+    {
+      "km": 1.6,
+      "elev": 2632
+    },
+    {
+      "km": 2,
+      "elev": 2677
+    },
+    {
+      "km": 2.1,
+      "elev": 2702
+    },
+    {
+      "km": 2.3,
+      "elev": 2680
+    },
+    {
+      "km": 2.6,
+      "elev": 2631
+    },
+    {
+      "km": 3,
+      "elev": 2555
+    },
+    {
+      "km": 3.3,
+      "elev": 2472
+    },
+    {
+      "km": 3.6,
+      "elev": 2429
+    },
+    {
+      "km": 3.9,
+      "elev": 2384
+    },
+    {
+      "km": 4.3,
+      "elev": 2362
+    }
+  ]
+}

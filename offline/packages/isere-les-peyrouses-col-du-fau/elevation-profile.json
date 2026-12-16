@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-peyrouses-col-du-fau",
+  "distanceKm": 5,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 771
+    },
+    {
+      "km": 0.5,
+      "elev": 795
+    },
+    {
+      "km": 0.8,
+      "elev": 811
+    },
+    {
+      "km": 1.2,
+      "elev": 821
+    },
+    {
+      "km": 1.5,
+      "elev": 820
+    },
+    {
+      "km": 1.9,
+      "elev": 840
+    },
+    {
+      "km": 2.3,
+      "elev": 874
+    },
+    {
+      "km": 2.5,
+      "elev": 901
+    },
+    {
+      "km": 2.6,
+      "elev": 897
+    },
+    {
+      "km": 3,
+      "elev": 845
+    },
+    {
+      "km": 3.4,
+      "elev": 819
+    },
+    {
+      "km": 3.7,
+      "elev": 820
+    },
+    {
+      "km": 4.1,
+      "elev": 811
+    },
+    {
+      "km": 4.5,
+      "elev": 795
+    },
+    {
+      "km": 4.9,
+      "elev": 772
+    },
+    {
+      "km": 5,
+      "elev": 771
+    }
+  ]
+}

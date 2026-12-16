@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-casaglia-poggio-degli-allocchi",
+  "distanceKm": 6.8,
+  "ascentM": 488,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 753
+    },
+    {
+      "km": 0.5,
+      "elev": 670
+    },
+    {
+      "km": 1,
+      "elev": 641
+    },
+    {
+      "km": 1.5,
+      "elev": 640
+    },
+    {
+      "km": 2.1,
+      "elev": 771
+    },
+    {
+      "km": 2.6,
+      "elev": 860
+    },
+    {
+      "km": 3.1,
+      "elev": 956
+    },
+    {
+      "km": 3.4,
+      "elev": 998
+    },
+    {
+      "km": 3.5,
+      "elev": 984
+    },
+    {
+      "km": 4,
+      "elev": 886
+    },
+    {
+      "km": 4.5,
+      "elev": 799
+    },
+    {
+      "km": 5.1,
+      "elev": 669
+    },
+    {
+      "km": 5.4,
+      "elev": 620
+    },
+    {
+      "km": 5.6,
+      "elev": 630
+    },
+    {
+      "km": 6.1,
+      "elev": 671
+    },
+    {
+      "km": 6.6,
+      "elev": 722
+    },
+    {
+      "km": 6.8,
+      "elev": 753
+    }
+  ]
+}

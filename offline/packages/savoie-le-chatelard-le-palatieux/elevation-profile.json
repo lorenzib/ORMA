@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-chatelard-le-palatieux",
+  "distanceKm": 3.9,
+  "ascentM": 236,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 703
+    },
+    {
+      "km": 0.1,
+      "elev": 710
+    },
+    {
+      "km": 0.3,
+      "elev": 679
+    },
+    {
+      "km": 0.6,
+      "elev": 663
+    },
+    {
+      "km": 0.9,
+      "elev": 610
+    },
+    {
+      "km": 1.2,
+      "elev": 599
+    },
+    {
+      "km": 1.5,
+      "elev": 570
+    },
+    {
+      "km": 1.7,
+      "elev": 562
+    },
+    {
+      "km": 1.8,
+      "elev": 618
+    },
+    {
+      "km": 2,
+      "elev": 648
+    },
+    {
+      "km": 2.3,
+      "elev": 571
+    },
+    {
+      "km": 2.6,
+      "elev": 604
+    },
+    {
+      "km": 2.9,
+      "elev": 626
+    },
+    {
+      "km": 3.2,
+      "elev": 654
+    },
+    {
+      "km": 3.5,
+      "elev": 683
+    },
+    {
+      "km": 3.8,
+      "elev": 708
+    },
+    {
+      "km": 3.9,
+      "elev": 703
+    }
+  ]
+}

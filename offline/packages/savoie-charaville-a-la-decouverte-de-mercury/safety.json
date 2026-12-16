@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-charaville-a-la-decouverte-de-mercury",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 468,
+    "highestPointM": 828,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.679108,
+    "lng": 6.358453,
+    "label": "Charaville, Mercury, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6790067,
+      "lng": 6.3561381,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6706521,
+      "lng": 6.3266892,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6751258,
+      "lng": 6.3364075,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 140 m in all: lead on there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Charaville, Mercury, where the waymarked path starts": "Charaville, Mercury, dove parte il sentiero segnato",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 140 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 140 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

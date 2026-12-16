@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cerruti-porchera",
   "name": "Porchera from Cerruti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:42.210Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:13:59.963Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 262859,
@@ -217,7 +217,7 @@
       "label": "Porchera from Cerruti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 44086,
-      "sha256": "34daadb4d3d352dae72bc661439e17a5c3ce7c06e49cea1316acd72416533544"
+      "sha256": "ed1a8efcf460e65f08a30522e7131149147bc59622ebef207880731cec0ee229"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Porchera from Cerruti safety information",
       "url": "safety.json",
       "bytes": 1640,
-      "sha256": "955fbedb94436c8e4452f0bb4745098b7d7135229a7bf1ba23719fc8e69df399"
+      "sha256": "a0d79780010be4a28ce65b60f4a8a15e129d2e843a9e49a8a8e247b39fa7c764"
     }
   ]
 }

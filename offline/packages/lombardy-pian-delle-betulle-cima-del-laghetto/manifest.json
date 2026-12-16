@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pian-delle-betulle-cima-del-laghetto",
   "name": "Cima del Laghetto from Pian delle Betulle",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:57.738Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:29:48.522Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 412944,
+  "packageBytes": 232600,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.02246,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Cima del Laghetto from Pian delle Betulle OSM offline map",
       "url": "map.svg",
-      "bytes": 254423,
-      "sha256": "b288e947c60dab5a6505382ba14713462991687bb78855d4e83688c291ec167c"
+      "bytes": 74079,
+      "sha256": "887da77751ab9368fd1431e5a12a682e62710190c710a236c0f116c60f5e5f67"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Cima del Laghetto from Pian delle Betulle routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 24486,
-      "sha256": "8a5c119dd498bfd9244d4d1968af34448c27efd8f1864a3f6d9b0d40b3efdbe2"
+      "sha256": "e416bbc231b9afbcc1e9c95a8b3638941f5f9a27b7d0b6d812533f35608c36f6"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Cima del Laghetto from Pian delle Betulle safety information",
       "url": "safety.json",
       "bytes": 1773,
-      "sha256": "fa2e8c01add572aaecffa7622d8dc6b3d39ccecfecc6ca3b77d5755df40579a7"
+      "sha256": "74fa993973b1df39dcf2fa8d12b9d8ab045f80ed2521df96e85e67d3476f950b"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-luzzana-loop",
+  "distanceKm": 7.4,
+  "ascentM": 471,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 312
+    },
+    {
+      "km": 0.6,
+      "elev": 405
+    },
+    {
+      "km": 1.1,
+      "elev": 528
+    },
+    {
+      "km": 1.7,
+      "elev": 650
+    },
+    {
+      "km": 2.3,
+      "elev": 747
+    },
+    {
+      "km": 2.8,
+      "elev": 766
+    },
+    {
+      "km": 3.4,
+      "elev": 778
+    },
+    {
+      "km": 3.7,
+      "elev": 790
+    },
+    {
+      "km": 3.8,
+      "elev": 765
+    },
+    {
+      "km": 4.4,
+      "elev": 676
+    },
+    {
+      "km": 5,
+      "elev": 570
+    },
+    {
+      "km": 5.5,
+      "elev": 465
+    },
+    {
+      "km": 6.1,
+      "elev": 425
+    },
+    {
+      "km": 6.6,
+      "elev": 404
+    },
+    {
+      "km": 7.2,
+      "elev": 332
+    },
+    {
+      "km": 7.4,
+      "elev": 316
+    }
+  ]
+}

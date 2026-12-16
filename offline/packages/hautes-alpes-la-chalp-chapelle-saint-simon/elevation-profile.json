@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-la-chalp-chapelle-saint-simon",
+  "distanceKm": 7.3,
+  "ascentM": 533,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1761
+    },
+    {
+      "km": 0.6,
+      "elev": 1890
+    },
+    {
+      "km": 1.1,
+      "elev": 2029
+    },
+    {
+      "km": 1.7,
+      "elev": 2152
+    },
+    {
+      "km": 2.2,
+      "elev": 2221
+    },
+    {
+      "km": 2.8,
+      "elev": 2247
+    },
+    {
+      "km": 3,
+      "elev": 2254
+    },
+    {
+      "km": 3.3,
+      "elev": 2200
+    },
+    {
+      "km": 3.8,
+      "elev": 2204
+    },
+    {
+      "km": 4.3,
+      "elev": 2254
+    },
+    {
+      "km": 4.9,
+      "elev": 2219
+    },
+    {
+      "km": 5.5,
+      "elev": 2190
+    },
+    {
+      "km": 6,
+      "elev": 2065
+    },
+    {
+      "km": 6.6,
+      "elev": 1940
+    },
+    {
+      "km": 7.1,
+      "elev": 1789
+    },
+    {
+      "km": 7.3,
+      "elev": 1761
+    }
+  ]
+}

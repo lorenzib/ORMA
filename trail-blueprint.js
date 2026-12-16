@@ -618,6 +618,8 @@
       document.addEventListener('click', (e) => {
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
+      const morePanel = moreMenu.querySelector('.td2-more-menu');
+      if (morePanel && window.OrmaSheetPull) window.OrmaSheetPull(morePanel, () => { moreMenu.open = false; });
     }
     // Out of season (21 Nov review): the first action is Save, which saves
     // the walk for its season, and Record moves into More. The label is
@@ -670,6 +672,7 @@
         sharePop.hidden = true;
         shareBtn.setAttribute('aria-expanded', 'false');
       };
+      if (window.OrmaSheetPull) window.OrmaSheetPull(sharePop, closeShare);
       const updateShareLinks = () => {
         const details = shareDetails();
         if (smsLink) smsLink.href = 'sms:?body=' + encodeURIComponent(details.text);

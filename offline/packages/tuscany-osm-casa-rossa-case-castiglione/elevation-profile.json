@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-casa-rossa-case-castiglione",
+  "distanceKm": 6.6,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 467
+    },
+    {
+      "km": 0.4,
+      "elev": 476
+    },
+    {
+      "km": 0.6,
+      "elev": 445
+    },
+    {
+      "km": 1,
+      "elev": 382
+    },
+    {
+      "km": 1.5,
+      "elev": 360
+    },
+    {
+      "km": 2,
+      "elev": 345
+    },
+    {
+      "km": 2.3,
+      "elev": 333
+    },
+    {
+      "km": 2.6,
+      "elev": 351
+    },
+    {
+      "km": 3,
+      "elev": 385
+    },
+    {
+      "km": 3.5,
+      "elev": 383
+    },
+    {
+      "km": 4,
+      "elev": 354
+    },
+    {
+      "km": 4.5,
+      "elev": 343
+    },
+    {
+      "km": 5,
+      "elev": 359
+    },
+    {
+      "km": 5.5,
+      "elev": 371
+    },
+    {
+      "km": 6.1,
+      "elev": 461
+    },
+    {
+      "km": 6.5,
+      "elev": 466
+    },
+    {
+      "km": 6.6,
+      "elev": 467
+    }
+  ]
+}

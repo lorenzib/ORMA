@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-combe-lagier-chapelle-saint-pierre-et-saint-paul",
+  "distanceKm": 2.9,
+  "ascentM": 56,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1988
+    },
+    {
+      "km": 0.2,
+      "elev": 2006
+    },
+    {
+      "km": 0.4,
+      "elev": 2010
+    },
+    {
+      "km": 0.7,
+      "elev": 2013
+    },
+    {
+      "km": 0.9,
+      "elev": 2004
+    },
+    {
+      "km": 1.1,
+      "elev": 2013
+    },
+    {
+      "km": 1.3,
+      "elev": 2021
+    },
+    {
+      "km": 1.4,
+      "elev": 2030
+    },
+    {
+      "km": 1.5,
+      "elev": 2026
+    },
+    {
+      "km": 1.7,
+      "elev": 2011
+    },
+    {
+      "km": 1.9,
+      "elev": 2009
+    },
+    {
+      "km": 2.2,
+      "elev": 2010
+    },
+    {
+      "km": 2.4,
+      "elev": 2011
+    },
+    {
+      "km": 2.6,
+      "elev": 2002
+    },
+    {
+      "km": 2.8,
+      "elev": 1996
+    },
+    {
+      "km": 2.9,
+      "elev": 1988
+    }
+  ]
+}

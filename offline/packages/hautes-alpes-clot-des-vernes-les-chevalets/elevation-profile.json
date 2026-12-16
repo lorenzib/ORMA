@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-clot-des-vernes-les-chevalets",
+  "distanceKm": 2.7,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1183
+    },
+    {
+      "km": 0.2,
+      "elev": 1200
+    },
+    {
+      "km": 0.4,
+      "elev": 1235
+    },
+    {
+      "km": 0.6,
+      "elev": 1271
+    },
+    {
+      "km": 0.8,
+      "elev": 1307
+    },
+    {
+      "km": 1,
+      "elev": 1330
+    },
+    {
+      "km": 1.2,
+      "elev": 1320
+    },
+    {
+      "km": 1.3,
+      "elev": 1339
+    },
+    {
+      "km": 1.4,
+      "elev": 1330
+    },
+    {
+      "km": 1.6,
+      "elev": 1329
+    },
+    {
+      "km": 1.8,
+      "elev": 1313
+    },
+    {
+      "km": 2,
+      "elev": 1277
+    },
+    {
+      "km": 2.2,
+      "elev": 1240
+    },
+    {
+      "km": 2.4,
+      "elev": 1211
+    },
+    {
+      "km": 2.6,
+      "elev": 1178
+    },
+    {
+      "km": 2.7,
+      "elev": 1183
+    }
+  ]
+}

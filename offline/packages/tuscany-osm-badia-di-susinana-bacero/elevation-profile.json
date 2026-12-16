@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-badia-di-susinana-bacero",
+  "distanceKm": 7.4,
+  "ascentM": 495,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 371
+    },
+    {
+      "km": 0.6,
+      "elev": 393
+    },
+    {
+      "km": 1.1,
+      "elev": 463
+    },
+    {
+      "km": 1.7,
+      "elev": 622
+    },
+    {
+      "km": 2.3,
+      "elev": 685
+    },
+    {
+      "km": 2.8,
+      "elev": 709
+    },
+    {
+      "km": 3.4,
+      "elev": 688
+    },
+    {
+      "km": 3.7,
+      "elev": 740
+    },
+    {
+      "km": 3.9,
+      "elev": 720
+    },
+    {
+      "km": 4.4,
+      "elev": 697
+    },
+    {
+      "km": 5,
+      "elev": 696
+    },
+    {
+      "km": 5.6,
+      "elev": 642
+    },
+    {
+      "km": 6.1,
+      "elev": 534
+    },
+    {
+      "km": 6.7,
+      "elev": 414
+    },
+    {
+      "km": 7.3,
+      "elev": 359
+    },
+    {
+      "km": 7.4,
+      "elev": 371
+    }
+  ]
+}

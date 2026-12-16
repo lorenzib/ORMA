@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pine-bedollo-cros-del-cuc",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 191,
+    "highestPointM": 1511,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.172518,
+    "lng": 11.300264,
+    "label": "The car park by the playground above the Baita Alpina in Bedollo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1803225,
+      "lng": 11.3015386,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1804269,
+      "lng": 11.3047979,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Up to the Cròs del Cuc from Bedollo": "Alla Cròs del Cuc da Bedollo",
+    "The car park by the playground above the Baita Alpina in Bedollo, the published start": "Il parcheggio presso il parco giochi sopra la Baita Alpina a Bedollo, la partenza indicata",
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes.": "Sulla strada forestale possono passare mezzi forestali: tieni il cane vicino e fatti da parte quando ne arriva uno."
+  }
+}
