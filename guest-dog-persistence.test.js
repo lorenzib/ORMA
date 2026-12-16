@@ -15,6 +15,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
     expect(next('trail.html?id=lago-di-carezza-loop#map')).toBe('/trail.html?id=lago-di-carezza-loop#map');
     expect(next('trails/lago-di-braies-seeweg-circuit.html')).toBe('/trails/lago-di-braies-seeweg-circuit.html');
     expect(next('browse-trails.html?region=savoy')).toBe('/browse-trails.html?region=savoy');
+    expect(next('it/trail.html?id=lago-di-carezza-loop')).toBe('/it/trail.html?id=lago-di-carezza-loop');
     expect(returnFor('?wizard=1')).toBe('');
     for(const hostile of ['https://evil.example/trail.html', '//evil.example/trail.html', '/trail.html', 'javascript:alert(1)', 'account.html']){
       expect(next(hostile)).toBe('');
@@ -129,7 +130,7 @@ describe('guest dog persistence and the quick wizard chairlift question', () => 
 
   test('the homepage ships the new controller and guest-context versions', () => {
     const html = read('index.html');
-    expect(html).toContain('homepage-search.js?v=20261214-3');
+    expect(html).toContain('homepage-search.js?v=20261216-1');
     expect(html).toContain('guest-context.js?v=20261208-2');
   });
 });

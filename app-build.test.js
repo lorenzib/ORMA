@@ -279,7 +279,7 @@ describe('the app has a bottom tab bar', () => {
     // the list on the homepage; in the app it is index.html itself.
     expect(nav).toContain("const EXPLORE_HREF = './?view=explore';");
     const tabs = [...nav.matchAll(/\['\w+', (EXPLORE_HREF|'[\w-]+\.html'), '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1].replace(/'/g, ''));
-    expect(tabs).toEqual(['EXPLORE_HREF', 'saved.html', 'walk.html', 'dog.html']);
+    expect(tabs).toEqual(['EXPLORE_HREF', 'saved.html', 'walk.html', 'journal.html']);
     const targets = tabs.slice(1);
     expect(nav).toContain("inApp && key === 'trails' ? 'index.html' : href");
     expect([...targets, 'index.html'].filter(target => !files.has(target))).toEqual([]);
@@ -410,10 +410,10 @@ describe('the app trail page', () => {
     for(const rule of heroRules) expect(rule).not.toMatch(/background:|[{;]color:/);
   });
 
-  test('Walks nearby sits under the top row, clear of the Photo/Map switch', () => {
-    expect(trail).toContain('id="nearbyMapBtn"');
+  test('the top row is clear of the Photo/Map switch; no Walks nearby button on the map', () => {
+    expect(trail).not.toContain('id="nearbyMapBtn"');
     expect(shell).toMatch(/\.app-trail-switch\{position:absolute;z-index:30;top:calc\(12px \+ env\(safe-area-inset-top,0px\)\);left:50%/);
-    expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #nearbyMapBtn\{top:calc\(70px \+ env\(safe-area-inset-top,0px\)\);left:68px;\}/);
+    expect(shell).not.toContain('#nearbyMapBtn');
     // The live pill is centred on the row below, so it cannot land on the button.
     expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #tdLivePill\{top:calc\(114px/);
   });

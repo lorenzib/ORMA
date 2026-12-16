@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "livinallongo-del-col-di-lana-osmcai-045-sotto-rifugio-cherz",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.7,
+    "ascentM": 507,
+    "highestPointM": 2071,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.500634,
+    "lng": 11.887714,
+    "label": "The car park at Varda"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5100727,
+      "lng": 11.9088141,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sotto Rifugio Cherz from Varda": "Sotto Rifugio Cherz da Varda",
+    "The car park at Varda": "Il parcheggio di Varda",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-fabbiano-minazzana",
+  "distanceKm": 5.3,
+  "ascentM": 226,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 376
+    },
+    {
+      "km": 0.4,
+      "elev": 437
+    },
+    {
+      "km": 0.8,
+      "elev": 453
+    },
+    {
+      "km": 1.2,
+      "elev": 428
+    },
+    {
+      "km": 1.6,
+      "elev": 428
+    },
+    {
+      "km": 2,
+      "elev": 474
+    },
+    {
+      "km": 2.4,
+      "elev": 508
+    },
+    {
+      "km": 2.7,
+      "elev": 501
+    },
+    {
+      "km": 3.1,
+      "elev": 473
+    },
+    {
+      "km": 3.5,
+      "elev": 443
+    },
+    {
+      "km": 3.9,
+      "elev": 420
+    },
+    {
+      "km": 4.3,
+      "elev": 450
+    },
+    {
+      "km": 4.7,
+      "elev": 452
+    },
+    {
+      "km": 5.1,
+      "elev": 395
+    },
+    {
+      "km": 5.3,
+      "elev": 376
+    }
+  ]
+}

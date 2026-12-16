@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl451-campo-di-sotto",
+  "distanceKm": 3.2,
+  "ascentM": 367,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1154
+    },
+    {
+      "km": 0.3,
+      "elev": 1220
+    },
+    {
+      "km": 0.5,
+      "elev": 1275
+    },
+    {
+      "km": 0.7,
+      "elev": 1355
+    },
+    {
+      "km": 1,
+      "elev": 1429
+    },
+    {
+      "km": 1.2,
+      "elev": 1506
+    },
+    {
+      "km": 1.5,
+      "elev": 1528
+    },
+    {
+      "km": 1.7,
+      "elev": 1530
+    },
+    {
+      "km": 2,
+      "elev": 1515
+    },
+    {
+      "km": 2.2,
+      "elev": 1444
+    },
+    {
+      "km": 2.5,
+      "elev": 1360
+    },
+    {
+      "km": 2.7,
+      "elev": 1282
+    },
+    {
+      "km": 2.9,
+      "elev": 1225
+    },
+    {
+      "km": 3.2,
+      "elev": 1164
+    }
+  ]
+}

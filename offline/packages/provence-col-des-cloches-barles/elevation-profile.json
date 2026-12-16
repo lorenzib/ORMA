@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-des-cloches-barles",
+  "distanceKm": 9.3,
+  "ascentM": 552,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1150
+    },
+    {
+      "km": 0.7,
+      "elev": 1273
+    },
+    {
+      "km": 1.4,
+      "elev": 1328
+    },
+    {
+      "km": 2.1,
+      "elev": 1452
+    },
+    {
+      "km": 2.8,
+      "elev": 1562
+    },
+    {
+      "km": 3.5,
+      "elev": 1633
+    },
+    {
+      "km": 4.2,
+      "elev": 1702
+    },
+    {
+      "km": 4.6,
+      "elev": 1716
+    },
+    {
+      "km": 4.8,
+      "elev": 1709
+    },
+    {
+      "km": 5.5,
+      "elev": 1637
+    },
+    {
+      "km": 6.2,
+      "elev": 1594
+    },
+    {
+      "km": 6.9,
+      "elev": 1475
+    },
+    {
+      "km": 7.6,
+      "elev": 1362
+    },
+    {
+      "km": 8.3,
+      "elev": 1290
+    },
+    {
+      "km": 9,
+      "elev": 1199
+    },
+    {
+      "km": 9.3,
+      "elev": 1150
+    }
+  ]
+}

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "One crossing of the Onach road (SP125) at about km 2.3: cross with care": "Un attraversamento della strada per Onies (SP125) verso il km 2,3: attraversa con attenzione",
   "Farmed meadows line the lanes: St. Lorenzen keeps dogs off them in the growing season": "Le stradine costeggiano prati coltivati: San Lorenzo di Sebato vieta ai cani di entrarci nella stagione vegetativa",
   "The bunker itself is private and can be visited only on a guided tour": "Il bunker è privato e si può visitare solo con una visita guidata",
-  "Village lanes, forest tracks and paths": "Stradine di paese, strade forestali e sentieri",
+  "Village lanes, forest tracks and paths": "Stradine di paese, piste forestali e sentieri",
   "By the church of St. Margareth in Montal, where the Bunkerweg leaves the village road (free car park at the church)": "Vicino alla chiesa di Santa Margherita a Mantana, dove il Bunkerweg lascia la strada del paese (parcheggio gratuito alla chiesa)",
   "The stone bell tower with its red spire and the steep shingled roof of St. Margareth's church in Montal, village houses beside it and a forested slope behind": "Il campanile in pietra con la guglia rossa e il ripido tetto di scandole della chiesa di Santa Margherita a Mantana, con le case del paese accanto e un pendio boscoso alle spalle",
   "Partly shaded: about two fifths runs through woods; the lanes round Montal are open.": "In parte all’ombra: circa due quinti passano nel bosco; le stradine intorno a Mantana sono aperte.",

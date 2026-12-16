@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-crepon-rocaledes-saint-mitre",
+  "distanceKm": 6.1,
+  "ascentM": 124,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 24
+    },
+    {
+      "km": 0.3,
+      "elev": 20
+    },
+    {
+      "km": 0.5,
+      "elev": 23
+    },
+    {
+      "km": 0.9,
+      "elev": 35
+    },
+    {
+      "km": 1.4,
+      "elev": 63
+    },
+    {
+      "km": 1.8,
+      "elev": 36
+    },
+    {
+      "km": 2.3,
+      "elev": 88
+    },
+    {
+      "km": 2.8,
+      "elev": 83
+    },
+    {
+      "km": 3.2,
+      "elev": 86
+    },
+    {
+      "km": 3.7,
+      "elev": 94
+    },
+    {
+      "km": 3.9,
+      "elev": 103
+    },
+    {
+      "km": 4.1,
+      "elev": 99
+    },
+    {
+      "km": 4.6,
+      "elev": 89
+    },
+    {
+      "km": 5.1,
+      "elev": 90
+    },
+    {
+      "km": 5.5,
+      "elev": 74
+    },
+    {
+      "km": 6,
+      "elev": 26
+    },
+    {
+      "km": 6.1,
+      "elev": 24
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// trento-osmsat-401-monte-calisio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 401 from Martignano in the Trento – Monte Bondone, up through the woods, past Predamala and Quattro Strade, to Monte Calisio, and back the same way": "il sentiero SAT 401 da Martignano nella zona Trento – Monte Bondone, su nel bosco, oltre Predamala e oltre Quattro Strade, fino al Monte Calisio, e ritorno per la stessa via",
+  "SAT path 401 from Martignano through the woods, past Predamala and Quattro Strade, to Monte Calisio at about 1,062 m: 5.9 km there and back with 666 m of climb, about 4 h 15.": "Il sentiero SAT 401 da Martignano nel bosco, oltre Predamala e oltre Quattro Strade, fino al Monte Calisio a circa 1.062 m: 5,9 km andata e ritorno con 666 m di dislivello, circa 4 h 15.",
+  "Start at Martignano: 2.9 km and about 666 m of climbing to Monte Calisio, then the same way back, about 4 h 15 in all, measured by ORMA.": "Parti da Martignano: 2,9 km e circa 666 m di salita fino al Monte Calisio, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurate da ORMA.",
+  "Trento asks for dogs on a lead in places open to the public": "Trento chiede i cani al guinzaglio nei luoghi aperti al pubblico",
+  "About 3.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 3,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path": "Sentiero nel bosco",
+  "The car park at Martignano": "Il parcheggio di Martignano",
+  "Route map of Monte Calisio from Martignano: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Calisio da Martignano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Martignano (about 390 m), where SAT path 401 begins.": "Parti dal parcheggio di Martignano (circa 390 m), dove inizia il sentiero SAT 401.",
+  "Follow the red and white signs for SAT path 401 towards Monte Calisio. On the way the path passes Predamala after about 0.3 km, Quattro Strade after about 1.6 km and Crosara del Colet after about 2.3 km. It reaches Monte Calisio (about 1,062 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 401 in direzione del Monte Calisio. Lungo il percorso il sentiero passa per Predamala dopo circa 0,3 km, per Quattro Strade dopo circa 1,6 km e per Crosara del Colet dopo circa 2,3 km. Arriva al Monte Calisio (circa 1.062 m) dopo 2,9 km. Torna per la stessa via.",
+  "SAT 401 signs from Martignano; past Predamala; past Quattro Strade; past Crosara del Colet; on to Monte Calisio; back the same way.": "Segnavia SAT 401 da Martignano; oltre Predamala; oltre Quattro Strade; oltre Crosara del Colet; fino al Monte Calisio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

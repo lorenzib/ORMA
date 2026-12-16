@@ -1344,10 +1344,12 @@
   function wizardReturn() {
     var next = new URLSearchParams(window.location.search).get('next') || '';
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(next)) return '';
-    if (!/^(?:(?:trail|browse-trails|compare|saved|journal|collections|collection|safety-guide|route-planner|downloads|how-scoring-works)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next)) return '';
-    // Resolve it on this site and keep only a same-origin path, never the raw value.
+    // Italian pages live under it/ and are returned to as such.
+    if (!/^(?:it\/)?(?:(?:trail|browse-trails|compare|saved|journal|dog|collections|collection|safety-guide|route-planner|downloads|how-scoring-works|about|contact)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next)) return '';
+    // Resolve it from the site root (next is root-relative, it/ included) and
+    // keep only a same-origin path, never the raw value.
     var url;
-    try { url = new URL(next, window.location.href); } catch (e) { return ''; }
+    try { url = new URL(next, window.location.origin + '/'); } catch (e) { return ''; }
     if (url.origin !== window.location.origin || !/^\/(?![\/\\])/.test(url.pathname)) return '';
     return url.pathname + url.search + url.hash;
   }

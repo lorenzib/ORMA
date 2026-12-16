@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Garessio 2000: 2.4 km and about 296 m up to Monte Berlino, then the same way back, about 2 h 15 in all, measured by ORMA. The top is at about 1,659 m, where snow lies late: a walk for summer and early autumn.": "Parti da Garessio 2000: 2,4 km e circa 296 m di salita fino al Monte Berlino, poi ritorno per la stessa via, circa 2 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.659 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Garessio 2000, Garessio, where waymarked path A38A starts": "Garessio 2000, Garessio, dove parte il sentiero A38A",
   "Route map of Monte Berlino from Garessio 2000: its line and its climb, drawn by ORMA": "Mappa del percorso Da Garessio 2000 al Monte Berlino: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",

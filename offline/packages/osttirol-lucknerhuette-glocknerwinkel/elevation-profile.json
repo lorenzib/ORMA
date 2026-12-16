@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-lucknerhuette-glocknerwinkel",
+  "distanceKm": 5.2,
+  "ascentM": 320,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1918
+    },
+    {
+      "km": 0.4,
+      "elev": 1975
+    },
+    {
+      "km": 0.8,
+      "elev": 2029
+    },
+    {
+      "km": 1.2,
+      "elev": 2044
+    },
+    {
+      "km": 1.6,
+      "elev": 2072
+    },
+    {
+      "km": 2.1,
+      "elev": 2187
+    },
+    {
+      "km": 2.4,
+      "elev": 2225
+    },
+    {
+      "km": 2.6,
+      "elev": 2268
+    },
+    {
+      "km": 2.7,
+      "elev": 2240
+    },
+    {
+      "km": 3.1,
+      "elev": 2158
+    },
+    {
+      "km": 3.5,
+      "elev": 2097
+    },
+    {
+      "km": 3.9,
+      "elev": 2055
+    },
+    {
+      "km": 4.3,
+      "elev": 2030
+    },
+    {
+      "km": 4.7,
+      "elev": 1997
+    },
+    {
+      "km": 5.1,
+      "elev": 1934
+    },
+    {
+      "km": 5.2,
+      "elev": 1918
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 117,
+    "highestPointM": 71,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Easy",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 45.788663,
+    "lng": 13.590933,
+    "label": "The car park at San Giovanni di Duino / Štivan"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 1.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 834 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Castello di Duino / Devinski Grad from San Giovanni di Duino / Štivan": "Castello di Duino / Devinski Grad da San Giovanni di Duino / Štivan",
+    "The car park at San Giovanni di Duino / Štivan": "Il parcheggio di San Giovanni di Duino / Štivan",
+    "About 1.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 834 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 834 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

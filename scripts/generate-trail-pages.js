@@ -624,9 +624,7 @@ function directionsSection(t) {
     ? `\n    <style>.sp-route-badge{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:8px;background:#FBF1DC;color:#6B4A12;font-size:13px;}`
       + '.sp-route-steps{display:grid;gap:8px;margin:10px 0;padding-left:22px;}.sp-route-steps li::marker{color:#B54835;font-weight:800;}'
       + `</style>
-    <ol class="sp-route-steps">${stepped.steps.map(step => `<li>${step.source
-      ? `<a class="q-src" href="${escapeHtml(step.source.url)}" title="${escapeHtml(step.source.title)}" rel="noopener">${escapeHtml(tr(step.text))}</a>`
-      : escapeHtml(tr(step.text))}</li>`).join('')}</ol>`
+    <ol class="sp-route-steps">${stepped.steps.map(step => `<li>${escapeHtml(tr(step.text))}</li>`).join('')}</ol>`
     : '';
   return `<h2>${L('How to follow this route')}</h2>
     ${shields}${stepped ? `<p class="sp-route-badge">${escapeHtml(stepped.badge)}</p>` : ''}
@@ -654,7 +652,7 @@ function aboutHtml(t) {
   const dogLines = alongTheWay.lines(t, t.about.dog || [], { words: tr, num, phrase: L });
   const placed = dogLines.some(row => row.ranges);
   const dogRows = dogLines.map(row => `<li>${ormaIcons.print(row.icon, row.care ? { mark: 'care' } : undefined)}`
-    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmWords(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
+    + `<span><b>${row.ranges ? `km ${escapeHtml(alongTheWay.kmShort(row.ranges, num))} · ` : ''}${escapeHtml(row.title)}</b> ${escapeHtml(row.text)}</span></li>`).join('');
   const routeRows = (t.about.rows || []).map(li).join('');
   const section = (title, items) => (items ? `\n  <h3>${L(title)}</h3>\n  <ul class="sp-about-rows">${items}</ul>` : '');
   return `<style>.sp-about-rows{list-style:none;margin:6px 0 18px;padding:0;}.sp-about-rows li{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #EFEDE4;color:#56665A;}.sp-about-rows li b{color:#2E4034;margin-right:4px;}.sp-about-rows .orma-icon{width:28px;height:28px;flex:none;}</style>\n  ${t.about.summary ? `<p>${escapeHtml(tr(t.about.summary))}</p>` : ''}`
@@ -905,14 +903,21 @@ function daylightHtml(t) {
 // months estimated from its high point, and the stretches mapped as ski runs.
 // The page is built once and read all year, so the month a reader is in is
 // marked by the script underneath, from notes written here for every month.
-// A sentence with its source as a quiet link (4 Dec): reads as text, shows the
-// link on hover, and keeps the source and date in its title.
-function quietHtml(line, sources) {
-  return seasonWords.quietLinks(line, sources).map((part) => {
-    if (!part.url) return escapeHtml(part.text);
-    const body = part.text.replace(/\s+$/, '');
-    return `<a class="q-src" href="${escapeHtml(part.url)}" title="${escapeHtml(part.title)}" rel="noopener">${escapeHtml(body)}</a>${escapeHtml(part.text.slice(body.length))}`;
-  }).join('');
+// No hidden links (owner, 14 Dec 2026): the sentences are plain text. Only
+// the dog sentences cite their sources, openly, in one small line: each
+// publisher once, its short name (up to the first comma) as the link, the
+// full name and date in the link's title. Same as trail-blueprint.js.
+function dogSourcesHtml(risks) {
+  const seen = new Set();
+  const links = [];
+  (risks || []).forEach((risk) => (risk.sources || []).forEach((source) => {
+    if (!source || !/^https?:\/\//.test(source.url || '')) return;
+    const name = String(source.label || '').split(',')[0].trim();
+    if (!name || seen.has(name)) return;
+    seen.add(name);
+    links.push(`<a href="${escapeHtml(source.url)}" title="${escapeHtml(seasonWords.sourceTitle(source))}" rel="noopener">${escapeHtml(name)}</a>`);
+  }));
+  return links.length ? `\n    <p class="sp-sources">${L('Sources:')} ${links.join(' · ')}</p>` : '';
 }
 
 function seasonHtml(t) {
@@ -935,21 +940,21 @@ function seasonHtml(t) {
   const winter = words.winter.length
     ? `<p>${words.winter.map(escapeHtml).join(' ')} ${escapeHtml(words.winterNote)}</p>`
     : '';
-  const lifts = words.lifts.map((lift) => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`).join('\n    ');
+  const lifts = words.lifts.map((lift) => `<p>${escapeHtml(lift.line)}</p>`).join('\n    ');
   const winterSun = words.winterSun
-    ? `<p>${escapeHtml(L('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>`
+    ? `<p>${escapeHtml(L('Winter sun: '))}${escapeHtml(words.winterSun.line)}</p>`
     : '';
   const written = ((t.about && t.about.when) || []).map((row) => `<p><b>${escapeHtml(tr(row.title))}</b> ${escapeHtml(tr(row.text))}</p>`).join('\n    ');
   const dog = words.dogSeasons.length
     ? `<h3 class="sp-season-dog">${L('For your dog')}</h3>
-    ${words.dogSeasons.map((risk) => `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('\n    ')}`
+    ${words.dogSeasons.map((risk) => `<p>${escapeHtml(risk.line)}</p>`).join('\n    ')}${dogSourcesHtml(words.dogSeasons)}`
     : '';
   return `<section class="sp-season" id="season" data-season-notes="${escapeHtml(JSON.stringify(notes))}" data-season-warn="${warn.join('')}">
     <h2>${L('When to go')}</h2>
     <p class="sp-season-now" hidden></p>
     ${daylightHtml(t)}
     ${strip}
-    ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : ''}
+    ${words.line ? `<p${words.kind === 'snow' && t.season.snow ? ` class="sp-season-range" data-snow-months="${escapeHtml((t.season.snow.months || []).join(','))}"` : ''}>${escapeHtml(words.line)}</p>` : ''}
     ${lifts}
     ${written}
     ${winter}
@@ -1321,7 +1326,7 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}styles.css?v=20261211-2">
+<link rel="stylesheet" href="${up}styles.css?v=20261214-1">
 <style>
   .sp-hero{padding-top:28px;}
   .sp-breadcrumb{font-size:.85rem;color:var(--ink-soft,#666);margin-bottom:14px;}
@@ -1388,6 +1393,8 @@ ${it ? '' : ITALIAN_COPY_BANNER + '\n'}<title>${escapeHtml(title)}</title>
   .sp-photo-credit__body{display:inline-block;padding:2px 8px;border-radius:6px;background:rgba(20,30,25,.35);}
   .q-src{color:inherit;text-decoration:none;}
   .q-src:hover,.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
+  .sp-sources{margin:2px 0 0;font-size:11.5px;line-height:1.35;color:#6B786F;}
+  .sp-sources a{color:inherit;text-decoration:underline;text-decoration-color:rgba(107,120,111,.45);text-underline-offset:2px;}
   .sp-review-meta{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding-top:14px;border-top:1px solid var(--paper-line,#ddd);font-size:.8rem;color:var(--ink-soft,#666);}
   .sp-review-meta a{flex:none;color:var(--forest,#2E4034);font-weight:700;text-decoration:none;}
   .sp-review-meta a:hover{text-decoration:underline;}
@@ -1417,7 +1424,7 @@ ${JSON.stringify(breadcrumbLd, null, 1)}
     <a href="${sitePageHref('browse-trails.html')}" class="active">${L('Trails')}</a>
     <a href="${sitePageHref('browse-trails.html')}#collections">${L('Collections')}</a>
     <a href="../safety-guide.html">${L('Dog safety')}</a>
-    <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
+    <a href="${sitePageHref('journal.html')}">${L('Journal')}</a>
     <a class="account-btn" href="/?view=login&amp;next=${it ? `${IT_DIR}/` : ''}trails/${slug}.html" data-i18n="nav.login">${L('Log in')}</a>
   </div>
 </div>
@@ -1528,9 +1535,9 @@ ${reviewRecord}
     <div>
       <div class="hp-footer-h">${L('My walks')}</div>
       <div class="hp-footer-links">
-        <a href="${sitePageHref('journal.html')}">${L('My walks')}</a>
+        <a href="${sitePageHref('journal.html')}">${L('Journal')}</a>
         <a href="${sitePageHref('saved.html')}">${L('Saved trails')}</a>
-        <a href="${sitePageHref('downloads.html')}">${L('Downloaded trails')}</a>
+        <a href="${sitePageHref('downloads.html')}">${L('Offline maps')}</a>
         <a href="${sitePageHref('walk.html')}">${L('Record a walk')}</a>
       </div>
     </div>
@@ -1559,7 +1566,7 @@ ${reviewRecord}
 
 <script src="${up}icon-system.js?v=20260717" defer></script>
 <script src="${up}daylight.js?v=20261126-1" defer></script>
-${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261211-2"></script>
+${it ? `<script src="${up}i18n.js"></script>\n` : ''}<script src="${up}mobile-nav.js?v=20261214-2"></script>
 </body>
 </html>
 `;

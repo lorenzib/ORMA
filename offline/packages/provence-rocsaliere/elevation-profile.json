@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rocsaliere",
+  "distanceKm": 3.1,
+  "ascentM": 125,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 559
+    },
+    {
+      "km": 0.2,
+      "elev": 555
+    },
+    {
+      "km": 0.5,
+      "elev": 545
+    },
+    {
+      "km": 0.7,
+      "elev": 552
+    },
+    {
+      "km": 0.9,
+      "elev": 538
+    },
+    {
+      "km": 1.2,
+      "elev": 477
+    },
+    {
+      "km": 1.4,
+      "elev": 453
+    },
+    {
+      "km": 1.6,
+      "elev": 467
+    },
+    {
+      "km": 1.8,
+      "elev": 498
+    },
+    {
+      "km": 2.1,
+      "elev": 518
+    },
+    {
+      "km": 2.3,
+      "elev": 556
+    },
+    {
+      "km": 2.5,
+      "elev": 563
+    },
+    {
+      "km": 2.7,
+      "elev": 559
+    },
+    {
+      "km": 3,
+      "elev": 558
+    },
+    {
+      "km": 3.1,
+      "elev": 559
+    }
+  ]
+}

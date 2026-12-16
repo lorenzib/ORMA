@@ -1,0 +1,16 @@
+// liguria-osm-sottocolle-bragalla in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 401C from Sottocolle across through the woods and open slopes of the hills to Bragalla, and back the same way": "il sentiero 401C da Sottocolle prosegue tra i boschi e i pendii aperti delle colline a Bragalla, e ritorno per la stessa via",
+  "Path 401C from Sottocolle to Bragalla, through the woods and open slopes of the hills: 11.5 km there and back with 450 m of climb, about 4 h 05.": "Il sentiero 401C da Sottocolle a Bragalla, tra i boschi e i pendii aperti delle colline: 11,5 km andata e ritorno con 450 m di dislivello, circa 4 h 05.",
+  "Start at Sottocolle: 5.8 km and about 230 m up to Bragalla, then the same way back, about 4 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Sottocolle: 5,8 km e circa 230 m di salita fino a Bragalla, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
+  "About 0.7 km of path 401C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,7 km del sentiero 401C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
+  "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
+  "Path": "Sentiero",
+  "Sottocolle, where path 401C starts": "Sottocolle, dove parte il sentiero 401C",
+  "Route map of Sottocolle to Bragalla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sottocolle a Bragalla: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Start at Sottocolle. Path 401C starts here: follow its red and white waymarks.": "Parti da Sottocolle. Il sentiero 401C parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 401C past Colla di Mea to Bragalla. Come back the same way.": "Segui i segnavia del sentiero 401C, passando Colla di Mea, fino a Bragalla. Torna per la stessa via.",
+  "Path 401C waymarks from Sottocolle; Colla di Mea; Bragalla; back the same way.": "Segnavia del sentiero 401C da Sottocolle; Colla di Mea; Bragalla; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

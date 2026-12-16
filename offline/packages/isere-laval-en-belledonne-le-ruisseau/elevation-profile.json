@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-laval-en-belledonne-le-ruisseau",
+  "distanceKm": 8.1,
+  "ascentM": 206,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 716
+    },
+    {
+      "km": 0.7,
+      "elev": 770
+    },
+    {
+      "km": 1.3,
+      "elev": 779
+    },
+    {
+      "km": 1.4,
+      "elev": 796
+    },
+    {
+      "km": 1.9,
+      "elev": 793
+    },
+    {
+      "km": 2.5,
+      "elev": 731
+    },
+    {
+      "km": 3.1,
+      "elev": 718
+    },
+    {
+      "km": 3.7,
+      "elev": 706
+    },
+    {
+      "km": 4.2,
+      "elev": 711
+    },
+    {
+      "km": 4.8,
+      "elev": 724
+    },
+    {
+      "km": 5.5,
+      "elev": 708
+    },
+    {
+      "km": 6.1,
+      "elev": 780
+    },
+    {
+      "km": 6.7,
+      "elev": 788
+    },
+    {
+      "km": 7.3,
+      "elev": 770
+    },
+    {
+      "km": 7.9,
+      "elev": 726
+    },
+    {
+      "km": 8.1,
+      "elev": 716
+    }
+  ]
+}

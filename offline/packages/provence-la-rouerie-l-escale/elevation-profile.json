@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-la-rouerie-l-escale",
+  "distanceKm": 12.9,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 451
+    },
+    {
+      "km": 1,
+      "elev": 527
+    },
+    {
+      "km": 2,
+      "elev": 566
+    },
+    {
+      "km": 2.9,
+      "elev": 676
+    },
+    {
+      "km": 3.9,
+      "elev": 805
+    },
+    {
+      "km": 4.9,
+      "elev": 879
+    },
+    {
+      "km": 5.9,
+      "elev": 997
+    },
+    {
+      "km": 6.7,
+      "elev": 1049
+    },
+    {
+      "km": 7.2,
+      "elev": 1060
+    },
+    {
+      "km": 7.7,
+      "elev": 1029
+    },
+    {
+      "km": 8.7,
+      "elev": 927
+    },
+    {
+      "km": 9.7,
+      "elev": 727
+    },
+    {
+      "km": 10.7,
+      "elev": 698
+    },
+    {
+      "km": 11.7,
+      "elev": 592
+    },
+    {
+      "km": 12.6,
+      "elev": 474
+    },
+    {
+      "km": 12.9,
+      "elev": 451
+    }
+  ]
+}

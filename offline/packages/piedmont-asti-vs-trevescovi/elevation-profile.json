@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asti-vs-trevescovi",
+  "distanceKm": 3.9,
+  "ascentM": 87,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 256
+    },
+    {
+      "km": 0.3,
+      "elev": 244
+    },
+    {
+      "km": 0.6,
+      "elev": 236
+    },
+    {
+      "km": 0.9,
+      "elev": 226
+    },
+    {
+      "km": 1.2,
+      "elev": 216
+    },
+    {
+      "km": 1.5,
+      "elev": 201
+    },
+    {
+      "km": 1.8,
+      "elev": 165
+    },
+    {
+      "km": 1.9,
+      "elev": 156
+    },
+    {
+      "km": 2.1,
+      "elev": 171
+    },
+    {
+      "km": 2.4,
+      "elev": 162
+    },
+    {
+      "km": 2.6,
+      "elev": 197
+    },
+    {
+      "km": 2.9,
+      "elev": 223
+    },
+    {
+      "km": 3.2,
+      "elev": 231
+    },
+    {
+      "km": 3.5,
+      "elev": 257
+    },
+    {
+      "km": 3.8,
+      "elev": 252
+    },
+    {
+      "km": 3.9,
+      "elev": 256
+    }
+  ]
+}

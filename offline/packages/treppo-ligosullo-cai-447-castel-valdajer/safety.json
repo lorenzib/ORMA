@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "treppo-ligosullo-cai-447-castel-valdajer",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 719,
+    "highestPointM": 1443,
+    "expectedDuration": "5 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 46.577433,
+    "lng": 13.113728,
+    "label": "Casera Ramaz, where CAI path 447 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paularo asks for dogs on a lead in places open to the public.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Castel Valdajer from Casera Ramaz": "Castel Valdajer da Casera Ramaz",
+    "Casera Ramaz, where CAI path 447 begins": "La Casera Ramaz, dove inizia il sentiero CAI 447",
+    "Paularo asks for dogs on a lead in places open to the public.": "Paularo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

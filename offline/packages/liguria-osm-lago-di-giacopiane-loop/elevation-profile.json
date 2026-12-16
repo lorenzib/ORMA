@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-lago-di-giacopiane-loop",
+  "distanceKm": 4,
+  "ascentM": 85,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.3,
+      "elev": 1015
+    },
+    {
+      "km": 0.6,
+      "elev": 1028
+    },
+    {
+      "km": 0.9,
+      "elev": 1009
+    },
+    {
+      "km": 1.2,
+      "elev": 1010
+    },
+    {
+      "km": 1.5,
+      "elev": 1018
+    },
+    {
+      "km": 1.8,
+      "elev": 1008
+    },
+    {
+      "km": 2.1,
+      "elev": 1020
+    },
+    {
+      "km": 2.4,
+      "elev": 1045
+    },
+    {
+      "km": 2.7,
+      "elev": 1025
+    },
+    {
+      "km": 3,
+      "elev": 1030
+    },
+    {
+      "km": 3.3,
+      "elev": 1043
+    },
+    {
+      "km": 3.6,
+      "elev": 1042
+    },
+    {
+      "km": 3.9,
+      "elev": 1014
+    },
+    {
+      "km": 4,
+      "elev": 1010
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-valpelline-chiesa-parrocchiale-di-san-pantaleone",
+  "distanceKm": 6.4,
+  "ascentM": 395,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 954
+    },
+    {
+      "km": 0.5,
+      "elev": 1039
+    },
+    {
+      "km": 1,
+      "elev": 1123
+    },
+    {
+      "km": 1.5,
+      "elev": 1173
+    },
+    {
+      "km": 2,
+      "elev": 1229
+    },
+    {
+      "km": 2.4,
+      "elev": 1275
+    },
+    {
+      "km": 2.9,
+      "elev": 1320
+    },
+    {
+      "km": 3.2,
+      "elev": 1349
+    },
+    {
+      "km": 3.3,
+      "elev": 1332
+    },
+    {
+      "km": 3.9,
+      "elev": 1283
+    },
+    {
+      "km": 4.3,
+      "elev": 1241
+    },
+    {
+      "km": 4.8,
+      "elev": 1181
+    },
+    {
+      "km": 5.3,
+      "elev": 1144
+    },
+    {
+      "km": 5.8,
+      "elev": 1065
+    },
+    {
+      "km": 6.3,
+      "elev": 980
+    },
+    {
+      "km": 6.4,
+      "elev": 954
+    }
+  ]
+}

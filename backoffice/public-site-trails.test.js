@@ -827,8 +827,125 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1791 and 1789 with walks on the CAI paths of the Apuan Alps and
+    // the Garfagnana.
+    // Then 1850 and 1848 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 3).
+    // Then 1906 and 1904 with 56 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 4).
+    // Then 1963 and 1961 with 57 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 5).
+    // Then 1986 and 1984 with more walks in Provence & Côte d’Azur, from
+    // the Luberon, Alpilles, Sainte-Baume, Verdon, Mont-Ventoux and
+    // Préalpes d’Azur regional parks and the Département du Var.
+    // Then 2041 and 2039 with 55 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 6).
+    // Then 2100 and 2098 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 7).
+    // Then 2149 and 2147 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2164 and 2162 with more walks in Provence & Côte d’Azur, from
+    // the Département des Alpes-Maritimes’ Randoxygène network in the hills
+    // behind the Riviera and the upper valleys.
+    // Then 2182 and 2180 with more walks in Provence & Côte d’Azur:
+    // Randoxygène walks in the Alpes-Maritimes and waymarked routes in the
+    // hills and on the coast of the Bouches-du-Rhône, the Var and the Pays
+    // de Grasse.
+    // Then 2223 and 2221 with 41 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 14).
+    // Then 2282 and 2280 with 59 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 15).
+    // Then 2305 and 2303 with 25 walks from the SAT path register in
+    // Trentino (Val di Non, Val di Sole and Val di Fassa), drawn from the
+    // OSM waymarked line with figures measured by ORMA (OSM east lane).
+    // Then 2319 and 2317 with 14 photo-held Veneto and Dolomites walks
+    // built with their route map (holds-veneto-2): four in the Vicenza
+    // prealps, two on the Asiago plateau, one in the Catena delle Tre
+    // Croci, two in Val di Zoldo, four under the Marmolada and one at
+    // Arabba.
+    // Then 2405 and 2403 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2453 and 2451 with 48 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 16).
+    // Then 2480 and 2478 with 28 walks on CAI Friuli Venezia Giulia paths
+    // (Carso, Natisone valleys, Valcellina, Piancavallo, Carnia, Canal del
+    // Ferro and Tarvisio), drawn from the OSM waymarked line with figures
+    // measured by ORMA and the path pages' own one-way figures (OSM east
+    // lane).
+    // Then 2515 and 2513 with 35 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 17).
+    // Then 2553 and 2551 with 38 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 18).
+    // Then 2554 and 2552 with the first Obwalden walk, the Haldimattstock
+    // loop from Glaubenbielen above Giswil (map picture until a photo
+    // comes).
+    // Then 2557 and 2555 with three walks in the Bernese Oberland: the
+    // Bussalp above Grindelwald, the Brünig pass and Hohfluh, and
+    // Unterstock above Innertkirchen (all with the map picture until a
+    // photo comes).
+    // Then 2566 and 2564 with nine photo-held Lombardy walks built with
+    // their route map (holds-lombardy-2)
+    // Then 2568 and 2566 with two more walks above Bagno di Romagna: the
+    // Partisan Janosik loop at Strabatenza and La Strada to Metato.
+    // Then 2594 and 2592 with 26 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 19).
+    // Then 2614 and 2612 with 20 photo-held Trentino walks built with their
+    // route map (holds-trentino-2).
+    // Then 2616 and 2614 with two East Tyrol hut walks: the Porzehütte
+    // above Obertilliach and the Lucknerhütte below the Großglockner.
+    // Then 2651 and 2649 with 35 walks on CAI and SAT waymarked paths that
+    // no published register lists (Trentino, Belluno, Vicenza, Verona,
+    // Treviso, Pordenone and Udine), drawn from the OSM waymarked line with
+    // all figures measured by ORMA (OSM east lane).
+    // Then 2663 and 2661 with 12 photo-held Trentino walks built with their
+    // route map (holds-trentino-3).
+    // Then 2667 and 2665 with four walks built under the owner’s calls of
+    // 14 December: Braunwald – Nussbüel (Glarus), Grindelwald – Aellfluh –
+    // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
+    // winter walk from Niederau (Wildschönau), all with the map picture
+    // until a photo comes.
+    // Then 2685 and 2683 with more photo-held South Tyrol and Trentino
+    // walks built with their route map as the picture (owner, 10 December
+    // 2026) and three walks the owner released on 14 December 2026.
+    // Then 2740 and 2738 with 55 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 1).
+    // Then 2784 and 2782 with more walks in Provence & Côte d’Azur:
+    // Randoxygène routes in the Alpes-Maritimes hills and the hills round
+    // Digne, the Duyes and Asse valleys, the Annot sandstone country and
+    // the Luberon edge of the Alpes-de-Haute-Provence.
+    // Then 2791 and 2789 with seven photo-held Piedmont and Aosta Valley
+    // walks (Canavese, Monviso park, Monferrato Astigiano, Gressoney)
+    // published with their route map (owner, 10 Dec).
+    // Then 2829 and 2827 with 38 walks on CAI paths from Veneto's regional
+    // list of alpine paths (Pasubio, Val Posina, Val d'Astico, Tonezza,
+    // Agordino, Cadore, Ampezzo, Zoldo and Comelico), drawn from the OSM
+    // waymarked line with figures measured by ORMA (OSM east lane).
+    // Then 2845 and 2843 with more photo-held South Tyrol, Trentino and
+    // Belluno walks built with their route map as the picture (owner, 10
+    // December 2026), and two walks the coordinator settled on 14 December
+    // 2026.
+    // Then 2877 and 2875 with more walks in the Alpes-de-Haute-Provence:
+    // the hills round Digne and Sisteron, the Montagne de Lure foothills,
+    // the Verdon lakes and the Annot sandstone country.
+    // Then 2937 and 2935 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère, Hautes-Alpes and
+    // Alpes-de-Haute-Provence (OSM French Alps lane, batch 1).
+    // Then 2944 and 2942 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 2953 and 2951 with more walks in Provence & Côte d’Azur:
+    // waymarked routes in the Verdon, the Var hills, the Pays de Grasse and
+    // the Bouches-du-Rhône.
+    // Then 3013 and 3011 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère, Hautes-Alpes and
+    // Alpes-de-Haute-Provence (OSM French Alps lane, batch 2).
+    // Then 3037 and 3035 with twenty-four photo-held French Alps walks
+    // (Hautes-Alpes, Écrins, Bauges, Tarentaise and Maurienne) published
+    // with their route map (owner, 10 Dec).
+    // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
+    // routes of the Parc national des Calanques above Marseille and Cassis,
+    // and the lavender plateau of Mison.
+    expect(catalogue).toHaveLength(3039);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
   });
 
   test('requires the artwork the public trail page needs',()=>{

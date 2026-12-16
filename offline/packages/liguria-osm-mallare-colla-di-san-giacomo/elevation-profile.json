@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-mallare-colla-di-san-giacomo",
+  "distanceKm": 9.8,
+  "ascentM": 328,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 470
+    },
+    {
+      "km": 0.8,
+      "elev": 503
+    },
+    {
+      "km": 1.5,
+      "elev": 532
+    },
+    {
+      "km": 2.3,
+      "elev": 583
+    },
+    {
+      "km": 3,
+      "elev": 641
+    },
+    {
+      "km": 3.7,
+      "elev": 705
+    },
+    {
+      "km": 4.5,
+      "elev": 767
+    },
+    {
+      "km": 4.9,
+      "elev": 804
+    },
+    {
+      "km": 5.1,
+      "elev": 793
+    },
+    {
+      "km": 5.8,
+      "elev": 722
+    },
+    {
+      "km": 6.6,
+      "elev": 652
+    },
+    {
+      "km": 7.3,
+      "elev": 593
+    },
+    {
+      "km": 8.1,
+      "elev": 543
+    },
+    {
+      "km": 8.8,
+      "elev": 507
+    },
+    {
+      "km": 9.6,
+      "elev": 479
+    },
+    {
+      "km": 9.8,
+      "elev": 470
+    }
+  ]
+}

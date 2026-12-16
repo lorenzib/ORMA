@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baite-dei-forni-rifugio-pizzini-frattola",
+  "distanceKm": 8.7,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2216
+    },
+    {
+      "km": 0.7,
+      "elev": 2307
+    },
+    {
+      "km": 1.3,
+      "elev": 2351
+    },
+    {
+      "km": 2,
+      "elev": 2418
+    },
+    {
+      "km": 2.6,
+      "elev": 2479
+    },
+    {
+      "km": 3.3,
+      "elev": 2543
+    },
+    {
+      "km": 4,
+      "elev": 2621
+    },
+    {
+      "km": 4.3,
+      "elev": 2683
+    },
+    {
+      "km": 4.5,
+      "elev": 2655
+    },
+    {
+      "km": 5.2,
+      "elev": 2562
+    },
+    {
+      "km": 5.8,
+      "elev": 2508
+    },
+    {
+      "km": 6.5,
+      "elev": 2446
+    },
+    {
+      "km": 7.2,
+      "elev": 2362
+    },
+    {
+      "km": 7.9,
+      "elev": 2324
+    },
+    {
+      "km": 8.5,
+      "elev": 2238
+    },
+    {
+      "km": 8.7,
+      "elev": 2216
+    }
+  ]
+}

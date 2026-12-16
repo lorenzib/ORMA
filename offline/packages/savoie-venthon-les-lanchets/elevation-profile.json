@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-venthon-les-lanchets",
+  "distanceKm": 3.1,
+  "ascentM": 334,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 516
+    },
+    {
+      "km": 0.2,
+      "elev": 572
+    },
+    {
+      "km": 0.5,
+      "elev": 617
+    },
+    {
+      "km": 0.7,
+      "elev": 663
+    },
+    {
+      "km": 0.9,
+      "elev": 720
+    },
+    {
+      "km": 1.2,
+      "elev": 758
+    },
+    {
+      "km": 1.4,
+      "elev": 830
+    },
+    {
+      "km": 1.5,
+      "elev": 849
+    },
+    {
+      "km": 1.6,
+      "elev": 844
+    },
+    {
+      "km": 1.8,
+      "elev": 776
+    },
+    {
+      "km": 2.1,
+      "elev": 728
+    },
+    {
+      "km": 2.3,
+      "elev": 685
+    },
+    {
+      "km": 2.5,
+      "elev": 634
+    },
+    {
+      "km": 2.8,
+      "elev": 593
+    },
+    {
+      "km": 3,
+      "elev": 530
+    },
+    {
+      "km": 3.1,
+      "elev": 516
+    }
+  ]
+}

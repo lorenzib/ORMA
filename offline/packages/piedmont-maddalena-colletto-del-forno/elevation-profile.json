@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maddalena-colletto-del-forno",
+  "distanceKm": 7.9,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 765
+    },
+    {
+      "km": 0.6,
+      "elev": 797
+    },
+    {
+      "km": 1.2,
+      "elev": 826
+    },
+    {
+      "km": 1.8,
+      "elev": 897
+    },
+    {
+      "km": 2.4,
+      "elev": 980
+    },
+    {
+      "km": 3,
+      "elev": 1020
+    },
+    {
+      "km": 3.6,
+      "elev": 1104
+    },
+    {
+      "km": 3.9,
+      "elev": 1130
+    },
+    {
+      "km": 4.2,
+      "elev": 1104
+    },
+    {
+      "km": 4.8,
+      "elev": 1025
+    },
+    {
+      "km": 5.4,
+      "elev": 980
+    },
+    {
+      "km": 6,
+      "elev": 897
+    },
+    {
+      "km": 6.6,
+      "elev": 839
+    },
+    {
+      "km": 7.2,
+      "elev": 793
+    },
+    {
+      "km": 7.8,
+      "elev": 769
+    },
+    {
+      "km": 7.9,
+      "elev": 765
+    }
+  ]
+}

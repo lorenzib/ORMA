@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bruga-ca-verina",
+  "distanceKm": 3.5,
+  "ascentM": 139,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 458
+    },
+    {
+      "km": 0.1,
+      "elev": 453
+    },
+    {
+      "km": 0.3,
+      "elev": 496
+    },
+    {
+      "km": 0.5,
+      "elev": 501
+    },
+    {
+      "km": 0.8,
+      "elev": 538
+    },
+    {
+      "km": 1.1,
+      "elev": 576
+    },
+    {
+      "km": 1.3,
+      "elev": 588
+    },
+    {
+      "km": 1.6,
+      "elev": 588
+    },
+    {
+      "km": 1.7,
+      "elev": 596
+    },
+    {
+      "km": 1.9,
+      "elev": 595
+    },
+    {
+      "km": 2.1,
+      "elev": 586
+    },
+    {
+      "km": 2.4,
+      "elev": 583
+    },
+    {
+      "km": 2.7,
+      "elev": 548
+    },
+    {
+      "km": 2.9,
+      "elev": 506
+    },
+    {
+      "km": 3.2,
+      "elev": 499
+    },
+    {
+      "km": 3.5,
+      "elev": 458
+    }
+  ]
+}

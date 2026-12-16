@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pecciola-oratorio-della-visitazione",
+  "distanceKm": 3.5,
+  "ascentM": 417,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 627
+    },
+    {
+      "km": 0.3,
+      "elev": 638
+    },
+    {
+      "km": 0.5,
+      "elev": 695
+    },
+    {
+      "km": 0.8,
+      "elev": 666
+    },
+    {
+      "km": 1.1,
+      "elev": 754
+    },
+    {
+      "km": 1.3,
+      "elev": 856
+    },
+    {
+      "km": 1.6,
+      "elev": 923
+    },
+    {
+      "km": 1.7,
+      "elev": 937
+    },
+    {
+      "km": 1.8,
+      "elev": 925
+    },
+    {
+      "km": 2.1,
+      "elev": 865
+    },
+    {
+      "km": 2.4,
+      "elev": 780
+    },
+    {
+      "km": 2.6,
+      "elev": 670
+    },
+    {
+      "km": 2.9,
+      "elev": 694
+    },
+    {
+      "km": 3.2,
+      "elev": 659
+    },
+    {
+      "km": 3.4,
+      "elev": 612
+    },
+    {
+      "km": 3.5,
+      "elev": 627
+    }
+  ]
+}

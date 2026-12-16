@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-crozat-le-biollay",
+  "distanceKm": 2.4,
+  "ascentM": 283,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1028
+    },
+    {
+      "km": 0.1,
+      "elev": 1028
+    },
+    {
+      "km": 0.2,
+      "elev": 1077
+    },
+    {
+      "km": 0.4,
+      "elev": 1141
+    },
+    {
+      "km": 0.6,
+      "elev": 1189
+    },
+    {
+      "km": 0.7,
+      "elev": 1203
+    },
+    {
+      "km": 0.9,
+      "elev": 1257
+    },
+    {
+      "km": 1.1,
+      "elev": 1293
+    },
+    {
+      "km": 1.2,
+      "elev": 1309
+    },
+    {
+      "km": 1.4,
+      "elev": 1264
+    },
+    {
+      "km": 1.6,
+      "elev": 1213
+    },
+    {
+      "km": 1.8,
+      "elev": 1189
+    },
+    {
+      "km": 2,
+      "elev": 1153
+    },
+    {
+      "km": 2.1,
+      "elev": 1092
+    },
+    {
+      "km": 2.3,
+      "elev": 1028
+    },
+    {
+      "km": 2.4,
+      "elev": 1028
+    }
+  ]
+}

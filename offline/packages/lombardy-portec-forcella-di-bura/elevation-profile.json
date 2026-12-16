@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-portec-forcella-di-bura",
+  "distanceKm": 10,
+  "ascentM": 594,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.8,
+      "elev": 888
+    },
+    {
+      "km": 0.9,
+      "elev": 909
+    },
+    {
+      "km": 1.5,
+      "elev": 867
+    },
+    {
+      "km": 2.3,
+      "elev": 768
+    },
+    {
+      "km": 3.1,
+      "elev": 727
+    },
+    {
+      "km": 3.8,
+      "elev": 741
+    },
+    {
+      "km": 4.6,
+      "elev": 667
+    },
+    {
+      "km": 5,
+      "elev": 630
+    },
+    {
+      "km": 5.2,
+      "elev": 647
+    },
+    {
+      "km": 6,
+      "elev": 713
+    },
+    {
+      "km": 6.7,
+      "elev": 754
+    },
+    {
+      "km": 7.5,
+      "elev": 773
+    },
+    {
+      "km": 8.2,
+      "elev": 882
+    },
+    {
+      "km": 9,
+      "elev": 888
+    },
+    {
+      "km": 9.8,
+      "elev": 887
+    },
+    {
+      "km": 10,
+      "elev": 888
+    }
+  ]
+}

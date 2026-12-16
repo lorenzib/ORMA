@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-ravin-de-la-piche-faucon-du-caire",
+  "distanceKm": 3.8,
+  "ascentM": 286,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 883
+    },
+    {
+      "km": 0.3,
+      "elev": 920
+    },
+    {
+      "km": 0.6,
+      "elev": 1001
+    },
+    {
+      "km": 0.9,
+      "elev": 1058
+    },
+    {
+      "km": 1.2,
+      "elev": 1108
+    },
+    {
+      "km": 1.4,
+      "elev": 1159
+    },
+    {
+      "km": 1.7,
+      "elev": 1154
+    },
+    {
+      "km": 1.9,
+      "elev": 1193
+    },
+    {
+      "km": 2,
+      "elev": 1178
+    },
+    {
+      "km": 2.2,
+      "elev": 1158
+    },
+    {
+      "km": 2.5,
+      "elev": 1105
+    },
+    {
+      "km": 2.8,
+      "elev": 1060
+    },
+    {
+      "km": 3.1,
+      "elev": 1011
+    },
+    {
+      "km": 3.4,
+      "elev": 940
+    },
+    {
+      "km": 3.7,
+      "elev": 898
+    },
+    {
+      "km": 3.8,
+      "elev": 886
+    }
+  ]
+}

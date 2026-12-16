@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pic-du-puy-aiglun",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 370,
+    "highestPointM": 884,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 44.051258,
+    "lng": 6.146169,
+    "label": "The town hall car park (Aiglun), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The path climbs steadily, with a few short, rather steep stretches: take your time with your dog.",
+    "The first few hundred metres follow the pavement beside the road out of the village: keep your dog on the lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pic du Puy and Vieil Aiglun from Aiglun": "Pic du Puy e Vieil Aiglun da Aiglun",
+    "The town hall car park (Aiglun), the published start": "Il parcheggio del municipio (Aiglun), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The path climbs steadily, with a few short, rather steep stretches: take your time with your dog.": "Il sentiero sale in modo costante, con qualche tratto breve ma piuttosto ripido: prenditi il tuo tempo con il cane.",
+    "The first few hundred metres follow the pavement beside the road out of the village: keep your dog on the lead there.": "Le prime centinaia di metri seguono il marciapiede lungo la strada che esce dal paese: lì tieni il cane al guinzaglio."
+  }
+}
