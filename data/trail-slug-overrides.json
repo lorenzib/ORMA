@@ -14570,6 +14570,86 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "kitzbuehel-schleierwasserfall": {
+      "name": "From Kitzbühel to the Schleierwasserfall and the Ebnerkapelle",
+      "slug": "kitzbuehel-schleierwasserfall",
+      "gloss": "a loop from the Tennisstadion car park in Kitzbühel up along the Köglerbach to the Schleierwasserfall, on up to the Waltenberg farm with its view over the Kitzbühel mountains, and back down past the Ebnerkapelle"
+    },
+    "winter-wipptal-waldraster-joechl": {
+      "name": "Winter round of the Waldraster Jöchl from Maria Waldrast",
+      "slug": "waldraster-joechl-winter",
+      "gloss": "a prepared winter path from the Maria Waldrast monastery inn below the Serles, beside the cross-country track over the Gleinser meadows to the Schön Anger viewpoint, on towards Mieders and back past the Miederer Ochsenhütte to the monastery"
+    },
+    "lesachtal-obergail-steineckenalm": {
+      "name": "From Obergail to the Steineckenalm",
+      "slug": "obergail-steineckenalm",
+      "gloss": "an easy walk from the Mühlenstüberl farm inn at Obergail along the forest road into the Obergail valley, past the Lesachtal bee trail and over a bridge to the Steineckenalm, and back the same way"
+    },
+    "kirchbach-jochalmrunde": {
+      "name": "The Jochalm round below the Reißkofel",
+      "slug": "jochalmrunde-reisskofel",
+      "gloss": "a short round from the Jochalm above Reisach, east and then north through the forest, across the alp pasture just below the hut and back along the forest road, with the Carnic Alps across the valley"
+    },
+    "alpbach-farmkehralm": {
+      "name": "From Inneralpbach to the Farmkehralm",
+      "slug": "inneralpbach-farmkehralm",
+      "gloss": "a round from the Inneralpbach car park past the Zirmalm onto the old hunters’ path up to the Stettauer Almen, on to the Farmkehralm below the Großer Galtenberg, and back down the Greiter Graben past the Greitalm"
+    },
+    "osttirol-familienwanderung-rabantalm": {
+      "name": "Rabantalm from Nörsach",
+      "slug": "familienwanderung-rabantalm",
+      "gloss": "a family walk from the pilgrimage church of St. Chrysanthen at Nörsach, near Nikolsdorf, up the forest tracks through the woods to the Rabantalm hut, and back the same way"
+    },
+    "gmuend-stubeck-frido-kordon-huette": {
+      "name": "From the Frido-Kordon-Hütte up the Stubeck",
+      "slug": "frido-kordon-huette-stubeck",
+      "gloss": "a mountain walk from the Frido-Kordon-Hütte above Gmünd on path 558 out of the forest and along an alp fence up the long ridge to the summit cross of the Stubeck (2,370 m), with the Maltatal, the Nockberge and the Karawanks all round, and back the same way"
+    },
+    "winter-fischbachau-tregleralm": {
+      "name": "From Hundham up to the Tregleralm",
+      "slug": "tregleralm-winter",
+      "gloss": "a walk on the cleared path from the walkers’ car park at Hundham, on the road to Bad Feilnbach, steadily up the broad track to the Tregleralm with its wide view over the Alpine foothills, and back the same way"
+    },
+    "kreuth-koenigsalm": {
+      "name": "From Siebenhütten to the Geißalm and the Königsalm",
+      "slug": "koenigsalm-kreuth",
+      "gloss": "a round from the Siebenhütten/Gernberg car park near Wildbad Kreuth up through the mountain forest to the Geißalm, through the Klammgraben to the ducal Königsalm, and back down the forest road and along the Weißach"
+    },
+    "spitzingsee-stuempfling": {
+      "name": "From the Spitzingsee up the Stümpfling",
+      "slug": "spitzingsee-stuempfling",
+      "gloss": "a short summit walk from the Kurvenlift car park at the Spitzingsee along the Kratzerweg past the Berghaus and the Untere Firstalm, on towards the Roßkopf and left to the viewpoint on the Stümpfling, and back the same way"
+    },
+    "emberger-alm-nassfeldriegel": {
+      "name": "From the Emberger Alm up the Naßfeldriegel",
+      "slug": "emberger-alm-nassfeldriegel",
+      "gloss": "a short summit walk from the Emberger Alm above Berg im Drautal on the alp track and through a strip of forest, up the ridge towards the top of the ski lift and on to the Naßfeldriegel (2,220 m) with the Hochtristen and the Sensenspitz to the north, and back the same way"
+    },
+    "heiligenblut-apriach-rundweg": {
+      "name": "The Apriach round above Heiligenblut",
+      "slug": "apriach-rundweg",
+      "gloss": "a round from the old school at Apriach, high above Heiligenblut, up through larch woods and alp meadows on a forest road to a viewpoint over Heiligenblut and the Großglockner, back past the Schachner hut and down by a little pond, and the last stretch on the way up"
+    },
+    "winter-sautens-forchetrunde-411": {
+      "name": "The Forchet round from Sautens (no. 411)",
+      "slug": "forchetrunde-411-sautens",
+      "gloss": "an easy round from the Kreuzkapelle at the Sautens sports ground, about 300 m along the road towards Roppen and then right into the Forchet pine wood, through the nature reserve to the Tschirgantblick viewpoint and back to the chapel"
+    },
+    "osttirol-wuerfelehuette-virgen": {
+      "name": "Würfelehütte above Virgen",
+      "slug": "wanderung-zur-wuerfelehuette-1380m",
+      "gloss": "from the Würfelehütte car park above Virgen up the forest track through the woods to the Würfelehütte and its sun terrace, and back the same way"
+    },
+    "osttirol-gottschaunalm-forstweg": {
+      "name": "Gottschaunalm from the Marin car park",
+      "slug": "wanderung-zur-gottschaunalm-1946m-ueber-forstweg",
+      "gloss": "from the Marin car park above Obermauern up the broad gravel forest road to the Gottschaunalm, with views of the Venediger and Lasörling groups and down the Virgental, and back the same way"
+    },
+    "osttirol-gritzer-seen-rundweg": {
+      "name": "Gritzer Seen round from the Speikbodenhütte",
+      "slug": "gritzer-seen-rundweg",
+      "gloss": "from the Speikbodenhütte above St. Veit in Defereggen steeply up, then along the open slope to the Gritzer Seen, and back round by the Froditzalm and the Gritzer Alm"
     }
   }
 }

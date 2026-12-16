@@ -83,6 +83,13 @@
       ],
       "highPoint": 1240
     },
+    "alpbach-farmkehralm": {
+      "regions": [
+        "AT-07-17",
+        "AT-07-17-01"
+      ],
+      "highPoint": 1506
+    },
     "alpbachtal-alpbacher-heimatweg": {
       "regions": [
         "AT-07-17",
@@ -2367,6 +2374,12 @@
       ],
       "highPoint": 845
     },
+    "emberger-alm-nassfeldriegel": {
+      "regions": [
+        "AT-02-09"
+      ],
+      "highPoint": 2226
+    },
     "engadin-around-lake-st-moritz": {
       "regions": [
         "CH-7114"
@@ -3214,6 +3227,13 @@
       ],
       "highPoint": 1305
     },
+    "gmuend-stubeck-frido-kordon-huette": {
+      "regions": [
+        "AT-02-03",
+        "AT-02-03-02"
+      ],
+      "highPoint": 2356
+    },
     "goms-kneippweg-blitzingen": {
       "regions": [
         "CH-4241"
@@ -3326,6 +3346,14 @@
         "CH-3224"
       ],
       "highPoint": 637
+    },
+    "heiligenblut-apriach-rundweg": {
+      "regions": [
+        "AT-02-01",
+        "AT-02-01-02",
+        "AT-02-01-02-01"
+      ],
+      "highPoint": 1855
     },
     "heiligenblut-haritzersteig-bricciuskapelle": {
       "regions": [
@@ -3473,12 +3501,31 @@
       ],
       "highPoint": 911
     },
+    "kirchbach-jochalmrunde": {
+      "regions": [
+        "AT-02-11"
+      ],
+      "highPoint": 1561
+    },
     "kitzbuehel-lebenberg-runde": {
       "regions": [
         "AT-07-17",
         "AT-07-17-02"
       ],
       "highPoint": 923
+    },
+    "kitzbuehel-schleierwasserfall": {
+      "regions": [
+        "AT-07-18"
+      ],
+      "highPoint": 995
+    },
+    "kreuth-koenigsalm": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1145
     },
     "krimml-finkau-leitenkammerklamm-plattenkogel": {
       "regions": [
@@ -3767,6 +3814,12 @@
         "IT-32-TN-18"
       ],
       "highPoint": 851
+    },
+    "lesachtal-obergail-steineckenalm": {
+      "regions": [
+        "AT-02-14"
+      ],
+      "highPoint": 1195
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
       "regions": [
@@ -7232,6 +7285,26 @@
       ],
       "highPoint": 1727
     },
+    "osttirol-familienwanderung-rabantalm": {
+      "regions": [
+        "AT-07-29",
+        "AT-07-29-03"
+      ],
+      "highPoint": 1217
+    },
+    "osttirol-gottschaunalm-forstweg": {
+      "regions": [
+        "AT-07-24",
+        "AT-07-25"
+      ],
+      "highPoint": 2017
+    },
+    "osttirol-gritzer-seen-rundweg": {
+      "regions": [
+        "AT-07-25"
+      ],
+      "highPoint": 2523
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "regions": [
         "AT-07-29",
@@ -7353,6 +7426,12 @@
         "AT-07-25"
       ],
       "highPoint": 1197
+    },
+    "osttirol-wuerfelehuette-virgen": {
+      "regions": [
+        "AT-07-25"
+      ],
+      "highPoint": 1368
     },
     "osttirol-zunigalm-guggenberg": {
       "regions": [
@@ -11918,6 +11997,13 @@
       ],
       "highPoint": 1128
     },
+    "spitzingsee-stuempfling": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-42"
+      ],
+      "highPoint": 1499
+    },
     "steinegg-kreuzweg": {
       "regions": [
         "IT-32-BZ-17",
@@ -13731,6 +13817,13 @@
       ],
       "highPoint": 1630
     },
+    "winter-fischbachau-tregleralm": {
+      "regions": [
+        "DE-BY-40",
+        "DE-BY-43"
+      ],
+      "highPoint": 963
+    },
     "winter-kreuth-schwarzentenn": {
       "regions": [
         "DE-BY-40",
@@ -13762,6 +13855,13 @@
       ],
       "highPoint": 1328
     },
+    "winter-sautens-forchetrunde-411": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-02"
+      ],
+      "highPoint": 856
+    },
     "winter-steinegg-osservatorio": {
       "regions": [
         "IT-32-BZ-17",
@@ -13776,6 +13876,13 @@
         "IT-32-BZ-18-02"
       ],
       "highPoint": 1070
+    },
+    "winter-wipptal-waldraster-joechl": {
+      "regions": [
+        "AT-07-14",
+        "AT-07-14-05"
+      ],
+      "highPoint": 1718
     },
     "wipptal-zum-obernbergersee": {
       "regions": [

@@ -56,6 +56,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "alpbach-farmkehralm": {
+      "hours": 1.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "alpbachtal-alpbacher-heimatweg": {
       "hours": 4.7,
       "noSunShare": 0,
@@ -2431,6 +2436,11 @@
       "noSunShare": 0,
       "points": 10
     },
+    "emberger-alm-nassfeldriegel": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "emilia-017-selva-cascate-pertuso": {
       "hours": 4.4,
       "noSunShare": 0,
@@ -3316,6 +3326,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "gmuend-stubeck-frido-kordon-huette": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "goms-kneippweg-blitzingen": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -3816,6 +3831,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "heiligenblut-apriach-rundweg": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "heiligenblut-haritzersteig-bricciuskapelle": {
       "hours": 3.2,
       "noSunShare": 0,
@@ -4111,9 +4131,24 @@
       "noSunShare": 0,
       "points": 20
     },
+    "kirchbach-jochalmrunde": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 12
+    },
     "kitzbuehel-lebenberg-runde": {
       "hours": 5.5,
       "noSunShare": 0,
+      "points": 20
+    },
+    "kitzbuehel-schleierwasserfall": {
+      "hours": 4.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "kreuth-koenigsalm": {
+      "hours": 2.5,
+      "noSunShare": 0.4,
       "points": 20
     },
     "krimml-finkau-leitenkammerklamm-plattenkogel": {
@@ -4364,6 +4399,11 @@
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "lesachtal-obergail-steineckenalm": {
+      "hours": 1.3,
+      "noSunShare": 0.1,
       "points": 20
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
@@ -8496,6 +8536,21 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "osttirol-familienwanderung-rabantalm": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "osttirol-gottschaunalm-forstweg": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "osttirol-gritzer-seen-rundweg": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "hours": 1,
       "noSunShare": 0.5,
@@ -8580,6 +8635,11 @@
       "hours": 1.8,
       "noSunShare": 0.5,
       "points": 16
+    },
+    "osttirol-wuerfelehuette-virgen": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 18
     },
     "osttirol-zunigalm-guggenberg": {
       "hours": 0,
@@ -13591,6 +13651,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "spitzingsee-stuempfling": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "steinegg-kreuzweg": {
       "hours": 4.4,
       "noSunShare": 0,
@@ -15041,6 +15106,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "winter-fischbachau-tregleralm": {
+      "hours": 1,
+      "noSunShare": 0.6,
+      "points": 20
+    },
     "winter-kreuth-schwarzentenn": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -15066,6 +15136,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "winter-sautens-forchetrunde-411": {
+      "hours": 0.7,
+      "noSunShare": 0.44,
+      "points": 16
+    },
     "winter-steinegg-osservatorio": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -15073,6 +15148,11 @@
     },
     "winter-voels-voelser-weiher": {
       "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "winter-wipptal-waldraster-joechl": {
+      "hours": 5.1,
       "noSunShare": 0,
       "points": 20
     },

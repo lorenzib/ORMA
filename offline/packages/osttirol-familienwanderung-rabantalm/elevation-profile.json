@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-familienwanderung-rabantalm",
+  "distanceKm": 9.1,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 726
+    },
+    {
+      "km": 0.7,
+      "elev": 823
+    },
+    {
+      "km": 1.4,
+      "elev": 925
+    },
+    {
+      "km": 2.1,
+      "elev": 993
+    },
+    {
+      "km": 2.8,
+      "elev": 1066
+    },
+    {
+      "km": 3.4,
+      "elev": 1111
+    },
+    {
+      "km": 4,
+      "elev": 1212
+    },
+    {
+      "km": 4.2,
+      "elev": 1217
+    },
+    {
+      "km": 4.7,
+      "elev": 1201
+    },
+    {
+      "km": 5.4,
+      "elev": 1177
+    },
+    {
+      "km": 6.1,
+      "elev": 1102
+    },
+    {
+      "km": 6.8,
+      "elev": 993
+    },
+    {
+      "km": 7.5,
+      "elev": 933
+    },
+    {
+      "km": 8.2,
+      "elev": 823
+    },
+    {
+      "km": 8.9,
+      "elev": 753
+    },
+    {
+      "km": 9.1,
+      "elev": 726
+    }
+  ]
+}

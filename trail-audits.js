@@ -248149,6 +248149,1083 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'kitzbuehel-schleierwasserfall': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Kitzbühel Tourismus on Outdooractive: “Cascata Schleierwasserfall”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kitzbühel for the whole line (Nominatim); its 2026 dog order puts dogs on a lead on the roads and paths on its plan, so ORMA says lead throughout. No protected area on the line (Austria lane screen, Tyrol protected areas). Roads: no tertiary road, quiet lanes about 29% of the line (Austria lane screen of 1 December 2026), then field and forest paths; the board grades it as a plain walk with one steeper climb after the Köglern farm. Board months May–October (photo sheet row 252). Loop: 6.29 km on the board line.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Kitzbühel – Köglerbach – Schleierwasserfall – Waltenberg",
+      distance: 6.3,
+      elevation: 187,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in front of the Tennisstadion on the south side of Kitzbühel, where Kitzbühel Tourismus starts the walk. Shops and bakeries on the Jochberger Straße are a few minutes away.",
+        "sequence": "Follow the signs for the Schleierwasserfall along the Köglerbach brook. After the Köglern farm the path climbs more steeply to the Schleierwasserfall. From the waterfall climb about 20 minutes more; just before the Waltenberg farm there is a wide view over the mountains round Kitzbühel. Then follow the signs for the Ebnerkapelle and walk down past the chapel back to the Tennisstadion.",
+        "switches": "Signs for the Schleierwasserfall along the Köglerbach; steeper after the Köglern farm to the waterfall; about 20 minutes up to the Waltenberg farm; signs for the Ebnerkapelle; down past the chapel to the Tennisstadion.",
+        "sources": [
+          {
+            "label": "Kitzbühel Tourismus, Cascata Schleierwasserfall (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/803916745",
+            "authority": "Kitzbühel Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or of the Schleierwasserfall itself (not the road)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from Car park in front of the Tennisstadion, Kitzbühel, as Kitzbühel Tourismus on Outdooractive publishes it; the stored line is drawn on 32 OSM ways along the published line, 6.4 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Tennisstadion car park follow the signs for the Schleierwasserfall along the Köglerbach, climb on to the Waltenberg farm, then follow the signs for the Ebnerkapelle back down to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.3 km round, 187 m of climb, 2:30 h, between 756 m and 1,020 m (Kitzbühel Tourismus, Outdooractive 803916745)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Kitzbühel Tourismus on Outdooractive, “Cascata Schleierwasserfall” (its tour page, with figures and line)",
+          "Stadtgemeinde Kitzbühel, Verordnung über die Pflichten der Hundehalter (Gemeinderat 13 July 2026, Verordnungsblatt no. 9 of 16 July 2026, https://www.kitzbuehel.at/Buergerservice/Informatives/Verordnungen): a lead of at most 2 m in the areas hatched yellow and on the public roads and paths marked red on its plan; ORMA says lead throughout",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["After the Köglern farm the path climbs steeply to the waterfall and can be slippery when wet: keep your dog close","The first and last stretches follow quiet lanes on the edge of Kitzbühel: keep your dog on a short lead where cars pass"],
+      terrainType: "Lanes, field and forest paths",
+      shadeDescription: "Shaded in the Köglerbach gorge and round the waterfall; open on the meadows by the Waltenberg farm and the Ebnerkapelle.",
+      terrainDescription: "A short round from the edge of Kitzbühel up the wooded Köglerbach valley to the Schleierwasserfall, a veil of water over a rock step, and on to the open meadows of the Waltenberg farm, with a wide view over the Kitzbühel mountains, before coming down past the small Ebnerkapelle.",
+      waterDescription: "The Köglerbach runs beside the path on the way up, so your dog can drink there. There is no hut on the way: bring water and a bowl.",
+      dogNotes: "Kitzbühel’s commune order (2026) asks for a lead of at most 2 m on the roads and paths marked on its plan: keep your dog on a short lead for the whole walk. In town Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Tennisstadion car park in Kitzbühel: about 6.3 km round with 187 m of climb, about 2 h 30. Best from May to October; go after rain to see the waterfall at its fullest.",
+      sourceLinks: [
+        { label: "Kitzbühel Tourismus on Outdooractive, Cascata Schleierwasserfall", url: "https://www.outdooractive.com/it/r/803916745" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.441289, lng: 12.399755, label: "Car park in front of the Tennisstadion, Kitzbühel" },
+      desc: "A short round from Kitzbühel up the Köglerbach to the Schleierwasserfall and the Waltenberg farm, and back past the Ebnerkapelle. 6.3 km, about 2 h 30."
+    },
+    'winter-wipptal-waldraster-joechl': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Tourismusverband Wipptal on Outdooractive: “Percorso invernale premium Waldraster Jöchl”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Matrei am Brenner (Mühlbachl) and Mieders (Nominatim), neither with a commune lead order on oesterreich.gv.at. Landschaftsschutzgebiet Serles-Habicht-Zuckerhütl (Tyrol protected areas: no dog rule). Roads: no tertiary road, lanes 1% (Austria lane screen); the board files it as a prepared premium winter path running beside, not on, the cross-country track (“please do not walk on the track”). The start, Maria Waldrast (1,640 m), is at the end of a toll road (€ 5 a car) that the board says is open in winter with snow chains, with a minibus shuttle from Matrei station; road-seasons entry “checked”. Months: December to April, as the Austria lane read the page (photo sheet row 253; the capture of 16 December does not show the marked months). Loop: 8.27 km on the board line.
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Mühlbachl (Matrei am Brenner) – Maria Waldrast – Waldraster Jöchl – Mieders (Wipptal)",
+      distance: 8.3,
+      elevation: 245,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Maria Waldrast pilgrimage church and monastery inn (1,640 m) above Mühlbachl, where the Tourismusverband Wipptal starts the walk. The mountain road up from Mühlbachl is a toll road and needs snow chains in winter; the board recommends the minibus shuttle from Matrei station (times in the TVB Wipptal ski-bus plan). Park at the monastery inn.",
+        "sequence": "Behind the monastery inn the winter path starts at the entrance to the cross-country track and runs beside it (please do not walk on the track). It rises and falls gently across the Gleinser meadows to Schön Anger, about 3 km, with a wide view of the Zillertal and Tux Alps and across to the Pfoner Ochsenalm. Follow the path on towards Schönberg and Mieders for about 2 km, over the ridge with the Kalkkögel coming into view, then walk with a gentle rise past the Miederer Ochsenhütte back to Maria Waldrast, about 3 km.",
+        "switches": "The winter path beside the cross-country track behind the monastery inn; across the Gleinser meadows to Schön Anger; on towards Schönberg and Mieders over the ridge; past the Miederer Ochsenhütte back to Maria Waldrast.",
+        "sources": [
+          {
+            "label": "Tourismusverband Wipptal, Percorso invernale premium Waldraster Jöchl (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/24174504",
+            "authority": "Tourismusverband Wipptal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a winter photo of the prepared path or of the Waldraster Jöchl (a snow photo is best)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from Maria Waldrast monastery inn, above Mühlbachl, as Tourismusverband Wipptal on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 8.3 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Maria Waldrast monastery inn follow the prepared winter path beside the cross-country track over the Gleinser meadows to Schön Anger, on towards Mieders and back past the Miederer Ochsenhütte to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.3 km round, 245 m of climb, 4:00 h, Media, between 1,554 m and 1,721 m (Tourismusverband Wipptal, Outdooractive 24174504)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Wipptal on Outdooractive, “Percorso invernale premium Waldraster Jöchl” (its tour page, with figures and line)",
+          "Matrei am Brenner (Mühlbachl): no commune lead or muzzle order listed on oesterreich.gv.at (the Tyrol “Leben in der Gemeinde” list, read 1–2 December 2026, re-checked 16 December 2026); Tyrolean law applies",
+          "Mieders: no commune lead or muzzle order listed on oesterreich.gv.at (the Tyrol “Leben in der Gemeinde” list, read 1–2 December 2026, re-checked 16 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The winter path runs beside a cross-country ski track: keep your dog on the walkers’ path and off the track","The road up to Maria Waldrast is a toll road that needs snow chains in winter: the board recommends the shuttle from Matrei","At over 1,500 m the open meadows are cold and windy in winter: bring warm layers, and check the avalanche bulletin before you go"],
+      terrainType: "Prepared winter path",
+      shadeDescription: "Mostly open: the path crosses sunny high meadows with only short stretches by the woods.",
+      terrainDescription: "A sunny high winter round at the foot of the Serles, from the old pilgrimage monastery of Maria Waldrast over the open Gleinser meadows round the Waldraster Jöchl, with wide views of the Zillertal and Tux Alps, the Patscherkofel and the Kalkkögel.",
+      waterDescription: "The Maria Waldrast monastery inn at the start serves food and drink. There is no water on the way in winter: bring water and a bowl.",
+      dogNotes: "Mühlbachl (Matrei am Brenner) and Mieders have no commune lead order on oesterreich.gv.at. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Take the minibus from Matrei station or drive up the toll road with snow chains to Maria Waldrast: about 8.3 km round with 245 m of climb, about 4 h. A prepared winter path from December to April; keep off the cross-country track beside it.",
+      sourceLinks: [
+        { label: "Tourismusverband Wipptal on Outdooractive, Percorso invernale premium Waldraster Jöchl", url: "https://www.outdooractive.com/it/r/24174504" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.13082, lng: 11.405, label: "Maria Waldrast monastery inn, above Mühlbachl" },
+      desc: "A sunny prepared winter path from the Maria Waldrast monastery inn below the Serles round the Waldraster Jöchl, over high meadows with wide mountain views. 8.3 km, about 4 h."
+    },
+    'lesachtal-obergail-steineckenalm': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // TVB Lesachtal on Outdooractive: “Obergail - Steineckenalm”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Lesachtal for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinance), so ORMA’s Carinthia standard applies. No Carinthian protected site on the line (INSPIRE identify). Roads: the board’s surface data is 93% gravel forest road, 5% asphalt (119 m) and 3% path; lanes 1% on OSM, no tertiary road. Published one way (2.5 km, 44 m up, 61 m down, 0:45 h), with the return the same way, so walked there and back on the same path: about 4.9 km and 105 m of climb; time measured by ORMA (DIN 33466). The page carries the board’s stock line to check the path and weather before setting out; no closure is shown.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lesachtal – Obergail – Steineckenalm",
+      distance: 4.9,
+      elevation: 105,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The board publishes it one way with the return on the same path; ORMA draws it there and back.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hofschenke Mühlenstüberl farm inn in Obergail, reached from Liesing towards Klebas and then the Obergail turn off the B111, where the TVB Lesachtal starts the walk. Park at the Mühlenstüberl (for guests) or at the Lesachtal bee trail just up the valley.",
+        "sequence": "Walk along the forest road into the Obergail valley, past the Lesachtal bee trail with its car park, on to a fork. Cross the bridge there and keep on the forest road to the Steineckenalm with its refreshment hut. Come back the same way.",
+        "switches": "The forest road into the Obergail valley from the Mühlenstüberl; past the bee trail to the fork; over the bridge; on the forest road to the Steineckenalm; back the same way.",
+        "sources": [
+          {
+            "label": "TVB Lesachtal, Obergail - Steineckenalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/29214885",
+            "authority": "Tourismusverband Lesachtal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest road on the line or a named point on it (the bee trail or the Steineckenalm, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Hofschenke Mühlenstüberl, Obergail (Lesachtal), as TVB Lesachtal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Mühlenstüberl in Obergail follow the forest road into the Obergail valley past the bee trail, cross the bridge at the fork and keep on to the Steineckenalm, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.5 km, 44 m up and 61 m down, 0:45 h, Facile, between 1,146 m and 1,191 m (TVB Lesachtal, Outdooractive 29214885). There and back on the same path: about 4.9 km with 105 m of climb; time about 1 h 30 by ORMA’s estimate (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "TVB Lesachtal on Outdooractive, “Obergail - Steineckenalm” (its tour page, with figures and line)",
+          "Lesachtal: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE identify, gis.ktn.gv.at, layer 10), checked along the line on 16 December 2026: none",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest road is the access to the alm: the odd farm vehicle may come by, so keep your dog close","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Gravel forest road",
+      shadeDescription: "Mostly in the forest of the Obergail valley; open round the Steineckenalm.",
+      terrainDescription: "A short, nearly level walk into the quiet Obergail side valley of the Lesachtal, past the bee trail with its hives and the old mill, along a gravel forest road by the brook to the Steineckenalm and its refreshment hut.",
+      waterDescription: "The Obergail brook runs beside the road, so your dog can drink. The Steineckenalm and the Mühlenstüberl serve food and drink when they are open.",
+      dogNotes: "Lesachtal has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the Mühlenstüberl in Obergail: about 4.9 km there and back with 105 m of climb, about 1 h 30 by ORMA’s estimate. An easy walk for families and pushchairs; the bee trail is on the way.",
+      sourceLinks: [
+        { label: "TVB Lesachtal on Outdooractive, Obergail - Steineckenalm", url: "https://www.outdooractive.com/it/r/29214885" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.682861, lng: 12.794603, label: "Hofschenke Mühlenstüberl, Obergail (Lesachtal)" },
+      desc: "An easy, nearly level walk from Obergail in the Lesachtal along a forest road past the bee trail to the Steineckenalm, and back the same way. 4.9 km, about 1 h 30."
+    },
+    'kirchbach-jochalmrunde': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive: “Jochalmrunde RW_N39”, drawn on 4 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kirchbach for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinances), so ORMA’s Carinthia standard applies. No Carinthian protected site on the line (INSPIRE identify). Roads: the board’s surface data is 91% gravel road and 9% asphalt (231 m); lanes 0% on OSM, no tertiary road. The start is the Jochalm car park at the end of the gravel road from Reisach (free parking); no lift, no toll. The page suggests combining it with the Reißkofel summit tours, which are separate walks. Loop: 2.70 km on the board line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kirchbach – Reisach – Jochalm (Gailtal Alps)",
+      distance: 2.7,
+      elevation: 50,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Jochalm (1,555 m) above Reisach, reached from the B111 at Reisach on the side road past the Reißkofelbad and then the gravel road to the car park by the Jochalm, where NLW Tourismus starts the walk. Parking is free there or at the Reißkofelbad.",
+        "sequence": "From the Jochalm walk a short way east and turn left (north) at the junction. The path runs for a few minutes through the forest and then crosses an alp pasture just below the Jochalm. Near the forest road turn left and follow the path back to the start at the Jochalm.",
+        "switches": "East from the Jochalm; left (north) at the junction; through the forest; across the alp pasture below the hut; left by the forest road; back to the Jochalm.",
+        "sources": [
+          {
+            "label": "NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee), Jochalmrunde RW_N39 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/804498525",
+            "authority": "NLW Tourismus Marketing GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the line, or of the Jochalm or its pasture (a named point on the line, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.7 km from Jochalm car park, above Reisach, as NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive publishes it; the stored line is drawn on 4 OSM ways along the published line, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Jochalm walk a short way east, turn left (north) at the junction through the forest and across the pasture, then turn left by the forest road back to the Jochalm.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 2.7 km round, 50 m of climb, 0:45 h, Facile, between 1,506 m and 1,556 m (NLW Tourismus, Outdooractive 804498525)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive, “Jochalmrunde RW_N39” (its tour page, with figures and line)",
+          "Kirchbach: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE identify, gis.ktn.gv.at, layer 10), checked along the line on 16 December 2026: none",
+          "OpenStreetMap ways along the board’s line (4 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away","The forest road is the alm’s access road: the odd vehicle may come by"],
+      terrainType: "Alp road and forest path",
+      shadeDescription: "Half in the forest; open on the pasture below the Jochalm.",
+      terrainDescription: "A short, nearly level family round at the foot of the Reißkofel, the highest of the Gailtal Alps, from the Jochalm through the forest and across the alp pasture, with a wide view of the Carnic Alps across the Gail valley.",
+      waterDescription: "The Jochalm serves food and drink in summer. There is no reliable water on the round: bring water and a bowl.",
+      dogNotes: "Kirchbach has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Drive up from Reisach to the Jochalm car park: about 2.7 km round with 50 m of climb, about 45 minutes. A short family walk; bring a picnic or stop at the Jochalm.",
+      sourceLinks: [
+        { label: "NLW Tourismus (Nassfeld-Pressegger See, Lesachtal, Weissensee) on Outdooractive, Jochalmrunde RW_N39", url: "https://www.outdooractive.com/it/r/804498525" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.666088, lng: 13.168193, label: "Jochalm car park, above Reisach" },
+      desc: "A short family round from the Jochalm below the Reißkofel, through the forest and across the alp pasture, with the Carnic Alps across the valley. 2.7 km, about 45 minutes."
+    },
+    'alpbach-farmkehralm': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Alpbachtal on Outdooractive: “Farmkehralm 1.521 m”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Alpbach for the whole line (no commune lead order on oesterreich.gv.at). No protected area on the line (Austria lane screen). Roads: 309 m of asphalt at the start (lanes past the Galtenberg Resort to the Zirmalm), lanes 19% of the line on OSM, no tertiary road; then path and forest road. OSM marks about 1.4 km of the hunters’ path as sac_scale mountain_hiking (T2, caution line); the board grades it Media. The start is the Inneralpbach car park (bus 620, stop Inneralpbach); no lift. Loop: 9.24 km on the board line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alpbach – Inneralpbach – Stettauer Almen – Farmkehralm (Alpbachtal)",
+      distance: 9.3,
+      elevation: 506,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Inneralpbach car park in the Alpbach valley (VVT bus 620, stop Inneralpbach), where Alpbachtal Tourismus starts the walk.",
+        "sequence": "Walk along the road past the Galtenberg Resort, keeping it on your left, to the Zirmalm and on to a fork. There keep right on the signs for the Farmkehralm (not left to the mountain-farmers’ museum). After about 150 m more on the road, the walking path starts on the left: follow the old hunters’ path up to the Stettauer Almen, about an hour from the start, an unstaffed alp plateau with a fountain. Climb on for about another hour, always keeping right towards the Farmkehralm; at the little Lehen hut take the shortcut left straight to the Farmkehralm (1,521 m). Come back down the forest road through the Greiter Graben past the Greitalm to Inneralpbach, about 1 h 30.",
+        "switches": "The road past the Galtenberg Resort to the Zirmalm; right at the fork on the Farmkehralm signs; left onto the hunters’ path after 150 m; the Stettauer Almen; keep right; left at the Lehen hut to the Farmkehralm; down the Greiter Graben past the Greitalm to Inneralpbach.",
+        "sources": [
+          {
+            "label": "Alpbachtal, Farmkehralm 1.521 m (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/35343759",
+            "authority": "Alpbachtal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the line, or a named point on it (the Stettauer Almen or the Farmkehralm, within 50 m)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from Inneralpbach car park, Alpbach (bus stop Inneralpbach), as Alpbachtal on Outdooractive publishes it; the stored line is drawn on 41 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Inneralpbach car park follow the Farmkehralm signs past the Zirmalm, keep right at the fork, take the hunters’ path left up to the Stettauer Almen and on to the Farmkehralm, then come down the Greiter Graben forest road past the Greitalm.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.3 km round, 506 m of climb, 3:30 h, Media, between 1,016 m and 1,517 m (Alpbachtal Tourismus, Outdooractive 35343759)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpbachtal on Outdooractive, “Farmkehralm 1.521 m” (its tour page, with figures and line)",
+          "Alpbach: no commune lead or muzzle order listed on oesterreich.gv.at (the Tyrol “Leben in der Gemeinde” list, read 1–2 December 2026, re-checked 16 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km of the hunters’ path up to the Stettauer Almen is a mountain path (T2 on OSM), narrow and steep in places: keep your dog close, and take care when it is wet","The first 300 m follow a quiet lane past the Galtenberg Resort: keep your dog on a short lead where cars pass","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Mountain path, alp meadows and forest road",
+      shadeDescription: "About half in the forest on the hunters’ path and in the Greiter Graben; open on the alp plateaus.",
+      terrainDescription: "A steady round at the head of the Alpbach valley, up an old hunters’ path to the Stettauer Almen, a plateau of alp huts four or five centuries old with shingle roofs held down by stones, and on to the Farmkehralm with its big sun terrace looking at the Großer Galtenberg.",
+      waterDescription: "There is a fountain at the Stettauer Almen, and the Farmkehralm serves food and drink when it is open. Bring water and a bowl for the climb.",
+      dogNotes: "Alpbach has no commune lead order on oesterreich.gv.at. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Inneralpbach car park (bus 620): about 9.3 km round with 506 m of climb, about 3 h 30. Check the Farmkehralm’s opening times before you go.",
+      sourceLinks: [
+        { label: "Alpbachtal on Outdooractive, Farmkehralm 1.521 m", url: "https://www.outdooractive.com/it/r/35343759" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.373841, lng: 11.95983, label: "Inneralpbach car park, Alpbach (bus stop Inneralpbach)" },
+      desc: "A round from Inneralpbach up an old hunters’ path to the centuries-old Stettauer Almen and the Farmkehralm below the Großer Galtenberg, and back down the Greiter Graben. 9.3 km, about 3 h 30."
+    },
+    'osttirol-familienwanderung-rabantalm': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Familienwanderung Rabantalm”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Nikolsdorf for the whole line (no commune lead order found on the commune site, oesterreich.gv.at or RIS, Lienz screen of 4 December 2026), so the Tyrol default applies. No protected area on the line. Roads: none; forest tracks the whole way, no sac_scale; the board grades it Leicht. The start is the St. Chrysanthen pilgrimage church at Nörsach (bus stop Nikolsdorf/Nörsach); no lift, no toll. The page’s 9.2 km is the round trip; the board’s GPX goes there and back. It is drawn from that GPX with 12 points within 40 m of the hairpin junction at 46.7763, 12.9319 left out (holds-austria-bavaria-1/rabantalm.gpx), because the matcher otherwise loops a tiny junction triangle there. The page gives only the time up (2:30 h); the round-trip time is measured by ORMA (DIN 33466). The board’s Alter Rabantweg lies wholly inside this line and is not built.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Nikolsdorf – Nörsach – Rabantalm (Lienz Dolomites)",
+      distance: 9.2,
+      elevation: 500,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest tracks, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the pilgrimage church of St. Chrysanthen at Nörsach, reached from Lienz through Nikolsdorf, where the Tourismusverband Osttirol starts the walk. Buses stop at Nikolsdorf/Nörsach.",
+        "sequence": "From the church take the forest track that climbs into the woods above Nörsach and follow it up in long bends, past a hairpin junction where the track turns back on itself, to the Rabantalm (about 1,210 m), about 2 h 30 up. Come back down the same way.",
+        "switches": "The forest track from the St. Chrysanthen church up into the woods; in long bends past the hairpin junction; up to the Rabantalm; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Familienwanderung Rabantalm (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/familienwanderung-rabantalm",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest track on the line, or of the Rabantalm hut, without snow): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 9.2 km from Pilgrimage church St. Chrysanthen, Nörsach (bus stop Nikolsdorf/Nörsach), as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 9.1 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the St. Chrysanthen church at Nörsach follow the forest track signed for the Rabantalm up through the woods to the hut, and come back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.2 km there and back, 500 m of climb, 2:30 h up (Tourismusverband Osttirol), between about 720 m and 1,210 m. The round-trip time, about 3 h 50, is measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Familienwanderung Rabantalm” (its tour page, with figures and GPX)",
+          "Nikolsdorf: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The forest tracks are farm and forestry access roads: the odd vehicle may come by, so keep your dog close","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the tracks climb through the woods on the north side of the Lienz Dolomites almost all the way.",
+      terrainDescription: "A family walk on the quiet eastern edge of the Lienz Dolomites, from the pilgrimage church at Nörsach up broad forest tracks through the woods to the Rabantalm, a small alm hut above the Drau valley.",
+      waterDescription: "The Rabantalm serves food and drink in summer when it is open. There is no reliable water on the way: bring water and a bowl.",
+      dogNotes: "Nikolsdorf has no commune lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the St. Chrysanthen church at Nörsach (bus stop Nikolsdorf/Nörsach): about 9.2 km there and back with 500 m of climb, about 3 h 50 by ORMA’s estimate (2 h 30 up). The board’s best season is May to October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Familienwanderung Rabantalm", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/familienwanderung-rabantalm" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.775926, lng: 12.923501, label: "Pilgrimage church St. Chrysanthen, Nörsach (bus stop Nikolsdorf/Nörsach)" },
+      desc: "A family walk from the church at Nörsach near Nikolsdorf up forest tracks through the woods to the Rabantalm, and back the same way. 9.2 km, about 3 h 50."
+    },
+    'gmuend-stubeck-frido-kordon-huette': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Region Katschberg Lieser-Maltatal on Outdooractive: “Escursione da Frido Kordon Hütte alla vetta dello Stubeck (2 370 m)”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Gmünd in Kärnten and Malta (Nominatim), neither with a lead or muzzle order in RIS (only dog-tax ordinances), so ORMA’s Carinthia standard applies. No Carinthian protected site on the line (INSPIRE identify). Roads: none; path 558 the whole way (board: 95% natural path); OSM marks about 3.2 km as sac_scale mountain_hiking (T2, caution line); the board grades it Media. The start is the car park at the Frido-Kordon-Hütte (1,649 m), 12 km by road from Gmünd (a taxi runs from Gmünd); no lift, no toll found. The board tags it a loop, but its text and line go up and down the same path: out and back, 7.99 km on the board line. Summer walk (snow-free June to October, Katschberg screen of 4 December 2026).
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Gmünd in Kärnten – Malta – Frido-Kordon-Hütte – Stubeck (Lieser-Maltatal)",
+      distance: 8,
+      elevation: 708,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up and down the same path, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Frido-Kordon-Hütte (1,649 m), 12 km by road above Gmünd in Kärnten, where the Region Katschberg Lieser-Maltatal starts the walk. A taxi runs from Gmünd to the hut.",
+        "sequence": "Join the path just above the hut and follow path 558. Leave the forest behind and reach an alp fence, then climb along it on a long but moderate ascent up the ridge to the summit cross of the Stubeck (2,370 m), with a wide view over the Maltatal to the Hohe Tauern, the Nockberge and south to the Karawanks and the Julian Alps. Come back down the same way.",
+        "switches": "Path 558 just above the Frido-Kordon-Hütte; out of the forest to the alp fence; along the fence up the ridge to the Stubeck summit cross; back the same way.",
+        "sources": [
+          {
+            "label": "Region Katschberg Lieser-Maltatal, Escursione da Frido Kordon Hütte alla vetta dello Stubeck (2 370 m) (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/1479853",
+            "authority": "Region Katschberg Lieser-Maltatal",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of path 558 above the Frido-Kordon-Hütte, the alp fence on the ridge or the Stubeck summit cross): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from Car park at the Frido-Kordon-Hütte, above Gmünd, as Region Katschberg Lieser-Maltatal on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 7.8 km, with 98% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Frido-Kordon-Hütte follow path 558 out of the forest and along the alp fence up the ridge to the Stubeck summit cross, and come back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8 km there and back, 708 m of climb, 4:30 h, Media, between 1,649 m and 2,370 m (Region Katschberg Lieser-Maltatal, Outdooractive 1479853)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Region Katschberg Lieser-Maltatal on Outdooractive, “Escursione da Frido Kordon Hütte alla vetta dello Stubeck (2 370 m)” (its tour page, with figures and line)",
+          "Gmünd in Kärnten: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Malta: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE identify, gis.ktn.gv.at, layer 10), checked along the line on 16 December 2026: none",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of path 558 is a mountain path (T2 on OSM), steep in places on the ridge: keep your dog close and take care on the way down","Above the tree line there is no shelter: turn back if a storm builds, and bring a layer even in summer","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Mountain path",
+      shadeDescription: "Shaded only for the first stretch in the forest above the hut; the long ridge to the summit is open.",
+      terrainDescription: "A steady summit walk above the Maltatal, from the Frido-Kordon-Hütte out of the forest and up a long open ridge along an alp fence to the Stubeck, a grassy summit with one of the widest views in Carinthia: the Hohe Tauern, the Nockberge, the Karawanks and the Julian Alps.",
+      waterDescription: "The Frido-Kordon-Hütte serves food and drink when it is open (opening times on request). There is no water on the ridge: bring plenty of water and a bowl.",
+      dogNotes: "Neither Gmünd in Kärnten nor Malta has a lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Drive the 12 km up from Gmünd to the Frido-Kordon-Hütte: about 8 km there and back with 708 m of climb, about 4 h 30. Best when the ridge is free of snow, from June to October; bring food and plenty to drink.",
+      sourceLinks: [
+        { label: "Region Katschberg Lieser-Maltatal on Outdooractive, Escursione da Frido Kordon Hütte alla vetta dello Stubeck (2 370 m)", url: "https://www.outdooractive.com/it/r/1479853" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.961177, lng: 13.541663, label: "Car park at the Frido-Kordon-Hütte, above Gmünd" },
+      desc: "A summit walk from the Frido-Kordon-Hütte above Gmünd up path 558 along a long open ridge to the Stubeck, with a view from the Hohe Tauern to the Julian Alps, and back the same way. 8 km, about 4 h 30."
+    },
+    'winter-fischbachau-tregleralm': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Alpenregion Tegernsee Schliersee on Outdooractive: “Verso la Malga Tregler”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Fischbachau and, near the alm, Bad Feilnbach (Nominatim); neither has a dog Verordnung or dog-ban Satzung (both Ortsrecht lists read 16 December 2026: only the dog-tax Satzung, and Bad Feilnbach’s playground Satzung). No Naturschutzgebiet on the line (Outdooractive protected-area box empty; LfU, Tegernsee screen). Roads: no tertiary road on the line; the walk starts at the walkers’ car park by the road to Bad Feilnbach and follows the broad track, cleared in winter (board: “Percorso sgomberato”), T1. No ski run, sled run or cross-country track along the line (the Tregleralm sled run goes down the other side towards Bad Feilnbach). Out and back on the board line, 5.91 km. Months: the capture does not show which months are marked, so the board’s cleared winter walk takes the default November to April (owner rule of 4 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fischbachau – Hundham – Tregleralm (Leitzachtal)",
+      distance: 5.9,
+      elevation: 173,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up and down the same track, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the walkers’ car park at Hundham, beside the road to Bad Feilnbach, where the Alpenregion Tegernsee Schliersee starts the walk. By train to Miesbach and bus 352 to Fischhausen-Neuhaus; from the stop it is about 200 m to the start.",
+        "sequence": "The cleared path starts right opposite the car park and climbs steadily, never too steeply, on a broad track to the Tregleralm (954 m), with its terrace looking out over the Alpine foothills. Come back the same way.",
+        "switches": "The cleared path opposite the Hundham car park; steadily up the broad track to the Tregleralm; back the same way.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Verso la Malga Tregler (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/1374484",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a snow-free or winter view of the track or of the Tregleralm on the line): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from Walkers’ car park Tregleralm at Hundham, Fischbachau, as Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the walkers’ car park at Hundham take the cleared path opposite the car park steadily up the broad track to the Tregleralm, and come back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 5.9 km there and back, 173 m of climb, 2:15 h, Media, between 776 m and 954 m (Alpenregion Tegernsee Schliersee, Outdooractive 1374484)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Verso la Malga Tregler” (its tour page, with figures and line)",
+          "Gemeinde Fischbachau, Ortsrecht & Satzungen (gemeinde.fischbachau.de/de/rathaus/ortsrecht-satzungen, read 16 December 2026): no dog Verordnung or dog-ban Satzung, only the dog-tax Satzung",
+          "Gemeinde Bad Feilnbach, Satzungen, Verordnungen & Gebühren (rathaus.bad-feilnbach.de/satzungen-verordnungen-gebuehren, read 16 December 2026): no dog Verordnung or dog-ban Satzung, only the dog-tax Satzung and the playground Satzung",
+          "LfU Bayern protected-area layers (Tegernsee screen of 4–5 December 2026) and the Outdooractive protected-area box, read 16 December 2026: no Naturschutzgebiet on the line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The track is the alm’s access road: the odd vehicle may come by, so keep your dog close","The track can be icy in winter even when cleared: wear good boots, and take care on the way down"],
+      terrainType: "Broad track, cleared in winter",
+      shadeDescription: "About half in the woods; the upper part to the alm is open, with sun on the terrace.",
+      terrainDescription: "A short, steady walk from Hundham in the Leitzach valley up a broad track, cleared in winter, to the Tregleralm, a popular alm inn above Bad Feilnbach with a terrace looking out over the Alpine foothills.",
+      waterDescription: "The Tregleralm serves food and drink when it is open. There is no water on the way: bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Fischbachau and Bad Feilnbach have no dog Verordnung of their own Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the walkers’ car park at Hundham (bus 352 to Fischhausen-Neuhaus): about 5.9 km there and back with 173 m of climb, about 2 h 15. A cleared winter walk; good boots help on icy days.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Verso la Malga Tregler", url: "https://www.outdooractive.com/it/r/1374484" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.763793, lng: 11.965544, label: "Walkers’ car park Tregleralm at Hundham, Fischbachau" },
+      desc: "A short, steady walk from Hundham up a broad cleared track to the Tregleralm and its terrace over the Alpine foothills, and back the same way. 5.9 km, about 2 h 15."
+    },
+    'kreuth-koenigsalm': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Alpenregion Tegernsee Schliersee on Outdooractive: “Königsalm”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kreuth for the whole line (Nominatim); its 2005 Satzung bans dogs only from the Dammweg on the left bank of the Weißach between the Wildbad bridge and the Bräunbichlweg (47.677 N), north of this line (its northernmost point is 47.623 N); no lead Verordnung. Protected areas: Landschaftsschutzgebiet “Weißachtal” (no dog rule in the Landkreis Miesbach LSG orders); no Naturschutzgebiet. Roads: about 600 m of road on the board’s surface data, no tertiary road on OSM (Tegernsee screen); the rest gravel forest road and paths 502, 615, 615a and 501. OSM marks about 7.6 km of paths 615 and 615a and the forest road below the Königsalm as sac_scale mountain_hiking (T2, caution line); the board grades it Media. The start is the Siebenhütten/Gernberg car park on the B 307 south of Kreuth (bus stops Wildbad Kreuth and Gernberg bridge); no lift. Loop: 9.93 km on the board line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kreuth – Siebenhütten – Geißalm – Königsalm (Tegernseer Tal)",
+      distance: 10,
+      elevation: 439,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the Siebenhütten/Gernberg car park south of Kreuth, where the Alpenregion Tegernsee Schliersee starts the walk. MVV buses stop at Wildbad Kreuth and at the Gernberg bridge.",
+        "sequence": "Cross the bridge (path 502) and after about 500 m turn right at the junction for the Königsalm and Geißalm (path 615). Level at first, the path soon climbs west through the mountain forest to the Geißalm with its 40 m long stone hut. At the junction after the Geißalm take the lower path right towards the Königsalm (615a): it runs easily down into the Klammgraben gorge, across the stream and south to the Königsalm, with its 46 m long hut and the king’s lodge beside it. From the Königsalm go down the good forest road, first across open ground and then through the forest (615a). At the bottom join path 501, which leads back along the Weißach to the car park.",
+        "switches": "Over the bridge on 502; right after 500 m on 615; up through the forest to the Geißalm; right on the lower path 615a through the Klammgraben to the Königsalm; down the forest road 615a; path 501 along the Weißach back to the car park.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Königsalm (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/25388245",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the path to the Geißalm or of the Königsalm): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from Siebenhütten/Gernberg car park, Kreuth (bus stop Gernberg bridge), as Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 32 OSM ways along the published line, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Siebenhütten car park take path 502 over the bridge, path 615 right up to the Geißalm, path 615a through the Klammgraben to the Königsalm and down its forest road, then path 501 along the Weißach back to the start.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10 km round, 439 m of climb, 3:25 h, Media, between 800 m and 1,135 m (Alpenregion Tegernsee Schliersee, Outdooractive 25388245)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Königsalm” (its tour page, with figures and line)",
+          "Gemeinde Kreuth, Satzung of 7 April 2005 (gemeinde.kreuth.de): dogs banned from the Dammweg on the left bank of the Weißach between the Wildbad bridge and the Bräunbichlweg, north of Wildbad Kreuth and more than 1 km from this walk; Kreuth has no lead Verordnung",
+          "LfU Bayern protected-area layers (Tegernsee screen of 4–5 December 2026) and the Outdooractive protected-area box, read 16 December 2026: no Naturschutzgebiet on the line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Paths 615 and 615a are mountain paths (T2 on OSM) for much of the way, narrow and rooty in places, and it crosses the stream in the Klammgraben: keep your dog close, and take care when it is wet","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away. The Duchess Helene in Bayern’s horses also graze round the Königsalm","The forest road down from the Königsalm is the alm’s access road: the odd vehicle may come by"],
+      terrainType: "Forest paths and forest road",
+      shadeDescription: "Mostly in the mountain forest and the Klammgraben; open round the two alms.",
+      terrainDescription: "A quiet round in the woods above Wildbad Kreuth to two old ducal alms: the Geißalm, whose goats’ whey was once sold as a cure at the spa, and the Königsalm, where King Maximilian I Joseph built a lodge and where Sissi is said to have scratched her initials into a window pane.",
+      waterDescription: "The Königsalm serves cheese and homemade cakes while it is grazed in summer. The Klammgraben stream and the Weißach give the dog water on the way.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Kreuth has no lead Verordnung of its own; its only dog ban is on the Dammweg along the Weißach north of Wildbad Kreuth, which this walk does not use Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Siebenhütten/Gernberg car park near Wildbad Kreuth (bus stop Gernberg bridge): about 10 km round with 439 m of climb, about 3 h 25. Best from spring to autumn, while the Königsalm is open; the ducal fish farm and the Altes Bad inn are near the end.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Königsalm", url: "https://www.outdooractive.com/it/r/25388245" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.62298, lng: 11.734772, label: "Siebenhütten/Gernberg car park, Kreuth (bus stop Gernberg bridge)" },
+      desc: "A quiet round from Siebenhütten near Wildbad Kreuth through the mountain forest to the ducal Geißalm and Königsalm, and back along the Weißach. 10 km, about 3 h 25."
+    },
+    'spitzingsee-stuempfling': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Alpenregion Tegernsee Schliersee on Outdooractive: “Afterwork: escursione all’alba o al tramonto con vista sullo Spitzingsee”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Schliersee for the whole line (Nominatim); its 2015 lead maps (read 4 December 2026) do not reach the Spitzingsee and mark no area closed to dogs. Protected areas: Landschaftsschutzgebiete “Sutten und Umgebung” and “Spitzingsee und Umgebung” (no dog rule); no Naturschutzgebiet. Roads: no tertiary road and lanes under half the walk on OSM (Tegernsee screen); the board’s surface data counts 4.2 km of asphalt, mostly the paved access track to the Firstalmen, then gravel and path to the top; T1 on the page. The start is the Kurvenlift car park at the Spitzingsee: no lift is used. Out and back on the board line, 6.80 km.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schliersee – Spitzingsee – Firstalm – Stümpfling",
+      distance: 6.8,
+      elevation: 397,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up and down the same way, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Kurvenlift car park by the Berghaus Spitzingsee, where the Alpenregion Tegernsee Schliersee starts the walk.",
+        "sequence": "From the Kurvenlift follow the Kratzerweg past the Berghaus Spitzingsee. Before the Untere Firstalm the first view opens over the mountains round about. The way is easy, partly gravel. From the Untere Firstalm follow the signs towards the Roßkopf; for the top of the Stümpfling keep left and you soon reach the viewpoint over the peaks round the Spitzingsee. Come back the same way.",
+        "switches": "The Kratzerweg from the Kurvenlift past the Berghaus; up to the Untere Firstalm; signs towards the Roßkopf; left to the Stümpfling viewpoint; back the same way.",
+        "sources": [
+          {
+            "label": "Alpenregion Tegernsee Schliersee, Afterwork: escursione all’alba o al tramonto con vista sullo Spitzingsee (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/808693438",
+            "authority": "Alpenregion Tegernsee Schliersee",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of any point on the path to the Stümpfling): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.8 km from Kurvenlift car park by the Berghaus Spitzingsee, as Alpenregion Tegernsee Schliersee on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Kurvenlift car park follow the Kratzerweg past the Berghaus to the Untere Firstalm, then the signs towards the Roßkopf, keeping left for the Stümpfling viewpoint; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.8 km there and back, 397 m of climb, 2:20 h, T1, between 1,109 m and 1,505 m (Alpenregion Tegernsee Schliersee, Outdooractive 808693438)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Alpenregion Tegernsee Schliersee on Outdooractive, “Afterwork: escursione all’alba o al tramonto con vista sullo Spitzingsee” (its tour page, with figures and line)",
+          "Markt Schliersee, Verordnung über das freie Umherlaufen von großen Hunden und Kampfhunden of 15 April 2015, with its maps (rathaus.schliersee.de, maps read 4 December 2026): dogs on a lead on the streets and paths marked on the maps, and no dog running free in public parks, playgrounds or bathing places; the maps do not reach the Spitzingsee and mark no area closed to dogs",
+          "LfU Bayern protected-area layers (Tegernsee screen of 4–5 December 2026) and the Outdooractive protected-area box, read 16 December 2026: no Naturschutzgebiet on the line; the Landkreis Miesbach Landschaftsschutzgebiet orders set no dog rule",
+          "Bayerisches Jagdgesetz (BayJG) Art. 42 Abs. 1 Nr. 2 and Art. 56 Abs. 2 Nr. 9: a dog chasing game in a hunting ground may be killed by the hunting warden, and letting a dog run free unsupervised in a hunting ground is an offence (gesetze-bayern.de)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board writes this walk for sunrise and sunset: carry a good torch if you walk in the dark, and remember the sun sets earlier in the mountains","The access track to the Firstalmen is paved and used by alm vehicles: keep your dog close","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Paved alm track, gravel track and mountain path",
+      shadeDescription: "Little shade: the track and the summit slope are mostly open alp pasture.",
+      terrainDescription: "A short, easy summit walk above the Spitzingsee, up past the Firstalmen to the Stümpfling, a grassy top with a view over the peaks of the Mangfall mountains; the board suggests it at sunrise or sunset after a working day.",
+      waterDescription: "The Untere and Obere Firstalm and the Jagahütt’n at the Stümpfling serve food and drink when they are open. Bring water and a bowl.",
+      dogNotes: "Keep your dog on a lead for the whole walk (ORMA’s standard for the Bavarian Alps). Schliersee, which the Spitzingsee belongs to, lets no dog run free in public parks, playgrounds or bathing places; its lead maps do not reach the Spitzingsee Under the Bavarian hunting law a dog must be kept under control in hunting grounds, and a dog chasing game may be shot (BayJG Art. 42 and 56).",
+      tips: "Start at the Kurvenlift car park at the Spitzingsee: about 6.8 km there and back with 397 m of climb, about 2 h 20. Lovely at sunrise or sunset: bring a torch.",
+      sourceLinks: [
+        { label: "Alpenregion Tegernsee Schliersee on Outdooractive, Afterwork: escursione all’alba o al tramonto con vista sullo Spitzingsee", url: "https://www.outdooractive.com/it/r/808693438" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.666282, lng: 11.876672, label: "Kurvenlift car park by the Berghaus Spitzingsee" },
+      desc: "A short summit walk from the Spitzingsee past the Firstalmen to the Stümpfling viewpoint, and back the same way. 6.8 km, about 2 h 20."
+    },
+    'emberger-alm-nassfeldriegel': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive: “Naßfeldriegel”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Berg im Drautal for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinances), so ORMA’s Carinthia standard applies. No Carinthian protected site on the line (INSPIRE identify). Roads: 420 m of unclassified alp road at the Emberger Alm, then 840 m of track and 3.7 km of path (Hohe Tauern Kärnten screen); no tertiary road. OSM marks about 3.6 km of the path as sac_scale mountain_hiking (T2, caution line); the board grades it Media. The ridge passes the top of a ski lift (summer: no lift used). The start is the Emberger Alm (free parking), reached from Greifenburg on the signed road; no toll found. Out and back on the board line, 4.62 km.
+      // The stored line follows the board’s own line, 100% and 97%.
+      area: "Berg im Drautal – Emberger Alm – Naßfeldriegel (Kreuzeck group)",
+      distance: 4.6,
+      elevation: 500,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Up and down the same way, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the walkers’ start on the Emberger Alm (about 1,750 m), reached from Greifenburg on the B100: after the bridge over the Gnoppnitzbach turn right and follow the “Emberger Alm” signs, where the Hohe Tauern Kärnten board starts the walk. Parking is free.",
+        "sequence": "Follow the “Naßfeldtörl” sign on a gravel track, first across the alp and then briefly up through a strip of forest (do not take the way to the Dünhofen hut). At about 1,840 m follow the “Naßfeldtörl B6” sign again and turn left. The path runs north-west along a ridge, not too steep, towards the top station of the ski lift. From there walk straight north to the summit of the Naßfeldriegel, with the Hochtristen and the Sensenspitz to the north and the Gaugen to the east. Come back the same way.",
+        "switches": "The “Naßfeldtörl” sign on the gravel track over the alp; up through the strip of forest (not to the Dünhofen hut); left at about 1,840 m on “Naßfeldtörl B6”; along the ridge to the ski-lift top; north to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Naßfeldriegel (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/1545796",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or of the view from the Naßfeldriegel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.6 km from Emberger Alm walkers’ start, above Berg im Drautal, as Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 4.9 km, with 100% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Emberger Alm follow the gravel track signed Naßfeldtörl, turn left at about 1,840 m on the “Naßfeldtörl B6” path along the ridge to the ski-lift top and on north to the Naßfeldriegel; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.6 km there and back, 500 m of climb, 2:30 h, Media, between 1,754 m and 2,220 m (Hohe Tauern – die Nationalpark-Region in Kärnten, Outdooractive 1545796)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, “Naßfeldriegel” (its tour page, with figures and line)",
+          "Berg im Drautal: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE identify, gis.ktn.gv.at, layer 10), checked along the line on 16 December 2026: none",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.6 km of the path along the ridge is a mountain path (T2 on OSM), steep in places: keep your dog close, and wear sturdy boots, as the board asks","Above the tree line there is no shelter and strong sun: bring sun protection and turn back if a storm builds","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Alp track and mountain path",
+      shadeDescription: "Almost no shade: a short strip of forest, then open ridge to the top.",
+      terrainDescription: "A short summit walk from the Emberger Alm, a high alp village known for its dark skies and star-gazing, up a gentle ridge rich in dwarf shrubs, gentians and cotton grass to the Naßfeldriegel, with a wide view over the Kreuzeck group.",
+      waterDescription: "The inns on the Emberger Alm serve food and drink. There is no water on the ridge: bring water and a bowl.",
+      dogNotes: "Berg im Drautal has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Drive up from Greifenburg to the Emberger Alm: about 4.6 km there and back with 500 m of climb, about 2 h 30. Best from May to October; sturdy boots and sun protection.",
+      sourceLinks: [
+        { label: "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Naßfeldriegel", url: "https://www.outdooractive.com/it/r/1545796" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.775167, lng: 13.158005, label: "Emberger Alm walkers’ start, above Berg im Drautal" },
+      desc: "A short summit walk from the Emberger Alm up a flowery ridge to the Naßfeldriegel, with the Kreuzeck peaks all round, and back the same way. 4.6 km, about 2 h 30."
+    },
+    'heiligenblut-apriach-rundweg': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive: “Percorso ad anello di Apriach”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Heiligenblut am Großglockner for the whole line (no lead or muzzle order in RIS: only the dog-tax ordinances), so ORMA’s Carinthia standard applies. No Carinthian protected site on the line (INSPIRE identify). Roads: 240 m of the tertiary L20 Apriach road in two stretches (120 m the longest), under the 300 m limit; residential lanes 860 m (8%); the rest forest roads and tracks (Hohe Tauern Kärnten screen). The start is the car park by the old Apriach primary school, reached from Kehre 27 of the Großglockner road or through Mitten from Großkirchheim; no toll on that stretch. Loop whose last part comes back on the way up (“lo stesso percorso ti riporta indietro”), 10.87 km on the board line, drawn 11.29 km: the first 2.5 km are walked again at the end and the viewpoint spur (1.4 km) out and back (walkedTwice and sideTrips rules).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Heiligenblut am Großglockner – Apriach (upper Mölltal)",
+      distance: 10.9,
+      elevation: 425,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop whose last stretch comes back on the way up, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the old primary school in Apriach, a mountain hamlet high above Heiligenblut, reached from Heiligenblut by the Großglockner road for about 2 km to Kehre 27 and then right on the Apriach road, or from Großkirchheim through Mitten, where the Hohe Tauern Kärnten board starts the walk.",
+        "sequence": "After about 150 m turn left uphill. After about 500 m keep left again and follow the little bridge upwards. From there always keep right, on a forest road, to the viewpoint, with Heiligenblut below and the Großglockner behind it. Go back to the Schachner hut. At the crossroads where you came up from the left, now go down to the right. Following the signs you reach a pretty pond; just after it cross a bridge and rejoin the way up, which takes you back to the start.",
+        "switches": "Left uphill after 150 m; left again after 500 m and over the little bridge; always right on the forest road to the viewpoint; back to the Schachner hut; right at the crossroads; down past the pond; over the bridge onto the way up; back to the start.",
+        "sources": [
+          {
+            "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Percorso ad anello di Apriach (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/54478863",
+            "authority": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Apriach hamlet, its meadows or the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.9 km from Car park by the old primary school, Apriach, as Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the old school at Apriach turn left uphill, keep left over the little bridge and then always right on the forest road to the viewpoint, come back past the Schachner hut, go right at the crossroads down past the pond, and return on the way up.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.9 km round, 425 m of climb, 3:30 h, Media, between 1,432 m and 1,854 m (Hohe Tauern – die Nationalpark-Region in Kärnten, Outdooractive 54478863)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, “Percorso ad anello di Apriach” (its tour page, with figures and line)",
+          "Heiligenblut am Großglockner: no lead or muzzle order in RIS (Carinthian municipal law, search „Hund*“, read 16 December 2026: only the dog-tax ordinance)",
+          "Carinthia’s dog rules (ORMA’s Austrian standard, approved 27 October 2026): K-HHWS-VO § 1 (LGBl. 62/2025), a lead at all times in hunting grounds outside villages; K-LSiG § 8, a lead or a muzzle in busy public places; K-JG § 49, a hunting warden may kill a dog that chases game",
+          "Land Kärnten protected sites (INSPIRE identify, gis.ktn.gv.at, layer 10), checked along the line on 16 December 2026: none",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretches follow the Apriach road and hamlet lanes, about 240 m on the L20: keep your dog on a short lead where cars pass","The forest roads are farm and forestry access: the odd vehicle may come by","Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away"],
+      terrainType: "Forest roads and alp tracks",
+      shadeDescription: "About half in the larch woods; open on the meadows and at the viewpoint.",
+      terrainDescription: "A round through the idyllic mountain landscape round Apriach, a hamlet of old farms high above Heiligenblut, through rich alp meadows and fine larch woods to a viewpoint looking down on Heiligenblut with the Großglockner behind; a short detour leads to the Apriach water mills.",
+      waterDescription: "There is no inn on the round: bring water and a bowl. Streams cross the way in places.",
+      dogNotes: "Heiligenblut am Großglockner has no lead order of its own, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+      tips: "Start at the old school in Apriach above Heiligenblut: about 10.9 km round with 425 m of climb, about 3 h 30. Best from May to November; a short detour leads to the old water mills.",
+      sourceLinks: [
+        { label: "Hohe Tauern – die Nationalpark-Region in Kärnten on Outdooractive, Percorso ad anello di Apriach", url: "https://www.outdooractive.com/it/r/54478863" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.47,"note":"Out along the forest road to the viewpoint over Heiligenblut and the Großglockner and back to the Schachner hut, about 1.4 km each way, as the page says (“Torna indietro fino alla baita Schachner”) and the board’s own line goes."},{"km":11.06,"note":"About 90 m out and back at the end by the start, as the board’s own line goes."}],
+      walkedTwice: [
+        { from: 0, to: 2.5, note: "The way up from the old school over the little bridge, walked out at the start." },
+        { from: 8.61, to: 11.29, note: "The same way walked back after the pond and the bridge, as the page says (“riprendi la via di salita, che ti riporta alla partenza”) and the board’s own line goes." }
+      ],
+      startPoint: { lat: 47.008866, lng: 12.885752, label: "Car park by the old primary school, Apriach" },
+      desc: "A round from the hamlet of Apriach above Heiligenblut through larch woods and alp meadows to a viewpoint over Heiligenblut and the Großglockner. 10.9 km, about 3 h 30."
+    },
+    'winter-sautens-forchetrunde-411': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // Ötztal Tourismus on Outdooractive: “giro del Forchet - n. 411”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sautens for the whole line (no commune order on oesterreich.gv.at; Ötztal screen), so the Tyrol default applies. Inside the Naturschutzgebiet Tschirgant-Bergsturz (the Forchet pine wood; Tyrol protected areas: no dog rule in RIS). Roads: the page’s 300 m “along the road towards Roppen” at the start; no main road flagged and lanes 8% on OSM (Ötztal screen of 8 December 2026); the rest forest paths, T1. Stato: Aperto on the page. The board files it as a cleared and prepared winter path (blue winter-path signs). Year-round: it follows OSM paths and lanes throughout, is not on a ski run and passes the summer checks; the board’s summer-and-winter treasure-hunt round through the same Forchet wood (OA 804275775) lists every month. Loop: 3.59 km on the board line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sautens – Forchet – Tschirgantblick (outer Ötztal)",
+      distance: 3.6,
+      elevation: 68,
+      hours: '1.33',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Kreuzkapelle by the sports ground in Sautens (free parking at the sports ground, the Kalkofen adventure area, the town hall and the primary school), where Ötztal Tourismus starts the walk. Buses from Ötztal station serve Sautens.",
+        "sequence": "From the Kreuzkapelle walk about 300 m along the road towards Roppen. There the path turns right into the wood. Follow the blue winter-path signs through the Forchet nature reserve, an open pine wood on the old Tschirgant rockfall, to a fine viewpoint looking across to the Tschirgant. The round leads back to the Kreuzkapelle.",
+        "switches": "About 300 m from the Kreuzkapelle along the road towards Roppen; right into the wood; through the Forchet on the blue winter path to the Tschirgantblick; round back to the Kreuzkapelle.",
+        "sources": [
+          {
+            "label": "Ötztal Tourismus, giro del Forchet - n. 411 (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/23686857",
+            "authority": "Ötztal Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a colour photo, ideally in winter with snow (otherwise any season), of the Tschirgantblick viewpoint or of the path through the Forchet pine wood): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from Kreuzkapelle by the sports ground, Sautens, as Ötztal Tourismus on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Kreuzkapelle in Sautens walk about 300 m along the road towards Roppen, turn right into the wood and follow path 411, the blue winter path, through the Forchet to the Tschirgantblick and round back to the chapel.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.6 km round, 68 m of climb, 1:20 h, Facile, between 802 m and 863 m (Ötztal Tourismus, Outdooractive 23686857)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ötztal Tourismus on Outdooractive, “giro del Forchet - n. 411” (its tour page, with figures and line)",
+          "Sautens: no commune lead or muzzle order listed on oesterreich.gv.at (the Tyrol “Leben in der Gemeinde” list, read 1–2 December 2026, re-checked 16 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first 300 m follow the road towards Roppen: keep your dog on a short lead there","The Forchet is a nature reserve: keep your dog on the path","In winter check the snow and avalanche report for the valley before you go, as the board asks"],
+      terrainType: "Forest paths",
+      shadeDescription: "Light shade in the open pine wood most of the way; sunny at the viewpoint.",
+      terrainDescription: "An easy round at the mouth of the Ötztal, through the Forchet, a rare open pine wood growing on the boulders of the great Tschirgant rockfall, now a nature reserve, to a viewpoint looking straight across at the Tschirgant.",
+      waterDescription: "There is no water in the dry pine wood: bring water and a bowl. Sautens has inns near the start.",
+      dogNotes: "Sautens has no commune lead order of its own. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Kreuzkapelle by the Sautens sports ground: about 3.6 km round with 68 m of climb, about 1 h 20. A cleared winter path that works all year.",
+      sourceLinks: [
+        { label: "Ötztal Tourismus on Outdooractive, giro del Forchet - n. 411", url: "https://www.outdooractive.com/it/r/23686857" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.212771, lng: 10.846787, label: "Kreuzkapelle by the sports ground, Sautens" },
+      desc: "An easy round from Sautens through the Forchet pine wood, a nature reserve on the old Tschirgant rockfall, to the Tschirgantblick viewpoint. 3.6 km, about 1 h 20."
+    },
+    'osttirol-wuerfelehuette-virgen': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zur Würfelehütte 1.380m”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Virgen (state law only, oesterreich.gv.at), the whole line (Nominatim). Outside the Hohe Tauern National Park (OSM is_in). Roads: none; 4.1 km of forest track (the hut’s toboggan run in winter), no sac_scale; the board grades it Leicht. The start is the Würfelehütte car park at the end of a village road above Virgen; no lift, no toll. The page’s 4.3 km is the round trip; the board’s GPX already goes there and back: 4.10 km drawn against 4.3 km. EU-DEM 1,101–1,361 m, 299 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Virgen – Würfelehütte (Virgental)",
+      distance: 4.3,
+      elevation: 285,
+      hours: '1.8',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest track, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Würfelehütte car park above Virgen, at the end of the village road that climbs from the Virgen Landesstraße past the Gasthof Rose, where the Tourismusverband Osttirol starts the walk. The nearest bus stop is Virgen Kirche.",
+        "sequence": "Follow the forest track (the hut’s toboggan run in winter) up through the woods for about 2 km, about an hour, to the Würfelehütte (1,360 m), with its playground and sun terrace looking over the Virgental. Come back down the same way.",
+        "switches": "The forest track from the Würfelehütte car park up through the woods to the Würfelehütte; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zur Würfelehütte 1.380m (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-wuerfelehuette-1380m",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest track through the woods, or of the Würfelehütte and its terrace): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Würfelehütte car park, above Virgen, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Würfelehütte car park, follow the forest track signed for the Würfelehütte up through the woods, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.3 km there and back, 285 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,101 m and 1,361 m with 299 m of climb. The line ORMA drew from the board’s own GPX measures 4.10 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zur Würfelehütte 1.380m” (its tour page, with figures and GPX)",
+          "Virgen: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest track is the hut’s access road: the odd hut vehicle may come by, so keep your dog close"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the track climbs through spruce and larch wood almost all the way to the hut.",
+      terrainDescription: "A short family walk on the sunny side of the Virgental, up a broad forest track through the woods above Virgen to the Würfelehütte, a hut with a big playground and a terrace looking across to the peaks of the Lasörling group.",
+      waterDescription: "The Würfelehütte serves food and drink when it is open. There is no reliable water on the way: bring water and a bowl.",
+      dogNotes: "Virgen has no lead order of its own beyond Tyrolean law. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Würfelehütte car park above Virgen (bus stop Virgen Kirche in the village): about 4.3 km there and back with 285 m of climb, about 1 h 50. The board’s best season is May to October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zur Würfelehütte 1.380m", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-wuerfelehuette-1380m" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.996584, lng: 12.453796, label: "Würfelehütte car park, above Virgen" },
+      desc: "A short family walk from the car park above Virgen up a forest track through the woods to the Würfelehütte and its sun terrace, and back the same way. 4.3 km, about 1 h 50."
+    },
+    'osttirol-gottschaunalm-forstweg': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Wanderung zur Gottschaunalm 1.946m über Forstweg”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Virgen (state law only, oesterreich.gv.at), the whole line (OSM is_in). Outside the Hohe Tauern National Park. Roads: 70 m of gravel service road at the car park, then 10.0 km of forest track, no sac_scale; the board grades it Leicht. The start is the Marin car park (1,450 m) above Obermauern, reached on village roads from the L24; no lift, no toll. The page’s 10.3 km is the round trip; the board’s GPX goes there and back: 10.07 km drawn. EU-DEM 1,411–1,950 m with 629 m of climb (the board says 541 m; we show the board figure and the measured one).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Virgen – Obermauern – Gottschaunalm (Virgental)",
+      distance: 10.3,
+      elevation: 541,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Marin car park (1,450 m) above Obermauern, at the west end of Virgen, where the Tourismusverband Osttirol starts the walk. The nearest bus stop is Virgen Abzweigung Obermauern.",
+        "sequence": "Take the broad gravel forest road that leaves the car park on the left and follow it all the way up, in long bends through the forest and out onto the alpine pasture, to the Gottschaunalm (1,946 m), about 2 h 30 up, with views of the Venediger group, the Lasörling group and down the Virgental. Come back down the same way.",
+        "switches": "The gravel forest road from the Marin car park up through the forest to the pasture and the Gottschaunalm; back the same way.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Wanderung zur Gottschaunalm 1.946m über Forstweg (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-gottschaunalm-1946m-ueber-forstweg",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the gravel forest road, the alm pasture or the Gottschaunalm hut): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 10.3 km from Marin car park (1,450 m), above Obermauern, as the Tourismusverband Osttirol on osttirol.com publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Marin car park, follow the gravel forest road signed for the Gottschaunalm all the way up, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.3 km there and back, 541 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,411 m and 1,950 m with 629 m of climb. The line ORMA drew from the board’s own GPX measures 10.07 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Wanderung zur Gottschaunalm 1.946m über Forstweg” (its tour page, with figures and GPX)",
+          "Virgen: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cattle graze round the Gottschaunalm in summer: keep your dog on a short lead there and give the herd room","The forest road is the alm’s access road: the odd farm vehicle may come by"],
+      terrainType: "Gravel forest road",
+      shadeDescription: "Shaded in the forest for the first two thirds; the last stretch to the alm crosses open pasture.",
+      terrainDescription: "A long, steady climb on the quiet side of the Virgental, up a broad gravel forest road from Obermauern through larch and spruce to the Gottschaunalm, one of the most traditional alms in the valley, with the glaciers of the Venediger group across the valley.",
+      waterDescription: "The Gottschaunalm serves simple food and drink in summer. Streams cross the road in places, but bring water and a bowl.",
+      dogNotes: "Virgen has no lead order of its own beyond Tyrolean law. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Marin car park above Obermauern (bus stop Virgen Abzweigung Obermauern): about 10.3 km there and back with 541 m of climb, about 4 h. The board’s best season is May to October.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Wanderung zur Gottschaunalm 1.946m über Forstweg", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-gottschaunalm-1946m-ueber-forstweg" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.011498, lng: 12.44789, label: "Marin car park (1,450 m), above Obermauern" },
+      desc: "A steady alm walk from the Marin car park above Obermauern up a gravel forest road to the Gottschaunalm, with the Venediger group across the valley, and back the same way. 10.3 km, about 4 h."
+    },
+    'osttirol-gritzer-seen-rundweg': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
+      // the Tourismusverband Osttirol on osttirol.com: “Gritzer Seen - Rundweg”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: St. Veit in Defereggen (nothing published), the whole line (OSM is_in). Inside the Hohe Tauern National Park (OSM is_in): the park asks for a lead (stated). Roads: none; 9.5 km of path tagged sac_scale mountain_hiking (T2, caution line) and 30 m of track; the board grades it Mittel, sure-footedness needed. The start is the Speikbodenhütte (2,030 m), reached by car from St. Veit on a forest road (the board), or on foot from the Oberholz car park; no lift. Loop: 9.54 km drawn against 9.6 km. EU-DEM 1,986–2,504 m, 538 m of climb.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "St. Veit in Defereggen – Speikbodenhütte – Gritzer Seen (Defereggental)",
+      distance: 9.6,
+      elevation: 555,
+      hours: '4.2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board’s own GPX draws it.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Speikbodenhütte (2,030 m) above St. Veit in Defereggen, reached by car from St. Veit on the forest road to the hut, where the Tourismusverband Osttirol starts the walk. The nearest bus stop is St. Veit i. D. Kirche.",
+        "sequence": "From the hut climb steeply up the waymarked path to the open ridge (about 2,420 m). Then follow the path along the slope with a gentle rise over alpine meadows, with a wide view over the Defereggen mountains, past the high point (about 2,500 m) to the flat meadows round the Gritzer Seen. From the lakes go down past the Froditzalm and on to the Gritzer Alm, then along the path back to the Speikbodenhütte.",
+        "switches": "Steeply up from the Speikbodenhütte to the ridge; along the slope over the meadows to the Gritzer Seen; down past the Froditzalm; on by the Gritzer Alm back to the Speikbodenhütte.",
+        "sources": [
+          {
+            "label": "Osttirol tourist board, Gritzer Seen - Rundweg (osttirol.com tour)",
+            "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gritzer-seen-rundweg",
+            "authority": "Tourismusverband Osttirol",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Gritzer Seen, the balcony path or the Speikbodenhütte): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.6 km from Speikbodenhütte, above St. Veit in Defereggen, as the Tourismusverband Osttirol on osttirol.com publishes it; the stored line is drawn on 15 OSM ways along the published line, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Speikbodenhütte, follow the waymarked path signed for the Gritzer Seen up and along the slope to the lakes, then the path signed down past the Froditzalm and the Gritzer Alm back to the hut.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 9.6 km round, 555 m of climb (Tourismusverband Osttirol). EU-DEM puts the line between 1,986 m and 2,504 m with 538 m of climb. The line ORMA drew from the board’s own GPX measures 9.54 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismusverband Osttirol on osttirol.com, “Gritzer Seen - Rundweg” (its tour page, with figures and GPX)",
+          "St. Veit in Defereggen: no commune lead or muzzle order found on the commune site, oesterreich.gv.at or RIS (checked 8 December 2026); Tyrolean law applies",
+          "Nationalpark Hohe Tauern Tirol: the Tyrolean national-park law has no dog rule; the park’s visitor code asks „Im gesamten Nationalpark: Hunde an die Leine!“ (ORMA Austrian standard, docs/editorial/austria-sources-and-dog-rules.md). OSM national-park boundary checked 8 December 2026",
+          "Tiroler Landes-Polizeigesetz § 6a (LGBl. 60/1976 as amended by LGBl. 23/2025): lead or muzzle in public places in built-up areas, lead and muzzle on public transport",
+          "Tiroler Almschutzverordnung § 2 (LGBl. 71/2020): short lead on alpine pastures while they are grazed",
+          "Tyrol protected areas: no Tyrolean nature-protection order in RIS has a dog rule (RIS Landesrecht full-text search for „Hund“, 1 December 2026)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The whole round is a mountain path (T2), narrow and steep in places, especially the first climb from the hut: keep your dog close and take care on the way down","The walk stays above 2,000 m with no shelter between the huts: turn back if a storm builds, and bring a layer even in summer","Cattle and sheep graze round the alms and the lakes in summer: keep your dog on a short lead there and give the herd room"],
+      terrainType: "Alpine mountain path",
+      shadeDescription: "No shade: the whole round is above the tree line on open meadow and ridge.",
+      terrainDescription: "A high mountain round above the Defereggental, from the Speikbodenhütte up onto an open ridge and along a gently rising balcony path over alpine meadows to the Gritzer Seen, a string of small mountain lakes, with the peaks of the Hohe Tauern National Park all round.",
+      waterDescription: "The Speikbodenhütte at the start serves food and drink when it is open. The lakes and a few streams give water for the dog on the way, but bring water and a bowl for yourself.",
+      dogNotes: "St. Veit in Defereggen has no published lead order of its own. The walk runs inside the Hohe Tauern National Park, which asks for dogs on a lead everywhere in the park. Keep your dog on a lead for the whole walk and carry a muzzle: in the village Tyrolean law requires a lead or a muzzle, and both on buses. On grazed pasture, Tyrolean law (Almschutzverordnung § 2) asks for a short lead; if cattle threaten, let the dog go and move away. Under the Tyrolean hunting law a dog found out of control and chasing game may be shot.",
+      tips: "Start at the Speikbodenhütte above St. Veit in Defereggen, reached by car on the forest road from St. Veit (bus stop St. Veit i. D. Kirche in the village): about 9.6 km round with 555 m of climb, about 4 h 10. The board’s best season is May to October; snow can lie on the ridge into June.",
+      sourceLinks: [
+        { label: "Osttirol on osttirol.com, Gritzer Seen - Rundweg", url: "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gritzer-seen-rundweg" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.935247, lng: 12.414593, label: "Speikbodenhütte, above St. Veit in Defereggen" },
+      desc: "A high mountain round from the Speikbodenhütte above St. Veit in Defereggen, along an open balcony path to the Gritzer Seen and back by the Froditzalm and the Gritzer Alm. 9.6 km, about 4 h 10."
     }
   };
 

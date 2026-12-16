@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-familienwanderung-rabantalm",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 500,
+    "highestPointM": 1217,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.775926,
+    "lng": 12.923501,
+    "label": "Pilgrimage church St. Chrysanthen, Nörsach (bus stop Nikolsdorf/Nörsach)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest tracks are farm and forestry access roads: the odd vehicle may come by, so keep your dog close.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rabantalm from Nörsach": "La Rabantalm da Nörsach",
+    "Pilgrimage church St. Chrysanthen, Nörsach (bus stop Nikolsdorf/Nörsach)": "Chiesa di pellegrinaggio di St. Chrysanthen, Nörsach (fermata Nikolsdorf/Nörsach)",
+    "The forest tracks are farm and forestry access roads: the odd vehicle may come by, so keep your dog close.": "Le strade forestali servono le aziende agricole e il bosco: può passare qualche veicolo, quindi tieni il cane vicino.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

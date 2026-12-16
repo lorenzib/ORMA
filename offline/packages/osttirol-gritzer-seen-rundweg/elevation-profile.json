@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-gritzer-seen-rundweg",
+  "distanceKm": 9.5,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2085
+    },
+    {
+      "km": 0.7,
+      "elev": 2273
+    },
+    {
+      "km": 1.5,
+      "elev": 2321
+    },
+    {
+      "km": 2.2,
+      "elev": 2359
+    },
+    {
+      "km": 2.9,
+      "elev": 2434
+    },
+    {
+      "km": 3.6,
+      "elev": 2463
+    },
+    {
+      "km": 4.2,
+      "elev": 2523
+    },
+    {
+      "km": 4.4,
+      "elev": 2492
+    },
+    {
+      "km": 5,
+      "elev": 2420
+    },
+    {
+      "km": 5.7,
+      "elev": 2289
+    },
+    {
+      "km": 6.4,
+      "elev": 2241
+    },
+    {
+      "km": 7.2,
+      "elev": 2202
+    },
+    {
+      "km": 7.9,
+      "elev": 2037
+    },
+    {
+      "km": 8.3,
+      "elev": 1983
+    },
+    {
+      "km": 8.6,
+      "elev": 2002
+    },
+    {
+      "km": 9.3,
+      "elev": 2082
+    },
+    {
+      "km": 9.5,
+      "elev": 2085
+    }
+  ]
+}

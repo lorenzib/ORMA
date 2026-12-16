@@ -23977,6 +23977,134 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "kitzbuehel-schleierwasserfall": {
+      "url": "https://www.outdooractive.com/it/r/803916745",
+      "publisher": "Kitzbühel Tourismus (on Outdooractive)",
+      "name": "Cascata Schleierwasserfall",
+      "quote": "Distanza 6,3 km · Durata 2:30 h · Salita 187 m · Discesa 187 m · Punto più alto 1.020 m · Punto più basso 756 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "winter-wipptal-waldraster-joechl": {
+      "url": "https://www.outdooractive.com/it/r/24174504",
+      "publisher": "Tourismusverband Wipptal (on Outdooractive)",
+      "name": "Percorso invernale premium Waldraster Jöchl",
+      "quote": "Media · Distanza 8,3 km · Durata 4:00 h · Salita 245 m · Discesa 245 m · Punto più alto 1.721 m · Punto più basso 1.554 m · Percorso ad anello · Percorso preparato",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lesachtal-obergail-steineckenalm": {
+      "url": "https://www.outdooractive.com/it/r/29214885",
+      "publisher": "Tourismusverband Lesachtal (on Outdooractive)",
+      "name": "Obergail - Steineckenalm",
+      "quote": "Facile · Distanza 2,5 km · Durata 0:45 h · Salita 44 m · Discesa 61 m · Punto più alto 1.191 m · Punto più basso 1.146 m · Da punto a punto · “Il ritorno avviene sullo stesso percorso.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "kirchbach-jochalmrunde": {
+      "url": "https://www.outdooractive.com/it/r/804498525",
+      "publisher": "NLW Tourismus Marketing GmbH (on Outdooractive)",
+      "name": "Jochalmrunde RW_N39",
+      "quote": "Facile · Distanza 2,7 km · Durata 0:45 h · Salita 50 m · Discesa 50 m · Punto più alto 1.556 m · Punto più basso 1.506 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "alpbach-farmkehralm": {
+      "url": "https://www.outdooractive.com/it/r/35343759",
+      "publisher": "Alpbachtal Tourismus (on Outdooractive)",
+      "name": "Farmkehralm 1.521 m",
+      "quote": "Media · Distanza 9,3 km · Durata 3:30 h · Salita 506 m · Discesa 506 m · Punto più alto 1.517 m · Punto più basso 1.016 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "osttirol-familienwanderung-rabantalm": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/familienwanderung-rabantalm",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Familienwanderung Rabantalm",
+      "quote": "Leicht · Gehzeit Aufstieg 2:30 h · Streckenlänge 9,2 km · Höhenmeter (↑) 500 hm · Beste Jahreszeit Mai–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "gmuend-stubeck-frido-kordon-huette": {
+      "url": "https://www.outdooractive.com/it/r/1479853",
+      "publisher": "Region Katschberg Lieser-Maltatal (on Outdooractive)",
+      "name": "Escursione da Frido Kordon Hütte alla vetta dello Stubeck (2 370 m)",
+      "quote": "Media · Distanza 8 km · Durata 4:30 h · Salita 708 m · Discesa 708 m · Punto più alto 2.370 m · Punto più basso 1.649 m · “La discesa avviene lungo lo stesso percorso.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "winter-fischbachau-tregleralm": {
+      "url": "https://www.outdooractive.com/it/r/1374484",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Verso la Malga Tregler",
+      "quote": "Media · Distanza 5,9 km · Durata 2:15 h · Salita 173 m · Discesa 177 m · Punto più alto 954 m · Punto più basso 776 m · Andata e ritorno · Percorso sgomberato",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "kreuth-koenigsalm": {
+      "url": "https://www.outdooractive.com/it/r/25388245",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Königsalm",
+      "quote": "Media · Distanza 10 km · Durata 3:25 h · Salita 439 m · Discesa 431 m · Punto più alto 1.135 m · Punto più basso 800 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "spitzingsee-stuempfling": {
+      "url": "https://www.outdooractive.com/it/r/808693438",
+      "publisher": "Alpenregion Tegernsee Schliersee (on Outdooractive)",
+      "name": "Afterwork: escursione all’alba o al tramonto con vista sullo Spitzingsee",
+      "quote": "T1 · Media · Distanza 6,8 km · Durata 2:20 h · Salita 397 m · Discesa 397 m · Punto più alto 1.505 m · Punto più basso 1.109 m · Andata e ritorno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "emberger-alm-nassfeldriegel": {
+      "url": "https://www.outdooractive.com/it/r/1545796",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Naßfeldriegel",
+      "quote": "Media · Distanza 4,6 km · Durata 2:30 h · Salita 500 m · Discesa 466 m · Punto più alto 2.220 m · Punto più basso 1.754 m · Andata e ritorno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "heiligenblut-apriach-rundweg": {
+      "url": "https://www.outdooractive.com/it/r/54478863",
+      "publisher": "Hohe Tauern – die Nationalpark-Region in Kärnten Tourismus GmbH (on Outdooractive)",
+      "name": "Percorso ad anello di Apriach",
+      "quote": "Media · Distanza 10,9 km · Durata 3:30 h · Salita 425 m · Discesa 422 m · Punto più alto 1.854 m · Punto più basso 1.432 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "winter-sautens-forchetrunde-411": {
+      "url": "https://www.outdooractive.com/it/r/23686857",
+      "publisher": "Ötztal Tourismus (on Outdooractive)",
+      "name": "giro del Forchet - n. 411",
+      "quote": "Aperto · Facile · Distanza 3,6 km · Durata 1:20 h · Salita 68 m · Discesa 68 m · Punto più alto 863 m · Punto più basso 802 m · Percorso ad anello · Percorso sgomberato · Percorso preparato",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "osttirol-wuerfelehuette-virgen": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-wuerfelehuette-1380m",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung zur Würfelehütte 1.380m",
+      "quote": "Leicht · für Einsteiger:innen geeignet · Gehzeit 1:50 h (Aufstieg 1:00 h, Abstieg 0:50 h) · Distanz 4,3 km · Aufstieg 285 hm · Beste Jahreszeit Mai–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "osttirol-gottschaunalm-forstweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-gottschaunalm-1946m-ueber-forstweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Wanderung zur Gottschaunalm 1.946m über Forstweg",
+      "quote": "Leicht · für Einsteiger:innen geeignet · Gehzeit 4:00 h (Aufstieg 2:30 h, Abstieg 1:30 h) · Distanz 10,3 km · Aufstieg 541 hm · Beste Jahreszeit Mai–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "osttirol-gritzer-seen-rundweg": {
+      "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gritzer-seen-rundweg",
+      "publisher": "Tourismusverband Osttirol (osttirol.com)",
+      "name": "Gritzer Seen - Rundweg",
+      "quote": "Mittel · Trittsicherheit erforderlich · Gehzeit 4:10 h · Distanz 9,6 km · Aufstieg 555 hm · Beste Jahreszeit Mai–Oktober",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }

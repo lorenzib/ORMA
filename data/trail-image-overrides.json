@@ -165,6 +165,21 @@
       }
     },
     {
+      "id": "alpbach-farmkehralm",
+      "approvedReviewId": "orma-route-map-alpbach-farmkehralm",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/alpbach-farmkehralm-route-map.jpg",
+        "heroImage": "images/trails/alpbach-farmkehralm-route-map.jpg",
+        "imageAlt": "Route map of From Inneralpbach to the Farmkehralm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "alpbachtal-alpbacher-heimatweg",
       "approvedReviewId": "commons-alpbachtal-alpbacher-heimatweg-on-route",
       "approvedAt": "2026-12-03T20:00:00.000Z",
@@ -7569,6 +7584,21 @@
       }
     },
     {
+      "id": "emberger-alm-nassfeldriegel",
+      "approvedReviewId": "orma-route-map-emberger-alm-nassfeldriegel",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emberger-alm-nassfeldriegel-route-map.jpg",
+        "heroImage": "images/trails/emberger-alm-nassfeldriegel-route-map.jpg",
+        "imageAlt": "Route map of From the Emberger Alm up the Naßfeldriegel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "emilia-017-selva-cascate-pertuso",
       "approvedReviewId": "orma-route-map-emilia-017-selva-cascate-pertuso",
       "approvedAt": "2026-12-11T15:00:00.000Z",
@@ -10396,6 +10426,21 @@
       }
     },
     {
+      "id": "gmuend-stubeck-frido-kordon-huette",
+      "approvedReviewId": "orma-route-map-gmuend-stubeck-frido-kordon-huette",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/gmuend-stubeck-frido-kordon-huette-route-map.jpg",
+        "heroImage": "images/trails/gmuend-stubeck-frido-kordon-huette-route-map.jpg",
+        "imageAlt": "Route map of From the Frido-Kordon-Hütte up the Stubeck: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "goms-kneippweg-blitzingen",
       "approvedReviewId": "orma-route-map-goms-kneippweg-blitzingen",
       "approvedAt": "2026-12-11T23:30:00.000Z",
@@ -11952,6 +11997,21 @@
       }
     },
     {
+      "id": "heiligenblut-apriach-rundweg",
+      "approvedReviewId": "orma-route-map-heiligenblut-apriach-rundweg",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heiligenblut-apriach-rundweg-route-map.jpg",
+        "heroImage": "images/trails/heiligenblut-apriach-rundweg-route-map.jpg",
+        "imageAlt": "Route map of The Apriach round above Heiligenblut: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "heiligenblut-haritzersteig-bricciuskapelle",
       "approvedReviewId": "commons-heiligenblut-haritzersteig-bricciuskapelle-on-route",
       "approvedAt": "2026-12-07T12:00:00.000Z",
@@ -12887,6 +12947,21 @@
       }
     },
     {
+      "id": "kirchbach-jochalmrunde",
+      "approvedReviewId": "orma-route-map-kirchbach-jochalmrunde",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kirchbach-jochalmrunde-route-map.jpg",
+        "heroImage": "images/trails/kirchbach-jochalmrunde-route-map.jpg",
+        "imageAlt": "Route map of The Jochalm round below the Reißkofel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "kitzbuehel-lebenberg-runde",
       "approvedReviewId": "orma-route-map-kitzbuehel-lebenberg-runde",
       "approvedAt": "2026-12-11T20:00:00.000Z",
@@ -12894,6 +12969,36 @@
         "imageIcon": "images/trails/kitzbuehel-lebenberg-runde-route-map.jpg",
         "heroImage": "images/trails/kitzbuehel-lebenberg-runde-route-map.jpg",
         "imageAlt": "Route map of The Lebenberg round from Kitzbühel by the Schwarzsee: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "kitzbuehel-schleierwasserfall",
+      "approvedReviewId": "orma-route-map-kitzbuehel-schleierwasserfall",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kitzbuehel-schleierwasserfall-route-map.jpg",
+        "heroImage": "images/trails/kitzbuehel-schleierwasserfall-route-map.jpg",
+        "imageAlt": "Route map of From Kitzbühel to the Schleierwasserfall and the Ebnerkapelle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "kreuth-koenigsalm",
+      "approvedReviewId": "orma-route-map-kreuth-koenigsalm",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/kreuth-koenigsalm-route-map.jpg",
+        "heroImage": "images/trails/kreuth-koenigsalm-route-map.jpg",
+        "imageAlt": "Route map of From Siebenhütten to the Geißalm and the Königsalm: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -13711,6 +13816,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=2110451526399815",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lesachtal-obergail-steineckenalm",
+      "approvedReviewId": "orma-route-map-lesachtal-obergail-steineckenalm",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lesachtal-obergail-steineckenalm-route-map.jpg",
+        "heroImage": "images/trails/lesachtal-obergail-steineckenalm-route-map.jpg",
+        "imageAlt": "Route map of From Obergail to the Steineckenalm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -26513,6 +26633,51 @@
       }
     },
     {
+      "id": "osttirol-familienwanderung-rabantalm",
+      "approvedReviewId": "orma-route-map-osttirol-familienwanderung-rabantalm",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-familienwanderung-rabantalm-route-map.jpg",
+        "heroImage": "images/trails/osttirol-familienwanderung-rabantalm-route-map.jpg",
+        "imageAlt": "Route map of Rabantalm from Nörsach: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "osttirol-gottschaunalm-forstweg",
+      "approvedReviewId": "orma-route-map-osttirol-gottschaunalm-forstweg",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-gottschaunalm-forstweg-route-map.jpg",
+        "heroImage": "images/trails/osttirol-gottschaunalm-forstweg-route-map.jpg",
+        "imageAlt": "Route map of Gottschaunalm from the Marin car park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "osttirol-gritzer-seen-rundweg",
+      "approvedReviewId": "orma-route-map-osttirol-gritzer-seen-rundweg",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-gritzer-seen-rundweg-route-map.jpg",
+        "heroImage": "images/trails/osttirol-gritzer-seen-rundweg-route-map.jpg",
+        "imageAlt": "Route map of Gritzer Seen round from the Speikbodenhütte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "osttirol-karlsbader-huette-normalweg",
       "approvedReviewId": "commons-osttirol-karlsbader-huette-normalweg-on-route",
       "approvedAt": "2026-12-07T20:00:00.000Z",
@@ -26799,6 +26964,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Virgen_-_Weg_der_Sinne.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "osttirol-wuerfelehuette-virgen",
+      "approvedReviewId": "orma-route-map-osttirol-wuerfelehuette-virgen",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osttirol-wuerfelehuette-virgen-route-map.jpg",
+        "heroImage": "images/trails/osttirol-wuerfelehuette-virgen-route-map.jpg",
+        "imageAlt": "Route map of Würfelehütte above Virgen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -42028,6 +42208,21 @@
       }
     },
     {
+      "id": "spitzingsee-stuempfling",
+      "approvedReviewId": "orma-route-map-spitzingsee-stuempfling",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/spitzingsee-stuempfling-route-map.jpg",
+        "heroImage": "images/trails/spitzingsee-stuempfling-route-map.jpg",
+        "imageAlt": "Route map of From the Spitzingsee up the Stümpfling: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "steinegg-kreuzweg",
       "approvedReviewId": "orma-route-map-steinegg-kreuzweg",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -46745,6 +46940,21 @@
       }
     },
     {
+      "id": "winter-fischbachau-tregleralm",
+      "approvedReviewId": "orma-route-map-winter-fischbachau-tregleralm",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-fischbachau-tregleralm-route-map.jpg",
+        "heroImage": "images/trails/winter-fischbachau-tregleralm-route-map.jpg",
+        "imageAlt": "Route map of From Hundham up to the Tregleralm: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "winter-kreuth-schwarzentenn",
       "approvedReviewId": "commons-winter-kreuth-schwarzentenn-on-route",
       "approvedAt": "2026-12-04T23:00:00.000Z",
@@ -46826,6 +47036,21 @@
       }
     },
     {
+      "id": "winter-sautens-forchetrunde-411",
+      "approvedReviewId": "orma-route-map-winter-sautens-forchetrunde-411",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-sautens-forchetrunde-411-route-map.jpg",
+        "heroImage": "images/trails/winter-sautens-forchetrunde-411-route-map.jpg",
+        "imageAlt": "Route map of The Forchet round from Sautens (no. 411): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "winter-steinegg-osservatorio",
       "approvedReviewId": "commons-winter-steinegg-osservatorio-on-route",
       "approvedAt": "2026-11-07T21:00:00.000Z",
@@ -46857,6 +47082,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Passeggiata_con_i_fiocchi_di_neve.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "winter-wipptal-waldraster-joechl",
+      "approvedReviewId": "orma-route-map-winter-wipptal-waldraster-joechl",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/winter-wipptal-waldraster-joechl-route-map.jpg",
+        "heroImage": "images/trails/winter-wipptal-waldraster-joechl-route-map.jpg",
+        "imageAlt": "Route map of Winter round of the Waldraster Jöchl from Maria Waldrast: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

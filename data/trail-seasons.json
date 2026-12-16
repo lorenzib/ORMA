@@ -168,6 +168,18 @@
         "highPoint": 1240
       }
     },
+    "alpbach-farmkehralm": {
+      "highPoint": 1506,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1506
+      }
+    },
     "alpbachtal-alpbacher-heimatweg": {
       "highPoint": 1187,
       "snow": {
@@ -7000,6 +7012,24 @@
         "highPoint": 845
       }
     },
+    "emberger-alm-nassfeldriegel": {
+      "highPoint": 2226,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Naßfeldriegel (Outdooractive, recommended months; May to October, as the Hohe Tauern Kärnten screen read it)",
+          "url": "https://www.outdooractive.com/it/r/1545796",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
     "emilia-017-selva-cascate-pertuso": {
       "highPoint": 1114,
       "snow": {
@@ -9921,6 +9951,23 @@
         }
       }
     },
+    "gmuend-stubeck-frido-kordon-huette": {
+      "highPoint": 2356,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Region Katschberg Lieser-Maltatal, Escursione da Frido Kordon Hütte alla vetta dello Stubeck (Outdooractive, recommended months; snow-free June to October, as the Katschberg screen read it)",
+          "url": "https://www.outdooractive.com/it/r/1479853",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
     "goms-kneippweg-blitzingen": {
       "highPoint": 1526,
       "recommended": {
@@ -11409,6 +11456,25 @@
         "highPoint": 637
       }
     },
+    "heiligenblut-apriach-rundweg": {
+      "highPoint": 1855,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Hohe Tauern – die Nationalpark-Region in Kärnten, Percorso ad anello di Apriach (Outdooractive, recommended months; May to November, as the Hohe Tauern Kärnten screen read it)",
+          "url": "https://www.outdooractive.com/it/r/54478863",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
     "heiligenblut-haritzersteig-bricciuskapelle": {
       "highPoint": 1632,
       "recommended": {
@@ -12142,6 +12208,18 @@
         }
       }
     },
+    "kirchbach-jochalmrunde": {
+      "highPoint": 1561,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1561
+      }
+    },
     "kitzbuehel-lebenberg-runde": {
       "highPoint": 923,
       "snow": {
@@ -12152,6 +12230,36 @@
         ],
         "likelihood": "possible",
         "highPoint": 923
+      }
+    },
+    "kitzbuehel-schleierwasserfall": {
+      "highPoint": 995,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Kitzbühel Tourismus, Cascata Schleierwasserfall (Outdooractive, recommended months; May to October, as the Austria lane read it)",
+          "url": "https://www.outdooractive.com/it/r/803916745",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "kreuth-koenigsalm": {
+      "highPoint": 1145,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1145
       }
     },
     "krimml-finkau-leitenkammerklamm-plattenkogel": {
@@ -12890,6 +12998,18 @@
           "url": "https://www.outdooractive.com/it/r/813081575",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "lesachtal-obergail-steineckenalm": {
+      "highPoint": 1195,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1195
       }
     },
     "lesachtal-spazierweg-maria-luggau-gailweg": {
@@ -23992,6 +24112,60 @@
         }
       }
     },
+    "osttirol-familienwanderung-rabantalm": {
+      "highPoint": 1217,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Familienwanderung Rabantalm (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/familienwanderung-rabantalm",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "osttirol-gottschaunalm-forstweg": {
+      "highPoint": 2017,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zur Gottschaunalm 1.946m über Forstweg (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-gottschaunalm-1946m-ueber-forstweg",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
+    "osttirol-gritzer-seen-rundweg": {
+      "highPoint": 2523,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Gritzer Seen - Rundweg (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/gritzer-seen-rundweg",
+          "accessedAt": "2026-12-08"
+        }
+      }
+    },
     "osttirol-karlsbader-huette-normalweg": {
       "highPoint": 2173,
       "recommended": {
@@ -24245,6 +24419,24 @@
         ],
         "likelihood": "possible",
         "highPoint": 1197
+      }
+    },
+    "osttirol-wuerfelehuette-virgen": {
+      "highPoint": 1368,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Tourismusverband Osttirol on osttirol.com, Wanderung zur Würfelehütte 1.380m (Beste Jahreszeit)",
+          "url": "https://www.osttirol.com/aktiv-outdoor/wandern/detail/wanderung-zur-wuerfelehuette-1380m",
+          "accessedAt": "2026-12-08"
+        }
       }
     },
     "osttirol-zunigalm-guggenberg": {
@@ -37523,6 +37715,18 @@
         }
       }
     },
+    "spitzingsee-stuempfling": {
+      "highPoint": 1499,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1499
+      }
+    },
     "steinegg-kreuzweg": {
       "highPoint": 1289,
       "snow": {
@@ -42321,6 +42525,28 @@
         "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: tracks, footways and paths, quiet lanes 23%; the nearest piste is over 20 m away and none is crossed. Summer months: the board’s summer walk to the Elisabeth Monument."
       }
     },
+    "winter-fischbachau-tregleralm": {
+      "highPoint": 963,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Alpenregion Tegernsee Schliersee, Verso la Malga Tregler (Outdooractive, recommended months; cleared winter walk; months not readable in the capture: default November to April, owner rule of 4 December 2026)",
+          "url": "https://www.outdooractive.com/it/r/1374484",
+          "accessedAt": "2026-12-16"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-16",
+        "why": "Published by the board as a cleared winter walk; its summer tours to the Tregleralm take other ways, so there are no summer months on record for this line; kept to the board’s winter months."
+      }
+    },
     "winter-kreuth-schwarzentenn": {
       "highPoint": 1037,
       "recommended": {
@@ -42475,6 +42701,49 @@
         "why": "OSM paths and tracks the whole way (no meadow-only, groomed-only or frozen-lake stretch), no ski, sled or cross-country run within 20 m (OSM, 4 Dec 2026), the board does not close it in summer, and roads, dog rules and size pass the summer checks: riverside cycleway, tracks and paths, quiet lanes 11%, the board’s cross-country loop is beside the line, not on it. Summer months: the APT’s summer walk on the same riverside paths (the live walk fassa-molin-de-pezol)."
       }
     },
+    "winter-sautens-forchetrunde-411": {
+      "highPoint": 856,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Ötztal Tourismus, giro del Forchet - n. 411 (Outdooractive, recommended months; winter tour, cleared path; months not readable in the capture: default November to April, owner rule of 4 December 2026)",
+          "url": "https://www.outdooractive.com/it/r/23686857",
+          "accessedAt": "2026-12-16"
+        },
+        "summer": {
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "source": {
+            "label": "Ötztal Tourismus, the Forchet treasure-hunt round through the same pine wood (Outdooractive, recommended months)",
+            "url": "https://www.outdooractive.com/it/r/804275775",
+            "accessedAt": "2026-12-16"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-16",
+        "why": "OSM paths through the Forchet pine wood the whole way, with 300 m of village road at the start (no meadow-only, groomed-only or frozen-lake stretch); no ski run or cross-country track on or beside it (OSM, 16 Dec 2026); the board marks the Stato Aperto and does not close it in summer; roads, dog rules and size pass the summer checks. Summer months: the board’s summer-and-winter round through the same Forchet wood, all months."
+      }
+    },
     "winter-steinegg-osservatorio": {
       "highPoint": 1320,
       "recommended": {
@@ -42621,6 +42890,27 @@
           "url": "https://www.outdooractive.com/it/r/58070348",
           "accessedAt": "2026-11-09"
         }
+      }
+    },
+    "winter-wipptal-waldraster-joechl": {
+      "highPoint": 1718,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "source": {
+          "label": "Tourismusverband Wipptal, Percorso invernale premium Waldraster Jöchl (Outdooractive, recommended months; winter tour, prepared path; December to April, as the Austria lane read it (photo sheet row 253))",
+          "url": "https://www.outdooractive.com/it/r/24174504",
+          "accessedAt": "2026-12-16"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-16",
+        "why": "A prepared winter path beside the Maria Waldrast cross-country track, published by the board as a winter tour only; no summer page from the board for this round, so there are no summer months on record; kept to the board’s winter months."
       }
     },
     "wipptal-zum-obernbergersee": {
