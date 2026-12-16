@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-valroba-forcolino-di-torcola-vaga",
+  "distanceKm": 9.9,
+  "ascentM": 776,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1156
+    },
+    {
+      "km": 0.8,
+      "elev": 1154
+    },
+    {
+      "km": 1.5,
+      "elev": 1307
+    },
+    {
+      "km": 2.3,
+      "elev": 1436
+    },
+    {
+      "km": 3,
+      "elev": 1587
+    },
+    {
+      "km": 3.7,
+      "elev": 1739
+    },
+    {
+      "km": 4.5,
+      "elev": 1801
+    },
+    {
+      "km": 4.9,
+      "elev": 1832
+    },
+    {
+      "km": 5.1,
+      "elev": 1815
+    },
+    {
+      "km": 5.9,
+      "elev": 1734
+    },
+    {
+      "km": 6.6,
+      "elev": 1645
+    },
+    {
+      "km": 7.4,
+      "elev": 1489
+    },
+    {
+      "km": 8.1,
+      "elev": 1362
+    },
+    {
+      "km": 8.9,
+      "elev": 1178
+    },
+    {
+      "km": 9.6,
+      "elev": 1173
+    },
+    {
+      "km": 9.7,
+      "elev": 1143
+    },
+    {
+      "km": 9.9,
+      "elev": 1156
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-boschi-oratorio-di-san-bernardo",
+  "distanceKm": 3.8,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 782
+    },
+    {
+      "km": 0.3,
+      "elev": 769
+    },
+    {
+      "km": 0.5,
+      "elev": 802
+    },
+    {
+      "km": 0.6,
+      "elev": 795
+    },
+    {
+      "km": 0.8,
+      "elev": 760
+    },
+    {
+      "km": 0.9,
+      "elev": 768
+    },
+    {
+      "km": 1.2,
+      "elev": 778
+    },
+    {
+      "km": 1.5,
+      "elev": 777
+    },
+    {
+      "km": 1.7,
+      "elev": 794
+    },
+    {
+      "km": 2,
+      "elev": 795
+    },
+    {
+      "km": 2.3,
+      "elev": 771
+    },
+    {
+      "km": 2.6,
+      "elev": 782
+    },
+    {
+      "km": 2.9,
+      "elev": 773
+    },
+    {
+      "km": 3.1,
+      "elev": 787
+    },
+    {
+      "km": 3.4,
+      "elev": 776
+    },
+    {
+      "km": 3.7,
+      "elev": 773
+    },
+    {
+      "km": 3.8,
+      "elev": 782
+    }
+  ]
+}

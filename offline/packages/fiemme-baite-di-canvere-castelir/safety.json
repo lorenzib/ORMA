@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-baite-di-canvere-castelir",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 424,
+    "highestPointM": 1978,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.312902,
+    "lng": 11.688113,
+    "label": "The large car park at Castelir, above Bellamonte, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze around Canvere in summer: keep your dog on a short lead near them.",
+    "The El Zirmo hut and the car park at Castelir are busy in summer: keep your dog close at the start.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Canvere huts from Castelir above Bellamonte": "Le baite di Canvere da Castelir sopra Bellamonte",
+    "The large car park at Castelir, above Bellamonte, the published start": "L’ampio parcheggio di Castelir, sopra Bellamonte, la partenza indicata",
+    "Cows may graze around Canvere in summer: keep your dog on a short lead near them.": "D’estate intorno a Canvere possono pascolare le vacche: vicino a loro tieni il cane al guinzaglio corto.",
+    "The El Zirmo hut and the car park at Castelir are busy in summer: keep your dog close at the start.": "D’estate il rifugio El Zirmo e il parcheggio di Castelir sono frequentati: alla partenza tieni il cane vicino."
+  }
+}

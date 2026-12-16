@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-champ-fleury-le-mont",
+  "distanceKm": 2.4,
+  "ascentM": 112,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 606
+    },
+    {
+      "km": 0.2,
+      "elev": 630
+    },
+    {
+      "km": 0.4,
+      "elev": 639
+    },
+    {
+      "km": 0.5,
+      "elev": 660
+    },
+    {
+      "km": 0.7,
+      "elev": 681
+    },
+    {
+      "km": 0.9,
+      "elev": 682
+    },
+    {
+      "km": 1,
+      "elev": 690
+    },
+    {
+      "km": 1.1,
+      "elev": 686
+    },
+    {
+      "km": 1.2,
+      "elev": 683
+    },
+    {
+      "km": 1.4,
+      "elev": 688
+    },
+    {
+      "km": 1.6,
+      "elev": 681
+    },
+    {
+      "km": 1.8,
+      "elev": 654
+    },
+    {
+      "km": 2,
+      "elev": 640
+    },
+    {
+      "km": 2.1,
+      "elev": 632
+    },
+    {
+      "km": 2.3,
+      "elev": 610
+    },
+    {
+      "km": 2.4,
+      "elev": 606
+    }
+  ]
+}

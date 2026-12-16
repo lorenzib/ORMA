@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-vieux-bras-d-asse-bras-d-asse",
+  "distanceKm": 2.3,
+  "ascentM": 136,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 484
+    },
+    {
+      "km": 0.2,
+      "elev": 488
+    },
+    {
+      "km": 0.4,
+      "elev": 502
+    },
+    {
+      "km": 0.5,
+      "elev": 524
+    },
+    {
+      "km": 0.7,
+      "elev": 547
+    },
+    {
+      "km": 0.9,
+      "elev": 572
+    },
+    {
+      "km": 1,
+      "elev": 607
+    },
+    {
+      "km": 1.1,
+      "elev": 611
+    },
+    {
+      "km": 1.2,
+      "elev": 610
+    },
+    {
+      "km": 1.4,
+      "elev": 583
+    },
+    {
+      "km": 1.5,
+      "elev": 553
+    },
+    {
+      "km": 1.7,
+      "elev": 528
+    },
+    {
+      "km": 1.9,
+      "elev": 506
+    },
+    {
+      "km": 2,
+      "elev": 490
+    },
+    {
+      "km": 2.2,
+      "elev": 485
+    },
+    {
+      "km": 2.3,
+      "elev": 484
+    }
+  ]
+}

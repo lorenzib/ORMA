@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-arche-du-ponadieu-saint-vallier",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 246,
+    "highestPointM": 705,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 43.699887,
+    "lng": 6.803644,
+    "label": "The Chemin de la Siagne (Saint-Vallier-de-Thiey), where the waymarked loop leaves the lane"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "The whole path, about 3.8 km, is mapped as a mountain path (T2): keep your dog close and take the steeper, gravelly stretches slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Arche naturelle de Ponadieu loop from the Chemin de la Siagne": "Anello dell’Arche naturelle de Ponadieu dal Chemin de la Siagne",
+    "The Chemin de la Siagne (Saint-Vallier-de-Thiey), where the waymarked loop leaves the lane": "Il Chemin de la Siagne (Saint-Vallier-de-Thiey), dove l’anello segnato lascia la stradina",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "The whole path, about 3.8 km, is mapped as a mountain path (T2): keep your dog close and take the steeper, gravelly stretches slowly.": "Tutto il sentiero, circa 3,8 km, è segnato come sentiero di montagna (T2): tieni il cane vicino e affronta con calma i tratti più ripidi e ghiaiosi."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canazei-sat-e605-fedaia-rifugio-ettore-castiglioni",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.6,
+    "ascentM": 585,
+    "highestPointM": 2029,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.45809,
+    "lng": 11.790258,
+    "label": "The car park at Penìa Pènt de la Sia"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4576514,
+      "lng": 11.7918887,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4579937,
+      "lng": 11.8057687,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "The walk crosses or briefly follows a main road (about 86 m in all): keep your dog on a short lead there.",
+    "About 762 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fedaia Rifugio Ettore Castiglioni from Penìa Pènt de la Sia": "Fedaia Rifugio Ettore Castiglioni da Penìa Pènt de la Sia",
+    "The car park at Penìa Pènt de la Sia": "Il parcheggio di Penìa Pènt de la Sia",
+    "About 4.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,7 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "The walk crosses or briefly follows a main road (about 86 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 86 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 762 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 762 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

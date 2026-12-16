@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-eygliers-la-pause",
+  "distanceKm": 2.7,
+  "ascentM": 258,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1966
+    },
+    {
+      "km": 0.2,
+      "elev": 1930
+    },
+    {
+      "km": 0.4,
+      "elev": 1906
+    },
+    {
+      "km": 0.6,
+      "elev": 1857
+    },
+    {
+      "km": 0.8,
+      "elev": 1812
+    },
+    {
+      "km": 1,
+      "elev": 1776
+    },
+    {
+      "km": 1.2,
+      "elev": 1722
+    },
+    {
+      "km": 1.3,
+      "elev": 1702
+    },
+    {
+      "km": 1.4,
+      "elev": 1712
+    },
+    {
+      "km": 1.6,
+      "elev": 1754
+    },
+    {
+      "km": 1.8,
+      "elev": 1796
+    },
+    {
+      "km": 2,
+      "elev": 1846
+    },
+    {
+      "km": 2.2,
+      "elev": 1893
+    },
+    {
+      "km": 2.4,
+      "elev": 1933
+    },
+    {
+      "km": 2.6,
+      "elev": 1965
+    },
+    {
+      "km": 2.7,
+      "elev": 1966
+    }
+  ]
+}

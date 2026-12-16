@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-levanto-colla-dei-bagari",
+  "distanceKm": 5.6,
+  "ascentM": 379,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 14
+    },
+    {
+      "km": 0.4,
+      "elev": 57
+    },
+    {
+      "km": 0.9,
+      "elev": 169
+    },
+    {
+      "km": 1.3,
+      "elev": 206
+    },
+    {
+      "km": 1.7,
+      "elev": 244
+    },
+    {
+      "km": 2.1,
+      "elev": 294
+    },
+    {
+      "km": 2.5,
+      "elev": 337
+    },
+    {
+      "km": 2.8,
+      "elev": 364
+    },
+    {
+      "km": 2.9,
+      "elev": 360
+    },
+    {
+      "km": 3.3,
+      "elev": 312
+    },
+    {
+      "km": 3.7,
+      "elev": 249
+    },
+    {
+      "km": 4.2,
+      "elev": 217
+    },
+    {
+      "km": 4.6,
+      "elev": 182
+    },
+    {
+      "km": 5,
+      "elev": 74
+    },
+    {
+      "km": 5.4,
+      "elev": 21
+    },
+    {
+      "km": 5.6,
+      "elev": 14
+    }
+  ]
+}

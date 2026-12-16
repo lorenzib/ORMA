@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-pra-fiorito",
+  "distanceKm": 13.9,
+  "ascentM": 780,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1565
+    },
+    {
+      "km": 0.9,
+      "elev": 1524
+    },
+    {
+      "km": 1.1,
+      "elev": 1574
+    },
+    {
+      "km": 2.1,
+      "elev": 1675
+    },
+    {
+      "km": 3.2,
+      "elev": 1778
+    },
+    {
+      "km": 4.2,
+      "elev": 1933
+    },
+    {
+      "km": 5.3,
+      "elev": 2109
+    },
+    {
+      "km": 6.3,
+      "elev": 2258
+    },
+    {
+      "km": 6.9,
+      "elev": 2315
+    },
+    {
+      "km": 7.2,
+      "elev": 2295
+    },
+    {
+      "km": 8.3,
+      "elev": 2168
+    },
+    {
+      "km": 9.4,
+      "elev": 2005
+    },
+    {
+      "km": 10.4,
+      "elev": 1841
+    },
+    {
+      "km": 11.5,
+      "elev": 1706
+    },
+    {
+      "km": 12.5,
+      "elev": 1617
+    },
+    {
+      "km": 13.5,
+      "elev": 1546
+    },
+    {
+      "km": 13.9,
+      "elev": 1565
+    }
+  ]
+}

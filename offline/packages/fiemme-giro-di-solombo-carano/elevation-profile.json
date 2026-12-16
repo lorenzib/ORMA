@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-giro-di-solombo-carano",
+  "distanceKm": 8.7,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1170
+    },
+    {
+      "km": 0.7,
+      "elev": 1199
+    },
+    {
+      "km": 1.3,
+      "elev": 1206
+    },
+    {
+      "km": 2,
+      "elev": 1233
+    },
+    {
+      "km": 2.7,
+      "elev": 1207
+    },
+    {
+      "km": 3.3,
+      "elev": 1250
+    },
+    {
+      "km": 3.9,
+      "elev": 1320
+    },
+    {
+      "km": 4.2,
+      "elev": 1351
+    },
+    {
+      "km": 4.5,
+      "elev": 1347
+    },
+    {
+      "km": 5.2,
+      "elev": 1316
+    },
+    {
+      "km": 5.8,
+      "elev": 1295
+    },
+    {
+      "km": 6.5,
+      "elev": 1270
+    },
+    {
+      "km": 7.2,
+      "elev": 1266
+    },
+    {
+      "km": 7.9,
+      "elev": 1223
+    },
+    {
+      "km": 8.4,
+      "elev": 1169
+    },
+    {
+      "km": 8.5,
+      "elev": 1176
+    },
+    {
+      "km": 8.7,
+      "elev": 1170
+    }
+  ]
+}

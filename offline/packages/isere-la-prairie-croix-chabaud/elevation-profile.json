@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-prairie-croix-chabaud",
+  "distanceKm": 3.9,
+  "ascentM": 248,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 971
+    },
+    {
+      "km": 0.2,
+      "elev": 971
+    },
+    {
+      "km": 0.3,
+      "elev": 972
+    },
+    {
+      "km": 0.6,
+      "elev": 1018
+    },
+    {
+      "km": 0.9,
+      "elev": 1085
+    },
+    {
+      "km": 1.2,
+      "elev": 1156
+    },
+    {
+      "km": 1.5,
+      "elev": 1194
+    },
+    {
+      "km": 1.8,
+      "elev": 1218
+    },
+    {
+      "km": 2.1,
+      "elev": 1220
+    },
+    {
+      "km": 2.3,
+      "elev": 1194
+    },
+    {
+      "km": 2.6,
+      "elev": 1169
+    },
+    {
+      "km": 2.9,
+      "elev": 1107
+    },
+    {
+      "km": 3.2,
+      "elev": 1023
+    },
+    {
+      "km": 3.5,
+      "elev": 975
+    },
+    {
+      "km": 3.8,
+      "elev": 972
+    },
+    {
+      "km": 3.9,
+      "elev": 971
+    }
+  ]
+}

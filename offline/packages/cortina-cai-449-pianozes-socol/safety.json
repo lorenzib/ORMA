@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-cai-449-pianozes-socol",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.9,
+    "ascentM": 92,
+    "highestPointM": 1199,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 46.515999,
+    "lng": 12.132405,
+    "label": "The Lago de Pianozes area south of Cortina, at the north end of CAI path 449"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Forestry vehicles and mountain bikes may use the track: keep your dog close and step aside when one comes.",
+    "The Boite runs below the path: keep your dog out of the river after heavy rain or when the water is high.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "CAI path 449 along the Boite from the Lago de Pianozes to Socol": "Il sentiero CAI 449 lungo il Boite dal lago de Pianozes a Socol",
+    "The Lago de Pianozes area south of Cortina, at the north end of CAI path 449": "La zona del lago de Pianozes a sud di Cortina, all’estremità nord del sentiero CAI 449",
+    "Forestry vehicles and mountain bikes may use the track: keep your dog close and step aside when one comes.": "Sulla strada forestale possono passare mezzi forestali e mountain bike: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "The Boite runs below the path: keep your dog out of the river after heavy rain or when the water is high.": "Il Boite scorre sotto il sentiero: dopo forti piogge o con acqua alta tieni il cane fuori dal torrente."
+  }
+}

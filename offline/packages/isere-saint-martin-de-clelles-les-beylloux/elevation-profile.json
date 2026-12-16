@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-saint-martin-de-clelles-les-beylloux",
+  "distanceKm": 2.6,
+  "ascentM": 78,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 708
+    },
+    {
+      "km": 0.2,
+      "elev": 724
+    },
+    {
+      "km": 0.4,
+      "elev": 746
+    },
+    {
+      "km": 0.6,
+      "elev": 760
+    },
+    {
+      "km": 0.8,
+      "elev": 727
+    },
+    {
+      "km": 1,
+      "elev": 717
+    },
+    {
+      "km": 1.2,
+      "elev": 722
+    },
+    {
+      "km": 1.4,
+      "elev": 727
+    },
+    {
+      "km": 1.6,
+      "elev": 717
+    },
+    {
+      "km": 1.8,
+      "elev": 725
+    },
+    {
+      "km": 2,
+      "elev": 755
+    },
+    {
+      "km": 2.2,
+      "elev": 746
+    },
+    {
+      "km": 2.4,
+      "elev": 724
+    },
+    {
+      "km": 2.6,
+      "elev": 707
+    }
+  ]
+}

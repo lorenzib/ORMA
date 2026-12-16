@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bogna-riabella",
+  "distanceKm": 2.9,
+  "ascentM": 195,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 656
+    },
+    {
+      "km": 0.2,
+      "elev": 650
+    },
+    {
+      "km": 0.4,
+      "elev": 693
+    },
+    {
+      "km": 0.7,
+      "elev": 725
+    },
+    {
+      "km": 0.9,
+      "elev": 755
+    },
+    {
+      "km": 1.1,
+      "elev": 801
+    },
+    {
+      "km": 1.3,
+      "elev": 835
+    },
+    {
+      "km": 1.4,
+      "elev": 860
+    },
+    {
+      "km": 1.5,
+      "elev": 846
+    },
+    {
+      "km": 1.7,
+      "elev": 810
+    },
+    {
+      "km": 1.9,
+      "elev": 781
+    },
+    {
+      "km": 2.1,
+      "elev": 740
+    },
+    {
+      "km": 2.4,
+      "elev": 696
+    },
+    {
+      "km": 2.6,
+      "elev": 666
+    },
+    {
+      "km": 2.8,
+      "elev": 660
+    },
+    {
+      "km": 2.9,
+      "elev": 656
+    }
+  ]
+}

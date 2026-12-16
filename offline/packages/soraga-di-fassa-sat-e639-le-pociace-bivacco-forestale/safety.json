@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "soraga-di-fassa-sat-e639-le-pociace-bivacco-forestale",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 509,
+    "highestPointM": 1700,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 46.393685,
+    "lng": 11.666994,
+    "label": "The car park at Soraga - Località Pènt"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3953133,
+      "lng": 11.6666079,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3954988,
+      "lng": 11.6673679,
+      "label": "Fontana - Comune di Soraga",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.393899,
+      "lng": 11.6695119,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3933975,
+      "lng": 11.670325,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 144 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Pociace - Bivacco Forestale from Soraga - Località Pènt": "Le Pociace - Bivacco Forestale da Soraga - Località Pènt",
+    "The car park at Soraga - Località Pènt": "Il parcheggio di Soraga - Località Pènt",
+    "About 144 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 144 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

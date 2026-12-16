@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cabella-ligure-piuzzo",
+  "distanceKm": 6.6,
+  "ascentM": 472,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 473
+    },
+    {
+      "km": 0.5,
+      "elev": 557
+    },
+    {
+      "km": 1,
+      "elev": 669
+    },
+    {
+      "km": 1.5,
+      "elev": 732
+    },
+    {
+      "km": 2,
+      "elev": 747
+    },
+    {
+      "km": 2.5,
+      "elev": 822
+    },
+    {
+      "km": 3.1,
+      "elev": 907
+    },
+    {
+      "km": 3.3,
+      "elev": 949
+    },
+    {
+      "km": 3.4,
+      "elev": 928
+    },
+    {
+      "km": 4,
+      "elev": 833
+    },
+    {
+      "km": 4.5,
+      "elev": 776
+    },
+    {
+      "km": 5,
+      "elev": 742
+    },
+    {
+      "km": 5.5,
+      "elev": 692
+    },
+    {
+      "km": 6,
+      "elev": 597
+    },
+    {
+      "km": 6.5,
+      "elev": 493
+    },
+    {
+      "km": 6.6,
+      "elev": 473
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+// apennines-chiesa-di-santa-maria-ad-nives-in-fiumicello-passo-della-bra-309 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 309 from Chiesa di Santa Maria Ad Nives in Fiumicello up across open slopes and pastures to Passo della Braccina, and back the same way": "il sentiero 309 dalla Chiesa di Santa Maria Ad Nives in Fiumicello su pendii aperti e pascoli fino al Passo della Braccina, e ritorno per la stessa via",
+  "Waymarked path 309 from Chiesa di Santa Maria Ad Nives in Fiumicello up across open slopes and pastures to Passo della Braccina, and back the same way: 8.2 km there and back with 587 m of climb, about 4 h 10.": "Il sentiero 309 dalla Chiesa di Santa Maria Ad Nives in Fiumicello su pendii aperti e pascoli fino al Passo della Braccina, e ritorno per la stessa via: 8,2 km andata e ritorno con 587 m di dislivello, circa 4 h 10.",
+  "Start at Chiesa di Santa Maria Ad Nives in Fiumicello: 4.1 km and about 455 m up to Passo della Braccina, then the same way back, about 4 h 10 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Chiesa di Santa Maria Ad Nives in Fiumicello: 4,1 km e circa 455 m di salita fino al Passo della Braccina, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 8.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Chiesa di Santa Maria Ad Nives in Fiumicello, Premilcuore, where waymarked path 309 starts": "Chiesa di Santa Maria Ad Nives in Fiumicello, Premilcuore, dove parte il sentiero 309",
+  "Route map of Passo della Braccina from Chiesa di Santa Maria Ad Nives in Fiumicello: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria Ad Nives in Fiumicello al Passo della Braccina: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Chiesa di Santa Maria Ad Nives in Fiumicello (Premilcuore), at about 614 m. The red and white signs for waymarked path 309 start here.": "Parti dalla Chiesa di Santa Maria Ad Nives in Fiumicello (Premilcuore), a circa 614 m. Qui partono i segnavia bianco-rossi del sentiero 309.",
+  "Follow the signs for waymarked path 309 to Passo della Braccina. Come back the same way.": "Segui i segnavia del sentiero 309 fino al Passo della Braccina. Torna per la stessa via.",
+  "Waymarked path 309 signs at Chiesa di Santa Maria Ad Nives in Fiumicello; Passo della Braccina; back the same way.": "Segnavia del sentiero 309 alla Chiesa di Santa Maria Ad Nives in Fiumicello; Passo della Braccina; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

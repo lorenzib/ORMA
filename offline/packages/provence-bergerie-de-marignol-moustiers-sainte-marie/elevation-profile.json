@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bergerie-de-marignol-moustiers-sainte-marie",
+  "distanceKm": 11.1,
+  "ascentM": 386,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1057
+    },
+    {
+      "km": 0.9,
+      "elev": 1135
+    },
+    {
+      "km": 1.7,
+      "elev": 1155
+    },
+    {
+      "km": 2.5,
+      "elev": 1299
+    },
+    {
+      "km": 3.1,
+      "elev": 1326
+    },
+    {
+      "km": 3.4,
+      "elev": 1321
+    },
+    {
+      "km": 4.3,
+      "elev": 1258
+    },
+    {
+      "km": 5,
+      "elev": 1234
+    },
+    {
+      "km": 5.8,
+      "elev": 1125
+    },
+    {
+      "km": 6.6,
+      "elev": 1025
+    },
+    {
+      "km": 7.5,
+      "elev": 967
+    },
+    {
+      "km": 7.7,
+      "elev": 956
+    },
+    {
+      "km": 8.3,
+      "elev": 967
+    },
+    {
+      "km": 9.2,
+      "elev": 972
+    },
+    {
+      "km": 10,
+      "elev": 1014
+    },
+    {
+      "km": 10.8,
+      "elev": 1035
+    },
+    {
+      "km": 11.1,
+      "elev": 1057
+    }
+  ]
+}

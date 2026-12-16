@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canazei-osmsat-627-rifugio-boe",
+  "distanceKm": 9.2,
+  "ascentM": 686,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2237
+    },
+    {
+      "km": 0.7,
+      "elev": 2349
+    },
+    {
+      "km": 1.4,
+      "elev": 2551
+    },
+    {
+      "km": 2.1,
+      "elev": 2834
+    },
+    {
+      "km": 2.8,
+      "elev": 2849
+    },
+    {
+      "km": 3.5,
+      "elev": 2887
+    },
+    {
+      "km": 4.2,
+      "elev": 2888
+    },
+    {
+      "km": 4.8,
+      "elev": 2880
+    },
+    {
+      "km": 5,
+      "elev": 2888
+    },
+    {
+      "km": 5.5,
+      "elev": 2878
+    },
+    {
+      "km": 6.2,
+      "elev": 2841
+    },
+    {
+      "km": 6.9,
+      "elev": 2854
+    },
+    {
+      "km": 7.6,
+      "elev": 2638
+    },
+    {
+      "km": 8.3,
+      "elev": 2414
+    },
+    {
+      "km": 9,
+      "elev": 2284
+    },
+    {
+      "km": 9.2,
+      "elev": 2237
+    }
+  ]
+}

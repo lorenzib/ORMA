@@ -12,7 +12,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A signed Nordic walking loop from the south shore at Techendorf up into the woods of the Rothn’s Bichl. Allow longer than the Nordic walking time at a dog’s pace.": "Un anello segnalato di Nordic walking dalla sponda sud a Techendorf su nei boschi del Rothn’s Bichl. A passo di cane calcola più del tempo indicato per il Nordic walking.",
   "On a lead": "Al guinzaglio",
   "Lakeside road": "Strada del lago",
-  "Forest tracks": "Strade forestali",
+  "Forest tracks": "Piste forestali",
   "Little shade": "Poca ombra",
   "Whole walk, by Carinthian law; carry a muzzle for buses.": "Tutta la passeggiata, per legge della Carinzia; porta la museruola per gli autobus.",
   "About 80 m on the lakeside road (L7a) at Techendorf: keep close.": "Circa 80 m sulla strada del lago (L7a) a Techendorf: tienilo vicino.",

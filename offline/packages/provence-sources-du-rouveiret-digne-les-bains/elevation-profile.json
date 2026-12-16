@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sources-du-rouveiret-digne-les-bains",
+  "distanceKm": 15.2,
+  "ascentM": 553,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 925
+    },
+    {
+      "km": 1.2,
+      "elev": 983
+    },
+    {
+      "km": 2.3,
+      "elev": 946
+    },
+    {
+      "km": 3.5,
+      "elev": 1014
+    },
+    {
+      "km": 4.6,
+      "elev": 1101
+    },
+    {
+      "km": 5.2,
+      "elev": 1104
+    },
+    {
+      "km": 5.8,
+      "elev": 1048
+    },
+    {
+      "km": 6.9,
+      "elev": 906
+    },
+    {
+      "km": 7.9,
+      "elev": 900
+    },
+    {
+      "km": 9.1,
+      "elev": 807
+    },
+    {
+      "km": 10.2,
+      "elev": 720
+    },
+    {
+      "km": 11.2,
+      "elev": 662
+    },
+    {
+      "km": 11.4,
+      "elev": 674
+    },
+    {
+      "km": 12.5,
+      "elev": 752
+    },
+    {
+      "km": 13.7,
+      "elev": 792
+    },
+    {
+      "km": 14.8,
+      "elev": 853
+    },
+    {
+      "km": 15.2,
+      "elev": 925
+    }
+  ]
+}

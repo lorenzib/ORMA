@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-prati-frin-winter",
+  "distanceKm": 4,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1607
+    },
+    {
+      "km": 0.3,
+      "elev": 1591
+    },
+    {
+      "km": 0.6,
+      "elev": 1639
+    },
+    {
+      "km": 0.9,
+      "elev": 1639
+    },
+    {
+      "km": 1.2,
+      "elev": 1661
+    },
+    {
+      "km": 1.6,
+      "elev": 1681
+    },
+    {
+      "km": 1.8,
+      "elev": 1698
+    },
+    {
+      "km": 1.9,
+      "elev": 1704
+    },
+    {
+      "km": 2.1,
+      "elev": 1704
+    },
+    {
+      "km": 2.4,
+      "elev": 1681
+    },
+    {
+      "km": 2.7,
+      "elev": 1666
+    },
+    {
+      "km": 3,
+      "elev": 1653
+    },
+    {
+      "km": 3.3,
+      "elev": 1637
+    },
+    {
+      "km": 3.6,
+      "elev": 1591
+    },
+    {
+      "km": 3.9,
+      "elev": 1607
+    },
+    {
+      "km": 4,
+      "elev": 1607
+    }
+  ]
+}

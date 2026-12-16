@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-osmsat-307b-malga-bandalors",
+  "distanceKm": 4.6,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1509
+    },
+    {
+      "km": 0.4,
+      "elev": 1605
+    },
+    {
+      "km": 0.7,
+      "elev": 1624
+    },
+    {
+      "km": 1.1,
+      "elev": 1653
+    },
+    {
+      "km": 1.4,
+      "elev": 1631
+    },
+    {
+      "km": 1.8,
+      "elev": 1645
+    },
+    {
+      "km": 1.9,
+      "elev": 1664
+    },
+    {
+      "km": 2.1,
+      "elev": 1637
+    },
+    {
+      "km": 2.4,
+      "elev": 1628
+    },
+    {
+      "km": 2.8,
+      "elev": 1662
+    },
+    {
+      "km": 3.1,
+      "elev": 1647
+    },
+    {
+      "km": 3.5,
+      "elev": 1643
+    },
+    {
+      "km": 3.8,
+      "elev": 1631
+    },
+    {
+      "km": 4.2,
+      "elev": 1614
+    },
+    {
+      "km": 4.5,
+      "elev": 1522
+    },
+    {
+      "km": 4.6,
+      "elev": 1509
+    }
+  ]
+}

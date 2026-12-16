@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-montgenevre-pont-de-la-durance",
+  "distanceKm": 2.7,
+  "ascentM": 178,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1835
+    },
+    {
+      "km": 0.2,
+      "elev": 1858
+    },
+    {
+      "km": 0.4,
+      "elev": 1904
+    },
+    {
+      "km": 0.6,
+      "elev": 1934
+    },
+    {
+      "km": 0.8,
+      "elev": 1956
+    },
+    {
+      "km": 1,
+      "elev": 1972
+    },
+    {
+      "km": 1.2,
+      "elev": 1996
+    },
+    {
+      "km": 1.3,
+      "elev": 2013
+    },
+    {
+      "km": 1.4,
+      "elev": 2003
+    },
+    {
+      "km": 1.6,
+      "elev": 1976
+    },
+    {
+      "km": 1.8,
+      "elev": 1963
+    },
+    {
+      "km": 2,
+      "elev": 1942
+    },
+    {
+      "km": 2.2,
+      "elev": 1911
+    },
+    {
+      "km": 2.4,
+      "elev": 1863
+    },
+    {
+      "km": 2.6,
+      "elev": 1842
+    },
+    {
+      "km": 2.7,
+      "elev": 1835
+    }
+  ]
+}

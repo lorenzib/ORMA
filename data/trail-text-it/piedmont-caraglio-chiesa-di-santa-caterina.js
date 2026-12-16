@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path R45 from Caraglio up through the woods past Chiesa di San Giovanni, Pilon dei bërgé and Borgata Paniale to Chiesa di Santa Caterina, and back the same way: 13.7 km there and back with 511 m of climb, about 4 h 45.": "Il sentiero R45 da Caraglio nel bosco passando per Chiesa di San Giovanni, Pilon dei bërgé e Borgata Paniale fino alla Chiesa di Santa Caterina, e ritorno per la stessa via: 13,7 km andata e ritorno con 511 m di dislivello, circa 4 h 45.",
   "Start at Caraglio: 6.9 km and about 418 m up to Chiesa di Santa Caterina, then the same way back, about 4 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Caraglio: 6,9 km e circa 418 m di salita fino alla Chiesa di Santa Caterina, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Caraglio, where waymarked path R45 starts": "Caraglio, dove parte il sentiero R45",
   "Route map of Chiesa di Santa Caterina from Caraglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caraglio alla Chiesa di Santa Caterina: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

@@ -148,6 +148,15 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .td2-hero #heroRating.is-empty,
   html.orma-app body .td2-hero .trail-season-tag--best{display:none;}
   html.orma-app body .td2-hero #trailName{font:700 30px/1.06 'Bricolage Grotesque',sans-serif;margin:8px 0 0;}
+  /* Verified (green) and Reviewed by ORMA (grey) are a small mark after the
+     name; a tap shows the words. An empty tag row takes no room. */
+  html.orma-app body #trailName .td-title-seal{position:relative;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:7px;vertical-align:3px;border-radius:50%;background:#DCEBDD;color:#2C5C34;}
+  html.orma-app body #trailName .td-title-seal--reviewed{background:#E7E6DA;color:#59695D;}
+  html.orma-app body #trailName .td-title-seal::after{content:attr(data-tip);position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;padding:5px 9px;border-radius:6px;background:#2E4034;color:#fff;font:500 12px/1.2 'Inter',sans-serif;letter-spacing:0;opacity:0;pointer-events:none;transition:opacity .12s;z-index:5;}
+  html.orma-app body #trailName .td-title-seal:focus::after,
+  html.orma-app body #trailName .td-title-seal.is-open::after{opacity:1;}
+  html.orma-app body .td2-hero .td2-tags>[hidden]{display:none;}
+  html.orma-app body .td2-hero .td2-tags:not(:has(> :not([hidden]):not(.is-empty):not(.trail-season-tag--best))){display:none;}
 
   /* Four facts, drawn by the page's own card. */
   html.orma-app body .td2-stat .f:nth-child(n+5 of .f:not(.match)){display:none;}
@@ -179,19 +188,22 @@ html.orma-app .li-rating-kick{display:none;}
      clear of the notch, the back arrow and the switch. */
   html.orma-app body .td2.app-trail-map{position:relative;}
   html.orma-app body .td2.app-trail-map>.td2-mapcard{margin:0;padding:0;border:0;border-radius:0;box-shadow:none;}
-  html.orma-app body .td2.app-trail-map #trailMapBox{height:calc(520px + env(safe-area-inset-top,0px));min-height:0;border-radius:0;}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersBtn{top:calc(62px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #detailLayersPanel{top:calc(104px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #mapExpandBtn{top:calc(12px + env(safe-area-inset-top,0px));}
-  /* Walks nearby sits beside the layers button: the top row belongs to the
-     back arrow, the Photo/Map switch and the full-screen button. The live
-     pill goes one row lower so the two never meet. */
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #nearbyMapBtn{top:calc(70px + env(safe-area-inset-top,0px));left:68px;}
+  /* The map leaves room for the name, the score and the four facts above the
+     Directions / Record bar, so the facts are on the first screen (owner,
+     14 Dec). --app-trail-copy is the height of that text: an estimate here,
+     measured by app-trail.js once the page has its words. */
+  html.orma-app body .td2.app-trail-map #trailMapBox{height:clamp(260px,calc(100dvh - var(--app-tab) - 64px - var(--app-trail-copy,266px)),calc(520px + env(safe-area-inset-top,0px)));min-height:0;border-radius:0;}
+  html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td2-hero-in{padding-top:6px;}
+  html.orma-app body .td2.app-trail-map:not(.app-trail-photo) .td-season-strip{margin-top:6px;}
+  /* The column of three icons starts level with the back arrow, top right. */
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .map-tools{top:calc(12px + env(safe-area-inset-top,0px));}
+  /* The top row belongs to the back arrow, the Photo/Map switch and the
+     full-screen button; the live pill sits a row lower. */
   html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) #tdLivePill{top:calc(114px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(48px + env(safe-area-inset-top,0px));}
-  html.orma-app body .td2.app-trail-map #addReportBtn,
-  html.orma-app body .td2.app-trail-map #mapNearestDirectionsBtn,
-  html.orma-app body .td2.app-trail-map #mapNearestDirectionsPanel{display:none !important;}
+  html.orma-app body .td2.app-trail-map #trailMapBox:not(.map-fs) .maplibregl-ctrl-top-right{top:calc(140px + env(safe-area-inset-top,0px));}
+  /* The app has its Photo / Map switch: no photo tile on the map, where it
+     sat on the start flag (15 Dec 2026). */
+  html.orma-app body .td2 .tl-phototile{display:none !important;}
   html.orma-app body .td2.app-trail-map>.td2-back{position:absolute;z-index:30;top:calc(10px + env(safe-area-inset-top,0px));left:16px;}
   html.orma-app body .app-trail-switch{position:absolute;z-index:30;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;padding:3px;border-radius:999px;background:rgba(38,53,42,.82);}
   html.orma-app body .app-trail-switch[hidden]{display:none;}
@@ -199,6 +211,10 @@ html.orma-app .li-rating-kick{display:none;}
   html.orma-app body .app-trail-switch button[aria-pressed="true"]{background:#F5F2E8;color:#2E4034;}
   html.orma-app body .app-trail-thumb{position:absolute;z-index:6;left:16px;bottom:64px;width:76px;height:76px;padding:0;border:3px solid #FFFFFF;border-radius:12px;background:#26352A center/cover no-repeat;box-shadow:0 6px 16px rgba(0,0,0,.25);}
   html.orma-app body .app-trail-thumb[hidden]{display:none;}
+  /* Off the map since 15 Dec 2026 (owner: no photo thumbnail on the phone
+     map): the Photo / Map switch at the top opens the photo, and the thumb
+     sat on the start of the walk. */
+  html.orma-app body .td2.app-trail-map .app-trail-thumb{display:none;}
 
   /* Map view: the map stands in for the photo, and the header keeps the
      page's light background so the name and facts stay readable. */
@@ -249,6 +265,12 @@ html.orma-app body.app-you-hub .site-footer{display:none !important;}
 .app-you-links{padding:0 14px;border:1px solid #DEDDD0;border-radius:16px;background:#fff;}
 .app-you-link{display:flex;align-items:center;gap:10px;min-height:50px;color:#2E4034;text-decoration:none;font:600 15px 'Inter',sans-serif;}
 .app-you-link + .app-you-link{border-top:1px solid #E6E3D8;}
+.app-you-about{margin-top:18px;}
+.app-you-about .app-you-kicker{margin:0 4px 8px;font:700 11px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#59695D;}
+/* About, Contact, Privacy and Terms are rows on You: the website's footer,
+   written for browsers, is not shown under the account page in the app. */
+html.orma-app body:has(.acct-wrap) .ep-mfooter,
+html.orma-app body:has(.acct-wrap) .site-footer{display:none !important;}
 .app-you-link > svg:last-child{color:#59695D;}
 .app-you-linktext{flex:1;min-width:0;}
 .app-you-linkmeta{color:#59695D;font-weight:500;}
@@ -268,6 +290,9 @@ html.orma-app body.app-saved-hub .site-footer{display:none !important;}
 .app-saved-count{font:500 13.5px 'Inter',sans-serif;color:rgba(245,242,232,.75);}
 .app-saved-body{max-width:560px;margin:0 auto;padding:6px 16px 24px;box-sizing:border-box;}
 .app-saved-sub{margin:10px 2px 0;font:400 13.5px 'Inter',sans-serif;color:#59695D;}
+.app-saved-tabs{display:flex;gap:4px;margin:0 0 6px;border-bottom:1px solid #DEDDD0;}
+.app-saved-tab{padding:9px 10px;margin-bottom:-1px;border:0;border-bottom:2px solid transparent;background:none;color:#59695D;font:700 13.5px 'Inter',sans-serif;text-decoration:none;cursor:pointer;}
+.app-saved-tab[aria-current="page"]{color:#2E4034;border-bottom-color:#3E7A91;}
 .app-saved-label{margin:18px 2px 9px;font:700 11.5px 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#59695D;}
 .app-saved-card{display:flex;align-items:center;gap:8px;margin-bottom:9px;padding:9px;border:1px solid #DEDDD0;border-radius:14px;background:#fff;}
 .app-saved-card.is-dim{background:#FAF8F2;}

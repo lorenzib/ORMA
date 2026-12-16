@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haslital-bruenig-halgenfluh-hohfluh",
+  "distanceKm": 10.4,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1027
+    },
+    {
+      "km": 0.6,
+      "elev": 965
+    },
+    {
+      "km": 0.8,
+      "elev": 992
+    },
+    {
+      "km": 1.6,
+      "elev": 1061
+    },
+    {
+      "km": 2.4,
+      "elev": 1200
+    },
+    {
+      "km": 3.2,
+      "elev": 1310
+    },
+    {
+      "km": 4,
+      "elev": 1301
+    },
+    {
+      "km": 4.8,
+      "elev": 1333
+    },
+    {
+      "km": 4.9,
+      "elev": 1366
+    },
+    {
+      "km": 5.6,
+      "elev": 1205
+    },
+    {
+      "km": 6.3,
+      "elev": 1104
+    },
+    {
+      "km": 7.1,
+      "elev": 1015
+    },
+    {
+      "km": 7.8,
+      "elev": 1005
+    },
+    {
+      "km": 8.6,
+      "elev": 1051
+    },
+    {
+      "km": 9.4,
+      "elev": 1088
+    },
+    {
+      "km": 10.2,
+      "elev": 1014
+    },
+    {
+      "km": 10.4,
+      "elev": 1027
+    }
+  ]
+}

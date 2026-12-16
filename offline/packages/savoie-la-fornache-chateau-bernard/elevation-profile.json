@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-fornache-chateau-bernard",
+  "distanceKm": 4,
+  "ascentM": 169,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1635
+    },
+    {
+      "km": 0.3,
+      "elev": 1647
+    },
+    {
+      "km": 0.6,
+      "elev": 1676
+    },
+    {
+      "km": 0.9,
+      "elev": 1678
+    },
+    {
+      "km": 1.2,
+      "elev": 1685
+    },
+    {
+      "km": 1.5,
+      "elev": 1703
+    },
+    {
+      "km": 1.8,
+      "elev": 1739
+    },
+    {
+      "km": 2,
+      "elev": 1769
+    },
+    {
+      "km": 2.1,
+      "elev": 1753
+    },
+    {
+      "km": 2.4,
+      "elev": 1708
+    },
+    {
+      "km": 2.7,
+      "elev": 1677
+    },
+    {
+      "km": 3,
+      "elev": 1684
+    },
+    {
+      "km": 3.3,
+      "elev": 1661
+    },
+    {
+      "km": 3.6,
+      "elev": 1657
+    },
+    {
+      "km": 3.9,
+      "elev": 1649
+    },
+    {
+      "km": 4,
+      "elev": 1635
+    }
+  ]
+}
