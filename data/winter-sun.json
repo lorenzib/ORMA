@@ -881,6 +881,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-cesana-bassa-san-lazzaro-342": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-chalet-molinatico-round-am": {
       "hours": 5.8,
       "noSunShare": 0.05,
@@ -906,10 +911,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-cimate-di-rave-serra-sant-abbondio-vp": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-cisterna-storica-antico-lavatoio-869a": {
       "hours": 5.4,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "apennines-col-celone-candeleto-113": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-col-lungo-prato-del-conte-228": {
+      "hours": 4.6,
+      "noSunShare": 0.21,
+      "points": 19
     },
     "apennines-croce-di-petrella-poncema-624a": {
       "hours": 7.6,
@@ -923,6 +943,16 @@
     },
     "apennines-due-bandiere-passo-pia-171": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-edicola-dei-reduci-pian-dell-angelo-181b": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-edicola-dei-reduci-poggio-le-pratelle-182": {
+      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -941,6 +971,11 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "apennines-fonte-picella-san-lazzaro-341": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-isola-lago-di-ponte-563": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -956,6 +991,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-la-forchetta-serra-sant-abbondio-273": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-la-rasola-montecreto-455": {
       "hours": 3.4,
       "noSunShare": 0.1,
@@ -968,6 +1008,11 @@
     },
     "apennines-lago-pontini-verghereto-169": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-le-valcelle-round-405": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -1016,6 +1061,16 @@
       "noSunShare": 0,
       "points": 18
     },
+    "apennines-oratorio-del-carmine-monte-del-picchio-465": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-oratorio-del-carmine-valle-di-cacciata-461": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-panigaro-lago-di-faggio-801c": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1031,8 +1086,28 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "apennines-piaggiasecca-passo-porraia-136b": {
+      "hours": 2.4,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "apennines-pian-del-monte-casa-crescentini-333": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-pianello-chiesa-di-san-luca-si": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-piastra-di-varsi-round-813": {
       "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "apennines-prima-cappelluccia-sant-ubaldo-257": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -1042,6 +1117,11 @@
       "points": 20
     },
     "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
+      "hours": 4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "apennines-rio-vitoschio-colluccio-230": {
       "hours": 4,
       "noSunShare": 0.1,
       "points": 20
@@ -1061,6 +1141,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apennines-san-vitale-casa-nuova-pianello-331": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apennines-sant-urbano-i-casa-alfieri-480": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -1069,6 +1154,11 @@
     "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816": {
       "hours": 4.7,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "apennines-serravalle-di-carda-chiesa-di-san-luca-225": {
+      "hours": 7,
+      "noSunShare": 0,
       "points": 20
     },
     "apennines-tre-croci-round-141": {

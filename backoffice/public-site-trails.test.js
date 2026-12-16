@@ -906,8 +906,10 @@ describe('the existing-site verification boundary',()=>{
     // until a photo comes.
     // Then 2722 and 2720 with 55 walks on waymarked OSM/CAI paths in the
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
-    expect(catalogue).toHaveLength(2722);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2720);
+    // Then 2740 and 2738 with 18 walks on waymarked OSM/CAI paths in the
+    // Umbria–Marche Apennines (Apennines OSM batch 3).
+    expect(catalogue).toHaveLength(2740);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2738);
   });
 
   test('requires the artwork the public trail page needs',()=>{

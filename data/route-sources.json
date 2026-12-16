@@ -21585,6 +21585,150 @@
       "quote": "OpenStreetMap hiking route 17499077 · name percorso comunale 9 · ref 9 · to Fanano piazza Corsini · operator comune di Sestola · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-le-valcelle-round-405": {
+      "url": "https://www.openstreetmap.org/relation/1538657",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Le Valcelle – Le Valcelle",
+      "quote": "OpenStreetMap hiking route 1538657 · ref 405 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-serravalle-di-carda-chiesa-di-san-luca-225": {
+      "url": "https://www.openstreetmap.org/relation/1538728",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Serravalle di Carda – Chiesa di San Luca",
+      "quote": "OpenStreetMap hiking route 1538728 · ref 225 · to Serravalle di Carda · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-col-lungo-prato-del-conte-228": {
+      "url": "https://www.openstreetmap.org/relation/1538759",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Col Lungo – Prato del Conte",
+      "quote": "OpenStreetMap hiking route 1538759 · ref 228 · to Prato del Conte · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-rio-vitoschio-colluccio-230": {
+      "url": "https://www.openstreetmap.org/relation/1539935",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Rio Vitoschio – Colluccio",
+      "quote": "OpenStreetMap hiking route 1539935 · ref 230 · to Colluccio · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-pian-del-monte-casa-crescentini-333": {
+      "url": "https://www.openstreetmap.org/relation/2797097",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Pian del Monte – Casa Crescentini",
+      "quote": "OpenStreetMap hiking route 2797097 · ref 333 · to Casa Crescentini · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-san-vitale-casa-nuova-pianello-331": {
+      "url": "https://www.openstreetmap.org/relation/3225017",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "San Vitale – Casa Nuova Pianello",
+      "quote": "OpenStreetMap hiking route 3225017 · ref 331 · to Loc Casa Nuova Pianello · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-fonte-picella-san-lazzaro-341": {
+      "url": "https://www.openstreetmap.org/relation/3834419",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Fonte Picella – San Lazzaro",
+      "quote": "OpenStreetMap hiking route 3834419 · ref 341 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-cesana-bassa-san-lazzaro-342": {
+      "url": "https://www.openstreetmap.org/relation/3837600",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cesana Bassa – San Lazzaro",
+      "quote": "OpenStreetMap hiking route 3837600 · ref 342 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-piaggiasecca-passo-porraia-136b": {
+      "url": "https://www.openstreetmap.org/relation/5423252",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Piaggiasecca – Passo Porraia",
+      "quote": "OpenStreetMap hiking route 5423252 · ref 136B · operator Cai Fabriano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-la-forchetta-serra-sant-abbondio-273": {
+      "url": "https://www.openstreetmap.org/relation/7411150",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "La Forchetta – Serra Sant'Abbondio",
+      "quote": "OpenStreetMap hiking route 7411150 · ref 273 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-cimate-di-rave-serra-sant-abbondio-vp": {
+      "url": "https://www.openstreetmap.org/relation/7411291",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Via dei Pastori",
+      "quote": "OpenStreetMap hiking route 7411291 · name Via dei Pastori · ref VP · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-edicola-dei-reduci-pian-dell-angelo-181b": {
+      "url": "https://www.openstreetmap.org/relation/7413501",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Edicola dei Reduci – Pian dell'Angelo",
+      "quote": "OpenStreetMap hiking route 7413501 · ref 181B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-edicola-dei-reduci-poggio-le-pratelle-182": {
+      "url": "https://www.openstreetmap.org/relation/7413505",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Edicola dei Reduci – Poggio le Pratelle",
+      "quote": "OpenStreetMap hiking route 7413505 · ref 182 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-prima-cappelluccia-sant-ubaldo-257": {
+      "url": "https://www.openstreetmap.org/relation/7428738",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Monte Ingino",
+      "quote": "OpenStreetMap hiking route 7428738 · name Monte Ingino · ref 257 · to Intersezione percorso 251 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-pianello-chiesa-di-san-luca-si": {
+      "url": "https://www.openstreetmap.org/relation/7462142",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Pianello – Chiesa di San Luca",
+      "quote": "OpenStreetMap hiking route 7462142 · ref SI · to Pieia · cai_scale E · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-oratorio-del-carmine-valle-di-cacciata-461": {
+      "url": "https://www.openstreetmap.org/relation/9396359",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Oratorio del Carmine – Valle di Cacciata",
+      "quote": "OpenStreetMap hiking route 9396359 · ref 461 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-oratorio-del-carmine-monte-del-picchio-465": {
+      "url": "https://www.openstreetmap.org/relation/9406328",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Oratorio del Carmine – Monte del Picchio",
+      "quote": "OpenStreetMap hiking route 9406328 · ref 465 · to Monte del Picchio · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
+    },
+    "apennines-col-celone-candeleto-113": {
+      "url": "https://www.openstreetmap.org/relation/13715477",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Col Celone – Candeleto",
+      "quote": "OpenStreetMap hiking route 13715477 · ref 113 · to Candeleto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T15:53:43Z"
     }
   }
 }
