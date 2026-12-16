@@ -12,7 +12,7 @@ describe('PERF-02 asset and regional loading contract', () => {
     const detail = read('trail.html');
     [homepage, detail].forEach(html => expect(html).not.toMatch(/unpkg\.com\/maplibre-gl@/));
     expect(homepage).toContain('map-runtime.js?v=20261128-14');
-    expect(detail).toContain('trail-app.bundle.js?v=20261214-2');
+    expect(detail).toContain('trail-app.bundle.js?v=20261214-3');
     const runtime = read('map-runtime.js');
     expect(runtime).toContain('IntersectionObserver');
     expect(runtime).toContain("rootMargin: opts.rootMargin || '320px 0px'");
@@ -60,9 +60,8 @@ describe('PERF-02 asset and regional loading contract', () => {
     // defer briefly for map interactivity, but do not leave them absent for
     // several seconds on a phone.
     expect(detail).toContain('onIdle(loadSecondaryPois, 1400)');
-    expect(detail).toContain("const liftsToggleBtn = document.getElementById('liftsToggle')");
-    expect(detail.indexOf('renderAllLifts(map, { visible: liftsVisible });'))
-      .toBeGreaterThan(detail.indexOf('const loadSecondaryPois = () =>'));
+    // No lift layer on the trail page map since 15 Dec 2026: nothing to load.
+    expect(detail).not.toContain('renderAllLifts(map, {');
   });
 
   test('trail loaders keep default and requested regions explicit', () => {
@@ -130,7 +129,7 @@ describe('PERF-02 asset and regional loading contract', () => {
 
   test('trail application code ships as one ordered, reproducible request', () => {
     const page = read('trail.html');
-    expect(page).toContain('<script src="trail-app.bundle.js?v=20261214-2" defer>');
+    expect(page).toContain('<script src="trail-app.bundle.js?v=20261214-3" defer>');
     expect(page).not.toContain('<script src="map-runtime.js');
     expect(page).not.toContain('<script src="trail.js');
     expect(trailBundle.SOURCES.length).toBeGreaterThan(40);

@@ -1731,9 +1731,13 @@
     'recommendation.breakdown.title': 'Why {score}% for {name}',
     'recommendation.breakdown.titleNoScore': 'Why this score for {name}',
     'recommendation.breakdown.note': 'note',
-    'recommendation.breakdown.points': 'How the score adds up',
-    'recommendation.breakdown.rest': 'Everything else',
-    'recommendation.fits.title': 'Fits {name}',
+    'recommendation.breakdown.start': 'Every walk starts at 100',
+    'recommendation.breakdown.free': 'No points lost',
+    'recommendation.breakdown.total': 'Score for {name}',
+    'recommendation.breakdown.floor': 'Lowest score a walk can get',
+    'recommendation.breakdown.together': 'These {count} count together.',
+    'recommendation.breakdown.know': 'Good to know',
+    'recommendation.breakdown.knowNote': 'Does not change the score',
     'recommendation.breakdown.stop': 'stop',
     'recommendation.breakdown.how': 'How ORMA scores a walk',
     'recommendation.breakdown.howHref': 'how-scoring-works.html#steepness',
@@ -2216,8 +2220,6 @@
     'page.trail.liftStations': 'Lift stations',
     'page.trail.contourLines': 'Contour lines',
     'page.trail.youAreHereLive': '<span class="dot"></span>You are here · live',
-    'page.trail.routeSteps': 'Route steps',
-    'page.trail.getDirectionsToTrail': 'Get directions to trail',
     'page.trail.expandMap': 'Expand map',
     'page.trail.hikeControls': 'Hike controls',
     'page.trail.mapStyle': 'Map style',
@@ -4032,9 +4034,13 @@
     'recommendation.breakdown.title': 'Perché {score}% per {name}',
     'recommendation.breakdown.titleNoScore': 'Perché questo punteggio per {name}',
     'recommendation.breakdown.note': 'nota',
-    'recommendation.breakdown.points': 'Come si arriva al punteggio',
-    'recommendation.breakdown.rest': 'Tutto il resto',
-    'recommendation.fits.title': 'Va bene per {name}',
+    'recommendation.breakdown.start': 'Ogni passeggiata parte da 100',
+    'recommendation.breakdown.free': 'Nessun punto perso',
+    'recommendation.breakdown.total': 'Punteggio per {name}',
+    'recommendation.breakdown.floor': 'Il punteggio più basso possibile',
+    'recommendation.breakdown.together': 'Queste {count} contano insieme.',
+    'recommendation.breakdown.know': 'Da sapere',
+    'recommendation.breakdown.knowNote': 'Non cambia il punteggio',
     'recommendation.breakdown.stop': 'stop',
     'recommendation.breakdown.how': 'Come ORMA valuta una passeggiata',
     'recommendation.breakdown.howHref': 'how-scoring-works.html#pendenza',
@@ -4517,8 +4523,6 @@
     'page.trail.liftStations': 'Stazioni degli impianti',
     'page.trail.contourLines': 'Curve di livello',
     'page.trail.youAreHereLive': '<span class="dot"></span>Sei qui · in tempo reale',
-    'page.trail.routeSteps': 'Tappe del percorso',
-    'page.trail.getDirectionsToTrail': 'Indicazioni per il sentiero',
     'page.trail.expandMap': 'Ingrandisci la mappa',
     'page.trail.hikeControls': 'Controlli dell’escursione',
     'page.trail.mapStyle': 'Stile della mappa',
@@ -4657,7 +4661,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261214-2"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261214-3"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

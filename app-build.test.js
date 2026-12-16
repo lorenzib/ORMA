@@ -410,10 +410,10 @@ describe('the app trail page', () => {
     for(const rule of heroRules) expect(rule).not.toMatch(/background:|[{;]color:/);
   });
 
-  test('Walks nearby sits under the top row, clear of the Photo/Map switch', () => {
-    expect(trail).toContain('id="nearbyMapBtn"');
+  test('the top row is clear of the Photo/Map switch; no Walks nearby button on the map', () => {
+    expect(trail).not.toContain('id="nearbyMapBtn"');
     expect(shell).toMatch(/\.app-trail-switch\{position:absolute;z-index:30;top:calc\(12px \+ env\(safe-area-inset-top,0px\)\);left:50%/);
-    expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #nearbyMapBtn\{top:calc\(70px \+ env\(safe-area-inset-top,0px\)\);left:68px;\}/);
+    expect(shell).not.toContain('#nearbyMapBtn');
     // The live pill is centred on the row below, so it cannot land on the button.
     expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #tdLivePill\{top:calc\(114px/);
   });

@@ -170,7 +170,10 @@
       const longest = roadRanges.reduce((a, b) => (b.to - b.from > a.to - a.from ? b : a));
       if (longest.to - longest.from >= 0.3) {
         const mid = pointAt(t, (longest.from + longest.to) / 2);
-        if (mid) out.points.push({ kind: 'road', at: mid, label: tx('Lanes and streets') });
+        // km: every stretch on lanes and streets together, from the line
+        // itself; the phone map's list shows it beside the name.
+        const km = round1(roadRanges.reduce((sum, r) => sum + r.to - r.from, 0));
+        if (mid) out.points.push({ kind: 'road', at: mid, label: tx('Lanes and streets'), km });
       }
     }
     // A high point at the top of the steep stretch would sit on its label:

@@ -89,12 +89,12 @@
     return [
       nowNote ? `<p class="sp-season-now${warn ? ' sp-season-now--warn' : ''}">${esc(nowNote)}</p>` : '',
       strip,
-      words.line && !(snowNow && nowNote) ? `<p>${quietHtml(words.line, words.sources || (words.source && words.source.url ? [words.source] : []))}</p>` : '',
-      ...words.lifts.map(lift => `<p>${quietHtml(lift.line, lift.sources || [lift.source])}</p>`),
+      words.line && !(snowNow && nowNote) ? `<p>${esc(words.line)}</p>` : '',
+      ...words.lifts.map(lift => `<p>${esc(lift.line)}</p>`),
       words.winter.length ? `<p>${esc(words.winter.join(' '))} ${esc(words.winterNote)}</p>` : '',
-      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${quietHtml(words.winterSun.line, [{ url: words.winterSun.source.url, label: words.winterSun.source.label }])}</p>` : '',
-      words.dogSeasons.length ? `<h3 class="sp-season-dog">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
-        `<p>${quietHtml(risk.line, risk.sources)}</p>`).join('')}` : '',
+      words.winterSun ? `<p>${esc(tx('Winter sun: '))}${esc(words.winterSun.line)}</p>` : '',
+      words.dogSeasons.length ? `<h3 class="sp-season-dog" id="tdSeasonDog" style="scroll-margin-top:110px">${esc(tx('For your dog'))}</h3>${words.dogSeasons.map(risk =>
+        `<p>${esc(risk.line)}</p>`).join('')}${dogSourcesHtml(words.dogSeasons)}` : '',
     ].filter(Boolean).join('');
   }
   // What moved here from the dog card (owner's Your dog layout A, 10 Dec
@@ -121,16 +121,25 @@
     }
     return out.join('');
   }
-  // A sentence with its source as a quiet link: the text reads as text, the
-  // link shows on hover, and the source and date sit in its title (4 Dec).
-  function quietHtml(line, sources) {
+  // No hidden links (owner, 14 Dec 2026): the sentences are plain text. The
+  // season text and the directions name no source on the page; the dog
+  // sentences, which give health advice, cite theirs openly in one small
+  // line: "Sources: Name · Name", each name once, the short publisher name
+  // (up to the first comma) as the link and the full name and date in its
+  // title. The sources themselves stay in the data.
+  function dogSourcesHtml(risks) {
     const seasonWords = window.DoloPawsTrailSeasonWords;
-    if (!seasonWords || !seasonWords.quietLinks) return esc(line);
-    return seasonWords.quietLinks(line, sources).map(part => {
-      if (!part.url) return esc(part.text);
-      const body = part.text.replace(/\s+$/, '');
-      return `<a class="q-src" href="${esc(part.url)}" title="${esc(part.title)}" target="_blank" rel="noopener">${esc(body)}</a>${esc(part.text.slice(body.length))}`;
-    }).join('');
+    const seen = new Set();
+    const links = [];
+    (risks || []).forEach(risk => (risk.sources || []).forEach(source => {
+      if (!source || !/^https?:\/\//.test(source.url || '')) return;
+      const name = String(source.label || '').split(',')[0].trim();
+      if (!name || seen.has(name)) return;
+      seen.add(name);
+      const title = seasonWords && seasonWords.sourceTitle ? seasonWords.sourceTitle(source) : '';
+      links.push(`<a href="${esc(source.url)}"${title ? ` title="${esc(title)}"` : ''} target="_blank" rel="noopener">${esc(name)}</a>`);
+    }));
+    return links.length ? `<p class="sp-sources">${esc(tx('Sources:'))} ${links.join(' · ')}</p>` : '';
   }
   // Where ORMA got a route is not something a walker asked. 123 of 162 trails
   // still described themselves as "imported from the OpenStreetMap hiking
@@ -202,17 +211,45 @@
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
-    if (style === 'verified') {
+    if (style === 'verified' || style === 'neutral') {
       // Verified is a green seal right after the title, its words on hover or
       // tap (owner, 10 Dec). It follows the name if the name is written again.
-      el.className = 'td-title-seal';
+      // "Reviewed by ORMA" is the same kind of mark, grey with an eye, so it
+      // no longer takes a line of its own (owner, 14 Dec); the sentence under
+      // "About this page" still says it in full.
+      el.className = style === 'verified' ? 'td-title-seal' : 'td-title-seal td-title-seal--reviewed';
       el.setAttribute('role', 'img');
       el.setAttribute('tabindex', '0');
       el.setAttribute('aria-label', label);
       el.setAttribute('data-tip', label);
-      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>';
+      el.innerHTML = style === 'verified'
+        ? '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.2A2.2 2.2 0 0 1 7.2 5h1a2.2 2.2 0 0 0 1.55-.64l.7-.7a2.2 2.2 0 0 1 3.12 0l.7.7c.42.41.98.64 1.55.64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58.23 1.14.64 1.55l.7.7a2.2 2.2 0 0 1 0 3.12l-.7.7a2.2 2.2 0 0 0-.64 1.55v1a2.2 2.2 0 0 1-2.2 2.2h-1a2.2 2.2 0 0 0-1.55.64l-.7.7a2.2 2.2 0 0 1-3.12 0l-.7-.7a2.2 2.2 0 0 0-1.55-.64h-1A2.2 2.2 0 0 1 5 16.8v-1a2.2 2.2 0 0 0-.64-1.55l-.7-.7a2.2 2.2 0 0 1 0-3.12l.7-.7A2.2 2.2 0 0 0 5 8.2v-1"/><path d="m9 12 2 2 4-4"/></svg>'
+        : '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.6"/></svg>';
+      // A tap shows the words too: a phone has no hover, and not every phone
+      // focuses a mark that is not a button.
+      el.addEventListener('click', () => el.classList.toggle('is-open'));
+      el.addEventListener('blur', () => el.classList.remove('is-open'));
       const title = $('trailName');
-      const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
+      // The mark stays on the line of the name's last word: alone on a line
+      // of its own it read as a stray dot (seen for guests, whose name has
+      // the heart's room, 15 Dec). The last word and the mark sit in one
+      // unbreakable span; the name's text is unchanged.
+      const place = () => {
+        if (!title) return;
+        const kept = title.querySelector('.td-title-keep');
+        if (kept && kept === title.lastChild && kept.contains(el)) return;
+        if (kept) kept.replaceWith(...Array.from(kept.childNodes).filter(node => node !== el));
+        title.appendChild(el);
+        const last = el.previousSibling;
+        const words = last && last.nodeType === 3 ? last.nodeValue.match(/^([\s\S]*\s)?(\S+)\s*$/) : null;
+        if (!words) return;
+        const keep = document.createElement('span');
+        keep.className = 'td-title-keep';
+        keep.style.whiteSpace = 'nowrap';
+        last.nodeValue = words[1] || '';
+        keep.append(words[2], el);
+        title.appendChild(keep);
+      };
       place();
       if (title && window.MutationObserver) new MutationObserver(place).observe(title, { childList: true });
     } else {
@@ -457,9 +494,10 @@
     const seasonWords = window.DoloPawsTrailSeasonWords;
     const chip = seasonWords && seasonWords.seasonChip ? seasonWords.seasonChip(t.season, new Date().getMonth() + 1) : null;
     if (chip && tags && !tags.querySelector('.trail-season-tag')) {
-      // Seasonal risks to dogs, only in the months they apply.
-      const dog = seasonWords.dogSeasonsNow(t.season, new Date().getMonth() + 1)
-        .map(risk => `<span class="dp-badge trail-season-tag trail-season-tag--dog"><span>${esc(risk.label)}</span></span>`).join('');
+      // Seasonal risks to dogs ("Salted roads in winter: rinse paws") are not
+      // tags here any more (owner, 15 Dec: "shouldn't it be in the overview?").
+      // They are rows in the Overview's "For your dog, along the way" list
+      // (paintSafetyRows) and sentences under "For your dog" in the When card.
       // "Sunny in winter" or "Little winter sun", November to February.
       const sunTag = seasonWords.winterSunTag ? seasonWords.winterSunTag(t.season, new Date().getMonth() + 1) : null;
       const sun = sunTag ? `<span class="dp-badge trail-season-tag trail-season-tag--sun-${sunTag.kind}"><span>${esc(sunTag.label)}</span></span>` : '';
@@ -471,7 +509,7 @@
         strip.hidden = false;
       }
       const seasonTag = chip.out && strip ? '' : `<span class="dp-badge trail-season-tag trail-season-tag--${chip.out ? 'out' : 'best'}"><span>${esc(chip.label)}</span></span>`;
-      tags.insertAdjacentHTML('beforeend', `${seasonTag}${dog}${sun}`);
+      tags.insertAdjacentHTML('beforeend', `${seasonTag}${sun}`);
     }
 
     // Elevation figures under the real chart; hide the block honestly
@@ -577,8 +615,10 @@
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
     }
-    // Out of season (21 Nov review): the first action is "Save for June",
-    // which saves the walk, and Record moves into More. In season, Record
+    // Out of season (21 Nov review): the first action is Save, which saves
+    // the walk for its season, and Record moves into More. The label is
+    // "Saved" / "Save", without the month (owner, 15 Dec): the notice above
+    // already says when the walk is back. In season, Record
     // stays first. Same backInSeason rule as the season tag.
     const seasonForActions = window.DoloPawsTrailSeasonWords;
     const backMonth = seasonForActions && seasonForActions.backInSeason
@@ -588,11 +628,10 @@
     const heroRecord = $('heroStartHike');
     const moreRecord = $('tdMoreRecord');
     if (backMonth && saveForSeason && saveHeart) {
-      const month = seasonForActions.monthName(backMonth);
       const heartIcon = (filled) => '<svg width="20" height="20" viewBox="0 0 24 24" fill="' + (filled ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>';
       const paintSaveForSeason = () => {
         const saved = saveHeart.classList.contains('saved');
-        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved for {month}', { month }) : tx('Save for {month}', { month }));
+        saveForSeason.innerHTML = heartIcon(saved) + ' ' + esc(saved ? tx('Saved') : tx('Save'));
         saveForSeason.setAttribute('aria-pressed', String(saved));
       };
       paintSaveForSeason();
@@ -874,6 +913,13 @@
   })();
 
   function paintSafetyRows(box, conditions) {
+    // Declared in here: the list is painted as soon as the script reaches
+    // it, before a constant further down the file would exist.
+    // A seasonal risk's row title says what to do where two words did not
+    // (owner, 14 Dec: "Salted roads, what is this?").
+    const DOG_SEASON_ROW_TITLES = { salt: 'Salted roads in winter: rinse paws' };
+    // A walk whose own dog lines already name the risk does not say it twice.
+    const DOG_SEASON_SAID = { salt: /\bsalt/i, cows: /\b(cows?|cattle|herds?)\b/i, ticks: /\bticks?\b/i, caterpillars: /caterpillar/i, heat: /\b(heat|hot)\b/i };
     const text = `${t.tips || ''} ${t.desc || ''} ${(t.surfaceHazards || []).join(' ')}`.toLowerCase();
     const hasWater = Array.isArray(t.waterSources) && t.waterSources.length > 0;
     const shade = typeof t.shadeCoverage === 'number' ? t.shadeCoverage : null;
@@ -929,14 +975,18 @@
     }
     // Season, high ground and short days are in "When to go" (whenExtraHtml).
     // Seasonal risks to dogs that apply this month (data/dog-seasons.json),
-    // each with the months and where they come from.
+    // each with the months and where they come from. They used to be tags
+    // under the title; since 15 Dec (owner) they are rows here, on every
+    // walk, unless one of the walk's written lines already says it.
     const seasonWords = window.DoloPawsTrailSeasonWords;
     const month = new Date().getMonth() + 1;
-    if (!card && seasonWords && t.season && (t.season.dogSeasons || []).length) {
+    if (seasonWords && t.season && (t.season.dogSeasons || []).length) {
       const now = seasonWords.dogSeasonsNow(t.season, month).map(risk => risk.kind);
+      const TOPIC = { cows: 'livestock', heat: 'heat', salt: 'paws' };
+      const written = (card || []).map(row => `${row.title} ${row.text}`).join(' ');
       for (const risk of seasonWords.describe(t.season, n => (isItalian() ? Number(n) : Number(n).toLocaleString())).dogSeasons) {
-        if (!now.includes(risk.kind)) continue;
-        caution(tx(seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || null, null, ({ cows: 'livestock', heat: 'heat', salt: 'paws' })[risk.kind] || 'paws');
+        if (!now.includes(risk.kind) || (DOG_SEASON_SAID[risk.kind] && DOG_SEASON_SAID[risk.kind].test(written))) continue;
+        caution(tx(DOG_SEASON_ROW_TITLES[risk.kind] || seasonWords.DOG_SEASON_TAGS[risk.kind]), risk.line, TOPIC[risk.kind] || null, null, TOPIC[risk.kind] || 'paws');
       }
     }
     if (!rows.length) {
@@ -1037,9 +1087,7 @@
       // where they begin (owner's option A, 9 Dec): no chip.
       steps = t.walkSteps.map(step => esc(trailWords(typeof step === 'string' ? step : step.text)));
     } else if (guidanceSteps) {
-      steps = guidanceSteps.steps.map(step => step.source
-        ? `<a class="q-src" href="${esc(step.source.url)}" title="${esc(step.source.title)}" target="_blank" rel="noopener">${esc(trailWords(step.text))}</a>`
-        : esc(trailWords(step.text)));
+      steps = guidanceSteps.steps.map(step => esc(trailWords(step.text)));
     } else if (guidance) {
       steps = [guidanceLine('Route'), guidanceLine('Turns')].filter(Boolean).map(esc);
     } else if (routeSwitches.length) {
