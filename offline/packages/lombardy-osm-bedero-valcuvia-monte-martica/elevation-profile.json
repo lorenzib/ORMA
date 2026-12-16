@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-bedero-valcuvia-monte-martica",
+  "distanceKm": 8.1,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 503
+    },
+    {
+      "km": 0.4,
+      "elev": 483
+    },
+    {
+      "km": 0.6,
+      "elev": 502
+    },
+    {
+      "km": 1.2,
+      "elev": 549
+    },
+    {
+      "km": 1.9,
+      "elev": 586
+    },
+    {
+      "km": 2.5,
+      "elev": 663
+    },
+    {
+      "km": 3.1,
+      "elev": 778
+    },
+    {
+      "km": 3.7,
+      "elev": 907
+    },
+    {
+      "km": 4.1,
+      "elev": 1014
+    },
+    {
+      "km": 4.2,
+      "elev": 964
+    },
+    {
+      "km": 4.8,
+      "elev": 811
+    },
+    {
+      "km": 5.4,
+      "elev": 695
+    },
+    {
+      "km": 6.1,
+      "elev": 617
+    },
+    {
+      "km": 6.7,
+      "elev": 548
+    },
+    {
+      "km": 7.3,
+      "elev": 528
+    },
+    {
+      "km": 7.9,
+      "elev": 490
+    },
+    {
+      "km": 8.1,
+      "elev": 503
+    }
+  ]
+}
