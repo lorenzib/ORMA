@@ -2795,6 +2795,7 @@
     'savoie-bois-vernay-plan-gapard': "Plan Gapard from Bois Vernay",
     'savoie-boucle-de-la-fullie': "Boucle de la Fullie from Praz-Gelaz",
     'savoie-boucle-du-fornet-par-la-cascade-du-fornet': "Fornet waterfall loop from Le Fornet",
+    'savoie-boucle-du-replat': "Boucle du Replat from Valmeinier 1500",
     'savoie-champ-fleury-le-mont': "Le Mont from Champ Fleury",
     'savoie-chanaz-col-de-la-coche': "Col de la Coche from Chanaz",
     'savoie-charaville-a-la-decouverte-de-mercury': "À la découverte de Mercury",
