@@ -944,8 +944,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3036 and 3034 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(3036);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3034);
   });
 
   test('requires the artwork the public trail page needs',()=>{
