@@ -4030,16 +4030,22 @@ function liFillGetAppPanel(button, panel){
   panel.innerHTML = '';
   const kick = document.createElement('div');
   kick.className = 'li-menu-kick';
-  kick.textContent = tx('On your phone');
+  // The same words as the sheet and walk.html's screen (device-handoff.js):
+  // the website does not record, on a computer or on a phone (owner, 16 Dec 2026).
+  kick.textContent = tx('In the ORMA app');
   const title = document.createElement('p');
   title.className = 'li-getapp-title';
-  title.textContent = tx('Record your walks with ORMA on your phone');
+  title.textContent = tx('Recording is in the ORMA app');
   const text = document.createElement('p');
   text.className = 'li-getapp-text';
-  text.textContent = safeStore
-    ? tx('Recording follows you on the trail, so it works in the ORMA app, not on a computer.')
-    : tx('Recording follows you on the trail, so it works on a phone, not on a computer. Open app-orma.com on your phone and add ORMA to your home screen.');
+  text.textContent = tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, where GPS keeps running in your pocket.');
   panel.append(kick, title, text);
+  if(!safeStore){
+    const soon = document.createElement('p');
+    soon.className = 'li-getapp-text';
+    soon.textContent = tx('The ORMA app is coming to the App Store soon.');
+    panel.appendChild(soon);
+  }
   if(safeStore){
     const link = document.createElement('a');
     link.className = 'li-getapp-store';
