@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:15:58.621Z",
+  "generatedAt": "2026-12-16T02:09:36.515Z",
   "regions": {
     "dolomites": {
       "trailCount": 686,
@@ -2594,8 +2594,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 91,
-      "trails": "data/regions/provence-trails.js?v=50d762b74cf8",
+      "trailCount": 95,
+      "trails": "data/regions/provence-trails.js?v=f5481f31453c",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -2687,7 +2687,11 @@
         "provence-chateau-de-ners-allauch": "data/trail-details/provence-chateau-de-ners-allauch.js?v=0d9ab4775e3a",
         "provence-calanque-des-eaux-salees": "data/trail-details/provence-calanque-des-eaux-salees.js?v=e04d58e87b05",
         "provence-sentier-botanique-roseliere-sausset": "data/trail-details/provence-sentier-botanique-roseliere-sausset.js?v=d478d075a683",
-        "provence-crepon-rocaledes-saint-mitre": "data/trail-details/provence-crepon-rocaledes-saint-mitre.js?v=bc7028756afa"
+        "provence-crepon-rocaledes-saint-mitre": "data/trail-details/provence-crepon-rocaledes-saint-mitre.js?v=bc7028756afa",
+        "provence-monts-de-luminy": "data/trail-details/provence-monts-de-luminy.js?v=89c99a80f554",
+        "provence-calanque-de-sormiou-baumettes": "data/trail-details/provence-calanque-de-sormiou-baumettes.js?v=454dedb02633",
+        "provence-tour-du-massif-de-marseilleveyre": "data/trail-details/provence-tour-du-massif-de-marseilleveyre.js?v=065121e4a33a",
+        "provence-les-romeyeres-mison": "data/trail-details/provence-les-romeyeres-mison.js?v=10fd6ebf3f5d"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -5373,6 +5377,10 @@
     "provence-calanque-des-eaux-salees": "provence",
     "provence-sentier-botanique-roseliere-sausset": "provence",
     "provence-crepon-rocaledes-saint-mitre": "provence",
+    "provence-monts-de-luminy": "provence",
+    "provence-calanque-de-sormiou-baumettes": "provence",
+    "provence-tour-du-massif-de-marseilleveyre": "provence",
+    "provence-les-romeyeres-mison": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -8146,6 +8154,10 @@
     "grindelwald-aellfluh-bort": "grindelwald-aellfluh-bort-and-back",
     "haslital-kugelweg-reuti-bidmi": "kugelweg-hasliberg-reuti-bidmi-and-back",
     "wildschoenau-niederau-foisching": "winter-walk-niederau-foisching",
+    "provence-monts-de-luminy": "monts-de-luminy-loop-from-luminy",
+    "provence-calanque-de-sormiou-baumettes": "calanque-de-sormiou-over-the-col-des-baumettes-from-les-baumettes",
+    "provence-tour-du-massif-de-marseilleveyre": "tour-of-the-marseilleveyre-massif-from-la-madrague-de-montredon",
+    "provence-les-romeyeres-mison": "les-romeyeres-plateau-loop-from-mison",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -10815,6 +10827,10 @@
     "grindelwald-aellfluh-bort-and-back": "grindelwald-aellfluh-bort",
     "kugelweg-hasliberg-reuti-bidmi-and-back": "haslital-kugelweg-reuti-bidmi",
     "winter-walk-niederau-foisching": "wildschoenau-niederau-foisching",
+    "monts-de-luminy-loop-from-luminy": "provence-monts-de-luminy",
+    "calanque-de-sormiou-over-the-col-des-baumettes-from-les-baumettes": "provence-calanque-de-sormiou-baumettes",
+    "tour-of-the-marseilleveyre-massif-from-la-madrague-de-montredon": "provence-tour-du-massif-de-marseilleveyre",
+    "les-romeyeres-plateau-loop-from-mison": "provence-les-romeyeres-mison",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

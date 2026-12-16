@@ -33811,6 +33811,21 @@
       }
     },
     {
+      "id": "provence-calanque-de-sormiou-baumettes",
+      "approvedReviewId": "orma-route-map-provence-calanque-de-sormiou-baumettes",
+      "approvedAt": "2026-12-16T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-calanque-de-sormiou-baumettes-route-map.jpg",
+        "heroImage": "images/trails/provence-calanque-de-sormiou-baumettes-route-map.jpg",
+        "imageAlt": "Route map of Calanque de Sormiou over the Col des Baumettes from Les Baumettes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-calanque-des-eaux-salees",
       "approvedReviewId": "orma-route-map-provence-calanque-des-eaux-salees",
       "approvedAt": "2026-12-11T18:00:00.000Z",
@@ -34441,6 +34456,21 @@
       }
     },
     {
+      "id": "provence-les-romeyeres-mison",
+      "approvedReviewId": "orma-route-map-provence-les-romeyeres-mison",
+      "approvedAt": "2026-12-16T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-les-romeyeres-mison-route-map.jpg",
+        "heroImage": "images/trails/provence-les-romeyeres-mison-route-map.jpg",
+        "imageAlt": "Route map of Les Romeyères plateau loop from Mison: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-les-terriers-les-arcs",
       "approvedReviewId": "orma-route-map-provence-les-terriers-les-arcs",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -34583,6 +34613,21 @@
         "imageIcon": "images/trails/provence-montagne-de-thiey-route-map.jpg",
         "heroImage": "images/trails/provence-montagne-de-thiey-route-map.jpg",
         "imageAlt": "Route map of Montagne de Thiey loop from the Nans car park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-monts-de-luminy",
+      "approvedReviewId": "orma-route-map-provence-monts-de-luminy",
+      "approvedAt": "2026-12-16T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-monts-de-luminy-route-map.jpg",
+        "heroImage": "images/trails/provence-monts-de-luminy-route-map.jpg",
+        "imageAlt": "Route map of Monts de Luminy loop from Luminy: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -35063,6 +35108,21 @@
         "imageIcon": "images/trails/provence-tour-du-faucon-puget-ville-route-map.jpg",
         "heroImage": "images/trails/provence-tour-du-faucon-puget-ville-route-map.jpg",
         "imageAlt": "Route map of Tour du Faucon loop from Puget-Ville: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-tour-du-massif-de-marseilleveyre",
+      "approvedReviewId": "orma-route-map-provence-tour-du-massif-de-marseilleveyre",
+      "approvedAt": "2026-12-16T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tour-du-massif-de-marseilleveyre-route-map.jpg",
+        "heroImage": "images/trails/provence-tour-du-massif-de-marseilleveyre-route-map.jpg",
+        "imageAlt": "Route map of Tour of the Marseilleveyre massif from La Madrague-de-Montredon: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

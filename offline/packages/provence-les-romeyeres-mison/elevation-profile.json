@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-romeyeres-mison",
+  "distanceKm": 5.1,
+  "ascentM": 170,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 645
+    },
+    {
+      "km": 0.4,
+      "elev": 665
+    },
+    {
+      "km": 0.8,
+      "elev": 674
+    },
+    {
+      "km": 1.2,
+      "elev": 650
+    },
+    {
+      "km": 1.6,
+      "elev": 670
+    },
+    {
+      "km": 2,
+      "elev": 685
+    },
+    {
+      "km": 2.3,
+      "elev": 699
+    },
+    {
+      "km": 2.4,
+      "elev": 699
+    },
+    {
+      "km": 2.6,
+      "elev": 687
+    },
+    {
+      "km": 3.1,
+      "elev": 655
+    },
+    {
+      "km": 3.3,
+      "elev": 645
+    },
+    {
+      "km": 3.4,
+      "elev": 659
+    },
+    {
+      "km": 3.9,
+      "elev": 674
+    },
+    {
+      "km": 4.2,
+      "elev": 672
+    },
+    {
+      "km": 4.6,
+      "elev": 665
+    },
+    {
+      "km": 5,
+      "elev": 647
+    },
+    {
+      "km": 5.1,
+      "elev": 647
+    }
+  ]
+}

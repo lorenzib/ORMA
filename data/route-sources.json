@@ -21145,6 +21145,38 @@
       "quote": "Strecke 6,6 km · Dauer 1:57 h · Aufstieg 254 hm · Abstieg 254 hm · Höchster Punkt 1.055 m · Tiefster Punkt 811 m · „Wunderschöner Winterwanderung zum Wildgehege“",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "provence-monts-de-luminy": {
+      "url": "https://calanques-parcnational.fr/le-mont-de-luminy",
+      "publisher": "Parc national des Calanques",
+      "name": "Les Monts de Luminy",
+      "quote": "Départ : Luminy, arrêt « Luminy – PN des Calanques » de la ligne B1 · Boucle · Distance : 6 km · Dénivelé : 289 m · Durée : 2h · Niveau : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "provence-calanque-de-sormiou-baumettes": {
+      "url": "https://calanques-parcnational.fr/la-calanque-de-sormiou-par-le-col-des-baumettes",
+      "publisher": "Parc national des Calanques",
+      "name": "La calanque de Sormiou par le col des Baumettes",
+      "quote": "Départ : terminus de la ligne de bus n°22, les Baumettes · Aller-retour · Distance : 2,1 km (aller) · Dénivelé : 80 m · Durée : 0h45 · Niveau : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "provence-tour-du-massif-de-marseilleveyre": {
+      "url": "https://calanques-parcnational.fr/le-tour-du-massif-de-marseilleveyre-0",
+      "publisher": "Parc national des Calanques",
+      "name": "Le tour du massif de Marseilleveyre",
+      "quote": "Départ : La Madrague-de-Montredon, terminus de la ligne de bus n°19 · Boucle · Distance : 12 km · Dénivelé : 275 m · Durée : 5h · Niveau : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "provence-les-romeyeres-mison": {
+      "url": "https://rando.sisteron-alpesprovencales.fr/trek/18426-Les-Romeyeres-(N1)",
+      "publisher": "Communauté de communes du Sisteronais-Buëch",
+      "name": "Les Romeyères (N°1)",
+      "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T12:00:00.000Z"
     }
   }
 }

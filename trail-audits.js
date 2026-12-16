@@ -224056,6 +224056,277 @@
       ],
       startPoint: { lat: 47.449636, lng: 12.092537, label: "Niederau, by the Hotel Staffler" },
       desc: "A winter walk from Niederau along a stream and up a quiet road and forest roads past the Foisching inn and a red-deer enclosure to the Little Canada log cabin in the woods, and back the same way. 6.6 km, about 2 h."
+    },
+    'provence-monts-de-luminy': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 9, Calanques and Sisteronais, Provence & Côte d’Azur).
+      // Parc national des Calanques, balades et randonnées: “Les Monts de Luminy”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Parc national des Calanques route page «Les Monts de Luminy» and its cartothèque route layer «monts_luminy» (from the FFRP TopoGuide «Les Calanques à pied»): a loop from the Domaine de Luminy, back via the fork passed on the way up; the layer’s 6 km, 289 m and 2h cover the whole walk (drawn 6.16 km; measured climb 133 m). The page rates it Facile, the layer Très facile; the page’s level is used. Commune: Marseille (9th arrondissement, Bouches-du-Rhône). Park: 92% of the line is in the core of the Parc national des Calanques. Roads: none; the line is almost all wide track (6.07 km), with 70 m of footway and 24 m of path. OSM: no mountain_hiking (T2) on the line. Dog rule: lead in the park core (Parc national des Calanques, «Bons gestes et réglementation»).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Domaine de Luminy – Mont Luminy – Crête des Escampons – Vallon des Trois-Gonfronts (Marseille)",
+      distance: 6,
+      elevation: 289,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Domaine de Luminy up to the Mont Luminy and the Crête des Escampons and back down the Vallon des Trois-Gonfronts, as the park publishes it (6 km, 289 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the back of the car park of the Domaine de Luminy, near the «Luminy – PN des Calanques» stop of the B1 line, the park’s start.",
+        "sequence": "At the back of the car park at the Domaine de Luminy, go past the barrier to a fork. Climb gradually through a pleasant pinewood, with views over Marseille and the Mont Puget. Keep climbing on the central track: it heads south, makes a wide curve west, turns south again and reaches a fork. Go on to the top of the Mont Luminy, with its view of the islands of Plane and Riou, and follow the Crête des Escampons. On the bend, leave the yellow and green waymarked routes and go down the track on the left. Leave two tracks on your right; on the shoulder, stay left on the main track, ignoring the other paths, to fire-fighting water tank DFCI 282. Go down to the right into the Vallon des Trois-Gonfronts and stay on the main way. It climbs to the left and brings you back to the fork you passed on the way up; from there, return to the start.",
+        "switches": "Past the barrier at the back of the car park to the fork; up through the pinewood; on up the central track (south, wide curve west, south again) to a fork; to the top of the Mont Luminy and along the Crête des Escampons; on the bend, leave the yellow and green routes, down the track on the left; two tracks on the right ignored, left on the shoulder to tank DFCI 282; right down the Vallon des Trois-Gonfronts on the main way, back up left to the first fork and the start.",
+        "sources": [
+          {
+            "label": "Parc national des Calanques, Les Monts de Luminy (route line from the park's cartothèque)",
+            "url": "https://calanques-parcnational.fr/le-mont-de-luminy",
+            "authority": "Parc national des Calanques",
+            "tag": "national park route",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the wide track on the Crête des Escampons with the islands of Plane and Riou behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The car park of the Domaine de Luminy (Marseille), as Parc national des Calanques, balades et randonnées publishes it; the stored line is drawn on 16 OSM ways along the published line, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the Domaine de Luminy, go up the central track through the pinewood to the Mont Luminy and along the Crête des Escampons, then leave the yellow and green waymarked routes down to tank DFCI 282 and back through the Vallon des Trois-Gonfronts, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 289 m of climb, 2:00 h, level Facile (Parc national des Calanques, route page «Les Monts de Luminy»), between 161 m and 271 m. The stored line is the park’s own route line from its cartothèque."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc national des Calanques, “Les Monts de Luminy” (route page)",
+          "Parc national des Calanques, route page «Les Monts de Luminy»: route, figures and directions",
+          "Parc national des Calanques cartothèque, route layer «monts_luminy»: the line",
+          "Parc national des Calanques, «Bons gestes et réglementation»: in the core of the park walking a dog off the lead is prohibited",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Wide forest tracks",
+      shadeDescription: "Some shade in the pinewood on the climb; the top of the Mont Luminy and the Crête des Escampons are open.",
+      terrainDescription: "An easy family walk on wide tracks that gives a good first look at the Calanques massif. It climbs gradually through a pinewood with views over Marseille and the Mont Puget, reaches the top of the Mont Luminy, looking out to the islands of Plane and Riou, follows the Crête des Escampons and comes back down the Vallon des Trois-Gonfronts.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the core of the Parc national des Calanques, dogs must be on a lead (park rule). Several tracks cross on the way down: stay on the main track as the park says, with your dog close to you.",
+      tips: "Start at the Domaine de Luminy, reached by the B1 line towards the Campus de Luminy (stop «Luminy – PN des Calanques»): 6 km with 289 m of climb, 2 h as the park lists, level Facile.",
+      sourceLinks: [
+        { label: "Parc national des Calanques: Les Monts de Luminy", url: "https://calanques-parcnational.fr/le-mont-de-luminy" },
+        { label: "Parc national des Calanques: Les Monts de Luminy", url: "https://calanques-parcnational.fr/le-mont-de-luminy" },
+        { label: "Calanques National Park rules (dogs on a lead)", url: "https://calanques-parcnational.fr/votre-visite/bons-gestes-et-reglementation" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.231634, lng: 5.432224, label: "The car park of the Domaine de Luminy (Marseille), the published start" },
+      desc: "An easy loop on wide tracks from the Domaine de Luminy through a pinewood to the Mont Luminy and along the Crête des Escampons, with views of the islands of Plane and Riou: 6 km, 2 h as the Parc national des Calanques lists."
+    },
+    'provence-calanque-de-sormiou-baumettes': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 9, Calanques and Sisteronais, Provence & Côte d’Azur).
+      // Parc national des Calanques, balades et randonnées: “La calanque de Sormiou par le col des Baumettes”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Parc national des Calanques route page «La calanque de Sormiou par le col des Baumettes» and its cartothèque route layer «sormiou_depuis_baumettes» (layer name «Accès pédestre à Sormiou depuis les Baumettes»): the park publishes a one-way access path from the Baumettes to Sormiou (2.1 km, 80 m, 0h45 one way, drawn 1.98 km) and the page says to come back up the same way; built as a same-path there-and-back, 4.2 km, with the measured 227 m of climb and 1:45 h for both ways (drawn there and back 3.96 km). The page rates it Moyen, the layer Facile; the page’s level is used. Commune: Marseille (9th arrondissement, Bouches-du-Rhône). Park: 98% of the line is in the core of the Parc national des Calanques. Roads, both ways: no tertiary or bigger; quiet lanes 588 m of 3.96 km (15%: 356 m unclassified, 138 m residential, 94 m service); the rest is path (2.73 km) and track (650 m). OSM mountain_hiking (T2) 2.4 km both ways: caution line. The page warns of crowds in summer, full sun (carry at least 2 litres of water) and a tiring climb back. Dog rule: lead in the park core (Parc national des Calanques, «Bons gestes et réglementation»).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Baumettes – Parc des Baumettes – Col des Baumettes – Calanque de Sormiou (Marseille)",
+      distance: 4.2,
+      elevation: 227,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The park’s one-way path from Les Baumettes over the Col des Baumettes to the calanque de Sormiou, walked there and back on the same path as the page says (2.1 km each way; 4.2 km, 227 m of climb and 1:45 h measured for both ways).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the terminus of RTM bus line 22 at Les Baumettes, the park’s start.",
+        "sequence": "From the terminus of bus 22 at Les Baumettes, cross the Parc des Baumettes and, at the far end on the left, join the red-waymarked path that climbs to the Col des Baumettes. From the col, start down on the same red path; the calanque de Sormiou comes into view little by little as you go down to it. Come back by climbing the same path over the Col des Baumettes to the start.",
+        "switches": "Through the Parc des Baumettes; far left onto the red-waymarked path up to the Col des Baumettes; down the red path to the calanque de Sormiou; back up the same way over the col to the bus terminus.",
+        "sources": [
+          {
+            "label": "Parc national des Calanques, La calanque de Sormiou par le col des Baumettes (route line from the park's cartothèque)",
+            "url": "https://calanques-parcnational.fr/la-calanque-de-sormiou-par-le-col-des-baumettes",
+            "authority": "Parc national des Calanques",
+            "tag": "national park route",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the calanque de Sormiou and its beach seen from the red path coming down from the Col des Baumettes): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.1 km from The terminus of bus 22 at Les Baumettes (Marseille), as Parc national des Calanques, balades et randonnées publishes it; the stored line is drawn on 23 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the bus 22 terminus at Les Baumettes, cross the Parc des Baumettes, then follow the red-waymarked path up to the Col des Baumettes and down to the calanque de Sormiou, and back the same way, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.1 km one way (4.2 km there and back), 80 m of climb one way, 0:45 h one way, level Moyen (Parc national des Calanques, route page «La calanque de Sormiou par le col des Baumettes»), between 21 m and 176 m; the 227 m of climb and 1:45 h for the walk there and back are measured on the line. The stored line is the park’s own route line from its cartothèque, walked both ways."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc national des Calanques, “La calanque de Sormiou par le col des Baumettes” (route page)",
+          "Parc national des Calanques, route page «La calanque de Sormiou par le col des Baumettes»: route, figures and directions",
+          "Parc national des Calanques cartothèque, route layer «sormiou_depuis_baumettes»: the line",
+          "Parc national des Calanques, «Bons gestes et réglementation»: in the core of the park walking a dog off the lead is prohibited",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","The path is in full sun all the way: the park says to carry at least 2 litres of water and cover up; walk early in summer, carry plenty of water for your dog and keep away from hot rock","About 2.4 km of the walk there and back is mapped as a mountain path (T2), and the park says the climb back from Sormiou is tiring: keep your dog close and take it slowly"],
+      terrainType: "Rocky mountain path over a col",
+      shadeDescription: "No real shade: the park says the path is very exposed to the sun.",
+      terrainDescription: "From the edge of Marseille the walk crosses the Parc des Baumettes and climbs a red-waymarked path to the Col des Baumettes, then goes down to the calanque de Sormiou and its beach, which come into view little by little. The way back climbs the same path over the col.",
+      waterDescription: "No water point is given by the park on this walk. The park says the path is very exposed to the sun and to carry at least 2 litres of water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the core of the Parc national des Calanques, dogs must be on a lead (park rule). The calanque de Sormiou is very busy in summer, as the park warns: keep the lead short near the beach and the crowds.",
+      tips: "Start at the terminus of bus 22 at Les Baumettes; if you come by car, the park warns that the car park is not watched, so leave nothing in the car: 4.2 km there and back with 227 m of climb, about 1 h 45 (the park lists 2.1 km and 0h45 one way), level Moyen. The park advises quieter routes if you want calm in summer. From spring to September the access roads to Sormiou, Morgiou and Callelongue are closed to cars on set dates: check the park’s road-closure page before you drive.",
+      sourceLinks: [
+        { label: "Parc national des Calanques: La calanque de Sormiou par le col des Baumettes", url: "https://calanques-parcnational.fr/la-calanque-de-sormiou-par-le-col-des-baumettes" },
+        { label: "Parc national des Calanques: La calanque de Sormiou par le col des Baumettes", url: "https://calanques-parcnational.fr/la-calanque-de-sormiou-par-le-col-des-baumettes" },
+        { label: "Calanques National Park rules (dogs on a lead)", url: "https://calanques-parcnational.fr/votre-visite/bons-gestes-et-reglementation" },
+        { label: "Parc national des Calanques: summer closures of the access roads", url: "https://calanques-parcnational.fr/fermeture-des-routes-dacces" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.22515, lng: 5.416919, label: "The terminus of bus 22 at Les Baumettes (Marseille), the published start" },
+      desc: "A there-and-back from Les Baumettes over the Col des Baumettes down to the calanque de Sormiou and its beach: 4.2 km, about 1 h 45 for both ways on the Parc national des Calanques route."
+    },
+    'provence-tour-du-massif-de-marseilleveyre': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 9, Calanques and Sisteronais, Provence & Côte d’Azur).
+      // Parc national des Calanques, balades et randonnées: “Le tour du massif de Marseilleveyre”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Parc national des Calanques route page «Le tour du massif de Marseilleveyre» and its cartothèque route layer «tour_massif_marseilleveyre» (from the FFRP TopoGuide «Les Calanques à pied»): a loop from the bus 19 terminus at La Madrague-de-Montredon; the layer gives 12 km, 275 m and 5h (drawn 11.57 km). The park’s 275 m doesn’t fit the line: it climbs from sea level to 261 m and back to the sea, and the measured climb is 605 m, so the climb and time are measured (605 m, 4:45 h). Level Difficile on both page and layer. Commune: Marseille (8th arrondissement, Bouches-du-Rhône). Park: the whole line is in the core of the Parc national des Calanques. Roads: 168 m of tertiary (under the 300 m limit) and 214 m of living street (the avenue des Pébrons at Callelongue); no unclassified, residential or service road; the rest is path (10.65 km) and track (416 m). OSM mountain_hiking (T2) 7.3 km: caution line; 17 m tagged demanding_mountain_hiking (T3), well under the 70 m limit. The page names steep passages (“passages escarpés”) on this sporting loop: caution line. The page’s step list is partial (only steps 4 and 5), so the directions follow its intro and the step 5 text. Dog rule: lead in the park core (Parc national des Calanques, «Bons gestes et réglementation»).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Madrague-de-Montredon – Bois de la Selle – Pas de la Selle – Calanque de Marseilleveyre – Callelongue – Col de Brès (Marseille)",
+      distance: 12,
+      elevation: 605,
+      hours: '4.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Madrague-de-Montredon over the Pas de la Selle down to the sea at Marseilleveyre and Callelongue and back along the GR balcony path by the Col de Brès, as the park publishes it (12 km), with the climb and time measured on the line (605 m, 4:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the terminus of bus 19 at La Madrague-de-Montredon, the park’s start.",
+        "sequence": "From the bus 19 terminus at La Madrague-de-Montredon, climb the rocky slopes of the massif, cross the Bois de la Selle and go over the Pas de la Selle, then come down to the calanque de Marseilleveyre. The path then follows the sea past the calanque de la Mounine to the small harbour of Callelongue, below the semaphore. Turn right onto the avenue des Pébrons, lined with cabanons, fork left, go past the barrier and carry on along the GR: the balcony path rounds several small valleys and crosses the Pas Garrigue to the Col de Brès, from where the loop returns to La Madrague-de-Montredon.",
+        "switches": "Up the rocky slopes from La Madrague-de-Montredon; through the Bois de la Selle and over the Pas de la Selle; down to the calanque de Marseilleveyre; along the sea past La Mounine to Callelongue; right on the avenue des Pébrons, left, past the barrier onto the GR; along the balcony path over the Pas Garrigue to the Col de Brès; back to La Madrague-de-Montredon.",
+        "sources": [
+          {
+            "label": "Parc national des Calanques, Le tour du massif de Marseilleveyre (route line from the park's cartothèque)",
+            "url": "https://calanques-parcnational.fr/le-tour-du-massif-de-marseilleveyre-0",
+            "authority": "Parc national des Calanques",
+            "tag": "national park route",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR balcony path above the sea near Callelongue, or the calanque de Marseilleveyre from the path coming down from the Pas de la Selle): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12 km from The terminus of bus 19 at La Madrague-de-Montredon (Marseille), as Parc national des Calanques, balades et randonnées publishes it; the stored line is drawn on 37 OSM ways along the published line, 11.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the bus 19 terminus at La Madrague-de-Montredon, go up over the Pas de la Selle and down to the calanque de Marseilleveyre, then along the sea to Callelongue and back on the GR® balcony path over the Pas Garrigue and the Col de Brès, as the park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12 km loop, 4:45 h measured, level Difficile (Parc national des Calanques, route page «Le tour du massif de Marseilleveyre»), between 7 m and 261 m. The park’s 275 m of climb (and 5 h) doesn’t fit the line, which climbs from the sea to 261 m and back: the climb is measured at 605 m. The stored line is the park’s own route line from its cartothèque."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parc national des Calanques, “Le tour du massif de Marseilleveyre” (route page)",
+          "Parc national des Calanques, route page «Le tour du massif de Marseilleveyre»: route, figures and directions",
+          "Parc national des Calanques cartothèque, route layer «tour_massif_marseilleveyre»: the line",
+          "Parc national des Calanques, «Bons gestes et réglementation»: in the core of the park walking a dog off the lead is prohibited",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 7.3 km is mapped as a mountain path (T2): keep your dog close on the rocky stretches","The park calls this a sporting loop with steep passages (“passages escarpés”) on the rocky slopes and balcony paths above the sea: keep the lead short and take these stretches slowly"],
+      terrainType: "Rocky mountain paths and a coastal balcony path",
+      shadeDescription: "Little shade: some in the Bois de la Selle and the wooded valleys; the rocky slopes and the coastal balcony path are open.",
+      terrainDescription: "A wild, sporting loop with a great variety of landscapes and fine views. It climbs the rocky slopes of the Marseilleveyre massif, crosses the Bois de la Selle and the Pas de la Selle, then drops to the calanque de Marseilleveyre and follows the sea past the calanque de la Mounine to the small harbour of Callelongue. A balcony path above the Mediterranean, the GR, brings you back by the Pas Garrigue and the Col de Brès.",
+      waterDescription: "No water point is given by the park on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the core of the Parc national des Calanques, dogs must be on a lead (park rule). The steep, rocky passages and the balcony path above the sea call for a short lead and a dog used to rough ground.",
+      tips: "Start at the bus 19 terminus at La Madrague-de-Montredon (Marseille, 8th arrondissement): 12 km with 605 m of climb measured on the line, about 4 h 45, level Difficile (the park lists 275 m and 5 h). From spring to September the access roads to Sormiou, Morgiou and Callelongue are closed to cars on set dates: check the park’s road-closure page before you drive.",
+      sourceLinks: [
+        { label: "Parc national des Calanques: Le tour du massif de Marseilleveyre", url: "https://calanques-parcnational.fr/le-tour-du-massif-de-marseilleveyre-0" },
+        { label: "Parc national des Calanques: Le tour du massif de Marseilleveyre", url: "https://calanques-parcnational.fr/le-tour-du-massif-de-marseilleveyre-0" },
+        { label: "Calanques National Park rules (dogs on a lead)", url: "https://calanques-parcnational.fr/votre-visite/bons-gestes-et-reglementation" },
+        { label: "Parc national des Calanques: summer closures of the access roads", url: "https://calanques-parcnational.fr/fermeture-des-routes-dacces" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.230607, lng: 5.354822, label: "The terminus of bus 19 at La Madrague-de-Montredon (Marseille), the published start" },
+      desc: "A wild, sporting loop from La Madrague-de-Montredon over the Pas de la Selle to the calanques of Marseilleveyre and Callelongue and back on a balcony path above the sea: 12 km as the Parc national des Calanques lists, about 4 h 45 with the measured 605 m of climb."
+    },
+    'provence-les-romeyeres-mison': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 9, Calanques and Sisteronais, Provence & Côte d’Azur).
+      // Rando Sisteron Alpes Provençales (Geotrek): “Les Romeyères (N°1)”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Communauté de communes du Sisteronais-Buëch, Rando Sisteron Alpes Provençales, trek 18426): a loop from the Parking des Aires in Mison; the published 5.09 km, 170 m and 1 h 30 cover the whole walk (drawn 5.10 km; measured climb 88 m). Commune: Mison (Alpes-de-Haute-Provence). Protected areas: none in the facts. Roads: no tertiary or bigger; village lanes 467 m of 5.10 km (9%: the Montée des Romeyères at the start, 200 m, and the streets of Mison at the end); the rest is track (3.95 km) and path (684 m). OSM: no mountain_hiking (T2) on the line. The old village of Mison, with its château and the Sainte-Baume chapel, is passed only at the end; the walk is mostly plateau tracks past lavender fields and conifer forest. No flocks or pastoral zone in the board text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking des Aires – plateau des Romeyères – forêt communale de Mison – Mison village (Mison)",
+      distance: 5.1,
+      elevation: 170,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Parking des Aires up onto the plateau des Romeyères, through the communal forest and back down through the village of Mison, as the board publishes it (5.1 km, 170 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking des Aires in Mison, the board’s start.",
+        "sequence": "From the car park, go up onto the plateau on the tarmac road (the Montée des Romeyères). Carry on along a track beside the lavender fields until you reach the communal forest of Mison, planted with conifers. Stay on the track, which gradually starts down towards Mison and slowly turns into a path. In the village, go straight on to the fountain. From the fountain, go up the street on the right, which leads back to the car park.",
+        "switches": "Up the Montée des Romeyères onto the plateau; along the track beside the lavender fields to the communal forest of Mison; on along the track as it goes down towards Mison and becomes a path; straight on through the village to the fountain; up the street on the right back to the car park.",
+        "sources": [
+          {
+            "label": "Communauté de communes du Sisteronais-Buëch, Les Romeyères (N°1) (Geotrek trek 18426)",
+            "url": "https://rando.sisteron-alpesprovencales.fr/trek/18426-Les-Romeyeres-(N1)",
+            "authority": "Communauté de communes du Sisteronais-Buëch",
+            "tag": "intercommunal walking network",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the lavender fields of the plateau des Romeyères in flower, with the high summits of the Écrins or the Dévoluy behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.1 km from The Parking des Aires (Mison), as Rando Sisteron Alpes Provençales (Geotrek) publishes it; the stored line is drawn on 11 OSM ways along the published line, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking des Aires, go up the Montée des Romeyères onto the plateau, then along the track past the lavender fields into the communal forest and down the path to Mison and back up to the car park, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.1 km loop, 170 m of climb, 1:30 h, Très facile, between 603 m and 702 m (Communauté de communes du Sisteronais-Buëch, Geotrek record 18426 on Rando Sisteron Alpes Provençales). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes du Sisteronais-Buëch, “Les Romeyères (N°1)” (Rando Sisteron Alpes Provençales)",
+          "Communauté de communes du Sisteronais-Buëch, Geotrek trek 18426 «Les Romeyères (N°1)» on rando.sisteron-alpesprovencales.fr: route, figures, directions and line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Plateau tracks, forest path and village lanes",
+      shadeDescription: "Some shade in the communal conifer forest; the lavender plateau is open.",
+      terrainDescription: "The plateau des Romeyères, above the village of Mison, is covered in lavender, in flower in summer, with a wide view of the high summits of the Écrins and the Dévoluy. Tracks lead past the fields into the communal forest of conifers, then a path drops into the old village of Mison, below the remains of its château, with the Sainte-Baume chapel and its cemetery at the entrance to the village.",
+      waterDescription: "The board names the fountain in the village of Mison as a landmark near the end, but not whether it is drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The track runs beside lavender fields that are farmed: keep your dog out of the rows, and on a lead on the tarmac climb at the start and through the streets of Mison at the end.",
+      tips: "Start at the Parking des Aires in Mison, 7 km from Laragne by the D 1075 and then the D 4075 south towards Mison: 5.1 km with 170 m of climb, 1 h 30 as the board lists, Très facile. The lavender is in flower in summer.",
+      sourceLinks: [
+        { label: "Rando Sisteron Alpes Provençales: Les Romeyères (N°1)", url: "https://rando.sisteron-alpesprovencales.fr/trek/18426-Les-Romeyeres-(N1)" },
+        { label: "Rando Sisteron Alpes Provençales: Les Romeyères (N°1)", url: "https://rando.sisteron-alpesprovencales.fr/trek/18426-Les-Romeyeres-(N1)" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
+      desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
     }
   };
 

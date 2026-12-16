@@ -12748,6 +12748,26 @@
       "name": "Winter walk from Niederau past Foisching to Little Canada and back",
       "slug": "winter-walk-niederau-foisching",
       "gloss": "a winter there-and-back from Niederau in the Wildschönau along the Pesendorfbach and up the forest road past the Foisching snack inn and a large red-deer enclosure to “Little Canada”, a log cabin in a forest clearing, with views over Niederau and the front Wildschönau"
+    },
+    "provence-monts-de-luminy": {
+      "name": "Monts de Luminy loop from Luminy",
+      "slug": "monts-de-luminy-loop-from-luminy",
+      "gloss": "a loop from the Domaine de Luminy up through a pinewood to the top of the Mont Luminy, along the Crête des Escampons and back down the Vallon des Trois-Gonfronts"
+    },
+    "provence-calanque-de-sormiou-baumettes": {
+      "name": "Calanque de Sormiou over the Col des Baumettes from Les Baumettes",
+      "slug": "calanque-de-sormiou-over-the-col-des-baumettes-from-les-baumettes",
+      "gloss": "a there-and-back from the Baumettes bus terminus through the Parc des Baumettes and up a red-waymarked path over the Col des Baumettes down to the calanque de Sormiou"
+    },
+    "provence-tour-du-massif-de-marseilleveyre": {
+      "name": "Tour of the Marseilleveyre massif from La Madrague-de-Montredon",
+      "slug": "tour-of-the-marseilleveyre-massif-from-la-madrague-de-montredon",
+      "gloss": "a loop from La Madrague-de-Montredon up the rocky slopes of Marseilleveyre, through the Bois de la Selle and over the Pas de la Selle, down to the sea at the calanques of Marseilleveyre and La Mounine and Callelongue, and back along a balcony path over the Pas Garrigue and the Col de Brès"
+    },
+    "provence-les-romeyeres-mison": {
+      "name": "Les Romeyères plateau loop from Mison",
+      "slug": "les-romeyeres-plateau-loop-from-mison",
+      "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
     }
   }
 }

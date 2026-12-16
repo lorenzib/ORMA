@@ -30153,6 +30153,18 @@
         "highPoint": 170
       }
     },
+    "provence-calanque-de-sormiou-baumettes": {
+      "highPoint": 177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 177
+      }
+    },
     "provence-calanque-des-eaux-salees": {
       "highPoint": 90,
       "snow": {
@@ -30661,6 +30673,18 @@
         "highPoint": 795
       }
     },
+    "provence-les-romeyeres-mison": {
+      "highPoint": 699,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 699
+      }
+    },
     "provence-les-terriers-les-arcs": {
       "highPoint": 332,
       "snow": {
@@ -30781,6 +30805,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1534
+      }
+    },
+    "provence-monts-de-luminy": {
+      "highPoint": 271,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 271
       }
     },
     "provence-moulin-de-gournie-le-muy": {
@@ -31168,6 +31204,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 360
+      }
+    },
+    "provence-tour-du-massif-de-marseilleveyre": {
+      "highPoint": 259,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 259
       }
     },
     "provence-tour-du-paty": {

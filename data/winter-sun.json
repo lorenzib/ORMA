@@ -10886,6 +10886,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-calanque-de-sormiou-baumettes": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 18
+    },
     "provence-calanque-des-eaux-salees": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -11096,6 +11101,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-les-romeyeres-mison": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-les-terriers-les-arcs": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -11143,6 +11153,11 @@
     },
     "provence-montagne-de-thiey": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-monts-de-luminy": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -11304,6 +11319,11 @@
     "provence-tour-du-faucon-puget-ville": {
       "hours": 8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tour-du-massif-de-marseilleveyre": {
+      "hours": 6.2,
+      "noSunShare": 0.05,
       "points": 20
     },
     "provence-tour-du-paty": {
