@@ -245897,8 +245897,8 @@
       distance: 4.7,
       elevation: 195,
       hours: '1.67',
-      routeShape: 'loop',
-      routeShapeNote: "A waymarked loop of 4.7 km from Gap, with 195 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeShape: 'lollipop',
+      routeShapeNote: "A waymarked loop of 4.7 km from Gap (a short stem out of the start is walked both ways), with 195 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Gap, at about 752 m. The yellow waymarks for the waymarked path start here.",
