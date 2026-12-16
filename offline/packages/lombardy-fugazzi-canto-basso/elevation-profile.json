@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fugazzi-canto-basso",
+  "distanceKm": 2.8,
+  "ascentM": 182,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 876
+    },
+    {
+      "km": 0.2,
+      "elev": 872
+    },
+    {
+      "km": 0.4,
+      "elev": 805
+    },
+    {
+      "km": 0.6,
+      "elev": 820
+    },
+    {
+      "km": 0.8,
+      "elev": 837
+    },
+    {
+      "km": 1,
+      "elev": 868
+    },
+    {
+      "km": 1.2,
+      "elev": 883
+    },
+    {
+      "km": 1.3,
+      "elev": 874
+    },
+    {
+      "km": 1.5,
+      "elev": 874
+    },
+    {
+      "km": 1.7,
+      "elev": 874
+    },
+    {
+      "km": 1.9,
+      "elev": 837
+    },
+    {
+      "km": 2.1,
+      "elev": 811
+    },
+    {
+      "km": 2.3,
+      "elev": 814
+    },
+    {
+      "km": 2.5,
+      "elev": 871
+    },
+    {
+      "km": 2.7,
+      "elev": 874
+    },
+    {
+      "km": 2.8,
+      "elev": 876
+    }
+  ]
+}

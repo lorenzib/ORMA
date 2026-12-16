@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-costans-grange-suppas",
+  "distanceKm": 9.2,
+  "ascentM": 595,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1199
+    },
+    {
+      "km": 0.7,
+      "elev": 1319
+    },
+    {
+      "km": 1.4,
+      "elev": 1399
+    },
+    {
+      "km": 2.1,
+      "elev": 1417
+    },
+    {
+      "km": 2.8,
+      "elev": 1384
+    },
+    {
+      "km": 3.5,
+      "elev": 1382
+    },
+    {
+      "km": 4.2,
+      "elev": 1546
+    },
+    {
+      "km": 4.5,
+      "elev": 1646
+    },
+    {
+      "km": 4.9,
+      "elev": 1569
+    },
+    {
+      "km": 5.6,
+      "elev": 1380
+    },
+    {
+      "km": 6.3,
+      "elev": 1387
+    },
+    {
+      "km": 7,
+      "elev": 1426
+    },
+    {
+      "km": 7.7,
+      "elev": 1397
+    },
+    {
+      "km": 8.4,
+      "elev": 1334
+    },
+    {
+      "km": 9.1,
+      "elev": 1210
+    },
+    {
+      "km": 9.2,
+      "elev": 1199
+    }
+  ]
+}

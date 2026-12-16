@@ -1837,3 +1837,20 @@ html.td-guest [data-recommendation-save]{display:none!important;}
 @media(max-width:700px){
   html.td-guest.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn svg{display:inline;}
 }
+
+/* For your dog, along the way: one line per note (owner's compact layout A,
+   15 Dec 2026), every width. Same icons, smaller; title and text run on;
+   the km tag sits at the right. */
+.td2 #td2SafetyCard .safety-row{align-items:center;gap:12px;padding:9px 0;}
+.td2 #td2SafetyCard .safety-row .pill.pill--icon,.td2 #td2SafetyCard .safety-row .pill .orma-icon,.td2 #td2SafetyCard .safety-row .pill-ring{width:30px;height:30px;}
+.td2 #td2SafetyCard .safety-row .pill-ring .orma-icon{width:17px;height:17px;}
+.td2 #td2SafetyCard .safety-row-copy{flex:1;min-width:0;line-height:1.45;}
+.td2 #td2SafetyCard .safety-row-copy b{display:inline;margin:0 4px 0 0;font:700 15px/1.45 'Inter',sans-serif;color:var(--tp-ink,#2E4034);}
+.td2 #td2SafetyCard .safety-row-copy small{display:inline;margin:0;font-size:14px;line-height:1.45;color:var(--tp-soft,#6B7A6E);}
+.td2 #td2SafetyCard .safety-row-guide{display:inline;margin:0 0 0 6px;font-size:13px;}
+.td2 #td2SafetyCard .tp-km{flex:none;margin:0 0 0 auto;white-space:nowrap;}
+@media(max-width:600px){
+  .td2 #td2SafetyCard .safety-row{padding:8px 0;gap:10px;}
+  .td2 #td2SafetyCard .safety-row-copy b{font-size:14px;}
+  .td2 #td2SafetyCard .safety-row-copy small{font-size:13px;}
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "claut-cai-901-ricovero-casera-feron",
+  "distanceKm": 8.4,
+  "ascentM": 504,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 530
+    },
+    {
+      "km": 0.6,
+      "elev": 588
+    },
+    {
+      "km": 1.3,
+      "elev": 637
+    },
+    {
+      "km": 1.9,
+      "elev": 732
+    },
+    {
+      "km": 2.6,
+      "elev": 789
+    },
+    {
+      "km": 3.2,
+      "elev": 932
+    },
+    {
+      "km": 3.6,
+      "elev": 1016
+    },
+    {
+      "km": 3.9,
+      "elev": 1008
+    },
+    {
+      "km": 4.4,
+      "elev": 1000
+    },
+    {
+      "km": 5,
+      "elev": 973
+    },
+    {
+      "km": 5.7,
+      "elev": 842
+    },
+    {
+      "km": 6.3,
+      "elev": 760
+    },
+    {
+      "km": 6.9,
+      "elev": 656
+    },
+    {
+      "km": 7.6,
+      "elev": 594
+    },
+    {
+      "km": 8.2,
+      "elev": 535
+    },
+    {
+      "km": 8.4,
+      "elev": 530
+    }
+  ]
+}

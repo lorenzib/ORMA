@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "soraga-di-fassa-sat-e571-col-da-la-polenta",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 336,
+    "highestPointM": 1588,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 64
+  },
+  "trailhead": {
+    "lat": 46.398009,
+    "lng": 11.663856,
+    "label": "The car park at Sester - Frazione di Soraga"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3980278,
+      "lng": 11.6637962,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 372 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col da la Polenta from Sester - Frazione di Soraga": "Col da la Polenta da Sester - Frazione di Soraga",
+    "The car park at Sester - Frazione di Soraga": "Il parcheggio di Sester - Frazione di Soraga",
+    "About 2.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 372 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 372 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

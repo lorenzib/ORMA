@@ -1,0 +1,18 @@
+// pinzolo-sat-o355-malga-scale-ruderi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "SAT path 355 from Malga Prà del Maza in the Brenta, along through the woods, past Malga Scale, to Malga Scale - Ruderi, and back the same way": "il sentiero SAT 355 dalla Malga Prà del Maza nella zona Brenta, nel bosco, oltre la Malga Scale, fino alla Malga Scale - Ruderi, e ritorno per la stessa via",
+  "SAT path 355 from Malga Prà del Maza through the woods, past Malga Scale, to Malga Scale - Ruderi at about 1,559 m: 9.9 km there and back with 453 m of climb, about 3 h 40.": "Il sentiero SAT 355 dalla Malga Prà del Maza nel bosco, oltre la Malga Scale, fino alla Malga Scale - Ruderi a circa 1.559 m: 9,9 km andata e ritorno con 453 m di dislivello, circa 3 h 40.",
+  "Start at Malga Prà del Maza: 4.9 km and about 236 m of climbing to Malga Scale - Ruderi, then the same way back, about 3 h 40 in all, measured by ORMA.": "Parti dalla Malga Prà del Maza: 4,9 km e circa 236 m di salita fino alla Malga Scale - Ruderi, poi ritorno per la stessa via, circa 3 h 40 in tutto, misurate da ORMA.",
+  "Pinzolo asks for dogs on a lead everywhere that is not fenced": "Pinzolo chiede i cani al guinzaglio ovunque non sia recintato",
+  "The Adamello Brenta nature park asks for dogs on a lead everywhere in the park": "Il Parco Naturale Adamello Brenta chiede i cani sempre al guinzaglio in tutto il parco",
+  "Cows may graze around Malga Scale and Malga Scale - Ruderi in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno alla Malga Scale e alla Malga Scale - Ruderi: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path": "Sentiero nel bosco",
+  "Malga Prà del Maza, where SAT path 355 begins": "La Malga Prà del Maza, dove inizia il sentiero SAT 355",
+  "Route map of Malga Scale - Ruderi from Malga Prà del Maza: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Scale - Ruderi da Malga Prà del Maza: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Malga Prà del Maza (about 1,548 m), where SAT path 355 begins by the road; park with care where parking is allowed.": "Parti dalla Malga Prà del Maza (circa 1.548 m), dove il sentiero SAT 355 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for SAT path 355 towards Malga Scale - Ruderi. On the way the path passes Malga Scale after about 4.7 km. It reaches Malga Scale - Ruderi (about 1,559 m) after 4.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 355 in direzione della Malga Scale - Ruderi. Lungo il percorso il sentiero passa per la Malga Scale dopo circa 4,7 km. Arriva alla Malga Scale - Ruderi (circa 1.559 m) dopo 4,9 km. Torna per la stessa via.",
+  "SAT 355 signs from Malga Prà del Maza; past Malga Scale; on to Malga Scale - Ruderi; back the same way.": "Segnavia SAT 355 dalla Malga Prà del Maza; oltre la Malga Scale; fino alla Malga Scale - Ruderi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

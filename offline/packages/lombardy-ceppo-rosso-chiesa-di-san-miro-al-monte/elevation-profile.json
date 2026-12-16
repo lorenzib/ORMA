@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ceppo-rosso-chiesa-di-san-miro-al-monte",
+  "distanceKm": 7.3,
+  "ascentM": 646,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 414
+    },
+    {
+      "km": 0.6,
+      "elev": 454
+    },
+    {
+      "km": 1.1,
+      "elev": 524
+    },
+    {
+      "km": 1.7,
+      "elev": 711
+    },
+    {
+      "km": 2.2,
+      "elev": 767
+    },
+    {
+      "km": 2.8,
+      "elev": 692
+    },
+    {
+      "km": 3.3,
+      "elev": 693
+    },
+    {
+      "km": 3.8,
+      "elev": 660
+    },
+    {
+      "km": 4.4,
+      "elev": 720
+    },
+    {
+      "km": 4.9,
+      "elev": 721
+    },
+    {
+      "km": 5.3,
+      "elev": 795
+    },
+    {
+      "km": 5.4,
+      "elev": 761
+    },
+    {
+      "km": 6,
+      "elev": 575
+    },
+    {
+      "km": 6.5,
+      "elev": 435
+    },
+    {
+      "km": 7.1,
+      "elev": 427
+    },
+    {
+      "km": 7.3,
+      "elev": 414
+    }
+  ]
+}

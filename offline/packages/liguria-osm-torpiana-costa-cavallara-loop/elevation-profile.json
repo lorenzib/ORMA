@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-torpiana-costa-cavallara-loop",
+  "distanceKm": 3.6,
+  "ascentM": 373,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.1,
+      "elev": 657
+    },
+    {
+      "km": 0.3,
+      "elev": 672
+    },
+    {
+      "km": 0.6,
+      "elev": 713
+    },
+    {
+      "km": 0.8,
+      "elev": 708
+    },
+    {
+      "km": 1.1,
+      "elev": 699
+    },
+    {
+      "km": 1.4,
+      "elev": 746
+    },
+    {
+      "km": 1.6,
+      "elev": 777
+    },
+    {
+      "km": 1.9,
+      "elev": 805
+    },
+    {
+      "km": 2.2,
+      "elev": 896
+    },
+    {
+      "km": 2.5,
+      "elev": 926
+    },
+    {
+      "km": 2.7,
+      "elev": 983
+    },
+    {
+      "km": 3,
+      "elev": 1016
+    },
+    {
+      "km": 3.3,
+      "elev": 1028
+    },
+    {
+      "km": 3.6,
+      "elev": 1032
+    }
+  ]
+}

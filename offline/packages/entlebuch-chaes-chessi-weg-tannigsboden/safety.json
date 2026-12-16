@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "entlebuch-chaes-chessi-weg-tannigsboden",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 343,
+    "highestPointM": 1457,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 27
+  },
+  "trailhead": {
+    "lat": 46.789774,
+    "lng": 7.95718,
+    "label": "The Mürebach bridge car park"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the Tannigsboden alp in summer, and the board warns of mother-cow herds in the area: keep your dog close and calm near the herd.",
+    "The first stretch from the bridge is short but steep: take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Chäs-Chessi path from the Mürebach bridge up to the Tannigsboden alp": "Il sentiero Chäs-Chessi dal ponte sul Mürebach all’alpe Tannigsboden",
+    "The Mürebach bridge car park": "Il parcheggio al ponte sul Mürebach",
+    "Cows graze the Tannigsboden alp in summer, and the board warns of mother-cow herds in the area: keep your dog close and calm near the herd.": "D’estate le mucche pascolano all’alpe Tannigsboden, e l’ente segnala mandrie di vacche nutrici nella zona: vicino alla mandria tieni il cane vicino e tranquillo.",
+    "The first stretch from the bridge is short but steep: take it slowly with your dog.": "Il primo tratto dal ponte è breve ma ripido: affrontalo con calma insieme al cane."
+  }
+}

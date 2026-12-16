@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-piaro-oratorio-di-sant-antonio-abate",
+  "distanceKm": 6.2,
+  "ascentM": 742,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.5,
+      "elev": 1140
+    },
+    {
+      "km": 1,
+      "elev": 1315
+    },
+    {
+      "km": 1.4,
+      "elev": 1460
+    },
+    {
+      "km": 1.9,
+      "elev": 1542
+    },
+    {
+      "km": 2.4,
+      "elev": 1606
+    },
+    {
+      "km": 2.9,
+      "elev": 1617
+    },
+    {
+      "km": 3.2,
+      "elev": 1602
+    },
+    {
+      "km": 3.4,
+      "elev": 1631
+    },
+    {
+      "km": 3.7,
+      "elev": 1625
+    },
+    {
+      "km": 4.2,
+      "elev": 1567
+    },
+    {
+      "km": 4.7,
+      "elev": 1494
+    },
+    {
+      "km": 5.1,
+      "elev": 1336
+    },
+    {
+      "km": 5.6,
+      "elev": 1164
+    },
+    {
+      "km": 6.1,
+      "elev": 1031
+    },
+    {
+      "km": 6.2,
+      "elev": 991
+    }
+  ]
+}

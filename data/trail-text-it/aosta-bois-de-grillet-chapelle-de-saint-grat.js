@@ -1,0 +1,16 @@
+// aosta-bois-de-grillet-chapelle-de-saint-grat in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 14C from Bois de Grillet up across open slopes and pastures past Revera Alta to Chapelle de Saint-Grat, and back the same way": "il sentiero 14C da Bois de Grillet su pendii aperti e pascoli passando per Revera Alta fino alla Cappella di Saint-Grat, e ritorno per la stessa via",
+  "Waymarked path 14C from Bois de Grillet up across open slopes and pastures past Revera Alta to Chapelle de Saint-Grat, and back the same way: 9.6 km there and back with 571 m of climb, about 4 h 15.": "Il sentiero 14C da Bois de Grillet su pendii aperti e pascoli passando per Revera Alta fino alla Cappella di Saint-Grat, e ritorno per la stessa via: 9,6 km andata e ritorno con 571 m di dislivello, circa 4 h 15.",
+  "Start at Bois de Grillet: 4.8 km and about 524 m up to Chapelle de Saint-Grat, then the same way back, about 4 h 15 in all, measured by ORMA. The top is at about 2,493 m, where snow lies late: a walk for summer and early autumn.": "Parti da Bois de Grillet: 4,8 km e circa 524 m di salita fino alla Cappella di Saint-Grat, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 2.493 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 6.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Bois de Grillet, Valgrisenche, where waymarked path 14C starts": "Bois de Grillet, Valgrisenche, dove parte il sentiero 14C",
+  "Route map of Chapelle de Saint-Grat from Bois de Grillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bois de Grillet a Chapelle de Saint-Grat: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Bois de Grillet (Valgrisenche), at about 1,980 m. The red and white signs for waymarked path 14C start here.": "Parti da Bois de Grillet (Valgrisenche), a circa 1.980 m. Qui partono i segnavia bianco-rossi del sentiero 14C.",
+  "Follow the signs for waymarked path 14C past Revera Alta to Chapelle de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14C passando per Revera Alta fino alla Cappella di Saint-Grat. Torna per la stessa via.",
+  "Waymarked path 14C signs at Bois de Grillet; Revera Alta; Chapelle de Saint-Grat; back the same way.": "Segnavia del sentiero 14C a Bois de Grillet; Revera Alta; Cappella di Saint-Grat; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

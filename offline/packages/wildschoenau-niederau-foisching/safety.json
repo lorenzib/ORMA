@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-niederau-foisching",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 254,
+    "highestPointM": 1068,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 25
+  },
+  "trailhead": {
+    "lat": 47.449636,
+    "lng": 12.092537,
+    "label": "Niederau, by the Hotel Staffler"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cars and horse-drawn carriages use the paved road up to the Foisching inn and the forest road beyond: keep your dog on a short lead there.",
+    "Keep your dog on a lead and quiet beside the red-deer enclosure: the deer must not be chased or frightened.",
+    "In winter the forest road and the path can be icy: take care on the slopes and check your dog’s paws for snow balls.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Winter walk from Niederau past Foisching to Little Canada and back": "Camminata invernale da Niederau a Foisching e ritorno",
+    "Niederau, by the Hotel Staffler": "Niederau, presso l’Hotel Staffler",
+    "Cars and horse-drawn carriages use the paved road up to the Foisching inn and the forest road beyond: keep your dog on a short lead there.": "Auto e carrozze a cavalli percorrono la strada asfaltata fino alla locanda Foisching e la strada forestale oltre: lì tieni il cane al guinzaglio corto.",
+    "Keep your dog on a lead and quiet beside the red-deer enclosure: the deer must not be chased or frightened.": "Accanto al recinto dei cervi tieni il cane al guinzaglio e tranquillo: i cervi non vanno inseguiti né spaventati.",
+    "In winter the forest road and the path can be icy: take care on the slopes and check your dog’s paws for snow balls.": "D’inverno la strada forestale e il sentiero possono essere ghiacciati: fai attenzione sui pendii e controlla che sulle zampe del cane non si formino palle di neve."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "verona-osmcai-268-contrada-maso",
+  "distanceKm": 11.7,
+  "ascentM": 344,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 116
+    },
+    {
+      "km": 0.2,
+      "elev": 114
+    },
+    {
+      "km": 0.9,
+      "elev": 143
+    },
+    {
+      "km": 1.8,
+      "elev": 196
+    },
+    {
+      "km": 2.7,
+      "elev": 279
+    },
+    {
+      "km": 3.6,
+      "elev": 305
+    },
+    {
+      "km": 4.5,
+      "elev": 352
+    },
+    {
+      "km": 5.3,
+      "elev": 423
+    },
+    {
+      "km": 6,
+      "elev": 460
+    },
+    {
+      "km": 6.1,
+      "elev": 451
+    },
+    {
+      "km": 7,
+      "elev": 392
+    },
+    {
+      "km": 7.9,
+      "elev": 299
+    },
+    {
+      "km": 8.8,
+      "elev": 283
+    },
+    {
+      "km": 9.7,
+      "elev": 225
+    },
+    {
+      "km": 10.6,
+      "elev": 153
+    },
+    {
+      "km": 11.4,
+      "elev": 126
+    },
+    {
+      "km": 11.7,
+      "elev": 116
+    }
+  ]
+}

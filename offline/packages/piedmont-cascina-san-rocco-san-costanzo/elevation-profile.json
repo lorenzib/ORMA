@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-san-rocco-san-costanzo",
+  "distanceKm": 3.9,
+  "ascentM": 309,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 647
+    },
+    {
+      "km": 0.3,
+      "elev": 662
+    },
+    {
+      "km": 0.6,
+      "elev": 724
+    },
+    {
+      "km": 0.9,
+      "elev": 768
+    },
+    {
+      "km": 1.2,
+      "elev": 810
+    },
+    {
+      "km": 1.5,
+      "elev": 827
+    },
+    {
+      "km": 1.8,
+      "elev": 907
+    },
+    {
+      "km": 2.1,
+      "elev": 919
+    },
+    {
+      "km": 2.3,
+      "elev": 852
+    },
+    {
+      "km": 2.6,
+      "elev": 830
+    },
+    {
+      "km": 2.9,
+      "elev": 773
+    },
+    {
+      "km": 3.2,
+      "elev": 737
+    },
+    {
+      "km": 3.5,
+      "elev": 685
+    },
+    {
+      "km": 3.8,
+      "elev": 648
+    },
+    {
+      "km": 3.9,
+      "elev": 647
+    }
+  ]
+}

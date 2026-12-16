@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "velo-d-astico-osmcai-461a-bocca-del-lovo",
+  "distanceKm": 4.1,
+  "ascentM": 455,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 348
+    },
+    {
+      "km": 0.3,
+      "elev": 426
+    },
+    {
+      "km": 0.6,
+      "elev": 517
+    },
+    {
+      "km": 0.9,
+      "elev": 579
+    },
+    {
+      "km": 1.2,
+      "elev": 665
+    },
+    {
+      "km": 1.6,
+      "elev": 747
+    },
+    {
+      "km": 1.9,
+      "elev": 768
+    },
+    {
+      "km": 2.1,
+      "elev": 802
+    },
+    {
+      "km": 2.2,
+      "elev": 774
+    },
+    {
+      "km": 2.5,
+      "elev": 756
+    },
+    {
+      "km": 2.8,
+      "elev": 677
+    },
+    {
+      "km": 3.1,
+      "elev": 589
+    },
+    {
+      "km": 3.4,
+      "elev": 521
+    },
+    {
+      "km": 3.7,
+      "elev": 444
+    },
+    {
+      "km": 4,
+      "elev": 351
+    },
+    {
+      "km": 4.1,
+      "elev": 348
+    }
+  ]
+}

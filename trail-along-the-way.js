@@ -23,7 +23,9 @@
   // there is at least this much of them.
   const LANES_MIN_KM = 0.5;
   const RULE_ICONS = ['lead', 'dog-rules'];
-  const ROAD_WORDS = /\b(roads?|streets?|lanes?|traffic|asphalt|tarmac|cars?)\b/i;
+  // Street names count too (Bozner Straße, Strada del Sole): the written
+  // line then carries the km, rather than a second computed lanes line.
+  const ROAD_WORDS = /\b(roads?|streets?|lanes?|traffic|asphalt|tarmac|cars?)\b|stra(?:ß|ss)e\b|\bstrada\b/i;
 
   const RAD = Math.PI / 180;
   function lineKm(path) {
@@ -82,6 +84,13 @@
   function kmWords(ranges, num) {
     const f = num || (n => String(round1(n)));
     return ranges.slice(0, 3).map(r => (round1(r.from) === round1(r.to) ? f(round1(r.from)) : `${f(round1(r.from))}–${f(round1(r.to))}`)).join(', ');
+  }
+  // The tag on a one-line row (owner's compact layout A, 15 Dec 2026): the
+  // first stretch, and how many more ("km 0–0.4 +2"); the map shows them all.
+  function kmShort(ranges, num) {
+    const first = kmWords((ranges || []).slice(0, 1), num);
+    const more = (ranges || []).length - 1;
+    return more > 0 ? `${first} +${more}` : first;
   }
 
   // The Overview list: rule first, then what has a place in walking order,
@@ -177,7 +186,7 @@
     return out;
   }
 
-  const api = { STEEP_PCT, LANES_MIN_KM, steepest, highPoint, roads, lines, kmWords, pieces, pointAt, marks };
+  const api = { STEEP_PCT, LANES_MIN_KM, steepest, highPoint, roads, lines, kmWords, kmShort, pieces, pointAt, marks };
   global.ORMAAlongTheWay = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

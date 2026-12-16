@@ -1,0 +1,15 @@
+// piedmont-beata-panacea-monte-tucri in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 733 from Beata Panacea up through the woods past Chiesa di San Giovanni al Monte and Chiesa della Beata Panacea al Monte to Monte Tucri, and back the same way": "il sentiero 733 da Beata Panacea nel bosco passando per Chiesa di San Giovanni al Monte e Chiesa della Beata Panacea al Monte fino al Monte Tucri, e ritorno per la stessa via",
+  "Waymarked path 733 from Beata Panacea up through the woods past Chiesa di San Giovanni al Monte and Chiesa della Beata Panacea al Monte to Monte Tucri, and back the same way: 3.5 km there and back with 313 m of climb, about 2 h 05.": "Il sentiero 733 da Beata Panacea nel bosco passando per Chiesa di San Giovanni al Monte e Chiesa della Beata Panacea al Monte fino al Monte Tucri, e ritorno per la stessa via: 3,5 km andata e ritorno con 313 m di dislivello, circa 2 h 05.",
+  "Start at Beata Panacea: 1.7 km and about 313 m up to Monte Tucri, then the same way back, about 2 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Beata Panacea: 1,7 km e circa 313 m di salita fino al Monte Tucri, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Beata Panacea, Quarona, where waymarked path 733 starts": "Beata Panacea, Quarona, dove parte il sentiero 733",
+  "Route map of Monte Tucri from Beata Panacea: its line and its climb, drawn by ORMA": "Mappa del percorso Da Beata Panacea al Monte Tucri: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Beata Panacea (Quarona), at about 414 m; there is a car park. The red and white signs for waymarked path 733 start here.": "Parti da Beata Panacea (Quarona), a circa 414 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 733.",
+  "Follow the signs for waymarked path 733 past Chiesa di San Giovanni al Monte and Chiesa della Beata Panacea al Monte to Monte Tucri. Come back the same way.": "Segui i segnavia del sentiero 733 passando per Chiesa di San Giovanni al Monte e Chiesa della Beata Panacea al Monte fino al Monte Tucri. Torna per la stessa via.",
+  "Waymarked path 733 signs at Beata Panacea; Chiesa di San Giovanni al Monte; Chiesa della Beata Panacea al Monte; Monte Tucri; back the same way.": "Segnavia del sentiero 733 a Beata Panacea; Chiesa di San Giovanni al Monte; Chiesa della Beata Panacea al Monte; Monte Tucri; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

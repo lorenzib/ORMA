@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-dorligo-della-valle-dolina-cai-28-na-ozeji",
+  "distanceKm": 4.3,
+  "ascentM": 185,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 476
+    },
+    {
+      "km": 0.3,
+      "elev": 500
+    },
+    {
+      "km": 0.7,
+      "elev": 530
+    },
+    {
+      "km": 1,
+      "elev": 561
+    },
+    {
+      "km": 1.3,
+      "elev": 616
+    },
+    {
+      "km": 1.7,
+      "elev": 650
+    },
+    {
+      "km": 2,
+      "elev": 670
+    },
+    {
+      "km": 2.3,
+      "elev": 670
+    },
+    {
+      "km": 2.4,
+      "elev": 671
+    },
+    {
+      "km": 2.7,
+      "elev": 652
+    },
+    {
+      "km": 3,
+      "elev": 623
+    },
+    {
+      "km": 3.3,
+      "elev": 567
+    },
+    {
+      "km": 3.6,
+      "elev": 531
+    },
+    {
+      "km": 4,
+      "elev": 505
+    },
+    {
+      "km": 4.3,
+      "elev": 482
+    }
+  ]
+}

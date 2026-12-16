@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cerisola-lago-delle-lame",
+  "distanceKm": 2.2,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 849
+    },
+    {
+      "km": 0.2,
+      "elev": 867
+    },
+    {
+      "km": 0.3,
+      "elev": 893
+    },
+    {
+      "km": 0.5,
+      "elev": 919
+    },
+    {
+      "km": 0.7,
+      "elev": 925
+    },
+    {
+      "km": 0.8,
+      "elev": 928
+    },
+    {
+      "km": 1,
+      "elev": 934
+    },
+    {
+      "km": 1.1,
+      "elev": 953
+    },
+    {
+      "km": 1.2,
+      "elev": 937
+    },
+    {
+      "km": 1.3,
+      "elev": 928
+    },
+    {
+      "km": 1.5,
+      "elev": 924
+    },
+    {
+      "km": 1.7,
+      "elev": 919
+    },
+    {
+      "km": 1.8,
+      "elev": 895
+    },
+    {
+      "km": 2,
+      "elev": 871
+    },
+    {
+      "km": 2.1,
+      "elev": 853
+    },
+    {
+      "km": 2.2,
+      "elev": 849
+    }
+  ]
+}

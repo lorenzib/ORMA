@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "forni-avoltri-osmcai-168a-giogo-del-chiadin",
+  "distanceKm": 7.1,
+  "ascentM": 651,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1057
+    },
+    {
+      "km": 0.5,
+      "elev": 1126
+    },
+    {
+      "km": 1.1,
+      "elev": 1191
+    },
+    {
+      "km": 1.6,
+      "elev": 1263
+    },
+    {
+      "km": 2.1,
+      "elev": 1308
+    },
+    {
+      "km": 2.6,
+      "elev": 1405
+    },
+    {
+      "km": 3.1,
+      "elev": 1604
+    },
+    {
+      "km": 3.5,
+      "elev": 1698
+    },
+    {
+      "km": 3.7,
+      "elev": 1694
+    },
+    {
+      "km": 4.2,
+      "elev": 1510
+    },
+    {
+      "km": 4.8,
+      "elev": 1365
+    },
+    {
+      "km": 5.3,
+      "elev": 1282
+    },
+    {
+      "km": 5.8,
+      "elev": 1204
+    },
+    {
+      "km": 6.4,
+      "elev": 1146
+    },
+    {
+      "km": 6.9,
+      "elev": 1063
+    },
+    {
+      "km": 7.1,
+      "elev": 1057
+    }
+  ]
+}

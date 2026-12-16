@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-rebocco-sant-anna",
+  "distanceKm": 4.2,
+  "ascentM": 270,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 32
+    },
+    {
+      "km": 0.3,
+      "elev": 76
+    },
+    {
+      "km": 0.6,
+      "elev": 112
+    },
+    {
+      "km": 1,
+      "elev": 140
+    },
+    {
+      "km": 1.3,
+      "elev": 192
+    },
+    {
+      "km": 1.6,
+      "elev": 227
+    },
+    {
+      "km": 1.9,
+      "elev": 276
+    },
+    {
+      "km": 2.1,
+      "elev": 300
+    },
+    {
+      "km": 2.2,
+      "elev": 292
+    },
+    {
+      "km": 2.5,
+      "elev": 241
+    },
+    {
+      "km": 2.8,
+      "elev": 204
+    },
+    {
+      "km": 3.1,
+      "elev": 154
+    },
+    {
+      "km": 3.4,
+      "elev": 127
+    },
+    {
+      "km": 3.7,
+      "elev": 88
+    },
+    {
+      "km": 4.1,
+      "elev": 46
+    },
+    {
+      "km": 4.2,
+      "elev": 32
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// piedmont-tetto-pertus-tetti-goderie in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L05 from Tetto Pertus up through woods and clearings past Madonnina della Valle, Tetto Casal, Tetto Buseia and Tetto Bas to Tetti Goderie, and back the same way": "il sentiero L05 dal Tetto Pertus tra boschi e radure passando per Madonnina della Valle, Tetto Casal, Tetto Buseia e Tetto Bas fino ai Tetti Goderie, e ritorno per la stessa via",
+  "Waymarked path L05 from Tetto Pertus up through woods and clearings past Madonnina della Valle, Tetto Casal, Tetto Buseia and Tetto Bas to Tetti Goderie, and back the same way: 10.2 km there and back with 649 m of climb, about 4 h 45.": "Il sentiero L05 dal Tetto Pertus tra boschi e radure passando per Madonnina della Valle, Tetto Casal, Tetto Buseia e Tetto Bas fino ai Tetti Goderie, e ritorno per la stessa via: 10,2 km andata e ritorno con 649 m di dislivello, circa 4 h 45.",
+  "Start at Tetto Pertus: 5.1 km and about 599 m up to Tetti Goderie, then the same way back, about 4 h 45 in all, measured by ORMA. Part shaded, part open.": "Parti dal Tetto Pertus: 5,1 km e circa 599 m di salita fino ai Tetti Goderie, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Tetto Pertus, Vernante, where waymarked path L05 starts": "Tetto Pertus, Vernante, dove parte il sentiero L05",
+  "Route map of Tetti Goderie from Tetto Pertus: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Pertus ai Tetti Goderie: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Tetto Pertus (Vernante), at about 795 m. The red and white signs for waymarked path L05 start here.": "Parti dal Tetto Pertus (Vernante), a circa 795 m. Qui partono i segnavia bianco-rossi del sentiero L05.",
+  "Follow the signs for waymarked path L05 past Madonnina della Valle, Tetto Casal, Tetto Buseia and Tetto Bas to Tetti Goderie. Come back the same way.": "Segui i segnavia del sentiero L05 passando per Madonnina della Valle, Tetto Casal, Tetto Buseia e Tetto Bas fino ai Tetti Goderie. Torna per la stessa via.",
+  "Waymarked path L05 signs at Tetto Pertus; Madonnina della Valle; Tetto Casal; Tetto Buseia; Tetto Bas; Tetti Goderie; back the same way.": "Segnavia del sentiero L05 al Tetto Pertus; Madonnina della Valle; Tetto Casal; Tetto Buseia; Tetto Bas; Tetti Goderie; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

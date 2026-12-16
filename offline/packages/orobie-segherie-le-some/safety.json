@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-segherie-le-some",
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 400,
+    "highestPointM": 1459,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.973245,
+    "lng": 10.129887,
+    "label": "The Segherie bridge on the Via Decia, 2 km beyond Azzone, where path 425A leaves"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Riserva dei Boschi del Giovetto di Palline, south of the Segherie bridge, does not admit dogs: do not cross the bridge, and keep to path 425A.",
+    "The forest road is steep and open to forestry and farm vehicles: keep your dog close when one passes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-12",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Segherie to the Le Some pastures (CAI 425A)": "Dalle Segherie ai pascoli delle Some (CAI 425A)",
+    "The Segherie bridge on the Via Decia, 2 km beyond Azzone, where path 425A leaves": "Il ponte delle Segherie sulla via Decia, 2 km oltre Azzone, dove parte il sentiero 425A",
+    "The Riserva dei Boschi del Giovetto di Palline, south of the Segherie bridge, does not admit dogs: do not cross the bridge, and keep to path 425A.": "La Riserva dei Boschi del Giovetto di Palline, a sud del ponte delle Segherie, non ammette cani: non attraversare il ponte e resta sul sentiero 425A.",
+    "The forest road is steep and open to forestry and farm vehicles: keep your dog close when one passes.": "La strada forestale è ripida e aperta ai mezzi forestali e agricoli: tieni il cane vicino quando ne passa uno."
+  }
+}

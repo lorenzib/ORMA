@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "trento-sat-e403a-sella-di-val-mistai",
+  "distanceKm": 6.3,
+  "ascentM": 321,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 742
+    },
+    {
+      "km": 0.5,
+      "elev": 817
+    },
+    {
+      "km": 1,
+      "elev": 876
+    },
+    {
+      "km": 1.4,
+      "elev": 878
+    },
+    {
+      "km": 1.9,
+      "elev": 916
+    },
+    {
+      "km": 2.4,
+      "elev": 961
+    },
+    {
+      "km": 2.9,
+      "elev": 1011
+    },
+    {
+      "km": 3.2,
+      "elev": 1032
+    },
+    {
+      "km": 3.3,
+      "elev": 1017
+    },
+    {
+      "km": 3.8,
+      "elev": 974
+    },
+    {
+      "km": 4.2,
+      "elev": 923
+    },
+    {
+      "km": 4.7,
+      "elev": 869
+    },
+    {
+      "km": 5.2,
+      "elev": 878
+    },
+    {
+      "km": 5.7,
+      "elev": 846
+    },
+    {
+      "km": 6.1,
+      "elev": 764
+    },
+    {
+      "km": 6.3,
+      "elev": 742
+    }
+  ]
+}

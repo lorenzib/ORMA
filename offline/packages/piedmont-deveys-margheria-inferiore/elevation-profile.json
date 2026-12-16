@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-deveys-margheria-inferiore",
+  "distanceKm": 2.5,
+  "ascentM": 231,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1003
+    },
+    {
+      "km": 0.2,
+      "elev": 1045
+    },
+    {
+      "km": 0.4,
+      "elev": 1100
+    },
+    {
+      "km": 0.6,
+      "elev": 1143
+    },
+    {
+      "km": 0.8,
+      "elev": 1175
+    },
+    {
+      "km": 1,
+      "elev": 1199
+    },
+    {
+      "km": 1.2,
+      "elev": 1224
+    },
+    {
+      "km": 1.3,
+      "elev": 1234
+    },
+    {
+      "km": 1.5,
+      "elev": 1200
+    },
+    {
+      "km": 1.7,
+      "elev": 1181
+    },
+    {
+      "km": 1.9,
+      "elev": 1164
+    },
+    {
+      "km": 2.1,
+      "elev": 1106
+    },
+    {
+      "km": 2.3,
+      "elev": 1063
+    },
+    {
+      "km": 2.5,
+      "elev": 1019
+    }
+  ]
+}

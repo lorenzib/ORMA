@@ -396,8 +396,13 @@ function upsertItName(text, id, name) {
   const same = lines.findIndex(l => l.startsWith(`  ${q(id)}:`));
   if (same >= 0) { lines[same] = line; return lines.join('\n'); }
   const at = lines.findIndex(l => { const m = l.match(/^ {2}"([^"]+)":/); return m && m[1] > id; });
-  if (at < 0) throw new Error(`no place for ${id} in ${IT_NAMES}`);
-  lines.splice(at, 0, line);
+  if (at >= 0) { lines.splice(at, 0, line); return lines.join('\n'); }
+  // The id sorts after every entry: it goes after the last one.
+  let last = -1;
+  lines.forEach((l, i) => { if (/^ {2}"[^"]+":/.test(l)) last = i; });
+  if (last < 0) throw new Error(`no place for ${id} in ${IT_NAMES}`);
+  if (!lines[last].trimEnd().endsWith(',')) lines[last] = lines[last].trimEnd() + ',';
+  lines.splice(last + 1, 0, line);
   return lines.join('\n');
 }
 
@@ -585,7 +590,22 @@ function stepGenerate(spec, root, log) {
   fs.writeFileSync(dict, JSON.stringify(italianDict(spec), null, 1));
   run(root, process.execPath, ['scripts/trail-text-it.js', '--apply', dict]);
   fs.unlinkSync(dict);
-  for (const w of spec.walks) run(root, process.execPath, ['scripts/build-offline-packages.js', `--trail=${w.id}`], { quiet: true });
+  // ORMA_OFFLINE_OPTIONAL=1 (merge trains, when Overpass is unreachable): a
+  // package that cannot be built is left for the scheduled offline workflow.
+  const offlineOptional = process.env.ORMA_OFFLINE_OPTIONAL === '1';
+  const missing = [];
+  // On a train (ORMA_OFFLINE_OPTIONAL=1) a walk whose rider already carries its
+  // package keeps it: rebuilding ~900 packages one by one took over 12 hours.
+  let kept = 0;
+  for (const w of spec.walks) {
+    if (offlineOptional && fs.existsSync(path.join(root, 'offline', 'packages', w.id, 'manifest.json'))) { kept++; continue; }
+    // ORMA_OFFLINE_SKIP=1: build none here; the scheduled offline workflow adds the rest.
+    if (offlineOptional && process.env.ORMA_OFFLINE_SKIP === '1') { missing.push(w.id); continue; }
+    const res = run(root, process.execPath, ['scripts/build-offline-packages.js', `--trail=${w.id}`], { quiet: true, allowFail: offlineOptional });
+    if (!res.ok) missing.push(w.id);
+  }
+  if (kept) { log(`[board-batch] generate: kept ${kept} offline package(s) the riders built`); run(root, process.execPath, ['scripts/build-offline-packages.js', '--registry'], { quiet: true }); }
+  if (missing.length) log(`[board-batch] generate: ${missing.length} offline package(s) left for the scheduled offline workflow: ${missing.join(', ')}`);
   run(root, 'npm', ['run', '-s', 'generate:artifacts'], { env: offline, quiet: true });
   run(root, 'npm', ['run', '-s', 'build:trail-page-bundle'], { quiet: true });
   run(root, 'npm', ['run', '-s', 'build:avalanche-regions'], { quiet: true });

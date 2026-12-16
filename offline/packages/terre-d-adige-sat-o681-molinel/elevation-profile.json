@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terre-d-adige-sat-o681-molinel",
+  "distanceKm": 7.7,
+  "ascentM": 574,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 744
+    },
+    {
+      "km": 0.6,
+      "elev": 838
+    },
+    {
+      "km": 1.2,
+      "elev": 816
+    },
+    {
+      "km": 1.8,
+      "elev": 750
+    },
+    {
+      "km": 2.4,
+      "elev": 702
+    },
+    {
+      "km": 2.9,
+      "elev": 605
+    },
+    {
+      "km": 3.5,
+      "elev": 504
+    },
+    {
+      "km": 3.9,
+      "elev": 421
+    },
+    {
+      "km": 4,
+      "elev": 441
+    },
+    {
+      "km": 4.6,
+      "elev": 560
+    },
+    {
+      "km": 5.2,
+      "elev": 680
+    },
+    {
+      "km": 5.8,
+      "elev": 732
+    },
+    {
+      "km": 6.4,
+      "elev": 810
+    },
+    {
+      "km": 7,
+      "elev": 823
+    },
+    {
+      "km": 7.2,
+      "elev": 838
+    },
+    {
+      "km": 7.6,
+      "elev": 762
+    },
+    {
+      "km": 7.7,
+      "elev": 744
+    }
+  ]
+}
