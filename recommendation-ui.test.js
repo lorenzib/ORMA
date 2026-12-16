@@ -187,7 +187,7 @@ describe('the score card at the top of a phone: add your dog, white Directions (
   const css = fs.readFileSync(path.join(__dirname, 'trail-page.css'), 'utf8');
 
   test('only a guest gets the line, and it opens the dog questions in place', () => {
-    expect(controller).toContain("const heroAddDog = view.dogName ? ''");
+    expect(controller).toContain("const heroAddDog = view.dogName\n        ? (tellMore ?");
     expect(controller).toContain('class="td2-verdict-add" data-add-dog>');
     expect(controller).toContain("[add, document.getElementById('heroVerdict')].forEach(host => {");
   });

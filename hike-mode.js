@@ -1745,21 +1745,9 @@ function initHikeMode(map, trail, options){
     if(active) finishHike();
     else if(completionRetry) completionRetry();
     else if(durableSession) resumeHike();
-    else if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()){
-      const phoneUrl=new URL(window.location.href);
-      phoneUrl.searchParams.delete('from');
-      // A guest's Save click leaves ?action=save behind; the phone must not
-      // open on a save prompt.
-      phoneUrl.searchParams.delete('action');
-      phoneUrl.searchParams.set('hike','1');
-      phoneUrl.hash='start-hike';
-      window.ORMADeviceHandoff.open({
-        title:tx('Record this walk on your phone'),
-        description:tx('Recording follows the phone you will carry on the trail.'),
-        note:tx('The code opens this walk on your phone, ready to record. Nothing is recorded on this computer.'),
-        url:phoneUrl.href,
-      });
-    }
+    // The website does not record (owner, 16 Dec 2026): the button says
+    // where recording lives. Only the app goes on to start a walk.
+    else if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()) window.ORMADeviceHandoff.open();
     else requestNewHike();
   });
   pauseBtn.addEventListener('click', pauseHike);
@@ -1779,12 +1767,7 @@ function initHikeMode(map, trail, options){
   if (new URLSearchParams(window.location.search).get('hike') === '1'){
     setTimeout(async () => {
       if(window.ORMADeviceHandoff&&window.ORMADeviceHandoff.shouldHandoff()){
-        window.ORMADeviceHandoff.open({
-          title:tx('Record this walk on your phone'),
-          description:tx('Recording follows the phone you will carry on the trail.'),
-          note:tx('The code opens this walk on your phone, ready to record. Nothing is recorded on this computer.'),
-          url:window.location.href,
-        });
+        window.ORMADeviceHandoff.open();
         return;
       }
       await checkForRecovery();

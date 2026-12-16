@@ -944,10 +944,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    // Then 3056 and 3054 with walks on the CAI paths of the Lombard
+    // Then 3021 and 3019 after removing 18 walks that duplicated older live walks;
+    // each old address now opens the walk it repeated (14 and 16 Dec).
+    // Then 3058 and 3056 with walks on the CAI paths of the Lombard
     // pre-Alps between the lakes.
-    expect(catalogue).toHaveLength(3056);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3054);
+    expect(catalogue).toHaveLength(3058);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3056);
   });
 
   test('requires the artwork the public trail page needs',()=>{

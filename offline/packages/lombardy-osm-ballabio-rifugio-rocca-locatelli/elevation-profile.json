@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-ballabio-rifugio-rocca-locatelli",
+  "distanceKm": 9.4,
+  "ascentM": 558,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 725
+    },
+    {
+      "km": 0.1,
+      "elev": 722
+    },
+    {
+      "km": 0.8,
+      "elev": 790
+    },
+    {
+      "km": 1.4,
+      "elev": 893
+    },
+    {
+      "km": 2.1,
+      "elev": 969
+    },
+    {
+      "km": 2.9,
+      "elev": 1167
+    },
+    {
+      "km": 3.6,
+      "elev": 1201
+    },
+    {
+      "km": 4.3,
+      "elev": 1234
+    },
+    {
+      "km": 4.7,
+      "elev": 1276
+    },
+    {
+      "km": 4.9,
+      "elev": 1265
+    },
+    {
+      "km": 5.6,
+      "elev": 1199
+    },
+    {
+      "km": 6.3,
+      "elev": 1182
+    },
+    {
+      "km": 7,
+      "elev": 1026
+    },
+    {
+      "km": 7.8,
+      "elev": 890
+    },
+    {
+      "km": 8.4,
+      "elev": 825
+    },
+    {
+      "km": 9.2,
+      "elev": 725
+    },
+    {
+      "km": 9.4,
+      "elev": 725
+    }
+  ]
+}
