@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-cucha-ravin-des-chalmettes",
+  "distanceKm": 2.9,
+  "ascentM": 137,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2051
+    },
+    {
+      "km": 0.2,
+      "elev": 2083
+    },
+    {
+      "km": 0.4,
+      "elev": 2128
+    },
+    {
+      "km": 0.7,
+      "elev": 2149
+    },
+    {
+      "km": 0.9,
+      "elev": 2168
+    },
+    {
+      "km": 1.1,
+      "elev": 2190
+    },
+    {
+      "km": 1.3,
+      "elev": 2185
+    },
+    {
+      "km": 1.5,
+      "elev": 2183
+    },
+    {
+      "km": 1.6,
+      "elev": 2194
+    },
+    {
+      "km": 1.7,
+      "elev": 2190
+    },
+    {
+      "km": 2,
+      "elev": 2172
+    },
+    {
+      "km": 2.2,
+      "elev": 2139
+    },
+    {
+      "km": 2.4,
+      "elev": 2130
+    },
+    {
+      "km": 2.6,
+      "elev": 2092
+    },
+    {
+      "km": 2.8,
+      "elev": 2052
+    },
+    {
+      "km": 2.9,
+      "elev": 2051
+    }
+  ]
+}

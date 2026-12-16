@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
+  "distanceKm": 5.4,
+  "ascentM": 321,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1221
+    },
+    {
+      "km": 0.4,
+      "elev": 1262
+    },
+    {
+      "km": 0.8,
+      "elev": 1328
+    },
+    {
+      "km": 1.2,
+      "elev": 1377
+    },
+    {
+      "km": 1.6,
+      "elev": 1412
+    },
+    {
+      "km": 2.1,
+      "elev": 1434
+    },
+    {
+      "km": 2.5,
+      "elev": 1493
+    },
+    {
+      "km": 2.8,
+      "elev": 1532
+    },
+    {
+      "km": 2.9,
+      "elev": 1503
+    },
+    {
+      "km": 3.3,
+      "elev": 1440
+    },
+    {
+      "km": 3.7,
+      "elev": 1413
+    },
+    {
+      "km": 4.1,
+      "elev": 1379
+    },
+    {
+      "km": 4.5,
+      "elev": 1334
+    },
+    {
+      "km": 4.9,
+      "elev": 1271
+    },
+    {
+      "km": 5.3,
+      "elev": 1232
+    },
+    {
+      "km": 5.4,
+      "elev": 1221
+    }
+  ]
+}

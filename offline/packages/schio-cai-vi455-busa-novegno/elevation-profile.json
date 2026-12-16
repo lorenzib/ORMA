@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "schio-cai-vi455-busa-novegno",
+  "distanceKm": 11.8,
+  "ascentM": 781,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 883
+    },
+    {
+      "km": 0.9,
+      "elev": 1015
+    },
+    {
+      "km": 1.8,
+      "elev": 1146
+    },
+    {
+      "km": 2.7,
+      "elev": 1214
+    },
+    {
+      "km": 3.6,
+      "elev": 1396
+    },
+    {
+      "km": 4.5,
+      "elev": 1437
+    },
+    {
+      "km": 5.4,
+      "elev": 1502
+    },
+    {
+      "km": 5.7,
+      "elev": 1551
+    },
+    {
+      "km": 6.2,
+      "elev": 1549
+    },
+    {
+      "km": 7.1,
+      "elev": 1446
+    },
+    {
+      "km": 7.9,
+      "elev": 1390
+    },
+    {
+      "km": 8.8,
+      "elev": 1255
+    },
+    {
+      "km": 9.8,
+      "elev": 1201
+    },
+    {
+      "km": 10.7,
+      "elev": 1083
+    },
+    {
+      "km": 11.5,
+      "elev": 917
+    },
+    {
+      "km": 11.8,
+      "elev": 883
+    }
+  ]
+}

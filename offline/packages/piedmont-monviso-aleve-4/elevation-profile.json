@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-aleve-4",
+  "distanceKm": 6.5,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1501
+    },
+    {
+      "km": 0.5,
+      "elev": 1594
+    },
+    {
+      "km": 1,
+      "elev": 1710
+    },
+    {
+      "km": 1.5,
+      "elev": 1801
+    },
+    {
+      "km": 2,
+      "elev": 1901
+    },
+    {
+      "km": 2.5,
+      "elev": 1968
+    },
+    {
+      "km": 2.9,
+      "elev": 2022
+    },
+    {
+      "km": 3.1,
+      "elev": 2054
+    },
+    {
+      "km": 3.4,
+      "elev": 1960
+    },
+    {
+      "km": 3.9,
+      "elev": 1933
+    },
+    {
+      "km": 4.3,
+      "elev": 1890
+    },
+    {
+      "km": 4.9,
+      "elev": 1816
+    },
+    {
+      "km": 5.3,
+      "elev": 1738
+    },
+    {
+      "km": 5.8,
+      "elev": 1631
+    },
+    {
+      "km": 6.3,
+      "elev": 1501
+    },
+    {
+      "km": 6.5,
+      "elev": 1501
+    }
+  ]
+}

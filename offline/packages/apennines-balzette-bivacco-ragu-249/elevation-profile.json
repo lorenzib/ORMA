@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-balzette-bivacco-ragu-249",
+  "distanceKm": 13.2,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 618
+    },
+    {
+      "km": 0.3,
+      "elev": 595
+    },
+    {
+      "km": 1,
+      "elev": 611
+    },
+    {
+      "km": 2,
+      "elev": 657
+    },
+    {
+      "km": 3,
+      "elev": 662
+    },
+    {
+      "km": 4,
+      "elev": 699
+    },
+    {
+      "km": 5,
+      "elev": 766
+    },
+    {
+      "km": 6.1,
+      "elev": 833
+    },
+    {
+      "km": 6.7,
+      "elev": 912
+    },
+    {
+      "km": 6.9,
+      "elev": 836
+    },
+    {
+      "km": 7.9,
+      "elev": 796
+    },
+    {
+      "km": 8.9,
+      "elev": 715
+    },
+    {
+      "km": 9.9,
+      "elev": 669
+    },
+    {
+      "km": 11,
+      "elev": 668
+    },
+    {
+      "km": 11.9,
+      "elev": 626
+    },
+    {
+      "km": 12.9,
+      "elev": 597
+    },
+    {
+      "km": 13.2,
+      "elev": 618
+    }
+  ]
+}

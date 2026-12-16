@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-saint-michel-l-alpette",
+  "distanceKm": 3,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1142
+    },
+    {
+      "km": 0.2,
+      "elev": 1172
+    },
+    {
+      "km": 0.5,
+      "elev": 1215
+    },
+    {
+      "km": 0.7,
+      "elev": 1269
+    },
+    {
+      "km": 0.9,
+      "elev": 1335
+    },
+    {
+      "km": 1.2,
+      "elev": 1392
+    },
+    {
+      "km": 1.4,
+      "elev": 1444
+    },
+    {
+      "km": 1.5,
+      "elev": 1462
+    },
+    {
+      "km": 1.6,
+      "elev": 1456
+    },
+    {
+      "km": 1.8,
+      "elev": 1404
+    },
+    {
+      "km": 2,
+      "elev": 1335
+    },
+    {
+      "km": 2.2,
+      "elev": 1291
+    },
+    {
+      "km": 2.5,
+      "elev": 1233
+    },
+    {
+      "km": 2.7,
+      "elev": 1180
+    },
+    {
+      "km": 2.9,
+      "elev": 1148
+    },
+    {
+      "km": 3,
+      "elev": 1142
+    }
+  ]
+}

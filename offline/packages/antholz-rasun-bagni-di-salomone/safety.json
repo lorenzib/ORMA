@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-rasun-bagni-di-salomone",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 21,
+    "highestPointM": 1094,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.790936,
+    "lng": 12.057827,
+    "label": "The car park by the House of Culture (Kulturhaus) in Rasun di Sopra, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.7913282,
+      "lng": 12.0560967,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.7914918,
+      "lng": 12.0588851,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The track runs between farmed meadows, where Rasen-Antholz does not allow dogs: keep your dog on the lead and on the track.",
+    "Cyclists and walkers share the valley track: keep your dog close and on a short lead when they pass.",
+    "Bagni di Salomone lies close to the valley road: keep your dog on a short lead near the end.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Along the Rio Anterselva from Rasun di Sopra to Bagni di Salomone": "Lungo il Rio Anterselva da Rasun di Sopra a Bagni di Salomone",
+    "The car park by the House of Culture (Kulturhaus) in Rasun di Sopra, the published start": "Il parcheggio presso la casa della cultura di Rasun di Sopra, la partenza indicata",
+    "The track runs between farmed meadows, where Rasen-Antholz does not allow dogs: keep your dog on the lead and on the track.": "La strada passa tra prati coltivati, dove Rasun-Anterselva non ammette i cani: tieni il cane al guinzaglio e sulla strada.",
+    "Cyclists and walkers share the valley track: keep your dog close and on a short lead when they pass.": "Ciclisti ed escursionisti condividono la strada della valle: tieni il cane vicino e al guinzaglio corto quando passano.",
+    "Bagni di Salomone lies close to the valley road: keep your dog on a short lead near the end.": "Bagni di Salomone è vicino alla strada della valle: verso la fine tieni il cane al guinzaglio corto."
+  }
+}

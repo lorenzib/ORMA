@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-baillenq-torrent-du-sapet",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 159,
+    "highestPointM": 1665,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 44.597708,
+    "lng": 6.230715,
+    "label": "Baillenq, Ancelle, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Torrent du Sapet from Baillenq": "Da Baillenq al Torrent du Sapet",
+    "Baillenq, Ancelle, where the waymarked path starts": "Baillenq, Ancelle, dove parte il sentiero segnato",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

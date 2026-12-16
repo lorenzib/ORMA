@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-pralliou-la-grand-maison",
+  "distanceKm": 3.6,
+  "ascentM": 455,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1027
+    },
+    {
+      "km": 0.3,
+      "elev": 1135
+    },
+    {
+      "km": 0.6,
+      "elev": 1187
+    },
+    {
+      "km": 0.8,
+      "elev": 1260
+    },
+    {
+      "km": 1.1,
+      "elev": 1331
+    },
+    {
+      "km": 1.4,
+      "elev": 1382
+    },
+    {
+      "km": 1.7,
+      "elev": 1449
+    },
+    {
+      "km": 1.8,
+      "elev": 1482
+    },
+    {
+      "km": 1.9,
+      "elev": 1456
+    },
+    {
+      "km": 2.2,
+      "elev": 1409
+    },
+    {
+      "km": 2.5,
+      "elev": 1331
+    },
+    {
+      "km": 2.7,
+      "elev": 1272
+    },
+    {
+      "km": 3,
+      "elev": 1187
+    },
+    {
+      "km": 3.3,
+      "elev": 1143
+    },
+    {
+      "km": 3.5,
+      "elev": 1055
+    },
+    {
+      "km": 3.6,
+      "elev": 1027
+    }
+  ]
+}

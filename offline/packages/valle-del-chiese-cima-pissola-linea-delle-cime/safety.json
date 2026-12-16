@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-del-chiese-cima-pissola-linea-delle-cime",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 446,
+    "highestPointM": 2027,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 45.931956,
+    "lng": 10.585018,
+    "label": "The Malga Table, above Castel Condino, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Path SAT 251 down from the saddle is steep: take it slowly and keep your dog close.",
+    "Keep your dog away from the old trenches and gun emplacements on the ridge.",
+    "Cows graze around the Malga Table and the Malga Narone in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cima Pissola and the First World War line from Malga Table": "La Cima Pissola e la linea della Grande Guerra da Malga Table",
+    "The Malga Table, above Castel Condino, the published start": "Malga Table, sopra Castel Condino, la partenza indicata",
+    "Path SAT 251 down from the saddle is steep: take it slowly and keep your dog close.": "Il sentiero SAT 251 in discesa dalla sella è ripido: scendi con calma e tieni il cane vicino.",
+    "Keep your dog away from the old trenches and gun emplacements on the ridge.": "Tieni il cane lontano dalle vecchie trincee e dalle postazioni sulla cresta.",
+    "Cows graze around the Malga Table and the Malga Narone in summer: keep your dog on a short lead near them.": "D’estate le vacche pascolano intorno a Malga Table e Malga Narone: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

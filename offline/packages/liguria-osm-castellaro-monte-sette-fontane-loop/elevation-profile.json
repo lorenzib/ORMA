@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-castellaro-monte-sette-fontane-loop",
+  "distanceKm": 5.2,
+  "ascentM": 496,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 264
+    },
+    {
+      "km": 0.4,
+      "elev": 334
+    },
+    {
+      "km": 0.8,
+      "elev": 397
+    },
+    {
+      "km": 1.2,
+      "elev": 500
+    },
+    {
+      "km": 1.6,
+      "elev": 600
+    },
+    {
+      "km": 2,
+      "elev": 678
+    },
+    {
+      "km": 2.4,
+      "elev": 726
+    },
+    {
+      "km": 2.7,
+      "elev": 762
+    },
+    {
+      "km": 2.8,
+      "elev": 763
+    },
+    {
+      "km": 3.1,
+      "elev": 694
+    },
+    {
+      "km": 3.5,
+      "elev": 624
+    },
+    {
+      "km": 3.9,
+      "elev": 528
+    },
+    {
+      "km": 4.3,
+      "elev": 435
+    },
+    {
+      "km": 4.7,
+      "elev": 336
+    },
+    {
+      "km": 5,
+      "elev": 263
+    },
+    {
+      "km": 5.1,
+      "elev": 268
+    },
+    {
+      "km": 5.2,
+      "elev": 264
+    }
+  ]
+}

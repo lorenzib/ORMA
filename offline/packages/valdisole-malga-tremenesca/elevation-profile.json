@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-tremenesca",
+  "distanceKm": 5.5,
+  "ascentM": 451,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1573
+    },
+    {
+      "km": 0.1,
+      "elev": 1562
+    },
+    {
+      "km": 0.4,
+      "elev": 1598
+    },
+    {
+      "km": 0.8,
+      "elev": 1636
+    },
+    {
+      "km": 1.3,
+      "elev": 1743
+    },
+    {
+      "km": 1.7,
+      "elev": 1850
+    },
+    {
+      "km": 2.1,
+      "elev": 1923
+    },
+    {
+      "km": 2.5,
+      "elev": 1984
+    },
+    {
+      "km": 2.7,
+      "elev": 2019
+    },
+    {
+      "km": 2.9,
+      "elev": 2019
+    },
+    {
+      "km": 3.3,
+      "elev": 1934
+    },
+    {
+      "km": 3.7,
+      "elev": 1865
+    },
+    {
+      "km": 4.1,
+      "elev": 1773
+    },
+    {
+      "km": 4.6,
+      "elev": 1678
+    },
+    {
+      "km": 5,
+      "elev": 1606
+    },
+    {
+      "km": 5.4,
+      "elev": 1581
+    },
+    {
+      "km": 5.5,
+      "elev": 1573
+    }
+  ]
+}

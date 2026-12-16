@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-monts-de-luminy",
+  "distanceKm": 6.1,
+  "ascentM": 289,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 161
+    },
+    {
+      "km": 0.5,
+      "elev": 197
+    },
+    {
+      "km": 0.9,
+      "elev": 206
+    },
+    {
+      "km": 1.4,
+      "elev": 237
+    },
+    {
+      "km": 1.9,
+      "elev": 249
+    },
+    {
+      "km": 2.3,
+      "elev": 244
+    },
+    {
+      "km": 2.8,
+      "elev": 267
+    },
+    {
+      "km": 2.9,
+      "elev": 271
+    },
+    {
+      "km": 3.3,
+      "elev": 243
+    },
+    {
+      "km": 3.7,
+      "elev": 217
+    },
+    {
+      "km": 4.1,
+      "elev": 207
+    },
+    {
+      "km": 4.6,
+      "elev": 206
+    },
+    {
+      "km": 5.1,
+      "elev": 196
+    },
+    {
+      "km": 5.5,
+      "elev": 169
+    },
+    {
+      "km": 6,
+      "elev": 163
+    },
+    {
+      "km": 6.1,
+      "elev": 161
+    }
+  ]
+}

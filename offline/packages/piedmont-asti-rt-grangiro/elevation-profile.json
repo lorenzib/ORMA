@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asti-rt-grangiro",
+  "distanceKm": 7.2,
+  "ascentM": 109,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 219
+    },
+    {
+      "km": 0.6,
+      "elev": 158
+    },
+    {
+      "km": 1.1,
+      "elev": 118
+    },
+    {
+      "km": 1.7,
+      "elev": 116
+    },
+    {
+      "km": 2.2,
+      "elev": 108
+    },
+    {
+      "km": 2.7,
+      "elev": 104
+    },
+    {
+      "km": 2.9,
+      "elev": 99
+    },
+    {
+      "km": 3.3,
+      "elev": 99
+    },
+    {
+      "km": 3.8,
+      "elev": 111
+    },
+    {
+      "km": 4.4,
+      "elev": 131
+    },
+    {
+      "km": 4.9,
+      "elev": 136
+    },
+    {
+      "km": 5.5,
+      "elev": 145
+    },
+    {
+      "km": 6,
+      "elev": 154
+    },
+    {
+      "km": 6.6,
+      "elev": 195
+    },
+    {
+      "km": 7.1,
+      "elev": 221
+    },
+    {
+      "km": 7.2,
+      "elev": 219
+    }
+  ]
+}
