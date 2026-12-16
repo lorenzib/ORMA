@@ -33,6 +33,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write          # the helper opens one reminder issue when it cannot open the PR
 
 concurrency:
   group: orma-route-composites
@@ -73,6 +74,7 @@ jobs:
       - name: Open a pull request for what changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_TOKEN: ${{ secrets.ORMA_PR_TOKEN }}
           MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
@@ -111,11 +113,12 @@ jobs:
           }
           git commit -m "Rule on route composites ($MODE)"
           git push --force origin "$branch"
-          pr="$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')"
-          if [ -z "$pr" ]; then
-            gh pr create --base main --head "$branch" \
-              --title "Rule on route composites ($MODE)" \
-              --body "Dispatched run of the composite $MODE. ${summary:-Figures changed without a state moving.} Read the diff before merging: an approved composite becomes a trail's route source."
+          # Actions may not open pull requests in this repository (owner, 30 Nov
+          # 2026): the shared helper opens it with ORMA_PR_TOKEN, or leaves one
+          # reminder issue when it cannot.
+          pr="$(bash scripts/open-bot-pr.sh "$branch" "Rule on route composites ($MODE)" "Dispatched run of the composite $MODE. ${summary:-Figures changed without a state moving.} Read the diff before merging: an approved composite becomes a trail's route source.")"
+          if [ -n "$pr" ]; then
+            echo "Pull request #${pr} carries the result."
           else
-            echo "Updated existing pull request #$pr"
+            echo "The branch is pushed; it waits for a pull request opened by hand (see the reminder issue)."
           fi

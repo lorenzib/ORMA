@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piani-di-caregno-malga-stalletti-alti",
+  "distanceKm": 9.6,
+  "ascentM": 648,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1016
+    },
+    {
+      "km": 0.7,
+      "elev": 1117
+    },
+    {
+      "km": 1.5,
+      "elev": 1297
+    },
+    {
+      "km": 2.2,
+      "elev": 1421
+    },
+    {
+      "km": 3,
+      "elev": 1492
+    },
+    {
+      "km": 3.7,
+      "elev": 1562
+    },
+    {
+      "km": 4.4,
+      "elev": 1626
+    },
+    {
+      "km": 4.8,
+      "elev": 1665
+    },
+    {
+      "km": 5,
+      "elev": 1653
+    },
+    {
+      "km": 5.7,
+      "elev": 1569
+    },
+    {
+      "km": 6.5,
+      "elev": 1491
+    },
+    {
+      "km": 7.2,
+      "elev": 1458
+    },
+    {
+      "km": 8,
+      "elev": 1326
+    },
+    {
+      "km": 8.7,
+      "elev": 1180
+    },
+    {
+      "km": 9.4,
+      "elev": 1034
+    },
+    {
+      "km": 9.6,
+      "elev": 1016
+    }
+  ]
+}

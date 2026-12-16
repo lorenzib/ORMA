@@ -1,3 +1,4 @@
+// The Trails page (browse-trails.html) was retired on 11 Dec 2026 (one Explore screen); its checks were removed.
 const fs = require('fs');
 const path = require('path');
 
@@ -24,7 +25,7 @@ describe('map browsing controls', () => {
     expect(css).toContain('.li-map .li-map-expand{top:10px;right:10px;');
     expect(css).toContain('.li-map .maplibregl-ctrl-top-right{top:46px;}');
     expect(trail).toContain('.td2 .map-expand-btn{top:12px;right:12px;');
-    expect(trail).toContain('.td2 .trail-map-box .maplibregl-ctrl-top-right{top:48px;}');
+    expect(trail).toContain('.td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;}');
   });
 
   test('map attribution starts collapsed behind its info button', () => {
@@ -52,26 +53,21 @@ describe('map browsing controls', () => {
     expect(blueprint).toContain('planFromCurrent(navigator, accessTarget, navigator.userAgent, 100)');
   });
 
-  test('the trail map prefers a mapped footpath route, supports a nearby route handoff, and keeps the start-point fallback explicit', () => {
+  // The blue "Get directions to trail" button on the map is gone (owner,
+  // 14 Dec 2026: one Directions button per page, like other trail apps). The
+  // walking graphs stay: Record and the route planner use them.
+  test('the map has no second directions button; the walking graphs stay published', () => {
     const trail = require('./test-support/trail-page-source')();
     const detail = source('trail.js');
     const coverage = source('trail-routing-coverage.js');
 
-    expect(trail).toContain('id="mapNearestDirectionsBtn"');
-    expect(trail).toContain('id="mapNearestDirectionsStatus"');
-    expect(trail).toContain('id="mapNearestDirectionsSteps"');
-    expect(detail).toContain('planTrailEntry(');
-    expect(detail).toContain("mode === 'mapped-footpath'");
-    expect(detail).toContain("mode === 'nearest-route'");
-    expect(detail).toContain('Open directions to nearest trail point');
-    expect(detail).toContain('ORMA does not yet have a connected footpath network here.');
-    expect(detail).not.toContain('planToNearestRoute(navigator, t.path');
+    expect(trail).not.toContain('mapNearestDirections');
+    expect(trail).not.toContain('map-nearest-directions');
+    expect(detail).not.toContain('initNearestTrailDirections');
+    expect(detail).not.toContain('planTrailEntry(');
+    expect(trail).toContain('id="getDirectionsBtn"');
     expect(coverage).toContain('offline/packages/alpe-siusi/footpath-network.json');
     expect(coverage).toContain('offline/packages/lago-carezza/footpath-network.json');
   });
 
-  test('the compare explainer sits in a plain white card', () => {
-    const html = fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8');
-    expect(html).toContain('.browse-compare-note{margin:0 0 12px;padding:12px 15px;background:#fff;border:1px solid var(--paper-line);');
-  });
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crosasso-bivacco-rousset",
+  "distanceKm": 9.6,
+  "ascentM": 575,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1300
+    },
+    {
+      "km": 0.8,
+      "elev": 1356
+    },
+    {
+      "km": 1.5,
+      "elev": 1353
+    },
+    {
+      "km": 2.2,
+      "elev": 1362
+    },
+    {
+      "km": 2.9,
+      "elev": 1435
+    },
+    {
+      "km": 3.7,
+      "elev": 1564
+    },
+    {
+      "km": 4.4,
+      "elev": 1728
+    },
+    {
+      "km": 4.8,
+      "elev": 1844
+    },
+    {
+      "km": 5,
+      "elev": 1786
+    },
+    {
+      "km": 5.7,
+      "elev": 1609
+    },
+    {
+      "km": 6.5,
+      "elev": 1440
+    },
+    {
+      "km": 7.2,
+      "elev": 1354
+    },
+    {
+      "km": 7.9,
+      "elev": 1373
+    },
+    {
+      "km": 8.7,
+      "elev": 1363
+    },
+    {
+      "km": 9.4,
+      "elev": 1309
+    },
+    {
+      "km": 9.6,
+      "elev": 1300
+    }
+  ]
+}

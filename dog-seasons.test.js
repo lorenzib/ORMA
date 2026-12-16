@@ -102,10 +102,11 @@ describe('the pages', () => {
     expect(it).toContain('Da marzo a giugno: zecche nei boschi');
   });
 
-  test('the list cards and the app show the tags', () => {
-    expect(fs.readFileSync(path.join(__dirname, 'browse-trails.html'), 'utf8')).toContain('browse-season--dog');
+  // The Trails page (browse-trails.html) was retired on 11 Dec 2026; its card tag check was removed.
+  test('the trail page lists this month\'s risks in the Overview dog list', () => {
     const blueprint = fs.readFileSync(path.join(__dirname, 'trail-blueprint.js'), 'utf8');
-    expect(blueprint).toContain('trail-season-tag--dog');
+    // Rows, not tags under the title (owner, 15 Dec 2026).
+    expect(blueprint).not.toContain('trail-season-tag--dog');
     expect(blueprint).toContain('seasonWords.dogSeasonsNow(t.season, month)');
   });
 });

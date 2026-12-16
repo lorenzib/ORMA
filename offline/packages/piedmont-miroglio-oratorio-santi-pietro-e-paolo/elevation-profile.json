@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-miroglio-oratorio-santi-pietro-e-paolo",
+  "distanceKm": 6.4,
+  "ascentM": 274,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 799
+    },
+    {
+      "km": 0.5,
+      "elev": 819
+    },
+    {
+      "km": 1,
+      "elev": 846
+    },
+    {
+      "km": 1.5,
+      "elev": 841
+    },
+    {
+      "km": 1.9,
+      "elev": 911
+    },
+    {
+      "km": 2.2,
+      "elev": 916
+    },
+    {
+      "km": 2.4,
+      "elev": 882
+    },
+    {
+      "km": 2.9,
+      "elev": 843
+    },
+    {
+      "km": 3.3,
+      "elev": 840
+    },
+    {
+      "km": 3.8,
+      "elev": 864
+    },
+    {
+      "km": 4.3,
+      "elev": 901
+    },
+    {
+      "km": 4.8,
+      "elev": 846
+    },
+    {
+      "km": 5.3,
+      "elev": 874
+    },
+    {
+      "km": 5.8,
+      "elev": 820
+    },
+    {
+      "km": 6.2,
+      "elev": 796
+    },
+    {
+      "km": 6.4,
+      "elev": 799
+    }
+  ]
+}

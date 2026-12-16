@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bramberg-smaragdweg-habachtal",
+  "distanceKm": 14.6,
+  "ascentM": 528,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 853
+    },
+    {
+      "km": 1.1,
+      "elev": 925
+    },
+    {
+      "km": 2.2,
+      "elev": 1052
+    },
+    {
+      "km": 3.3,
+      "elev": 1144
+    },
+    {
+      "km": 4.4,
+      "elev": 1250
+    },
+    {
+      "km": 5.6,
+      "elev": 1318
+    },
+    {
+      "km": 6.7,
+      "elev": 1383
+    },
+    {
+      "km": 7.3,
+      "elev": 1414
+    },
+    {
+      "km": 7.6,
+      "elev": 1400
+    },
+    {
+      "km": 8.7,
+      "elev": 1345
+    },
+    {
+      "km": 9.8,
+      "elev": 1281
+    },
+    {
+      "km": 10.9,
+      "elev": 1195
+    },
+    {
+      "km": 12,
+      "elev": 1086
+    },
+    {
+      "km": 13.1,
+      "elev": 961
+    },
+    {
+      "km": 14.2,
+      "elev": 890
+    },
+    {
+      "km": 14.6,
+      "elev": 853
+    }
+  ]
+}

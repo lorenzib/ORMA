@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gorla-la-forcoletta",
+  "distanceKm": 8,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 0.6,
+      "elev": 776
+    },
+    {
+      "km": 1.2,
+      "elev": 756
+    },
+    {
+      "km": 1.9,
+      "elev": 870
+    },
+    {
+      "km": 2.5,
+      "elev": 1019
+    },
+    {
+      "km": 3,
+      "elev": 1075
+    },
+    {
+      "km": 3.7,
+      "elev": 1126
+    },
+    {
+      "km": 4,
+      "elev": 1248
+    },
+    {
+      "km": 4.2,
+      "elev": 1196
+    },
+    {
+      "km": 4.8,
+      "elev": 1072
+    },
+    {
+      "km": 5.4,
+      "elev": 1045
+    },
+    {
+      "km": 6,
+      "elev": 904
+    },
+    {
+      "km": 6.6,
+      "elev": 791
+    },
+    {
+      "km": 7.2,
+      "elev": 771
+    },
+    {
+      "km": 7.8,
+      "elev": 728
+    },
+    {
+      "km": 8,
+      "elev": 694
+    }
+  ]
+}

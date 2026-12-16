@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-echarlod-superiore-vedun",
+  "distanceKm": 10.2,
+  "ascentM": 657,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1012
+    },
+    {
+      "km": 0.8,
+      "elev": 970
+    },
+    {
+      "km": 0.9,
+      "elev": 966
+    },
+    {
+      "km": 1.6,
+      "elev": 1015
+    },
+    {
+      "km": 2.3,
+      "elev": 1163
+    },
+    {
+      "km": 3.1,
+      "elev": 1365
+    },
+    {
+      "km": 3.9,
+      "elev": 1457
+    },
+    {
+      "km": 4.6,
+      "elev": 1514
+    },
+    {
+      "km": 5.3,
+      "elev": 1525
+    },
+    {
+      "km": 5.4,
+      "elev": 1531
+    },
+    {
+      "km": 6.1,
+      "elev": 1480
+    },
+    {
+      "km": 6.8,
+      "elev": 1421
+    },
+    {
+      "km": 7.6,
+      "elev": 1269
+    },
+    {
+      "km": 8.4,
+      "elev": 1055
+    },
+    {
+      "km": 9.1,
+      "elev": 989
+    },
+    {
+      "km": 9.9,
+      "elev": 1000
+    },
+    {
+      "km": 10.2,
+      "elev": 1012
+    }
+  ]
+}

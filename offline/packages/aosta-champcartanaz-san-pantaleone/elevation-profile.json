@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-champcartanaz-san-pantaleone",
+  "distanceKm": 10.1,
+  "ascentM": 585,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1514
+    },
+    {
+      "km": 0.8,
+      "elev": 1503
+    },
+    {
+      "km": 1,
+      "elev": 1482
+    },
+    {
+      "km": 1.5,
+      "elev": 1539
+    },
+    {
+      "km": 2.3,
+      "elev": 1583
+    },
+    {
+      "km": 3.1,
+      "elev": 1784
+    },
+    {
+      "km": 3.8,
+      "elev": 1904
+    },
+    {
+      "km": 4.6,
+      "elev": 1877
+    },
+    {
+      "km": 5.3,
+      "elev": 1846
+    },
+    {
+      "km": 6,
+      "elev": 1917
+    },
+    {
+      "km": 6.8,
+      "elev": 1810
+    },
+    {
+      "km": 7.5,
+      "elev": 1592
+    },
+    {
+      "km": 8.3,
+      "elev": 1541
+    },
+    {
+      "km": 9.1,
+      "elev": 1491
+    },
+    {
+      "km": 9.8,
+      "elev": 1505
+    },
+    {
+      "km": 10.1,
+      "elev": 1514
+    }
+  ]
+}

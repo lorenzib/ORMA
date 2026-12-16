@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zuglio-cai-157a-chiesa-filiale-di-san-rocco",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 101,
+    "highestPointM": 821,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 46.468647,
+    "lng": 13.014798,
+    "label": "The car park at San Pietro in Carnia"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 616 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa filiale di San Rocco from San Pietro in Carnia": "Chiesa filiale di San Rocco da San Pietro in Carnia",
+    "The car park at San Pietro in Carnia": "Il parcheggio di San Pietro in Carnia",
+    "About 616 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 616 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

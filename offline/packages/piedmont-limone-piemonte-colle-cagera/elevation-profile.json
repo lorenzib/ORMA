@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-limone-piemonte-colle-cagera",
+  "distanceKm": 11.3,
+  "ascentM": 631,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 981
+    },
+    {
+      "km": 0.3,
+      "elev": 977
+    },
+    {
+      "km": 0.9,
+      "elev": 1039
+    },
+    {
+      "km": 1.7,
+      "elev": 1073
+    },
+    {
+      "km": 2.6,
+      "elev": 1196
+    },
+    {
+      "km": 3.4,
+      "elev": 1312
+    },
+    {
+      "km": 4.3,
+      "elev": 1395
+    },
+    {
+      "km": 5.1,
+      "elev": 1507
+    },
+    {
+      "km": 5.7,
+      "elev": 1567
+    },
+    {
+      "km": 5.9,
+      "elev": 1537
+    },
+    {
+      "km": 6.7,
+      "elev": 1429
+    },
+    {
+      "km": 7.6,
+      "elev": 1335
+    },
+    {
+      "km": 8.4,
+      "elev": 1234
+    },
+    {
+      "km": 9.3,
+      "elev": 1108
+    },
+    {
+      "km": 10.2,
+      "elev": 1055
+    },
+    {
+      "km": 11,
+      "elev": 977
+    },
+    {
+      "km": 11.3,
+      "elev": 981
+    }
+  ]
+}

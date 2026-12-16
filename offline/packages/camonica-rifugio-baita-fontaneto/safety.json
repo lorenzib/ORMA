@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "camonica-rifugio-baita-fontaneto",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 122,
+    "highestPointM": 1485,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.913169,
+    "lng": 10.370537,
+    "label": "Campolaro on the SP345 Crocedomini road above Bienno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start runs through the hamlet on lanes near the Crocedomini road: keep your dog on the lead there.",
+    "Cows may graze near the hut in summer: keep your dog on the lead and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Campolaro to the Rifugio Baita Fontaneto (CAI 790–785)": "Da Campolaro al Rifugio Baita Fontaneto (CAI 790–785)",
+    "Campolaro on the SP345 Crocedomini road above Bienno, the published start": "Campolaro sulla SP345 del Crocedomini sopra Bienno, la partenza indicata",
+    "The start runs through the hamlet on lanes near the Crocedomini road: keep your dog on the lead there.": "La partenza attraversa la frazione su stradine vicino alla strada del Crocedomini: lì tieni il cane al guinzaglio.",
+    "Cows may graze near the hut in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche possono pascolare vicino al rifugio: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

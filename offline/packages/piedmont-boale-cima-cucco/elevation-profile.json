@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-boale-cima-cucco",
+  "distanceKm": 10.8,
+  "ascentM": 556,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1100
+    },
+    {
+      "km": 0.8,
+      "elev": 1168
+    },
+    {
+      "km": 1.6,
+      "elev": 1171
+    },
+    {
+      "km": 2.5,
+      "elev": 1177
+    },
+    {
+      "km": 3.3,
+      "elev": 1227
+    },
+    {
+      "km": 4.1,
+      "elev": 1225
+    },
+    {
+      "km": 4.9,
+      "elev": 1247
+    },
+    {
+      "km": 5.6,
+      "elev": 1243
+    },
+    {
+      "km": 6,
+      "elev": 1253
+    },
+    {
+      "km": 6.5,
+      "elev": 1229
+    },
+    {
+      "km": 7.3,
+      "elev": 1203
+    },
+    {
+      "km": 8.1,
+      "elev": 1224
+    },
+    {
+      "km": 8.9,
+      "elev": 1170
+    },
+    {
+      "km": 9.8,
+      "elev": 1185
+    },
+    {
+      "km": 10.6,
+      "elev": 1150
+    },
+    {
+      "km": 10.8,
+      "elev": 1100
+    }
+  ]
+}

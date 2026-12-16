@@ -1,0 +1,15 @@
+// piedmont-gleise-grange-horres in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 759B from Gleise up through woods and clearings past Sant'Eldrado and Cappella Santi Andrea e Giacomo to Grange Horres, and back the same way": "il sentiero 759B da Gleise tra boschi e radure passando per Sant'Eldrado e Cappella Santi Andrea e Giacomo fino alle Grange Horres, e ritorno per la stessa via",
+  "Waymarked path 759B from Gleise up through woods and clearings past Sant'Eldrado and Cappella Santi Andrea e Giacomo to Grange Horres, and back the same way: 3.5 km there and back with 227 m of climb, about 1 h 40.": "Il sentiero 759B da Gleise tra boschi e radure passando per Sant'Eldrado e Cappella Santi Andrea e Giacomo fino alle Grange Horres, e ritorno per la stessa via: 3,5 km andata e ritorno con 227 m di dislivello, circa 1 h 40.",
+  "Start at Gleise: 1.7 km and about 186 m up to Grange Horres, then the same way back, about 1 h 40 in all, measured by ORMA. The top is at about 1,742 m, where snow lies late: a walk for summer and early autumn.": "Parti da Gleise: 1,7 km e circa 186 m di salita fino alle Grange Horres, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. Il punto più alto è a circa 1.742 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Gleise, Bardonecchia, where waymarked path 759B starts": "Gleise, Bardonecchia, dove parte il sentiero 759B",
+  "Route map of Grange Horres from Gleise: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gleise alle Grange Horres: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Gleise (Bardonecchia), at about 1,555 m; there is a car park. The red and white signs for waymarked path 759B start here.": "Parti da Gleise (Bardonecchia), a circa 1.555 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 759B.",
+  "Follow the signs for waymarked path 759B past Sant'Eldrado and Cappella Santi Andrea e Giacomo to Grange Horres. Come back the same way.": "Segui i segnavia del sentiero 759B passando per Sant'Eldrado e Cappella Santi Andrea e Giacomo fino alle Grange Horres. Torna per la stessa via.",
+  "Waymarked path 759B signs at Gleise; Sant'Eldrado; Cappella Santi Andrea e Giacomo; Grange Horres; back the same way.": "Segnavia del sentiero 759B a Gleise; Sant'Eldrado; Cappella Santi Andrea e Giacomo; Grange Horres; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

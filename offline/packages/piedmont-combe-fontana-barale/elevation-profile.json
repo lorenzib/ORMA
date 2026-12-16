@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-combe-fontana-barale",
+  "distanceKm": 4.5,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1121
+    },
+    {
+      "km": 0.3,
+      "elev": 1226
+    },
+    {
+      "km": 0.7,
+      "elev": 1298
+    },
+    {
+      "km": 1,
+      "elev": 1380
+    },
+    {
+      "km": 1.4,
+      "elev": 1401
+    },
+    {
+      "km": 1.7,
+      "elev": 1383
+    },
+    {
+      "km": 2.1,
+      "elev": 1356
+    },
+    {
+      "km": 2.4,
+      "elev": 1336
+    },
+    {
+      "km": 2.7,
+      "elev": 1381
+    },
+    {
+      "km": 3,
+      "elev": 1407
+    },
+    {
+      "km": 3.4,
+      "elev": 1396
+    },
+    {
+      "km": 3.7,
+      "elev": 1336
+    },
+    {
+      "km": 4.1,
+      "elev": 1249
+    },
+    {
+      "km": 4.4,
+      "elev": 1161
+    },
+    {
+      "km": 4.5,
+      "elev": 1121
+    }
+  ]
+}

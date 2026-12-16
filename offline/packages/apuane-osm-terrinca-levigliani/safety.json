@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-terrinca-levigliani",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.22,
+    "ascentM": 156,
+    "highestPointM": 584,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 44.018065,
+    "lng": 10.271142,
+    "label": "Terrinca, where path SAV T05 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Terrinca to Levigliani": "Da Terrinca a Levigliani",
+    "Terrinca, where path SAV T05 starts": "Terrinca, dove parte il sentiero SAV T05",
+    "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

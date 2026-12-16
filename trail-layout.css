@@ -70,6 +70,10 @@ html.tl-d .td2 #trailName .td-title-seal{position:relative;display:inline-flex;a
 html.tl-d .td2 #trailName .td-title-seal:focus-visible{outline:2px solid #2C5C34;outline-offset:2px;}
 html.tl-d .td2 #trailName .td-title-seal::after{content:attr(data-tip);position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;padding:4px 8px;border-radius:6px;background:#2E4034;color:#fff;font:500 12px/1.2 'Inter',sans-serif;opacity:0;pointer-events:none;transition:opacity .12s;z-index:5;}
 html.tl-d .td2 #trailName .td-title-seal:hover::after,html.tl-d .td2 #trailName .td-title-seal:focus::after{opacity:1;}
+html.tl-d .td2 #trailName .td-title-seal.is-open::after{opacity:1;}
+/* Reviewed by ORMA: the same mark in grey with an eye, instead of a line of its own (owner, 14 Dec). */
+html.tl-d .td2 #trailName .td-title-seal--reviewed{background:#E7E6DA;color:#59695D;}
+html.tl-d .td2 #trailName .td-title-seal--reviewed:focus-visible{outline-color:#59695D;}
 html.tl-d .td2 .td2-hero .trail-name-gloss::first-letter{text-transform:uppercase;}
 html.tl-d .tl-more{align-self:flex-start;margin:2px 0 0;padding:4px 0;min-height:32px;border:0;background:none;color:#2F6F8A;font:600 14px/1.2 'Inter',sans-serif;cursor:pointer;}
 html.tl-d .tl-more[hidden]{display:none;}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetti-bertinetti-superga",
+  "distanceKm": 8.8,
+  "ascentM": 472,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 315
+    },
+    {
+      "km": 0.7,
+      "elev": 384
+    },
+    {
+      "km": 1.3,
+      "elev": 449
+    },
+    {
+      "km": 2,
+      "elev": 462
+    },
+    {
+      "km": 2.7,
+      "elev": 566
+    },
+    {
+      "km": 3.4,
+      "elev": 548
+    },
+    {
+      "km": 4,
+      "elev": 616
+    },
+    {
+      "km": 4.4,
+      "elev": 648
+    },
+    {
+      "km": 4.7,
+      "elev": 640
+    },
+    {
+      "km": 5.4,
+      "elev": 571
+    },
+    {
+      "km": 6,
+      "elev": 570
+    },
+    {
+      "km": 6.7,
+      "elev": 470
+    },
+    {
+      "km": 7.4,
+      "elev": 456
+    },
+    {
+      "km": 8,
+      "elev": 382
+    },
+    {
+      "km": 8.7,
+      "elev": 316
+    },
+    {
+      "km": 8.8,
+      "elev": 315
+    }
+  ]
+}

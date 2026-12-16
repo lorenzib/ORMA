@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-giro-larici-pra-del-manz",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.9,
+    "ascentM": 225,
+    "highestPointM": 1425,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.276444,
+    "lng": 11.351672,
+    "label": "The free car park on the Prà del Manz above Capriana, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze under the larches of the Pradi in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "The forest roads are used by forestry vehicles now and then: keep your dog close when you hear one.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Larch loop of the Prà del Manz above Capriana": "Giro dei larici del Prà del Manz",
+    "The free car park on the Prà del Manz above Capriana, the published start": "Il parcheggio gratuito al Prà del Manz sopra Capriana, la partenza indicata",
+    "Cattle graze under the larches of the Pradi in summer: keep your dog on a short lead near the herd and give the animals room.": "D’estate il bestiame pascola sotto i larici dei Pradi: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali.",
+    "The forest roads are used by forestry vehicles now and then: keep your dog close when you hear one.": "Le strade forestali sono percorse ogni tanto dai mezzi forestali: tieni il cane vicino quando ne senti arrivare uno."
+  }
+}

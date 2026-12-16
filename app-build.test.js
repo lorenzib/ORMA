@@ -275,8 +275,12 @@ describe('the app has a bottom tab bar', () => {
     // The tabs are the website's own (mobile-nav.js); in the app Trails opens
     // the map and list.
     const nav = fs.readFileSync(path.join(root, 'mobile-nav.js'), 'utf8');
-    const targets = [...nav.matchAll(/\['\w+', '([\w-]+\.html)', '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1]);
-    expect(targets).toEqual(['browse-trails.html', 'saved.html', 'walk.html', 'dog.html']);
+    // One Explore screen (owner, 11 Dec 2026): on the website the first tab is
+    // the list on the homepage; in the app it is index.html itself.
+    expect(nav).toContain("const EXPLORE_HREF = './?view=explore';");
+    const tabs = [...nav.matchAll(/\['\w+', (EXPLORE_HREF|'[\w-]+\.html'), '\w+', '[\w.]+', '[\w ]+'\]/g)].map(match => match[1].replace(/'/g, ''));
+    expect(tabs).toEqual(['EXPLORE_HREF', 'saved.html', 'walk.html', 'journal.html']);
+    const targets = tabs.slice(1);
     expect(nav).toContain("inApp && key === 'trails' ? 'index.html' : href");
     expect([...targets, 'index.html'].filter(target => !files.has(target))).toEqual([]);
     expect(tabbar).not.toContain('app-tab--');
@@ -302,7 +306,7 @@ describe('the app opens on the map for every visitor', () => {
   });
 
   test('the homepage takes the map view when it is marked', () => {
-    expect(script).toMatch(/const inApp = document\.documentElement\.classList\.contains\('orma-app'\);\s*if\(forced === 'returning' \|\| inApp\)/);
+    expect(script).toMatch(/const inApp = document\.documentElement\.classList\.contains\('orma-app'\);\s*(?:\/\/[^\n]*\n\s*)*if\(forced === 'returning' \|\| forced === 'explore' \|\| inApp\)/);
   });
 
   test('the guest landing page is hidden from the first paint, and the website is untouched', () => {
@@ -406,10 +410,10 @@ describe('the app trail page', () => {
     for(const rule of heroRules) expect(rule).not.toMatch(/background:|[{;]color:/);
   });
 
-  test('Walks nearby sits under the top row, clear of the Photo/Map switch', () => {
-    expect(trail).toContain('id="nearbyMapBtn"');
+  test('the top row is clear of the Photo/Map switch; no Walks nearby button on the map', () => {
+    expect(trail).not.toContain('id="nearbyMapBtn"');
     expect(shell).toMatch(/\.app-trail-switch\{position:absolute;z-index:30;top:calc\(12px \+ env\(safe-area-inset-top,0px\)\);left:50%/);
-    expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #nearbyMapBtn\{top:calc\(70px \+ env\(safe-area-inset-top,0px\)\);left:68px;\}/);
+    expect(shell).not.toContain('#nearbyMapBtn');
     // The live pill is centred on the row below, so it cannot land on the button.
     expect(shell).toMatch(/#trailMapBox:not\(\.map-fs\) #tdLivePill\{top:calc\(114px/);
   });

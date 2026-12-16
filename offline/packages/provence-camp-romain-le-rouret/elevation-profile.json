@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-camp-romain-le-rouret",
+  "distanceKm": 6.6,
+  "ascentM": 240,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 323
+    },
+    {
+      "km": 0.5,
+      "elev": 341
+    },
+    {
+      "km": 1,
+      "elev": 350
+    },
+    {
+      "km": 1.6,
+      "elev": 357
+    },
+    {
+      "km": 2,
+      "elev": 405
+    },
+    {
+      "km": 2.5,
+      "elev": 433
+    },
+    {
+      "km": 3,
+      "elev": 456
+    },
+    {
+      "km": 3.2,
+      "elev": 461
+    },
+    {
+      "km": 3.5,
+      "elev": 450
+    },
+    {
+      "km": 4,
+      "elev": 413
+    },
+    {
+      "km": 4.5,
+      "elev": 372
+    },
+    {
+      "km": 5,
+      "elev": 352
+    },
+    {
+      "km": 5.5,
+      "elev": 373
+    },
+    {
+      "km": 6,
+      "elev": 360
+    },
+    {
+      "km": 6.6,
+      "elev": 331
+    }
+  ]
+}

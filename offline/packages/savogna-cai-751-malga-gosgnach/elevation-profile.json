@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savogna-cai-751-malga-gosgnach",
+  "distanceKm": 2,
+  "ascentM": 168,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.2,
+      "elev": 1036
+    },
+    {
+      "km": 0.3,
+      "elev": 1074
+    },
+    {
+      "km": 0.5,
+      "elev": 1103
+    },
+    {
+      "km": 0.6,
+      "elev": 1145
+    },
+    {
+      "km": 0.8,
+      "elev": 1174
+    },
+    {
+      "km": 0.9,
+      "elev": 1186
+    },
+    {
+      "km": 1.1,
+      "elev": 1185
+    },
+    {
+      "km": 1.2,
+      "elev": 1174
+    },
+    {
+      "km": 1.4,
+      "elev": 1145
+    },
+    {
+      "km": 1.5,
+      "elev": 1108
+    },
+    {
+      "km": 1.7,
+      "elev": 1076
+    },
+    {
+      "km": 1.8,
+      "elev": 1040
+    },
+    {
+      "km": 2,
+      "elev": 1015
+    }
+  ]
+}

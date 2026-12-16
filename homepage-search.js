@@ -1115,7 +1115,7 @@
     }).join('');
     return '<section class="hp-preview hp-route" id="hpRoute" aria-labelledby="hpPreviewTitle">' +
       '<div class="hp-coll-head"><h2 class="hp-feat-h2" id="hpPreviewTitle">' + esc(title) + '</h2>' +
-        '<a class="hp-how-link hp-ideas-all" href="browse-trails.html#map">' + esc(tx('Open the full map →')) + '</a></div>' +
+        '<a class="hp-how-link hp-ideas-all" href="./?view=explore">' + esc(tx('Open the full map →')) + '</a></div>' +
       '<p class="hp-route-lede">' + esc(tx('The same walk scores differently for each dog. The marks show where things happen on the route.')) + '</p>' +
       '<div class="hp-route-dogs" role="group" aria-label="' + esc(tx('Try another dog:')) + '">' + dogs + '</div>' +
       '<div class="hp-preview-card hp-route-card">' +
@@ -1294,8 +1294,8 @@
       var matches = trails.map(function (t) { return { t: t, score: scoreOf(t) }; })
         .sort(function (a, b) { return b.score - a.score; });
       var dogName = state.custom ? state.custom.meta.name : ((w.name || '').trim() || yourDog());
-      var backToTrail = /^(?:trail\.html|trails\/)/.test(wizardReturn());
-      var backToPage = !backToTrail && !!wizardReturn() && !/^browse-trails\.html/.test(wizardReturn());
+      var backToTrail = /^(?:it\/)?(?:trail\.html|trails\/)/.test(wizardReturn());
+      var backToPage = !backToTrail && !!wizardReturn() && !/^(?:it\/)?browse-trails\.html/.test(wizardReturn());
       el.wizStepLabel.textContent = t('hp.wizard.done.step', 'Your matches');
       el.wizTitle.textContent = t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName });
       el.wizBars.forEach(function (b) { if (b) b.className = 'on'; });
@@ -1357,7 +1357,8 @@
   function wizardReturn() {
     var next = new URLSearchParams(window.location.search).get('next') || '';
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(next)) return '';
-    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|collection|safety-guide|route-planner|downloads|how-scoring-works)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
+    // Italian pages live under it/ and are returned to as such.
+    return /^(?:it\/)?(?:(?:trail|browse-trails|compare|saved|journal|dog|collections|collection|safety-guide|route-planner|downloads|how-scoring-works|about|contact)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
   }
   function summaryRow(k, v) { return '<div class="hp-wiz-summary-row"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>'; }
 

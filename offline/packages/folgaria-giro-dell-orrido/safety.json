@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "folgaria-giro-dell-orrido",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.2,
+    "ascentM": 128,
+    "highestPointM": 1289,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.919953,
+    "lng": 11.161057,
+    "label": "The end of the paved Via del Parco, Folgaria west, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9189244,
+      "lng": 11.1616625,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The viewpoint looks down the steep, rugged slope of the Val di Gola: the board says to stay on the marked path; keep your dog on a lead there.",
+    "At the Téza the path passes First World War trenches: keep your dog out of them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Giro dell’Orrido, Folgaria": "Giro dell’Orrido a Folgaria",
+    "The end of the paved Via del Parco, Folgaria west, the published start": "La fine di Via del Parco asfaltata, Folgaria ovest, la partenza ufficiale",
+    "The viewpoint looks down the steep, rugged slope of the Val di Gola: the board says to stay on the marked path; keep your dog on a lead there.": "Il punto panoramico guarda sul ripido versante della Val di Gola: l’APT raccomanda di restare sul percorso indicato; lì tieni il cane al guinzaglio.",
+    "At the Téza the path passes First World War trenches: keep your dog out of them.": "Alla Téza il sentiero passa vicino a trincee della Grande Guerra: tieni il cane fuori da esse."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rovereto-orme-dinosauri-panoramico",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 218,
+    "highestPointM": 690,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 45.853391,
+    "lng": 11.034814,
+    "label": "The start of the dinosaur-footprint trail on the Lavini di Marco, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "OSM marks about 440 m of the panoramic path as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "There is no shade and no water on the route: the board advises against the hottest hours of summer; carry water for your dog.",
+    "Keep off the Laste alte, a steep and slippery rock slab closed to the public, and keep your dog on the path beside it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Dinosaur footprints of the Lavini di Marco: the panoramic path": "Alle orme dei dinosauri dei Lavini di Marco: il sentiero panoramico",
+    "The start of the dinosaur-footprint trail on the Lavini di Marco, the published start": "L’inizio del sentiero delle orme dei dinosauri sui Lavini di Marco, la partenza ufficiale",
+    "OSM marks about 440 m of the panoramic path as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "OSM segna circa 440 m del sentiero panoramico come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "There is no shade and no water on the route: the board advises against the hottest hours of summer; carry water for your dog.": "Lungo il percorso non ci sono ombra né acqua: l’APT sconsiglia le ore più calde d’estate; porta acqua per il cane.",
+    "Keep off the Laste alte, a steep and slippery rock slab closed to the public, and keep your dog on the path beside it.": "Non salire sulle Laste alte, superficie rocciosa ripida e scivolosa chiusa al pubblico, e tieni il cane sul sentiero accanto."
+  }
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "winter-voels-voelser-weiher",
   "name": "Völs to the Völser Weiher in winter",
-  "version": "2026.12.09-beta.5",
-  "generatedAt": "2026-12-09T04:48:43.618Z",
+  "version": "2026.12.15-beta.6",
+  "generatedAt": "2026-12-15T19:19:04.655Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 908080,
+  "packageBytes": 908215,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51373,
@@ -217,7 +217,7 @@
       "label": "Völs to the Völser Weiher in winter routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 184408,
-      "sha256": "a77f227febe8c36f5717735636216025f16b6b3e35b0beaf39bdef9bc0131ad2"
+      "sha256": "b2e758a08168e8390cd2fa82c1d575afed6d8ef743d6d63c932f4d504a0104f6"
     },
     {
       "role": "elevation-profile",
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Völs to the Völser Weiher in winter safety information",
       "url": "safety.json",
-      "bytes": 4439,
-      "sha256": "0f3a7f601bd17a342317fcd50b0c3c13d9747c5562e9db7f9ed4c51190b647df"
+      "bytes": 4574,
+      "sha256": "e2e0728a2762661788b8f5eb2b126f1f555dce30dcd77ac123f09c11e601a909"
     }
   ]
 }

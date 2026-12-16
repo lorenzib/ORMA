@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cimaschi-quarone-di-sopra",
+  "distanceKm": 6.3,
+  "ascentM": 452,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 239
+    },
+    {
+      "km": 0.5,
+      "elev": 278
+    },
+    {
+      "km": 1,
+      "elev": 356
+    },
+    {
+      "km": 1.4,
+      "elev": 460
+    },
+    {
+      "km": 1.9,
+      "elev": 582
+    },
+    {
+      "km": 2.4,
+      "elev": 671
+    },
+    {
+      "km": 2.7,
+      "elev": 700
+    },
+    {
+      "km": 2.9,
+      "elev": 698
+    },
+    {
+      "km": 3.3,
+      "elev": 685
+    },
+    {
+      "km": 3.7,
+      "elev": 686
+    },
+    {
+      "km": 4.2,
+      "elev": 631
+    },
+    {
+      "km": 4.7,
+      "elev": 465
+    },
+    {
+      "km": 5.2,
+      "elev": 378
+    },
+    {
+      "km": 5.7,
+      "elev": 283
+    },
+    {
+      "km": 6.1,
+      "elev": 257
+    },
+    {
+      "km": 6.3,
+      "elev": 239
+    }
+  ]
+}

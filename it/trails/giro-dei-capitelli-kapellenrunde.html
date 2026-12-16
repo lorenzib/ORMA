@@ -59,11 +59,11 @@
   }, { once:true });
 </script>
 <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="/styles.css?v=20261210-1">
+<link rel="stylesheet" href="/styles.css?v=20261214-1">
 <link rel="stylesheet" href="/trail-mobile.css?v=20261201-1">
-<link rel="stylesheet" href="/trail-layout.css?v=20261210-2">
+<link rel="stylesheet" href="/trail-layout.css?v=20261214-1">
 <link rel="stylesheet" href="/pre-hike-readiness.css?v=20261208-2">
-<link rel="stylesheet" href="/trail-page.css?v=20261210-4">
+<link rel="stylesheet" href="/trail-page.css?v=20261214-1">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -119,7 +119,7 @@
     <a href="/it/browse-trails.html" class="active" data-i18n="account.nav.browse">Sentieri</a>
     <a href="/it/browse-trails.html#collections" data-i18n="account.nav.collections">Raccolte</a>
     <a href="/it/safety-guide.html" data-i18n="account.nav.safety">Sicurezza del cane</a>
-    <a href="/journal.html" data-i18n="account.nav.journal">Le mie passeggiate</a>
+    <a href="/journal.html" data-i18n="account.nav.journal">Diario</a>
     <button id="accountBtn" class="account-btn" data-i18n="nav.login">Accedi</button>
   </div>
 </div>
@@ -142,7 +142,7 @@
       <a id="tdHeroAllPhotos" class="td2-hero-allphotos" href="/it/trails/giro-dei-capitelli-kapellenrunde.html#td2PhotosCard" hidden></a>
     </div>
     <div class="td2-hero-in">
-      <a class="td2-back" id="tdBreadcrumb" href="/it/browse-trails.html" data-i18n="page.trail.trails">← Sentieri</a>
+      <a class="td2-back" id="tdBreadcrumb" href="/it/browse-trails.html" data-i18n="page.trail.trails">← Esplora</a>
       <div class="td2-hero-copy">
         <p id="tdSeasonStrip" class="td-season-strip" role="status" hidden></p>
         <div class="td2-tags">
@@ -302,31 +302,17 @@
         <div id="trailDetailMap"></div>
         <button id="mobileMapLoadBtn" type="button" class="mobile-map-load" data-i18n="page.trail.loadInteractiveMap">Carica la mappa interattiva</button>
         <p id="routeDataNotice" class="route-data-notice" hidden></p>
-        <button id="detailLayersBtn" type="button" class="map-btn map-btn--icon" aria-expanded="false" aria-label="Livelli" title="Livelli" data-i18n-aria-label="map.layers" data-i18n-title="map.layers"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></button>
-        <button id="nearbyMapBtn" type="button" class="map-nearby-btn" aria-pressed="false" hidden>Percorsi vicini</button>
-        <div id="detailLayersPanel" class="map-panel">
-          <button id="routesToggle" type="button" class="map-chip on" aria-pressed="true" data-i18n="chips.routes">Tracciati escursionistici</button>
-          <button id="fountainsToggle" type="button" class="map-chip on" aria-pressed="true" data-i18n="legend.water">Acqua potabile</button>
-          <button id="hutsToggle" type="button" class="map-chip on" aria-pressed="true" data-i18n="page.trail.hutsShelters">Rifugi e ripari</button>
-          <button id="foodToggle" type="button" class="map-chip" aria-pressed="false" data-i18n="page.trail.foodDrink">Cibo e bevande</button>
-          <button id="placesToggle" type="button" class="map-chip" aria-pressed="false" data-i18n="page.trail.pointsOfInterest">Punti di interesse</button>
-          <button id="liftsToggle" type="button" class="map-chip" aria-pressed="false" data-i18n="page.trail.liftStations">Stazioni degli impianti</button>
-          <button id="contoursToggle" type="button" class="map-chip" aria-pressed="false" hidden data-i18n="page.trail.contourLines">Curve di livello</button>
-          <button id="nearbyToggle" type="button" class="map-chip" aria-pressed="false" hidden data-i18n="trail.nearbyTitle">Sentieri vicini</button>
-        </div>
-        <button id="addReportBtn" type="button" class="map-hazard-report-btn">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18h2v-7h5l1 2h6V6h-5l-1-2H5z"/></svg>
-          <span data-i18n="page.trailReport.reportAHazard">Segnala un pericolo</span>
-        </button>
         <span id="tdLivePill" class="td-live-pill" hidden data-i18n="page.trail.youAreHereLive"><span class="dot"></span>Sei qui · in tempo reale</span>
-        <div id="mapNearestDirectionsPanel" class="map-nearest-directions-panel" hidden>
-          <p id="mapNearestDirectionsStatus" class="map-nearest-directions-status" role="status" aria-live="polite"></p>
-          <details id="mapNearestDirectionsStepsWrap" class="map-nearest-directions-steps" hidden><summary data-i18n="page.trail.routeSteps">Tappe del percorso</summary><ol id="mapNearestDirectionsSteps"></ol></details>
+        <!-- One column, top right: expand, then (added by the script) water, huts and food on or off, then the hazard flag. -->
+        <div id="mapTools" class="map-tools">
+          <button id="mapExpandBtn" type="button" class="map-expand-btn" aria-label="Ingrandisci la mappa" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Ingrandisci la mappa</span></button>
+          <button id="addReportBtn" type="button" class="map-hazard-report-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3v18h2v-7h5l1 2h6V6h-5l-1-2H5z"/></svg>
+            <span data-i18n="page.trailReport.reportAHazard">Segnala un pericolo</span>
+          </button>
         </div>
-        <button id="mapNearestDirectionsBtn" type="button" class="map-nearest-directions" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L9.6 14.4"/><path d="M22 2l-7.9 20-4.5-7.6L2 9.9 22 2z"/></svg><span data-i18n="page.trail.getDirectionsToTrail">Indicazioni per il sentiero</span></button>
-        <button id="mapExpandBtn" type="button" class="map-expand-btn" aria-label="Ingrandisci la mappa" aria-expanded="false" data-i18n-aria-label="page.index.expandMap"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg> <span data-i18n="page.index.expandMap">Ingrandisci la mappa</span></button>
         <div id="mobileMapHikeSlot" class="mobile-map-hike-slot" aria-label="Controlli dell’escursione" data-i18n-aria-label="page.trail.hikeControls"></div>
-        <!-- One grouped switch, bottom-left: base style + 3D toggle -->
+        <!-- Map type: shown on the full-screen map only, bottom left -->
         <div class="td-layer-switch" id="tdLayerSwitch" role="group" aria-label="Stile della mappa" data-i18n-aria-label="page.trail.mapStyle">
           <button type="button" data-maplayer="map" class="on" aria-pressed="true" data-i18n="browse.view.map">Mappa</button>
           <button type="button" data-maplayer="satellite" aria-pressed="false" data-i18n="page.trail.satellite">Satellite</button>
@@ -529,9 +515,9 @@
     <div>
       <div class="hp-footer-h">Le mie passeggiate</div>
       <div class="hp-footer-links">
-        <a href="/journal.html">Le mie passeggiate</a>
+        <a href="/journal.html">Diario</a>
         <a href="/saved.html">Sentieri salvati</a>
-        <a href="/downloads.html">Sentieri scaricati</a>
+        <a href="/downloads.html">Mappe offline</a>
         <a href="/walk.html">Registra una passeggiata</a>
       </div>
     </div>
@@ -558,9 +544,9 @@
   </div>
 </footer>
 
-<script src="/device-handoff.js?v=20261208-2"></script>
-<script src="/mobile-nav.js?v=20261210-2"></script>
-<script src="/i18n.js?v=20261210-2"></script>
+<script src="/device-handoff.js?v=20261214-1"></script>
+<script src="/mobile-nav.js?v=20261214-2"></script>
+<script src="/i18n.js?v=20261214-3"></script>
 <script src="/trail-layout.js?v=20261210-3"></script>
 <script>
   // Account services are useful after the page is interactive, but loading
@@ -651,6 +637,6 @@
 </script>
 <script src="/orma-icons.js?v=20261204-1" defer></script>
 <script src="/trail-card-visual.js?v=20260902-1" defer></script>
-<script src="/trail-app.bundle.js?v=20261210-4" defer></script>
+<script src="/trail-app.bundle.js?v=20261214-3" defer></script>
 </body>
 </html>

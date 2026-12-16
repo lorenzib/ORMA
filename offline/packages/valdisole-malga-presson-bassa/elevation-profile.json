@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-presson-bassa",
+  "distanceKm": 11.8,
+  "ascentM": 464,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 845
+    },
+    {
+      "km": 0.9,
+      "elev": 937
+    },
+    {
+      "km": 1.8,
+      "elev": 1007
+    },
+    {
+      "km": 2.7,
+      "elev": 1136
+    },
+    {
+      "km": 3.6,
+      "elev": 1223
+    },
+    {
+      "km": 4.5,
+      "elev": 1233
+    },
+    {
+      "km": 5.4,
+      "elev": 1284
+    },
+    {
+      "km": 5.8,
+      "elev": 1305
+    },
+    {
+      "km": 6.3,
+      "elev": 1288
+    },
+    {
+      "km": 7.2,
+      "elev": 1225
+    },
+    {
+      "km": 8.1,
+      "elev": 1225
+    },
+    {
+      "km": 9,
+      "elev": 1159
+    },
+    {
+      "km": 9.9,
+      "elev": 1036
+    },
+    {
+      "km": 10.8,
+      "elev": 940
+    },
+    {
+      "km": 11.7,
+      "elev": 853
+    },
+    {
+      "km": 11.8,
+      "elev": 845
+    }
+  ]
+}

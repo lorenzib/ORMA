@@ -1,0 +1,15 @@
+// lombardy-pian-della-palla-colle-di-zambla in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path H22 from Pian della Palla along across open slopes and pastures past Colle di Zambla, Passo della Crocetta and Calchera to Colle di Zambla, and back the same way": "il sentiero H22 dal Pian della Palla su pendii aperti e pascoli passando per Colle di Zambla, Passo della Crocetta e Calchera fino al Colle di Zambla, e ritorno per la stessa via",
+  "Waymarked path H22 from Pian della Palla along across open slopes and pastures past Colle di Zambla, Passo della Crocetta and Calchera to Colle di Zambla, and back the same way: 5.7 km there and back with 114 m of climb, about 1 h 45.": "Il sentiero H22 dal Pian della Palla su pendii aperti e pascoli passando per Colle di Zambla, Passo della Crocetta e Calchera fino al Colle di Zambla, e ritorno per la stessa via: 5,7 km andata e ritorno con 114 m di dislivello, circa 1 h 45.",
+  "Start at Pian della Palla: 2.9 km and about 62 m up to Colle di Zambla, then the same way back, about 1 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Pian della Palla: 2,9 km e circa 62 m di salita fino al Colle di Zambla, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Pian della Palla, Oltre il Colle, where waymarked path H22 starts": "Pian della Palla, Oltre il Colle, dove parte il sentiero H22",
+  "Route map of Colle di Zambla from Pian della Palla: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian della Palla al Colle di Zambla: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pian della Palla (Oltre il Colle), at about 1,262 m. The red and white signs for waymarked path H22 start here.": "Parti dal Pian della Palla (Oltre il Colle), a circa 1.262 m. Qui partono i segnavia bianco-rossi del sentiero H22.",
+  "Follow the signs for waymarked path H22 past Colle di Zambla, Passo della Crocetta and Calchera to Colle di Zambla. Come back the same way.": "Segui i segnavia del sentiero H22 passando per Colle di Zambla, Passo della Crocetta e Calchera fino al Colle di Zambla. Torna per la stessa via.",
+  "Waymarked path H22 signs at Pian della Palla; Colle di Zambla; Passo della Crocetta; Calchera; Colle di Zambla; back the same way.": "Segnavia del sentiero H22 al Pian della Palla; Colle di Zambla; Passo della Crocetta; Calchera; Colle di Zambla; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

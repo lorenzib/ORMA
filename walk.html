@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Record a walk | ORMA</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="favicon-32.png"><link rel="stylesheet" href="styles.css?v=20261210-2">
+<link rel="icon" href="favicon-32.png"><link rel="stylesheet" href="styles.css?v=20261214-1">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous"/>
@@ -59,6 +59,14 @@
      hidden here and there is no swipe-back, so "Not now" is the only exit. */
   .wr-gate-actions{display:flex;flex-direction:column;align-items:center;gap:10px;}
   .wr-gate-card .wr-gate-later{background:none;color:#DDE5D8;min-height:44px;box-sizing:border-box;padding:13px 18px;font-weight:700;}
+  /* Until a recording starts, a phone keeps the four tabs under the Record
+     screen, so there is always a way out (walk-page.js draws them). */
+  @media(max-width:700px){
+    body.wr-tabs .wr-shell{bottom:calc(61px + env(safe-area-inset-bottom,0px));}
+    body.wr-tabs .wr-controls{padding-bottom:14px;}
+    body.wr-tabs .wr-gate{bottom:calc(61px + env(safe-area-inset-bottom,0px));}
+  }
+  body:not(.wr-tabs) .wr-tabbar{display:none;}
   @media(max-width:430px){
     .wr-gps{max-width:calc(100% - 76px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
     .wr-gps--note{white-space:normal;overflow:visible;}
@@ -71,7 +79,7 @@
 <body>
 <div class="wr-shell">
   <div class="wr-top">
-    <a class="wr-back" href="browse-trails.html" id="wrBack" data-i18n="page.walk.back">&larr; Trails</a>
+    <a class="wr-back" href="./?view=explore" id="wrBack" data-i18n="page.walk.back">&larr; Back</a>
     <span class="wr-dog" id="wrDog" data-i18n="page.walk.recording">Recording</span>
   </div>
   <div class="wr-stats">
@@ -109,8 +117,8 @@
   </div>
 </div>
 
-<script src="i18n.js?v=20261210-2"></script>
-<script src="device-handoff.js?v=20261208-2"></script>
+<script src="i18n.js?v=20261214-3"></script>
+<script src="device-handoff.js?v=20261214-1"></script>
 <script type="module" src="firebase-init.js?v=20261209-1"></script>
 <script src="journal-store.js?v=20261201-53"></script>
 <script src="walk-recorder.js?v=20260815-4"></script>
@@ -120,5 +128,5 @@
 <script src="map-style.js?v=20261120-3"></script>
 <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js" integrity="sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" crossorigin="anonymous"></script>
 <script src="regions-config.js?v=20261125-4"></script>
-<script src="walk-page.js?v=20261202-1"></script>
+<script src="walk-page.js?v=20261214-2"></script>
 </body></html>
