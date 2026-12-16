@@ -299,7 +299,9 @@
       // 10 Dec): "67%", "Good with care", "for Rufus". The breakdown stays behind Why.
       const forWhom = view.dogName
         ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
-        : tr('recommendation.hero.forGuest', 'for a typical dog');
+        : '';
+      // A guest's card says no "for a typical dog" (owner, 16 Dec 2026): the
+      // line under the score, "Add your dog to sharpen this score", says it.
       // A guest's score is a typical dog's: the way to a personal one sits
       // right under it on phones, where the full card is far below (owner,
       // 16 Dec 2026). The same words and the same door as the card's own line.
@@ -312,7 +314,7 @@
         (Number.isFinite(view.score)
           ? `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> ` +
             `<span class="td2-verdict-mid"><span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
-            `<span class="td2-verdict-text">${esc(forWhom)}</span></span> `
+            (forWhom ? `<span class="td2-verdict-text">${esc(forWhom)}</span>` : '') + `</span> `
           : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
         `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>` +
         (Number.isFinite(view.score) ? heroAddDog : '');

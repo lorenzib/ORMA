@@ -169,7 +169,9 @@ describe('UX-04 canonical recommendation journey', () => {
     // A score card, as the wide-screen sidebar shows it (owner, 10 Dec).
     expect(heroVerdict.querySelector('.td2-verdict-score').textContent).toMatch(/^\d+%$/);
     expect(heroVerdict.querySelector('.td2-verdict-pill').textContent).toBe('Good with care');
-    expect(heroVerdict.querySelector('.td2-verdict-text').textContent).toBe('for a typical dog');
+    // No "for a typical dog" for a guest (owner, 16 Dec): the line below says it.
+    expect(heroVerdict.querySelector('.td2-verdict-text')).toBeNull();
+    expect(heroVerdict.textContent).not.toContain('typical dog');
     expect(heroVerdict.querySelector('a.td2-verdict-why').getAttribute('href')).toBe('#recommendationDecision');
     // A guest gets the way to a personal score right under it (owner, 16 Dec):
     // the last thing in the card, so it takes a line of its own on phones.
@@ -191,7 +193,7 @@ describe('the score card at the top of a phone: add your dog, white Directions (
   });
 
   test('on phones the line sits under the verdict, full width', () => {
-    expect(css).toContain('>#heroVerdict:not([hidden]):has(> .td2-verdict-add){flex-wrap:wrap;row-gap:4px;}');
+    expect(css).toContain('>#heroVerdict:not([hidden]):has(> .td2-verdict-add){flex-wrap:wrap;row-gap:9px;padding-top:12px;padding-bottom:12px;}');
     expect(css).toContain('#heroVerdict .td2-verdict-add{flex:1 0 100%;');
   });
 
