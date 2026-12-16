@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-20039",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 336,
+    "highestPointM": 2217,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 44.87389,
+    "lng": 6.775988,
+    "label": "The roadside car park below the hamlets of Le Bourget and Cabot, Cervières, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3 km of the walk, out and back, is a mountain path (T2) up to 2,200 m: turn back in thunderstorms or mist.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The col is on the Italian border: stay on the path and don’t carry on down the far side.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col de Chabaud from Le Bourget, Cervières": "Col de Chabaud da Le Bourget, Cervières",
+    "The roadside car park below the hamlets of Le Bourget and Cabot, Cervières, the published start": "Il parcheggio a bordo strada sotto le frazioni di Le Bourget e Cabot, Cervières, la partenza ufficiale",
+    "About 3 km of the walk, out and back, is a mountain path (T2) up to 2,200 m: turn back in thunderstorms or mist.": "Circa 3 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2) fino a 2.200 m: torna indietro in caso di temporale o nebbia.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "The col is on the Italian border: stay on the path and don’t carry on down the far side.": "Il colle è sul confine italiano: resta sul sentiero e non scendere dall’altro versante."
+  }
+}

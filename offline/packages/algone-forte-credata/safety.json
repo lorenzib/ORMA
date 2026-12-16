@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "algone-forte-credata",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 295,
+    "highestPointM": 1063,
+    "expectedDuration": "1 h",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.078598,
+    "lng": 10.812301,
+    "label": "The lay-by at the forest-road junction in the Val d’Algone, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest road is open to forestry vehicles: keep your dog close if one comes.",
+    "The fort is an old ruin: keep your dog away from its walls.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forte Credata in the Val d’Algone": "Al Forte Credata in Val d’Algone",
+    "The lay-by at the forest-road junction in the Val d’Algone, the published start": "Lo slargo al bivio della strada forestale in Val d’Algone, la partenza ufficiale",
+    "The forest road is open to forestry vehicles: keep your dog close if one comes.": "La strada forestale è percorsa dai mezzi forestali: se ne arriva uno tieni il cane vicino.",
+    "The fort is an old ruin: keep your dog away from its walls.": "Il forte è un vecchio rudere: tieni il cane lontano dai suoi muri."
+  }
+}

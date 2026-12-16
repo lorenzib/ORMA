@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-bortolotti-baita-nedulo",
+  "distanceKm": 9.1,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1148
+    },
+    {
+      "km": 0.7,
+      "elev": 1205
+    },
+    {
+      "km": 1.4,
+      "elev": 1218
+    },
+    {
+      "km": 2.1,
+      "elev": 1264
+    },
+    {
+      "km": 2.8,
+      "elev": 1287
+    },
+    {
+      "km": 3.5,
+      "elev": 1352
+    },
+    {
+      "km": 4.2,
+      "elev": 1422
+    },
+    {
+      "km": 4.5,
+      "elev": 1472
+    },
+    {
+      "km": 4.8,
+      "elev": 1437
+    },
+    {
+      "km": 5.5,
+      "elev": 1373
+    },
+    {
+      "km": 6.2,
+      "elev": 1288
+    },
+    {
+      "km": 6.9,
+      "elev": 1258
+    },
+    {
+      "km": 7.6,
+      "elev": 1214
+    },
+    {
+      "km": 8.3,
+      "elev": 1199
+    },
+    {
+      "km": 9,
+      "elev": 1172
+    },
+    {
+      "km": 9.1,
+      "elev": 1148
+    }
+  ]
+}
