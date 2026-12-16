@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-vaie-chiesa-di-san-rocco",
   "name": "Chiesa di San Rocco from Vaie",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:03.810Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:49:18.774Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 348640,
@@ -217,7 +217,7 @@
       "label": "Chiesa di San Rocco from Vaie routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81523,
-      "sha256": "925f90f966fb084ab572d5a35e42249b008a4f890fe1504479735b2c3c04690d"
+      "sha256": "2139fe5c04b6216f15c8b5f29eca7a0e860077697243bc5a0134f7e001f83865"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa di San Rocco from Vaie safety information",
       "url": "safety.json",
       "bytes": 1626,
-      "sha256": "6252518d4e102b86b0e3b56b9f414f5068fb03db2d0653ef616b177f9bf8ee4a"
+      "sha256": "b2ccb3f18ccd3b31e3ee4f520b7553e64efc9a4db26fba68c8669075edbcbe72"
     }
   ]
 }

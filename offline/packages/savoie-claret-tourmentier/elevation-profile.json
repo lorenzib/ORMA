@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-claret-tourmentier",
+  "distanceKm": 4.6,
+  "ascentM": 446,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 824
+    },
+    {
+      "km": 0.4,
+      "elev": 888
+    },
+    {
+      "km": 0.7,
+      "elev": 970
+    },
+    {
+      "km": 1,
+      "elev": 1063
+    },
+    {
+      "km": 1.4,
+      "elev": 1171
+    },
+    {
+      "km": 1.7,
+      "elev": 1217
+    },
+    {
+      "km": 2,
+      "elev": 1278
+    },
+    {
+      "km": 2.1,
+      "elev": 1270
+    },
+    {
+      "km": 2.4,
+      "elev": 1271
+    },
+    {
+      "km": 2.8,
+      "elev": 1227
+    },
+    {
+      "km": 3.1,
+      "elev": 1172
+    },
+    {
+      "km": 3.5,
+      "elev": 1080
+    },
+    {
+      "km": 3.8,
+      "elev": 985
+    },
+    {
+      "km": 4.2,
+      "elev": 906
+    },
+    {
+      "km": 4.5,
+      "elev": 827
+    },
+    {
+      "km": 4.6,
+      "elev": 824
+    }
+  ]
+}

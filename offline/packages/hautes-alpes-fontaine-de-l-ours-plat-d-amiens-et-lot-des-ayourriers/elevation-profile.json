@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-fontaine-de-l-ours-plat-d-amiens-et-lot-des-ayourriers",
+  "distanceKm": 8.1,
+  "ascentM": 509,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1578
+    },
+    {
+      "km": 0.6,
+      "elev": 1667
+    },
+    {
+      "km": 1.2,
+      "elev": 1719
+    },
+    {
+      "km": 1.9,
+      "elev": 1815
+    },
+    {
+      "km": 2.5,
+      "elev": 1875
+    },
+    {
+      "km": 3.1,
+      "elev": 1945
+    },
+    {
+      "km": 3.7,
+      "elev": 2033
+    },
+    {
+      "km": 4.1,
+      "elev": 2079
+    },
+    {
+      "km": 4.2,
+      "elev": 2076
+    },
+    {
+      "km": 4.9,
+      "elev": 1974
+    },
+    {
+      "km": 5.5,
+      "elev": 1887
+    },
+    {
+      "km": 6.1,
+      "elev": 1833
+    },
+    {
+      "km": 6.7,
+      "elev": 1733
+    },
+    {
+      "km": 7.3,
+      "elev": 1683
+    },
+    {
+      "km": 8,
+      "elev": 1618
+    },
+    {
+      "km": 8.1,
+      "elev": 1578
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-rebrun-combe-chauvet",
+  "distanceKm": 3,
+  "ascentM": 88,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1957
+    },
+    {
+      "km": 0.2,
+      "elev": 1980
+    },
+    {
+      "km": 0.5,
+      "elev": 1992
+    },
+    {
+      "km": 0.7,
+      "elev": 2011
+    },
+    {
+      "km": 1,
+      "elev": 2015
+    },
+    {
+      "km": 1.2,
+      "elev": 2021
+    },
+    {
+      "km": 1.4,
+      "elev": 2036
+    },
+    {
+      "km": 1.5,
+      "elev": 2039
+    },
+    {
+      "km": 1.6,
+      "elev": 2036
+    },
+    {
+      "km": 1.9,
+      "elev": 2021
+    },
+    {
+      "km": 2.1,
+      "elev": 2015
+    },
+    {
+      "km": 2.3,
+      "elev": 2012
+    },
+    {
+      "km": 2.6,
+      "elev": 1993
+    },
+    {
+      "km": 2.8,
+      "elev": 1982
+    },
+    {
+      "km": 3,
+      "elev": 1963
+    }
+  ]
+}

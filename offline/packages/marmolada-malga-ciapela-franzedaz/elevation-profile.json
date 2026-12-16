@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marmolada-malga-ciapela-franzedaz",
+  "distanceKm": 6.9,
+  "ascentM": 560,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1464
+    },
+    {
+      "km": 0.5,
+      "elev": 1545
+    },
+    {
+      "km": 1.1,
+      "elev": 1567
+    },
+    {
+      "km": 1.7,
+      "elev": 1668
+    },
+    {
+      "km": 2.1,
+      "elev": 1793
+    },
+    {
+      "km": 2.6,
+      "elev": 1887
+    },
+    {
+      "km": 3.1,
+      "elev": 1993
+    },
+    {
+      "km": 3.2,
+      "elev": 2022
+    },
+    {
+      "km": 3.6,
+      "elev": 1997
+    },
+    {
+      "km": 4.1,
+      "elev": 1928
+    },
+    {
+      "km": 4.7,
+      "elev": 1772
+    },
+    {
+      "km": 5.2,
+      "elev": 1668
+    },
+    {
+      "km": 5.7,
+      "elev": 1590
+    },
+    {
+      "km": 6.2,
+      "elev": 1531
+    },
+    {
+      "km": 6.7,
+      "elev": 1488
+    },
+    {
+      "km": 6.9,
+      "elev": 1464
+    }
+  ]
+}

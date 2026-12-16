@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-freydieres-la-pliou-pre-raymond",
+  "distanceKm": 2.9,
+  "ascentM": 216,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1148
+    },
+    {
+      "km": 0.2,
+      "elev": 1167
+    },
+    {
+      "km": 0.4,
+      "elev": 1200
+    },
+    {
+      "km": 0.7,
+      "elev": 1235
+    },
+    {
+      "km": 0.9,
+      "elev": 1282
+    },
+    {
+      "km": 1.1,
+      "elev": 1328
+    },
+    {
+      "km": 1.4,
+      "elev": 1357
+    },
+    {
+      "km": 1.5,
+      "elev": 1369
+    },
+    {
+      "km": 1.6,
+      "elev": 1357
+    },
+    {
+      "km": 1.8,
+      "elev": 1335
+    },
+    {
+      "km": 2,
+      "elev": 1297
+    },
+    {
+      "km": 2.2,
+      "elev": 1245
+    },
+    {
+      "km": 2.4,
+      "elev": 1213
+    },
+    {
+      "km": 2.6,
+      "elev": 1175
+    },
+    {
+      "km": 2.9,
+      "elev": 1153
+    }
+  ]
+}

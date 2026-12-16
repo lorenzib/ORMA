@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-novazza-rifugio-gianpace",
+  "distanceKm": 7,
+  "ascentM": 485,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 862
+    },
+    {
+      "km": 0.6,
+      "elev": 1033
+    },
+    {
+      "km": 1.1,
+      "elev": 1083
+    },
+    {
+      "km": 1.6,
+      "elev": 1077
+    },
+    {
+      "km": 2.1,
+      "elev": 1120
+    },
+    {
+      "km": 2.7,
+      "elev": 1210
+    },
+    {
+      "km": 3.2,
+      "elev": 1306
+    },
+    {
+      "km": 3.3,
+      "elev": 1344
+    },
+    {
+      "km": 3.6,
+      "elev": 1313
+    },
+    {
+      "km": 4.2,
+      "elev": 1245
+    },
+    {
+      "km": 4.7,
+      "elev": 1159
+    },
+    {
+      "km": 5.2,
+      "elev": 1123
+    },
+    {
+      "km": 5.8,
+      "elev": 1038
+    },
+    {
+      "km": 6.3,
+      "elev": 1048
+    },
+    {
+      "km": 6.9,
+      "elev": 906
+    },
+    {
+      "km": 7,
+      "elev": 862
+    }
+  ]
+}

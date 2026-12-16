@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-de-la-tour-saumane",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 10.8,
+    "ascentM": 383,
+    "highestPointM": 1246,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 22
+  },
+  "trailhead": {
+    "lat": 44.090039,
+    "lng": 5.690905,
+    "label": "The Place de la Mairie in Saumane (Saumane), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "Shade is patchy on these open tracks: on warm days go early and carry water for your dog.",
+    "The last stretch back into Saumane is on the Chemin des Chaumettes, a road with traffic: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round-the-commune loop from Saumane": "Anello del giro del comune da Saumane",
+    "The Place de la Mairie in Saumane (Saumane), the published start": "La Place de la Mairie di Saumane (Saumane), la partenza ufficiale",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "Shade is patchy on these open tracks: on warm days go early and carry water for your dog.": "Su queste piste aperte l’ombra è scarsa: nei giorni caldi parti presto e porta acqua per il cane.",
+    "The last stretch back into Saumane is on the Chemin des Chaumettes, a road with traffic: keep your dog on a lead there.": "L’ultimo tratto verso Saumane è sul Chemin des Chaumettes, una strada con traffico: lì tieni il cane al guinzaglio."
+  }
+}

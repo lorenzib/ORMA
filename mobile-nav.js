@@ -1316,3 +1316,42 @@
   });
 })();
 
+
+// Bottom panels on a phone show a small handle bar. Pulling the top of the
+// panel down by more than 70 px closes it; a shorter pull springs back.
+// Only below 700 px, where the panels rise from the bottom.
+(function () {
+  'use strict';
+  window.OrmaSheetPull = function (panel, close) {
+    if (!panel || typeof close !== 'function' || panel.dataset.sheetPull === 'on') return;
+    panel.dataset.sheetPull = 'on';
+    var startY = null, dy = 0;
+    var phone = function () { return !window.matchMedia || window.matchMedia('(max-width:700px)').matches; };
+    var reset = function (animate) {
+      panel.style.transition = animate ? 'transform .18s ease' : '';
+      panel.style.transform = '';
+      if (animate) setTimeout(function () { panel.style.transition = ''; }, 200);
+    };
+    panel.addEventListener('touchstart', function (e) {
+      startY = null; dy = 0;
+      if (!phone() || !e.touches || e.touches.length !== 1) return;
+      var y = e.touches[0].clientY;
+      if (y - panel.getBoundingClientRect().top > 56 || panel.scrollTop > 0) return;
+      startY = y;
+    }, { passive: true });
+    panel.addEventListener('touchmove', function (e) {
+      if (startY === null) return;
+      dy = Math.max(0, e.touches[0].clientY - startY);
+      panel.style.transition = 'none';
+      panel.style.transform = dy ? 'translateY(' + dy + 'px)' : '';
+    }, { passive: true });
+    var end = function () {
+      if (startY === null) return;
+      var far = dy > 70;
+      startY = null; dy = 0;
+      if (far) { reset(false); close(); } else reset(true);
+    };
+    panel.addEventListener('touchend', end);
+    panel.addEventListener('touchcancel', function () { if (startY !== null) { startY = null; dy = 0; reset(true); } });
+  };
+})();

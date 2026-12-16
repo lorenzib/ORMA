@@ -1,0 +1,18 @@
+// pieve-di-cadore-cai-bl254-forcella-antracisa in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 254 from Nebbiù, Chiesa Vecchia in the Cadore, up through the woods, past Salto del Mus, to Forcella Antracisa, and back the same way": "il sentiero CAI 254 da Nebbiù, Chiesa Vecchia in Cadore, su nel bosco, oltre Salto del Mus, fino alla Forcella Antracisa, e ritorno per la stessa via",
+  "CAI path 254 from Nebbiù, Chiesa Vecchia through the woods, past Salto del Mus, to Forcella Antracisa at about 1,700 m: 5.4 km there and back with 705 m of climb, about 4 h 25.": "Il sentiero CAI 254 da Nebbiù, Chiesa Vecchia nel bosco, oltre Salto del Mus, fino alla Forcella Antracisa a circa 1.700 m: 5,4 km andata e ritorno con 705 m di dislivello, circa 4 h 25.",
+  "Start at Nebbiù, Chiesa Vecchia: 2.7 km and about 705 m of climbing to Forcella Antracisa, then the same way back, about 4 h 25 in all, measured by ORMA.": "Parti da Nebbiù, Chiesa Vecchia: 2,7 km e circa 705 m di salita fino alla Forcella Antracisa, poi ritorno per la stessa via, circa 4 h 25 in tutto, misurate da ORMA.",
+  "About 5.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 5,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 792 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 792 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
+  "The car park at Nebbiù, Chiesa Vecchia": "Il parcheggio di Nebbiù, Chiesa Vecchia",
+  "Route map of Forcella Antracisa from Nebbiù, Chiesa Vecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella Antracisa da Nebbiù, Chiesa Vecchia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at the car park at Nebbiù, Chiesa Vecchia (about 995 m), where CAI path 254 begins.": "Parti dal parcheggio di Nebbiù, Chiesa Vecchia (circa 995 m), dove inizia il sentiero CAI 254.",
+  "Follow the red and white signs for CAI path 254 towards Forcella Antracisa. On the way the path passes Salto del Mus after about 0.9 km. It reaches Forcella Antracisa (about 1,700 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 254 in direzione della Forcella Antracisa. Lungo il percorso il sentiero passa per Salto del Mus dopo circa 0,9 km. Arriva alla Forcella Antracisa (circa 1.700 m) dopo 2,7 km. Torna per la stessa via.",
+  "CAI 254 signs from Nebbiù, Chiesa Vecchia; past Salto del Mus; on to Forcella Antracisa; back the same way.": "Segnavia CAI 254 da Nebbiù, Chiesa Vecchia; oltre Salto del Mus; fino alla Forcella Antracisa; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

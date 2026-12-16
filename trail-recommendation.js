@@ -236,6 +236,13 @@
     // Dog-side gaps are the one thing the reader can fix right now, the
     // card face turns them into a profile CTA instead of a caveat.
     const canOpenWizard = !!(window.DoloPawsWizard && typeof window.DoloPawsWizard.open === 'function');
+    // A dog added with the quick form has a name, size, age and perhaps a
+    // health tick, but no breed or chosen fitness. Once its person is logged
+    // in, the page asks for the rest (owner, 16 Dec 2026): the fuller profile
+    // is where breed, fitness and health are set, and each sharpens the score.
+    const signedIn = !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
+    const tellMore = !!(signedIn && view.dogName && profile && !String(profile.breed || '').trim());
+    const tellMoreText = esc(tr('recommendation.gap.tellMore', 'Tell us more about {name} to sharpen this score →', { name:view.dogName || '' }));
     const gapCta = !view.dogName
       ? (canOpenWizard
         ? `<p class="recommendation-gaps"><button type="button" class="recommendation-add-dog" data-add-dog>${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</button></p>`
@@ -245,7 +252,9 @@
             name:view.dogName,
             fields:friendlyList(view.dogGapFields),
           }))}</a></p>`
-        : '';
+        : tellMore
+          ? `<p class="recommendation-gaps"><a href="account.html">${tellMoreText}</a></p>`
+          : '';
 
     const thisRender = { score:view.score, forName:view.breakdownFor };
     pendingCallout = api.firstRunCallout(previousRender, thisRender, window.t);
@@ -299,14 +308,26 @@
       // 10 Dec): "67%", "Good with care", "for Rufus". The breakdown stays behind Why.
       const forWhom = view.dogName
         ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
-        : tr('recommendation.hero.forGuest', 'for a typical dog');
+        : '';
+      // A guest's card says no "for a typical dog" (owner, 16 Dec 2026): the
+      // line under the score, "Add your dog to sharpen this score", says it.
+      // A guest's score is a typical dog's: the way to a personal one sits
+      // right under it on phones, where the full card is far below (owner,
+      // 16 Dec 2026). The same words and the same door as the card's own line.
+      const addDogText = esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'));
+      const heroAddDog = view.dogName
+        ? (tellMore ? ` <a class="td2-verdict-add" href="account.html">${tellMoreText}</a>` : '')
+        : canOpenWizard
+          ? ` <button type="button" class="td2-verdict-add" data-add-dog>${addDogText}</button>`
+          : ` <a class="td2-verdict-add" href="${esc(guestWizardHref())}">${addDogText}</a>`;
       hero.innerHTML =
         (Number.isFinite(view.score)
           ? `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> ` +
             `<span class="td2-verdict-mid"><span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
-            `<span class="td2-verdict-text">${esc(forWhom)}</span></span> `
+            (forWhom ? `<span class="td2-verdict-text">${esc(forWhom)}</span>` : '') + `</span> `
           : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
-        `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
+        `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>` +
+        (Number.isFinite(view.score) ? heroAddDog : '');
       hero.dataset.scored = 'true';
       hero.hidden = false;
     }
@@ -412,14 +433,15 @@
     if(!profile) profile = guestProfile();
     renderDecision(trail, profile);
     const add = document.getElementById('recommendationDecision');
-    const trigger = add && add.querySelector('[data-add-dog]');
-    if(trigger){
-      // Opened in place, and told to come back here rather than to a payoff
-      // screen listing other trails.
-      trigger.addEventListener('click', () => {
+    // Opened in place, and told to come back here rather than to a payoff
+    // screen listing other trails. The card's line and the one under the
+    // score at the top of a phone are both redrawn with each render.
+    [add, document.getElementById('heroVerdict')].forEach(host => {
+      const trigger = host && host.querySelector('[data-add-dog]');
+      if(trigger) trigger.addEventListener('click', () => {
         window.DoloPawsWizard.open(null, { returnToPage:true });
       });
-    }
+    });
     if(pendingCallout){
       // A visible change, once, so the reader sees the score move rather than
       // finding a different number where the old one was.

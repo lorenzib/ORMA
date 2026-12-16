@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Passo dei Tre Faggi: 4.3 km and about 400 m up past the Poggio Palaio to the 253 junction, then the same way back, about 3 h 45 in all, measured by ORMA.": "Parti dal Passo dei Tre Faggi: 4,3 km e circa 400 m di salita oltre il Poggio Palaio fino al bivio con il 253, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "The start is on the SP4 at the pass: keep your dog on a short lead at the road": "La partenza è sulla SP4 al passo: alla strada tieni il cane al guinzaglio corto",
-  "Track and mountain path": "Carrareccia e sentiero di montagna",
+  "Track and mountain path": "Pista e sentiero di montagna",
   "The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts": "Il Passo dei Tre Faggi sulla SP4 tra Corniolo e Campigna, dove parte il sentiero 289 del Parco",
   "Route map of From the Passo dei Tre Faggi up park path 289 past Secchiete to the Poggio Palaio: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo dei Tre Faggi al Poggio Palaio, sentiero 289: il tracciato e la salita, disegnati da ORMA",
   "Partly in the woods; open by the old farmsteads.": "In parte nel bosco; scoperto presso i vecchi poderi.",

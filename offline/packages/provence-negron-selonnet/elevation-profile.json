@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-negron-selonnet",
+  "distanceKm": 7.1,
+  "ascentM": 136,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1602
+    },
+    {
+      "km": 0.6,
+      "elev": 1596
+    },
+    {
+      "km": 1.1,
+      "elev": 1607
+    },
+    {
+      "km": 1.6,
+      "elev": 1606
+    },
+    {
+      "km": 2.2,
+      "elev": 1645
+    },
+    {
+      "km": 2.7,
+      "elev": 1665
+    },
+    {
+      "km": 3.1,
+      "elev": 1690
+    },
+    {
+      "km": 3.2,
+      "elev": 1682
+    },
+    {
+      "km": 3.7,
+      "elev": 1671
+    },
+    {
+      "km": 4.2,
+      "elev": 1673
+    },
+    {
+      "km": 4.8,
+      "elev": 1652
+    },
+    {
+      "km": 5.3,
+      "elev": 1626
+    },
+    {
+      "km": 5.9,
+      "elev": 1610
+    },
+    {
+      "km": 6.4,
+      "elev": 1586
+    },
+    {
+      "km": 6.9,
+      "elev": 1609
+    },
+    {
+      "km": 7.1,
+      "elev": 1602
+    }
+  ]
+}

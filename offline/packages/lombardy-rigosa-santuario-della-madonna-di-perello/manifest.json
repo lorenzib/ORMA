@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-rigosa-santuario-della-madonna-di-perello",
   "name": "Santuario della Madonna di Perello from Rigosa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:30.571Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:09:36.857Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 606038,
+  "packageBytes": 605939,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78655,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2250,
-    "edgeCount": 2231,
+    "nodeCount": 2248,
+    "edgeCount": 2229,
     "trailNodeCount": 231,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Santuario della Madonna di Perello from Rigosa routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 108054,
-      "sha256": "f3f4b83233c55ce21fb1d356814b3879b600b85b52d693b2002925404be7a258"
+      "bytes": 107955,
+      "sha256": "829ca2d6478829ff20888a27d9bf1fa59f7943578848dd4de99c4af99393f9a8"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Santuario della Madonna di Perello from Rigosa safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "3e7658e9ca5e2a4ac1a184a97d304cc7f33af29af874a54b3bce8c0515e48dac"
+      "sha256": "4c8b6642acaa368e8a0ae1e5669b2f2856e519426ed02a7c698fa345fa0ad6e4"
     }
   ]
 }

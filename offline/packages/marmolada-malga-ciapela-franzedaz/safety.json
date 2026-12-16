@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marmolada-malga-ciapela-franzedaz",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 560,
+    "highestPointM": 2022,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.425245,
+    "lng": 11.903951,
+    "label": "Malga Ciapela (about 1,455 m), where CAI path 689 starts, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4258456,
+      "lng": 11.9045907,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4262814,
+      "lng": 11.9049638,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4262538,
+      "lng": 11.9039152,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4254904,
+      "lng": 11.9047571,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.4 km is mountain path (T2 on OSM), a steady climb of about 550 m: wear proper boots and keep your dog close on the way down.",
+    "The forest road is used by farm and forestry vehicles: keep your dog close when one passes.",
+    "Cows may graze at Franzedaz in summer: keep your dog on the lead and give the herd room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Ciapela to the Franzedaz pasture (CAI 689)": "Da Malga Ciapela a Franzedaz (CAI 689)",
+    "Malga Ciapela (about 1,455 m), where CAI path 689 starts, the published start": "Malga Ciapela (circa 1.455 m), dove inizia il sentiero CAI 689, la partenza indicata",
+    "About 4.4 km is mountain path (T2 on OSM), a steady climb of about 550 m: wear proper boots and keep your dog close on the way down.": "Circa 4,4 km sono sentiero di montagna (T2 su OSM), una salita costante di circa 550 m: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "The forest road is used by farm and forestry vehicles: keep your dog close when one passes.": "La pista forestale è percorsa da mezzi agricoli e forestali: tieni il cane vicino quando ne passa uno.",
+    "Cows may graze at Franzedaz in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche possono pascolare a Franzedaz: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

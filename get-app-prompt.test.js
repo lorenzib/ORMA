@@ -40,10 +40,13 @@ describe('get the app, on a computer', () => {
     expect(css).toMatch(/@media \(min-width:701px\)\{\s*html:not\(\.orma-app\) #returningCustomerHomepage #liGetAppBtn\{display:inline-flex;/);
   });
 
-  test('with no store address the panel sends people to the phone website and shows no store button', () => {
+  test('with no store address the panel says the app is coming soon and shows no store button', () => {
     const panel = panelFor('');
     expect(document.getElementById('liGetAppLabel').textContent).toBe('Record in the app');
-    expect(panel.textContent).toContain('Open app-orma.com on your phone and add ORMA to your home screen.');
+    expect(panel.textContent).toContain('Recording is in the ORMA app');
+    expect(panel.textContent).toContain('The ORMA app is coming to the App Store soon.');
+    // The phone website does not record any more (owner, 16 Dec 2026).
+    expect(panel.textContent).not.toContain('app-orma.com');
     expect(panel.querySelector('a')).toBeNull();
   });
 
@@ -56,7 +59,7 @@ describe('get the app, on a computer', () => {
 
   test('every sentence has Italian', () => {
     const it = read('i18n-phrases-it.js');
-    for(const text of ['Record in the app', 'On your phone', 'Record your walks with ORMA on your phone', 'Download on the App Store']){
+    for(const text of ['Record in the app', 'In the ORMA app', 'Recording is in the ORMA app', 'The ORMA app is coming to the App Store soon.', 'Download on the App Store']){
       expect(it).toContain(`"${text}":`);
     }
   });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chemin-de-la-chapelle-gassin",
+  "distanceKm": 3.9,
+  "ascentM": 117,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 143
+    },
+    {
+      "km": 0.3,
+      "elev": 91
+    },
+    {
+      "km": 0.6,
+      "elev": 86
+    },
+    {
+      "km": 0.9,
+      "elev": 71
+    },
+    {
+      "km": 1.2,
+      "elev": 62
+    },
+    {
+      "km": 1.5,
+      "elev": 89
+    },
+    {
+      "km": 1.8,
+      "elev": 116
+    },
+    {
+      "km": 2.1,
+      "elev": 111
+    },
+    {
+      "km": 2.3,
+      "elev": 126
+    },
+    {
+      "km": 2.6,
+      "elev": 135
+    },
+    {
+      "km": 2.9,
+      "elev": 160
+    },
+    {
+      "km": 3.2,
+      "elev": 176
+    },
+    {
+      "km": 3.3,
+      "elev": 177
+    },
+    {
+      "km": 3.5,
+      "elev": 162
+    },
+    {
+      "km": 3.8,
+      "elev": 146
+    },
+    {
+      "km": 3.9,
+      "elev": 141
+    }
+  ]
+}

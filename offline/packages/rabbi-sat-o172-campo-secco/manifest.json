@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "rabbi-sat-o172-campo-secco",
   "name": "Campo Secco from Parcheggio Fontanon",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:51:13.139Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:12:12.172Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 252460,
@@ -217,7 +217,7 @@
       "label": "Campo Secco from Parcheggio Fontanon routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 38086,
-      "sha256": "93ce2ebf8cb27953de0805ca06d9c65bd699cdde0c16e7326adcd5e2954fc10a"
+      "sha256": "4a19aa49360ced6f5f1e7743b1a974ce45a32b2f706370c1fcb5ebb75a8f44ff"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Campo Secco from Parcheggio Fontanon stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 986,
-      "sha256": "3bcbbf3064d27aece8ed5c6c4cadca1aeb10a6640bf9d9646bf98ea0fe18483a"
+      "sha256": "a1d215016c8b9c50dcbb11d3ae251981d7808129d6418d4115a3e49eab8bfeba"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Campo Secco from Parcheggio Fontanon safety information",
       "url": "safety.json",
       "bytes": 2662,
-      "sha256": "f901cc61b11047620af722e65206fe0007f86fc96d49fabc9a531c1c5ccdcb39"
+      "sha256": "3ff746d2f74d5dafd2f249f9f08953c155e5f5f4c6426480f81193a771e31bbf"
     }
   ]
 }

@@ -21,7 +21,7 @@ const json = file => JSON.parse(read(file));
 describe('walks removed from ORMA stay removed', () => {
   test('the list names the walks the owner removed', () => {
     expect(REMOVED_TRAILS.map(trail => trail.name).sort())
-      .toEqual(['Alpage de Commune', 'Chalets de Salvadon', 'GEOWeg - Sentiero GEOlogico', 'Geotrail Bula / Pufels / Bulla', 'Giro del Zimon', 'Herrnsteig', 'Kofelrunde', 'Le tour de l\'Armélaz', 'Pognana Lario sculpture walk', 'Rundweg Rotwand', 'Rundweg Schmieden', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Rundweg Ölberg', 'Sentier du Four', 'Sentier pédestre des Graniteurs', 'Sentiero Alpago Natura', 'Timpfler Rundweg', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
+      .toEqual(['Albino to Forcella di Pradalunga', 'Alpage de Commune', 'Brèida from San Gregorio', 'Chalets de Salvadon', 'Colle Matteo from Case Roccreus', 'Colle del Besso from Prese Damon', 'Costa di Serina to Passo Barbata', 'Fraschei from Case d\'Aggiorgio', 'GEOWeg - Sentiero GEOlogico', 'Geotrail Bula / Pufels / Bulla', 'Giro del Zimon', 'Herrnsteig', 'Kofelrunde', 'Lago Moro from Rovera', 'Le tour de l\'Armélaz', 'Madonna del Balmone from Cadiano', 'Miniere del Paglio from Casette', 'Monte Corno from Entracque', 'Pian Gelassa from Essimonte Piccolo', 'Pilone Arnostia from Tetto San Giovanni', 'Pognana Lario sculpture walk', 'Refuge du Tourond from Les Fermonds', 'Rifugio Monte Vaccaro from Colderöl', 'Rundweg Rotwand', 'Rundweg Schmieden', 'Rundweg Schwarzegg - Sentiero circolare Dosso Nero', 'Rundweg Ölberg', 'San Grato from Champoluc', 'Santuario de Notre Dame de Bon Secours from Mandrou', 'Santuario di Santa Rita from Brunate', 'Sentier du Four', 'Sentier pédestre des Graniteurs', 'Sentiero Alpago Natura', 'Sentiero dei ciclamini', 'Super Collet from Pré Rond', 'Superga from San Mauro Torinese', 'Timpfler Rundweg', 'Waltner Rundweg - 12 - Sentiero circolare di Valtina - 12']);
   });
 
   const catalogue = loadProductionTrails(ROOT);
@@ -58,7 +58,9 @@ describe('walks removed from ORMA stay removed', () => {
         expect(fs.existsSync(path.join(ROOT, 'trails', `${trail.slug}.html`))).toBe(false);
       }
       expect(json('data/regions-manifest.json').trailSlug[trail.id]).toBeUndefined();
-      expect(read('sitemap.xml')).not.toContain(`/${trail.slug}`);
+      // Match the whole page name: a removed slug can be the start of a live walk's own slug
+      // (sentiero-dei-ciclamini, which now opens sentiero-dei-ciclamini-macra).
+      expect(read('sitemap.xml')).not.toContain(`/${trail.slug}.html`);
     });
 
     test('is in no backoffice state that could queue it again', () => {

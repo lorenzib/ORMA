@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bastide-neuve-montjustin",
+  "distanceKm": 5.5,
+  "ascentM": 184,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 548
+    },
+    {
+      "km": 0.1,
+      "elev": 562
+    },
+    {
+      "km": 0.4,
+      "elev": 547
+    },
+    {
+      "km": 0.8,
+      "elev": 501
+    },
+    {
+      "km": 1.2,
+      "elev": 443
+    },
+    {
+      "km": 1.7,
+      "elev": 392
+    },
+    {
+      "km": 2.1,
+      "elev": 386
+    },
+    {
+      "km": 2.3,
+      "elev": 382
+    },
+    {
+      "km": 2.5,
+      "elev": 382
+    },
+    {
+      "km": 2.9,
+      "elev": 406
+    },
+    {
+      "km": 3.4,
+      "elev": 430
+    },
+    {
+      "km": 3.7,
+      "elev": 484
+    },
+    {
+      "km": 4.2,
+      "elev": 503
+    },
+    {
+      "km": 4.6,
+      "elev": 516
+    },
+    {
+      "km": 5,
+      "elev": 539
+    },
+    {
+      "km": 5.4,
+      "elev": 550
+    },
+    {
+      "km": 5.5,
+      "elev": 548
+    }
+  ]
+}

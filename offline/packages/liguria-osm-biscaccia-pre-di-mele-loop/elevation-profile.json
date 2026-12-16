@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-biscaccia-pre-di-mele-loop",
+  "distanceKm": 6.5,
+  "ascentM": 337,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 199
+    },
+    {
+      "km": 0.5,
+      "elev": 232
+    },
+    {
+      "km": 1,
+      "elev": 315
+    },
+    {
+      "km": 1.5,
+      "elev": 378
+    },
+    {
+      "km": 2,
+      "elev": 394
+    },
+    {
+      "km": 2.4,
+      "elev": 462
+    },
+    {
+      "km": 2.9,
+      "elev": 501
+    },
+    {
+      "km": 3,
+      "elev": 502
+    },
+    {
+      "km": 3.4,
+      "elev": 437
+    },
+    {
+      "km": 3.9,
+      "elev": 360
+    },
+    {
+      "km": 4.4,
+      "elev": 306
+    },
+    {
+      "km": 4.9,
+      "elev": 275
+    },
+    {
+      "km": 5.4,
+      "elev": 272
+    },
+    {
+      "km": 5.9,
+      "elev": 256
+    },
+    {
+      "km": 6.3,
+      "elev": 225
+    },
+    {
+      "km": 6.5,
+      "elev": 211
+    }
+  ]
+}

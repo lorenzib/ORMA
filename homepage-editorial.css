@@ -479,15 +479,19 @@
    button and its panel go on the web. A chip that is on turns dark and says
    its value. On a phone the row scrolls sideways. The phone app keeps its
    Filters sheet, so all of this is scoped to the web. ---- */
-html:not(.orma-app) #returningCustomerHomepage #liToolbar{
-  grid-template-columns:minmax(0,1fr) auto auto;
-  grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search search search" "chips chips chips";
-}
-html:not(.orma-app) #returningCustomerHomepage #liToolbar #liFiltersWrap,
-html:not(.orma-app) #returningCustomerHomepage #liInSeason,
-html:not(.orma-app) #returningCustomerHomepage #liActiveChips{display:none;}
-html:not(.orma-app) #returningCustomerHomepage #liChips.li-chiprow{
-  grid-area:chips;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;padding:0;
+/* Wider than a phone only: the phone website has the app's Explore (owner,
+   16 Dec 2026; see "Phone website: the app's Explore" below). */
+@media (min-width:701px){
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar{
+    grid-template-columns:minmax(0,1fr) auto auto;
+    grid-template-areas:"greet greet greet" "today today today" "nudge nudge nudge" "search search search" "chips chips chips";
+  }
+  html:not(.orma-app) #returningCustomerHomepage #liToolbar #liFiltersWrap,
+  html:not(.orma-app) #returningCustomerHomepage #liInSeason,
+  html:not(.orma-app) #returningCustomerHomepage #liActiveChips{display:none;}
+  html:not(.orma-app) #returningCustomerHomepage #liChips.li-chiprow{
+    grid-area:chips;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;padding:0;
+  }
 }
 html.orma-app #returningCustomerHomepage .li-chipmenu-host{display:none;}
 #returningCustomerHomepage .li-chiprow .li-chipwrap{position:static;flex:none;}
@@ -538,15 +542,6 @@ html.orma-app #returningCustomerHomepage .li-chipmenu-host{display:none;}
 #returningCustomerHomepage .li-chipmenu-clear:disabled{color:#9AA39B;text-decoration:none;cursor:default;}
 #returningCustomerHomepage .li-chipmenu-show{height:38px;margin:0;padding:0 16px;border:0;border-radius:999px;background:#3D5445;color:#fff;font:600 14px/1 'Inter',sans-serif;cursor:pointer;}
 @media (max-width:700px){
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar{
-    grid-template-columns:minmax(0,1fr) auto;
-    grid-template-areas:"greet greet" "today today" "search new" "chips chips" "nudge nudge";
-  }
-  /* Sideways, edge to edge, so the last chip is visibly cut and invites a swipe. */
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chiprow{
-    flex-wrap:nowrap;overflow-x:auto;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;
-  }
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chiprow::-webkit-scrollbar{display:none;}
   #returningCustomerHomepage .li-chiprow .li-chip{height:36px;padding:0 12px;font-size:13.5px;}
   #returningCustomerHomepage .li-chipmenu{left:0 !important;width:100%;max-height:min(62dvh,520px);}
 }
@@ -631,90 +626,132 @@ html.orma-app #returningCustomerHomepage .li-filter-summary{display:none;}
 #returningCustomerHomepage .li-rank-map-key[hidden]{display:none;}
 html.orma-app #liMoveSearch{display:none !important;}
 
-/* Phones, website (owner, 4 Dec mobile audit): the signed-in homepage is one
-   scrolling page. A one-line title with Record beside it; search on its own
-   row; one row of chips that starts with the place and the day; a short map
-   that opens full screen from "Expand map"; then the walks, and the footer.
-   The app keeps its map with the sliding list (app-shell.css). */
+/* ---- Phone website: the app's Explore (owner, 16 Dec 2026: "use the app
+   version in the web on mobile version") ----
+   The one scrolling page of 4 Dec is gone. A phone browser gets what the app
+   has: the place and the day in the title with Filters beside it, the map
+   with Layers and Terrain, the list sliding over it, and cards that carry
+   On the map and Directions. homepage-mobile.css lays the screen out for
+   both; these are the app's own rules from app-shell.css, which the website
+   never loads, said again for a phone browser. Change one, change the other.
+   app-screens.js and app-explore.js run here too (index.html). */
 @media (max-width:700px){
-  html:not(.orma-app) body.mhome-active:not(.li-location-needed){overflow:visible;height:auto;}
-  html:not(.orma-app) body.mhome-active .site-footer{display:block;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage{display:block;height:auto;min-height:0;overflow:visible;padding-top:var(--mhome-nav,56px);}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-body{display:block;height:auto;overflow:visible;}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar{--app-tab:calc(62px + env(safe-area-inset-bottom,0px));}
+  /* Pinned to the bottom of the screen: stop at the tab bar. */
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-filters-menu,
+  html:not(.orma-app) body.mhome-active.has-site-tabbar #returningCustomerHomepage #liToolbar #liFiltersWrap .li-filters-menu{bottom:calc(var(--app-tab) + 8px);max-height:calc(100dvh - var(--app-tab) - 120px);}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-map{bottom:var(--app-tab);}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-list{bottom:var(--app-tab);padding-bottom:0;}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-rows{padding-bottom:14px;}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar #trailMap .td-layer-switch{bottom:calc(var(--mhome-sheet,35dvh) + 12px);}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .maplibregl-ctrl-bottom-left,
+  html:not(.orma-app) body.mhome-active.has-site-tabbar .maplibregl-ctrl-bottom-right{bottom:calc(var(--mhome-sheet,35dvh) + 6px);}
+  html:not(.orma-app) body.mhome-active.has-site-tabbar > .map-callout{bottom:calc(var(--mhome-sheet,35dvh) + var(--app-tab) + 10px);}
+  html:not(.orma-app) body.mhome-active:has(.li-map.map-fs) .site-tabbar{display:none;}
 
+  /* The tab bar's Record replaces the heading's own buttons; the dog banner
+     and the page's search (moved into the header) are not on this screen. */
+  html:not(.orma-app) body.mhome-active #liNewWrap,
+  html:not(.orma-app) body.mhome-active .dog-profile-banner,
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-search,
+  html:not(.orma-app) body.mhome-active #homeMapDrawBtn,
+  html:not(.orma-app) body.mhome-active #liSearchThisArea,
+  html:not(.orma-app) body.mhome-active #liMoveSearch{display:none !important;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-chipmenu-host,
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-filter-summary,
+  html:not(.orma-app) body.mhome-active .li-list-foot{display:none;}
   html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar{
-    position:static;margin-top:0;padding:12px 12px 10px;
     grid-template-columns:minmax(0,1fr) auto;
-    grid-template-areas:"greet new" "today today" "search search" "chips chips";
-    gap:10px 8px;border-bottom:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+    grid-template-areas:"greet greet" "today today" "search filters" "where where" "nudge nudge";
   }
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-toolbar-greet-copy strong{
-    font-size:22px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  }
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-search{grid-row:3;grid-column:1/-1;height:44px;border-radius:12px;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-search input{font-size:16px;}
-  /* Record is a soft rectangle; drawing a route stays in its menu and on the
-     expanded map. */
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-draw-route{display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-new-main{border-radius:10px 0 0 10px;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-new-more{border-radius:0 10px 10px 0;}
-
-  /* The place and the day leave the title and lead the chips. */
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll{
-    grid-row:4;grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0;margin:0;padding:0;
-  }
-  /* One row that always fits: the place, the day and Filters. Every other
-     choice is inside the Filters sheet (owner, 4 Dec: option B). */
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-headchips{display:contents;}
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll #liFiltersWrap{display:block;flex:none;width:auto;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt{
-    display:inline-flex;align-items:center;gap:6px;width:auto;min-width:0;height:36px;min-height:0;box-sizing:border-box;padding:0 12px;border:1.5px solid var(--paper-line,#DEDDD0);border-radius:999px;background:#fff;color:#2E4034;font:600 13.5px/1 'Inter',sans-serif;
-  }
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt.on{border-color:#2E4034;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-chipscroll .li-filt .li-filt-label{display:inline;}
-  html:not(.orma-app) #returningCustomerHomepage #liFiltersMenu .li-quick-filter--web:not([hidden]){display:inline-flex;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liFiltersWrap .li-filters-menu{left:0;right:0;bottom:0;z-index:120;}
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok{
-    flex:none;display:block;height:36px;max-width:190px;box-sizing:border-box;margin:0;padding:0 12px;
-    border:1.5px solid #2E4034;border-radius:999px;background:#fff;color:#2E4034;
-    font:600 13.5px/33px 'Inter',sans-serif;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  }
-  html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-headchips .li-head-tok::first-letter{text-transform:uppercase;}
-
-  /* The location offer waits on the expanded map, where a position matters. */
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-location-nudge{display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage:has(.li-map.map-fs) #liToolbar .li-location-nudge:not([hidden]){
-    display:flex;position:fixed;left:12px;right:12px;top:calc(56px + env(safe-area-inset-top,0px));z-index:81;width:auto;
+  html:not(.orma-app) body.app-search-in-header.mhome-active #returningCustomerHomepage #liToolbar{
+    grid-template-areas:"greet filters" "today today" "where where" "nudge nudge";
   }
 
-  /* Place, day and chip menus open the way every other choice does on a phone. */
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar :is(.li-head-menu,.li-chipmenu){
-    position:fixed;top:auto;right:0;bottom:0;left:0 !important;z-index:120;width:auto;max-width:none;max-height:82dvh;overflow-y:auto;
-    box-sizing:border-box;margin:0;padding:26px 16px calc(16px + env(safe-area-inset-bottom,0px));
-    border:0;border-radius:20px 20px 0 0;background:#fff;box-shadow:0 0 0 100vmax rgba(30,42,34,.45);
-  }
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar .li-area-menu{min-height:min(72dvh,600px);}
+  /* Cards: the recommendation, not the argument for it. */
+  html:not(.orma-app) body.mhome-active #liReasonsToggle,
+  html:not(.orma-app) body.mhome-active .li-row .li-why-toggle,
+  html:not(.orma-app) body.mhome-active .li-row .li-answer-explanation{display:none !important;}
+  html:not(.orma-app) body.mhome-active .li-row-trust > span,
+  html:not(.orma-app) body.mhome-active .li-rating-kick{display:none;}
+  html:not(.orma-app) body.mhome-active .li-row{padding:10px 12px;row-gap:6px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-match{grid-column:2/-1;grid-row:2;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;padding:0;margin:0;border:0;text-align:left;}
+  html:not(.orma-app) body.mhome-active .li-row .li-match,html:not(.orma-app) body.mhome-active .li-row .li-match b{width:auto;max-width:none;justify-self:start;text-align:left;}
+  html:not(.orma-app) body.mhome-active .li-row .li-match b{display:inline;font-size:14px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-match .li-match-lbl{font-size:12px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-row-trust{margin-top:2px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-rating-row{margin-top:4px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-row-bar{margin-top:2px;}
+  html:not(.orma-app) body.mhome-active .li-row .li-row-bar .li-bar-act{min-height:34px;padding-top:6px;padding-bottom:6px;}
 
-  /* A short map in the page. */
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map{position:relative;top:auto;bottom:auto;height:210px;min-height:0;margin:0 12px;border:1px solid var(--paper-line,#DEDDD0);border-radius:16px;overflow:hidden;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map.map-fs{position:fixed;top:0;right:0;bottom:0;left:0;height:auto;margin:0;border:0;border-radius:0;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map:not(.map-fs) :is(.map-btn,.td-layer-switch,.li-move-search,.li-map-key-btn,.li-map-draw,.maplibregl-ctrl-top-right){display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-map.map-fs #trailMap .td-layer-switch{bottom:calc(12px + env(safe-area-inset-bottom,0px));}
-  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-left,
-  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-right{bottom:0;}
-  html:not(.orma-app) body.mhome-active > .map-callout{bottom:calc(10px + env(safe-area-inset-bottom,0px));}
+  /* The map: Layers and Terrain side by side at its top-left (app-explore.js). */
+  html:not(.orma-app) #trailMap .app-map-tools{position:absolute;top:10px;left:10px;z-index:6;display:flex;align-items:center;gap:6px;}
+  html:not(.orma-app) #trailMap .app-map-tools > .map-btn{position:static !important;margin:0;}
+  html:not(.orma-app) #trailMap .app-map-tools > .map-btn.on{background:#26352A;color:#F5F2E8;}
+  html:not(.orma-app) .li-map.map-fs #trailMap .app-map-tools{top:calc(10px + env(safe-area-inset-top,0px));left:max(10px,env(safe-area-inset-left,0px));}
+  html:not(.orma-app) body.mhome-active .li-map.map-layers-open{z-index:1;}
+  html:not(.orma-app) body.mhome-active #trailMap .map-panel{flex-direction:row;flex-wrap:wrap;width:calc(100% - 24px);max-width:380px;gap:6px;padding:8px;}
+  html:not(.orma-app) body.mhome-active #trailMap .map-panel .map-chip{flex:0 0 auto;width:auto;margin:0;}
+  html:not(.orma-app) #trailMap .td-layer-switch.app-terrain-panel{top:52px !important;left:12px !important;right:auto !important;bottom:auto !important;
+    display:none;gap:6px;padding:8px;border-radius:12px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18);z-index:7;}
+  html:not(.orma-app) #trailMap .td-layer-switch.app-terrain-panel.is-open{display:flex;}
+  html:not(.orma-app) #trailMap .td-layer-switch.app-terrain-panel button{height:36px;padding:0 14px;font-size:13px;box-shadow:none;border:1px solid #DEDDD0;}
+  html:not(.orma-app) .li-map.map-fs #trailMap .td-layer-switch.app-terrain-panel{top:calc(52px + env(safe-area-inset-top,0px)) !important;}
 
-  /* The walks follow in the page instead of sliding over the map. */
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list{
-    position:static;height:auto !important;padding:14px 0 0;overflow:visible;overflow-x:clip;border-radius:0;background:none;box-shadow:none;
-  }
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list>*{visibility:visible;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .mhome-grab{display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list-head{padding:0 12px 10px;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-rows{flex:none;overflow:visible;padding:0 12px 8px;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage .li-list-foot{padding:14px 12px 28px;}
+  /* Filters: three questions, three big choices a row (script.js). */
+  html:not(.orma-app) #liFiltersMenu .li-fhead > span{font:700 19px 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;color:#2E4034;}
+  html:not(.orma-app) #liFiltersMenu .li-fsec{margin-top:14px;font:700 16px 'Bricolage Grotesque',sans-serif;letter-spacing:0;text-transform:none;color:#2E4034;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices .li-segbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;margin:0;padding:8px 4px;
+    border:1px solid #DEDDD0;border-radius:14px;background:#fff;color:#2E4034;text-align:center;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices .li-segbtn b{font:700 14px 'Inter',sans-serif;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices .li-segbtn small{font:400 11.5px 'Inter',sans-serif;color:#59695D;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices .li-segbtn.on{background:#26352A;border-color:#26352A;color:#F5F2E8;}
+  html:not(.orma-app) #liFiltersMenu .li-seg--choices .li-segbtn.on small{color:#C9D3C6;}
+
+  /* The page's search in the header, in the place of the header's own pill. */
+  html:not(.orma-app) .topnav > .li-search.app-header-search{grid-area:auto;flex:0 1 180px;min-width:0;max-width:180px;height:36px;margin:0 0 0 12px;padding:0 12px;gap:8px;border:0;box-shadow:none;}
+  html:not(.orma-app) .topnav > .li-search.app-header-search:focus-within{box-shadow:0 0 0 3px rgba(241,227,184,.85);}
+  html:not(.orma-app) .topnav > .li-search.app-header-search input{font-size:16px;outline:none;}
+  html:not(.orma-app) .topnav > .li-search.app-header-search .li-search-shortcut{display:none;}
+  html:not(.orma-app) .topnav > .li-search.app-header-search .li-search-suggest{position:fixed;left:12px;right:12px;top:calc(var(--topnav-sticky-offset,62px) + 6px);max-height:calc(100dvh - var(--topnav-sticky-offset,62px) - 140px);}
+  html:not(.orma-app) body.app-explore-hub #liToolbar .app-where-row{grid-area:where;display:flex;align-items:center;gap:8px;min-width:0;margin:0 -10px;padding:0 10px 1px;
+    overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  html:not(.orma-app) body.app-explore-hub #liToolbar .app-where-row::-webkit-scrollbar{display:none;}
 }
+/* A question the phone filter sheet leaves out (Minimum match) hides its
+   heading too, in the app and on the phone website. */
+#liFiltersMenu .li-fsec[hidden]{display:none;}
+/* Where, the season's chips and the Where sheet (app-screens.js), as in
+   app-shell.css. */
+.app-where{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:38px;max-width:62vw;padding:0 12px;box-sizing:border-box;border:1px solid #DEDDD0;border-radius:999px;
+  background:#fff;color:#2E4034;font:600 13px 'Inter',sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.app-where svg{flex:none;color:#3E7A91;}
+.app-where svg:last-child{color:#59695D;}
+.app-where-k{flex:none;color:#59695D;font-weight:500;}
+.app-where-v{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.app-season{display:flex;align-items:center;gap:6px;flex:none;}
+.app-season-label{display:inline-flex;align-items:center;gap:5px;flex:none;padding-left:4px;color:#59695D;font:600 12px 'Inter',sans-serif;white-space:nowrap;}
+.app-season-label svg{color:#3E7A91;}
+.app-season-chip{flex:none;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;box-sizing:border-box;border:1px solid #DEDDD0;border-radius:999px;
+  background:#F5F2E8;color:#2E4034;text-decoration:none;font:600 12.5px 'Inter',sans-serif;white-space:nowrap;}
+.app-sheet{position:fixed;inset:0;z-index:120;}
+.app-sheet[hidden]{display:none;}
+.app-sheet-scrim{position:absolute;inset:0;background:rgba(24,39,29,.45);}
+.app-sheet-panel{position:absolute;left:0;right:0;bottom:0;max-height:calc(100dvh - var(--topnav-sticky-offset,62px));overflow-y:auto;box-sizing:border-box;
+  padding:10px 16px calc(18px + env(safe-area-inset-bottom,0px));border-radius:18px 18px 0 0;background:#F5F2E8;box-shadow:0 -10px 30px rgba(24,39,29,.2);}
+.app-sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;}
+.app-sheet-title{margin:0;font:700 20px 'Bricolage Grotesque',sans-serif;color:#2E4034;}
+.app-sheet-done{min-height:36px;padding:0 16px;border:0;border-radius:10px;background:#3D5445;color:#fff;font:600 13px 'Inter',sans-serif;cursor:pointer;}
+.app-sheet-sub{margin:0 0 12px;font:400 13px/1.4 'Inter',sans-serif;color:#59695D;}
+.app-sheet .li-area-pickers{display:flex !important;flex-direction:column;align-items:stretch;gap:10px;width:100%;}
+.app-sheet .li-area-picker,
+.app-sheet .area-select-shell{display:block;width:100%;max-width:none;}
+.app-sheet .area-select-trigger{width:100%;min-height:48px;padding:0 14px;justify-content:space-between;font-size:14px;}
+.app-sheet .area-select-trigger__kicker{display:inline !important;margin-right:8px;}
+.app-sheet .area-select-trigger__label{display:inline !important;}
+.app-sheet .area-select-menu,
+.app-sheet .geo-filter-control .area-select-menu{position:static;width:100%;max-height:38dvh;margin-top:6px;transform:none;box-shadow:none;}
 
 /* ── Dog first (owner, 4 Dec 2026) ──
    A guest with no dog sees one question on the photo: the dog's name. Then
@@ -749,6 +786,24 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp-df-opts input:checked + span{background:#3D5445;color:#fff;border-color:#F5F2E8;}
 .hp-df-opts input:checked + span small{color:#E4EADF;}
 .hp-df-opts input:focus-visible + span{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-health{width:100%;text-align:left;}
+.hp-df-health summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;box-sizing:border-box;padding:8px 14px;border-radius:12px;background:rgba(255,255,255,.94);color:var(--ink);cursor:pointer;}
+.hp-df-health summary::-webkit-details-marker{display:none;}
+.hp-df-health summary::after{content:"+";flex:none;font:400 22px/1 'Inter',sans-serif;color:#59695D;}
+.hp-df-health[open] summary::after{content:"\2013";}
+.hp-df-health summary:focus-visible{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-health summary b{display:block;font:600 15px/1.3 'Inter',sans-serif;}
+.hp-df-health summary small{display:block;font:400 13px/1.3 'Inter',sans-serif;color:#59695D;}
+.hp-df-health .hp-df-health-open,.hp-df-health[open] .hp-df-health-closed{display:none;}
+.hp-df-health[open] .hp-df-health-open{display:block;}
+.hp-df-conds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.hp-df-conds label{position:relative;cursor:pointer;}
+.hp-df-conds input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;}
+.hp-df-conds span{display:inline-flex;align-items:center;min-height:38px;box-sizing:border-box;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);border:2px solid transparent;font:600 14px/1.2 'Inter',sans-serif;}
+.hp-df-conds input:checked + span{background:#3D5445;color:#fff;border-color:#F5F2E8;}
+.hp-df-conds input:focus-visible + span{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-effect{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#EEF3EC;color:#2E4034;font:500 13px/1.4 'Inter',sans-serif;}
+.hp-df-effect[hidden]{display:none;}
 .hp-df-later{margin:0;color:#F1F5EF;font-size:var(--text-small,14px);text-shadow:0 1px 10px rgba(0,0,0,.6);}
 @media (max-width:700px){
   .hp-hero-inner .hp-df-title{font-size:28px !important;}
@@ -999,11 +1054,4 @@ html.orma-app #liMoveSearch{display:none !important;}
     margin:0;padding:7px 8px 7px 12px;gap:8px;box-shadow:0 4px 14px -10px rgba(23,42,28,.45);
   }
   #returningCustomerHomepage.li-tight .li-map > .li-location-nudge[hidden]{display:none;}
-}
-/* Phone website: Record is the tab right below, so the heading offers the
-   one thing the tab bar does not: Draw a route (owner, 14 Dec 2026). */
-@media (max-width:700px){
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liRecordBtn,
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liNewBtn{display:none;}
-  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liDrawRouteBtn.li-draw-route{display:inline-flex;margin-right:0;}
 }

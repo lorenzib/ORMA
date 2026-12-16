@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-la-costa-lavaggio",
+  "distanceKm": 1.9,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1081
+    },
+    {
+      "km": 0.2,
+      "elev": 1101
+    },
+    {
+      "km": 0.3,
+      "elev": 1123
+    },
+    {
+      "km": 0.4,
+      "elev": 1150
+    },
+    {
+      "km": 0.6,
+      "elev": 1162
+    },
+    {
+      "km": 0.7,
+      "elev": 1187
+    },
+    {
+      "km": 0.8,
+      "elev": 1195
+    },
+    {
+      "km": 0.9,
+      "elev": 1191
+    },
+    {
+      "km": 1,
+      "elev": 1191
+    },
+    {
+      "km": 1.2,
+      "elev": 1187
+    },
+    {
+      "km": 1.3,
+      "elev": 1159
+    },
+    {
+      "km": 1.5,
+      "elev": 1152
+    },
+    {
+      "km": 1.6,
+      "elev": 1123
+    },
+    {
+      "km": 1.7,
+      "elev": 1101
+    },
+    {
+      "km": 1.9,
+      "elev": 1082
+    }
+  ]
+}

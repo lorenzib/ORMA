@@ -21,8 +21,6 @@ const BRAGUE_LINK = { label: 'Rules of the Parc naturel départemental de la Bra
 
 const NO_WATER = 'No water point is given for this route. Bring water and a bowl for your dog.';
 const NO_WATER_IT = 'Per questo percorso non è indicato nessun punto acqua. Porta acqua e una ciotola per il cane.';
-const NATIONAL_LEAD = 'Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).';
-const NATIONAL_LEAD_IT = 'Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).';
 
 module.exports = [
   {
@@ -356,7 +354,7 @@ module.exports = [
     terrainDesc: 'A lane and a short path leave the village of Jouques behind its church, then wide tracks climb gently to the chapel of Notre-Dame de Consolation. The route goes on along the Chemin Notre Dame de Consolation, a track, and ends on the Chemin des Bourgades, a minor road.',
     waterDesc: NO_WATER,
     dogNotes: 'The walk starts in the village streets of Jouques and ends on a minor road: keep your dog on a lead at both ends.',
-    tips: 'Start by the Église Saint-Pierre in Jouques: 10 km with 208 m of climb, 3:00 h as measured on the waymarked route. For a shorter walk you can turn round at the chapel. ' + NATIONAL_LEAD,
+    tips: 'Start by the Église Saint-Pierre in Jouques: 10 km with 208 m of climb, 3:00 h as measured on the waymarked route. For a shorter walk you can turn round at the chapel.',
     desc: 'A there-and-back from Jouques on shady tracks to the chapel of Notre-Dame de Consolation and on to the end of the waymarked route on the Chemin des Bourgades: 10 km, 3:00 h as measured on the waymarked route.',
     sources: [
       'OpenStreetMap relation 9517881 «Chapelle Notre-Dame-de-Consolation», operator Fédération française de la randonnée pédestre: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)'
@@ -368,7 +366,7 @@ module.exports = [
     it: {
       gloss: 'un andata e ritorno dall’Église Saint-Pierre di Jouques su piste ombreggiate fino alla cappella di Notre-Dame de Consolation e oltre lungo il Chemin des Bourgades fino alla fine del percorso segnato',
       desc: 'Un andata e ritorno da Jouques su piste ombreggiate fino alla cappella di Notre-Dame de Consolation e oltre fino alla fine del percorso segnato sul Chemin des Bourgades: 10 km, 3:00 h come misurato sul percorso segnato.',
-      tips: 'Parti dall’Église Saint-Pierre di Jouques: 10 km con 208 m di dislivello, 3:00 h come misurato sul percorso segnato. Per un giro più corto puoi tornare indietro alla cappella. ' + NATIONAL_LEAD_IT,
+      tips: 'Parti dall’Église Saint-Pierre di Jouques: 10 km con 208 m di dislivello, 3:00 h come misurato sul percorso segnato. Per un giro più corto puoi tornare indietro alla cappella.',
       terrainType: 'Piste, un breve sentiero e una strada secondaria',
       shadeDesc: 'Quasi tutto all’ombra (quasi nove decimi del percorso) lungo le piste fino alla cappella e oltre.',
       terrainDesc: 'Una stradina e un breve sentiero lasciano il paese di Jouques dietro la chiesa, poi ampie piste salgono dolcemente fino alla cappella di Notre-Dame de Consolation. Il percorso prosegue sul Chemin Notre Dame de Consolation, una pista, e finisce sul Chemin des Bourgades, una strada secondaria.',

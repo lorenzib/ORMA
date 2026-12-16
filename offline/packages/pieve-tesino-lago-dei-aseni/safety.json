@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-lago-dei-aseni",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 798,
+    "highestPointM": 1934,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.113578,
+    "lng": 11.61995,
+    "label": "The roadside parking 1 km past the Val Malene campsite, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.141751,
+      "lng": 11.6254615,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board says the path is not for children without mountain experience: SAT 382 climbs steeply on rough log and stone steps; take it slowly with your dog.",
+    "A long day with almost 800 m of climb: start early and give your dog rests and water.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago dei Aseni from the Val Malene": "Il Lago dei Aseni dalla Val Malene",
+    "The roadside parking 1 km past the Val Malene campsite, the published start": "Il parcheggio a bordo strada 1 km dopo il campeggio della Val Malene, la partenza ufficiale",
+    "The board says the path is not for children without mountain experience: SAT 382 climbs steeply on rough log and stone steps; take it slowly with your dog.": "L’APT lo sconsiglia ai bambini senza esperienza di montagna: il SAT 382 sale ripido su gradini sconnessi di tronchi e pietre; procedi con calma insieme al cane.",
+    "A long day with almost 800 m of climb: start early and give your dog rests and water.": "Una lunga giornata con quasi 800 m di dislivello: parti presto e concedi al cane pause e acqua.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesalpes-17550",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 475,
+    "highestPointM": 1295,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.276671,
+    "lng": 5.707343,
+    "label": "The car park at the Col de la Crousette (925 m), Barret-sur-Méouge, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 950 m of the ridge is a mountain path (T2): the board warns the crest is quite sharp, with several rock steps to cross that may trouble anyone prone to vertigo; keep your dog on a short lead there.",
+    "A south-facing Pre-Alpine ridge that gets hot in summer: start early and carry water for your dog.",
+    "Hang-gliders and paragliders take off from the Montagne de Chabre: keep your dog calm and close if they launch near the ridge.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Crête de Chabre loop from the Col de la Crousette": "Anello della Crête de Chabre dal Col de la Crousette",
+    "The car park at the Col de la Crousette (925 m), Barret-sur-Méouge, the published start": "Il parcheggio al Col de la Crousette (925 m), Barret-sur-Méouge, la partenza ufficiale",
+    "About 950 m of the ridge is a mountain path (T2): the board warns the crest is quite sharp, with several rock steps to cross that may trouble anyone prone to vertigo; keep your dog on a short lead there.": "Circa 950 m della cresta sono un sentiero di montagna (T2): la scheda avverte che la cresta è piuttosto affilata, con diversi passaggi su roccia che possono mettere a disagio chi soffre di vertigini; lì tieni il cane al guinzaglio corto.",
+    "A south-facing Pre-Alpine ridge that gets hot in summer: start early and carry water for your dog.": "Una cresta prealpina esposta a sud che d’estate scalda: parti presto e porta acqua per il cane.",
+    "Hang-gliders and paragliders take off from the Montagne de Chabre: keep your dog calm and close if they launch near the ridge.": "Dalla Montagne de Chabre decollano deltaplani e parapendii: tieni il cane calmo e vicino se partono vicino alla cresta."
+  }
+}
