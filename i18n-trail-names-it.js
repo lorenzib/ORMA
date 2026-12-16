@@ -736,7 +736,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "hautes-alpes-le-villard-aiguillettes": "Da Le Villard ad Aiguillettes",
   "hautes-alpes-les-escoyeres-les-chabrieres": "Da Les Escoyeres a Les Chabrières",
   "hautes-alpes-les-eygliers-la-pause": "Da Les Eygliers a La Pause",
-  "hautes-alpes-les-fermonds-refuge-du-tourond": "Da Les Fermonds al Refuge du Tourond",
   "hautes-alpes-les-terrassettes": "Les Terrassettes dall’abbazia di Boscodon",
   "hautes-alpes-montgenevre-pont-de-la-durance": "Da Montgenèvre al Pont de la Durance",
   "hautes-alpes-peyre-haute-lauzet": "Da Peyre Haute a Lauzet",

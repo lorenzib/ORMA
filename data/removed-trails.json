@@ -184,6 +184,17 @@
       "reason": "roads",
       "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
       "removedAt": "2026-12-09"
+    },
+    {
+      "id": "hautes-alpes-les-fermonds-refuge-du-tourond",
+      "osmRelation": 19298318,
+      "name": "Refuge du Tourond from Les Fermonds",
+      "slug": "refuge-du-tourond-from-les-fermonds",
+      "area": "Les Fermonds – Refuge du Tourond (Champoléon)",
+      "reason": "dogs-not-accepted",
+      "note": "About two thirds of the line (494 of 765 points) runs inside the Écrins national-park core (INPN layer), where dogs are banned even on a lead (Décret 2009-448). Taken out of French batch 2 before it went live.",
+      "withdrawnAt": "2026-12-16",
+      "removedAt": "2026-12-16"
     }
   ]
 }
