@@ -944,8 +944,14 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3052 and 3050 with thirteen Swiss walks held only for a photo,
+    // built with their route map: the Selvasecca reserve on the Lucomagno,
+    // four walks at Grimmialp and Riedli in the Diemtigtal, the
+    // Montecenerino, the Cascata del Botto and the San Zeno trail in
+    // Ticino, Wilerallmi – Oberbärgli above Lake Thun, the Guschachopf and
+    // the Chapfensee in Heidiland, and two loops at Chandolin.
+    expect(catalogue).toHaveLength(3052);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3050);
   });
 
   test('requires the artwork the public trail page needs',()=>{

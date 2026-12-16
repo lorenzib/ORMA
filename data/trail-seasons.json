@@ -682,6 +682,22 @@
         "highPoint": 1806
       }
     },
+    "anniviers-chandolin-botanical-yellow": {
+      "highPoint": 2171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2171
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -696,6 +712,26 @@
         ],
         "likelihood": "likely",
         "highPoint": 2511
+      }
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "highPoint": 2009,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Anniviers Tourisme, Chandolin - Percorso ad anello dei Mayens n. 26 (Outdooractive, periodo consigliato April to November)",
+          "url": "https://www.outdooractive.com/it/r/800049278",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "anniviers-grimentz-giro-di-roua": {
@@ -4157,6 +4193,21 @@
         }
       }
     },
+    "bellinzona-selvasecca-lucomagno": {
+      "highPoint": 1941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1941
+      }
+    },
     "bellwald-egga-fieschertal-st-anna": {
       "highPoint": 1590,
       "snow": {
@@ -6579,6 +6630,59 @@
           "url": "https://www.outdooractive.com/it/r/59097614",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "highPoint": 1316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1316
+      }
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "highPoint": 1754,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Diemtigtal, Esperienza yodel GrimmiJutz (Outdooractive): the trail is open from the end of May to the end of October",
+          "url": "https://www.outdooractive.com/it/r/803163694",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
+      }
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "highPoint": 1395,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1395
       }
     },
     "dmo-belluno-anello-monte-pezza": {
@@ -11408,6 +11512,30 @@
         "highPoint": 1673
       }
     },
+    "heidiland-bad-ragaz-guschachopf": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
+      }
+    },
+    "heidiland-mels-chapfensee": {
+      "highPoint": 1128,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1128
+      }
+    },
     "heidiland-sargans-mels-wine-route": {
       "highPoint": 568,
       "recommended": {
@@ -11610,6 +11738,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "highPoint": 1848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1848
       }
     },
     "iseo-sarnico-croce-predore": {
@@ -20357,6 +20500,18 @@
         "highPoint": 589
       }
     },
+    "lugano-montecenerino-strada-storica": {
+      "highPoint": 675,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 675
+      }
+    },
     "lugano-novaggio-sentiero-meraviglie": {
       "highPoint": 648,
       "snow": {
@@ -20379,6 +20534,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 747
+      }
+    },
+    "lugano-san-zeno-nature-trail": {
+      "highPoint": 560,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 560
       }
     },
     "lugano-sentiero-olivo": {
@@ -38169,6 +38336,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 798
+      }
+    },
+    "ticino-melano-cascata-del-botto": {
+      "highPoint": 511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 511
       }
     },
     "tolmezzo-cai-459-tolmezzo": {

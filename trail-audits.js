@@ -249427,6 +249427,881 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'bellinzona-selvasecca-lucomagno': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Bellinzona e Valli Turismo on Outdooractive: “Riserva forestale della Selvasecca, Lucomagno”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Blenio (Acquacalda, Lucomagno). Loop as published (4.04 km line, guide on line 100%, line on guide 100%, clean). Roads: none; 300 m of track by the Pro Natura centre and the Alpe Stabbio Nuovo, the rest path. Board grade Facile; OSM marks the reserve path as mountain_hiking (T2) for about 3.6 km, waymarked white-red-white as the board says, so a caution line. Federal (geo.admin.ch identify, 16 Dec 2026): the line lies in the BLN landscape Piora – Lucomagno – Dötra, a landscape inventory with no access or dog rule; no hunting reserve, bird reserve, park, moor or wildlife rest zone. Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4), which covers the grazed Alpe Stabbio Nuovo. Between 1,751 m and 1,934 m (board); EU-DEM 181 m up, 1:29 h DIN, matching the board. No board months: season from the snow estimate. Photo: only snowy dashcam frames on the Lucomagno road were found (screen of 2 Dec 2026), so the route map is the picture.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Acquacalda, Centro Pro Natura – Selvasecca forest reserve – Alpe Stabbio Nuovo – Brenno – Acquacalda (Blenio)",
+      distance: 4,
+      elevation: 183,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: through the Selvasecca reserve to the Alpe Stabbio Nuovo and back along the Brenno (4 km, 183 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Centro Pro Natura Lucomagno at Acquacalda, on the Lucomagno pass road above Olivone (postbus stop Acquacalda), the board’s start.",
+        "sequence": "Follow the signs “Sentiero Lucomagno” and “Sentieri naturalistici del Lucomagno” to the edge of the Selvasecca forest reserve; from there the path is waymarked white-red-white. It climbs gently through old stone pines and spruces, over roots and past mossy boulders, bogs and open glades, to the pastures of the Alpe Stabbio Nuovo, about 2.3 km out, where there is a fountain. Turn right there and go down to the Brenno, then follow the river back to Acquacalda.",
+        "switches": "Signs “Sentiero Lucomagno” from the Pro Natura centre; white-red-white path through the Selvasecca reserve; Alpe Stabbio Nuovo, turn right; down to the Brenno and along it back to Acquacalda.",
+        "sources": [
+          {
+            "label": "Bellinzona e Valli Turismo, Riserva forestale della Selvasecca, Lucomagno",
+            "url": "https://www.outdooractive.com/it/r/801528728",
+            "authority": "Bellinzona e Valli Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the white-red-white path through the stone pines of the Selvasecca reserve, the Alpe Stabbio Nuovo pastures or the Brenno at Acquacalda (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from Acquacalda, the Centro Pro Natura Lucomagno, as Bellinzona e Valli Turismo on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Centro Pro Natura at Acquacalda, the white-red-white path signed “Sentiero Lucomagno” through the Selvasecca reserve to the Alpe Stabbio Nuovo, then right and down along the Brenno back to Acquacalda, as Bellinzona e Valli Turismo describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 4 km, 183 m up and down, 1:30 h, Facile, between 1,751 m and 1,934 m (Bellinzona e Valli Turismo, Outdooractive 801528728)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bellinzona e Valli Turismo, “Riserva forestale della Selvasecca, Lucomagno”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); no dog ban on these paths found",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the BLN landscape Piora – Lucomagno – Dötra, which has no access or dog rule of its own; no hunting reserve, bird reserve, park, moor or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 78,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["OSM rates the reserve path T2, a mountain path, for about 3.6 km: roots, rocks and wet ground in places; good shoes and a steady pace","Deer live in the reserve and cows graze the Alpe Stabbio Nuovo in summer: keep your dog on a lead and on the path"],
+      terrainType: "Forest and mountain paths over roots and rocks, a short stretch of track",
+      shadeDescription: "Mostly in the shade of the stone pines and spruces; the Alpe Stabbio Nuovo and the riverside are open.",
+      terrainDescription: "A slow walk through the only large stone-pine forest in Ticino, a reserve where old Swiss stone pines and spruces, some bent and broken by the wind, grow among rocks, bogs and mossy boulders at the foot of the Lucomagno pass. The path comes out on the pastures of the Alpe Stabbio Nuovo and returns along the young Brenno; in autumn you may hear the red deer rut.",
+      waterDescription: "A fountain at the Pro Natura centre at the start and another at the Alpe Stabbio Nuovo, about 2.3 km out; the Brenno runs beside the way back.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it.",
+      tips: "Start at the Pro Natura centre at Acquacalda, by car or postbus over the Lucomagno road: a 4 km loop with 183 m of climb, 1:30 h as the board lists. At about 1,800 m it is a summer and autumn walk; the pass road and the reserve lie under snow in winter.",
+      sourceLinks: [
+        { label: "Bellinzona e Valli Turismo, Riserva forestale della Selvasecca, Lucomagno", url: "https://www.outdooractive.com/it/r/801528728" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.53773, lng: 8.833425, label: "Acquacalda, the Centro Pro Natura Lucomagno, the published start" },
+      desc: "A loop from Acquacalda on the Lucomagno through the Selvasecca reserve, Ticino’s only large stone-pine forest, to the Alpe Stabbio Nuovo and back along the Brenno: about 4 km, 1 h 30."
+    },
+    'diemtigtal-grimmialp-round-walk': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Naturpark Diemtigtal on Outdooractive: “Percorso per passeggino Grimmialp”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Diemtigen, in the Naturpark Diemtigtal (a regional park of national importance with no dog rule of its own). Loop as published (5.45 km line, guide on line 100%, line on guide 100%, clean, 6% walked twice). Roads: hamlet and farm lanes (Egg, Senggi, Boden, Schlunegg, Grimmialp; unclassified and residential) 1.93 km, 36% of the line, under half; 80 m on the Geissboden (tertiary) at Schwenden, under 300 m. The rest is gravel track and path. T1 (board and OSM). The board names the loop a stroller walk; its first stretch shares the Grimmimutz trail of this batch (27% of this line), and its play stations, the “Hexenflug” among them, are playground rides, not lifts. The line passes the valley station of the Grimmialp chairlift; no lift is used. Federal (geo.admin.ch identify, 16 Dec 2026): the Naturpark Diemtigtal and the wildlife rest zone Diemtigen Meniggrund (no. 28, recommended, 1 November–31 March: cross only on the marked routes; the loop follows the signed winter path there); no hunting reserve or bird reserve. Dog rule: Bern Hundegesetz Art. 7, lead on grazed pastures. EU-DEM 119 m up, 1:41 h DIN. Board lists all twelve months; season from the snow estimate.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Senggiweid (Grimmialp) – Senggibach – Würzi – Blauseeli – Senggi – Seehorenweid – Schwenden – Kurhaus Grimmialp (Diemtigen)",
+      distance: 5.5,
+      elevation: 123,
+      hours: '1.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the park describes and draws it: up the Senggibach to Würzi, over the slope to Schwenden and back by the Kurhaus Grimmialp (5.5 km, 123 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Senggiweid at Grimmialp, by the car park and the InfoPoint of the Grimmimutz trail, about five minutes from the postbus terminus “Schwenden i.D., Grimmialp” (train to Oey-Diemtigen, then the postbus), the board’s start.",
+        "sequence": "Follow the Grimmimutz adventure trail from Senggiweid along the clear Senggibach, past its memory game, to the play station at Würzi, then take the Würzstrasse back down to the little Blauseeli. From there follow the pink signs of the winter walk across the slope to Senggi and the Seehorenweid, with a view over the scattered farms at the head of the valley, and go down to Schwenden by the Fildrich bridge. After a short stretch beside the valley road, climb a little to the chapel of Schwenden and the Hotel Kurhaus Grimmialp, then follow path and lane past the valley station of the Grimmialp chairlift back to Senggiweid.",
+        "switches": "Grimmimutz trail along the Senggibach to Würzi; Würzstrasse down to the Blauseeli; pink winter-walk signs to Senggi and the Seehorenweid; down to Schwenden and the Fildrich bridge; short stretch by the valley road; up to the chapel and the Kurhaus Grimmialp; past the chairlift valley station back to Senggiweid.",
+        "sources": [
+          {
+            "label": "Naturpark Diemtigtal, Percorso per passeggino Grimmialp",
+            "url": "https://www.outdooractive.com/it/r/37941113",
+            "authority": "Naturpark Diemtigtal",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the gravel path by the Senggibach or the Blauseeli, the slope of Senggi and the Seehorenweid, or the chapel of Schwenden from the path (the Adler wood sculpture only counts if it is on the line) (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.5 km from Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, as Naturpark Diemtigtal on Outdooractive publishes it; the stored line is drawn on 45 OSM ways along the published line, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Senggiweid along the Grimmimutz trail to Würzi, back by the Blauseeli, then on the pink-signed winter path by Senggi and the Seehorenweid to Schwenden and up by the Kurhaus Grimmialp to the start, as the Naturpark Diemtigtal describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 5.5 km, 123 m up and down, 1:45 h, T1 Facile, between 1,163 m and 1,274 m (Naturpark Diemtigtal, Outdooractive 37941113)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Diemtigtal, “Percorso per passeggino Grimmialp”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the Naturpark Diemtigtal, which has no dog rule of its own, and crosses the wildlife rest zone Diemtigen Meniggrund (no. 28, recommended, 1 November–31 March: “durchqueren nur auf eingezeichneter Route”), where the loop follows the signed winter path; no hunting reserve or bird reserve",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About a third of the loop is on quiet hamlet lanes, with a short stretch beside the valley road at Schwenden: keep your dog close there","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The first stretch is a children’s play trail and busy with families at weekends: keep your dog close by the play stations"],
+      terrainType: "Gravel paths, farm tracks and quiet hamlet lanes",
+      shadeDescription: "Mostly open, across meadows and pastures at the head of the valley; a little shade by the Senggibach.",
+      terrainDescription: "An easy round at Grimmialp, the head of the Diemtigtal nature park, where scattered farms and wooden chalets sit below the Spillgerten. The loop follows the trout stream of the Senggibach and the first play stations of the Grimmimutz trail, passes the little Blauseeli and crosses the slope above Schwenden with wide views, before coming back by the chapel and the old Kurhaus.",
+      waterDescription: "The Senggibach runs beside the first kilometre; the Ristorante Eggli and the Kurhaus Grimmialp are on the way. Carry water for your dog on warm days.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Senggiweid, by postbus from Oey-Diemtigen to Grimmialp (paid parking at the start): a 5.5 km loop with 123 m of climb, 1:45 h as the board lists. The park calls it a stroller walk; in winter part of it is a signed winter path, but snow lies late at 1,200 m.",
+      sourceLinks: [
+        { label: "Naturpark Diemtigtal, Percorso per passeggino Grimmialp", url: "https://www.outdooractive.com/it/r/37941113" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.565899, lng: 7.478978, label: "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start" },
+      desc: "An easy loop at the head of the Diemtigtal, along the Senggibach and the Grimmimutz trail, by the Blauseeli and over the slope to Schwenden and back: about 5.5 km, 1 h 45."
+    },
+    'diemtigtal-grimmimutz-adventure-trail': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Naturpark Diemtigtal on Outdooractive: “Percorso avventura Grimmimutz”, drawn on 40 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Diemtigen, in the Naturpark Diemtigtal (no dog rule of its own). A lollipop, as the park draws it (4.11 km line, guide on line 100%, line on guide 100%): the stem along the Senggibach from Senggiweid is walked out and back, 45% of the line, so the walk carries shape lollipop. Roads: none; gravel track 2.1 km and path 2.0 km. T1 (board and OSM). The park charges an entry fee for the play trail (CHF 5 per person, children and adults), said in the tips. The line shares 46% of its length with the Grimmialp round walk and 59% with the GrimmiJutz trail of this batch, under the 70% duplicate rule. Federal (geo.admin.ch identify, 16 Dec 2026): the Naturpark Diemtigtal only; no hunting reserve, bird reserve or wildlife rest zone. Dog rule: Bern Hundegesetz Art. 7, lead on grazed pastures. EU-DEM 200 m up, 1:34 h DIN. Board lists all twelve months; the InfoPoint opens mid-May to the end of October; season from the snow estimate.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Senggiweid (Grimmialp) – Senggibach – Maad bridge – Mutzenstube – Türli – Senggiweid (Diemtigen)",
+      distance: 4.1,
+      elevation: 186,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem, as the park draws it: up the Senggibach from Senggiweid, round through the woods by the Mutzenstube and the Türli, and back down the same stream path (4.1 km, 186 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Senggiweid at Grimmialp, by the car park and the InfoPoint kiosk of the Grimmimutz trail, about five minutes from the postbus terminus “Schwenden i.D., Grimmialp” (train to Oey-Diemtigen, then the postbus), the board’s start.",
+        "sequence": "A few metres on is the big memory game of the story; the path then follows the clear Senggibach upstream, past the station where children carve a magic stick, to the Maad bridge and its “witch’s flight” slide. A short climb leads to the wooden Mutzenstube hut, then on through the woods past the stations of the witch and the giant Spillgert to the tear fountain, the Tränenbrunnen, and the Türli, the high point at 1,410 m. Go down past the herdsmen’s skittle alley and the climbing wall to the wooden water game, and back along the Senggibach to Senggiweid.",
+        "switches": "Memory game at Senggiweid; up the Senggibach to the Maad bridge; climb to the Mutzenstube; through the woods to the Tränenbrunnen and the Türli; down past the skittle alley and the climbing wall; back along the Senggibach to Senggiweid.",
+        "sources": [
+          {
+            "label": "Naturpark Diemtigtal, Percorso avventura Grimmimutz",
+            "url": "https://www.outdooractive.com/it/r/37266554",
+            "authority": "Naturpark Diemtigtal",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path by the Senggibach, the Mutzenstube hut, the woods by the Türli or one of the trail’s wooden play stations, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.1 km from Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, as Naturpark Diemtigtal on Outdooractive publishes it; the stored line is drawn on 40 OSM ways along the published line, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Senggiweid up the Senggibach and round by the Mutzenstube and the Türli, the signed Grimmimutz adventure trail, as the Naturpark Diemtigtal describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 4.1 km, 186 m up and down, 1:30 h, T1 Facile, between 1,224 m and 1,410 m (Naturpark Diemtigtal, Outdooractive 37266554)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Diemtigtal, “Percorso avventura Grimmimutz”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the Naturpark Diemtigtal, which has no dog rule of its own; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (40 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["A children’s play trail, busy with families at weekends and in the holidays: keep your dog close and on a lead by the play stations and the barbecue places","The path runs beside the Senggibach: keep your dog out of the stream where the banks are steep"],
+      terrainType: "Gravel paths and forest paths, with a short climb",
+      shadeDescription: "Partly shaded in the woods above the stream; the stretch along the Senggibach is open.",
+      terrainDescription: "A family trail at the head of the Diemtigtal, built on Peter Zahnd’s children’s story of Grimmimutz, the kind forest goblin, his friend the giant Spillgert and the wicked pepper witch. Play stations, a fountain and barbecue places line a short round up the trout stream of the Senggibach and through the woods, with the Spillgerten, the giant turned to stone, above the valley.",
+      waterDescription: "The Senggibach runs beside the stem; the Tränenbrunnen fountain about 1.8 km out and a tap by the toilets at about 2.3 km.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Senggiweid, by postbus from Oey-Diemtigen to Grimmialp (paid parking at the start): a 4.1 km loop with 186 m of climb, 1:30 h as the board lists. The park asks an entry fee for the play trail (CHF 5 per person); a stroller can go as far as the Mutzenstube, where a shortcut leads back.",
+      sourceLinks: [
+        { label: "Naturpark Diemtigtal, Percorso avventura Grimmimutz", url: "https://www.outdooractive.com/it/r/37266554" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.565899, lng: 7.478978, label: "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start" },
+      desc: "A short forest loop at Grimmialp, up the Senggibach and round by the Mutzenstube and the Türli, on the play trail of Grimmimutz the forest goblin: about 4.1 km, 1 h 30."
+    },
+    'diemtigtal-riedli-wiriehorn': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Naturpark Diemtigtal on Outdooractive: “Stazione a valle Riedli fino all’hotel di montagna Wiriehorn”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Diemtigen, in the Naturpark Diemtigtal (no dog rule of its own). Published one way (5.4 km, 427 m up, 0 m down, 1:45 h), up from the Wiriehorn valley station at Riedli to the top station at Nüegg, with the chairlift or the Trottibike suggested for the way down and the walk “also good in reverse”: a lift-top one way, built there and back on foot from its valley end (owner, 14 Dec 2026); the lifts are landmarks only. 10.47 km line (guide on line 99%, line on guide 100%). Roads: the zigzag lane at Allmiried and the quiet lanes to and through Entschwil (unclassified, residential and service) 4.44 km, 42% of the line, under half; no tertiary or bigger road. The rest is forest road (3.8 km) and path (2.2 km). T1 (board), no SAC grade on OSM. The board warns of downhill bikers on the last stretch from Röschtenschwend to the hotel. Federal (geo.admin.ch identify, 16 Dec 2026): the Naturpark Diemtigtal only; no hunting reserve, bird reserve or wildlife rest zone. Dog rule: Bern Hundegesetz Art. 7, lead on grazed pastures (the alp of Röschtenschwend). Climb is the board’s up plus down (427 m); time measured by ORMA (EU-DEM 25 m, DIN 33466: 10.47 km, 418 m up and 408 m down, 3:43). Board lists all twelve months; season from the snow estimate.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Riedli, Wiriehorn valley station – Wiriehorn holiday centre – Entschwil – forest road – Röschtenschwend – Nüegg, Wiriehorn mountain hotel (Diemtigen)",
+      distance: 10.8,
+      elevation: 427,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Naturpark Diemtigtal publishes this walk one way, up from Riedli to the Wiriehorn mountain hotel (5.4 km, 427 m up, 1:45 h), with the chairlift down. ORMA walks it there and back on foot, on the same path: 10.8 km with 427 m of climb. The time, about 3 h 45, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Wiriehorn lifts at Riedli, by the postbus stop “Riedli, Talstation Wiriehorn” (train to Oey-Diemtigen, then the postbus), the board’s start.",
+        "sequence": "Climb the lane in a few zigzags to the Wiriehorn holiday centre and sports hall, then follow the flat, quiet lane to Entschwil, a hamlet of fine Simmental carpenters’ houses built from the 1700s on. Take the first turning right past the Meyer joinery to a small wood and stay on the lane until, in a tight bend, a forest road climbs off to the right towards Nüegg and the Wiriehorn top station. Follow it up through shady forest and then across the open alp to Röschtenschwend, with its fire place and a wide view over the middle and upper Diemtigtal. From there a hiking path leads in a few minutes to the Wiriehorn mountain hotel at Nüegg. Come back down the same way to Riedli.",
+        "switches": "Zigzag lane up to the Wiriehorn holiday centre; flat lane to Entschwil; first right past the joinery; forest road right towards Nüegg; through the forest and over the alp to Röschtenschwend; path to the Wiriehorn mountain hotel at Nüegg, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Naturpark Diemtigtal, Stazione a valle Riedli fino all’hotel di montagna Wiriehorn",
+            "url": "https://www.outdooractive.com/it/r/62907200",
+            "authority": "Naturpark Diemtigtal",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest road or the alp path between Entschwil, Röschtenschwend and Nüegg (not the road; only road dashcam frames were found) (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Riedli, the Wiriehorn valley station car park, as Naturpark Diemtigtal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 10.5 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Wiriehorn valley station at Riedli, by the lanes to Entschwil and the forest road and alp path by Röschtenschwend up to the Wiriehorn mountain hotel at Nüegg, as the Naturpark Diemtigtal describes it, then back down the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5.4 km, 427 m up and 0 m down, 1:45 h, T1 Facile, between 990 m and 1,417 m (Naturpark Diemtigtal, Outdooractive 62907200). There and back on the same path: 10.8 km with 427 m of climb; about 3 h 45 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the climb only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Diemtigtal, “Stazione a valle Riedli fino all’hotel di montagna Wiriehorn”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the Naturpark Diemtigtal, which has no dog rule of its own; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Downhill bikers use the path between Röschtenschwend and the mountain hotel on their way to the start of the bike run: keep your dog on a short lead there","About two fifths of the walk is on quiet lanes through the Riedli holiday centre and Entschwil: keep your dog close for the odd car","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly"],
+      terrainType: "Quiet lanes, a forest road and an alp path",
+      shadeDescription: "Partly shaded: the forest road above Entschwil runs through the woods; the lanes and the alp of Röschtenschwend are open.",
+      terrainDescription: "A steady climb on the sunny side of the Diemtigtal. Entschwil keeps some of the finest farmhouses of the Simmental carpenters, built from the 1700s to today; above it a forest road leads out onto the open alp of Röschtenschwend, with a view over the scattered farms and the mountains of the middle and upper valley, to the mountain hotel by the Wiriehorn top station.",
+      waterDescription: "The Ristorante Riedli at the start and the Wiriehorn mountain hotel at Nüegg at the turning point (open while the lifts run); no fountain on the way, so carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Riedli, by postbus from Oey-Diemtigen (about 100 paid spaces at the valley station): 10.8 km there and back with 427 m of climb, about 3 h 45 by ORMA’s estimate. For a shorter day, walk up and ride the chairlift down when it runs. Bring a sausage for the fire place at Röschtenschwend.",
+      sourceLinks: [
+        { label: "Naturpark Diemtigtal, Stazione a valle Riedli fino all’hotel di montagna Wiriehorn", url: "https://www.outdooractive.com/it/r/62907200" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.612303, lng: 7.534138, label: "Riedli, the Wiriehorn valley station car park, the published start" },
+      desc: "From the Wiriehorn valley station at Riedli past the carpenters’ houses of Entschwil and up through the forest and over the alp to the Wiriehorn mountain hotel, and back the same way: about 10.8 km, 3 h 45."
+    },
+    'diemtigtal-grimmijutz-yodel-trail': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Naturpark Diemtigtal on Outdooractive: “Esperienza yodel GrimmiJutz”, drawn there and back on 72 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Diemtigen, in the Naturpark Diemtigtal (no dog rule of its own). Published one way and downhill (6 km, 126 m up, 611 m down, 2:00 h, T2 Media), from the top station of the Grimmialp chairlift to its valley station: a lift-top one way, built there and back on foot from its valley end (owner, 14 Dec 2026), drawn from the board’s own line reversed (guidefile next to the spec); the chairlift is a landmark only. 11.79 km line (guide on line 100%, line on guide 100%). Roads: the hamlet lanes Egg and Senggi at Grimmialp (unclassified) 720 m, 6%; no tertiary or bigger road. Grade: the board rates the trail T2 and asks for mountain boots; OSM marks 1.7 km of the climb below the Stierenberg as mountain_hiking (T2) each way: caution line. The line shares 59% of the Grimmimutz trail and 28% of the Grimmialp round walk of this batch (the first 2.5 km), under the 70% duplicate rule. The board runs the yodel stations and the app from the end of May to the end of October, at weekends (Wednesday to Sunday in the summer and autumn holidays): built with those months, and the tips say so. Federal (geo.admin.ch identify, 16 Dec 2026): the Naturpark Diemtigtal and the cantonal wildlife reserve Arblihore-Sitewald (no. 104; WTSchV Anhang 2: dogs on a lead and only existing paths from 1 December to 31 March, outside this walk’s season); no federal hunting reserve or bird reserve. Dog rule: Bern Hundegesetz Art. 7, lead on grazed pastures (the Stierenberg alp). Climb is the board’s up plus down (737 m); time measured by ORMA (EU-DEM 25 m, DIN 33466: 11.79 km, 695 m up and 692 m down, 5:10).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Grimmialp, chairlift valley station – Senggiweid – Senggibach – Türli – Nideggwald – Oberer Stierenberg – chairlift top station (Diemtigen)",
+      distance: 12,
+      elevation: 737,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Naturpark Diemtigtal publishes this trail one way and downhill, from the top station of the Grimmialp chairlift to its valley station (6 km, 126 m up, 611 m down, 2:00 h). ORMA walks it on foot from the valley end, up to the top and back the same way, with no lift: 12 km with 737 m of climb. The time, about 5 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the valley station of the Grimmialp chairlift, two minutes from the postbus terminus “Schwenden i.D., Grimmialp” (train to Oey-Diemtigen, then the postbus), where the board’s trail ends.",
+        "sequence": "Walk up the hamlet lanes of Egg and Senggi to Senggiweid and the Blauseeli, then follow the Senggibach upstream on the Grimmimutz trail, past its play stations, to the climbing wall and the Türli. The wooden signs of the GrimmiJutz trail lead on through the Nideggwald and up the mountain path, steeper and rougher now, across the pastures to the Oberer Stierenberg and its mountain restaurant, just below the top station of the Grimmialp chairlift, where the board’s trail begins. Come back down the same way to Grimmialp.",
+        "switches": "Lanes Egg and Senggi to Senggiweid; Grimmimutz trail up the Senggibach to the Türli; GrimmiJutz signs through the Nideggwald; mountain path up to the Oberer Stierenberg below the chairlift top station, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Naturpark Diemtigtal, Esperienza yodel GrimmiJutz",
+            "url": "https://www.outdooractive.com/it/r/803163694",
+            "authority": "Naturpark Diemtigtal",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the mountain path between the Nideggwald and the Stierenberg, the Stierenberg pastures or a GrimmiJutz station, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Grimmialp, the valley station of the Grimmialp chairlift, the published end, as Naturpark Diemtigtal on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 72 OSM ways along the published line out and back, 11.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Grimmialp valley station by Senggiweid and the Senggibach, then the wooden-signed GrimmiJutz trail through the Nideggwald up to the Oberer Stierenberg, as the Naturpark Diemtigtal describes the trail downhill, walked up and back on the same path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way, downhill: 6 km, 126 m up and 611 m down, 2:00 h, T2 Media, between 1,222 m and 1,777 m (Naturpark Diemtigtal, Outdooractive 803163694). Up from the valley and back on the same path: 12 km with 737 m of climb; about 5 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the descent only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Naturpark Diemtigtal, “Esperienza yodel GrimmiJutz”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "Canton of Bern, Verordnung über den Wildtierschutz (WTSchV, BSG 922.63), Anhang 2 (Stand 1 December 2024), no. 104 Arblihore-Sitewald: dogs on a lead and only the existing paths and roads from 1 December to 31 March (Kategorie D and E), outside this walk’s season",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the Naturpark Diemtigtal, which has no dog rule of its own, and crosses the cantonal wildlife reserve Arblihore-Sitewald (no. 1104, WTSchV 2024); no federal hunting reserve or bird reserve",
+          "OpenStreetMap ways along the board’s line (72 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 20,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board rates the trail T2, a mountain path, and asks for mountain boots with a good grip; OSM marks about 1.7 km below the Stierenberg as T2: take the steep, rough stretch slowly, above all on the way down","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The lower part is the Grimmimutz children’s trail, busy with families: keep your dog close by the play stations"],
+      terrainType: "Hamlet lanes, gravel and forest paths, and a steep mountain path over alp pastures",
+      shadeDescription: "Mostly open: some shade in the Nideggwald, then sunny alp pastures up to the Stierenberg.",
+      terrainDescription: "A real mountain walk at the head of the Diemtigtal: from the hamlets of Grimmialp up the trout stream of the Senggibach and through the Nideggwald to the high pastures of the Stierenberg, below the Spillgerten. On the board’s app trail, nine stations tell the story of Grimmimutz and teach a yodel, the GrimmiJutz; the path itself is the signed hiking route between the valley and the Grimmialp chairlift top station.",
+      waterDescription: "The Senggibach and a tap by the toilets on the Grimmimutz trail, about 2 km out; the mountain restaurant Oberer Stierenberg at the turning point. Carry water for the climb.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Grimmialp valley station, by postbus from Oey-Diemtigen (paid parking): 12 km up and back with 737 m of climb, about 5 h 10 by ORMA’s estimate. The board opens the yodel stations and the app from late May to late October, at weekends (Wednesday to Sunday in the summer and autumn holidays); for a shorter day, ride the chairlift up when it runs and walk the board’s 6 km down.",
+      sourceLinks: [
+        { label: "Naturpark Diemtigtal, Esperienza yodel GrimmiJutz", url: "https://www.outdooractive.com/it/r/803163694" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Canton of Bern, Wildtierschutzverordnung (WTSchV, BSG 922.63), Anhang 2: cantonal wildlife reserves", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/922.63" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.568391, lng: 7.483237, label: "Grimmialp, the valley station of the Grimmialp chairlift, the published end" },
+      desc: "Up on foot from Grimmialp along the Senggibach and through the Nideggwald to the high pastures of the Stierenberg, on the GrimmiJutz yodel trail, and back the same way: about 12 km, 5 h 10."
+    },
+    'lugano-montecenerino-strada-storica': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Lugano Region on Outdooractive: “Via storica del Montecenerino”, drawn there and back on 91 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Monteceneri (Rivera) and Gambarogno (Quartino). No federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line (geo.admin.ch identify). Published one way (6.8 km) from Rivera to Quartino; both have a railway stop, so the walk is a train-return one way, walked there and back on the same path (owner, 1 Dec 2026). 13.15 km line (guide on line 98%, line on guide 100%). Roads: village and farm lanes in Rivera, Soresina and Quartino (residential, service and unclassified) 38% of the line, under half (hamlet lanes rule); 10 m of the Monte Ceneri cantonal road (primary) within 6 m at the crossing by the pass; no tertiary or bigger road walked along. The rest is the cobbled Strada Romana, farm track and path: a medieval mule road through chestnut woods, mostly in nature. T2 for the cobbled descent (board and OSM, 1.8 km each way); caution line. Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466: 13.11 km, 637 m up and 628 m down, 5:01). Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4). Low (216–655 m): good all year.
+      // The stored line follows the board’s own line, 98% and 100%.
+      area: "Rivera-Bironico station – Soresina – Monte Ceneri – Strada Romana – Quartino (Monteceneri, Gambarogno)",
+      distance: 13.6,
+      elevation: 626,
+      hours: '5.0',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Lugano Region publishes this walk one way, from Rivera over the Monte Ceneri to Quartino (6.8 km, 186 m up, 440 m down, 2:10 h), with the train back. ORMA walks it there and back on the same path: 13.6 km with 626 m of climb. The time, about 5 h, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rivera-Bironico railway station (trains from Lugano and Bellinzona), the board’s start.",
+        "sequence": "Climb through Rivera on the Via alla Costa and the Via Chiosi, past the oratory of Santa Maria delle Grazie, to the hamlet of Soresina and its old mill. Farm tracks and a forest path climb on through the chestnut woods to the Monte Ceneri pass, by the Grotto al Ceneri. Cross the cantonal road with care and take the Strada Romana, the restored medieval cobbled road, steeply down through the woods, past a cup-marked stone and the panels on its history, and on by the Via San Giorgio into Quartino, above the Magadino plain. Come back the same way to Rivera.",
+        "switches": "Via alla Costa and Via Chiosi up through Rivera; Soresina and its mill; farm tracks and forest path to the Monte Ceneri pass by the Grotto al Ceneri; Strada Romana down the cobbles; Via San Giorgio into Quartino, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Lugano Region, Via storica del Montecenerino",
+            "url": "https://www.outdooractive.com/it/r/800822473",
+            "authority": "Lugano Region",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the cobbled Strada Romana in the chestnut woods, the path up from Soresina or the cup-marked stone, outdoors (only a station photo was found) (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 6.8 km one way from Rivera over the Monte Ceneri to Quartino, as Lugano Region publishes it on Outdooractive (186 m up, 440 m down, 2:10 h, T2); ORMA walks it there and back on the same path, 13.6 km with 626 m of climb, on the board’s own line.",
+        routeNumbers: "From Rivera-Bironico station, the yellow-signed paths up by Soresina to the Monte Ceneri and the cobbled Strada Romana down to Quartino, as Lugano Region describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.8 km, 186 m up and 440 m down, 2:10 h, T2 Media (Lugano Region, Outdooractive 800822473). There and back on the same path: 13.6 km with 626 m of climb, between 216 m and 655 m (board); about 5 h measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Lugano Region, “Via storica del Montecenerino”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Monteceneri, Ordinanza sulla custodia dei cani (25 Jul 2011), art. 9: dogs constantly on a lead, in particular where the public goes; Gambarogno, ordinance on dog custody (commune leaflet): dogs constantly on a lead and never left to roam on public ways, parks or protected areas; no ban on these paths",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: no hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (91 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board rates the Strada Romana T2, a mountain path: its big cobbles are slippery when wet or under leaves, so take the steep descent slowly","The walk crosses the Monte Ceneri cantonal road by the pass: keep your dog on a short lead there","The lanes through Rivera, Soresina and Quartino carry the odd car: keep your dog close on them"],
+      terrainType: "Village lanes, farm tracks, forest paths and a steep medieval cobbled road",
+      shadeDescription: "About two thirds in shade, in the chestnut woods on both sides of the pass; the village lanes are open.",
+      terrainDescription: "One of the best kept medieval roads in Ticino: the cobbled way over the Monte Ceneri, known since the 14th century, that carried trade from the north to the port of Magadino and on to Milan. Restored in 2012, its big cobbles wind down through the chestnut woods between Rivera and Quartino, with an old cup-marked stone along the way and views over the Magadino plain.",
+      waterDescription: "Fountains in Rivera, about 1 km out by Soresina, and in Quartino at the turning point; the Grotto al Ceneri at the pass. Carry water for your dog between them.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it. In Gambarogno, on the Quartino side, the commune asks for a lead at all times.",
+      tips: "Start at Rivera-Bironico station: 13.6 km there and back with 626 m of climb, about 5 h by ORMA’s estimate. For a shorter day, walk it one way and take the train back from Quartino. Low and in the woods, it can be walked all year.",
+      sourceLinks: [
+        { label: "Lugano Region, Via storica del Montecenerino", url: "https://www.outdooractive.com/it/r/800822473" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.123806, lng: 8.924885, label: "Rivera-Bironico railway station, the published start" },
+      desc: "From Rivera over the Monte Ceneri pass and down the restored medieval cobbled road to Quartino, through chestnut woods, and back the same way: about 13.6 km, 5 h."
+    },
+    'ticino-melano-cascata-del-botto': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Ticino Turismo on Outdooractive: “Melano - Cascata del Botto - Rovio”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Val Mara (Melano and Rovio). The line runs through the BLN landscape Monte Generoso, which has no access or dog rule of its own (geo.admin.ch identify, 16 Dec 2026); no hunting reserve, bird reserve, park or wildlife rest zone. Published one way (2.5 km); the board itself offers the return by the same path, so the walk is walked there and back on its own line (4.98 km line, guide on line 100%, line on guide 100%). Roads: the Via Capeleta and the Via Carbonera in Melano and the village lanes of Rovio (residential and service) 1.66 km, 33% of the line, under half (hamlet lanes rule); no tertiary or bigger road. The rest is farm track and path. The board warns that after a clearing the path narrows and is more exposed; OSM rates 1.9 km of the line T2, so a caution line. Swimming is banned at the waterfall (board). Climb is the board’s up plus down; time measured by ORMA (EU-DEM 25 m, DIN 33466: 4.96 km, 293 m up and 285 m down, 2:10). Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4). Low (289–499 m): good all year.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Melano – Via Carbonera – chestnut woods – Cascata del Botto – Rovio (Val Mara)",
+      distance: 5,
+      elevation: 214,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Ticino Turismo publishes this walk one way, from Melano by the Cascata del Botto to Rovio (2.5 km, 211 m up, 0:55 h), and gives the same path as one way back. ORMA walks it there and back: 5.0 km with 214 m of climb. The time, about 2 h 10, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Melano, on the Via Capeleta by the commune notice board (train or bus to Melano), the board’s start.",
+        "sequence": "Take the Via Carbonera, the asphalt lane that climbs the side of the mountain, and at its end follow the signs for the waterfall: a farm track soon turns into a path into the woods, among tall chestnuts and big boulders covered in moss and lichen. After a clearing the path narrows and runs along a steeper slope; about half an hour on, a small bridge crosses the Sovaglia stream right under the 68 m Cascata del Botto. A few minutes more bring you to Rovio, with the Romanesque church of San Vigilio on its knoll and the lanes round the Piazzetta. Come back the same way to Melano.",
+        "switches": "Via Carbonera up from Melano; farm track and path into the chestnut woods; narrower path past the clearing; bridge under the Cascata del Botto; Rovio and its Piazzetta, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Ticino Turismo, Melano - Cascata del Botto - Rovio",
+            "url": "https://www.outdooractive.com/it/r/801413682",
+            "authority": "Ticino Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the chestnut woods, the bridge under the Cascata del Botto or the waterfall from the path, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 2.5 km one way from Melano by the Cascata del Botto to Rovio, as Ticino Turismo publishes it on Outdooractive (211 m up, 3 m down, 0:55 h), with the return by the same path; ORMA walks it there and back, 5.0 km with 214 m of climb, on the board’s own line.",
+        routeNumbers: "From Melano, the Via Carbonera and the path signed for the waterfall, by the Cascata del Botto to Rovio, as Ticino Turismo describes it, then back by the same path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 2.5 km, 211 m up and 3 m down, 0:55 h, Facile (Ticino Turismo, Outdooractive 801413682). There and back on the same path: 5.0 km with 214 m of climb, between 289 m and 499 m (board); about 2 h 10 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Ticino Turismo, “Melano - Cascata del Botto - Rovio”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Val Mara (former Melano ordinance on dog custody, 11 Oct 2010), art. 9: dogs constantly on a lead; no dogs at the lido, sports ground, harbour, playgrounds, public parks or signed places, none of them on this path",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line crosses the BLN landscape Monte Generoso, which has no access or dog rule of its own; no hunting reserve, bird reserve, park or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["After the clearing the path narrows and runs along a steeper slope, more exposed (T2 on OSM): keep your dog close and on a short lead there","Swimming is banned at the Cascata del Botto: keep your dog out of the pool and the stream, which can run fast after rain","The Via Carbonera out of Melano is an asphalt lane with some traffic: keep your dog close on it"],
+      terrainType: "An asphalt lane, a farm track and a narrow woodland path, with a small bridge",
+      shadeDescription: "Mostly in shade, in the chestnut woods between Melano and Rovio; the lanes at both ends are open.",
+      terrainDescription: "A short climb from the shore of Lake Lugano into the woods on the flank of Monte Generoso, among tall chestnuts and mossy boulders, to the Cascata del Botto, where the Sovaglia drops 68 m into a pool under a small bridge. Just beyond lies Rovio, a quiet village with a Romanesque church and a wide view over the lake.",
+      waterDescription: "Drinking fountains in Rovio at the turning point, about 2.4 km out; the Sovaglia stream by the waterfall, though dogs should stay out of the pool. Carry water for the climb.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it.",
+      tips: "Start in Melano, by train or bus: 5.0 km there and back with 214 m of climb, about 2 h 10 by ORMA’s estimate. After rain the waterfall is at its best but the path is slippery; wear shoes with a good grip. Low and in the woods, it can be walked all year.",
+      sourceLinks: [
+        { label: "Ticino Turismo, Melano - Cascata del Botto - Rovio", url: "https://www.outdooractive.com/it/r/801413682" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.922231, lng: 8.985886, label: "Melano, by the commune notice board on the Via Capeleta, the published start" },
+      desc: "From Melano up through chestnut woods to the 68 m Cascata del Botto and the village of Rovio, above Lake Lugano, and back the same way: about 5 km, 2 h 10."
+    },
+    'lugano-san-zeno-nature-trail': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Lugano Region on Outdooractive: “Sentiero naturalistico San Zeno”, drawn there and back on 65 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Communes: Lamone, Origlio and Torricella-Taverne. Published one way (header 5 km, 217 m up, 197 m down, 1:35 h, T2 Media; the description gives “circa 3,5 km” and an hour and a half for the trail itself, between its two panels): the header set matches the drawn line (4.84 km one way), so it is built with the header figures and both are quoted (two-figure-sets rule, 2 Dec 2026). Both ends have a railway station, so it is a train-return one way, walked there and back on the same path (owner, 1 Dec 2026). 9.71 km line (guide on line 100%, line on guide 100%), with one short side trip the board’s own line makes to the top of the hill by the San Giorgio panel, about 55 m out and back, walked on both legs. Roads: lanes in Lamone (Via Sirana, Via San Zeno, Via Puntell) and the Strada Regina at Taverne (residential and service) 3.44 km, 35% of the line, under half; the last 140 m into Taverne station along the cantonal road (Via Serta, Via Cantonale, Via San Gottardo, primary), 285 m there and back, under 300 m. The rest is the Sentée da San Zen, forest tracks and paths. Grade: the board rates the trail T2 (Media); OSM marks it hiking (T1): caution line. No federal hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Dog rule: Ticino lead in places used by the public or by other animals (Legge sui cani art. 7 cpv. 4). Climb is the board’s up plus down (414 m); time measured by ORMA (EU-DEM 25 m, DIN 33466: 9.68 km, 437 m up and 435 m down, 3:35). Low (315–532 m): good all year.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lamone-Cadempino station – Via Sirana – Via San Zeno – Sentée da San Zen – San Zeno hill – A ra Sérta – Strada Regina – Taverne-Torricella station (Lamone, Origlio, Torricella-Taverne)",
+      distance: 10,
+      elevation: 414,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Lugano Region publishes this trail one way, from Lamone over the hill of San Zeno to Taverne (5 km, 217 m up, 197 m down, 1:35 h), with a station at each end. ORMA walks it there and back on the same path: 10 km with 414 m of climb. The time, about 3 h 35, is measured by ORMA (EU-DEM 25 m, DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lamone-Cadempino railway station (trains from Lugano), where a panel with the map of the trail stands, the board’s start.",
+        "sequence": "Walk up through Lamone on the Via Sirana and the Via San Zeno to the edge of the woods, where the nature trail begins. The Sentée da San Zen climbs through the woods past the numbered stations: the four layers of the forest, a stand of larches, bare rock outcrops and an abandoned chestnut coppice, to the top of the hill of San Zeno; a few steps aside lead to the summit by the San Giorgio panel. From the balcony of station 6 you look over the little lake of Origlio to the Denti della Vecchia and Monte Generoso. Go down on the path Ar San Giorg and the track A ra Sérta through mixed broadleaf woods and an old chestnut grove to the Strada Regina, and along the cantonal road for the last 140 m to Taverne-Torricella station. Come back the same way to Lamone.",
+        "switches": "Via Sirana and Via San Zeno up through Lamone; Sentée da San Zen through the woods past the stations; top of the San Zeno hill, with a short step aside to the summit; path Ar San Giorg and track A ra Sérta down; Strada Regina and the cantonal road to Taverne-Torricella station, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Lugano Region, Sentiero naturalistico San Zeno",
+            "url": "https://www.outdooractive.com/it/r/800741434",
+            "authority": "Lugano Region",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Sentée da San Zen in the woods, one of the ten numbered stations or the view from station 6 over the lake of Origlio, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 5 km one way from Lamone over the hill of San Zeno to Taverne, as Lugano Region publishes it on Outdooractive (217 m up, 197 m down, 1:35 h, T2); ORMA walks it there and back on the same path, 10 km with 414 m of climb, on the board’s own line.",
+        routeNumbers: "From Lamone station, the Sentiero naturalistico San Zeno with its ten numbered stations over the hill to Taverne station, as Lugano Region describes it, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 5 km, 217 m up and 197 m down, 1:35 h, T2 Media, between 315 m and 532 m (Lugano Region, Outdooractive 800741434; the description gives about 3.5 km for the trail between its two panels). There and back on the same path: 10 km with 414 m of climb; about 3 h 35 measured by ORMA (EU-DEM 25 m, DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Lugano Region, “Sentiero naturalistico San Zeno”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); no dog ban on these paths found",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: no hunting reserve, bird reserve, park, BLN landscape or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (65 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The board rates the trail T2: rock outcrops and roots in places on the hill; take the descents steadily","The last 140 m into Taverne run along the busy cantonal road: keep your dog on a short lead there and at the station","About a third of the walk is on village lanes in Lamone and Taverne: keep your dog close for the odd car"],
+      terrainType: "Village lanes, forest tracks and woodland paths over a hill, with a short stretch along a main road",
+      shadeDescription: "Mostly in the woods on the hill of San Zeno; the lanes in Lamone and Taverne are open.",
+      terrainDescription: "A teaching trail over the wooded hill of San Zeno, between the Vedeggio valley and the little lake of Origlio. Ten stations explain the woods as you walk: the layers of the forest, larches far from the Alps, dry rock outcrops, abandoned and tended chestnut coppice, a mixed broadleaf wood and an old chestnut grove planted by the villages, and the forest that holds the slope above the road and the railway.",
+      waterDescription: "A fountain in Lamone, about 0.7 km out, and another at Taverne station at the turning point; nothing on the hill itself, so carry water for your dog.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it.",
+      tips: "Start at Lamone-Cadempino station, a few minutes by train from Lugano: 10 km there and back with 414 m of climb, about 3 h 35 by ORMA’s estimate. For a shorter day, walk it one way and take the train back from Taverne. Low and in the woods, it can be walked all year.",
+      sourceLinks: [
+        { label: "Lugano Region, Sentiero naturalistico San Zeno", url: "https://www.outdooractive.com/it/r/800741434" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.99,"note":"A short side trip the board’s own line makes to the top of the San Zeno hill by the San Giorgio panel, about 55 m out and back."},{"km":6.72,"note":"The same short side trip to the top of the hill, on the way back."}],
+      startPoint: { lat: 46.04012, lng: 8.932668, label: "Lamone-Cadempino railway station, the published start" },
+      desc: "From Lamone over the wooded hill of San Zeno, past ten nature stations and a view over the lake of Origlio, to Taverne station, and back the same way: about 10 km, 3 h 35."
+    },
+    'interlaken-wilerallmi-oberbaergli': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Interlaken Tourismus on Outdooractive: “Wilerallmi – Oberbärgli”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sigriswil. Loop as published (9.80 km line, guide on line 100%, line on guide 98%, clean, 3% walked twice), with one short side trip the board’s own line makes at Oberbärgli, about 90 m out and back to the viewpoint above the Oberbärglihüttli over the Justistal. Roads: 270 m on the Wilerallmistrasse (unclassified) at the start, 3%; about 2.4 km of the way down is on paved alp roads (OSM track); no tertiary or bigger road. Grade: board Media, “mainly on signed paths of the Berner Wanderwege”; OSM marks 3.8 km of the climb and the karst plateau as mountain_hiking (T2): caution line. Lifts: the start is the car park of the Wilerallmi ski lift (a winter lift), a landmark only. Protected areas (geo.admin.ch identify, 16 Dec 2026; WTSchV Anhang 2): the cantonal wildlife reserve Justistal, zone 1a (no. 22: dogs on a lead; from 1 September to 30 November only the signed paths), and the federal fens Hindersurre and Widmoos/Endorfallmi (no dog rule of their own); no federal hunting reserve, bird reserve or park. Dog rules: Bern Hundegesetz Art. 7, lead on grazed pastures, and the Justistal reserve lead. EU-DEM 685 m up, 4:52 h DIN; the board’s 3:35 h is used. Board lists all twelve months; season from the snow estimate (high point 1,833 m).
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Wilerallmi (Sigriswil) – Underbärgli – Oberbärgli – Bärglichäle – Bodmi – Stampf – Endorfallmi – Wilerallmi (Sigriswil)",
+      distance: 9.5,
+      elevation: 700,
+      hours: '3.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: up through the forest to Underbärgli and Oberbärgli and down by Bodmi, Stampf and Endorfallmi (9.5 km, 700 m of climb, 3:35 h), with one short side trip the board’s own line makes to the viewpoint over the Justistal, out and back on the same path.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Wilerallmi ski lift, above Sigriswil (by car from Sigriswil towards Beatenberg, left after Wiler onto the Wilerallmistrasse; free parking, e-bike charging), the board’s start. By bus 25 from Thun to Sigriswil Dorf the walk-in to Wilerallmi takes about 1 h 10 more each way.",
+        "sequence": "Walk up the Wilerallmistrasse a short way, then take the path into the steep mountain forest and climb steadily to the alp of Underbärgli and its cheese hut. Pause at the memorial bench to the ultra-trail runner Andrea Huser, with the small alpine lake below and the great wall of the Spitzi Flue behind. Go on across the grassy karst landscape to Oberbärgli, where a few steps aside lead to the viewpoint above the Oberbärglihüttli over the floor of the Justistal. At the fork take the path on the left towards the Bärglichäle, then go down through Bodmi and Stampf, past fens and alp huts, to Endorfallmi and back to Wilerallmi.",
+        "switches": "Wilerallmistrasse and the forest path up to Underbärgli; across the karst to Oberbärgli, with a short step aside to the Justistal viewpoint; left at the fork towards the Bärglichäle; down through Bodmi, Stampf and Endorfallmi back to Wilerallmi.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Wilerallmi – Oberbärgli",
+            "url": "https://www.outdooractive.com/it/r/256310183",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the mountain forest to Underbärgli, the little lake and the Spitzi Flue, the karst pastures of Oberbärgli or the view over the Justistal, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.5 km from Wilerallmi, the car park of the ski lift above Sigriswil, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From Wilerallmi by the Sennhütte Underbärgli to Oberbärgli, left towards the Bärglichäle and down by Bodmi, Stampf and Endorfallmi, on the signed paths of the Berner Wanderwege, as Interlaken Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 9.5 km, 700 m up and 699 m down, 3:35 h, Media, between 1,179 m and 1,833 m (Interlaken Tourismus, Outdooractive 256310183)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Wilerallmi – Oberbärgli”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops",
+          "Canton of Bern, Verordnung über den Wildtierschutz (WTSchV, BSG 922.63), Anhang 2 (Stand 1 December 2024), no. 22 Justistal, zone 1a: dogs on a lead (Kategorie E); from 1 September to 30 November the area may be entered only on the signed paths (Kategorie D)",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line crosses the cantonal wildlife reserve Justistal, zone 1a (no. 1022, WTSchV: dogs on a lead), and the federal fens Hindersurre and Widmoos/Endorfallmi, which have no dog rule of their own; no federal hunting reserve, bird reserve or park",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["OSM rates about 3.8 km of the climb and the karst plateau T2, a mountain path: steep in the forest, with limestone and holes in the grass up top; good boots and a steady pace","Part of the loop runs through the Justistal wildlife reserve, where dogs must be on a lead; from 1 September to 30 November stay on the signed paths","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly"],
+      terrainType: "A steep forest path, mountain paths over karst pastures and paved alp roads on the way down",
+      shadeDescription: "Mostly open: the climb is in mountain forest, the rest crosses sunny alp pastures and karst.",
+      terrainDescription: "A short, sporty mountain round on the Sigriswil ridge above Lake Thun. A steep forest path leads to the alp of Underbärgli, with a small alpine lake below the limestone wall of the Spitzi Flue and a memorial bench to the ultra-runner Andrea Huser; above it a grassy karst plateau leads to Oberbärgli and a breathtaking view down into the Justistal. The way back drops through alp pastures and fens to Endorfallmi.",
+      waterDescription: "Troughs and fountains by the alp huts: about 0.3 km out near Wilerallmi, then several on the way down, at about 7.0, 8.2, 8.7 and 9.1 km. Nothing on the climb or the plateau, so carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). In the Justistal wildlife reserve, which the walk crosses, keep your dog on a lead (Bern wildlife protection ordinance, reserve no. 22).",
+      tips: "Start at the Wilerallmi ski-lift car park above Sigriswil (free parking): a 9.5 km loop with 700 m of climb, 3:35 h as the board lists, though ORMA’s estimate for the steep climb is nearer 4 h 50. A mountain walk for summer and autumn; at 1,800 m snow lies late.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Wilerallmi – Oberbärgli", url: "https://www.outdooractive.com/it/r/256310183" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "Canton of Bern, Wildtierschutzverordnung (WTSchV, BSG 922.63), Anhang 2: Justistal reserve", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/922.63" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":3.66,"note":"A short side trip the board’s own line makes at Oberbärgli, about 90 m out and back to the viewpoint over the Justistal."}],
+      startPoint: { lat: 46.724573, lng: 7.738635, label: "Wilerallmi, the car park of the ski lift above Sigriswil, the published start" },
+      desc: "A sporty loop above Lake Thun, from Wilerallmi up through the mountain forest to the alps of Underbärgli and Oberbärgli, with a view into the Justistal, and down by Stampf and Endorfallmi: about 9.5 km, 3 h 35."
+    },
+    'heidiland-bad-ragaz-guschachopf': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Heidiland Tourismus on Outdooractive: “Percorso circolare Guschachopf”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bad Ragaz. A loop from the Bad Ragaz Post bus stop and back to it, as the page’s title and line give it (3.29 km line, guide on line 100%, line on guide 100%, clean; the page’s shape box says “point to point” because its start and end points sit 5 m apart). Roads: 100 m on Am Platz (tertiary) at the start, under 300 m; village lanes (Lattmanngasse, Hintergasse, Felsenkellerstrasse, Valenserstrasse) 720 m, 22%; the rest forest track (Alpenstrasse, Chrinasträsschen) and path. The walk leaves the village centre within 300 m and is otherwise in the woods: a nature walk. No SAC grade on OSM, board Facile; the last pitch to the viewpoint is a short, steep flight of steps (a staircase, not a ladder), which the board asks to take with care. Federal (geo.admin.ch identify, 16 Dec 2026): none on the line. Communal reserves (geodienste.ch Nutzungsplanung, Bad Ragaz Schutzverordnung 2009): no Naturschutzgebiet on the line (Heidiland screen of 3 Dec 2026). Dog rule: St. Gallen Hundegesetz art. 9, lead at public transport stops (the start). Low (514–759 m): good all year. EU-DEM 271 m up, 1:49 h DIN; the board’s 1:18 h is used.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bad Ragaz, Post – Felsenkellerstrasse – Chrinnenwald – St. Anne’s chapel – Guschachopf – Valenserstrasse – Bad Ragaz (Bad Ragaz)",
+      distance: 3.3,
+      elevation: 245,
+      hours: '1.3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board names and draws it: from the centre of Bad Ragaz up through the Chrinnenwald to the Guschachopf and back down a forest path (3.3 km, 245 m of climb, 1:18 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bad Ragaz Post bus stop in the village centre (train to Bad Ragaz, then bus 451), the board’s start.",
+        "sequence": "Cross Am Platz and take the Lattmanngasse and the Hintergasse to the Valenserstrasse, then the Felsenkellerstrasse up to the edge of the woods. A broad forest track, the Alpenstrasse and then the Chrinasträsschen, climbs through the Chrinnenwald past streams, a forest hut and the chapel of St. Anne, built in 1174; in autumn look out for mushrooms. The last bit of the climb is a short, steep flight of steps to the Guschachopf viewpoint, with a 360-degree view over Bad Ragaz, the Sarganserland and the Tamina bridge rising above the trees. Go down the Guschakopfweg, a well-made forest path, take a short stretch of the Valenserstrasse and go back down the Felsenkellerstrasse to the centre.",
+        "switches": "Am Platz, Lattmanngasse and Hintergasse; Felsenkellerstrasse to the woods; forest track through the Chrinnenwald past St. Anne’s chapel; steps up to the Guschachopf viewpoint; Guschakopfweg down; short stretch of the Valenserstrasse; Felsenkellerstrasse back to the centre.",
+        "sources": [
+          {
+            "label": "Heidiland Tourismus, Percorso circolare Guschachopf",
+            "url": "https://www.outdooractive.com/it/r/42392431",
+            "authority": "Heidiland Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track through the Chrinnenwald, St. Anne’s chapel from the path, the steps or the view from the Guschachopf, outdoors (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.3 km from Bad Ragaz, the Post bus stop in the village centre, as Heidiland Tourismus on Outdooractive publishes it; the stored line is drawn on 22 OSM ways along the published line, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Bad Ragaz by the Chrinnenwald to the Guschachopf and back to the village, as Heidiland Tourismus describes it (Bad Ragaz – Chrinnenwald – Guschachopf – Bad Ragaz).",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 3.3 km, 245 m up and 239 m down, 1:18 h, Facile, between 514 m and 759 m (Heidiland Tourismus, Outdooractive 42392431)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Heidiland Tourismus, “Percorso circolare Guschachopf”",
+          "Canton of St. Gallen, Hundegesetz (sGS 456.1, in force 1 January 2020), art. 9 Abs. 1: dogs on a lead at schools, playgrounds, sports grounds, public buildings, on public transport and at its stops; no lead on paths, forest or pastures in cantonal law",
+          "Commune of Bad Ragaz, Schutzverordnung (2009), art. 7 Abs. 1: dogs may not run free in nature reserves; geodienste.ch Nutzungsplanung St. Gallen: no communal nature reserve on the line",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: no BLN landscape, park, moor, amphibian site, hunting reserve or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The last bit up to the viewpoint is a short, steep flight of steps: take it slowly and keep your dog close","The start and finish cross the busy village centre of Bad Ragaz: keep your dog on a lead there and at the bus stop","A short stretch of the way down follows the asphalt Valenserstrasse: keep your dog close for cars"],
+      terrainType: "Village lanes, broad forest tracks and a forest path, with a short flight of steps",
+      shadeDescription: "Mostly in the shade of the Chrinnenwald; the viewpoint and the village streets are open.",
+      terrainDescription: "A short walk from the spa village of Bad Ragaz into the woods above it, past streams, a forest hut and the little chapel of St. Anne, built in 1174, to the sunny rock of the Guschachopf. Its 360-degree view takes in Bad Ragaz, the Rhine valley and the Sarganserland, and the bridge over the Tamina gorge rising above the treetops.",
+      waterDescription: "Fountains in the village centre at the start and finish; streams in the Chrinnenwald on the way up.",
+      dogNotes: "Keep your dog on a lead at the Bad Ragaz Post bus stop where the walk starts and ends: St. Gallen’s dog law asks for a lead at public transport stops (art. 9).",
+      tips: "Start at the Bad Ragaz Post bus stop, by train and bus 451: a 3.3 km loop with 245 m of climb, 1:18 h as the board lists. Low and mostly in the woods, it is a walk for every season; in autumn the woods are full of mushrooms.",
+      sourceLinks: [
+        { label: "Heidiland Tourismus, Percorso circolare Guschachopf", url: "https://www.outdooractive.com/it/r/42392431" },
+        { label: "Canton of St. Gallen dog law (Hundegesetz, sGS 456.1), art. 9", url: "https://www.gesetzessammlung.sg.ch/app/de/texts_of_law/456.1" },
+        { label: "Bad Ragaz, Schutzverordnung (2009), art. 7", url: "https://publikationen.sg.ch/fileadmin/ekab/community_laws/30/2020-12-28/Schutzverordnung_SVO.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.002787, lng: 9.500601, label: "Bad Ragaz, the Post bus stop in the village centre, the published start" },
+      desc: "A short loop from the centre of Bad Ragaz up through the Chrinnenwald, past St. Anne’s chapel, to the Guschachopf viewpoint over the Sarganserland, and back down a forest path: about 3.3 km, 1 h 20."
+    },
+    'heidiland-mels-chapfensee': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Heidiland Tourismus on Outdooractive: “Percorso ad anello Chapfensee”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Mels. A loop with a stem, as the board draws it (4.07 km line, guide on line 95%, line on guide 97%): the stretch from Vermol is walked out and back, 26% of the line, so the walk carries shape lollipop. Roads: the Vermölerstrasse and the Tamonserstrasse at Vermol (unclassified) 330 m, 8%; no tertiary or bigger road; the board counts 17% asphalt. T1 (board), OSM hiking 1.4 km. Federal (geo.admin.ch identify, 16 Dec 2026): the BLN landscape Melser Hinterberg – Flumser Kleinberg and the federal raised bog and fen Chapfensee (no dog rule of their own); no hunting reserve, bird reserve or wildlife rest zone. Dog rules: Mels Schutzverordnung (28 October 2025), art. 16bis, no letting dogs off the lead in the Chapfensee area (about 2.8 km of the line, round the lake), and Mels Hundereglement (2008), art. 3, lead in nature reserves and on busy paths. The board warns that the lake is popular with bikers. EU-DEM 107 m up, 1:18 h DIN. Board lists all twelve months; season from the snow estimate (1,028–1,128 m).
+      // The stored line follows the board’s own line, 95% and 97%.
+      area: "Vermol car park – woodland path – Chapfensee dam – round the lake – Vermol (Mels)",
+      distance: 4.2,
+      elevation: 125,
+      hours: '1.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem, as the board draws it: down from Vermol through the wood, round the Chapfensee and back up the same woodland path for the last stretch (4.2 km, 125 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Vermol, above Mels on the road to the Chapfensee, the board’s start.",
+        "sequence": "From Vermol the path leads gently downhill through an idyllic wood to the Chapfensee. Cross by the dam; the reservoir hardly looks like one, set in the old moorland landscape. At the head of the lake there are fire places and picnic spots. Walk on round the lake, past a protected raised bog, to its western end, then take the pretty forest path back up, joining the way you came for the last stretch to Vermol.",
+        "switches": "Woodland path down from Vermol; the Chapfensee dam; round the lake past the fire places and the raised bog; forest path back up; last stretch the same way to Vermol.",
+        "sources": [
+          {
+            "label": "Heidiland Tourismus, Percorso ad anello Chapfensee",
+            "url": "https://www.outdooractive.com/it/r/23430744",
+            "authority": "Heidiland Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path round the Chapfensee or the lake from the path, outdoors (a CC0 Commons file “Chapfensee.jpg” lies 3 m from the line and still has to be checked against the photo rules) (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.2 km from Vermol, the car park, as Heidiland Tourismus on Outdooractive publishes it; the stored line is drawn on 32 OSM ways along the published line, 4.1 km, with 95% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From Vermol down to the Chapfensee, round the lake and back to Vermol, as Heidiland Tourismus describes it (Vermol – Chapfensee – Vermol).",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 4.2 km, 125 m up and down, 1:15 h, T1 Facile, between 1,028 m and 1,128 m (Heidiland Tourismus, Outdooractive 23430744)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Heidiland Tourismus, “Percorso ad anello Chapfensee”",
+          "Commune of Mels, Schutzverordnung (28 October 2025), art. 7: no letting dogs run free in nature reserves; art. 16bis: no unleashing dogs in the Chapfensee area",
+          "Commune of Mels, Hundereglement (2008), art. 3: dogs on a lead on busy roads and paths and in nature reserves",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: the line lies in the BLN landscape Melser Hinterberg – Flumser Kleinberg and passes the federal raised bog and fen Chapfensee, which have no dog rule of their own; no hunting reserve, bird reserve or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Round the Chapfensee Mels forbids letting dogs off the lead: keep your dog on a lead there, and out of the protected bog and the lake shore","The lake is popular with mountain bikers: keep your dog close on the shared paths"],
+      terrainType: "Woodland paths, a forest track and a short stretch of quiet lane",
+      shadeDescription: "Mostly in the shade of the woods round the lake; the dam and the picnic spots are open.",
+      terrainDescription: "An easy round on the Melser Hinterberg, high above Mels and the Seez valley. The Chapfensee is a small reservoir that looks like a mountain lake, set in a protected moorland of raised bog and fen; fire places and benches line its shore, and the woods around it make it a cool walk on a summer day.",
+      waterDescription: "A fountain at Vermol at the start and another by the picnic area on the lake, about 2.5 km out. The lake and the bog are protected: give your dog water from the fountains.",
+      dogNotes: "Keep your dog on a lead round the Chapfensee: Mels forbids letting dogs off the lead in the Chapfensee area (protection ordinance 2025, art. 16bis), and asks for a lead in its nature reserves (dog regulation, art. 3).",
+      tips: "Start at the Vermol car park above Mels: a 4.2 km loop with 125 m of climb, 1:15 h as the board lists. Bring a sausage for the fire places by the lake; on summer weekends go early, as the lake is a popular picnic spot.",
+      sourceLinks: [
+        { label: "Heidiland Tourismus, Percorso ad anello Chapfensee", url: "https://www.outdooractive.com/it/r/23430744" },
+        { label: "Mels, Schutzverordnung (2025), art. 16bis: Chapfensee", url: "https://www.mels.ch/_doc/6654377" },
+        { label: "Mels, Hundereglement (2008), art. 3", url: "https://publikationen.sg.ch/fileadmin/ekab/community_laws/99/2019-09-26/Hundereglement_01.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 47.039032, lng: 9.382372, label: "Vermol, the car park, the published start" },
+      desc: "An easy loop from Vermol above Mels, down through the woods and round the Chapfensee in its protected moorland, and back: about 4.2 km, 1 h 15."
+    },
+    'anniviers-chandolin-mayens-loop': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Anniviers Tourisme on Outdooractive: “Chandolin - Percorso ad anello dei Mayens n. 26”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Anniviers (Chandolin). A loop with a stem, as the board draws it (3.92 km line, guide on line 100%, line on guide 100%): the Chemin de la Raye below Chandolin is walked down and back up, 21% of the line, so the walk carries shape lollipop. Roads: 120 m on the Route des Plampras and the Route de Saint-Luc (tertiary) through the village at the start and end, under 300 m; the Chemin de Grévé (service) 270 m; the rest is path and track (Route des Mélèzes, a forest road). T1 on OSM, board Media. Federal: the page lists the federal landscape inventory site “Chandolin” among its protected areas (a landscape inventory with no access or dog rule); geo.admin.ch identify (screen of 4 Dec 2026) found no hunting reserve, bird reserve, park or wildlife rest zone on the line. The line shares 32% with the live St-Luc – Chandolin historic trail (the Route des Mélèzes), under the 70% duplicate rule. Dog rules: Anniviers police regulation art. 72 al. 1, lead inside the localities, and Valais LALPA art. 30, lead near livestock. Board months April to November (screen of 4 Dec 2026). EU-DEM 307 m up, 2:08 h DIN; the board’s 1:30 h is used.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chandolin – Chemin de la Raye – communal barn – the mill – La Rèche – Mayens du Zoc – Chandolin (Anniviers)",
+      distance: 3.9,
+      elevation: 278,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem, as the board draws it: down the Chemin de la Raye from Chandolin, round by the communal barn, the mill, La Rèche and the Mayens du Zoc, and back up the same path for the last stretch (3.9 km, 278 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Chandolin, by the tourist office and the post office (postbus from Sierre via Vissoie), the board’s start.",
+        "sequence": "Go down through the village and take the Chemin de la Raye down the slope, then turn off towards the communal barn on the Chemin de Grévé. Carry on in the direction of St-Luc on the track and the Route des Mélèzes, past the Croix de la Touèrle, and follow the old mill, worth a short visit. Climb gently to the mayens of La Rèche, then face the steep climb to the Mayens du Zoc by the Croix du Mayen. Follow the signs uphill, by the Chemin du Zoc and its steps, back up the Chemin de la Raye to the old village of Chandolin.",
+        "switches": "Chemin de la Raye down from Chandolin; Chemin de Grévé to the communal barn; track and Route des Mélèzes towards St-Luc past the mill; gently up to La Rèche; steep climb to the Mayens du Zoc; Chemin du Zoc and Chemin de la Raye back up to Chandolin.",
+        "sources": [
+          {
+            "label": "Val d’Anniviers, Chandolin - Percorso ad anello dei Mayens n. 26",
+            "url": "https://www.outdooractive.com/it/r/800049278",
+            "authority": "Anniviers Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path below Chandolin by the communal barn, the mill on the way to St-Luc, or the Mayens de la Rèche or du Zoc (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.9 km from Chandolin, by the tourist office in the village, as Anniviers Tourisme on Outdooractive publishes it; the stored line is drawn on 14 OSM ways along the published line, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Signed loop no. 26 of the Mayens, from Chandolin down the Chemin de la Raye, by the communal barn, the mill and La Rèche and up by the Mayens du Zoc, as Anniviers Tourisme describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 3.9 km, 278 m up and down, 1:30 h, Media, between 1,700 m and 1,978 m (Anniviers Tourisme, Outdooractive 800049278)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val d’Anniviers, “Chandolin - Percorso ad anello dei Mayens n. 26”",
+          "Commune d’Anniviers, Règlement de police (homologated 26 August 2015), art. 72 al. 1: dogs must be chipped, kept on a lead inside the localities and under control outside them",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: no hunting reserve, bird reserve, park or wildlife rest zone on the line (screen of 4 December 2026)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The climb from La Rèche to the Mayens du Zoc is short but steep, with a few steps: take it slowly with older dogs","Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The start and finish run through Chandolin on the village road: keep your dog on a lead in the village, as the commune asks"],
+      terrainType: "Paths, a forest road and farm tracks among old mayens, with a steep climb",
+      shadeDescription: "Half shaded: larch woods on the Route des Mélèzes, open meadows round the mayens.",
+      terrainDescription: "A short round through the mayens below Chandolin, one of the highest villages in the Alps lived in all year: the clusters of old wooden barns and summer houses where families once moved with their cattle between the valley and the alp. The loop passes the communal barn and an old mill, crosses larch woods and meadows, and climbs back to the village of dark wooden chalets.",
+      waterDescription: "A fountain in Chandolin at the start and a trough about 0.5 km down the Chemin de la Raye; nothing after that, so carry water for your dog.",
+      dogNotes: "Keep your dog on a lead in Chandolin, as the Anniviers police regulation asks inside the villages, and near cows or sheep on the pastures (Valais animal-protection law, art. 30).",
+      tips: "Start in Chandolin by the tourist office, by postbus from Sierre: a 3.9 km loop with 278 m of climb, 1:30 h as the board lists. The board lists it from April to November; the old mill is worth a short visit.",
+      sourceLinks: [
+        { label: "Val d’Anniviers, Chandolin - Percorso ad anello dei Mayens n. 26", url: "https://www.outdooractive.com/it/r/800049278" },
+        { label: "Commune d’Anniviers, police regulation (art. 72, dogs)", url: "https://www.anniviers.org/data/documents/2_Administration/Reglements/Police/20180826_Police.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.251834, lng: 7.597853, label: "Chandolin, by the tourist office in the village, the published start" },
+      desc: "A short loop below Chandolin, down to the communal barn, along past an old mill to the mayens of La Rèche and steeply back up by the Mayens du Zoc: about 3.9 km, 1 h 30."
+    },
+    'anniviers-chandolin-botanical-yellow': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo holds, Switzerland batch 2: walks held only for a missing photo, built with their ORMA route map as the picture (owner, 10 December 2026), from Bellinzona e Valli Turismo, the Naturpark Diemtigtal, Lugano Region, Ticino Turismo, Interlaken Tourismus, Heidiland Tourismus and Anniviers Tourisme on Outdooractive).
+      // Anniviers Tourisme on Outdooractive: “Chandolin - Passeggiate Botaniche: sentiero didattico giallo”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Anniviers (Chandolin). Loop as published (3.53 km line, guide on line 100%, line on guide 100%, clean). Roads: the Chemin du Vieux Mélèze (residential) 405 m, 11%; no tertiary or bigger road; the rest is path (2.4 km) and the forest road of the Tsapé. T1 (OSM hiking); the board gives no grade and calls the trail “accessible to all”. The page says to turn left “just after the chairlift” (the Tsapé chairlift from Chandolin), a landmark only; no lift is used. Federal (geo.admin.ch identify, screen of 4 Dec 2026): no protected area on the line. The line shares 53% of its length with the live Lac Noir loop from Chandolin (the Sierre–Zinal path and the Tsapé road), under the 70% duplicate rule. Dog rules: Anniviers police regulation art. 72 al. 1, lead inside the localities, and Valais LALPA art. 30, lead near livestock (the alp of Plan Losier). No board months: season from the snow estimate (high point 2,150 m). EU-DEM 175 m up, 1:23 h DIN; the board’s 1:15 h is used.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chandolin, tourist office – Chemin du Vieux Mélèze – Old Larch – Les Boûss – Plan Losier – Route du Tsapé – Chandolin (Anniviers)",
+      distance: 3.6,
+      elevation: 172,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop, as the board describes and draws it: up on the Sierre–Zinal path and through the forest to Plan Losier, and back down by the pastures and the Tsapé forest road (3.6 km, 172 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office in Chandolin (postbus from Sierre via Vissoie), the board’s start.",
+        "sequence": "Follow the path of the Sierre–Zinal race out of the village on the Chemin du Vieux Mélèze, past the Old Larch of the Armèles and the Croix des Litettes. Just after the chairlift, take the path on the left towards Plan Losier, the first alp, climbing through the forest past the panels of the botanical trail by Les Boûss and Les Ziroudes. The last station is at Plan Losier, by the alp of Chandolin. From Plan Losier take the path across the pastures, then the forest road of the Tsapé down to the village.",
+        "switches": "Chemin du Vieux Mélèze on the Sierre–Zinal path past the Old Larch; left just after the chairlift towards Plan Losier; through the forest past the panels to Plan Losier; path across the pastures; Route du Tsapé down to Chandolin.",
+        "sources": [
+          {
+            "label": "Val d’Anniviers, Chandolin - Passeggiate Botaniche: sentiero didattico giallo",
+            "url": "https://www.outdooractive.com/it/r/56667096",
+            "authority": "Anniviers Tourisme",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Sierre–Zinal path above Chandolin towards Plan Losier, the pastures at Plan Losier, or a panel of the botanical trail (no Commons or Mapillary photo on the line found)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.6 km from Chandolin, the tourist office, as Anniviers Tourisme on Outdooractive publishes it; the stored line is drawn on 11 OSM ways along the published line, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The yellow botanical trail of Chandolin, from the tourist office on the Sierre–Zinal path, left after the chairlift to Plan Losier and back by the pastures and the Tsapé forest road, as Anniviers Tourisme describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official loop: 3.6 km, 172 m up and down, 1:15 h, between 1,978 m and 2,150 m (Anniviers Tourisme, Outdooractive 56667096)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Val d’Anniviers, “Chandolin - Passeggiate Botaniche: sentiero didattico giallo”",
+          "Commune d’Anniviers, Règlement de police (homologated 26 August 2015), art. 72 al. 1: dogs must be chipped, kept on a lead inside the localities and under control outside them",
+          "Valais LALPA (SGS 455.1), art. 30: dogs on a lead in villages, by schools and near livestock, under control elsewhere",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 December 2026: no hunting reserve, bird reserve, park or wildlife rest zone on the line (screen of 4 December 2026)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The first stretch is the Sierre–Zinal race path, busy on race day in August and with walkers in summer: keep your dog close"],
+      terrainType: "A village lane, forest and alp paths, and a forest road",
+      shadeDescription: "Half shaded: larch and pine forest on the way up, open pastures at Plan Losier.",
+      terrainDescription: "A short botanical round above Chandolin, through larch and pine forest to the first alp pastures. Panels along the way present the flora of the region in untouched nature, and the trail starts by the Old Larch of the Armèles, a great tree centuries old; with luck you may see some of the animals of the forest.",
+      waterDescription: "Fountains in Chandolin at the start and finish; nothing on the trail itself, so carry water for your dog.",
+      dogNotes: "Keep your dog on a lead in Chandolin, as the Anniviers police regulation asks inside the villages, and near cows or sheep on the pastures (Valais animal-protection law, art. 30).",
+      tips: "Start at the tourist office in Chandolin, by postbus from Sierre: a 3.6 km loop with 172 m of climb, 1:15 h as the board lists. Around 2,000 m, it is a summer and early-autumn walk; the Illhorn hut and the Tsapé restaurant are a short way above the trail.",
+      sourceLinks: [
+        { label: "Val d’Anniviers, Chandolin - Passeggiate Botaniche: sentiero didattico giallo", url: "https://www.outdooractive.com/it/r/56667096" },
+        { label: "Commune d’Anniviers, police regulation (art. 72, dogs)", url: "https://www.anniviers.org/data/documents/2_Administration/Reglements/Police/20180826_Police.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.251937, lng: 7.597917, label: "Chandolin, the tourist office, the published start" },
+      desc: "A short botanical loop above Chandolin, past the Old Larch and up through the forest to the alp of Plan Losier, and back by the pastures and the Tsapé forest road: about 3.6 km, 1 h 15."
     }
   };
 

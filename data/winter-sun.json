@@ -221,10 +221,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "anniviers-chandolin-botanical-yellow": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 16
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "hours": 5.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 17
     },
     "anniviers-grimentz-giro-di-roua": {
       "hours": 2.7,
@@ -1481,6 +1491,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "bellinzona-selvasecca-lucomagno": {
+      "hours": 4.4,
+      "noSunShare": 0.11,
+      "points": 18
+    },
     "bellwald-egga-fieschertal-st-anna": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -2299,6 +2314,26 @@
     "dents-du-midi-morgins-sentier-des-abeilles": {
       "hours": 3.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "hours": 3.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "hours": 1.4,
+      "noSunShare": 0.17,
+      "points": 18
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "hours": 1.8,
+      "noSunShare": 0.2,
       "points": 20
     },
     "dmo-belluno-anello-monte-pezza": {
@@ -3816,6 +3851,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "heidiland-bad-ragaz-guschachopf": {
+      "hours": 3.4,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "heidiland-mels-chapfensee": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 18
+    },
     "heidiland-sargans-mels-wine-route": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -3888,6 +3933,11 @@
     },
     "interlaken-sigriswil-blueme": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -7386,6 +7436,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "lugano-montecenerino-strada-storica": {
+      "hours": 3.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lugano-novaggio-sentiero-meraviglie": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -7393,6 +7448,11 @@
     },
     "lugano-passeggiare-in-capriasca": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lugano-san-zeno-nature-trail": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -13840,6 +13900,11 @@
       "hours": 6.8,
       "noSunShare": 0,
       "points": 10
+    },
+    "ticino-melano-cascata-del-botto": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "tolmezzo-cai-459-tolmezzo": {
       "hours": 6.1,

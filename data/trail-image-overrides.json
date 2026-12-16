@@ -706,6 +706,21 @@
       }
     },
     {
+      "id": "anniviers-chandolin-botanical-yellow",
+      "approvedReviewId": "orma-route-map-anniviers-chandolin-botanical-yellow",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anniviers-chandolin-botanical-yellow-route-map.jpg",
+        "heroImage": "images/trails/anniviers-chandolin-botanical-yellow-route-map.jpg",
+        "imageAlt": "Route map of Yellow botanical trail above Chandolin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "anniviers-chandolin-lac-noir-illsee",
       "approvedReviewId": "commons-anniviers-chandolin-lac-noir-illsee-on-route",
       "approvedAt": "2026-12-04T22:00:00.000Z",
@@ -720,6 +735,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Weisshorn,_Besso,_Ober_Gabelhorn_et_Cervin.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "anniviers-chandolin-mayens-loop",
+      "approvedReviewId": "orma-route-map-anniviers-chandolin-mayens-loop",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/anniviers-chandolin-mayens-loop-route-map.jpg",
+        "heroImage": "images/trails/anniviers-chandolin-mayens-loop-route-map.jpg",
+        "imageAlt": "Route map of Mayens loop below Chandolin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -4538,6 +4568,21 @@
       }
     },
     {
+      "id": "bellinzona-selvasecca-lucomagno",
+      "approvedReviewId": "orma-route-map-bellinzona-selvasecca-lucomagno",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/bellinzona-selvasecca-lucomagno-route-map.jpg",
+        "heroImage": "images/trails/bellinzona-selvasecca-lucomagno-route-map.jpg",
+        "imageAlt": "Route map of Selvasecca forest reserve loop at Acquacalda: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "bellwald-egga-fieschertal-st-anna",
       "approvedReviewId": "orma-route-map-bellwald-egga-fieschertal-st-anna",
       "approvedAt": "2026-12-11T23:30:00.000Z",
@@ -7138,6 +7183,66 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Church_in_Morgins_06.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "diemtigtal-grimmialp-round-walk",
+      "approvedReviewId": "orma-route-map-diemtigtal-grimmialp-round-walk",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/diemtigtal-grimmialp-round-walk-route-map.jpg",
+        "heroImage": "images/trails/diemtigtal-grimmialp-round-walk-route-map.jpg",
+        "imageAlt": "Route map of Grimmialp round walk from Senggiweid: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "diemtigtal-grimmijutz-yodel-trail",
+      "approvedReviewId": "orma-route-map-diemtigtal-grimmijutz-yodel-trail",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/diemtigtal-grimmijutz-yodel-trail-route-map.jpg",
+        "heroImage": "images/trails/diemtigtal-grimmijutz-yodel-trail-route-map.jpg",
+        "imageAlt": "Route map of GrimmiJutz yodel trail from Grimmialp to the Stierenberg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "diemtigtal-grimmimutz-adventure-trail",
+      "approvedReviewId": "orma-route-map-diemtigtal-grimmimutz-adventure-trail",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/diemtigtal-grimmimutz-adventure-trail-route-map.jpg",
+        "heroImage": "images/trails/diemtigtal-grimmimutz-adventure-trail-route-map.jpg",
+        "imageAlt": "Route map of Grimmimutz adventure trail at Grimmialp: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "diemtigtal-riedli-wiriehorn",
+      "approvedReviewId": "orma-route-map-diemtigtal-riedli-wiriehorn",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/diemtigtal-riedli-wiriehorn-route-map.jpg",
+        "heroImage": "images/trails/diemtigtal-riedli-wiriehorn-route-map.jpg",
+        "imageAlt": "Route map of From Riedli up to the Wiriehorn mountain hotel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -11948,6 +12053,36 @@
       }
     },
     {
+      "id": "heidiland-bad-ragaz-guschachopf",
+      "approvedReviewId": "orma-route-map-heidiland-bad-ragaz-guschachopf",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heidiland-bad-ragaz-guschachopf-route-map.jpg",
+        "heroImage": "images/trails/heidiland-bad-ragaz-guschachopf-route-map.jpg",
+        "imageAlt": "Route map of Guschachopf viewpoint loop from Bad Ragaz: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "heidiland-mels-chapfensee",
+      "approvedReviewId": "orma-route-map-heidiland-mels-chapfensee",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/heidiland-mels-chapfensee-route-map.jpg",
+        "heroImage": "images/trails/heidiland-mels-chapfensee-route-map.jpg",
+        "imageAlt": "Route map of Chapfensee loop from Vermol: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "heidiland-sargans-mels-wine-route",
       "approvedReviewId": "commons-heidiland-sargans-mels-wine-route-on-route",
       "approvedAt": "2026-12-03T12:00:00.000Z",
@@ -12194,6 +12329,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:H%C3%A4ngebr%C3%BCcke_Panoramarundweg_Thunersee_2012_-_panoramio_(8).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "interlaken-wilerallmi-oberbaergli",
+      "approvedReviewId": "orma-route-map-interlaken-wilerallmi-oberbaergli",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/interlaken-wilerallmi-oberbaergli-route-map.jpg",
+        "heroImage": "images/trails/interlaken-wilerallmi-oberbaergli-route-map.jpg",
+        "imageAlt": "Route map of Wilerallmi – Oberbärgli loop above Sigriswil: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -22834,6 +22984,21 @@
       }
     },
     {
+      "id": "lugano-montecenerino-strada-storica",
+      "approvedReviewId": "orma-route-map-lugano-montecenerino-strada-storica",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-montecenerino-strada-storica-route-map.jpg",
+        "heroImage": "images/trails/lugano-montecenerino-strada-storica-route-map.jpg",
+        "imageAlt": "Route map of Montecenerino historic road from Rivera to Quartino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "lugano-novaggio-sentiero-meraviglie",
       "approvedReviewId": "mapillary-lugano-novaggio-sentiero-meraviglie-on-route",
       "approvedAt": "2026-12-03T09:00:00.000Z",
@@ -22865,6 +23030,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bosco_san_clemente_-_panoramio.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lugano-san-zeno-nature-trail",
+      "approvedReviewId": "orma-route-map-lugano-san-zeno-nature-trail",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lugano-san-zeno-nature-trail-route-map.jpg",
+        "heroImage": "images/trails/lugano-san-zeno-nature-trail-route-map.jpg",
+        "imageAlt": "Route map of San Zeno nature trail from Lamone to Taverne: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -42813,6 +42993,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=960098728128683",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "ticino-melano-cascata-del-botto",
+      "approvedReviewId": "orma-route-map-ticino-melano-cascata-del-botto",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/ticino-melano-cascata-del-botto-route-map.jpg",
+        "heroImage": "images/trails/ticino-melano-cascata-del-botto-route-map.jpg",
+        "imageAlt": "Route map of Cascata del Botto from Melano to Rovio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

@@ -24121,6 +24121,110 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "bellinzona-selvasecca-lucomagno": {
+      "url": "https://www.outdooractive.com/it/r/801528728",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys tourist board, on Outdooractive)",
+      "name": "Riserva forestale della Selvasecca, Lucomagno",
+      "quote": "Distanza 4 km · Durata 1:30 h · Salita 183 m · Discesa 183 m · Facile · “L’unico esteso bosco di pino cembro in Ticino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "url": "https://www.outdooractive.com/it/r/37941113",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Percorso per passeggino Grimmialp",
+      "quote": "Distanza 5,5 km · Durata 1:45 h · Salita 123 m · Discesa 123 m · T1, Facile · “Semplicemente un bel giro”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "url": "https://www.outdooractive.com/it/r/37266554",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Percorso avventura Grimmimutz",
+      "quote": "Distanza 4,1 km · Durata 1:30 h · Salita 186 m · Discesa 186 m · T1, Facile · “I bambini leggono lungo il percorso la storia di Grimmimutz, giocano alle tappe e scoprono la natura”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "url": "https://www.outdooractive.com/it/r/62907200",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Stazione a valle Riedli fino all’hotel di montagna Wiriehorn",
+      "quote": "Distanza 5,4 km · Durata 1:45 h · Salita 427 m · Discesa 0 m · T1, Facile · “Chi preferisce camminare in discesa: l’escursione è anche ben percorribile in ordine inverso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "url": "https://www.outdooractive.com/it/r/803163694",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Esperienza yodel GrimmiJutz",
+      "quote": "Distanza 6 km · Durata 2:00 h · Salita 126 m · Discesa 611 m · T2, Media · “Il sentiero ti porta dalla stazione a monte della ferrovia di Grimmialp indietro in valle”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lugano-montecenerino-strada-storica": {
+      "url": "https://www.outdooractive.com/it/r/800822473",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Via storica del Montecenerino",
+      "quote": "Distanza 6,8 km · Durata 2:10 h · Salita 186 m · Discesa 440 m · T2, Media · “L’antico selciato che scavalca il Monte Ceneri, collegando Rivera a Quartino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ticino-melano-cascata-del-botto": {
+      "url": "https://www.outdooractive.com/it/r/801413682",
+      "publisher": "Ticino Turismo (the cantonal tourist board, on Outdooractive)",
+      "name": "Melano - Cascata del Botto - Rovio",
+      "quote": "Distanza 2,5 km · Durata 0:55 h · Salita 211 m · Facile · “Il rientro può avvenire … rientrando altrimenti dal sentiero utilizzato all’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lugano-san-zeno-nature-trail": {
+      "url": "https://www.outdooractive.com/it/r/800741434",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Sentiero naturalistico San Zeno",
+      "quote": "Distanza 5 km · Durata 1:35 h · Salita 217 m · Discesa 197 m · T2, Media · “Lunghezza del percorso: circa 3,5 km” · “Sentiero educativo creato con la prospettiva di avvicinare il maggior numero possibile di persone all’ambiente naturale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "url": "https://www.outdooractive.com/it/r/256310183",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Wilerallmi – Oberbärgli",
+      "quote": "Distanza 9,5 km · Durata 3:35 h · Salita 700 m · Discesa 699 m · Media · “Breve escursione sportiva in montagna da Wilerallmi attraverso il ripido bosco di montagna fino all’alpe Underbärgli”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "heidiland-bad-ragaz-guschachopf": {
+      "url": "https://www.outdooractive.com/it/r/42392431",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso circolare Guschachopf",
+      "quote": "Distanza 3,3 km · Durata 1:18 h · Salita 245 m · Discesa 239 m · Facile · “Il punto panoramico ricompensa con una magnifica vista su Bad Ragaz e il Sarganserland”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "heidiland-mels-chapfensee": {
+      "url": "https://www.outdooractive.com/it/r/23430744",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso ad anello Chapfensee",
+      "quote": "Distanza 4,2 km · Durata 1:15 h · Salita 125 m · Discesa 125 m · T1, Facile · “Percorso ad anello presso il bello Chapfensee sopra Mels”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "url": "https://www.outdooractive.com/it/r/800049278",
+      "publisher": "Val d’Anniviers (Anniviers Tourisme, the valley’s tourist office, on Outdooractive)",
+      "name": "Chandolin - Percorso ad anello dei Mayens n. 26",
+      "quote": "Distanza 3,9 km · Durata 1:30 h · Salita 278 m · Discesa 278 m · Media · “Percorrete la zona rustica e bucolica dei Mayens di Chandolin”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "anniviers-chandolin-botanical-yellow": {
+      "url": "https://www.outdooractive.com/it/r/56667096",
+      "publisher": "Val d’Anniviers (Anniviers Tourisme, the valley’s tourist office, on Outdooractive)",
+      "name": "Chandolin - Passeggiate Botaniche: sentiero didattico giallo",
+      "quote": "Distanza 3,6 km · Durata 1:15 h · Salita 172 m · Discesa 172 m · “Anello attraverso la foresta e l’alpeggio, alla scoperta del Vecchio Larice di Chandolin”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }
