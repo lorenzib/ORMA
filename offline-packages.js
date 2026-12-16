@@ -2593,6 +2593,7 @@
     'savoie-areches-beaufort-la-grande-berge': "La Grande Berge from the Plan de la Lai",
     'savoie-boucle-de-la-fullie': "Boucle de la Fullie from Praz-Gelaz",
     'savoie-boucle-du-fornet-par-la-cascade-du-fornet': "Fornet waterfall loop from Le Fornet",
+    'savoie-boucle-du-replat': "Boucle du Replat from Valmeinier 1500",
     'savoie-champ-fleury-le-mont': "Le Mont from Champ Fleury",
     'savoie-claret-tourmentier': "Tourmentier from Claret",
     'savoie-cote-chosson-la-rave': "La Rave from Côte Chosson",
