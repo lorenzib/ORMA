@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie",
+  "distanceKm": 6.2,
+  "ascentM": 487,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1267
+    },
+    {
+      "km": 0.5,
+      "elev": 1338
+    },
+    {
+      "km": 0.9,
+      "elev": 1413
+    },
+    {
+      "km": 1.4,
+      "elev": 1495
+    },
+    {
+      "km": 1.9,
+      "elev": 1595
+    },
+    {
+      "km": 2.3,
+      "elev": 1665
+    },
+    {
+      "km": 2.8,
+      "elev": 1690
+    },
+    {
+      "km": 3.1,
+      "elev": 1744
+    },
+    {
+      "km": 3.2,
+      "elev": 1717
+    },
+    {
+      "km": 3.7,
+      "elev": 1669
+    },
+    {
+      "km": 4.2,
+      "elev": 1616
+    },
+    {
+      "km": 4.6,
+      "elev": 1519
+    },
+    {
+      "km": 5.1,
+      "elev": 1438
+    },
+    {
+      "km": 5.6,
+      "elev": 1369
+    },
+    {
+      "km": 6,
+      "elev": 1288
+    },
+    {
+      "km": 6.2,
+      "elev": 1267
+    }
+  ]
+}

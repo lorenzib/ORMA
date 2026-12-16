@@ -1362,6 +1362,12 @@
       ],
       "highPoint": 1055
     },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 949
+    },
     "bosentino-castel-vigolo": {
       "regions": [
         "IT-32-TN-10"
@@ -1888,6 +1894,12 @@
       ],
       "highPoint": 1868
     },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "regions": [
+        "IT-34-BL-05"
+      ],
+      "highPoint": 1977
+    },
     "chiusaforte-cai-623-casera-larice": {
       "regions": [
         "IT-36-UD-04"
@@ -1961,6 +1973,12 @@
       ],
       "highPoint": 982
     },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "regions": [
+        "IT-34-BL-03"
+      ],
+      "highPoint": 1993
+    },
     "como-intelvi-rifugio-prabello": {
       "regions": [
         "CH-6132",
@@ -1994,6 +2012,42 @@
         "IT-34-BL-02"
       ],
       "highPoint": 1488
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1718
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 2092
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1795
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1685
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1744
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "regions": [
+        "IT-34-BL-02"
+      ],
+      "highPoint": 1468
     },
     "cortina-forcella-lerosa": {
       "regions": [
@@ -5903,6 +5957,12 @@
         "CH-6131"
       ],
       "highPoint": 599
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 1080
     },
     "madruzzo-roggia-di-calavino": {
       "regions": [
@@ -11201,6 +11261,12 @@
       ],
       "highPoint": 1180
     },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 1131
+    },
     "riva-bastione-santa-maria-maddalena": {
       "regions": [
         "IT-32-TN-18"
@@ -11800,6 +11866,12 @@
       ],
       "highPoint": 1095
     },
+    "tambre-osmcai-922-pian-canaie": {
+      "regions": [
+        "IT-34-BL-05"
+      ],
+      "highPoint": 1662
+    },
     "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
       "regions": [
         "IT-34-BL-05",
@@ -11846,6 +11918,12 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1958
+    },
+    "telve-sat-e374-malga-d-ezze": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 2098
     },
     "tenna-anello-del-colle": {
       "regions": [

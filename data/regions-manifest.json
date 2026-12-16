@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:15:58.621Z",
+  "generatedAt": "2026-12-16T03:07:30.371Z",
   "regions": {
     "dolomites": {
-      "trailCount": 686,
-      "trails": "data/regions/dolomites-trails.js?v=8895a62f1d6f",
+      "trailCount": 696,
+      "trails": "data/regions/dolomites-trails.js?v=7c0f633617c8",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=37d0d38f2aec",
@@ -691,6 +691,16 @@
         "paluat-malga-valmaggiore": "data/trail-details/paluat-malga-valmaggiore.js?v=53b178aee92f",
         "ferrari-biotopo-laghestel": "data/trail-details/ferrari-biotopo-laghestel.js?v=7d93e918a428",
         "albiano-biotopo-monte-barco": "data/trail-details/albiano-biotopo-monte-barco.js?v=de7ca5e8db2b",
+        "telve-sat-e374-malga-d-ezze": "data/trail-details/telve-sat-e374-malga-d-ezze.js?v=98a0e834c857",
+        "revine-lago-osmcai-1032-pian-de-le-femene": "data/trail-details/revine-lago-osmcai-1032-pian-de-le-femene.js?v=27c21ee72aba",
+        "tambre-osmcai-922-pian-canaie": "data/trail-details/tambre-osmcai-922-pian-canaie.js?v=1fb2d8bf933a",
+        "chies-d-alpago-osmcai-979-bivacco-toffolon": "data/trail-details/chies-d-alpago-osmcai-979-bivacco-toffolon.js?v=e52852aa1c41",
+        "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": "data/trail-details/cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon.js?v=ce7c76ed4497",
+        "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": "data/trail-details/cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora.js?v=4e77328dbbe9",
+        "cortina-d-ampezzo-osmcai-416-lago-ghedina": "data/trail-details/cortina-d-ampezzo-osmcai-416-lago-ghedina.js?v=a71b598e34e2",
+        "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": "data/trail-details/cortina-d-ampezzo-osmcai-413-rifugio-col-druscie.js?v=ec781e27b7a6",
+        "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": "data/trail-details/cortina-d-ampezzo-osmcai-410-baita-pie-tofana.js?v=242b9c1c64cb",
+        "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": "data/trail-details/cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana.js?v=4e0c5fd888e7",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1278,8 +1288,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 67,
-      "trails": "data/regions/friuli-trails.js?v=8f7726638263",
+      "trailCount": 68,
+      "trails": "data/regions/friuli-trails.js?v=111d3e7e68dc",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -1347,7 +1357,8 @@
         "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": "data/trail-details/santo-stefano-di-cadore-osmcai-197-malga-chiastellin.js?v=6d28831261c5",
         "paularo-osmcai-454-passo-pecol-di-chiaula": "data/trail-details/paularo-osmcai-454-passo-pecol-di-chiaula.js?v=027fb2654f9d",
         "resia-osmcai-738-forcella-praduline": "data/trail-details/resia-osmcai-738-forcella-praduline.js?v=f760e0d5701b",
-        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6"
+        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6",
+        "lusevera-osmcai-730-sella-foredor": "data/trail-details/lusevera-osmcai-730-sella-foredor.js?v=40006b220337"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -2119,8 +2130,8 @@
       "optional": []
     },
     "veneto": {
-      "trailCount": 31,
-      "trails": "data/regions/veneto-trails.js?v=462fc09a129c",
+      "trailCount": 33,
+      "trails": "data/regions/veneto-trails.js?v=98f5e947c350",
       "details": {
         "veneto-archeovia-campetto-cima-marana": "data/trail-details/veneto-archeovia-campetto-cima-marana.js?v=0ec0f6369cf3",
         "veneto-anello-del-muccion": "data/trail-details/veneto-anello-del-muccion.js?v=e75796a0fafd",
@@ -2152,7 +2163,9 @@
         "asiago-osmcai-830-malga-galmarara": "data/trail-details/asiago-osmcai-830-malga-galmarara.js?v=349e79c21827",
         "foza-osmcai-860-meletta": "data/trail-details/foza-osmcai-860-meletta.js?v=98b1cb536a10",
         "setteville-osmcai-839-forcella-d-avien": "data/trail-details/setteville-osmcai-839-forcella-d-avien.js?v=c5489a99a600",
-        "setteville-osmcai-842-malga-sassuma": "data/trail-details/setteville-osmcai-842-malga-sassuma.js?v=7cfb7439631a"
+        "setteville-osmcai-842-malga-sassuma": "data/trail-details/setteville-osmcai-842-malga-sassuma.js?v=7cfb7439631a",
+        "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": "data/trail-details/cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo.js?v=045ff4c4c8b9",
+        "borso-del-grappa-osmcai-196-casera-de-usea": "data/trail-details/borso-del-grappa-osmcai-196-casera-de-usea.js?v=f04d4c1b0718"
       },
       "water": "data/regions/veneto-water.geojson",
       "hutsBars": "data/regions/veneto-huts-bars.geojson",
@@ -2341,8 +2354,8 @@
       "optional": []
     },
     "tyrol": {
-      "trailCount": 103,
-      "trails": "data/regions/tyrol-trails.js?v=e20be3fbd3b3",
+      "trailCount": 104,
+      "trails": "data/regions/tyrol-trails.js?v=4a1c4eba853b",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -2446,7 +2459,8 @@
         "kitzbuehel-lebenberg-runde": "data/trail-details/kitzbuehel-lebenberg-runde.js?v=c1331897d60e",
         "osttirol-porzehuette-klapfsee": "data/trail-details/osttirol-porzehuette-klapfsee.js?v=971422983dbd",
         "osttirol-lucknerhuette-glocknerwinkel": "data/trail-details/osttirol-lucknerhuette-glocknerwinkel.js?v=4b5e7801eb21",
-        "wildschoenau-niederau-foisching": "data/trail-details/wildschoenau-niederau-foisching.js?v=7e92d800ee70"
+        "wildschoenau-niederau-foisching": "data/trail-details/wildschoenau-niederau-foisching.js?v=7e92d800ee70",
+        "comelico-superiore-osmcai-147-casera-silvella": "data/trail-details/comelico-superiore-osmcai-147-casera-silvella.js?v=37d0622c508f"
       },
       "water": "data/regions/tyrol-water.geojson",
       "hutsBars": "data/regions/tyrol-huts-bars.geojson",
@@ -3496,6 +3510,16 @@
     "paluat-malga-valmaggiore": "dolomites",
     "ferrari-biotopo-laghestel": "dolomites",
     "albiano-biotopo-monte-barco": "dolomites",
+    "telve-sat-e374-malga-d-ezze": "dolomites",
+    "revine-lago-osmcai-1032-pian-de-le-femene": "dolomites",
+    "tambre-osmcai-922-pian-canaie": "dolomites",
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": "dolomites",
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": "dolomites",
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": "dolomites",
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": "dolomites",
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": "dolomites",
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": "dolomites",
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -4113,6 +4137,7 @@
     "paularo-osmcai-454-passo-pecol-di-chiaula": "friuli",
     "resia-osmcai-738-forcella-praduline": "friuli",
     "resia-osmcai-739a-ricovero-casera-nischiuarch": "friuli",
+    "lusevera-osmcai-730-sella-foredor": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -4888,6 +4913,8 @@
     "foza-osmcai-860-meletta": "veneto",
     "setteville-osmcai-839-forcella-d-avien": "veneto",
     "setteville-osmcai-842-malga-sassuma": "veneto",
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": "veneto",
+    "borso-del-grappa-osmcai-196-casera-de-usea": "veneto",
     "liguria-beigua-vara-monte-argentea": "liguria",
     "liguria-beigua-piampaludo-monte-rama": "liguria",
     "liguria-beigua-vara-monte-rama": "liguria",
@@ -5162,6 +5189,7 @@
     "osttirol-porzehuette-klapfsee": "tyrol",
     "osttirol-lucknerhuette-glocknerwinkel": "tyrol",
     "wildschoenau-niederau-foisching": "tyrol",
+    "comelico-superiore-osmcai-147-casera-silvella": "tyrol",
     "winter-kreuth-schwarzentenn": "bavaria",
     "spitzingsee-barrierefreier-wanderweg": "bavaria",
     "hausham-huberspitz-gindelalm": "bavaria",
@@ -8146,6 +8174,20 @@
     "grindelwald-aellfluh-bort": "grindelwald-aellfluh-bort-and-back",
     "haslital-kugelweg-reuti-bidmi": "kugelweg-hasliberg-reuti-bidmi-and-back",
     "wildschoenau-niederau-foisching": "winter-walk-niederau-foisching",
+    "telve-sat-e374-malga-d-ezze": "malga-d-ezze-malga-valtrighetta",
+    "lusevera-osmcai-730-sella-foredor": "sella-foredor-pers",
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": "piangrande-di-cogollo-raccordo-con-sentero-643",
+    "borso-del-grappa-osmcai-196-casera-de-usea": "casera-de-usea-nei-pressi-della-chiesa",
+    "revine-lago-osmcai-1032-pian-de-le-femene": "pian-de-le-femene-revine-lago",
+    "tambre-osmcai-922-pian-canaie": "pian-canaie-alta-val-di-piera-sasso-della-madonna-inn-sent-923",
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": "bivacco-toffolon-casera-pian-formosa",
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": "ponte-su-ru-felizon-val-granda",
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": "sotto-passo-posporcora-a-monte-lago-ghedina",
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": "lago-ghedina-verso-lago-ghedina",
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": "rifugio-col-druscie-san-r-48",
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": "baita-pie-tofana-ciadin-de-sora",
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": "ristorante-pie-tofana-ristorante-pie-tofana",
+    "comelico-superiore-osmcai-147-casera-silvella": "casera-silvella-casamazzagno",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -10815,6 +10857,20 @@
     "grindelwald-aellfluh-bort-and-back": "grindelwald-aellfluh-bort",
     "kugelweg-hasliberg-reuti-bidmi-and-back": "haslital-kugelweg-reuti-bidmi",
     "winter-walk-niederau-foisching": "wildschoenau-niederau-foisching",
+    "malga-d-ezze-malga-valtrighetta": "telve-sat-e374-malga-d-ezze",
+    "sella-foredor-pers": "lusevera-osmcai-730-sella-foredor",
+    "piangrande-di-cogollo-raccordo-con-sentero-643": "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo",
+    "casera-de-usea-nei-pressi-della-chiesa": "borso-del-grappa-osmcai-196-casera-de-usea",
+    "pian-de-le-femene-revine-lago": "revine-lago-osmcai-1032-pian-de-le-femene",
+    "pian-canaie-alta-val-di-piera-sasso-della-madonna-inn-sent-923": "tambre-osmcai-922-pian-canaie",
+    "bivacco-toffolon-casera-pian-formosa": "chies-d-alpago-osmcai-979-bivacco-toffolon",
+    "ponte-su-ru-felizon-val-granda": "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon",
+    "sotto-passo-posporcora-a-monte-lago-ghedina": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
+    "lago-ghedina-verso-lago-ghedina": "cortina-d-ampezzo-osmcai-416-lago-ghedina",
+    "rifugio-col-druscie-san-r-48": "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie",
+    "baita-pie-tofana-ciadin-de-sora": "cortina-d-ampezzo-osmcai-410-baita-pie-tofana",
+    "ristorante-pie-tofana-ristorante-pie-tofana": "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
+    "casera-silvella-casamazzagno": "comelico-superiore-osmcai-147-casera-silvella",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

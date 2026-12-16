@@ -224056,6 +224056,956 @@
       ],
       startPoint: { lat: 47.449636, lng: 12.092537, label: "Niederau, by the Hotel Staffler" },
       desc: "A winter walk from Niederau along a stream and up a quiet road and forest roads past the Foisching inn and a red-deer enclosure to the Little Canada log cabin in the woods, and back the same way. 6.6 km, about 2 h."
+    },
+    'telve-sat-e374-malga-d-ezze': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Valtrighetta – Malga d'Ezze”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Telve, Telve di Sopra. Dog rules: Telve: no walk dog rule (primary); Telve di Sopra: no walk dog rule (none); Oasi WWF Valtrigona: no walk dog rule (none); N2000 IT3120160: Trentino measures, no dog rule. Protected areas on the line (OSM): Oasi WWF Valtrigona. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 7.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: E374 MALGA VALTRIGHETTA MALGA D'EZZE, grade E, 4850 m, no equipped stretch. Line: OSM hiking relation 7081803 (reg_ref E374), chained 4731 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 660 m up and 97 m down one way, high point 2100 m. Start access: car park within 200 m (OSM). Shade 46% from OSM forest polygons. Largest overlap with a live walk 19%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Valtrighetta – Malga d'Ezze (Telve, Telve di Sopra, Valsugana)",
+      distance: 9.5,
+      elevation: 757,
+      hours: '5.22',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Valtrighetta and Malga d'Ezze (4.8 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 9.5 km with 757 m of climb, about 5 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga Valtrighetta (about 1,440 m), where SAT path 374 begins.",
+        "sequence": "Follow the red and white signs for SAT path 374 towards Malga d'Ezze. On the way the path passes Orto Botanico after about 2.2 km and Baito Agnelezza after about 3.1 km. It reaches Malga d'Ezze (about 1,996 m) after 4.7 km. Come back the same way.",
+        "switches": "SAT 374 signs from Malga Valtrighetta; past Orto Botanico; past Baito Agnelezza; on to Malga d'Ezze; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 374 (relation 7081803, reg_ref E374), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from The car park at Malga Valtrighetta, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 374 and Malga d'Ezze from Malga Valtrighetta, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.1 (OSM nodes 453560763).",
+        elevation: "Official one way: 4.8 km, grade E, between Malga Valtrighetta and Malga d'Ezze (SAT, Catasto dei sentieri al 30.11.2025, path E374). There and back on the same path: 9.5 km with 757 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E374 “Malga Valtrighetta – Malga d'Ezze”",
+          "Comune di Telve, Regolamento per l’utilizzo dei parchi pubblici (DCC 39 of 26 August 2015), Art. 3: access to the public parks is forbidden to dogs and other animals even on a lead or muzzled. No police or animal regulation with a lead rule was found, so the national rule applies elsewhere (as in earlier batches).",
+          "Comune di Telve di Sopra: no police, rural-police or animal regulation with a dog rule was found online (its published regulations list has no police or animal regulation), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Oasi WWF Valtrigona (Telve, Lagorai): the WWF oasis page states no dog rule; it says the oasis is open all year only along SAT path 374, ski touring is banned in winter to protect wildlife, and visitors are advised not to go past Malga Valtrigona in winter. No published visitor regulation with a dog rule was found; Trentino’s Natura 2000 measures for the Lagorai ZPS set none (as in earlier batches), and the commune (Telve) has no lead rule, so the national rule applies. Walkers should keep to path 374 inside the oasis.",
+          "Natura 2000: the line crosses IT3120160 Lagorai; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 7.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga d'Ezze in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet SAT path in the Valsugana: from Malga Valtrighetta (about 1,440 m) through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze (about 1,996 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Valtrighetta: 4.7 km and about 660 m of climbing to Malga d'Ezze, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E374 Malga Valtrighetta – Malga d'Ezze", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Telve, Regolamento per l’utilizzo dei parchi pubblici (PDF), Art. 3", url: "https://www.comune.telve.tn.it/ocmultibinary/download/672/11617/1/b63a04d289f1572a2311080c372027f4.PDF/file/doc5608ea6d0d5d6.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "WWF Italia, Oasi WWF di Valtrigona (visit information)", url: "https://www.wwf.it/dove-interveniamo/il-nostro-lavoro-in-italia/oasi/valtrigona/" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.153628, lng: 11.43948, label: "The car park at Malga Valtrighetta" },
+      desc: "SAT path 374 from Malga Valtrighetta through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze at about 1,996 m: 9.5 km there and back with 757 m of climb, about 5 h 15."
+    },
+    'lusevera-osmcai-730-sella-foredor': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI batch 2).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Pers – Sella Foredor”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Lusevera, Gemona del Friuli. Dog rules: Lusevera: no walk dog rule (none); Gemona del Friuli: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 8.7 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 730 (Club Alpino Italiano), in no published register: OSM hiking relation 1994196 (ref 730, operator Club Alpino Italiano, sac_scale -), chained 4346 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 584 m up and 108 m down one way, high point 1079 m. Start access: public road within 200 m (OSM). Shade 64% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pers – Sella Foredor (Lusevera, Gemona del Friuli, Gemonese – Prealpi Giulie)",
+      distance: 8.7,
+      elevation: 692,
+      hours: '4.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 730 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pers and Sella Foredor; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.7 km with 692 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pers (about 600 m), where CAI path 730 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 730 towards Sella Foredor. On the way the path passes Têse Armelin after about 3.9 km. It reaches Sella Foredor (about 1,079 m) after 4.3 km. Come back the same way.",
+        "switches": "CAI 730 signs from Pers; past Têse Armelin; on to Sella Foredor; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 730 (relation 1994196), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1994196",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Pers, where CAI path 730 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 730 and Sella Foredor from Pers, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 730 (relation 1994196), between Pers and Sella Foredor, there and back on the same path: 8.7 km with 692 m of climb in all, about 4 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1994196: path 730 “Pers – Sella Foredor”",
+          "No commune regulation with a dog article found. The commune site (comune.lusevera.ud.it) did not answer from this network. The Wayback Machine copies of Amministrazione trasparente > Atti generali > Regolamenti (Halley list 2020–21, 24 items) and the 2023 site's documento_pubblico regolamenti contain only tax, waste, accounting, contracts, staff, council, school bus and use-of-communal-property regolamenti: no polizia urbana/rurale or animal regulation. The 'polizia' and 'animale-domestico' topic pages list nothing relevant. Web searches also returned nothing.",
+          "Comune di Gemona del Friuli, Regolamento di Polizia Urbana (DCC 53 of 12 December 2011; Art. 30 rewritten by DCC 34 of 7 November 2019), Art. 30 c.2: “Nei luoghi pubblici o comunque aperti al pubblico, è vietato far circolare cani … se non assicurati al guinzaglio”; a muzzle carried and put on in case of risk. Exempt: hunting dogs in open country, shepherd, police, rescue and guide dogs.",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Gemona del Friuli asks for dogs on a lead in places open to the public","About 8.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Gemonese – Prealpi Giulie: from Pers (about 600 m) through woods and clearings, past Têse Armelin, to Sella Foredor (about 1,079 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Gemona del Friuli requires one in places open to the public.",
+      tips: "Start at Pers: 4.3 km and about 584 m of climbing to Sella Foredor, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 730: Pers – Sella Foredor", url: "https://www.openstreetmap.org/relation/1994196" },
+        { label: "Comune di Lusevera – Regolamenti (Amministrazione trasparente)", url: "https://www.comune.lusevera.ud.it/documento_pubblico/regolamenti/" },
+        { label: "Comune di Gemona del Friuli, Regolamento di Polizia Urbana (PDF), Art. 30", url: "https://www.comune.gemona-del-friuli.ud.it/media/files/030043/attachment/Regolamento_polizia_urbana_CBuQvGb.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.281719, lng: 13.222237, label: "Pers, where CAI path 730 begins" },
+      desc: "CAI path 730 from Pers through woods and clearings, past Têse Armelin, to Sella Foredor at about 1,079 m: 8.7 km there and back with 692 m of climb, about 4 h 45."
+    },
+    'cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Raccordo Con Sentero 643 – Piangrande di Cogollo”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cogollo del Cengio. Dog rules: Cogollo del Cengio: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 643A (Club Alpino Italiano), in no published register: OSM hiking relation 4809139 (ref 643A, operator Club Alpino Italiano, sac_scale -), chained 1234 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 233 m up and 0 m down one way, high point 550 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Raccordo Con Sentero 643 – Piangrande di Cogollo (Cogollo del Cengio, Val Posina – Novegno)",
+      distance: 2.5,
+      elevation: 233,
+      hours: '1.55',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 643A is a waymarked path kept by the Club Alpino Italiano (CAI), between Raccordo Con Sentero 643 and Piangrande di Cogollo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.5 km with 233 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Raccordo Con Sentero 643 (about 307 m), where CAI path 643A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 643A towards Piangrande di Cogollo. It reaches Piangrande di Cogollo (about 550 m) after 1.2 km. Come back the same way.",
+        "switches": "CAI 643A signs from Raccordo Con Sentero 643; on to Piangrande di Cogollo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 643A (relation 4809139), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4809139",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from Raccordo Con Sentero 643, where CAI path 643A begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 643A and Piangrande di Cogollo from Raccordo Con Sentero 643, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 643A (relation 4809139), between Raccordo Con Sentero 643 and Piangrande di Cogollo, there and back on the same path: 2.5 km with 233 m of climb in all, about 1 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 4809139: path 643A “Raccordo Con Sentero 643 – Piangrande di Cogollo”",
+          "Comune di Cogollo del Cengio: no police, rural-police or animal regulation with a dog rule was found online (its published general acts list only a kennel regulation and a manure-spreading regulation; no police-urbana or rural-police regulation is published), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Val Posina – Novegno: from Raccordo Con Sentero 643 (about 307 m) through the woods to Piangrande di Cogollo (about 550 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Raccordo Con Sentero 643: 1.2 km and about 233 m of climbing to Piangrande di Cogollo, then the same way back, about 1 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 643A: Raccordo Con Sentero 643 – Piangrande di Cogollo", url: "https://www.openstreetmap.org/relation/4809139" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.800459, lng: 11.384544, label: "Raccordo Con Sentero 643, where CAI path 643A begins" },
+      desc: "CAI path 643A from Raccordo Con Sentero 643 through the woods to Piangrande di Cogollo at about 550 m: 2.5 km there and back with 233 m of climb, about 1 h 35."
+    },
+    'borso-del-grappa-osmcai-196-casera-de-usea': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Nei Pressi della Chiesa – Casera de Usea”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Borso del Grappa. Dog rules: Borso del Grappa: lead, and a muzzle on large dogs, in public places (owner 11 Dec: build with muzzle line); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 896 m of quiet lanes in all; 4.0 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 196 (Club Alpino Italiano), in no published register: OSM hiking relation 6457019 (ref 196, operator Club Alpino Italiano, sac_scale -), chained 3281 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 682 m up and 0 m down one way, high point 960 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nei Pressi della Chiesa – Casera de Usea (Borso del Grappa, Monte Grappa)",
+      distance: 6.6,
+      elevation: 682,
+      hours: '4.46',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 196 is a waymarked path kept by the Club Alpino Italiano (CAI), between Nei Pressi della Chiesa and Casera de Usea; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.6 km with 682 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Nei Pressi della Chiesa (about 277 m), where CAI path 196 begins.",
+        "sequence": "Follow the red and white signs for CAI path 196 towards Casera de Usea. It reaches Casera de Usea (about 960 m) after 3.3 km. Come back the same way.",
+        "switches": "CAI 196 signs from Nei Pressi della Chiesa; on to Casera de Usea; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 196 (relation 6457019), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6457019",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from The car park at Nei Pressi della Chiesa, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 196 and Casera de Usea from Nei Pressi della Chiesa, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 196 (relation 6457019), between Nei Pressi della Chiesa and Casera de Usea, there and back on the same path: 6.6 km with 682 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 6457019: path 196 “Nei Pressi della Chiesa – Casera de Usea”",
+          "Regolamento comunale di Polizia Urbana, approvato con deliberazione C.C. n. 56 del 27/05/1988, modificato con deliberazione C.C. n. 62 del 28/09/2017, Art. 42 'Circolazione dei cani in luoghi pubblici od aperti al pubblico': \"nei luoghi pubblici od aperti al pubblico tutti i cani [...] dovranno essere tenuti con solido guinzaglio di lunghezza non superiore a centimetri ottanta\"; muzzle: \"Tutti i cani di grossa tagli[a], come i mastini, gli alani, i dobermann, i pastori [...] dovranno essere muniti anche di idonea museruola\".",
+          "Natura 2000: the line crosses IT3230022 Massiccio del Grappa; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Borso del Grappa asks for dogs on a lead in public places, and a muzzle on large dogs","About 4.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 896 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Cows may graze around Casera de Usea in summer: keep your dog on a short lead near the herd and walk calmly past"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monte Grappa: from Nei Pressi della Chiesa (about 277 m) through the woods to Casera de Usea (about 960 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk and carry a muzzle if your dog is large: Borso del Grappa’s regulation requires both in public places. Keep it on a short lead near grazing cows.",
+      tips: "Start at Nei Pressi della Chiesa: 3.3 km and about 682 m of climbing to Casera de Usea, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 196: Nei Pressi della Chiesa – Casera de Usea", url: "https://www.openstreetmap.org/relation/6457019" },
+        { label: "Comune di Borso del Grappa - Regolamento di polizia urbana (PDF)", url: "https://www.comune.borsodelgrappa.tv.it/wp-content/uploads/2023/11/Polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.822923, lng: 11.799149, label: "The car park at Nei Pressi della Chiesa" },
+      desc: "CAI path 196 from Nei Pressi della Chiesa through the woods to Casera de Usea at about 960 m: 6.6 km there and back with 682 m of climb, about 4 h 30."
+    },
+    'revine-lago-osmcai-1032-pian-de-le-femene': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Revine Lago – Pian de le Femene”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Revine Lago, Limana. Dog rules: Revine Lago: Polizia Rurale 2016 Art. 25 c.4, lead in public places; Limana: Polizia Rurale DCC 66/2010 Art. 53, no free-roaming dogs; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 1032 (Club Alpino Italiano), in no published register: OSM hiking relation 19265729 (ref 1032, operator Club Alpino Italiano, sac_scale -), chained 3048 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 768 m up and 0 m down one way, high point 1135 m. Start access: public road within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Revine Lago – Pian de le Femene (Revine Lago, Limana, Valbelluna – Valmorel)",
+      distance: 6.1,
+      elevation: 768,
+      hours: '4.86',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 1032 is a waymarked path kept by the Club Alpino Italiano (CAI), between Revine Lago and Pian de le Femene; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.1 km with 768 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Revine Lago (about 359 m), where CAI path 1032 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 1032 towards Pian de le Femene. On the way the path passes Castegne Maor after about 1.4 km. It reaches Pian de le Femene (about 1,135 m) after 3.0 km. Come back the same way.",
+        "switches": "CAI 1032 signs from Revine Lago; past Castegne Maor; on to Pian de le Femene; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 1032 (relation 19265729), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19265729",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Revine Lago, where CAI path 1032 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 1032 and Pian de le Femene from Revine Lago, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 1032 (relation 19265729), between Revine Lago and Pian de le Femene, there and back on the same path: 6.1 km with 768 m of climb in all, about 4 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19265729: path 1032 “Revine Lago – Pian de le Femene”",
+          "Comune di Revine Lago, Regolamento comunale di Polizia Rurale e Gestione Ambientale (2016), Art. 25 c.4: “I cani portati a passeggio in luoghi pubblici e frequentati da terze persone, dovranno essere tenuti a guinzaglio”; the muzzle applies only to aggressive dogs",
+          "Comune di Limana, Regolamento di Polizia Rurale (DCC 66/2010), Art. 53 “Custodia dei cani”: “E’ vietata la libera circolazione dei cani … condotti a guinzaglio” (working shepherd and hunting dogs exempt)",
+          "Natura 2000: the line crosses IT3240024 Dorsale prealpina tra Valdobbiadene e Serravalle; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Revine Lago asks for dogs on a lead in public places used by others","Limana does not let dogs roam free: keep yours on a lead","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Valbelluna – Valmorel: from Revine Lago (about 359 m) through the woods, past Castegne Maor, to Pian de le Femene (about 1,135 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Revine Lago’s rural police regulation requires one in public places used by others. Keep your dog on a lead: Limana’s rural police regulation does not let dogs roam free.",
+      tips: "Start at Revine Lago: 3.0 km and about 768 m of climbing to Pian de le Femene, then the same way back, about 4 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 1032: Revine Lago – Pian de le Femene", url: "https://www.openstreetmap.org/relation/19265729" },
+        { label: "Comune di Revine Lago, Regolamento di Polizia Rurale (PDF), Art. 25", url: "https://www.comune.revine-lago.tv.it/dam/jcr:b6f65b43-5f88-495f-915e-5fc654dde029/Regolamento%20di%20Polizia%20Rurale.pdf" },
+        { label: "Comune di Limana, Regolamento di Polizia Rurale (PDF), Art. 53", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3585/allegati/regolamenti/polizia/regolamento-polizia-rurale-approv-dcc-66-2010.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.003411, lng: 12.251454, label: "Revine Lago, where CAI path 1032 begins" },
+      desc: "CAI path 1032 from Revine Lago through the woods, past Castegne Maor, to Pian de le Femene at about 1,135 m: 6.1 km there and back with 768 m of climb, about 4 h 50."
+    },
+    'tambre-osmcai-922-pian-canaie': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Alta Val di Piera-Sasso della Madonna-inn.sent.923 – Pian Canaie”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Tambre. Dog rules: Tambre: no walk dog rule (none); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 9.0 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 922 (Club Alpino Italiano), in no published register: OSM hiking relation 2967445 (ref 922, operator Club Alpino Italiano, sac_scale -), chained 4522 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 569 m up and 17 m down one way, high point 1656 m. Start access: public road within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alta Val di Piera-Sasso della Madonna-inn.sent.923 – Pian Canaie (Tambre, Alpago – Cansiglio)",
+      distance: 9,
+      elevation: 586,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 922 is a waymarked path kept by the Club Alpino Italiano (CAI), between Alta Val di Piera-Sasso della Madonna-inn.sent.923 and Pian Canaie; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.0 km with 586 m of climb, about 4 h 15, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Alta Val di Piera-Sasso della Madonna-inn.sent.923 (about 1,079 m), where CAI path 922 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 922 towards Pian Canaie. On the way the path passes Casera Palantina after about 3.4 km and Col de Cuc after about 3.9 km. It reaches Pian Canaie (about 1,628 m) after 4.5 km. Come back the same way.",
+        "switches": "CAI 922 signs from Alta Val di Piera-Sasso della Madonna-inn.sent.923; past Casera Palantina; past Col de Cuc; on to Pian Canaie; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 922 (relation 2967445), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2967445",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from Alta Val di Piera-Sasso della Madonna-inn.sent.923, where CAI path 922 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 922 and Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 3137004970).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 922 (relation 2967445), between Alta Val di Piera-Sasso della Madonna-inn.sent.923 and Pian Canaie, there and back on the same path: 9.0 km with 586 m of climb in all, about 4 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 2967445: path 922 “Alta Val di Piera-Sasso della Madonna-inn.sent.923 – Pian Canaie”",
+          "No police/animal regulation with a dog article found. Checked: comune.tambre.bl.it (myPortal) Amministrazione > Atti e Pubblicazioni > Regolamenti (all 24 items: PRG, edilizio, contabilità, IMU, TARI, nettezza urbana, pulmino, contributi – no polizia urbana/rurale or animali); tambre.trasparenza-valutazione-merito.it Amministrazione trasparente; web searches 'Comune di Tambre regolamento polizia urbana', cani guinzaglio.",
+          "Natura 2000: the line crosses IT3230077 Foresta del Cansiglio; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 9.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Casera Palantina in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Alpago – Cansiglio: from Alta Val di Piera-Sasso della Madonna-inn.sent.923 (about 1,079 m) through the woods, past Casera Palantina and Col de Cuc, to Pian Canaie (about 1,628 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Alta Val di Piera-Sasso della Madonna-inn.sent.923: 4.5 km and about 569 m of climbing to Pian Canaie, then the same way back, about 4 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 922: Alta Val di Piera-Sasso della Madonna-inn.sent.923 – Pian Canaie", url: "https://www.openstreetmap.org/relation/2967445" },
+        { label: "Comune di Tambre – Regolamenti", url: "https://www.comune.tambre.bl.it/amministrazione/attipubblicazioni/regolamenti" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.111629, lng: 12.438544, label: "Alta Val di Piera-Sasso della Madonna-inn.sent.923, where CAI path 922 begins" },
+      desc: "CAI path 922 from Alta Val di Piera-Sasso della Madonna-inn.sent.923 through the woods, past Casera Palantina and Col de Cuc, to Pian Canaie at about 1,628 m: 9.0 km there and back with 586 m of climb, about 4 h 15."
+    },
+    'chies-d-alpago-osmcai-979-bivacco-toffolon': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Casera Pian Formosa – Bivacco Toffolon”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Chies d'Alpago. Dog rules: Chies d'Alpago: no walk dog rule (none). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 4.6 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 979 (Club Alpino Italiano), in no published register: OSM hiking relation 8661238 (ref 979, operator Club Alpino Italiano, sac_scale -), chained 2391 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 761 m up and 0 m down one way, high point 1978 m. Start access: car park within 200 m (OSM). Shade 14% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casera Pian Formosa – Bivacco Toffolon (Chies d'Alpago, Alpago – Cansiglio)",
+      distance: 4.8,
+      elevation: 761,
+      hours: '4.66',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 979 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Pian Formosa and Bivacco Toffolon; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.8 km with 761 m of climb, about 4 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Casera Pian Formosa (about 1,217 m), where CAI path 979 begins.",
+        "sequence": "Follow the red and white signs for CAI path 979 towards Bivacco Toffolon. It reaches Bivacco Toffolon (about 1,978 m) after 2.4 km. Come back the same way.",
+        "switches": "CAI 979 signs from Casera Pian Formosa; on to Bivacco Toffolon; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 979 (relation 8661238), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8661238",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from The car park at Casera Pian Formosa, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 979 and Bivacco Toffolon from Casera Pian Formosa, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 979 (relation 8661238), between Casera Pian Formosa and Bivacco Toffolon, there and back on the same path: 4.8 km with 761 m of climb in all, about 4 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 8661238: path 979 “Casera Pian Formosa – Bivacco Toffolon”",
+          "No police/animal regulation with a dog article found. Checked: comune.chiesdalpago.bl.it (myPortal) Amministrazione > Atti e Pubblicazioni > Regolamenti e modulistica, full list (edilizio, PRG, nettezza urbana, TARSU, ISEE, strade silvo-pastorali, etc. – no polizia urbana/rurale or animali); Unione Montana Alpago polizia locale page; web searches for 'regolamento polizia urbana Chies d'Alpago' and cani guinzaglio.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 14,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 4.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Casera Pian Formosa in summer: keep your dog on a short lead near the herd and walk calmly past","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path over open pastures and slopes",
+      shadeDescription: "Little shade: most of the walk is in the open, much of it above the tree line.",
+      terrainDescription: "A quiet CAI path in the Alpago – Cansiglio: from Casera Pian Formosa (about 1,217 m) over open pastures and slopes to Bivacco Toffolon (about 1,978 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches. Keep it on a short lead near grazing cows.",
+      tips: "Start at Casera Pian Formosa: 2.4 km and about 761 m of climbing to Bivacco Toffolon, then the same way back, about 4 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 979: Casera Pian Formosa – Bivacco Toffolon", url: "https://www.openstreetmap.org/relation/8661238" },
+        { label: "Comune di Chies d'Alpago – Regolamenti e modulistica", url: "https://www.comune.chiesdalpago.bl.it/amministrazione/attipubblicazioni/regolamenti_modulistica" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.168231, lng: 12.434, label: "The car park at Casera Pian Formosa" },
+      desc: "CAI path 979 from Casera Pian Formosa over open pastures and slopes to Bivacco Toffolon at about 1,978 m: 4.8 km there and back with 761 m of climb, about 4 h 40."
+    },
+    'cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Val Granda – Ponte Su Ru Felizon”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary); Dolomiti d’Ampezzo park: lead throughout (park rule 7); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. Protected areas on the line (OSM): protected area iucn_4 osm 15597286. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 201 (Club Alpino Italiano), in no published register: OSM hiking relation 7452205 (ref 201, operator Club Alpino Italiano, sac_scale -), chained 3798 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 407 m up and 71 m down one way, high point 1717 m. Start access: car park within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 21%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Granda – Ponte Su Ru Felizon (Cortina d'Ampezzo, Ampezzo)",
+      distance: 7.6,
+      elevation: 478,
+      hours: '3.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 201 is a waymarked path kept by the Club Alpino Italiano (CAI), between Val Granda and Ponte Su Ru Felizon; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.6 km with 478 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Val Granda (about 1,381 m), where CAI path 201 begins.",
+        "sequence": "Follow the red and white signs for CAI path 201 towards Ponte Su Ru Felizon. It reaches Ponte Su Ru Felizon (about 1,717 m) after 3.8 km. Come back the same way.",
+        "switches": "CAI 201 signs from Val Granda; on to Ponte Su Ru Felizon; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 201 (relation 7452205), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7452205",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from The car park at Val Granda, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 201 and Ponte Su Ru Felizon from Val Granda, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.8 (OSM nodes 11233315326).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 201 (relation 7452205), between Val Granda and Ponte Su Ru Felizon, there and back on the same path: 7.6 km with 478 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 7452205: path 201 “Val Granda – Ponte Su Ru Felizon”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "Parco Naturale Regionale delle Dolomiti d’Ampezzo, Regolamento del Parco, rule 7: “Tenete i vostri cani al guinzaglio”, dogs on a lead throughout the park",
+          "Natura 2000: the line crosses IT3230071 Dolomiti di Ampezzo; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park","About 1.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Val Granda (about 1,381 m) through the woods to Ponte Su Ru Felizon (about 1,717 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 1.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public. Keep your dog on a lead: the Dolomiti d’Ampezzo park rules require one throughout the park.",
+      tips: "Start at Val Granda: 3.8 km and about 407 m of climbing to Ponte Su Ru Felizon, then the same way back, about 3 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 201: Val Granda – Ponte Su Ru Felizon", url: "https://www.openstreetmap.org/relation/7452205" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "Parco Naturale delle Dolomiti d’Ampezzo, Regolamento", url: "https://www.dolomitiparco.com/Ita/Misc/regolamenti.php" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.595134, lng: 12.112944, label: "The car park at Val Granda" },
+      desc: "CAI path 201 from Val Granda through the woods to Ponte Su Ru Felizon at about 1,717 m: 7.6 km there and back with 478 m of climb, about 3 h 30."
+    },
+    'cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “A Monte Lago Ghedina – Sotto Passo Posporcora”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary); Dolomiti d’Ampezzo park: lead throughout (park rule 7); Dolomiti d’Ampezzo park: lead throughout (park rule 7); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. Protected areas on the line (OSM): protected area iucn_4 osm 15597286, protected area nature_reserve osm 15597286. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 409 (Club Alpino Italiano), in no published register: OSM hiking relation 15791296 (ref 409, operator Club Alpino Italiano, sac_scale -), chained 7154 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 331 m up and 275 m down one way, high point 1795 m. Start access: car park within 200 m (OSM). Shade 94% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "A Monte Lago Ghedina – Sotto Passo Posporcora (Cortina d'Ampezzo, Ampezzo)",
+      distance: 14.3,
+      elevation: 606,
+      hours: '5.19',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 409 is a waymarked path kept by the Club Alpino Italiano (CAI), between A Monte Lago Ghedina and Sotto Passo Posporcora; no length, climb or time is published for it. ORMA walks it there and back on the same path: 14.3 km with 606 m of climb, about 5 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at A Monte Lago Ghedina (about 1,466 m), where CAI path 409 begins.",
+        "sequence": "Follow the red and white signs for CAI path 409 towards Sotto Passo Posporcora. It reaches Sotto Passo Posporcora (about 1,526 m) after 7.2 km. Come back the same way.",
+        "switches": "CAI 409 signs from A Monte Lago Ghedina; on to Sotto Passo Posporcora; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 409 (relation 15791296), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15791296",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.2 km from The car park at A Monte Lago Ghedina, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 14.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 409 and Sotto Passo Posporcora from A Monte Lago Ghedina, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 4.6 (OSM nodes 5873324686).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 409 (relation 15791296), between A Monte Lago Ghedina and Sotto Passo Posporcora, there and back on the same path: 14.3 km with 606 m of climb in all, about 5 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15791296: path 409 “A Monte Lago Ghedina – Sotto Passo Posporcora”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "Parco Naturale Regionale delle Dolomiti d’Ampezzo, Regolamento del Parco, rule 7: “Tenete i vostri cani al guinzaglio”, dogs on a lead throughout the park",
+          "Parco Naturale Regionale delle Dolomiti d’Ampezzo, Regolamento del Parco, rule 7: “Tenete i vostri cani al guinzaglio”, dogs on a lead throughout the park",
+          "Natura 2000: the line crosses IT3230071 Dolomiti di Ampezzo; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park","The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park","About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from A Monte Lago Ghedina (about 1,466 m) through the woods to Sotto Passo Posporcora (about 1,526 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 4.7 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public. Keep your dog on a lead: the Dolomiti d’Ampezzo park rules require one throughout the park. Keep your dog on a lead: the Dolomiti d’Ampezzo park rules require one throughout the park.",
+      tips: "Start at A Monte Lago Ghedina: 7.2 km and about 331 m of climbing to Sotto Passo Posporcora, then the same way back, about 5 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 409: A Monte Lago Ghedina – Sotto Passo Posporcora", url: "https://www.openstreetmap.org/relation/15791296" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "Parco Naturale delle Dolomiti d’Ampezzo, Regolamento", url: "https://www.dolomitiparco.com/Ita/Misc/regolamenti.php" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.555276, lng: 12.113143, label: "The car park at A Monte Lago Ghedina" },
+      desc: "CAI path 409 from A Monte Lago Ghedina through the woods to Sotto Passo Posporcora at about 1,526 m: 14.3 km there and back with 606 m of climb, about 5 h 10."
+    },
+    'cortina-d-ampezzo-osmcai-416-lago-ghedina': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Verso Lago Ghedina – Lago Ghedina”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 416 (Club Alpino Italiano), in no published register: OSM hiking relation 15791301 (ref 416, operator Club Alpino Italiano, sac_scale -), chained 1336 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 182 m up and 0 m down one way, high point 1467 m. Start access: public road within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Verso Lago Ghedina – Lago Ghedina (Cortina d'Ampezzo, Ampezzo)",
+      distance: 2.7,
+      elevation: 182,
+      hours: '1.31',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 416 is a waymarked path kept by the Club Alpino Italiano (CAI), between Verso Lago Ghedina and Lago Ghedina; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.7 km with 182 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Verso Lago Ghedina (about 1,282 m), where CAI path 416 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 416 towards Lago Ghedina. It reaches Lago Ghedina (about 1,467 m) after 1.3 km. Come back the same way.",
+        "switches": "CAI 416 signs from Verso Lago Ghedina; on to Lago Ghedina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 416 (relation 15791301), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15791301",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from Verso Lago Ghedina, where CAI path 416 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 416 and Lago Ghedina from Verso Lago Ghedina, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 416 (relation 15791301), between Verso Lago Ghedina and Lago Ghedina, there and back on the same path: 2.7 km with 182 m of climb in all, about 1 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15791301: path 416 “Verso Lago Ghedina – Lago Ghedina”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Verso Lago Ghedina (about 1,282 m) through the woods to Lago Ghedina (about 1,467 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Verso Lago Ghedina: 1.3 km and about 182 m of climbing to Lago Ghedina, then the same way back, about 1 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 416: Verso Lago Ghedina – Lago Ghedina", url: "https://www.openstreetmap.org/relation/15791301" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.559059, lng: 12.126078, label: "Verso Lago Ghedina, where CAI path 416 begins" },
+      desc: "CAI path 416 from Verso Lago Ghedina through the woods to Lago Ghedina at about 1,467 m: 2.7 km there and back with 182 m of climb, about 1 h 20."
+    },
+    'cortina-d-ampezzo-osmcai-413-rifugio-col-druscie': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “San R. 48 – Rifugio Col Drusciè”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 262 m of quiet lanes in all; no T2 or harder grade. CAI path 413 (Club Alpino Italiano), in no published register: OSM hiking relation 15791302 (ref 413, operator Club Alpino Italiano, sac_scale -), chained 3110 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 487 m up and 0 m down one way, high point 1755 m. Start access: bus stop within 200 m (OSM). Shade 80% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San R. 48 – Rifugio Col Drusciè (Cortina d'Ampezzo, Ampezzo)",
+      distance: 6.2,
+      elevation: 487,
+      hours: '3.38',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 413 is a waymarked path kept by the Club Alpino Italiano (CAI), between San R. 48 and Rifugio Col Drusciè; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.2 km with 487 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San R. 48 (about 1,267 m), where CAI path 413 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 413 towards Rifugio Col Drusciè. It reaches Rifugio Col Drusciè (about 1,755 m) after 3.1 km. Come back the same way.",
+        "switches": "CAI 413 signs from San R. 48; on to Rifugio Col Drusciè; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 413 (relation 15791302), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15791302",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from San R. 48, where CAI path 413 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 413 and Rifugio Col Drusciè from San R. 48, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.4 (OSM nodes 7826195676).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 413 (relation 15791302), between San R. 48 and Rifugio Col Drusciè, there and back on the same path: 6.2 km with 487 m of climb in all, about 3 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15791302: path 413 “San R. 48 – Rifugio Col Drusciè”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 262 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from San R. 48 (about 1,267 m) through the woods to Rifugio Col Drusciè (about 1,755 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at San R. 48: 3.1 km and about 487 m of climbing to Rifugio Col Drusciè, then the same way back, about 3 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 413: San R. 48 – Rifugio Col Drusciè", url: "https://www.openstreetmap.org/relation/15791302" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.541962, lng: 12.124676, label: "San R. 48, where CAI path 413 begins" },
+      desc: "CAI path 413 from San R. 48 through the woods to Rifugio Col Drusciè at about 1,755 m: 6.2 km there and back with 487 m of climb, about 3 h 25."
+    },
+    'cortina-d-ampezzo-osmcai-410-baita-pie-tofana': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Ciadin de Sora – Baita Piè Tofana”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 226 m of quiet lanes in all; 2.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 410 (Club Alpino Italiano), in no published register: OSM hiking relation 15795790 (ref 410, operator Club Alpino Italiano, sac_scale -), chained 3448 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 382 m up and 29 m down one way, high point 1684 m. Start access: public road within 200 m (OSM). Shade 74% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ciadin de Sora – Baita Piè Tofana (Cortina d'Ampezzo, Ampezzo)",
+      distance: 6.9,
+      elevation: 411,
+      hours: '3.06',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 410 is a waymarked path kept by the Club Alpino Italiano (CAI), between Ciadin de Sora and Baita Piè Tofana; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 411 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ciadin de Sora (about 1,331 m), where CAI path 410 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 410 towards Baita Piè Tofana. On the way the path passes Pian de Ra Zestes after about 1.9 km. It reaches Baita Piè Tofana (about 1,678 m) after 3.4 km. Come back the same way.",
+        "switches": "CAI 410 signs from Ciadin de Sora; past Pian de Ra Zestes; on to Baita Piè Tofana; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 410 (relation 15795790), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15795790",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Ciadin de Sora, where CAI path 410 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 410 and Baita Piè Tofana from Ciadin de Sora, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 3.1 (OSM nodes 7825981038, 5951421912).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 410 (relation 15795790), between Ciadin de Sora and Baita Piè Tofana, there and back on the same path: 6.9 km with 411 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15795790: path 410 “Ciadin de Sora – Baita Piè Tofana”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 2.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 226 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Ampezzo: from Ciadin de Sora (about 1,331 m) through woods and clearings, past Pian de Ra Zestes, to Baita Piè Tofana (about 1,678 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.3 and 3.3 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Ciadin de Sora: 3.4 km and about 382 m of climbing to Baita Piè Tofana, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 410: Ciadin de Sora – Baita Piè Tofana", url: "https://www.openstreetmap.org/relation/15795790" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.555111, lng: 12.121839, label: "Ciadin de Sora, where CAI path 410 begins" },
+      desc: "CAI path 410 from Ciadin de Sora through woods and clearings, past Pian de Ra Zestes, to Baita Piè Tofana at about 1,678 m: 6.9 km there and back with 411 m of climb, about 3 h 05."
+    },
+    'cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Ristorante Piè Tofana”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Cortina d'Ampezzo. Dog rules: Cortina d'Ampezzo: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 791 m of quiet lanes in all; 2.4 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 405 (Club Alpino Italiano), in no published register: OSM hiking relation 16278501 (ref 405, operator Club Alpino Italiano, sac_scale -), chained 6856 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 465 m up and 459 m down one way, high point 2092 m. Start access: car park within 200 m (OSM). Shade 40% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ristorante Piè Tofana (Cortina d'Ampezzo, Ampezzo)",
+      distance: 6.9,
+      elevation: 465,
+      hours: '3.33',
+      routeShape: 'loop',
+      routeShapeNote: "Path 405 is a waymarked loop from Ristorante Piè Tofana kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.9 km with 465 m of climb, about 3 h 20.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Ristorante Piè Tofana (about 1,678 m), where CAI path 405 begins.",
+        "sequence": "Follow the red and white signs for CAI path 405 towards Ristorante Piè Tofana. On the way the path passes Rifugio Duca D'Aosta after about 4.5 km. The path comes back round to Ristorante Piè Tofana after 6.9 km.",
+        "switches": "CAI 405 signs from Ristorante Piè Tofana; past Rifugio Duca D'Aosta; round to Ristorante Piè Tofana.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 405 (relation 16278501), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/16278501",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.9 km from The car park at Ristorante Piè Tofana, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 18 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 405 from Ristorante Piè Tofana, round the loop past Rifugio Duca D'Aosta and back to Ristorante Piè Tofana, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.1 (OSM nodes 11285504189).",
+        elevation: "Measured by ORMA on the OSM line of CAI path 405 (relation 16278501): 6.9 km with 465 m of climb, about 3 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 16278501: path 405 “Ristorante Piè Tofana”",
+          "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (Delibera CC n. 26 of 24 May 2004), Art. 36 c.1: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; c.2: large dogs “sulla pubblica via e sui mezzi di trasporto pubblici con guinzaglio e museruola” (sheepdogs and hunting dogs exempt while working). Art. 1 c.2: the regolamento applies in all public spaces and areas, private areas with public right of way, and private areas next to public property. The commune's own wording, covering all public places.",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cortina d'Ampezzo asks for dogs on a lead in places open to the public","About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 791 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI loop in the Ampezzo: from Ristorante Piè Tofana (about 1,678 m) through woods and open meadows, past Rifugio Duca D'Aosta,, up to about 2,092 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a spring at about 2.2 km from the start; check it is flowing, and bring water and a bowl for your dog. Rifugio Duca D'Aosta serves drinks in its open season.",
+      dogNotes: "Keep your dog on a lead: Cortina d'Ampezzo requires one in places open to the public.",
+      tips: "Start at Ristorante Piè Tofana: the loop is 6.9 km with about 465 m of climbing, about 3 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 405: Ristorante Piè Tofana", url: "https://www.openstreetmap.org/relation/16278501" },
+        { label: "Comune di Cortina d'Ampezzo, Regolamento di Polizia Urbana (PDF), Art. 36", url: "https://www.comune.cortinadampezzo.bl.it/content/download/1385/36228/file/N._42_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.541293, lng: 12.099035, label: "The car park at Ristorante Piè Tofana" },
+      desc: "CAI path 405, a loop from Ristorante Piè Tofana through woods and open meadows: 6.9 km with 465 m of climb, about 3 h 20."
+    },
+    'comelico-superiore-osmcai-147-casera-silvella': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Casamazzagno – Casera Silvella”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 147 (Club Alpino Italiano), in no published register: OSM hiking relation 13507662 (ref 147, operator Club Alpino Italiano, sac_scale -), chained 7672 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 155 m up and 248 m down one way, high point 1994 m. Start access: car park within 200 m (OSM). Shade 52% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casamazzagno – Casera Silvella (Comelico Superiore, Comelico)",
+      distance: 15.3,
+      elevation: 403,
+      hours: '4.91',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 147 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casamazzagno and Casera Silvella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 403 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Casamazzagno (about 1,845 m), where CAI path 147 begins.",
+        "sequence": "Follow the red and white signs for CAI path 147 towards Casera Silvella. On the way the path passes Pian Tabiè after about 1.2 km and Sotto Cavallo after about 3.6 km. It reaches Casera Silvella (about 1,755 m) after 7.7 km. Come back the same way.",
+        "switches": "CAI 147 signs from Casamazzagno; past Pian Tabiè; past Sotto Cavallo; on to Casera Silvella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 147 (relation 13507662), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13507662",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.7 km from The car park at Casamazzagno, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 15.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 147 and Casera Silvella from Casamazzagno, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 147 (relation 13507662), between Casamazzagno and Casera Silvella, there and back on the same path: 15.3 km with 403 m of climb in all, about 4 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13507662: path 147 “Casamazzagno – Casera Silvella”",
+          "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
+          "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","Cows may graze around Casera Silvella in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Comelico: from Casamazzagno (about 1,845 m) through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casera Silvella (about 1,755 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public. Keep it on a short lead near grazing cows.",
+      tips: "Start at Casamazzagno: 7.7 km and about 155 m of climbing to Casera Silvella, then the same way back, about 4 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 147: Casamazzagno – Casera Silvella", url: "https://www.openstreetmap.org/relation/13507662" },
+        { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.664274, lng: 12.496441, label: "The car park at Casamazzagno" },
+      desc: "CAI path 147 from Casamazzagno through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casera Silvella at about 1,755 m: 15.3 km there and back with 403 m of climb, about 4 h 55."
     }
   };
 

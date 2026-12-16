@@ -1256,6 +1256,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bosentino-castel-vigolo": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -1751,6 +1756,11 @@
       "noSunShare": 0.6,
       "points": 20
     },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "chiusaforte-cai-623-casera-larice": {
       "hours": 3.5,
       "noSunShare": 0.1,
@@ -1796,6 +1806,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 11
+    },
     "colle-passeggiata-intorno-al-colle": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -1808,6 +1823,11 @@
     },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "hours": 5.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -1833,6 +1853,36 @@
     },
     "cortina-castello-di-botestagno": {
       "hours": 4,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "hours": 2,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "hours": 4.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 12
     },
@@ -11386,6 +11436,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "riva-bastione-santa-maria-maddalena": {
       "hours": 4,
       "noSunShare": 0,
@@ -11993,6 +12048,11 @@
     },
     "talucco-ecomuseo-carbonaie": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },

@@ -12748,6 +12748,76 @@
       "name": "Winter walk from Niederau past Foisching to Little Canada and back",
       "slug": "winter-walk-niederau-foisching",
       "gloss": "a winter there-and-back from Niederau in the Wildschönau along the Pesendorfbach and up the forest road past the Foisching snack inn and a large red-deer enclosure to “Little Canada”, a log cabin in a forest clearing, with views over Niederau and the front Wildschönau"
+    },
+    "telve-sat-e374-malga-d-ezze": {
+      "name": "Malga d'Ezze from Malga Valtrighetta",
+      "slug": "malga-d-ezze-malga-valtrighetta",
+      "gloss": "SAT path 374 from Malga Valtrighetta in the Valsugana, up through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze, and back the same way"
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "name": "Sella Foredor from Pers",
+      "slug": "sella-foredor-pers",
+      "gloss": "CAI path 730 from Pers in the Gemonese – Prealpi Giulie, up through woods and clearings, past Têse Armelin, to Sella Foredor, and back the same way"
+    },
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": {
+      "name": "Piangrande di Cogollo from Raccordo Con Sentero 643",
+      "slug": "piangrande-di-cogollo-raccordo-con-sentero-643",
+      "gloss": "CAI path 643A from Raccordo Con Sentero 643 in the Val Posina – Novegno, up through the woods to Piangrande di Cogollo, and back the same way"
+    },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "name": "Casera de Usea from Nei Pressi della Chiesa",
+      "slug": "casera-de-usea-nei-pressi-della-chiesa",
+      "gloss": "CAI path 196 from Nei Pressi della Chiesa in the Monte Grappa, up through the woods to Casera de Usea, and back the same way"
+    },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "name": "Pian de le Femene from Revine Lago",
+      "slug": "pian-de-le-femene-revine-lago",
+      "gloss": "CAI path 1032 from Revine Lago in the Valbelluna – Valmorel, up through the woods, past Castegne Maor, to Pian de le Femene, and back the same way"
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "name": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923",
+      "slug": "pian-canaie-alta-val-di-piera-sasso-della-madonna-inn-sent-923",
+      "gloss": "CAI path 922 from Alta Val di Piera-Sasso della Madonna-inn.sent.923 in the Alpago – Cansiglio, up through the woods, past Casera Palantina and Col de Cuc, to Pian Canaie, and back the same way"
+    },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "name": "Bivacco Toffolon from Casera Pian Formosa",
+      "slug": "bivacco-toffolon-casera-pian-formosa",
+      "gloss": "CAI path 979 from Casera Pian Formosa in the Alpago – Cansiglio, up over open pastures and slopes to Bivacco Toffolon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "name": "Ponte Su Ru Felizon from Val Granda",
+      "slug": "ponte-su-ru-felizon-val-granda",
+      "gloss": "CAI path 201 from Val Granda in the Ampezzo, up through the woods to Ponte Su Ru Felizon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "name": "Sotto Passo Posporcora from A Monte Lago Ghedina",
+      "slug": "sotto-passo-posporcora-a-monte-lago-ghedina",
+      "gloss": "CAI path 409 from A Monte Lago Ghedina in the Ampezzo, along through the woods to Sotto Passo Posporcora, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "name": "Lago Ghedina from Verso Lago Ghedina",
+      "slug": "lago-ghedina-verso-lago-ghedina",
+      "gloss": "CAI path 416 from Verso Lago Ghedina in the Ampezzo, up through the woods to Lago Ghedina, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "name": "Rifugio Col Drusciè from San R. 48",
+      "slug": "rifugio-col-druscie-san-r-48",
+      "gloss": "CAI path 413 from San R. 48 in the Ampezzo, up through the woods to Rifugio Col Drusciè, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "name": "Baita Piè Tofana from Ciadin de Sora",
+      "slug": "baita-pie-tofana-ciadin-de-sora",
+      "gloss": "CAI path 410 from Ciadin de Sora in the Ampezzo, up through woods and clearings, past Pian de Ra Zestes, to Baita Piè Tofana, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "name": "Ristorante Piè Tofana loop from Ristorante Piè Tofana",
+      "slug": "ristorante-pie-tofana-ristorante-pie-tofana",
+      "gloss": "CAI path 405, a loop from Ristorante Piè Tofana through woods and open meadows, past Rifugio Duca D'Aosta, and back to the start"
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "name": "Casera Silvella from Casamazzagno",
+      "slug": "casera-silvella-casamazzagno",
+      "gloss": "CAI path 147 from Casamazzagno in the Comelico, down through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casera Silvella, and back the same way"
     }
   }
 }

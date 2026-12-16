@@ -3889,6 +3889,21 @@
       }
     },
     {
+      "id": "borso-del-grappa-osmcai-196-casera-de-usea",
+      "approvedReviewId": "orma-route-map-borso-del-grappa-osmcai-196-casera-de-usea",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/borso-del-grappa-osmcai-196-casera-de-usea-route-map.jpg",
+        "heroImage": "images/trails/borso-del-grappa-osmcai-196-casera-de-usea-route-map.jpg",
+        "imageAlt": "Route map of Casera de Usea from Nei Pressi della Chiesa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "bosentino-castel-vigolo",
       "approvedReviewId": "mapillary-bosentino-castel-vigolo-on-route",
       "approvedAt": "2026-12-04T14:00:00.000Z",
@@ -5476,6 +5491,21 @@
       }
     },
     {
+      "id": "chies-d-alpago-osmcai-979-bivacco-toffolon",
+      "approvedReviewId": "orma-route-map-chies-d-alpago-osmcai-979-bivacco-toffolon",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/chies-d-alpago-osmcai-979-bivacco-toffolon-route-map.jpg",
+        "heroImage": "images/trails/chies-d-alpago-osmcai-979-bivacco-toffolon-route-map.jpg",
+        "imageAlt": "Route map of Bivacco Toffolon from Casera Pian Formosa: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "chiusaforte-cai-623-casera-larice",
       "approvedReviewId": "orma-route-map-chiusaforte-cai-623-casera-larice",
       "approvedAt": "2026-12-11T17:49:00.000Z",
@@ -5598,6 +5628,21 @@
       }
     },
     {
+      "id": "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo",
+      "approvedReviewId": "orma-route-map-cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo-route-map.jpg",
+        "heroImage": "images/trails/cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo-route-map.jpg",
+        "imageAlt": "Route map of Piangrande di Cogollo from Raccordo Con Sentero 643: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "colle-passeggiata-intorno-al-colle",
       "approvedReviewId": "commons-colle-passeggiata-intorno-al-colle-on-route",
       "approvedAt": "2026-11-11T21:00:00.000Z",
@@ -5637,6 +5682,21 @@
         "imageIcon": "images/trails/comano-terme-sat-o410-ex-malga-lomasone-route-map.jpg",
         "heroImage": "images/trails/comano-terme-sat-o410-ex-malga-lomasone-route-map.jpg",
         "imageAlt": "Route map of Ex Malga Lomasone from Calino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "comelico-superiore-osmcai-147-casera-silvella",
+      "approvedReviewId": "orma-route-map-comelico-superiore-osmcai-147-casera-silvella",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/comelico-superiore-osmcai-147-casera-silvella-route-map.jpg",
+        "heroImage": "images/trails/comelico-superiore-osmcai-147-casera-silvella-route-map.jpg",
+        "imageAlt": "Route map of Casera Silvella from Casamazzagno: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -5727,6 +5787,96 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Castello_di_Botestagno1.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon-route-map.jpg",
+        "imageAlt": "Route map of Ponte Su Ru Felizon from Val Granda: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana-route-map.jpg",
+        "imageAlt": "Route map of Ristorante Piè Tofana loop from Ristorante Piè Tofana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora-route-map.jpg",
+        "imageAlt": "Route map of Sotto Passo Posporcora from A Monte Lago Ghedina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-410-baita-pie-tofana",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-410-baita-pie-tofana",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-410-baita-pie-tofana-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-410-baita-pie-tofana-route-map.jpg",
+        "imageAlt": "Route map of Baita Piè Tofana from Ciadin de Sora: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-413-rifugio-col-druscie",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-413-rifugio-col-druscie-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-413-rifugio-col-druscie-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Col Drusciè from San R. 48: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cortina-d-ampezzo-osmcai-416-lago-ghedina",
+      "approvedReviewId": "orma-route-map-cortina-d-ampezzo-osmcai-416-lago-ghedina",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cortina-d-ampezzo-osmcai-416-lago-ghedina-route-map.jpg",
+        "heroImage": "images/trails/cortina-d-ampezzo-osmcai-416-lago-ghedina-route-map.jpg",
+        "imageAlt": "Route map of Lago Ghedina from Verso Lago Ghedina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -19781,6 +19931,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by/2.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Menhir_di_Lugnacco_(Piemonte,_Italy)_(28670672554).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "lusevera-osmcai-730-sella-foredor",
+      "approvedReviewId": "orma-route-map-lusevera-osmcai-730-sella-foredor",
+      "approvedAt": "2026-12-15T09:54:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lusevera-osmcai-730-sella-foredor-route-map.jpg",
+        "heroImage": "images/trails/lusevera-osmcai-730-sella-foredor-route-map.jpg",
+        "imageAlt": "Route map of Sella Foredor from Pers: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -35315,6 +35480,21 @@
       }
     },
     {
+      "id": "revine-lago-osmcai-1032-pian-de-le-femene",
+      "approvedReviewId": "orma-route-map-revine-lago-osmcai-1032-pian-de-le-femene",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/revine-lago-osmcai-1032-pian-de-le-femene-route-map.jpg",
+        "heroImage": "images/trails/revine-lago-osmcai-1032-pian-de-le-femene-route-map.jpg",
+        "imageAlt": "Route map of Pian de le Femene from Revine Lago: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "riva-bastione-santa-maria-maddalena",
       "approvedReviewId": "mapillary-riva-bastione-santa-maria-maddalena-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",
@@ -37269,6 +37449,21 @@
       }
     },
     {
+      "id": "tambre-osmcai-922-pian-canaie",
+      "approvedReviewId": "orma-route-map-tambre-osmcai-922-pian-canaie",
+      "approvedAt": "2026-12-15T17:13:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tambre-osmcai-922-pian-canaie-route-map.jpg",
+        "heroImage": "images/trails/tambre-osmcai-922-pian-canaie-route-map.jpg",
+        "imageAlt": "Route map of Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine",
       "approvedReviewId": "orma-route-map-tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine",
       "approvedAt": "2026-12-11T14:49:00.000Z",
@@ -37370,6 +37565,21 @@
         "imageIcon": "images/trails/telve-sat-e310a-malga-cadinello-alta-route-map.jpg",
         "heroImage": "images/trails/telve-sat-e310a-malga-cadinello-alta-route-map.jpg",
         "imageAlt": "Route map of Malga Cadinello Alta from Malga Valsolero di Sopra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "telve-sat-e374-malga-d-ezze",
+      "approvedReviewId": "orma-route-map-telve-sat-e374-malga-d-ezze",
+      "approvedAt": "2026-12-15T09:54:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/telve-sat-e374-malga-d-ezze-route-map.jpg",
+        "heroImage": "images/trails/telve-sat-e374-malga-d-ezze-route-map.jpg",
+        "imageAlt": "Route map of Malga d'Ezze from Malga Valtrighetta: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

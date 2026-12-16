@@ -3641,6 +3641,18 @@
         "highPoint": 1055
       }
     },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "highPoint": 949,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 949
+      }
+    },
     "bosentino-castel-vigolo": {
       "highPoint": 793,
       "recommended": {
@@ -5185,6 +5197,21 @@
         "highPoint": 1868
       }
     },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "highPoint": 1977,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1977
+      }
+    },
     "chiusaforte-cai-623-casera-larice": {
       "highPoint": 1491,
       "snow": {
@@ -5299,6 +5326,18 @@
         "highPoint": 1410
       }
     },
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": {
+      "highPoint": 544,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 544
+      }
+    },
     "comano-terme-sat-o333-passo-del-gotro": {
       "highPoint": 1857,
       "snow": {
@@ -5324,6 +5363,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 982
+      }
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "highPoint": 1993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1993
       }
     },
     "como-intelvi-rifugio-prabello": {
@@ -5384,6 +5438,90 @@
           "url": "https://www.outdooractive.com/it/r/805071171",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "highPoint": 1718,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1718
+      }
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "highPoint": 2092,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2092
+      }
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "highPoint": 1795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1795
+      }
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "highPoint": 1685,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1685
+      }
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "highPoint": 1744,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1744
+      }
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "highPoint": 1468,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1468
       }
     },
     "cortina-malga-ra-stua": {
@@ -17568,6 +17706,18 @@
           "url": "https://www.outdooractive.com/it/r/305297915",
           "accessedAt": "2026-11-28"
         }
+      }
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
       }
     },
     "madruzzo-roggia-di-calavino": {
@@ -31402,6 +31552,18 @@
         "highPoint": 1180
       }
     },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "highPoint": 1131,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1131
+      }
+    },
     "riva-bastione-santa-maria-maddalena": {
       "highPoint": 298,
       "snow": {
@@ -33264,6 +33426,20 @@
         }
       }
     },
+    "tambre-osmcai-922-pian-canaie": {
+      "highPoint": 1662,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1662
+      }
+    },
     "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
       "highPoint": 1646,
       "snow": {
@@ -33365,6 +33541,22 @@
         ],
         "likelihood": "likely",
         "highPoint": 1958
+      }
+    },
+    "telve-sat-e374-malga-d-ezze": {
+      "highPoint": 2098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2098
       }
     },
     "tenna-anello-del-colle": {

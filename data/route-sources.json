@@ -21145,6 +21145,118 @@
       "quote": "Strecke 6,6 km · Dauer 1:57 h · Aufstieg 254 hm · Abstieg 254 hm · Höchster Punkt 1.055 m · Tiefster Punkt 811 m · „Wunderschöner Winterwanderung zum Wildgehege“",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "telve-sat-e374-malga-d-ezze": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Malga Valtrighetta – Malga d'Ezze",
+      "quote": "Catasto SAT · E374 · MALGA VALTRIGHETTA MALGA D'EZZE · Difficoltà E · Lunghezza 4850 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T09:54:00.000Z"
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "url": "https://www.openstreetmap.org/relation/1994196",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pers – Sella Foredor",
+      "quote": "Club Alpino Italiano · sentiero 730 · Troi da Vedronge",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T09:54:00.000Z"
+    },
+    "cogollo-del-cengio-osmcai-643a-piangrande-di-cogollo": {
+      "url": "https://www.openstreetmap.org/relation/4809139",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Raccordo Con Sentero 643 – Piangrande di Cogollo",
+      "quote": "Club Alpino Italiano · sentiero 643A · Piangrande di Cogollo – Raccordo con sentero 643",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "url": "https://www.openstreetmap.org/relation/6457019",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Nei Pressi della Chiesa – Casera de Usea",
+      "quote": "Club Alpino Italiano · sentiero 196 · nei pressi della Chiesa – Casera de Usea - innesto sentiero 102",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "url": "https://www.openstreetmap.org/relation/19265729",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Revine Lago – Pian de le Femene",
+      "quote": "Club Alpino Italiano · sentiero 1032 · Revine Lago – Pian de le Femene",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "url": "https://www.openstreetmap.org/relation/2967445",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Alta Val di Piera-Sasso della Madonna-inn.sent.923 – Pian Canaie",
+      "quote": "Club Alpino Italiano · sentiero 922 · Pian Canaie – Alta Val di Piera-Sasso della Madonna-inn.sent.923",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "url": "https://www.openstreetmap.org/relation/8661238",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casera Pian Formosa – Bivacco Toffolon",
+      "quote": "Club Alpino Italiano · sentiero 979 · Casera Pian Formosa – Bivacco Toffolon (innesto sentiero 928 a Forcella Antander)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "url": "https://www.openstreetmap.org/relation/7452205",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Val Granda – Ponte Su Ru Felizon",
+      "quote": "Club Alpino Italiano · sentiero 201 · Ponte su Ru Felizon - km 110 s.s.51 – Val Granda - sentiero 202",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "url": "https://www.openstreetmap.org/relation/15791296",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "A Monte Lago Ghedina – Sotto Passo Posporcora",
+      "quote": "Club Alpino Italiano · sentiero 409 · A monte Lago Ghedina – sotto Passo Posporcora - innesto sentiero 401",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "url": "https://www.openstreetmap.org/relation/15791301",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Verso Lago Ghedina – Lago Ghedina",
+      "quote": "Club Alpino Italiano · sentiero 416 · S.S. 51 - Ponte de Ra Piencia - La Verra – verso lago Ghedina",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "url": "https://www.openstreetmap.org/relation/15791302",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "San R. 48 – Rifugio Col Drusciè",
+      "quote": "Club Alpino Italiano · sentiero 413 · S.R. 48 - Ronco – Rifugio Col Drusciè",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "url": "https://www.openstreetmap.org/relation/15795790",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ciadin de Sora – Baita Piè Tofana",
+      "quote": "Club Alpino Italiano · sentiero 410 · Ciadin de Sora – Piè Tofana - da sentiero 405",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "url": "https://www.openstreetmap.org/relation/16278501",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ristorante Piè Tofana",
+      "quote": "Club Alpino Italiano · sentiero 405 · Ristorante Piè Tofana – Ristorante Piè Tofana",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "url": "https://www.openstreetmap.org/relation/13507662",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casamazzagno – Casera Silvella",
+      "quote": "Club Alpino Italiano · sentiero 147 · Nik Trail",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
     }
   }
 }
