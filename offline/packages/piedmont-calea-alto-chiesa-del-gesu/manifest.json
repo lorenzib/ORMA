@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-calea-alto-chiesa-del-gesu",
   "name": "Chiesa del Gesù from Calea Alto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:23.362Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:12:12.131Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 382279,
+  "packageBytes": 374726,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.48952,
@@ -35,7 +35,7 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
+    "pointCount": 16,
     "distanceKm": 4.8,
     "ascentM": 410,
     "source": "ORMA route profile",
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chiesa del Gesù from Calea Alto OSM offline map",
       "url": "map.svg",
-      "bytes": 138098,
-      "sha256": "97179203ccde97c76f2213bfe103aa94ed49c43858c0ac4582157746aebad494"
+      "bytes": 130497,
+      "sha256": "5bccacd255b5b5ad1e12776f4b1ac3dff6939f7a70cdc8fd2065e9841f0ad192"
     },
     {
       "role": "route",
@@ -217,15 +217,15 @@
       "label": "Chiesa del Gesù from Calea Alto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90596,
-      "sha256": "fd79d8ae9a28ec86ae5b1668b7de782771fce51bfd07e0dd91ac5ed3b42c6fc1"
+      "sha256": "bfd52e56852a6622c75d9573a4510c3cb6451dd84d361af383ff4b5a3c1b2331"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Chiesa del Gesù from Calea Alto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "6b8a6ecbf3c42640de8d8096e9a279859716c66789c45f624a3e0a30234741c6"
+      "bytes": 934,
+      "sha256": "918c1293d5d1a5dba736d9bce07ace86e1a9bbe2a054fe6063fac986abe3a105"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chiesa del Gesù from Calea Alto safety information",
       "url": "safety.json",
       "bytes": 2167,
-      "sha256": "9a64197c7b6dc46f683664e00d2b7669884058dc06fb4be9785b1d55a0e379aa"
+      "sha256": "f0c005362916e13750a2f71ffd8881c62df271a6244a4bee9d61de92ba612892"
     }
   ]
 }

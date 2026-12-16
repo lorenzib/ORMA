@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "pinzolo-osmsat-307b-malga-bandalors",
   "name": "Malga Bandalors from Prà Rodont",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:41:01.876Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:12:16.960Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 251795,
+  "packageBytes": 358599,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.15406,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Malga Bandalors from Prà Rodont OSM offline map",
       "url": "map.svg",
-      "bytes": 64733,
-      "sha256": "1a20b15193585c8bd24e87b037d04254a6e459d78f82260c86eada3c50be071d"
+      "bytes": 171537,
+      "sha256": "95eb6cac1438c258cc1e08e34c2e0fc843ea2b816b4837ed242882194bf79ce4"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Malga Bandalors from Prà Rodont routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47396,
-      "sha256": "f90f29f1abfa8e9a2b87e81011f0c24c37d96c9c9fb5325bbfd4145100c68e6b"
+      "sha256": "3e5b99e77c3c7ace86cb4ba47e090775fff63c7fa8429f907a5afee33f47c3d0"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Malga Bandalors from Prà Rodont stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 950,
-      "sha256": "f25b189b1878c81c60e19a3e655e7af29851e75ec7e77ef80b3eea74dd8d8206"
+      "sha256": "eaca32a32ed27e176c24c0eedfc6090e64b6887076ba0b239dc48b2ba217b489"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Malga Bandalors from Prà Rodont safety information",
       "url": "safety.json",
       "bytes": 2425,
-      "sha256": "d4752e16febfaf6e6bc7fafce2fb319b01df883be64950037a84be5c0e6edc16"
+      "sha256": "24c826b80f68740459cc9e455817c87e9e3b06e5ae90cbb6b0c39c64569b15c3"
     }
   ]
 }

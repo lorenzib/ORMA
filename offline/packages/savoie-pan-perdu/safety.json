@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-pan-perdu",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.8,
+    "ascentM": 131,
+    "highestPointM": 1604,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.580169,
+    "lng": 6.8944,
+    "label": "The Bonconseil chapel above the Les Noyers car park, Sainte-Foy-Tarentaise resort, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5931883,
+      "lng": 6.8973568,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Lanes through Le Planay Dessus and Le Planay Dessous: keep your dog close where cars can pass.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pan Perdu loop from Bonconseil, Sainte-Foy-Tarentaise": "Anello del Pan Perdu da Bonconseil, Sainte-Foy-Tarentaise",
+    "The Bonconseil chapel above the Les Noyers car park, Sainte-Foy-Tarentaise resort, the published start": "La cappella di Bonconseil sopra il parcheggio Les Noyers, stazione di Sainte-Foy-Tarentaise, la partenza ufficiale",
+    "Lanes through Le Planay Dessus and Le Planay Dessous: keep your dog close where cars can pass.": "Stradine attraverso Le Planay Dessus e Le Planay Dessous: tieni il cane vicino dove possono passare auto.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare."
+  }
+}
