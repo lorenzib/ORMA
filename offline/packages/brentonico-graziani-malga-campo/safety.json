@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-graziani-malga-campo",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 217,
+    "highestPointM": 1698,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 45.7987,
+    "lng": 10.893624,
+    "label": "The Rifugio Graziani on Monte Baldo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The dirt road is open and sunny all the way: carry water and avoid the hottest hours with your dog.",
+    "Chamois and marmots live along the road: keep your dog on its lead so it doesn’t chase them.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Rifugio Graziani to Malga Campo on Monte Baldo": "Dal Rifugio Graziani a Malga Campo sul Monte Baldo",
+    "The Rifugio Graziani on Monte Baldo, the published start": "Il Rifugio Graziani sul Monte Baldo, la partenza ufficiale",
+    "The dirt road is open and sunny all the way: carry water and avoid the hottest hours with your dog.": "La sterrata è sempre scoperta e soleggiata: porta acqua ed evita le ore più calde con il cane.",
+    "Chamois and marmots live along the road: keep your dog on its lead so it doesn’t chase them.": "Lungo la strada vivono camosci e marmotte: tieni il cane al guinzaglio perché non li insegua.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+  }
+}

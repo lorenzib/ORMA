@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "trento-osmsat-402-monte-calisio",
   "name": "Monte Calisio from Cognola",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:44:07.519Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:12:17.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1175344,
@@ -217,7 +217,7 @@
       "label": "Monte Calisio from Cognola routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 285054,
-      "sha256": "271117a66775df7b44f9dd8aee6d3557457e32b4d417a4a42ade51f038937f3a"
+      "sha256": "f9f21d8d90a93c66f2bdfc5ab321bc18ab86b7a39b4f881d6c732a7bfc59c5f6"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Monte Calisio from Cognola stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 929,
-      "sha256": "43cbc131cdcdca04baa8bb0882427c4d92014b92de4209d4173e6a34ea24a6e6"
+      "sha256": "49b0a50734f5c078633122edce21f8eeea6252467d71c6933b44eaf1a01aa88f"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Monte Calisio from Cognola safety information",
       "url": "safety.json",
       "bytes": 2730,
-      "sha256": "641301466ccfb98a189ce3b0166f9de955f1c5da87038af7086940d662d2e078"
+      "sha256": "e55b138e99bb3f290230c2f905e4cde1d3647f9c3f3871989325a58a8d84c8e0"
     }
   ]
 }

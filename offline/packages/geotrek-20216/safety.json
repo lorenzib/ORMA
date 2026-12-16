@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-20216",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 341,
+    "highestPointM": 1683,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.943037,
+    "lng": 6.555971,
+    "label": "The Fréjus or Jeu de Boule car park by the hamlet of Le Bez, La Salle-les-Alpes, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The GR50 forest track is shared with mountain bikes: keep your dog close on it.",
+    "Climbers use the Rocher du Bez: keep your dog away from the foot of the crag, where stones can fall.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier botanique du Bez loop from La Salle-les-Alpes": "Anello del Sentier botanique du Bez da La Salle-les-Alpes",
+    "The Fréjus or Jeu de Boule car park by the hamlet of Le Bez, La Salle-les-Alpes, the published start": "Il parcheggio del Fréjus o del Jeu de Boule presso la frazione di Le Bez, La Salle-les-Alpes, la partenza ufficiale",
+    "The GR50 forest track is shared with mountain bikes: keep your dog close on it.": "La pista forestale del GR50 è condivisa con le mountain bike: lì tieni il cane vicino.",
+    "Climbers use the Rocher du Bez: keep your dog away from the foot of the crag, where stones can fall.": "Il Rocher du Bez è frequentato da arrampicatori: tieni il cane lontano dalla base della parete, dove possono cadere sassi."
+  }
+}

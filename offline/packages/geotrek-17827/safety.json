@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-17827",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 11.5,
+    "ascentM": 793,
+    "highestPointM": 2000,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.880214,
+    "lng": 6.641507,
+    "label": "Rue de la Croix de Bretagne in Villard-Saint-Pancrace, in front of the Maison d’enfants de la Guisane, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4 km is a mountain path (T2), including a steep, faint path up through the Bois de Godichon (the board marks it with a cairn) and some worn stretches below Pied-Sec: give your dog rests and water.",
+    "Don’t go into the fort: its ruins are unsafe, and entering is at your own risk, the board warns.",
+    "About 180 m of the way down is on the D236 and the last stretch is on village roads: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fort de la Croix de Bretagne loop from Villard-Saint-Pancrace": "Anello del Fort de la Croix de Bretagne da Villard-Saint-Pancrace",
+    "Rue de la Croix de Bretagne in Villard-Saint-Pancrace, in front of the Maison d’enfants de la Guisane, the published start": "Rue de la Croix de Bretagne a Villard-Saint-Pancrace, davanti alla Maison d’enfants de la Guisane, la partenza ufficiale",
+    "About 4 km is a mountain path (T2), including a steep, faint path up through the Bois de Godichon (the board marks it with a cairn) and some worn stretches below Pied-Sec: give your dog rests and water.": "Circa 4 km sono un sentiero di montagna (T2), con un sentiero ripido e poco visibile nel Bois de Godichon (la scheda lo segnala con un ometto) e qualche tratto rovinato sotto Pied-Sec: concedi al cane pause e acqua.",
+    "Don’t go into the fort: its ruins are unsafe, and entering is at your own risk, the board warns.": "Non entrare nel forte: le rovine non sono sicure, e chi entra lo fa a proprio rischio, avverte la scheda.",
+    "About 180 m of the way down is on the D236 and the last stretch is on village roads: keep your dog on a short lead there.": "Circa 180 m della discesa sono sulla D236 e l’ultimo tratto è su strade del paese: lì tieni il cane al guinzaglio corto."
+  }
+}
