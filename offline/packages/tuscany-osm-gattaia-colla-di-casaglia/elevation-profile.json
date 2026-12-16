@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-gattaia-colla-di-casaglia",
+  "distanceKm": 6.6,
+  "ascentM": 660,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 368
+    },
+    {
+      "km": 0.5,
+      "elev": 421
+    },
+    {
+      "km": 1,
+      "elev": 490
+    },
+    {
+      "km": 1.5,
+      "elev": 569
+    },
+    {
+      "km": 2,
+      "elev": 661
+    },
+    {
+      "km": 2.5,
+      "elev": 776
+    },
+    {
+      "km": 3,
+      "elev": 822
+    },
+    {
+      "km": 3.5,
+      "elev": 828
+    },
+    {
+      "km": 4,
+      "elev": 869
+    },
+    {
+      "km": 4.5,
+      "elev": 886
+    },
+    {
+      "km": 5,
+      "elev": 955
+    },
+    {
+      "km": 5.3,
+      "elev": 963
+    },
+    {
+      "km": 5.5,
+      "elev": 931
+    },
+    {
+      "km": 6,
+      "elev": 934
+    },
+    {
+      "km": 6.5,
+      "elev": 938
+    },
+    {
+      "km": 6.6,
+      "elev": 934
+    }
+  ]
+}

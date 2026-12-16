@@ -14106,6 +14106,421 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-acqua-zolfina-balze": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-alpe-di-vitigliano-vitigliano": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-badia-della-valle-passo-della-cavallara": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-badia-di-susinana-bacero": {
+      "hours": 6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-biagioni-casoni": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-biforco-ponte-di-camurano": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "tuscany-osm-campaldaio-di-treppio-monte-felicione": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "tuscany-osm-cantagallo-cerliano": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-capannaccia-sella-delle-colline": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-casa-rossa-case-castiglione": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-casaglia-poggio-degli-allocchi": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-case-lavacchini-rombiciaio": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-castagno-d-andrea-il-casone": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "tuscany-osm-cerreta-monte-coloreta": {
+      "hours": 4.2,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "tuscany-osm-cerreto-maggio-sella-delle-colline": {
+      "hours": 6.2,
+      "noSunShare": 0.05,
+      "points": 20
+    },
+    "tuscany-osm-colonnata-carmignanello": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "tuscany-osm-colonnata-casa-solatio": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-covigliaio-monte-beni": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-croce-vecchia-tosi": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-faggiotto-sasso-di-castro": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-farfareta-sella-di-monte-lavane": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-fattoria-monte-senario": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-galceti-passo-della-collina": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-gattaia-colla-di-casaglia": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-gattaia-giogana": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-gavigno-fonte-del-prete-all-alpe": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "tuscany-osm-gavinana-monte-terminaccia": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "tuscany-osm-giogo-di-corella-corella": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-grezzano-passo-del-giogo": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-grezzano-varco-di-acquabona": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-la-cassiana-collina": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "tuscany-osm-la-castellana-passo-dell-osteria-bruciata": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-la-vetricia-basserella": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-le-mulina-sella-degli-scollini": {
+      "hours": 5.6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-lucciana-passo-delle-pescine": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-macchino-vellano": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-maresca-maceglia": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-marradi-ca-mondera": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-migliana-campi-bassi-vespaio": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-molinaccio-cascata-del-rovigo": {
+      "hours": 2.1,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "tuscany-osm-molinaccio-loop": {
+      "hours": 4.9,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "tuscany-osm-molino-di-corezzo-biforco": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "tuscany-osm-molino-valittoli-colla-del-pretagnolo": {
+      "hours": 4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "tuscany-osm-moraduccio-loop": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-morello-poggio-all-aia": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ontignano-san-clemente": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ospedaletto-foce-a-giovo": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "tuscany-osm-pianacci-fossato": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-piazzale-leonardo-da-vinci-malafrasca": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "tuscany-osm-piazzale-leonardo-da-vinci-podere-casaccia": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "tuscany-osm-piazzale-leonardo-da-vinci-poggio-al-giro": {
+      "hours": 8.7,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ponte-a-gaio-rifugiani": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "tuscany-osm-ponte-a-rigoli-bal-di-carnevale": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-ponte-della-valle-monte-caibano": {
+      "hours": 4.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-ponte-sul-chiosina-poggio-leccio": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-pontepetri-poggio-del-ronco": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-pontito-croce-del-sargentino": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-prato-localita-cappuccini-poggio-castiglione": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-quercia-mencola-poggio-leccio": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
+      "hours": 6.3,
+      "noSunShare": 0.06,
+      "points": 18
+    },
+    "tuscany-osm-roti-poggio-cattarelle": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "tuscany-osm-rufina-mulino-dei-pesci": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-cresci-in-valcava-monte-giovi": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-leonardo-fosso-della-valluccia": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-marcello-monticelli": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-quirico-mulino-del-monti": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-sigliola-passo-dell-osteria-bruciata": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-sorana-ponte-alla-torbola": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-tabernacolo-della-tavoletta-gavigno": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-talla-spedale": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-trappola-cima-bottigliana": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-travalle-casa-villanova": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "tuscany-osm-travalle-filettole": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-usella-tabernacolo-crocetta-al-canvella": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-vallombrosa-bocca-di-lupo": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "tuscany-osm-vallombrosa-secchieta": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "tuscany-osm-vetricia-monte-altaretto": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {
       "hours": 4.5,
       "noSunShare": 0,

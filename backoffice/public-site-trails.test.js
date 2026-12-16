@@ -944,8 +944,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3122 and 3120 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    expect(catalogue).toHaveLength(3122);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3120);
   });
 
   test('requires the artwork the public trail page needs',()=>{
