@@ -9,8 +9,6 @@ const HEAT_SHADED = ['Summer days are hot here: walk early in the morning, carry
   'D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi'];
 const WATER = 'No water point is given for this route. Bring water and a bowl for your dog.';
 const WATER_IT = 'Per questo percorso non è indicato nessun punto d’acqua. Porta acqua e una ciotola per il cane.';
-const LEAD_SEASON = 'Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).';
-const LEAD_SEASON_IT = 'Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).';
 const OSM_SRC = (id, name, op) => `OpenStreetMap relation ${id} «${name}», operator ${op}: the waymarked line; figures measured by ORMA on that line (owner rules: an officially kept OSM route is a source; measured figures allowed)`;
 const OSM_LINK = (id, name) => ({ label: `OpenStreetMap: ${name}`, url: `https://www.openstreetmap.org/relation/${id}` });
 const FFRP = 'Fédération française de la randonnée pédestre';
@@ -56,7 +54,7 @@ module.exports = [
     terrainDesc: 'A short, easy outing on wide tracks with a stretch of path in the middle, climbing gently from the D10 to a wayside shrine. Most of the way is under trees, and there is no road after the car park.',
     waterDesc: WATER,
     dogNotes: 'There is no road after the car park, so this is an easy, quiet walk for a dog that is happy on tracks; keep it close near the car park on the D10.',
-    tips: 'Start at the Parking du Puits d’Auzon on the D10: 4.5 km with 180 m of climb, 1:30 h as measured on the waymarked route. ' + LEAD_SEASON,
+    tips: 'Start at the Parking du Puits d’Auzon on the D10: 4.5 km with 180 m of climb, 1:30 h as measured on the waymarked route.',
     desc: 'A short there-and-back from the D10 near Vauvenargues on shaded tracks and a path to the wayside shrine of the Oratoire de Malivert: 4.5 km, 1:30 h as measured on the waymarked route.',
     sources: [OSM_SRC(9591726, 'Oratoire de Malivert', FFRP)],
     links: [OSM_LINK(9591726, 'Oratoire de Malivert')],
@@ -64,7 +62,7 @@ module.exports = [
     it: {
       gloss: 'un andata e ritorno dal Parking du Puits d’Auzon vicino a Vauvenargues su piste e sentieri fino all’edicola votiva dell’Oratoire de Malivert',
       desc: 'Un breve andata e ritorno dalla D10 vicino a Vauvenargues su piste ombreggiate e un sentiero fino all’edicola votiva dell’Oratoire de Malivert: 4,5 km, 1:30 h come misurato sul percorso segnato.',
-      tips: 'Parti dal Parking du Puits d’Auzon sulla D10: 4,5 km con 180 m di dislivello, 1:30 h come misurato sul percorso segnato. ' + LEAD_SEASON_IT,
+      tips: 'Parti dal Parking du Puits d’Auzon sulla D10: 4,5 km con 180 m di dislivello, 1:30 h come misurato sul percorso segnato.',
       terrainType: 'Piste forestali e un breve sentiero',
       shadeDesc: 'Per lo più all’ombra (circa il 70% del percorso è sotto gli alberi).',
       terrainDesc: 'Una gita breve e facile su piste larghe con un tratto di sentiero a metà, in leggera salita dalla D10 fino a un’edicola votiva. Quasi tutto il percorso è sotto gli alberi e dopo il parcheggio non ci sono strade.',
@@ -120,7 +118,7 @@ module.exports = [
     terrainDesc: 'A single mountain path climbs steadily from the Col des Portes, some 350 m in about 2 km, to the Garagaï de Cagoloup. It is mostly open, with patches of trees, and there is no road once you leave the col.',
     waterDesc: WATER,
     dogNotes: 'The start is on the D10 at the col: keep your dog on a lead until you are on the path. The climb is steady and partly rough, so it suits a fit dog.',
-    tips: 'Start at the Col des Portes on the D10: 4.1 km with 347 m of climb, 2:15 h as measured on the waymarked route. Best on cool days outside summer. ' + LEAD_SEASON,
+    tips: 'Start at the Col des Portes on the D10: 4.1 km with 347 m of climb, 2:15 h as measured on the waymarked route. Best on cool days outside summer.',
     desc: 'A steady climb on a red-waymarked mountain path from the Col des Portes to the Garagaï de Cagoloup and back: 4.1 km, 2:15 h as measured on the waymarked route.',
     sources: [OSM_SRC(9610590, 'Col des Portes - Garagaï de Cagoloup', FFRP)],
     links: [OSM_LINK(9610590, 'Col des Portes - Garagaï de Cagoloup')],
@@ -128,7 +126,7 @@ module.exports = [
     it: {
       gloss: 'un andata e ritorno dal Col des Portes sulla D10 su per un sentiero di montagna fino al Garagaï de Cagoloup',
       desc: 'Una salita costante su un sentiero di montagna con segnavia rossi dal Col des Portes al Garagaï de Cagoloup e ritorno: 4,1 km, 2:15 h come misurato sul percorso segnato.',
-      tips: 'Parti dal Col des Portes sulla D10: 4,1 km con 347 m di dislivello, 2:15 h come misurato sul percorso segnato. Meglio nelle giornate fresche fuori dall’estate. ' + LEAD_SEASON_IT,
+      tips: 'Parti dal Col des Portes sulla D10: 4,1 km con 347 m di dislivello, 2:15 h come misurato sul percorso segnato. Meglio nelle giornate fresche fuori dall’estate.',
       terrainType: 'Sentiero di montagna',
       shadeDesc: 'Poca ombra: circa un terzo del sentiero è sotto gli alberi, il resto è aperto.',
       terrainDesc: 'Un unico sentiero di montagna sale costante dal Col des Portes, circa 350 m in circa 2 km, fino al Garagaï de Cagoloup. È per lo più aperto, con qualche macchia di alberi, e lasciato il colle non ci sono strade.',
@@ -184,7 +182,7 @@ module.exports = [
     terrainDesc: 'Wide, nearly level tracks in the hills above Allauch, with a short path over the low top of Pueg Auri. The climb is small, so it suits an easy hour with a young or older dog.',
     waterDesc: WATER,
     dogNotes: 'The walk is almost all on wide tracks with very little climbing, good for an easy outing; keep your dog close near the start, where the Chemin des Pradeaux leaves the car parks.',
-    tips: 'Start on the Chemin des Pradeaux near the Parking du Parc: 3.2 km with 63 m of climb, 1:00 h as measured on the waymarked route. ' + LEAD_SEASON,
+    tips: 'Start on the Chemin des Pradeaux near the Parking du Parc: 3.2 km with 63 m of climb, 1:00 h as measured on the waymarked route.',
     desc: 'A short, easy there-and-back on tracks in the hills above Allauch, past the top of Pueg Auri on the blue-waymarked Boucle des Bergers: 3.2 km, 1 h as measured on the waymarked route.',
     sources: [OSM_SRC(9820164, 'Boucle des Bergers', CD13)],
     links: [OSM_LINK(9820164, 'Boucle des Bergers')],
@@ -192,7 +190,7 @@ module.exports = [
     it: {
       gloss: 'un breve andata e ritorno dal Chemin des Pradeaux sopra Allauch su piste oltre la cima di Pueg Auri fino alla fine della Boucle des Bergers segnata',
       desc: 'Un breve e facile andata e ritorno su piste nelle colline sopra Allauch, oltre la cima di Pueg Auri sulla Boucle des Bergers con segnavia blu: 3,2 km, 1 h come misurato sul percorso segnato.',
-      tips: 'Parti dal Chemin des Pradeaux vicino al Parking du Parc: 3,2 km con 63 m di dislivello, 1:00 h come misurato sul percorso segnato. ' + LEAD_SEASON_IT,
+      tips: 'Parti dal Chemin des Pradeaux vicino al Parking du Parc: 3,2 km con 63 m di dislivello, 1:00 h come misurato sul percorso segnato.',
       terrainType: 'Piste e un breve sentiero',
       shadeDesc: 'Più di metà all’ombra (circa il 58% del percorso è sotto gli alberi).',
       terrainDesc: 'Piste larghe e quasi in piano nelle colline sopra Allauch, con un breve sentiero sulla bassa cima di Pueg Auri. La salita è minima, adatta a un’ora tranquilla con un cane giovane o anziano.',
@@ -248,7 +246,7 @@ module.exports = [
     terrainDesc: 'A loop in the wooded hills above Allauch, about half on paths and half on tracks, with two short rougher stretches of mountain path. There are no roads on the way, and the trees give shade almost all round.',
     waterDesc: WATER,
     dogNotes: 'The loop is almost all under trees and away from roads, a good choice on warm days if you go early; the two rough stretches are short.',
-    tips: 'Follow the blue waymarks from the start of the loop: 5.5 km with 137 m of climb, 1:45 h as measured on the waymarked route. ' + LEAD_SEASON,
+    tips: 'Follow the blue waymarks from the start of the loop: 5.5 km with 137 m of climb, 1:45 h as measured on the waymarked route.',
     desc: 'A shaded loop on paths and tracks in the hills above Allauch, with two short rough stretches: 5.5 km, 1:45 h as measured on the waymarked route.',
     sources: [OSM_SRC(9820253, 'Boucle du Château de Ners', CD13)],
     links: [OSM_LINK(9820253, 'Boucle du Château de Ners')],
@@ -256,7 +254,7 @@ module.exports = [
     it: {
       gloss: 'un anello ombreggiato su sentieri e piste nelle colline sopra Allauch, seguendo i segnavia blu della Boucle du Château de Ners e un tratto del Chemin des Pradeaux',
       desc: 'Un anello ombreggiato su sentieri e piste nelle colline sopra Allauch, con due brevi tratti accidentati: 5,5 km, 1:45 h come misurato sul percorso segnato.',
-      tips: 'Segui i segnavia blu dalla partenza dell’anello: 5,5 km con 137 m di dislivello, 1:45 h come misurato sul percorso segnato. ' + LEAD_SEASON_IT,
+      tips: 'Segui i segnavia blu dalla partenza dell’anello: 5,5 km con 137 m di dislivello, 1:45 h come misurato sul percorso segnato.',
       terrainType: 'Sentieri nel bosco e piste',
       shadeDesc: 'Quasi tutto all’ombra (circa il 93% del percorso è sotto gli alberi).',
       terrainDesc: 'Un anello nelle colline boscose sopra Allauch, metà su sentieri e metà su piste, con due brevi tratti più accidentati di sentiero di montagna. Lungo il percorso non ci sono strade e gli alberi fanno ombra quasi ovunque.',
@@ -312,7 +310,7 @@ module.exports = [
     terrainDesc: 'A low coastal walk on a track and a gravel path, almost all under trees, from Carry-le-Rouet towards the Calanque des Eaux Salées. The climbs are short, between about 25 m and 90 m above the sea, and there are no roads on the way.',
     waterDesc: WATER,
     dogNotes: 'The track and path are wide and shaded with no roads, so this is an easy walk for most dogs; keep your dog close at the start near the chapel and the houses of Le Rouet.',
-    tips: 'Start near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet: 4.2 km with 139 m of climb, 1:30 h as measured on the waymarked route. ' + LEAD_SEASON,
+    tips: 'Start near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet: 4.2 km with 139 m of climb, 1:30 h as measured on the waymarked route.',
     desc: 'A shaded there-and-back on a track and a path from Carry-le-Rouet towards the Calanque des Eaux Salées on the Côte Bleue: 4.2 km, 1:30 h as measured on the waymarked route.',
     sources: [
       OSM_SRC(9853478, 'La calanque des Eaux Salées', CD13),
@@ -329,7 +327,7 @@ module.exports = [
     it: {
       gloss: 'un andata e ritorno ombreggiato da vicino alla Chapelle Notre-Dame-du-Rouet a Carry-le-Rouet su una pista e un sentiero verso la Calanque des Eaux Salées',
       desc: 'Un andata e ritorno ombreggiato su una pista e un sentiero da Carry-le-Rouet verso la Calanque des Eaux Salées sulla Côte Bleue: 4,2 km, 1:30 h come misurato sul percorso segnato.',
-      tips: 'Parti vicino alla Chapelle Notre-Dame-du-Rouet a Carry-le-Rouet: 4,2 km con 139 m di dislivello, 1:30 h come misurato sul percorso segnato. ' + LEAD_SEASON_IT,
+      tips: 'Parti vicino alla Chapelle Notre-Dame-du-Rouet a Carry-le-Rouet: 4,2 km con 139 m di dislivello, 1:30 h come misurato sul percorso segnato.',
       terrainType: 'Pista e sentiero lungo la costa',
       shadeDesc: 'Quasi tutto all’ombra (circa il 98% del percorso è sotto gli alberi).',
       terrainDesc: 'Una passeggiata bassa lungo la costa su una pista e un sentiero sterrato, quasi tutta sotto gli alberi, da Carry-le-Rouet verso la Calanque des Eaux Salées. Le salite sono brevi, tra circa 25 e 90 m sul mare, e lungo il percorso non ci sono strade.',
@@ -381,7 +379,7 @@ module.exports = [
     terrainDesc: 'A short, almost level botanical trail on wide tracks round a reed bed at Sausset-les-Pins. It is all off road and mostly under trees.',
     waterDesc: WATER,
     dogNotes: 'A short, level loop that suits a young or older dog; keep it close by the reed bed, where wildlife shelters.',
-    tips: 'Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins: 2.1 km with 45 m of climb, 0:45 h as measured on the waymarked route. ' + LEAD_SEASON,
+    tips: 'Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins: 2.1 km with 45 m of climb, 0:45 h as measured on the waymarked route.',
     desc: 'A short, nearly level loop on the botanical trail round the reed bed at Sausset-les-Pins: 2.1 km, 45 min as measured on the waymarked route.',
     sources: [
       OSM_SRC(9859075, 'Sentier botanique Roselière', CD13),
@@ -395,7 +393,7 @@ module.exports = [
     it: {
       gloss: 'un breve anello su piste lungo il Sentier botanique de la Roselière a Sausset-les-Pins',
       desc: 'Un breve anello quasi in piano sul sentiero botanico intorno al canneto di Sausset-les-Pins: 2,1 km, 45 min come misurato sul percorso segnato.',
-      tips: 'Parti dall’inizio del Sentier botanique de la Roselière a Sausset-les-Pins: 2,1 km con 45 m di dislivello, 0:45 h come misurato sul percorso segnato. ' + LEAD_SEASON_IT,
+      tips: 'Parti dall’inizio del Sentier botanique de la Roselière a Sausset-les-Pins: 2,1 km con 45 m di dislivello, 0:45 h come misurato sul percorso segnato.',
       terrainType: 'Piste di un sentiero natura',
       shadeDesc: 'Per lo più all’ombra (circa il 70% del percorso è sotto gli alberi).',
       terrainDesc: 'Un breve sentiero botanico quasi in piano su piste larghe intorno a un canneto a Sausset-les-Pins. È tutto lontano dalle strade e per lo più sotto gli alberi.',
@@ -451,7 +449,7 @@ module.exports = [
     terrainDesc: 'The first 3.9 km are on paths and short tracks; the route’s own description speaks of the calm of the forest, a canal lined with reeds and views along the hillside. The return crosses the walled village of Saint-Mitre-les-Remparts through its old gates, then follows the Chemin du Crépon and a last path to the start.',
     waterDesc: WATER,
     dogNotes: 'Most of the walk is on paths, but about 1.7 km crosses the village of Saint-Mitre-les-Remparts: keep your dog on a lead from the Boulevard Louis Aragon to the end of the Chemin du Crépon.',
-    tips: 'Start where the blue waymarks begin outside Saint-Mitre-les-Remparts: 6.1 km with 124 m of climb, 1:45 h as measured on the waymarked route. Best outside summer, as the path is mostly open. ' + LEAD_SEASON,
+    tips: 'Start where the blue waymarks begin outside Saint-Mitre-les-Remparts: 6.1 km with 124 m of climb, 1:45 h as measured on the waymarked route. Best outside summer, as the path is mostly open.',
     desc: 'A loop on paths near Saint-Mitre-les-Remparts, back through the walled village past its old gates and down the Chemin du Crépon: 6.1 km, 1:45 h as measured on the waymarked route.',
     sources: [
       OSM_SRC(9902510, 'Du Crépon aux Rocalèdes', CD13),
@@ -465,7 +463,7 @@ module.exports = [
     it: {
       gloss: 'un anello su sentieri nei boschi vicino a Saint-Mitre-les-Remparts, con ritorno attraverso il borgo murato oltre le sue antiche porte e giù per il Chemin du Crépon',
       desc: 'Un anello su sentieri vicino a Saint-Mitre-les-Remparts, con ritorno attraverso il borgo murato oltre le sue antiche porte e giù per il Chemin du Crépon: 6,1 km, 1:45 h come misurato sul percorso segnato.',
-      tips: 'Parti dove iniziano i segnavia blu fuori da Saint-Mitre-les-Remparts: 6,1 km con 124 m di dislivello, 1:45 h come misurato sul percorso segnato. Meglio fuori dall’estate, perché il sentiero è per lo più aperto. ' + LEAD_SEASON_IT,
+      tips: 'Parti dove iniziano i segnavia blu fuori da Saint-Mitre-les-Remparts: 6,1 km con 124 m di dislivello, 1:45 h come misurato sul percorso segnato. Meglio fuori dall’estate, perché il sentiero è per lo più aperto.',
       terrainType: 'Sentieri, brevi piste e strade di paese',
       shadeDesc: 'Poca ombra (circa un quinto del percorso è sotto gli alberi).',
       terrainDesc: 'I primi 3,9 km sono su sentieri e brevi piste; la descrizione del percorso parla della quiete del bosco, di un canale bordato di canne e di viste lungo il fianco della collina. Il ritorno attraversa il borgo murato di Saint-Mitre-les-Remparts passando per le sue antiche porte, poi segue il Chemin du Crépon e un ultimo sentiero fino alla partenza.',
