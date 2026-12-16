@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-barchi-garei-torre-dei-saraceni",
   "name": "Torre dei Saraceni from Barchi Garei",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:01.126Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:46:26.565Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 266359,
@@ -217,7 +217,7 @@
       "label": "Torre dei Saraceni from Barchi Garei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 20218,
-      "sha256": "718cd5ae03c3e0629422f20107a9029d3cbfc3bdf8aae1e9d07f23719f5c2092"
+      "sha256": "91a8c137b00c126c09a879d658f185c031fe1f39619cc6b77ca14543da7cdc57"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Torre dei Saraceni from Barchi Garei safety information",
       "url": "safety.json",
       "bytes": 1664,
-      "sha256": "8cf04dbb0c54385eac31dda562e040028c24dfed5c7a13db72ec9e2563624556"
+      "sha256": "9f48331fc203ce4651fd398fe1dd8b2f23f477d7c84129ae035bb8af9162c536"
     }
   ]
 }

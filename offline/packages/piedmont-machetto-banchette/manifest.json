@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-machetto-banchette",
   "name": "Banchette from Machetto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:32.092Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:31:35.865Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 504633,
@@ -217,7 +217,7 @@
       "label": "Banchette from Machetto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 91954,
-      "sha256": "af24c224b052500669017fb67273b233ace2c9f18ff3a2220ef12ae48453f431"
+      "sha256": "c27465c5ddcb455f818fcee788288a6477527efaa5534a9f288251e7d790966b"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Banchette from Machetto safety information",
       "url": "safety.json",
       "bytes": 1678,
-      "sha256": "c6eced9773bd850f90904c4956a3bfc17930798fbd30e5f1232ca6a7dc706bfc"
+      "sha256": "01eb1af79bfc6dc23023c22dcf5a7c59086927ee5c143c78a00b7a16a02abb7c"
     }
   ]
 }

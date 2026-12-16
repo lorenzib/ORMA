@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-millaures-grange-suppas",
   "name": "Grange Suppas from Millaures",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:38.414Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:49:31.202Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 491968,
+  "packageBytes": 490147,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.06033,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2415,
-    "edgeCount": 2456,
+    "nodeCount": 2377,
+    "edgeCount": 2417,
     "trailNodeCount": 185,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Grange Suppas from Millaures routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 117068,
-      "sha256": "86626a65e35370cea6cfc390c17d95350c6fbdcbf4d4ba42bc3c9ce813344d5b"
+      "bytes": 115247,
+      "sha256": "309ac52cd6fde71f4c0671e7428dba10ab0b5acb128195cb76f1d77aca07de8c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Grange Suppas from Millaures safety information",
       "url": "safety.json",
       "bytes": 1718,
-      "sha256": "0ec0e73a6dee5c73bf78597eb16d8cf46000454102b28d4e41bbb276b105af7c"
+      "sha256": "51520d4a8ef797e94b830c372fe37cd3e218d6ad46cdb4fc928eed230438d753"
     }
   ]
 }
