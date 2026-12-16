@@ -6606,6 +6606,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-osm-bratta-colderone": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -6616,8 +6621,38 @@
       "noSunShare": 0,
       "points": 12
     },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-cornalba-loop": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -6631,8 +6666,23 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "lombardy-osm-dossena-loop": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "hours": 2.5,
+      "noSunShare": 0.4,
+      "points": 20
+    },
     "lombardy-osm-forcella-di-olino-monte-resegone": {
       "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "hours": 4.9,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -6641,13 +6691,43 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "lombardy-osm-la-costa-lavaggio": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 9
+    },
     "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
       "hours": 6.3,
       "noSunShare": 0.1,
       "points": 20
     },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "hours": 4.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lombardy-osm-prati-alti-fienile-piazzolo": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -6658,6 +6738,26 @@
     },
     "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "hours": 1.5,
+      "noSunShare": 0.6,
+      "points": 20
+    },
+    "lombardy-osm-vertova-dasla": {
+      "hours": 5.7,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },

@@ -5203,6 +5203,12 @@
       ],
       "highPoint": 847
     },
+    "lombardy-osm-ballabio-rifugio-rocca-locatelli": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1276
+    },
     "lombardy-osm-bratta-colderone": {
       "regions": [
         "IT-25-BG-02"
@@ -5215,11 +5221,49 @@
       ],
       "highPoint": 1009
     },
+    "lombardy-osm-brumano-fuipiano-bocchetta-di-palio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1380
+    },
+    "lombardy-osm-brumano-passo-del-palio": {
+      "regions": [
+        "IT-25-BG-02",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1354
+    },
+    "lombardy-osm-cadelfoglia-bocchetta-di-piazzacava": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1148
+    },
+    "lombardy-osm-campolerone-vigolo-gombo-alto": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1177
+    },
     "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 1059
+    },
+    "lombardy-osm-cirano-gandino-campo-d-avene": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1264
+    },
+    "lombardy-osm-cornalba-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1570
     },
     "lombardy-osm-costa-di-serina-passo-barbata": {
       "regions": [
@@ -5233,6 +5277,18 @@
       ],
       "highPoint": 1191
     },
+    "lombardy-osm-dossena-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1072
+    },
+    "lombardy-osm-englar-croce-di-marone": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 1165
+    },
     "lombardy-osm-forcella-di-olino-monte-resegone": {
       "regions": [
         "IT-25-BG-02",
@@ -5240,11 +5296,23 @@
       ],
       "highPoint": 1820
     },
+    "lombardy-osm-gaernai-val-vertova-passo-di-bliben": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1276
+    },
     "lombardy-osm-gromolo-monte-soresano": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 951
+    },
+    "lombardy-osm-la-costa-lavaggio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1195
     },
     "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
       "regions": [
@@ -5252,11 +5320,41 @@
       ],
       "highPoint": 1055
     },
+    "lombardy-osm-monte-farno-tribulina-di-guazza": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1297
+    },
+    "lombardy-osm-orino-forte-di-orino": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1100
+    },
+    "lombardy-osm-pianca-san-giovanni-bianco-cantiglio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1082
+    },
+    "lombardy-osm-poscante-canto-alto": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1103
+    },
     "lombardy-osm-prati-alti-fienile-piazzolo": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 790
+    },
+    "lombardy-osm-recursone-vigolo-punta-del-bert": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1076
     },
     "lombardy-osm-san-gregorio-colle-del-giogo": {
       "regions": [
@@ -5270,6 +5368,30 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1582
+    },
+    "lombardy-osm-songavazzo-bossico-san-fermo": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1278
+    },
+    "lombardy-osm-valsecca-pertus": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1160
+    },
+    "lombardy-osm-vertova-dasla": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1117
+    },
+    "lombardy-osm-villa-miniere-del-paglio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1077
     },
     "lombardy-osm-zogno-casel": {
       "regions": [
