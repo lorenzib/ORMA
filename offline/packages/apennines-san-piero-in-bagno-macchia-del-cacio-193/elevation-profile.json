@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-piero-in-bagno-macchia-del-cacio-193",
+  "distanceKm": 10.2,
+  "ascentM": 600,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 464
+    },
+    {
+      "km": 0.8,
+      "elev": 555
+    },
+    {
+      "km": 1.6,
+      "elev": 651
+    },
+    {
+      "km": 2.3,
+      "elev": 687
+    },
+    {
+      "km": 3.1,
+      "elev": 825
+    },
+    {
+      "km": 3.9,
+      "elev": 887
+    },
+    {
+      "km": 4.7,
+      "elev": 969
+    },
+    {
+      "km": 5,
+      "elev": 1033
+    },
+    {
+      "km": 5.3,
+      "elev": 989
+    },
+    {
+      "km": 6.1,
+      "elev": 862
+    },
+    {
+      "km": 6.9,
+      "elev": 831
+    },
+    {
+      "km": 7.6,
+      "elev": 724
+    },
+    {
+      "km": 8.4,
+      "elev": 694
+    },
+    {
+      "km": 9.2,
+      "elev": 601
+    },
+    {
+      "km": 9.9,
+      "elev": 472
+    },
+    {
+      "km": 10.2,
+      "elev": 464
+    }
+  ]
+}

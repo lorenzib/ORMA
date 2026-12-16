@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-valpreveyre-malaure",
+  "distanceKm": 6.7,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1864
+    },
+    {
+      "km": 0.1,
+      "elev": 1863
+    },
+    {
+      "km": 0.5,
+      "elev": 1892
+    },
+    {
+      "km": 1,
+      "elev": 1927
+    },
+    {
+      "km": 1.5,
+      "elev": 1963
+    },
+    {
+      "km": 2,
+      "elev": 1985
+    },
+    {
+      "km": 2.5,
+      "elev": 2041
+    },
+    {
+      "km": 3,
+      "elev": 2153
+    },
+    {
+      "km": 3.3,
+      "elev": 2221
+    },
+    {
+      "km": 3.5,
+      "elev": 2201
+    },
+    {
+      "km": 4,
+      "elev": 2074
+    },
+    {
+      "km": 4.5,
+      "elev": 1987
+    },
+    {
+      "km": 5,
+      "elev": 1971
+    },
+    {
+      "km": 5.5,
+      "elev": 1938
+    },
+    {
+      "km": 6,
+      "elev": 1898
+    },
+    {
+      "km": 6.5,
+      "elev": 1865
+    },
+    {
+      "km": 6.7,
+      "elev": 1864
+    }
+  ]
+}

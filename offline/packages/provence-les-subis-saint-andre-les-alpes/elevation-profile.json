@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-subis-saint-andre-les-alpes",
+  "distanceKm": 8,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 898
+    },
+    {
+      "km": 0.5,
+      "elev": 892
+    },
+    {
+      "km": 0.6,
+      "elev": 896
+    },
+    {
+      "km": 1.2,
+      "elev": 909
+    },
+    {
+      "km": 1.8,
+      "elev": 953
+    },
+    {
+      "km": 2.4,
+      "elev": 1042
+    },
+    {
+      "km": 3.1,
+      "elev": 1131
+    },
+    {
+      "km": 3.7,
+      "elev": 1185
+    },
+    {
+      "km": 3.9,
+      "elev": 1204
+    },
+    {
+      "km": 4.3,
+      "elev": 1166
+    },
+    {
+      "km": 4.9,
+      "elev": 1100
+    },
+    {
+      "km": 5.5,
+      "elev": 1048
+    },
+    {
+      "km": 6.1,
+      "elev": 966
+    },
+    {
+      "km": 6.7,
+      "elev": 911
+    },
+    {
+      "km": 7.3,
+      "elev": 902
+    },
+    {
+      "km": 7.9,
+      "elev": 898
+    },
+    {
+      "km": 8,
+      "elev": 898
+    }
+  ]
+}

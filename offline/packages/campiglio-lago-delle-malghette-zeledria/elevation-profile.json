@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-lago-delle-malghette-zeledria",
+  "distanceKm": 7.3,
+  "ascentM": 114,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1786
+    },
+    {
+      "km": 0.6,
+      "elev": 1833
+    },
+    {
+      "km": 1.1,
+      "elev": 1803
+    },
+    {
+      "km": 1.7,
+      "elev": 1805
+    },
+    {
+      "km": 2.2,
+      "elev": 1802
+    },
+    {
+      "km": 2.5,
+      "elev": 1781
+    },
+    {
+      "km": 2.8,
+      "elev": 1793
+    },
+    {
+      "km": 3.3,
+      "elev": 1881
+    },
+    {
+      "km": 3.4,
+      "elev": 1910
+    },
+    {
+      "km": 3.8,
+      "elev": 1910
+    },
+    {
+      "km": 4.3,
+      "elev": 1783
+    },
+    {
+      "km": 4.9,
+      "elev": 1798
+    },
+    {
+      "km": 5.5,
+      "elev": 1818
+    },
+    {
+      "km": 6,
+      "elev": 1805
+    },
+    {
+      "km": 6.6,
+      "elev": 1814
+    },
+    {
+      "km": 7.1,
+      "elev": 1797
+    },
+    {
+      "km": 7.3,
+      "elev": 1786
+    }
+  ]
+}

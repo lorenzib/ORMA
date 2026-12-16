@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-dorligo-della-valle-dolina-cai-28-na-ozeji",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 185,
+    "highestPointM": 671,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 45.627984,
+    "lng": 13.896548,
+    "label": "The car park at Pesek"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Val Rosandra reserve asks for dogs on a lead in the whole reserve.",
+    "About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Na Ožeji from Pesek": "Na Ožeji da Pesek",
+    "The car park at Pesek": "Il parcheggio di Pesek",
+    "The Val Rosandra reserve asks for dogs on a lead in the whole reserve.": "La Riserva della Val Rosandra chiede i cani al guinzaglio in tutta la riserva.",
+    "About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 0,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

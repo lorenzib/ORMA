@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ronchi-vignago",
+  "distanceKm": 5.4,
+  "ascentM": 547,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 364
+    },
+    {
+      "km": 0.4,
+      "elev": 498
+    },
+    {
+      "km": 0.8,
+      "elev": 582
+    },
+    {
+      "km": 1.2,
+      "elev": 674
+    },
+    {
+      "km": 1.6,
+      "elev": 723
+    },
+    {
+      "km": 2.1,
+      "elev": 648
+    },
+    {
+      "km": 2.5,
+      "elev": 599
+    },
+    {
+      "km": 2.8,
+      "elev": 555
+    },
+    {
+      "km": 3.2,
+      "elev": 638
+    },
+    {
+      "km": 3.6,
+      "elev": 696
+    },
+    {
+      "km": 3.9,
+      "elev": 728
+    },
+    {
+      "km": 4,
+      "elev": 698
+    },
+    {
+      "km": 4.4,
+      "elev": 611
+    },
+    {
+      "km": 4.9,
+      "elev": 521
+    },
+    {
+      "km": 5.3,
+      "elev": 413
+    },
+    {
+      "km": 5.4,
+      "elev": 364
+    }
+  ]
+}

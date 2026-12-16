@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-serui-colletto-ramonda",
+  "distanceKm": 3.3,
+  "ascentM": 259,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 650
+    },
+    {
+      "km": 0.4,
+      "elev": 720
+    },
+    {
+      "km": 0.6,
+      "elev": 766
+    },
+    {
+      "km": 0.8,
+      "elev": 778
+    },
+    {
+      "km": 1,
+      "elev": 809
+    },
+    {
+      "km": 1.3,
+      "elev": 857
+    },
+    {
+      "km": 1.5,
+      "elev": 885
+    },
+    {
+      "km": 1.6,
+      "elev": 916
+    },
+    {
+      "km": 1.7,
+      "elev": 907
+    },
+    {
+      "km": 2,
+      "elev": 860
+    },
+    {
+      "km": 2.2,
+      "elev": 818
+    },
+    {
+      "km": 2.5,
+      "elev": 791
+    },
+    {
+      "km": 2.7,
+      "elev": 766
+    },
+    {
+      "km": 3.1,
+      "elev": 676
+    },
+    {
+      "km": 3.2,
+      "elev": 658
+    },
+    {
+      "km": 3.3,
+      "elev": 650
+    }
+  ]
+}

@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Mollieres: 2.7 km and about 139 m up to Solomiac, then the same way back, about 1 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti da Mollieres: 2,7 km e circa 139 m di salita fino a Solomiac, poi ritorno per la stessa via, circa 1 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Mollieres, Cesana Torinese, where waymarked path 603C starts": "Mollieres, Cesana Torinese, dove parte il sentiero 603C",
   "Route map of Solomiac from Mollieres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mollieres a Solomiac: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",

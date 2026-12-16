@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pre-du-bois-verdaches",
+  "distanceKm": 12.5,
+  "ascentM": 393,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1155
+    },
+    {
+      "km": 1,
+      "elev": 1164
+    },
+    {
+      "km": 1.9,
+      "elev": 1202
+    },
+    {
+      "km": 2.9,
+      "elev": 1374
+    },
+    {
+      "km": 3.9,
+      "elev": 1494
+    },
+    {
+      "km": 4.2,
+      "elev": 1521
+    },
+    {
+      "km": 4.8,
+      "elev": 1484
+    },
+    {
+      "km": 5.7,
+      "elev": 1432
+    },
+    {
+      "km": 6.7,
+      "elev": 1439
+    },
+    {
+      "km": 7.5,
+      "elev": 1377
+    },
+    {
+      "km": 8.4,
+      "elev": 1299
+    },
+    {
+      "km": 9.4,
+      "elev": 1269
+    },
+    {
+      "km": 10.3,
+      "elev": 1219
+    },
+    {
+      "km": 11.3,
+      "elev": 1187
+    },
+    {
+      "km": 12.2,
+      "elev": 1147
+    },
+    {
+      "km": 12.5,
+      "elev": 1155
+    }
+  ]
+}

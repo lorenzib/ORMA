@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-giutte-loop",
+  "distanceKm": 8.8,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 412
+    },
+    {
+      "km": 0.7,
+      "elev": 442
+    },
+    {
+      "km": 1.3,
+      "elev": 485
+    },
+    {
+      "km": 2,
+      "elev": 546
+    },
+    {
+      "km": 2.7,
+      "elev": 628
+    },
+    {
+      "km": 3.4,
+      "elev": 656
+    },
+    {
+      "km": 4,
+      "elev": 754
+    },
+    {
+      "km": 4.7,
+      "elev": 822
+    },
+    {
+      "km": 5.4,
+      "elev": 788
+    },
+    {
+      "km": 6,
+      "elev": 683
+    },
+    {
+      "km": 6.6,
+      "elev": 592
+    },
+    {
+      "km": 7.3,
+      "elev": 563
+    },
+    {
+      "km": 7.9,
+      "elev": 507
+    },
+    {
+      "km": 8.6,
+      "elev": 434
+    },
+    {
+      "km": 8.8,
+      "elev": 412
+    }
+  ]
+}

@@ -36,14 +36,18 @@ describe('the simpler trail page', () => {
     expect(recommendation).toContain('td2-verdict-score');
   });
 
-  test('out of season, Save for the month leads and Record moves into More', () => {
+  test('out of season, Save leads and Record moves into More', () => {
     expect(html).toContain('id="tdSaveForSeason"');
     expect(html).toContain('id="tdMoreRecord"');
     expect(blueprint).toContain("seasonForActions.backInSeason(t.season, new Date().getMonth() + 1)");
-    expect(blueprint).toContain("tx('Save for {month}', { month })");
+    // The label is "Saved" / "Save", without the month (owner, 15 Dec 2026).
+    expect(blueprint).toContain("esc(saved ? tx('Saved') : tx('Save'))");
+    expect(blueprint).not.toContain("Save for {month}");
+    expect(blueprint).not.toContain("Saved for {month}");
     expect(html).toContain('html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{display:none;}');
-    expect(phrasesIt).toContain('"Save for {month}": "Salva per {month}"');
-    expect(phrasesIt).toContain('"Saved for {month}": "Salvato per {month}"');
+    expect(phrasesIt).toContain('"Save": "Salva"');
+    expect(phrasesIt).toContain('"Saved": "Salvato"');
+    expect(phrasesIt).not.toContain('"Save for {month}"');
   });
 
   test('More is a bottom sheet on phones', () => {
@@ -57,9 +61,10 @@ describe('the simpler trail page', () => {
     expect(trail).toContain("saveBtn.setAttribute('aria-pressed', String(!!isFav));");
   });
 
-  test('Layers stays an icon when opened and closed', () => {
-    expect(html).toContain('class="map-btn map-btn--icon"');
-    expect(trail).not.toContain("tx('Close') + ' ✕'");
-    expect(trail).toContain('layersBtn.innerHTML = open ? closeIcon : layersIcon;');
+  test('no Layers button on the map: one button shows water, huts and food', () => {
+    // Owner, 15 Dec 2026 (option L).
+    expect(html).not.toContain('id="detailLayersBtn"');
+    expect(html).not.toContain('id="detailLayersPanel"');
+    expect(trail).toContain("detailsBtn.id = 'mapDetailsBtn';");
   });
 });

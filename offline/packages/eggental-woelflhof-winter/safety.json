@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-woelflhof-winter",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 198,
+    "highestPointM": 1435,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.413991,
+    "lng": 11.425439,
+    "label": "The Gibitz square in Deutschnofen (Nova Ponente), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4139106,
+      "lng": 11.4255262,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.414236,
+      "lng": 11.4255156,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4138137,
+      "lng": 11.425035,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4144295,
+      "lng": 11.424927,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4142351,
+      "lng": 11.4257978,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.4148054,
+      "lng": 11.4250799,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.413909,
+      "lng": 11.4255421,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first and last few hundred metres follow the village street and lanes of Deutschnofen: keep your dog on a short lead there.",
+    "Icy patches on the path and the farm roads after a frost: wear good winter boots.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path, also on the open slopes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path E5 from Deutschnofen to the Wölflhof in winter": "Lungo il sentiero E5 da Nova Ponente al maso Lupicino d’inverno",
+    "The Gibitz square in Deutschnofen (Nova Ponente), the published start": "Piazza Gibitz a Nova Ponente, la partenza indicata",
+    "The first and last few hundred metres follow the village street and lanes of Deutschnofen: keep your dog on a short lead there.": "Le prime e le ultime centinaia di metri seguono la strada e le stradine del paese di Nova Ponente: lì tieni il cane al guinzaglio corto.",
+    "Icy patches on the path and the farm roads after a frost: wear good winter boots.": "Tratti ghiacciati sul sentiero e sulle strade poderali dopo una gelata: indossa buoni scarponi invernali.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path, also on the open slopes.": "Nova Ponente vieta i cani sui prati coltivati: tieni il cane sul sentiero, anche sui pendii aperti."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "comelico-superiore-cai-bl151-col-dei-bagni",
+  "distanceKm": 6,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1318
+    },
+    {
+      "km": 0.5,
+      "elev": 1395
+    },
+    {
+      "km": 0.9,
+      "elev": 1484
+    },
+    {
+      "km": 1.4,
+      "elev": 1561
+    },
+    {
+      "km": 1.8,
+      "elev": 1613
+    },
+    {
+      "km": 2.4,
+      "elev": 1661
+    },
+    {
+      "km": 2.8,
+      "elev": 1697
+    },
+    {
+      "km": 3,
+      "elev": 1714
+    },
+    {
+      "km": 3.2,
+      "elev": 1697
+    },
+    {
+      "km": 3.7,
+      "elev": 1662
+    },
+    {
+      "km": 4.2,
+      "elev": 1613
+    },
+    {
+      "km": 4.6,
+      "elev": 1558
+    },
+    {
+      "km": 5,
+      "elev": 1493
+    },
+    {
+      "km": 5.5,
+      "elev": 1404
+    },
+    {
+      "km": 5.9,
+      "elev": 1323
+    },
+    {
+      "km": 6,
+      "elev": 1318
+    }
+  ]
+}

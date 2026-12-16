@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette",
+  "distanceKm": 10.9,
+  "ascentM": 706,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1731
+    },
+    {
+      "km": 0.8,
+      "elev": 1833
+    },
+    {
+      "km": 1.7,
+      "elev": 1839
+    },
+    {
+      "km": 2.5,
+      "elev": 1923
+    },
+    {
+      "km": 3.3,
+      "elev": 1964
+    },
+    {
+      "km": 4.1,
+      "elev": 1913
+    },
+    {
+      "km": 5,
+      "elev": 2017
+    },
+    {
+      "km": 5.7,
+      "elev": 2047
+    },
+    {
+      "km": 6.5,
+      "elev": 1925
+    },
+    {
+      "km": 7.4,
+      "elev": 1976
+    },
+    {
+      "km": 8.2,
+      "elev": 1933
+    },
+    {
+      "km": 9,
+      "elev": 1839
+    },
+    {
+      "km": 9.8,
+      "elev": 1910
+    },
+    {
+      "km": 10.6,
+      "elev": 1728
+    },
+    {
+      "km": 10.8,
+      "elev": 1726
+    },
+    {
+      "km": 10.9,
+      "elev": 1731
+    }
+  ]
+}

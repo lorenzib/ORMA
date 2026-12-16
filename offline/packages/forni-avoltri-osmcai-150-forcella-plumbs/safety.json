@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "forni-avoltri-osmcai-150-forcella-plumbs",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 701,
+    "highestPointM": 1957,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 28
+  },
+  "trailhead": {
+    "lat": 46.588957,
+    "lng": 12.850968,
+    "label": "The car park at Località Edelweiss"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paluzza asks for dogs on a lead in places open to the public.",
+    "About 3.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "Cows may graze around Casera Plumbs in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcella Plumbs from Località Edelweiss": "Forcella Plumbs da Località Edelweiss",
+    "The car park at Località Edelweiss": "Il parcheggio della Località Edelweiss",
+    "Paluzza asks for dogs on a lead in places open to the public.": "Paluzza chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 3.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "Cows may graze around Casera Plumbs in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera Plumbs: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma."
+  }
+}

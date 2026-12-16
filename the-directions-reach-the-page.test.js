@@ -133,15 +133,16 @@ describe('the directions reach the crawlable page',()=>{
       url:'https://example.org/loop',reviewedAt:'2026-10-28'},
     {tag:'map',label:'OpenStreetMap',url:'https://www.openstreetmap.org/relation/1',reviewedAt:'2026-10-28'}]});
 
-  // Each step links quietly to the source it rests on (4 Dec): no tags after
-  // the steps and no credit lines under them; the source and date are in the
-  // link's title.
-  test('steps are numbered, each a quiet link to its source, and replace Route and Key turns',()=>{
+  // The steps are plain text (owner, 14 Dec): no hidden links, no tags after
+  // the steps and no credit lines under them. The sources stay in the data.
+  test('steps are numbered, plain text, and replace Route and Key turns',()=>{
     const html=directionsSection({routeNumberGuidance:stepGuidance()});
     const rendered=text(html);
     expect(rendered).toContain(STEPS_BADGE);
-    expect(html).toContain('<li><a class="q-src" href="https://example.org/loop" title="Directions: Town tourist office, checked 28 October 2026." rel="noopener">Cross the fields.</a></li>');
-    expect(html).toContain('<li><a class="q-src" href="https://example.org/loop" title="Directions: Town tourist office, checked 28 October 2026." rel="noopener">At the bridge, by the mill, turn left.</a></li>');
+    expect(html).toContain('<li>Cross the fields.</li>');
+    expect(html).toContain('<li>At the bridge, by the mill, turn left.</li>');
+    expect(html).not.toContain('q-src');
+    expect(html).not.toContain('example.org');
     expect(html).not.toContain('sp-route-step-from');
     expect(html).not.toContain('Steps marked');
     expect(rendered).not.toContain('Route:');
@@ -151,12 +152,14 @@ describe('the directions reach the crawlable page',()=>{
   // Every step from one source: a tag after each step would say the same
   // thing three times, so the one credit line says it once, naming who
   // published the directions rather than their page's long title.
-  test('a walk with one source names who published it, not their page title',()=>{
+  test('a walk with one source shows plain steps and no credit line',()=>{
     const guidance=stepGuidance();
     guidance.steps[1].from=[0];
     guidance.sources[0].authority='Val di Fassa tourist board (APT Val di Fassa), on Outdooractive';
     const html=directionsSection({routeNumberGuidance:guidance});
-    expect(html).toContain('title="Directions: Val di Fassa tourist board, checked 28 October 2026." rel="noopener">Cross the fields.</a></li>');
+    // Since 14 Dec the steps are plain text: no source is named on the page.
+    expect(html).toContain('<li>Cross the fields.</li>');
+    expect(html).not.toContain('Val di Fassa tourist board');
     expect(html).not.toContain('sp-route-step-from">');
     expect(html).not.toContain('sp-route-credit');
     expect(html).not.toContain('The loop, step by step');
@@ -234,9 +237,9 @@ describe('the page and the app describe the route the same way',()=>{
 
   test('both draw the steps from the one shared helper',()=>{
     for(const source of [page,blueprint])expect(source).toContain('landmarkSteps(');
-    // Each step is a quiet link to its source on both (4 Dec).
-    expect(page).toContain('step.source.url');
-    expect(blueprint).toContain('step.source.url');
+    // Neither links a step to its source (owner, 14 Dec: no hidden links).
+    expect(page).not.toContain('step.source.url');
+    expect(blueprint).not.toContain('step.source.url');
   });
 
   test('both print the signage caveat only when there is one',()=>{

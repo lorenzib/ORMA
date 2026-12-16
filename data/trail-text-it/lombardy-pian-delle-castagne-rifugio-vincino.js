@@ -1,0 +1,15 @@
+// lombardy-pian-delle-castagne-rifugio-vincino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Pian delle Castagne up through woods and clearings past Bolgiana, Pianezza, Piazza and Vincino to Rifugio Vincino, and back the same way": "il sentiero segnato dal Pian delle Castagne tra boschi e radure passando per Bolgiana, Pianezza, Piazza e Vincino fino al Rifugio Vincino, e ritorno per la stessa via",
+  "The waymarked path from Pian delle Castagne up through woods and clearings past Bolgiana, Pianezza, Piazza and Vincino to Rifugio Vincino, and back the same way: 9.4 km there and back with 489 m of climb, about 3 h 45.": "Il sentiero segnato dal Pian delle Castagne tra boschi e radure passando per Bolgiana, Pianezza, Piazza e Vincino fino al Rifugio Vincino, e ritorno per la stessa via: 9,4 km andata e ritorno con 489 m di dislivello, circa 3 h 45.",
+  "Start at Pian delle Castagne: 4.7 km and about 377 m up to Rifugio Vincino, then the same way back, about 3 h 45 in all, measured by ORMA. Part shaded, part open.": "Parti dal Pian delle Castagne: 4,7 km e circa 377 m di salita fino al Rifugio Vincino, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Pian delle Castagne, Dosso del Liro, where the waymarked path starts": "Pian delle Castagne, Dosso del Liro, dove parte il sentiero segnato",
+  "Route map of Rifugio Vincino from Pian delle Castagne: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian delle Castagne al Rifugio Vincino: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Pian delle Castagne (Dosso del Liro), at about 897 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti dal Pian delle Castagne (Dosso del Liro), a circa 897 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Bolgiana, Pianezza, Piazza and Vincino to Rifugio Vincino. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Bolgiana, Pianezza, Piazza e Vincino fino al Rifugio Vincino. Torna per la stessa via.",
+  "The waymarked path signs at Pian delle Castagne; Bolgiana; Pianezza; Piazza; Vincino; Rifugio Vincino; back the same way.": "Segnavia del sentiero segnato al Pian delle Castagne; Bolgiana; Pianezza; Piazza; Vincino; Rifugio Vincino; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "CAI path 619 from Col Croce along across open slopes and pastures to Chiesa di Sant'Antonio Abate, and back the same way: 8.1 km there and back with 390 m of climb, about 3 h 05.": "Il sentiero CAI 619 dal Col Croce su pendii aperti e pascoli fino alla Chiesa di Sant'Antonio Abate, e ritorno per la stessa via: 8,1 km andata e ritorno con 390 m di dislivello, circa 3 h 05.",
   "Start at Col Croce: 4.0 km and about 252 m up to Chiesa di Sant'Antonio Abate, then the same way back, about 3 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Col Croce: 4,0 km e circa 252 m di salita fino alla Chiesa di Sant'Antonio Abate, poi ritorno per la stessa via, circa 3 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Col Croce, Grone, where CAI path 619 starts": "Col Croce, Grone, dove parte il sentiero CAI 619",
   "Route map of Chiesa di Sant'Antonio Abate from Col Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col Croce alla Chiesa di Sant'Antonio Abate: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

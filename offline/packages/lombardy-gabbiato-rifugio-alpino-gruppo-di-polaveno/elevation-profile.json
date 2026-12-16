@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno",
+  "distanceKm": 4.4,
+  "ascentM": 450,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 484
+    },
+    {
+      "km": 0.3,
+      "elev": 592
+    },
+    {
+      "km": 0.7,
+      "elev": 659
+    },
+    {
+      "km": 1,
+      "elev": 715
+    },
+    {
+      "km": 1.3,
+      "elev": 772
+    },
+    {
+      "km": 1.7,
+      "elev": 878
+    },
+    {
+      "km": 1.9,
+      "elev": 924
+    },
+    {
+      "km": 2.2,
+      "elev": 938
+    },
+    {
+      "km": 2.3,
+      "elev": 929
+    },
+    {
+      "km": 2.6,
+      "elev": 895
+    },
+    {
+      "km": 3,
+      "elev": 799
+    },
+    {
+      "km": 3.3,
+      "elev": 727
+    },
+    {
+      "km": 3.6,
+      "elev": 675
+    },
+    {
+      "km": 3.9,
+      "elev": 610
+    },
+    {
+      "km": 4.3,
+      "elev": 496
+    },
+    {
+      "km": 4.4,
+      "elev": 484
+    }
+  ]
+}

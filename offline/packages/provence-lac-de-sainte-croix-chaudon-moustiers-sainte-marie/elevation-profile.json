@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie",
+  "distanceKm": 12.6,
+  "ascentM": 343,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 585
+    },
+    {
+      "km": 1,
+      "elev": 544
+    },
+    {
+      "km": 1.9,
+      "elev": 588
+    },
+    {
+      "km": 2.9,
+      "elev": 720
+    },
+    {
+      "km": 3.4,
+      "elev": 771
+    },
+    {
+      "km": 3.8,
+      "elev": 760
+    },
+    {
+      "km": 4.8,
+      "elev": 745
+    },
+    {
+      "km": 5.7,
+      "elev": 665
+    },
+    {
+      "km": 6.7,
+      "elev": 530
+    },
+    {
+      "km": 7.5,
+      "elev": 476
+    },
+    {
+      "km": 8.4,
+      "elev": 482
+    },
+    {
+      "km": 9.4,
+      "elev": 497
+    },
+    {
+      "km": 10.3,
+      "elev": 517
+    },
+    {
+      "km": 11.3,
+      "elev": 533
+    },
+    {
+      "km": 12.3,
+      "elev": 559
+    },
+    {
+      "km": 12.6,
+      "elev": 585
+    }
+  ]
+}

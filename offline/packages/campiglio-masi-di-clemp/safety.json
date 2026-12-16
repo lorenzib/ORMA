@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-masi-di-clemp",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.5,
+    "ascentM": 350,
+    "highestPointM": 1680,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.224761,
+    "lng": 10.823547,
+    "label": "The small car park at the end of Via Adamello by the Pappagallo restaurant, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The ruins of the Clemp fort are old masonry: keep your dog away from the walls and the trench edges.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Madonna di Campiglio to the Masi di Clemp and its war forts": "Da Madonna di Campiglio ai Masi di Clemp e ai suoi forti",
+    "The small car park at the end of Via Adamello by the Pappagallo restaurant, the published start": "Il piccolo parcheggio in fondo a via Adamello vicino al ristorante Pappagallo, la partenza ufficiale",
+    "The ruins of the Clemp fort are old masonry: keep your dog away from the walls and the trench edges.": "I ruderi del forte di Clemp sono vecchie murature: tieni il cane lontano dai muri e dai bordi della trincea."
+  }
+}

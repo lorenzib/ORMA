@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pine-ferrari-montagnaga-ciclabile",
+  "distanceKm": 8.9,
+  "ascentM": 113,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 935
+    },
+    {
+      "km": 0.7,
+      "elev": 928
+    },
+    {
+      "km": 1,
+      "elev": 945
+    },
+    {
+      "km": 1.4,
+      "elev": 935
+    },
+    {
+      "km": 2,
+      "elev": 924
+    },
+    {
+      "km": 2.7,
+      "elev": 914
+    },
+    {
+      "km": 3.4,
+      "elev": 888
+    },
+    {
+      "km": 3.5,
+      "elev": 878
+    },
+    {
+      "km": 4,
+      "elev": 903
+    },
+    {
+      "km": 4.6,
+      "elev": 898
+    },
+    {
+      "km": 5.3,
+      "elev": 878
+    },
+    {
+      "km": 6,
+      "elev": 917
+    },
+    {
+      "km": 6.7,
+      "elev": 911
+    },
+    {
+      "km": 7.4,
+      "elev": 935
+    },
+    {
+      "km": 8,
+      "elev": 942
+    },
+    {
+      "km": 8.8,
+      "elev": 933
+    },
+    {
+      "km": 8.9,
+      "elev": 935
+    }
+  ]
+}

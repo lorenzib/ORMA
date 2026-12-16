@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-clue-de-la-melle-senez",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.1,
+    "ascentM": 466,
+    "highestPointM": 1166,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 43.9142,
+    "lng": 6.406622,
+    "label": "The village of Senez (Senez), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The track runs above the ravine of the Riou d’Ourgeas, which narrows into deep gorges at the Clue de la Melle: keep your dog close where the edge is near.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Clue and Chapelle de la Melle from Senez": "Clue e Chapelle de la Melle da Senez",
+    "The village of Senez (Senez), the published start": "Il paese di Senez (Senez), la partenza ufficiale",
+    "The track runs above the ravine of the Riou d’Ourgeas, which narrows into deep gorges at the Clue de la Melle: keep your dog close where the edge is near.": "La pista corre sopra il vallone del Riou d’Ourgeas, che alla Clue de la Melle si stringe in gole profonde: tieni il cane vicino dove il bordo è vicino.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

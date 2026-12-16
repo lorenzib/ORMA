@@ -1,0 +1,3661 @@
+[
+ {
+  "rel": 1602829,
+  "ref": "193",
+  "osmName": null,
+  "from_": "Percorso 201",
+  "to": "San Piero in Bagno",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Piero in Bagno",
+   "parking": false
+  },
+  "dest": {
+   "name": "Macchia del Cacio",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Santuario della Madonna di Corzano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1280
+   },
+   {
+    "name": "Pellegrino Scotti",
+    "it": null,
+    "kind": "historic=memorial",
+    "at": 1380
+   },
+   {
+    "name": "Campodonico",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2430
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 69,
+  "t2m": 1950,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 2,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.19,
+  "km1": 5.09,
+  "up": 600,
+  "up1": 573,
+  "timeMin": 268,
+  "emin": 464,
+  "emax": 1014,
+  "e0": 464,
+  "e1": 1014,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-piero-in-bagno-macchia-del-cacio-193",
+  "slug": "macchia-del-cacio-from-san-piero-in-bagno",
+  "area": "San Piero in Bagno – Macchia del Cacio (Bagno di Romagna)"
+ },
+ {
+  "rel": 1602842,
+  "ref": "213",
+  "osmName": null,
+  "from_": "Monte Piano",
+  "to": "Molinaccio",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molinaccio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Piano",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 3325,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 17,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 11.12,
+  "km1": 5.56,
+  "up": 660,
+  "up1": 598,
+  "timeMin": 294,
+  "emin": 504,
+  "emax": 1041,
+  "e0": 504,
+  "e1": 1041,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 450,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-molinaccio-monte-piano-213",
+  "slug": "monte-piano-from-molinaccio",
+  "area": "Molinaccio – Monte Piano (Bagno di Romagna)"
+ },
+ {
+  "rel": 2400431,
+  "ref": "185",
+  "osmName": null,
+  "from_": "Sentiero 201",
+  "to": "SS71",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Campitello",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 3375,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.02,
+  "km1": 4.02,
+  "up": 15,
+  "up1": 478,
+  "timeMin": 91,
+  "emin": 549,
+  "emax": 1036,
+  "e0": 549,
+  "e1": 1021,
+  "n2k": [
+   {
+    "code": "IT4080005",
+    "name": "MONTE ZUCCHERODANTE",
+    "m": 25,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-campitello-round-185",
+  "slug": "campitello-round",
+  "area": "Campitello (Bagno di Romagna)"
+ },
+ {
+  "rel": 2400433,
+  "ref": "209",
+  "osmName": null,
+  "from_": "Colla di Rio d'Olmo",
+  "to": "Pietrapazza",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Sant'Eufemia in Pietrapazza",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Monte Carpano",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 52,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 7.04,
+  "km1": 3.52,
+  "up": 371,
+  "up1": 371,
+  "timeMin": 172,
+  "emin": 619,
+  "emax": 997,
+  "e0": 621,
+  "e1": 994,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 3600,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-sant-eufemia-in-pietrapazza-passo-di-monte-carpano-209",
+  "slug": "passo-di-monte-carpano-from-chiesa-di-sant-eufemia-in-pietrapazza",
+  "area": "Chiesa di Sant'Eufemia in Pietrapazza – Passo di Monte Carpano (Bagno di Romagna)"
+ },
+ {
+  "rel": 2400481,
+  "ref": "221",
+  "osmName": null,
+  "from_": "Casanova dell'Alpe",
+  "to": "Pietrapazza",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Santa Maria del Carmine",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di Sant'Eufemia in Pietrapazza",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 2625,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 51,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 2,
+  "km": 10.78,
+  "km1": 5.39,
+  "up": 498,
+  "up1": 78,
+  "timeMin": 241,
+  "emin": 597,
+  "emax": 997,
+  "e0": 959,
+  "e1": 618,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 6575,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   },
+   {
+    "code": "IT4080001",
+    "name": "FORESTA DI CAMPIGNA, FORESTA LA LAMA, MONTE FALCO",
+    "m": 300,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-santa-maria-del-carmine-chiesa-di-sant-eufemia-in-221",
+  "slug": "chiesa-di-sant-eufemia-in-pietrapazza-from-chiesa-di-santa-maria-del-c",
+  "area": "Chiesa di Santa Maria del Carmine – Chiesa di Sant'Eufemia in Pietrapazza (Bagno di Romagna)"
+ },
+ {
+  "rel": 2400485,
+  "ref": "239",
+  "osmName": null,
+  "from_": "Diga di Ridracoli",
+  "to": "Sentiero 235",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molino di Sopra",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pratalino",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Ca' di Sopra",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 1670
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 99,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 17,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 6.8,
+  "km1": 3.4,
+  "up": 482,
+  "up1": 421,
+  "timeMin": 205,
+  "emin": 554,
+  "emax": 922,
+  "e0": 554,
+  "e1": 922,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 4300,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-molino-di-sopra-pratalino-239",
+  "slug": "pratalino-from-molino-di-sopra",
+  "area": "Molino di Sopra – Pratalino (Bagno di Romagna)"
+ },
+ {
+  "rel": 4030036,
+  "ref": "415",
+  "osmName": null,
+  "from_": "Percorso CAI 553 (Colle del Tramazzo)",
+  "to": "San Benedetto in Alpe",
+  "op": "CAI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Chiesa Parrocchiale di Molino",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Abbazia Benedettina",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 470
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 5175,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 75,
+  "trackPct": 0,
+  "communes": [
+   "Portico e San Benedetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 6.06,
+  "km1": 6.06,
+  "up": 115,
+  "up1": 590,
+  "timeMin": 139,
+  "emin": 504,
+  "emax": 1034,
+  "e0": 504,
+  "e1": 982,
+  "n2k": [
+   {
+    "code": "IT4080002",
+    "name": "ACQUACHETA",
+    "m": 1025,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-parrocchiale-di-molino-round-415",
+  "slug": "chiesa-parrocchiale-di-molino-round",
+  "area": "Chiesa Parrocchiale di Molino (Portico e San Benedetto)"
+ },
+ {
+  "rel": 4030079,
+  "ref": "423",
+  "osmName": null,
+  "from_": "Bastia - Sent. 401",
+  "to": "Bocconi",
+  "op": "Parco Nazionale delle Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cascata della Brusia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bocconi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 83,
+  "t2m": 3850,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 2,
+  "communes": [
+   "Portico e San Benedetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 2,
+  "km": 7.75,
+  "km1": 3.88,
+  "up": 675,
+  "up1": 564,
+  "timeMin": 274,
+  "emin": 367,
+  "emax": 820,
+  "e0": 367,
+  "e1": 820,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 25,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cascata-della-brusia-bocconi-423",
+  "slug": "bocconi-from-cascata-della-brusia",
+  "area": "Cascata della Brusia – Bocconi (Portico e San Benedetto)"
+ },
+ {
+  "rel": 4030225,
+  "ref": "313",
+  "osmName": null,
+  "from_": "Percorso 311",
+  "to": "Premilcuore",
+  "op": "Parco delle foreste casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Palazzo Saitta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Premilcuore",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cippo Partigiano Stoppa",
+    "it": null,
+    "kind": "historic=memorial",
+    "at": 3540
+   },
+   {
+    "name": "Monte Tiravento",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 4370
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 23,
+  "t2m": 4925,
+  "t3m": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 10.82,
+  "km1": 5.41,
+  "up": 684,
+  "up1": 640,
+  "timeMin": 300,
+  "emin": 454,
+  "emax": 1050,
+  "e0": 454,
+  "e1": 1050,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 2475,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-palazzo-saitta-premilcuore-313",
+  "slug": "premilcuore-from-palazzo-saitta",
+  "area": "Palazzo Saitta – Premilcuore (Premilcuore)"
+ },
+ {
+  "rel": 4030227,
+  "ref": "317",
+  "osmName": null,
+  "from_": "Premilcuore",
+  "to": "Ca' Petriccio - Gorgolaio",
+  "op": "Parco Nazionale delle Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Premilcuore",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca' Petriccio - Gorgolaio",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta Urlante",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 1770
+   },
+   {
+    "name": "Cascata Urlante",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 1790
+   },
+   {
+    "name": "Grotta Urlante di Premilcuore",
+    "it": null,
+    "kind": "natural=water",
+    "at": 1790
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 25,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 8,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 9.21,
+  "km1": 4.6,
+  "up": 109,
+  "up1": 109,
+  "timeMin": 156,
+  "emin": 458,
+  "emax": 572,
+  "e0": 463,
+  "e1": 567,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 5275,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-premilcuore-ca-petriccio-gorgolaio-317",
+  "slug": "ca-petriccio-gorgolaio-from-premilcuore",
+  "area": "Premilcuore – Ca' Petriccio - Gorgolaio (Premilcuore)"
+ },
+ {
+  "rel": 4030230,
+  "ref": "417",
+  "osmName": null,
+  "from_": "Pian delle Tavole - Sent. 401",
+  "to": "San Benedetto in Alpe",
+  "op": "Parco Nazionale delle Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "San Benedetto in Alpe",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 25,
+  "t2m": 3875,
+  "t3m": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 5,
+  "communes": [
+   "Portico e San Benedetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 8.84,
+  "km1": 4.42,
+  "up": 610,
+  "up1": 555,
+  "timeMin": 261,
+  "emin": 504,
+  "emax": 1003,
+  "e0": 504,
+  "e1": 1003,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 3650,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casetta-san-benedetto-in-alpe-417",
+  "slug": "san-benedetto-in-alpe-from-casetta",
+  "area": "Casetta – San Benedetto in Alpe (Portico e San Benedetto)"
+ },
+ {
+  "rel": 4036898,
+  "ref": "309",
+  "osmName": null,
+  "from_": "Fiumicello",
+  "to": "Passo Braccina",
+  "op": "Parco delle foreste casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Santa Maria Ad Nives in Fiumicello",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo della Braccina",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 1,
+  "t2m": 4050,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 1,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 8.22,
+  "km1": 4.11,
+  "up": 587,
+  "up1": 455,
+  "timeMin": 249,
+  "emin": 614,
+  "emax": 951,
+  "e0": 614,
+  "e1": 937,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 7975,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-santa-maria-ad-nives-in-fiumicello-passo-della-bra-309",
+  "slug": "passo-della-braccina-from-chiesa-di-santa-maria-ad-nives-in-fiumicello",
+  "area": "Chiesa di Santa Maria Ad Nives in Fiumicello – Passo della Braccina (Premilcuore)"
+ },
+ {
+  "rel": 4036915,
+  "ref": "233",
+  "osmName": null,
+  "from_": "Ridracoli",
+  "to": "San Paolo in Alpe",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Sopra",
+   "parking": false
+  },
+  "dest": {
+   "name": "San Paolo in Alpe",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Maesta' Ronconi",
+    "it": null,
+    "kind": "historic=wayside_shrine",
+    "at": 3520
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 41,
+  "t2m": 4775,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Bagno di Romagna",
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 10.9,
+  "km1": 5.45,
+  "up": 709,
+  "up1": 641,
+  "timeMin": 309,
+  "emin": 439,
+  "emax": 1024,
+  "e0": 439,
+  "e1": 1016,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 8250,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   },
+   {
+    "code": "IT4080011",
+    "name": "RAMI DEL BIDENTE, MONTE MARINO",
+    "m": 100,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-sopra-san-paolo-in-alpe-233",
+  "slug": "san-paolo-in-alpe-from-chiesa-di-sopra",
+  "area": "Chiesa di Sopra – San Paolo in Alpe (Bagno di Romagna)"
+ },
+ {
+  "rel": 4036917,
+  "ref": "249",
+  "osmName": null,
+  "from_": "Fiumari",
+  "to": "Villaneta",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Balzette",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bivacco Ragu'",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Sant'Agostino",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3790
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 11,
+  "t2m": 2375,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 66,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 13.23,
+  "km1": 6.61,
+  "up": 605,
+  "up1": 449,
+  "timeMin": 295,
+  "emin": 595,
+  "emax": 910,
+  "e0": 618,
+  "e1": 909,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 7275,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   },
+   {
+    "code": "IT4080001",
+    "name": "FORESTA DI CAMPIGNA, FORESTA LA LAMA, MONTE FALCO",
+    "m": 1025,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-balzette-bivacco-ragu-249",
+  "slug": "bivacco-ragu-from-balzette",
+  "area": "Balzette – Bivacco Ragu' (Santa Sofia)"
+ },
+ {
+  "rel": 4036919,
+  "ref": "257",
+  "osmName": null,
+  "from_": "San Paolo in Alpe",
+  "to": "Corniolo",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Poggiolino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Corniolo",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Ronco dei Preti",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3920
+   },
+   {
+    "name": "Poggio Squilla",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 4260
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 27,
+  "t2m": 3625,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 30,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 3,
+  "km": 10.43,
+  "km1": 5.21,
+  "up": 746,
+  "up1": 604,
+  "timeMin": 317,
+  "emin": 501,
+  "emax": 1085,
+  "e0": 558,
+  "e1": 1016,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 6525,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-poggiolino-corniolo-257",
+  "slug": "corniolo-from-poggiolino",
+  "area": "Poggiolino – Corniolo (Santa Sofia)"
+ },
+ {
+  "rel": 4036921,
+  "ref": "267",
+  "osmName": null,
+  "from_": "Corniolo",
+  "to": "Valpisella (Percorso 301)",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Capanne",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mandrioli di Sopra",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Tronchetto",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 12,
+  "t2m": 1525,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 19,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 9.02,
+  "km1": 4.51,
+  "up": 544,
+  "up1": 516,
+  "timeMin": 242,
+  "emin": 552,
+  "emax": 1042,
+  "e0": 552,
+  "e1": 1042,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 1425,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-capanne-mandrioli-di-sopra-267",
+  "slug": "mandrioli-di-sopra-from-capanne",
+  "area": "Capanne – Mandrioli di Sopra (Santa Sofia)"
+ },
+ {
+  "rel": 4036922,
+  "ref": "283",
+  "osmName": null,
+  "from_": "Fiumari",
+  "to": "Poggio Squilla 257",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fiumari",
+   "parking": true
+  },
+  "dest": {
+   "name": "Poggio Squilla",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 2675,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 3,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 15,
+  "km": 5.46,
+  "km1": 2.73,
+  "up": 410,
+  "up1": 395,
+  "timeMin": 172,
+  "emin": 683,
+  "emax": 1067,
+  "e0": 687,
+  "e1": 1067,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 5000,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fiumari-poggio-squilla-283",
+  "slug": "poggio-squilla-from-fiumari",
+  "area": "Fiumari – Poggio Squilla (Santa Sofia)"
+ },
+ {
+  "rel": 4040649,
+  "ref": "311",
+  "osmName": null,
+  "from_": "Monte della Fratta",
+  "to": "Ca' Petriccio",
+  "op": "Parco delle foreste casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ca' Petriccio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bivacco Fratta",
+   "kind": "amenity=shelter",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 27,
+  "t2m": 3575,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 48,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 8,
+  "km": 14.12,
+  "km1": 7.06,
+  "up": 807,
+  "up1": 685,
+  "timeMin": 364,
+  "emin": 547,
+  "emax": 1124,
+  "e0": 561,
+  "e1": 1124,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 12925,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-ca-petriccio-bivacco-fratta-311",
+  "slug": "bivacco-fratta-from-ca-petriccio",
+  "area": "Ca' Petriccio – Bivacco Fratta (Premilcuore)"
+ },
+ {
+  "rel": 4040650,
+  "ref": "331",
+  "osmName": null,
+  "from_": "Ca' di Rossi - Monte Tiravento",
+  "to": "Sant'Agata di Montalto",
+  "op": "Parco Nazionale delle Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sant'Agata in Montalto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Tiravento",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Bivacco Ca' di Rossi",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 930
+   },
+   {
+    "name": "Torre di Montalto",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 2320
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 74,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 11,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 9.59,
+  "km1": 4.79,
+  "up": 541,
+  "up1": 486,
+  "timeMin": 245,
+  "emin": 526,
+  "emax": 1012,
+  "e0": 581,
+  "e1": 1012,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 25,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-sant-agata-in-montalto-monte-tiravento-331",
+  "slug": "monte-tiravento-from-sant-agata-in-montalto",
+  "area": "Sant'Agata in Montalto – Monte Tiravento (Premilcuore)"
+ },
+ {
+  "rel": 4040669,
+  "ref": "335",
+  "osmName": null,
+  "from_": "Campastrone",
+  "to": "Fantella",
+  "op": "Comune di Premilcuore",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santa Maria in Fantella",
+   "parking": false
+  },
+  "dest": {
+   "name": "Fantella",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 86,
+  "t2m": 2925,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 38,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.34,
+  "km1": 5.17,
+  "up": 313,
+  "up1": 235,
+  "timeMin": 205,
+  "emin": 361,
+  "emax": 571,
+  "e0": 408,
+  "e1": 565,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-santa-maria-in-fantella-fantella-335",
+  "slug": "fantella-from-santa-maria-in-fantella",
+  "area": "Santa Maria in Fantella – Fantella (Premilcuore)"
+ },
+ {
+  "rel": 4040775,
+  "ref": "269",
+  "osmName": null,
+  "from_": "Molino di Sotto Berleta",
+  "to": "Mandriolo (Percorso 301)",
+  "op": "CAI Ravenna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fiumana",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mandrioli di Sopra",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 975,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 85,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 13.53,
+  "km1": 6.77,
+  "up": 737,
+  "up1": 683,
+  "timeMin": 337,
+  "emin": 410,
+  "emax": 1042,
+  "e0": 410,
+  "e1": 1042,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 6225,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   },
+   {
+    "code": "IT4080011",
+    "name": "RAMI DEL BIDENTE, MONTE MARINO",
+    "m": 50,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fiumana-mandrioli-di-sopra-269",
+  "slug": "mandrioli-di-sopra-from-fiumana",
+  "area": "Fiumana – Mandrioli di Sopra (Santa Sofia)"
+ },
+ {
+  "rel": 4041279,
+  "ref": "203",
+  "osmName": null,
+  "from_": "Rio Petroso",
+  "to": "Cà di Veroli",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molino Pratovecchio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cà di Veroli",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 87,
+  "t2m": 5525,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 26,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 13.31,
+  "km1": 6.65,
+  "up": 780,
+  "up1": 457,
+  "timeMin": 349,
+  "emin": 475,
+  "emax": 829,
+  "e0": 475,
+  "e1": 608,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-molino-pratovecchio-ca-di-veroli-203",
+  "slug": "ca-di-veroli-from-molino-pratovecchio",
+  "area": "Molino Pratovecchio – Cà di Veroli (Bagno di Romagna)"
+ },
+ {
+  "rel": 4041282,
+  "ref": "231",
+  "osmName": null,
+  "from_": "Ridracoli",
+  "to": "Casanova dell'Alpe",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Santa Maria del Carmine",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casanova Dell'Alpe",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 97,
+  "t2m": 4875,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 13,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 1,
+  "km": 11.64,
+  "km1": 5.82,
+  "up": 623,
+  "up1": 46,
+  "timeMin": 287,
+  "emin": 425,
+  "emax": 990,
+  "e0": 959,
+  "e1": 427,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 3925,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   },
+   {
+    "code": "IT4080011",
+    "name": "RAMI DEL BIDENTE, MONTE MARINO",
+    "m": 3775,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231",
+  "slug": "casanova-dell-alpe-from-chiesa-di-santa-maria-del-carmine",
+  "area": "Chiesa di Santa Maria del Carmine – Casanova Dell'Alpe (Bagno di Romagna)"
+ },
+ {
+  "rel": 4847166,
+  "ref": "277",
+  "osmName": null,
+  "from_": "Santa Sofia",
+  "to": "Camposonaldo",
+  "op": "Comune di Santa Sofia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santa Sofia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Giovanni Battista in Camposonaldo",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 17,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 84,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.4,
+  "km1": 5.2,
+  "up": 562,
+  "up1": 393,
+  "timeMin": 258,
+  "emin": 257,
+  "emax": 650,
+  "e0": 257,
+  "e1": 481,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-santa-sofia-chiesa-di-san-giovanni-battista-in-camposonaldo-277",
+  "slug": "chiesa-di-san-giovanni-battista-in-camposonaldo-from-santa-sofia",
+  "area": "Santa Sofia – Chiesa di San Giovanni Battista in Camposonaldo (Santa Sofia)"
+ },
+ {
+  "rel": 4847689,
+  "ref": "339",
+  "osmName": null,
+  "from_": "303A (Ponte del Gorgolaio)",
+  "to": "Le Valli",
+  "op": "Parco Foreste Casentinesi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Valli",
+   "parking": false
+  },
+  "dest": {
+   "name": "I Poggioli",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte Casaccia",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 14,
+  "communes": [
+   "Premilcuore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 5.04,
+  "km1": 2.52,
+  "up": 208,
+  "up1": 147,
+  "timeMin": 109,
+  "emin": 589,
+  "emax": 742,
+  "e0": 650,
+  "e1": 742,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 3600,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-le-valli-i-poggioli-339",
+  "slug": "i-poggioli-from-le-valli",
+  "area": "Le Valli – I Poggioli (Premilcuore)"
+ },
+ {
+  "rel": 4863941,
+  "ref": "B3I",
+  "osmName": null,
+  "from_": "Sentiero 277A",
+  "to": "Pianetto",
+  "op": "Unione di Comuni della Romagna Forlivese",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Santa Maria dei Miracoli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pianetto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Castello di Pianetto",
+    "it": null,
+    "kind": "historic=castle",
+    "at": 450
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 35,
+  "t2m": 600,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 28,
+  "communes": [
+   "Galeata",
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.05,
+  "km1": 3.52,
+  "up": 376,
+  "up1": 376,
+  "timeMin": 173,
+  "emin": 274,
+  "emax": 651,
+  "e0": 274,
+  "e1": 651,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i",
+  "slug": "pianetto-from-chiesa-di-santa-maria-dei-miracoli",
+  "area": "Chiesa di Santa Maria dei Miracoli – Pianetto (Galeata)"
+ },
+ {
+  "rel": 4864006,
+  "ref": "B7",
+  "osmName": null,
+  "from_": "Sentiero 217",
+  "to": "Sentiero B8",
+  "op": "Unione di Comuni della Romagna Forlivese",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Casella",
+   "parking": false
+  },
+  "dest": {
+   "name": "Maestà Valbonesi",
+   "kind": "historic=wayside_shrine",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 84,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.25,
+  "km1": 5.12,
+  "up": 524,
+  "up1": 424,
+  "timeMin": 245,
+  "emin": 442,
+  "emax": 841,
+  "e0": 442,
+  "e1": 767,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-casella-maesta-valbonesi-b7",
+  "slug": "maesta-valbonesi-from-la-casella",
+  "area": "La Casella – Maestà Valbonesi (Bagno di Romagna)"
+ },
+ {
+  "rel": 4866692,
+  "ref": "222",
+  "osmName": null,
+  "from_": "Galeata",
+  "to": "Sentiero 201",
+  "op": "Comune di Galeata",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa della Madonna Dell'Umiltà",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca' Telluccio",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 86,
+  "t2m": 625,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 67,
+  "communes": [
+   "Galeata"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.99,
+  "km1": 5.5,
+  "up": 507,
+  "up1": 407,
+  "timeMin": 246,
+  "emin": 209,
+  "emax": 545,
+  "e0": 237,
+  "e1": 545,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-della-madonna-dell-umilta-ca-telluccio-222",
+  "slug": "ca-telluccio-from-chiesa-della-madonna-dell-umilta",
+  "area": "Chiesa della Madonna Dell'Umiltà – Ca' Telluccio (Galeata)"
+ },
+ {
+  "rel": 4866811,
+  "ref": "B20",
+  "osmName": null,
+  "from_": "Collina",
+  "to": "Collina",
+  "op": "Unione di Comuni della Romagna Forlivese",
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Seggio",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 78,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 33,
+  "mainm": 0,
+  "trackPct": 67,
+  "communes": [
+   "Civitella di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 14.79,
+  "km1": 14.79,
+  "up": 588,
+  "up1": 588,
+  "timeMin": 316,
+  "emin": 404,
+  "emax": 760,
+  "e0": 404,
+  "e1": 404,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-seggio-round-b20",
+  "slug": "seggio-round",
+  "area": "Seggio (Civitella di Romagna)"
+ },
+ {
+  "rel": 4866860,
+  "ref": "R7",
+  "osmName": null,
+  "from_": "San Zeno",
+  "to": "Sentiero 301",
+  "op": "Unione di Comuni della Romagna Forlivese",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Belvedere",
+   "parking": false
+  },
+  "dest": {
+   "name": "Speranza",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 55,
+  "t2m": 625,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 69,
+  "communes": [
+   "Galeata"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.06,
+  "km1": 4.53,
+  "up": 410,
+  "up1": 369,
+  "timeMin": 202,
+  "emin": 282,
+  "emax": 635,
+  "e0": 282,
+  "e1": 610,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-belvedere-speranza-r7",
+  "slug": "speranza-from-belvedere",
+  "area": "Belvedere – Speranza (Galeata)"
+ },
+ {
+  "rel": 7826219,
+  "ref": "171A",
+  "osmName": null,
+  "from_": "Percorso 173",
+  "to": "Valogna",
+  "op": "Fumaiolo Sentieri",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Valogna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valogna",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 2,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "communes": [
+   "Verghereto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.7,
+  "km1": 2.35,
+  "up": 286,
+  "up1": 286,
+  "timeMin": 127,
+  "emin": 820,
+  "emax": 1110,
+  "e0": 820,
+  "e1": 1110,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casa-valogna-valogna-171a",
+  "slug": "valogna-from-casa-valogna",
+  "area": "Casa Valogna – Valogna (Verghereto)"
+ },
+ {
+  "rel": 10040100,
+  "ref": "333",
+  "osmName": null,
+  "from_": "Sant'Agata",
+  "to": "Paretaio Baldella",
+  "op": "Comune di Premilcuore",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sant'Agata in Montalto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Paretaio Baldella",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 45,
+  "communes": [
+   "Premilcuore",
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 10.35,
+  "km1": 5.17,
+  "up": 553,
+  "up1": 371,
+  "timeMin": 254,
+  "emin": 495,
+  "emax": 770,
+  "e0": 581,
+  "e1": 770,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-sant-agata-in-montalto-paretaio-baldella-333",
+  "slug": "paretaio-baldella-from-sant-agata-in-montalto",
+  "area": "Sant'Agata in Montalto – Paretaio Baldella (Premilcuore)"
+ },
+ {
+  "rel": 10350436,
+  "ref": "113",
+  "osmName": null,
+  "from_": "Monte Mescolino",
+  "to": "Rullato",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rullato",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Mescolino",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Castellaccio",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 1990
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 87,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 27,
+  "communes": [
+   "Sarsina",
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 13,
+  "km": 15.3,
+  "km1": 7.65,
+  "up": 516,
+  "up1": 379,
+  "timeMin": 312,
+  "emin": 697,
+  "emax": 947,
+  "e0": 697,
+  "e1": 947,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rullato-monte-mescolino-113",
+  "slug": "monte-mescolino-from-rullato",
+  "area": "Rullato – Monte Mescolino (Sarsina)"
+ },
+ {
+  "rel": 10351432,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Comune di Bagno di Romagna",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Il Pittore",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rivoloni",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 19,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.97,
+  "km1": 2.98,
+  "up": 339,
+  "up1": 339,
+  "timeMin": 153,
+  "emin": 479,
+  "emax": 817,
+  "e0": 479,
+  "e1": 817,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-il-pittore-rivoloni-10351432",
+  "slug": "rivoloni-from-il-pittore",
+  "area": "Il Pittore – Rivoloni (Bagno di Romagna)"
+ },
+ {
+  "rel": 10351437,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Roccaccia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Poggio Pian delle Riti",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Statua \"Madonna Della Roccaccia\"",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 610
+   },
+   {
+    "name": "Poggio Vitine",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2370
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 99,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 60,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.87,
+  "km1": 3.94,
+  "up": 486,
+  "up1": 450,
+  "timeMin": 214,
+  "emin": 496,
+  "emax": 910,
+  "e0": 496,
+  "e1": 910,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-roccaccia-poggio-pian-delle-riti-10351437",
+  "slug": "poggio-pian-delle-riti-from-roccaccia",
+  "area": "Roccaccia – Poggio Pian delle Riti (Bagno di Romagna)"
+ },
+ {
+  "rel": 10686188,
+  "ref": "167B",
+  "osmName": null,
+  "from_": "Bagno di Romagna",
+  "to": "Larciano",
+  "op": "CAI Cesena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Castello di Larciano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Larciano",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 72,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 21,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 6.52,
+  "km1": 3.26,
+  "up": 388,
+  "up1": 177,
+  "timeMin": 173,
+  "emin": 495,
+  "emax": 713,
+  "e0": 537,
+  "e1": 495,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-castello-di-larciano-larciano-167b",
+  "slug": "larciano-from-castello-di-larciano",
+  "area": "Castello di Larciano – Larciano (Bagno di Romagna)"
+ },
+ {
+  "rel": 12210948,
+  "ref": "433",
+  "osmName": null,
+  "from_": "Sentiero 533 (M.te Collina)",
+  "to": "Rifugio Prato Bovi",
+  "op": "Rifugio Prati Bovi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Prato Bovi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casa Valdanda",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 50,
+  "trackPct": 5,
+  "communes": [
+   "Portico e San Benedetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 7.37,
+  "km1": 3.69,
+  "up": 532,
+  "up1": 509,
+  "timeMin": 225,
+  "emin": 457,
+  "emax": 946,
+  "e0": 460,
+  "e1": 943,
+  "n2k": [
+   {
+    "code": "IT4080003",
+    "name": "MONTE GEMELLI, MONTE GUFFONE",
+    "m": 525,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "casentino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rifugio-prato-bovi-casa-valdanda-433",
+  "slug": "casa-valdanda-from-rifugio-prato-bovi",
+  "area": "Rifugio Prato Bovi – Casa Valdanda (Portico e San Benedetto)"
+ },
+ {
+  "rel": 19688133,
+  "ref": "VBT14",
+  "osmName": "Anello Poggio la Lastra e i suoi \"tesori\"",
+  "from_": "Poggio alla Lastra",
+  "to": "Poggio alla Lastra",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Prati di Sopra",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Chiesa dei Santi Pietro e Apollinare in Poggio alla Lastra",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 460
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 200,
+  "t3m": 0,
+  "lanePct": 32,
+  "mainm": 0,
+  "trackPct": 12,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 18,
+  "km": 5.05,
+  "km1": 5.05,
+  "up": 209,
+  "up1": 209,
+  "timeMin": 109,
+  "emin": 372,
+  "emax": 516,
+  "e0": 494,
+  "e1": 494,
+  "n2k": [
+   {
+    "code": "IT4080011",
+    "name": "RAMI DEL BIDENTE, MONTE MARINO",
+    "m": 1575,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-prati-di-sopra-round-vbt14",
+  "slug": "prati-di-sopra-round",
+  "area": "Prati di Sopra (Bagno di Romagna)"
+ },
+ {
+  "rel": 19688180,
+  "ref": "VBT13",
+  "osmName": "Anello Valle Paganico santuario di Corzano",
+  "from_": "San Piero in Bagno",
+  "to": "San Piero in Bagno",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Savini",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Pellegrino Scotti",
+    "it": null,
+    "kind": "historic=memorial",
+    "at": 5660
+   },
+   {
+    "name": "Santuario della Madonna di Corzano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 5770
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 64,
+  "t2m": 675,
+  "t3m": 0,
+  "lanePct": 32,
+  "mainm": 0,
+  "trackPct": 21,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 15,
+  "km": 7.38,
+  "km1": 7.38,
+  "up": 347,
+  "up1": 347,
+  "timeMin": 167,
+  "emin": 481,
+  "emax": 754,
+  "e0": 485,
+  "e1": 485,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-savini-round-vbt13",
+  "slug": "savini-round",
+  "area": "Savini (Bagno di Romagna)"
+ },
+ {
+  "rel": 19690566,
+  "ref": "VBT12",
+  "osmName": "Sui pascoli del M.Comero fra Bruschete e Pian delle Riti",
+  "from_": "SP137 Ponte Malagamba",
+  "to": "SP137 Ponte Malagamba",
+  "op": "Comune di Bagno di Romagna",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Riti di Sotto",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 3275,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 150,
+  "trackPct": 36,
+  "communes": [
+   "Bagno di Romagna"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 7.64,
+  "km1": 7.64,
+  "up": 405,
+  "up1": 405,
+  "timeMin": 186,
+  "emin": 600,
+  "emax": 926,
+  "e0": 604,
+  "e1": 604,
+  "n2k": [
+   {
+    "code": "IT4080005",
+    "name": "MONTE ZUCCHERODANTE",
+    "m": 125,
+    "dog": null
+   }
+  ],
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-riti-di-sotto-round-vbt12",
+  "slug": "riti-di-sotto-round",
+  "area": "Riti di Sotto (Bagno di Romagna)"
+ },
+ {
+  "rel": 21104057,
+  "ref": "208",
+  "osmName": null,
+  "from_": "Santa Sofia",
+  "to": "Parcheggio Capaccio",
+  "op": "Comune Santa Sofia",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santa Sofia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Settegalli",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontana Romagna Acque",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "capaccio",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 16,
+  "communes": [
+   "Santa Sofia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 5.3,
+  "km1": 2.65,
+  "up": 56,
+  "up1": 56,
+  "timeMin": 89,
+  "emin": 259,
+  "emax": 318,
+  "e0": 262,
+  "e1": 315,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-santa-sofia-settegalli-208",
+  "slug": "settegalli-from-santa-sofia",
+  "area": "Santa Sofia – Settegalli (Santa Sofia)"
+ },
+ {
+  "rel": 1114205,
+  "ref": "733",
+  "osmName": "Il Tugo - Monte Valoria",
+  "from_": "Monte Valoria",
+  "to": "Il Tugo",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Tugo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Valoria",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 89,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 24,
+  "mainm": 0,
+  "trackPct": 76,
+  "communes": [
+   "Berceto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.56,
+  "km1": 3.78,
+  "up": 334,
+  "up1": 334,
+  "timeMin": 167,
+  "emin": 874,
+  "emax": 1211,
+  "e0": 874,
+  "e1": 1208,
+  "n2k": [
+   {
+    "code": "IT4020013",
+    "name": "BELFORTE, CORCHIA, ALTA VAL MANUBIOLA",
+    "m": 1150,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-tugo-monte-valoria-733",
+  "slug": "monte-valoria-from-tugo",
+  "area": "Tugo – Monte Valoria (Berceto)"
+ },
+ {
+  "rel": 1451474,
+  "ref": "181",
+  "osmName": null,
+  "from_": "Chiesa di Calenzano",
+  "to": "Chiesa di Calenzano",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "San Lorenzo",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Monte Osero",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 4370
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 47,
+  "t2m": 1150,
+  "t3m": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 30,
+  "communes": [
+   "Bettola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.03,
+  "km1": 8.03,
+  "up": 598,
+  "up1": 598,
+  "timeMin": 247,
+  "emin": 692,
+  "emax": 1290,
+  "e0": 692,
+  "e1": 735,
+  "n2k": [
+   {
+    "code": "IT4010004",
+    "name": "MONTE CAPRA, MONTE TRE ABATI, MONTE ARMELIO, SANT'AGOSTINO, LAGO DI AVERALDI",
+    "m": 9600,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-lorenzo-round-181",
+  "slug": "san-lorenzo-round",
+  "area": "San Lorenzo (Bettola)"
+ },
+ {
+  "rel": 1859468,
+  "ref": "835B",
+  "osmName": "Valbona - Costa Mezzana - Casa Findone",
+  "from_": "Casa Findone",
+  "to": "Valbona",
+  "op": "Comune di Berceto",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Donnini",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valbona",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 51,
+  "communes": [
+   "Berceto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 4.14,
+  "km1": 2.07,
+  "up": 208,
+  "up1": 197,
+  "timeMin": 98,
+  "emin": 572,
+  "emax": 761,
+  "e0": 572,
+  "e1": 758,
+  "n2k": [
+   {
+    "code": "IT4020013",
+    "name": "BELFORTE, CORCHIA, ALTA VAL MANUBIOLA",
+    "m": 2475,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casa-donnini-valbona-835b",
+  "slug": "valbona-from-casa-donnini",
+  "area": "Casa Donnini – Valbona (Berceto)"
+ },
+ {
+  "rel": 3154793,
+  "ref": "810C",
+  "osmName": "Castel Corniglio - Specchio - Filippi - Castel Corniglio",
+  "from_": "Castel Corniglio",
+  "to": "Castel Corniglio",
+  "op": "Comune di Solignano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Castello di Castelcorniglio",
+   "parking": true
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Maestà della Fosa",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 5680
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 78,
+  "communes": [
+   "Solignano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.62,
+  "km1": 7.62,
+  "up": 328,
+  "up1": 328,
+  "timeMin": 166,
+  "emin": 411,
+  "emax": 693,
+  "e0": 415,
+  "e1": 415,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-castello-di-castelcorniglio-round-810c",
+  "slug": "castello-di-castelcorniglio-round",
+  "area": "Castello di Castelcorniglio (Solignano)"
+ },
+ {
+  "rel": 6666365,
+  "ref": "845A",
+  "osmName": "San Vincenzo - Rovinaglia - Capanne dei Martelletti - Madonnina del Moro",
+  "from_": "San Vincenzo",
+  "to": "Capanne dei Martelletti",
+  "op": "Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Cammina",
+   "parking": false
+  },
+  "dest": {
+   "name": "Madonnina del Moro",
+   "kind": "historic=wayside_shrine",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 66,
+  "communes": [
+   "Borgo Val di Taro",
+   "Albareto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.09,
+  "km1": 4.55,
+  "up": 506,
+  "up1": 492,
+  "timeMin": 230,
+  "emin": 664,
+  "emax": 1146,
+  "e0": 664,
+  "e1": 1146,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-cammina-madonnina-del-moro-845a",
+  "slug": "madonnina-del-moro-from-la-cammina",
+  "area": "La Cammina – Madonnina del Moro (Borgo Val di Taro)"
+ },
+ {
+  "rel": 8646214,
+  "ref": "804",
+  "osmName": null,
+  "from_": "Pellegrino Parmense",
+  "to": "Monte Santa Cristina",
+  "op": "CAI Parma sottosezione di Fidenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pellegrino Parmense",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Santa Cristina",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Santuario della Beata Vergine Assunta",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1710
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Sorgente dello Stirone di Pellegrino Parmense",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 68,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 14,
+  "mainm": 75,
+  "trackPct": 30,
+  "communes": [
+   "Pellegrino Parmense"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 4,
+  "km": 14.58,
+  "km1": 7.29,
+  "up": 609,
+  "up1": 559,
+  "timeMin": 316,
+  "emin": 416,
+  "emax": 930,
+  "e0": 416,
+  "e1": 930,
+  "n2k": [
+   {
+    "code": "IT4020003",
+    "name": "TORRENTE STIRONE",
+    "m": 2425,
+    "dog": [
+     "L’accesso al sito dei cani è consentito solo se condotti al guinzaglio, qualora si ricada anche in Aree Protette (Parchi,"
+    ]
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-pellegrino-parmense-monte-santa-cristina-804",
+  "slug": "monte-santa-cristina-from-pellegrino-parmense",
+  "area": "Pellegrino Parmense – Monte Santa Cristina (Pellegrino Parmense)"
+ },
+ {
+  "rel": 8649169,
+  "ref": "822",
+  "osmName": null,
+  "from_": "Besozzola",
+  "to": "La Pasqualina",
+  "op": "Club Alpino Italiano - sezione di Parma (Sottosezione di Fidenza)",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Besozzola Chiesa",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Pasqualina",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 66,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 92,
+  "communes": [
+   "Pellegrino Parmense"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.29,
+  "km1": 4.15,
+  "up": 162,
+  "up1": 85,
+  "timeMin": 150,
+  "emin": 411,
+  "emax": 477,
+  "e0": 428,
+  "e1": 435,
+  "n2k": [
+   {
+    "code": "IT4020003",
+    "name": "TORRENTE STIRONE",
+    "m": 100,
+    "dog": [
+     "L’accesso al sito dei cani è consentito solo se condotti al guinzaglio, qualora si ricada anche in Aree Protette (Parchi,"
+    ]
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-besozzola-chiesa-la-pasqualina-822",
+  "slug": "la-pasqualina-from-besozzola-chiesa",
+  "area": "Besozzola Chiesa – La Pasqualina (Pellegrino Parmense)"
+ },
+ {
+  "rel": 8672456,
+  "ref": "822A",
+  "osmName": null,
+  "from_": "Sentiero 820 quota 549",
+  "to": "Ca' Pittori",
+  "op": "Club Alpino Italiano - sezione di Parma (Sottosezione di Fidenza)",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Maestà di Varone",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ca' Pittori",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 70,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 82,
+  "communes": [
+   "Pellegrino Parmense"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.5,
+  "km1": 2.75,
+  "up": 119,
+  "up1": 53,
+  "timeMin": 102,
+  "emin": 518,
+  "emax": 567,
+  "e0": 554,
+  "e1": 545,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-maesta-di-varone-ca-pittori-822a",
+  "slug": "ca-pittori-from-maesta-di-varone",
+  "area": "Maestà di Varone – Ca' Pittori (Pellegrino Parmense)"
+ },
+ {
+  "rel": 8672552,
+  "ref": "806",
+  "osmName": null,
+  "from_": "Besozzola",
+  "to": "Valico Sant'Antonio",
+  "op": "Club Alpino Italiano - sezione di Parma (sottosezione di Fidenza)",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Besozzola Chiesa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valico di Sant'Antonio",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 50,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 37,
+  "mainm": 0,
+  "trackPct": 26,
+  "communes": [
+   "Pellegrino Parmense"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 9.82,
+  "km1": 4.91,
+  "up": 579,
+  "up1": 397,
+  "timeMin": 259,
+  "emin": 428,
+  "emax": 826,
+  "e0": 428,
+  "e1": 643,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-besozzola-chiesa-valico-di-sant-antonio-806",
+  "slug": "valico-di-sant-antonio-from-besozzola-chiesa",
+  "area": "Besozzola Chiesa – Valico di Sant'Antonio (Pellegrino Parmense)"
+ },
+ {
+  "rel": 9237176,
+  "ref": "203",
+  "osmName": null,
+  "from_": "Cicogni",
+  "to": "Costa della Rasa",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cicogni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Costa della Rasa",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 68,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 8,
+  "communes": [
+   "Alta Val Tidone",
+   "Bobbio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.55,
+  "km1": 2.27,
+  "up": 321,
+  "up1": 279,
+  "timeMin": 137,
+  "emin": 683,
+  "emax": 963,
+  "e0": 683,
+  "e1": 911,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cicogni-costa-della-rasa-203",
+  "slug": "costa-della-rasa-from-cicogni",
+  "area": "Cicogni – Costa della Rasa (Alta Val Tidone)"
+ },
+ {
+  "rel": 9954210,
+  "ref": "859",
+  "osmName": "Vallombraria - Baracca (Costa di Malanotte)",
+  "from_": "Vallombraia",
+  "to": "Baracca (Costa di Malanotte)",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vallombraia",
+   "parking": true
+  },
+  "dest": {
+   "name": "Baracca (Costa di Malanotte)",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 96,
+  "t2m": 2950,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 75,
+  "trackPct": 6,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.65,
+  "km1": 3.33,
+  "up": 391,
+  "up1": 53,
+  "timeMin": 175,
+  "emin": 738,
+  "emax": 1056,
+  "e0": 1029,
+  "e1": 738,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-vallombraia-baracca-costa-di-malanotte-859",
+  "slug": "baracca-costa-di-malanotte-from-vallombraia",
+  "area": "Vallombraia – Baracca (Costa di Malanotte) (Tornolo)"
+ },
+ {
+  "rel": 9954217,
+  "ref": "867",
+  "osmName": "Santa Maria Mezzano - Campeggi - La Rocchetta (Alta Via dei Monti Liguri)",
+  "from_": "Santa Maria Mezzano",
+  "to": "La Rocchetta (Alta Via dei Monti Liguri)",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santa Maria del Taro",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Rocchetta (Alta Via dei Monti Liguri)",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 21,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 22,
+  "mainm": 0,
+  "trackPct": 37,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.3,
+  "km1": 5.65,
+  "up": 533,
+  "up1": 505,
+  "timeMin": 255,
+  "emin": 722,
+  "emax": 1206,
+  "e0": 722,
+  "e1": 1206,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-santa-maria-del-taro-la-rocchetta-alta-via-dei-monti-liguri-867",
+  "slug": "la-rocchetta-alta-via-dei-monti-liguri-from-santa-maria-del-taro",
+  "area": "Santa Maria del Taro – La Rocchetta (Alta Via dei Monti Liguri) (Tornolo)"
+ },
+ {
+  "rel": 9954228,
+  "ref": "865B",
+  "osmName": null,
+  "from_": "Torre piezometrica (Percorso 865)",
+  "to": "Dai Sciarsi (Percorso 867)",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Torre Piezometrica",
+   "parking": false
+  },
+  "dest": {
+   "name": "Campeggi",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 10,
+  "t2m": 1075,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 71,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 7.7,
+  "km1": 3.85,
+  "up": 359,
+  "up1": 162,
+  "timeMin": 173,
+  "emin": 999,
+  "emax": 1107,
+  "e0": 1034,
+  "e1": 999,
+  "n2k": [
+   {
+    "code": "IT4020007",
+    "name": "MONTE PENNA, MONTE TREVINE, GROPPO, GROPPETTO",
+    "m": 1850,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-torre-piezometrica-campeggi-865b",
+  "slug": "campeggi-from-torre-piezometrica",
+  "area": "Torre Piezometrica – Campeggi (Tornolo)"
+ },
+ {
+  "rel": 9957951,
+  "ref": "853",
+  "osmName": null,
+  "from_": "Le Pozze",
+  "to": "Tosini",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Tosini",
+   "parking": false
+  },
+  "dest": {
+   "name": "Il Canarino",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 91,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 50,
+  "trackPct": 88,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.44,
+  "km1": 3.72,
+  "up": 523,
+  "up1": 510,
+  "timeMin": 223,
+  "emin": 809,
+  "emax": 1307,
+  "e0": 809,
+  "e1": 1307,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-tosini-il-canarino-853",
+  "slug": "il-canarino-from-tosini",
+  "area": "Tosini – Il Canarino (Tornolo)"
+ }
+]

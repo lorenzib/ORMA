@@ -32,7 +32,7 @@ describe('shared map quality profile', () => {
     pages.forEach(([page, mapScript]) => {
       const html = read(page);
       if(page === 'trail.html'){
-        expect(html).toContain('trail-app.bundle.js?v=20261211-1');
+        expect(html).toContain('trail-app.bundle.js?v=20261214-3');
         expect(html).not.toContain('<script src="map-runtime.js');
         return;
       }
@@ -100,10 +100,10 @@ describe('shared map quality profile', () => {
     expect(style).toContain('contourProtocolUrl(');
     // Labels must use Noto -- openfreemap serves no Open Sans.
     expect(style).toContain("'text-font': FONT_REGULAR");
-    // The trail detail map wires it in, guarded so a load failure leaves the
-    // base map untouched.
-    expect(trail).toContain('DoloPawsMapRuntime.loadContour()');
-    expect(trail).toContain('ORMAMapStyle.addContours(map)');
+    // The trail detail map no longer draws them (15 Dec 2026, one button on
+    // the map): the shared helpers stay for the other maps.
+    expect(trail).not.toContain('loadContour');
+    expect(trail).not.toContain('addContours');
   });
 
   test('the selected route highlights the marked path from underneath', () => {

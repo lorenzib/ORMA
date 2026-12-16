@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-folletiere-col-de-gleize",
+  "distanceKm": 2.8,
+  "ascentM": 55,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1695
+    },
+    {
+      "km": 0.2,
+      "elev": 1692
+    },
+    {
+      "km": 0.3,
+      "elev": 1695
+    },
+    {
+      "km": 0.4,
+      "elev": 1685
+    },
+    {
+      "km": 0.7,
+      "elev": 1685
+    },
+    {
+      "km": 0.8,
+      "elev": 1668
+    },
+    {
+      "km": 1.1,
+      "elev": 1658
+    },
+    {
+      "km": 1.3,
+      "elev": 1647
+    },
+    {
+      "km": 1.4,
+      "elev": 1637
+    },
+    {
+      "km": 1.5,
+      "elev": 1645
+    },
+    {
+      "km": 1.7,
+      "elev": 1658
+    },
+    {
+      "km": 1.9,
+      "elev": 1669
+    },
+    {
+      "km": 2.1,
+      "elev": 1685
+    },
+    {
+      "km": 2.4,
+      "elev": 1685
+    },
+    {
+      "km": 2.6,
+      "elev": 1692
+    },
+    {
+      "km": 2.7,
+      "elev": 1691
+    },
+    {
+      "km": 2.8,
+      "elev": 1695
+    }
+  ]
+}

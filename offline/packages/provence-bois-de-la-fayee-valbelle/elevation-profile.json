@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bois-de-la-fayee-valbelle",
+  "distanceKm": 7,
+  "ascentM": 627,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 916
+    },
+    {
+      "km": 0.6,
+      "elev": 1001
+    },
+    {
+      "km": 1.1,
+      "elev": 1134
+    },
+    {
+      "km": 1.6,
+      "elev": 1276
+    },
+    {
+      "km": 2.2,
+      "elev": 1418
+    },
+    {
+      "km": 2.6,
+      "elev": 1479
+    },
+    {
+      "km": 3.1,
+      "elev": 1528
+    },
+    {
+      "km": 3.3,
+      "elev": 1534
+    },
+    {
+      "km": 3.7,
+      "elev": 1521
+    },
+    {
+      "km": 4.2,
+      "elev": 1466
+    },
+    {
+      "km": 4.7,
+      "elev": 1312
+    },
+    {
+      "km": 5.2,
+      "elev": 1188
+    },
+    {
+      "km": 5.8,
+      "elev": 1101
+    },
+    {
+      "km": 6.3,
+      "elev": 1009
+    },
+    {
+      "km": 6.9,
+      "elev": 928
+    },
+    {
+      "km": 7,
+      "elev": 916
+    }
+  ]
+}

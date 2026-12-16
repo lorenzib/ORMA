@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-bois-du-planet-col-du-cros",
+  "distanceKm": 4.5,
+  "ascentM": 445,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1849
+    },
+    {
+      "km": 0.3,
+      "elev": 1904
+    },
+    {
+      "km": 0.7,
+      "elev": 1976
+    },
+    {
+      "km": 1,
+      "elev": 2052
+    },
+    {
+      "km": 1.4,
+      "elev": 2142
+    },
+    {
+      "km": 1.7,
+      "elev": 2194
+    },
+    {
+      "km": 2,
+      "elev": 2252
+    },
+    {
+      "km": 2.2,
+      "elev": 2300
+    },
+    {
+      "km": 2.4,
+      "elev": 2293
+    },
+    {
+      "km": 2.7,
+      "elev": 2208
+    },
+    {
+      "km": 3,
+      "elev": 2172
+    },
+    {
+      "km": 3.4,
+      "elev": 2081
+    },
+    {
+      "km": 3.7,
+      "elev": 1991
+    },
+    {
+      "km": 4.1,
+      "elev": 1914
+    },
+    {
+      "km": 4.4,
+      "elev": 1865
+    },
+    {
+      "km": 4.5,
+      "elev": 1849
+    }
+  ]
+}

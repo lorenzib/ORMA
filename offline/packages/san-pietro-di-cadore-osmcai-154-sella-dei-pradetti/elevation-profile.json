@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti",
+  "distanceKm": 5.3,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1601
+    },
+    {
+      "km": 0.4,
+      "elev": 1635
+    },
+    {
+      "km": 0.8,
+      "elev": 1654
+    },
+    {
+      "km": 1.2,
+      "elev": 1667
+    },
+    {
+      "km": 1.6,
+      "elev": 1685
+    },
+    {
+      "km": 2,
+      "elev": 1699
+    },
+    {
+      "km": 2.4,
+      "elev": 1745
+    },
+    {
+      "km": 2.7,
+      "elev": 1760
+    },
+    {
+      "km": 2.8,
+      "elev": 1753
+    },
+    {
+      "km": 3.2,
+      "elev": 1701
+    },
+    {
+      "km": 3.7,
+      "elev": 1685
+    },
+    {
+      "km": 4.1,
+      "elev": 1668
+    },
+    {
+      "km": 4.5,
+      "elev": 1648
+    },
+    {
+      "km": 4.9,
+      "elev": 1642
+    },
+    {
+      "km": 5.3,
+      "elev": 1608
+    }
+  ]
+}

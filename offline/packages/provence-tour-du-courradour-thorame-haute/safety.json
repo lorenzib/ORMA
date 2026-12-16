@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-du-courradour-thorame-haute",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 552,
+    "highestPointM": 2056,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 44.068144,
+    "lng": 6.616673,
+    "label": "The Les Lauves car park below Peyresq (Thorame-Haute), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "On the way up the path crosses a fairly steep slope below the Plan du Rieu: keep your dog close and watch your footing.",
+    "The last 260 m back into Peyresq follow the D32 road: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Courradour loop from Peyresq": "Anello del Courradour da Peyresq",
+    "The Les Lauves car park below Peyresq (Thorame-Haute), the published start": "Il parcheggio di Les Lauves sotto Peyresq (Thorame-Haute), la partenza ufficiale",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "On the way up the path crosses a fairly steep slope below the Plan du Rieu: keep your dog close and watch your footing.": "In salita il sentiero attraversa un versante piuttosto ripido sotto il Plan du Rieu: tieni il cane vicino e guarda dove metti i piedi.",
+    "The last 260 m back into Peyresq follow the D32 road: keep your dog on a lead there.": "Gli ultimi 260 m verso Peyresq seguono la strada D32: lì tieni il cane al guinzaglio."
+  }
+}

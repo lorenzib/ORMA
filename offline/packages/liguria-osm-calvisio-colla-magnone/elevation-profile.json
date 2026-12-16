@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-calvisio-colla-magnone",
+  "distanceKm": 9.1,
+  "ascentM": 353,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 29
+    },
+    {
+      "km": 0.1,
+      "elev": 28
+    },
+    {
+      "km": 0.7,
+      "elev": 87
+    },
+    {
+      "km": 1.4,
+      "elev": 126
+    },
+    {
+      "km": 2.1,
+      "elev": 167
+    },
+    {
+      "km": 2.8,
+      "elev": 174
+    },
+    {
+      "km": 3.5,
+      "elev": 240
+    },
+    {
+      "km": 4.2,
+      "elev": 275
+    },
+    {
+      "km": 4.5,
+      "elev": 320
+    },
+    {
+      "km": 4.7,
+      "elev": 306
+    },
+    {
+      "km": 5.4,
+      "elev": 241
+    },
+    {
+      "km": 6.1,
+      "elev": 185
+    },
+    {
+      "km": 6.8,
+      "elev": 169
+    },
+    {
+      "km": 7.5,
+      "elev": 157
+    },
+    {
+      "km": 8.2,
+      "elev": 113
+    },
+    {
+      "km": 8.9,
+      "elev": 39
+    },
+    {
+      "km": 9.1,
+      "elev": 29
+    }
+  ]
+}

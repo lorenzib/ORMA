@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-clue-de-la-melle-senez",
+  "distanceKm": 14.1,
+  "ascentM": 466,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 782
+    },
+    {
+      "km": 1.1,
+      "elev": 842
+    },
+    {
+      "km": 2.2,
+      "elev": 914
+    },
+    {
+      "km": 3.2,
+      "elev": 1024
+    },
+    {
+      "km": 4.3,
+      "elev": 1042
+    },
+    {
+      "km": 5.4,
+      "elev": 1091
+    },
+    {
+      "km": 6.4,
+      "elev": 1109
+    },
+    {
+      "km": 7,
+      "elev": 1166
+    },
+    {
+      "km": 7.3,
+      "elev": 1132
+    },
+    {
+      "km": 8.4,
+      "elev": 1107
+    },
+    {
+      "km": 9.5,
+      "elev": 1042
+    },
+    {
+      "km": 10.6,
+      "elev": 1047
+    },
+    {
+      "km": 11.6,
+      "elev": 948
+    },
+    {
+      "km": 12.7,
+      "elev": 853
+    },
+    {
+      "km": 13.8,
+      "elev": 797
+    },
+    {
+      "km": 14.1,
+      "elev": 782
+    }
+  ]
+}

@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 325A from Allevè along through woods and clearings past Notre Dame des Neiges to Rif, and back the same way: 3.2 km there and back with 145 m of climb, about 1 h 10.": "Il sentiero 325A da Allevè tra boschi e radure passando per Notre Dame des Neiges fino a Rif, e ritorno per la stessa via: 3,2 km andata e ritorno con 145 m di dislivello, circa 1 h 10.",
   "Start at Allevè: 1.6 km and about 81 m up to Rif, then the same way back, about 1 h 10 in all, measured by ORMA. The top is at about 1,887 m, where snow lies late: a walk for summer and early autumn.": "Parti da Allevè: 1,6 km e circa 81 m di salita fino a Rif, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Il punto più alto è a circa 1.887 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Allevè, Pragelato, where waymarked path 325A starts": "Allevè, Pragelato, dove parte il sentiero 325A",
   "Route map of Rif from Allevè: its line and its climb, drawn by ORMA": "Mappa del percorso Da Allevè a Rif: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",

@@ -1,0 +1,15 @@
+// apennines-sant-agata-in-montalto-monte-tiravento-331 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 331 from Sant'Agata in Montalto up through the woods past Bivacco Ca' di Rossi and Torre di Montalto to Monte Tiravento, and back the same way": "il sentiero 331 da Sant'Agata in Montalto nel bosco passando per Bivacco Ca' di Rossi e Torre di Montalto fino al Monte Tiravento, e ritorno per la stessa via",
+  "Waymarked path 331 from Sant'Agata in Montalto up through the woods past Bivacco Ca' di Rossi and Torre di Montalto to Monte Tiravento, and back the same way: 9.6 km there and back with 541 m of climb, about 4 h 05.": "Il sentiero 331 da Sant'Agata in Montalto nel bosco passando per Bivacco Ca' di Rossi e Torre di Montalto fino al Monte Tiravento, e ritorno per la stessa via: 9,6 km andata e ritorno con 541 m di dislivello, circa 4 h 05.",
+  "Start at Sant'Agata in Montalto: 4.8 km and about 486 m up to Monte Tiravento, then the same way back, about 4 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Sant'Agata in Montalto: 4,8 km e circa 486 m di salita fino al Monte Tiravento, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Sant'Agata in Montalto, Premilcuore, where waymarked path 331 starts": "Sant'Agata in Montalto, Premilcuore, dove parte il sentiero 331",
+  "Route map of Monte Tiravento from Sant'Agata in Montalto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Agata in Montalto al Monte Tiravento: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Sant'Agata in Montalto (Premilcuore), at about 581 m. The red and white signs for waymarked path 331 start here.": "Parti da Sant'Agata in Montalto (Premilcuore), a circa 581 m. Qui partono i segnavia bianco-rossi del sentiero 331.",
+  "Follow the signs for waymarked path 331 past Bivacco Ca' di Rossi and Torre di Montalto to Monte Tiravento. Come back the same way.": "Segui i segnavia del sentiero 331 passando per Bivacco Ca' di Rossi e Torre di Montalto fino al Monte Tiravento. Torna per la stessa via.",
+  "Waymarked path 331 signs at Sant'Agata in Montalto; Bivacco Ca' di Rossi; Torre di Montalto; Monte Tiravento; back the same way.": "Segnavia del sentiero 331 a Sant'Agata in Montalto; Bivacco Ca' di Rossi; Torre di Montalto; Monte Tiravento; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
