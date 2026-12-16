@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-ramaz-vallon-de-tamie",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 439,
+    "highestPointM": 1200,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 63
+  },
+  "trailhead": {
+    "lat": 45.682161,
+    "lng": 6.318208,
+    "label": "La Ramaz, Mercury, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6890225,
+      "lng": 6.3028249,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6869829,
+      "lng": 6.3037591,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6832902,
+      "lng": 6.3045687,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 290 m in all: lead on there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Ramaz, Mercury, where the waymarked path starts": "La Ramaz, Mercury, dove parte il sentiero segnato",
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 17% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 290 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 290 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

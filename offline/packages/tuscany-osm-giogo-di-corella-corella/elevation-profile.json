@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-giogo-di-corella-corella",
+  "distanceKm": 14.5,
+  "ascentM": 734,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 415
+    },
+    {
+      "km": 1.1,
+      "elev": 435
+    },
+    {
+      "km": 2.2,
+      "elev": 587
+    },
+    {
+      "km": 3.3,
+      "elev": 689
+    },
+    {
+      "km": 4.4,
+      "elev": 735
+    },
+    {
+      "km": 5.5,
+      "elev": 875
+    },
+    {
+      "km": 6.6,
+      "elev": 1029
+    },
+    {
+      "km": 7.2,
+      "elev": 1093
+    },
+    {
+      "km": 7.5,
+      "elev": 1060
+    },
+    {
+      "km": 8.6,
+      "elev": 927
+    },
+    {
+      "km": 9.7,
+      "elev": 763
+    },
+    {
+      "km": 10.8,
+      "elev": 667
+    },
+    {
+      "km": 12,
+      "elev": 607
+    },
+    {
+      "km": 13,
+      "elev": 472
+    },
+    {
+      "km": 14.1,
+      "elev": 417
+    },
+    {
+      "km": 14.5,
+      "elev": 415
+    }
+  ]
+}

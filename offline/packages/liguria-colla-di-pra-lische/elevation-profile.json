@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-colla-di-pra-lische",
+  "distanceKm": 6.7,
+  "ascentM": 155,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 316
+    },
+    {
+      "km": 0.5,
+      "elev": 389
+    },
+    {
+      "km": 1,
+      "elev": 342
+    },
+    {
+      "km": 1.5,
+      "elev": 368
+    },
+    {
+      "km": 2.1,
+      "elev": 356
+    },
+    {
+      "km": 2.3,
+      "elev": 299
+    },
+    {
+      "km": 2.6,
+      "elev": 334
+    },
+    {
+      "km": 3.1,
+      "elev": 400
+    },
+    {
+      "km": 3.6,
+      "elev": 414
+    },
+    {
+      "km": 4.1,
+      "elev": 431
+    },
+    {
+      "km": 4.5,
+      "elev": 467
+    },
+    {
+      "km": 4.7,
+      "elev": 510
+    },
+    {
+      "km": 5,
+      "elev": 486
+    },
+    {
+      "km": 5.5,
+      "elev": 469
+    },
+    {
+      "km": 6,
+      "elev": 411
+    },
+    {
+      "km": 6.6,
+      "elev": 333
+    },
+    {
+      "km": 6.7,
+      "elev": 319
+    }
+  ]
+}

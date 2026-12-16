@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesavoie-1033",
+  "distanceKm": 2.4,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 538
+    },
+    {
+      "km": 0.2,
+      "elev": 591
+    },
+    {
+      "km": 0.4,
+      "elev": 604
+    },
+    {
+      "km": 0.6,
+      "elev": 611
+    },
+    {
+      "km": 0.7,
+      "elev": 622
+    },
+    {
+      "km": 0.9,
+      "elev": 639
+    },
+    {
+      "km": 1.1,
+      "elev": 631
+    },
+    {
+      "km": 1.3,
+      "elev": 619
+    },
+    {
+      "km": 1.4,
+      "elev": 607
+    },
+    {
+      "km": 1.6,
+      "elev": 589
+    },
+    {
+      "km": 1.8,
+      "elev": 579
+    },
+    {
+      "km": 2,
+      "elev": 563
+    },
+    {
+      "km": 2.2,
+      "elev": 562
+    },
+    {
+      "km": 2.4,
+      "elev": 548
+    }
+  ]
+}

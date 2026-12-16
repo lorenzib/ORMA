@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-val-thorens-lac-de-la-portette",
+  "distanceKm": 7.5,
+  "ascentM": 302,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2323
+    },
+    {
+      "km": 0.6,
+      "elev": 2384
+    },
+    {
+      "km": 1.2,
+      "elev": 2497
+    },
+    {
+      "km": 1.7,
+      "elev": 2545
+    },
+    {
+      "km": 2.3,
+      "elev": 2578
+    },
+    {
+      "km": 2.9,
+      "elev": 2579
+    },
+    {
+      "km": 3.4,
+      "elev": 2615
+    },
+    {
+      "km": 3.5,
+      "elev": 2620
+    },
+    {
+      "km": 3.9,
+      "elev": 2550
+    },
+    {
+      "km": 4.5,
+      "elev": 2448
+    },
+    {
+      "km": 5.1,
+      "elev": 2450
+    },
+    {
+      "km": 5.6,
+      "elev": 2428
+    },
+    {
+      "km": 6.2,
+      "elev": 2377
+    },
+    {
+      "km": 6.8,
+      "elev": 2340
+    },
+    {
+      "km": 7.4,
+      "elev": 2313
+    },
+    {
+      "km": 7.5,
+      "elev": 2323
+    }
+  ]
+}

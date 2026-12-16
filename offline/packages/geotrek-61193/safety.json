@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-61193",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.56,
+    "ascentM": 214,
+    "highestPointM": 1335,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.509536,
+    "lng": 6.593656,
+    "label": "The car park below the church of Notre-Dame-du-Pré, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5106628,
+      "lng": 6.593754,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4923246,
+      "lng": 6.5850642,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first part, out and back, is on the Route de la Scie and service lanes (about 650 m each way): keep your dog on a lead there.",
+    "Hauteville is a hamlet with houses still in use: keep your dog close and quiet there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hauteville from Notre-Dame-du-Pré": "Hauteville da Notre-Dame-du-Pré",
+    "The car park below the church of Notre-Dame-du-Pré, the published start": "Il parcheggio sotto la chiesa di Notre-Dame-du-Pré, la partenza ufficiale",
+    "The first part, out and back, is on the Route de la Scie and service lanes (about 650 m each way): keep your dog on a lead there.": "Il primo tratto, all’andata e al ritorno, è sulla Route de la Scie e su stradine di servizio (circa 650 m per verso): lì tieni il cane al guinzaglio.",
+    "Hauteville is a hamlet with houses still in use: keep your dog close and quiet there.": "Hauteville è una frazione con case ancora abitate: lì tieni il cane vicino e tranquillo."
+  }
+}

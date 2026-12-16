@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-masone-bric-la-masca-spada",
+  "distanceKm": 12.1,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 446
+    },
+    {
+      "km": 0.6,
+      "elev": 392
+    },
+    {
+      "km": 0.9,
+      "elev": 401
+    },
+    {
+      "km": 1.8,
+      "elev": 439
+    },
+    {
+      "km": 2.8,
+      "elev": 479
+    },
+    {
+      "km": 3.7,
+      "elev": 530
+    },
+    {
+      "km": 4.6,
+      "elev": 650
+    },
+    {
+      "km": 5.5,
+      "elev": 873
+    },
+    {
+      "km": 6.1,
+      "elev": 892
+    },
+    {
+      "km": 6.3,
+      "elev": 891
+    },
+    {
+      "km": 7.2,
+      "elev": 809
+    },
+    {
+      "km": 8.1,
+      "elev": 739
+    },
+    {
+      "km": 9.1,
+      "elev": 682
+    },
+    {
+      "km": 10,
+      "elev": 573
+    },
+    {
+      "km": 10.9,
+      "elev": 415
+    },
+    {
+      "km": 11.8,
+      "elev": 419
+    },
+    {
+      "km": 12.1,
+      "elev": 446
+    }
+  ]
+}

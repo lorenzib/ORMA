@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-souliers-lac-de-roue",
+  "distanceKm": 4.9,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1822
+    },
+    {
+      "km": 0.4,
+      "elev": 1825
+    },
+    {
+      "km": 0.7,
+      "elev": 1831
+    },
+    {
+      "km": 1.2,
+      "elev": 1823
+    },
+    {
+      "km": 1.5,
+      "elev": 1802
+    },
+    {
+      "km": 1.9,
+      "elev": 1836
+    },
+    {
+      "km": 2.3,
+      "elev": 1869
+    },
+    {
+      "km": 2.5,
+      "elev": 1854
+    },
+    {
+      "km": 2.9,
+      "elev": 1843
+    },
+    {
+      "km": 3.3,
+      "elev": 1809
+    },
+    {
+      "km": 3.4,
+      "elev": 1802
+    },
+    {
+      "km": 3.6,
+      "elev": 1816
+    },
+    {
+      "km": 4,
+      "elev": 1826
+    },
+    {
+      "km": 4.4,
+      "elev": 1826
+    },
+    {
+      "km": 4.8,
+      "elev": 1815
+    },
+    {
+      "km": 4.9,
+      "elev": 1822
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-grezzano-varco-di-acquabona",
+  "distanceKm": 13.3,
+  "ascentM": 760,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 409
+    },
+    {
+      "km": 1,
+      "elev": 502
+    },
+    {
+      "km": 2,
+      "elev": 652
+    },
+    {
+      "km": 3,
+      "elev": 773
+    },
+    {
+      "km": 4.1,
+      "elev": 913
+    },
+    {
+      "km": 5.1,
+      "elev": 939
+    },
+    {
+      "km": 6.1,
+      "elev": 987
+    },
+    {
+      "km": 6.6,
+      "elev": 1017
+    },
+    {
+      "km": 6.9,
+      "elev": 1007
+    },
+    {
+      "km": 7.9,
+      "elev": 944
+    },
+    {
+      "km": 8.9,
+      "elev": 953
+    },
+    {
+      "km": 9.9,
+      "elev": 817
+    },
+    {
+      "km": 10.9,
+      "elev": 687
+    },
+    {
+      "km": 11.9,
+      "elev": 556
+    },
+    {
+      "km": 12.9,
+      "elev": 423
+    },
+    {
+      "km": 13.3,
+      "elev": 409
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rigaude-jas-pujade-rians",
+  "distanceKm": 6.8,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 386
+    },
+    {
+      "km": 0.5,
+      "elev": 427
+    },
+    {
+      "km": 1,
+      "elev": 449
+    },
+    {
+      "km": 1.6,
+      "elev": 448
+    },
+    {
+      "km": 2.1,
+      "elev": 436
+    },
+    {
+      "km": 2.6,
+      "elev": 455
+    },
+    {
+      "km": 2.7,
+      "elev": 459
+    },
+    {
+      "km": 3,
+      "elev": 449
+    },
+    {
+      "km": 3.5,
+      "elev": 429
+    },
+    {
+      "km": 4.1,
+      "elev": 416
+    },
+    {
+      "km": 4.6,
+      "elev": 404
+    },
+    {
+      "km": 5.1,
+      "elev": 422
+    },
+    {
+      "km": 5.6,
+      "elev": 450
+    },
+    {
+      "km": 6.1,
+      "elev": 434
+    },
+    {
+      "km": 6.6,
+      "elev": 400
+    },
+    {
+      "km": 6.8,
+      "elev": 386
+    }
+  ]
+}

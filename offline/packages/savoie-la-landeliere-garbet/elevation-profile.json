@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-landeliere-garbet",
+  "distanceKm": 4.3,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 906
+    },
+    {
+      "km": 0.3,
+      "elev": 944
+    },
+    {
+      "km": 0.7,
+      "elev": 985
+    },
+    {
+      "km": 1,
+      "elev": 1057
+    },
+    {
+      "km": 1.4,
+      "elev": 1132
+    },
+    {
+      "km": 1.7,
+      "elev": 1146
+    },
+    {
+      "km": 2,
+      "elev": 1182
+    },
+    {
+      "km": 2.2,
+      "elev": 1207
+    },
+    {
+      "km": 2.3,
+      "elev": 1191
+    },
+    {
+      "km": 2.6,
+      "elev": 1171
+    },
+    {
+      "km": 2.9,
+      "elev": 1125
+    },
+    {
+      "km": 3.2,
+      "elev": 1093
+    },
+    {
+      "km": 3.6,
+      "elev": 1017
+    },
+    {
+      "km": 3.9,
+      "elev": 955
+    },
+    {
+      "km": 4.2,
+      "elev": 923
+    },
+    {
+      "km": 4.3,
+      "elev": 906
+    }
+  ]
+}

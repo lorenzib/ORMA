@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-teppes-boucle-de-la-maison-blanche",
+  "distanceKm": 3.9,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1334
+    },
+    {
+      "km": 0.3,
+      "elev": 1369
+    },
+    {
+      "km": 0.6,
+      "elev": 1399
+    },
+    {
+      "km": 0.9,
+      "elev": 1452
+    },
+    {
+      "km": 1.2,
+      "elev": 1486
+    },
+    {
+      "km": 1.5,
+      "elev": 1527
+    },
+    {
+      "km": 1.8,
+      "elev": 1567
+    },
+    {
+      "km": 2.1,
+      "elev": 1518
+    },
+    {
+      "km": 2.4,
+      "elev": 1432
+    },
+    {
+      "km": 2.7,
+      "elev": 1408
+    },
+    {
+      "km": 3,
+      "elev": 1407
+    },
+    {
+      "km": 3.3,
+      "elev": 1391
+    },
+    {
+      "km": 3.6,
+      "elev": 1377
+    },
+    {
+      "km": 3.8,
+      "elev": 1343
+    },
+    {
+      "km": 3.9,
+      "elev": 1334
+    }
+  ]
+}

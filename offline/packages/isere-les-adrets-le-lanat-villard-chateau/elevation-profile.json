@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-adrets-le-lanat-villard-chateau",
+  "distanceKm": 2.5,
+  "ascentM": 136,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 0.2,
+      "elev": 774
+    },
+    {
+      "km": 0.4,
+      "elev": 807
+    },
+    {
+      "km": 0.6,
+      "elev": 827
+    },
+    {
+      "km": 0.8,
+      "elev": 845
+    },
+    {
+      "km": 1,
+      "elev": 864
+    },
+    {
+      "km": 1.2,
+      "elev": 883
+    },
+    {
+      "km": 1.3,
+      "elev": 891
+    },
+    {
+      "km": 1.5,
+      "elev": 864
+    },
+    {
+      "km": 1.7,
+      "elev": 845
+    },
+    {
+      "km": 1.9,
+      "elev": 827
+    },
+    {
+      "km": 2.1,
+      "elev": 799
+    },
+    {
+      "km": 2.3,
+      "elev": 774
+    },
+    {
+      "km": 2.5,
+      "elev": 756
+    }
+  ]
+}

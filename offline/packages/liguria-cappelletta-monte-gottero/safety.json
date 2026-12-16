@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cappelletta-monte-gottero",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11,
+    "ascentM": 574,
+    "highestPointM": 1625,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.400095,
+    "lng": 9.663015,
+    "label": "The Passo della Cappelletta below the wind turbines, above Varese Ligure, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 10 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "A faint side path to the Lago Grande leaves the ridge just before the boundary stone at 1,490 m: it is graded EE, so stay on the ridge path.",
+    "The descent from the summit to the Foce dei Tre Confini is steep and rough in the beech wood, and the summit is open to wind and storms: turn back in bad weather.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Gottero loop from the Passo della Cappelletta": "Anello del Monte Gottero dal Passo della Cappelletta",
+    "The Passo della Cappelletta below the wind turbines, above Varese Ligure, the published start": "Il Passo della Cappelletta sotto le pale eoliche, sopra Varese Ligure, la partenza indicata",
+    "About 10 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 10 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "A faint side path to the Lago Grande leaves the ridge just before the boundary stone at 1,490 m: it is graded EE, so stay on the ridge path.": "Poco prima del cippo a 1490 m una poco evidente deviazione lascia il crinale verso il Lago Grande: è un sentiero EE, quindi resta sul sentiero di crinale.",
+    "The descent from the summit to the Foce dei Tre Confini is steep and rough in the beech wood, and the summit is open to wind and storms: turn back in bad weather.": "La discesa dalla vetta alla Foce dei Tre Confini è ripida e sconnessa nella faggeta, e la vetta è esposta al vento e ai temporali: con il brutto tempo torna indietro."
+  }
+}
