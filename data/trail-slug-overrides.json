@@ -8228,6 +8228,126 @@
       "name": "From Granaglione up CAI path 133 past an old lime kiln to the beech woods",
       "slug": "alto-reno-terme-granaglione-sentiero-133",
       "gloss": "CAI path 133 in the upper Reno valley, from the village of Granaglione up woodland paths and tracks past an old lime kiln to the junction with path 103 on the slopes of Monte di Granaglione, and back the same way"
+    },
+    "hautesalpes-17926": {
+      "name": "Mont Luzet from the Col de la Haute-Beaume",
+      "slug": "mont-luzet-from-the-col-de-la-haute-beaume",
+      "gloss": "forest tracks and a beech-wood path from a quiet pass on the Drôme border up to an open grassy ridge and the top of Mont Luzet, and back"
+    },
+    "hautesalpes-17550": {
+      "name": "Crête de Chabre loop from the Col de la Crousette",
+      "slug": "crete-de-chabre-loop-from-the-col-de-la-crousette",
+      "gloss": "a loop from a pass above the Méouge valley up to the Col Saint-Ange and along the shaded Chabre ridge to the Pas de Sainte-Colombe, back on paths and forest tracks"
+    },
+    "geotrek-17593": {
+      "name": "Sentier des Moines loop above Serres",
+      "slug": "sentier-des-moines-loop-above-serres",
+      "gloss": "a loop from the old village of Serres up past a tower, a chapel and a Jewish tomb onto the Fontarache crest to the Col de Saumane, back by the Saumane chapel"
+    },
+    "geotrek-20172": {
+      "name": "Puy du Cros and Puy Jaumar loop from Le Monêtier-les-Bains",
+      "slug": "puy-du-cros-and-puy-jaumar-loop-from-le-monetier-les-bains",
+      "gloss": "a loop from Le Monêtier-les-Bains up along irrigation canals and a balcony path to the chapels of two abandoned hamlets, Puy du Cros and Puy Jaumar, and back down to the village"
+    },
+    "geotrek-20216": {
+      "name": "Sentier botanique du Bez loop from La Salle-les-Alpes",
+      "slug": "sentier-botanique-du-bez-loop-from-la-salle-les-alpes",
+      "gloss": "a loop from the hamlet of Le Bez up past the Rocher du Bez into the larch woods, with reading boards on the mountain flora, and back on the GR50 forest track"
+    },
+    "geotrek-17780": {
+      "name": "Les Sagnières from the Charvet car park, Le Monêtier-les-Bains",
+      "slug": "les-sagnieres-from-the-charvet-car-park-le-monetier-les-bains",
+      "gloss": "a short loop from Le Monêtier-les-Bains over the Grand Tabuc footbridge and up through larch and aspen to the summer granges and chapel of Les Sagnières"
+    },
+    "geotrek-17827": {
+      "name": "Fort de la Croix de Bretagne loop from Villard-Saint-Pancrace",
+      "slug": "fort-de-la-croix-de-bretagne-loop-from-villard-saint-pancrace",
+      "gloss": "a loop from Villard-Saint-Pancrace up a steep wooded path to a nineteenth-century fort above Briançon, across to the Pied-Sec alpine chalets and down by the Ayes torrent"
+    },
+    "geotrek-17782": {
+      "name": "Bois de Sestrières loop from Montgenèvre",
+      "slug": "bois-de-sestrieres-loop-from-montgenevre",
+      "gloss": "a gentle loop from Montgenèvre on wide paths and forest tracks through the larches of the Bois de Sestrières, down to Pierre Verte and up to a belvedere over the Briançon forts"
+    },
+    "geotrek-19728": {
+      "name": "Art trail loop at Puy-Saint-André",
+      "slug": "art-trail-loop-at-puy-saint-andre",
+      "gloss": "a short loop from the Maison de la géologie above Briançon on woodland paths and a canal track, past open-air artworks made by artists in residence"
+    },
+    "geotrek-19595": {
+      "name": "Along the Clarée from Le Rosier to the Pont de la Draye",
+      "slug": "along-the-claree-from-le-rosier-to-the-pont-de-la-draye",
+      "gloss": "an easy riverside track along the Clarée from the hamlet of Le Rosier past the church and bread oven of Val-des-Prés to the Pont de la Draye, and back"
+    },
+    "geotrek-19741": {
+      "name": "Col des Ourdeis from the Chalets de l’Izoard",
+      "slug": "col-des-ourdeis-from-the-chalets-de-l-izoard",
+      "gloss": "a track and path from the Chalets de l’Izoard up a wide, wild valley full of marmots to a col looking over the Queyras, and back"
+    },
+    "geotrek-20039": {
+      "name": "Col de Chabaud from Le Bourget, Cervières",
+      "slug": "col-de-chabaud-from-le-bourget-cervieres",
+      "gloss": "a steady, airy path from below the hamlets of Le Bourget and Cabot up beside the Grande Combe and Cabot streams to a col on the Italian border, and back"
+    },
+    "geotrek-20190": {
+      "name": "La Saga de l’herbe loop from Les Moulins, Arvieux",
+      "slug": "la-saga-de-l-herbe-loop-from-les-moulins-arvieux",
+      "gloss": "a family loop from the mill museum at Les Moulins up through larches and hay meadows to the hamlet of Villargaudin, with play stations along the way, and back down through the woods"
+    },
+    "geotrek-19889": {
+      "name": "Cabane de Chouvet from the Eychauda road, Pelvoux",
+      "slug": "cabane-de-chouvet-from-the-eychauda-road-pelvoux",
+      "gloss": "a path along the sunny slope of Pelvoux and up in zigzags through scree and forest to a forest hut hidden among trees and boulders, with a spring, and back"
+    },
+    "geotrek-19890": {
+      "name": "Cascade de la Pissette loop from the Pont de Gérendoine, Vallouise",
+      "slug": "cascade-de-la-pissette-loop-from-the-pont-de-gerendoine-vallouise",
+      "gloss": "a short, flat, shady loop along both banks of the Onde near Vallouise, with a few minutes’ detour to the Pissette waterfall"
+    },
+    "geotrek-937542": {
+      "name": "Tête de Louis XVI by the Col de Corbière from Villard-Reymond",
+      "slug": "tete-de-louis-xvi-by-the-col-de-corbiere-from-villard-reymond",
+      "gloss": "a varied path from the high village of Villard-Reymond across combes and flowery pastures, over the wild Grand Riou torrent and up to the Col de Corbière and the Tête de Louis XVI, and back"
+    },
+    "geotrek-32216": {
+      "name": "Boucle des Fournis from Saint-Eustache",
+      "slug": "boucle-des-fournis-from-saint-eustache",
+      "gloss": "a wooded loop from the church of Saint-Eustache along and across the Laudon stream, up to a view over Lake Annecy at Les Brais and down an old Roman way to the Laudon footbridge"
+    },
+    "geotrek-66760": {
+      "name": "Boucle de Ronchat in the Nâves valley",
+      "slug": "boucle-de-ronchat-in-the-naves-valley",
+      "gloss": "an easy loop from the hamlet of Ronchat across meadows with old apple trees to La Cudraz and the Saint-Roch oratory, back on a wide track between meadow and forest"
+    },
+    "savoie-les-drains": {
+      "name": "Les Drains loop from Bonconseil, Sainte-Foy-Tarentaise",
+      "slug": "les-drains-loop-from-bonconseil-sainte-foy-tarentaise",
+      "gloss": "a loop from the Bonconseil chapel up past the hamlet of Le Planay Dessus to the old drains built against landslides, across a little bridge and back down to the chapel"
+    },
+    "savoie-pan-perdu": {
+      "name": "Pan Perdu loop from Bonconseil, Sainte-Foy-Tarentaise",
+      "slug": "pan-perdu-loop-from-bonconseil-sainte-foy-tarentaise",
+      "gloss": "a gentle loop from the Bonconseil chapel along a forest road to the hamlet of Le Planay Dessus, down to Le Planay Dessous and back through the woods past an old mill that never worked"
+    },
+    "savoie-grande-boucle-villarembert": {
+      "name": "Grande boucle de Villarembert from Le Corbier",
+      "slug": "grande-boucle-de-villarembert-from-le-corbier",
+      "gloss": "a loop from the resort of Le Corbier down through woods and hamlets to the Lac de Tigny and the village of Villarembert, and back up to the resort by the Pont du Garney"
+    },
+    "savoie-boucle-du-replat": {
+      "name": "Boucle du Replat from Valmeinier 1500",
+      "slug": "boucle-du-replat-from-valmeinier-1500",
+      "gloss": "a short waymarked loop from the village of Valmeinier 1500 up to the hamlet of La Ville Dessus, along the balcony path to Le Replat and back on a stony track"
+    },
+    "savoie-sous-la-roche": {
+      "name": "Sous la Roche loop from Saint-Martin-la-Porte",
+      "slug": "sous-la-roche-loop-from-saint-martin-la-porte",
+      "gloss": "a short loop from the church of Saint-Martin-la-Porte up past the Sous la Roche climbing crags and back by the great ravine of La Grande Gerce below the Bec de l’Aigle"
+    },
+    "savoie-tour-villages-montvernier": {
+      "name": "Tour des villages de Montvernier",
+      "slug": "tour-des-villages-de-montvernier",
+      "gloss": "a loop round the perched plateau of Montvernier, linking its hamlets by forest tracks and lanes, with views over the Maurienne, the Aiguilles d’Arves and the Grand Coin"
     }
   }
 }

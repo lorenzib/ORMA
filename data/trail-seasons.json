@@ -6895,6 +6895,227 @@
         }
       }
     },
+    "geotrek-17593": {
+      "highPoint": 1037,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1037
+      }
+    },
+    "geotrek-17780": {
+      "highPoint": 1788,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1788
+      }
+    },
+    "geotrek-17782": {
+      "highPoint": 1830,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1830
+      }
+    },
+    "geotrek-17827": {
+      "highPoint": 2000,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2000
+      }
+    },
+    "geotrek-19595": {
+      "highPoint": 1407,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1407
+      }
+    },
+    "geotrek-19728": {
+      "highPoint": 1296,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1296
+      }
+    },
+    "geotrek-19741": {
+      "highPoint": 2417,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2417
+      }
+    },
+    "geotrek-19889": {
+      "highPoint": 1747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1747
+      }
+    },
+    "geotrek-19890": {
+      "highPoint": 1221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1221
+      }
+    },
+    "geotrek-20039": {
+      "highPoint": 2217,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2217
+      }
+    },
+    "geotrek-20172": {
+      "highPoint": 1963,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1963
+      }
+    },
+    "geotrek-20190": {
+      "highPoint": 1619,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1619
+      }
+    },
+    "geotrek-20216": {
+      "highPoint": 1683,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1683
+      }
+    },
+    "geotrek-32216": {
+      "highPoint": 891,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 891
+      }
+    },
+    "geotrek-66760": {
+      "highPoint": 1206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1206
+      }
+    },
+    "geotrek-937542": {
+      "highPoint": 1929,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1929
+      }
+    },
     "gionghi-baita-belem-belvedere": {
       "highPoint": 1446,
       "snow": {
@@ -7579,6 +7800,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 1099
+      }
+    },
+    "hautesalpes-17550": {
+      "highPoint": 1295,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1295
+      }
+    },
+    "hautesalpes-17926": {
+      "highPoint": 1673,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1673
       }
     },
     "heidiland-sargans-mels-wine-route": {
@@ -21087,6 +21334,24 @@
         }
       ]
     },
+    "savoie-boucle-du-replat": {
+      "highPoint": 1585,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Office de Tourisme de Valmeinier, La Boucle du Replat (Explore Savoie, Ouverture du 15/05 au 15/10)",
+          "url": "https://www.explore-savoie.com/randonnees-et-balades/la-boucle-du-replat-5503933/",
+          "accessedAt": "2026-12-15"
+        }
+      }
+    },
     "savoie-croix-du-nivolet": {
       "highPoint": 1542,
       "snow": {
@@ -21097,6 +21362,25 @@
         ],
         "likelihood": "possible",
         "highPoint": 1542
+      }
+    },
+    "savoie-grande-boucle-villarembert": {
+      "highPoint": 1564,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Office de Tourisme Le Corbier, Grande boucle de Villarembert (Explore Savoie, Ouverture du 01/05 au 30/11)",
+          "url": "https://www.explore-savoie.com/randonnees-et-balades/grande-boucle-de-villarembert-7844387/",
+          "accessedAt": "2026-12-15"
+        }
       }
     },
     "savoie-itineraire-poussette-de-belavoine": {
@@ -21139,6 +21423,25 @@
         "highPoint": 2574
       }
     },
+    "savoie-les-drains": {
+      "highPoint": 1760,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Office de Tourisme de Sainte-Foy-Tarentaise, Circuit de randonnée Les Drains (Explore Savoie, Ouverture du 01/05 au 30/11)",
+          "url": "https://www.explore-savoie.com/randonnees-et-balades/circuit-de-randonnee-les-drains-6367943/",
+          "accessedAt": "2026-12-15"
+        }
+      }
+    },
     "savoie-montbenoit-par-la-barme": {
       "highPoint": 676,
       "snow": {
@@ -21149,6 +21452,25 @@
         ],
         "likelihood": "occasional",
         "highPoint": 676
+      }
+    },
+    "savoie-pan-perdu": {
+      "highPoint": 1604,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Office de Tourisme de Sainte-Foy-Tarentaise, Circuit de randonnée Le Pan Perdu (Explore Savoie, Ouverture du 01/05 au 30/11)",
+          "url": "https://www.explore-savoie.com/randonnees-et-balades/circuit-de-randonnee-le-pan-perdu-693650/",
+          "accessedAt": "2026-12-15"
+        }
       }
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
@@ -21177,6 +21499,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2002
+      }
+    },
+    "savoie-sous-la-roche": {
+      "highPoint": 926,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 926
+      }
+    },
+    "savoie-tour-villages-montvernier": {
+      "highPoint": 1046,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1046
       }
     },
     "seceda": {

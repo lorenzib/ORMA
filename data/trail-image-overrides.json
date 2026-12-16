@@ -7108,6 +7108,246 @@
       }
     },
     {
+      "id": "geotrek-17593",
+      "approvedReviewId": "orma-route-map-geotrek-17593",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-17593-route-map.jpg",
+        "heroImage": "images/trails/geotrek-17593-route-map.jpg",
+        "imageAlt": "Route map of Sentier des Moines loop above Serres: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-17780",
+      "approvedReviewId": "orma-route-map-geotrek-17780",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-17780-route-map.jpg",
+        "heroImage": "images/trails/geotrek-17780-route-map.jpg",
+        "imageAlt": "Route map of Les Sagnières from the Charvet car park, Le Monêtier-les-Bains: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-17782",
+      "approvedReviewId": "orma-route-map-geotrek-17782",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-17782-route-map.jpg",
+        "heroImage": "images/trails/geotrek-17782-route-map.jpg",
+        "imageAlt": "Route map of Bois de Sestrières loop from Montgenèvre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-17827",
+      "approvedReviewId": "orma-route-map-geotrek-17827",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-17827-route-map.jpg",
+        "heroImage": "images/trails/geotrek-17827-route-map.jpg",
+        "imageAlt": "Route map of Fort de la Croix de Bretagne loop from Villard-Saint-Pancrace: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19595",
+      "approvedReviewId": "orma-route-map-geotrek-19595",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19595-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19595-route-map.jpg",
+        "imageAlt": "Route map of Along the Clarée from Le Rosier to the Pont de la Draye: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19728",
+      "approvedReviewId": "orma-route-map-geotrek-19728",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19728-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19728-route-map.jpg",
+        "imageAlt": "Route map of Art trail loop at Puy-Saint-André: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19741",
+      "approvedReviewId": "orma-route-map-geotrek-19741",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19741-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19741-route-map.jpg",
+        "imageAlt": "Route map of Col des Ourdeis from the Chalets de l’Izoard: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19889",
+      "approvedReviewId": "orma-route-map-geotrek-19889",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19889-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19889-route-map.jpg",
+        "imageAlt": "Route map of Cabane de Chouvet from the Eychauda road, Pelvoux: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19890",
+      "approvedReviewId": "orma-route-map-geotrek-19890",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19890-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19890-route-map.jpg",
+        "imageAlt": "Route map of Cascade de la Pissette loop from the Pont de Gérendoine, Vallouise: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-20039",
+      "approvedReviewId": "orma-route-map-geotrek-20039",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-20039-route-map.jpg",
+        "heroImage": "images/trails/geotrek-20039-route-map.jpg",
+        "imageAlt": "Route map of Col de Chabaud from Le Bourget, Cervières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-20172",
+      "approvedReviewId": "orma-route-map-geotrek-20172",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-20172-route-map.jpg",
+        "heroImage": "images/trails/geotrek-20172-route-map.jpg",
+        "imageAlt": "Route map of Puy du Cros and Puy Jaumar loop from Le Monêtier-les-Bains: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-20190",
+      "approvedReviewId": "orma-route-map-geotrek-20190",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-20190-route-map.jpg",
+        "heroImage": "images/trails/geotrek-20190-route-map.jpg",
+        "imageAlt": "Route map of La Saga de l’herbe loop from Les Moulins, Arvieux: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-20216",
+      "approvedReviewId": "orma-route-map-geotrek-20216",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-20216-route-map.jpg",
+        "heroImage": "images/trails/geotrek-20216-route-map.jpg",
+        "imageAlt": "Route map of Sentier botanique du Bez loop from La Salle-les-Alpes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-32216",
+      "approvedReviewId": "orma-route-map-geotrek-32216",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-32216-route-map.jpg",
+        "heroImage": "images/trails/geotrek-32216-route-map.jpg",
+        "imageAlt": "Route map of Boucle des Fournis from Saint-Eustache: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-66760",
+      "approvedReviewId": "orma-route-map-geotrek-66760",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-66760-route-map.jpg",
+        "heroImage": "images/trails/geotrek-66760-route-map.jpg",
+        "imageAlt": "Route map of Boucle de Ronchat in the Nâves valley: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-937542",
+      "approvedReviewId": "orma-route-map-geotrek-937542",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-937542-route-map.jpg",
+        "heroImage": "images/trails/geotrek-937542-route-map.jpg",
+        "imageAlt": "Route map of Tête de Louis XVI by the Col de Corbière from Villard-Reymond: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "gionghi-baita-belem-belvedere",
       "approvedReviewId": "mapillary-gionghi-baita-belem-belvedere-on-route",
       "approvedAt": "2026-12-04T14:00:00.000Z",
@@ -7820,6 +8060,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Village_de_Rambaud_Hautes-Alpes.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautesalpes-17550",
+      "approvedReviewId": "orma-route-map-hautesalpes-17550",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesalpes-17550-route-map.jpg",
+        "heroImage": "images/trails/hautesalpes-17550-route-map.jpg",
+        "imageAlt": "Route map of Crête de Chabre loop from the Col de la Crousette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautesalpes-17926",
+      "approvedReviewId": "orma-route-map-hautesalpes-17926",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesalpes-17926-route-map.jpg",
+        "heroImage": "images/trails/hautesalpes-17926-route-map.jpg",
+        "imageAlt": "Route map of Mont Luzet from the Col de la Haute-Beaume: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -23048,6 +23318,21 @@
       }
     },
     {
+      "id": "savoie-boucle-du-replat",
+      "approvedReviewId": "orma-route-map-savoie-boucle-du-replat",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-boucle-du-replat-route-map.jpg",
+        "heroImage": "images/trails/savoie-boucle-du-replat-route-map.jpg",
+        "imageAlt": "Route map of Boucle du Replat from Valmeinier 1500: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "savoie-croix-du-nivolet",
       "approvedReviewId": "commons-savoie-croix-du-nivolet-on-route",
       "approvedAt": "2026-11-30T16:00:00.000Z",
@@ -23062,6 +23347,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Vaches_devant_la_cr%C3%AAte_du_Nivolet_(juin_2022).JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-grande-boucle-villarembert",
+      "approvedReviewId": "orma-route-map-savoie-grande-boucle-villarembert",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-grande-boucle-villarembert-route-map.jpg",
+        "heroImage": "images/trails/savoie-grande-boucle-villarembert-route-map.jpg",
+        "imageAlt": "Route map of Grande boucle de Villarembert from Le Corbier: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -23116,6 +23416,21 @@
       }
     },
     {
+      "id": "savoie-les-drains",
+      "approvedReviewId": "orma-route-map-savoie-les-drains",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-les-drains-route-map.jpg",
+        "heroImage": "images/trails/savoie-les-drains-route-map.jpg",
+        "imageAlt": "Route map of Les Drains loop from Bonconseil, Sainte-Foy-Tarentaise: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "savoie-montbenoit-par-la-barme",
       "approvedReviewId": "commons-savoie-montbenoit-par-la-barme-on-route",
       "approvedAt": "2026-11-30T16:00:00.000Z",
@@ -23130,6 +23445,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Balcon_de_Reverdet_vers_Miolans_en_%C3%A9t%C3%A9_(2021).JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-pan-perdu",
+      "approvedReviewId": "orma-route-map-savoie-pan-perdu",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-pan-perdu-route-map.jpg",
+        "heroImage": "images/trails/savoie-pan-perdu-route-map.jpg",
+        "imageAlt": "Route map of Pan Perdu loop from Bonconseil, Sainte-Foy-Tarentaise: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -23164,6 +23494,36 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentier_Grande_Montagne_d'Arvillard_direction_Val_Pelouse_(août_2024).JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "savoie-sous-la-roche",
+      "approvedReviewId": "orma-route-map-savoie-sous-la-roche",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-sous-la-roche-route-map.jpg",
+        "heroImage": "images/trails/savoie-sous-la-roche-route-map.jpg",
+        "imageAlt": "Route map of Sous la Roche loop from Saint-Martin-la-Porte: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-tour-villages-montvernier",
+      "approvedReviewId": "orma-route-map-savoie-tour-villages-montvernier",
+      "approvedAt": "2026-12-15T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-tour-villages-montvernier-route-map.jpg",
+        "heroImage": "images/trails/savoie-tour-villages-montvernier-route-map.jpg",
+        "imageAlt": "Route map of Tour des villages de Montvernier: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

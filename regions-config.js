@@ -933,6 +933,10 @@
     ['Saint-Bonnet-en-Champsaur', 44.6827, 6.0746, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['Orcières', 44.6845, 6.3246, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['La Chapelle-en-Valgaudemar', 44.8169, 6.1959, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
+    // Buëch and Bochaine, for the release-holds French Alps batch (Nominatim, 16 Dec 2026).
+    ['La Haute-Beaume', 44.5642, 5.6302, 'Buëch – Bochaine', 'frenchalps', 'hautes-alpes'],
+    ['Serres', 44.4297, 5.7169, 'Buëch – Bochaine', 'frenchalps', 'hautes-alpes'],
+    ['Salérans', 44.2427, 5.7038, 'Buëch – Bochaine', 'frenchalps', 'hautes-alpes'],
     ['Barcelonnette', 44.3862, 6.6514, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Jausiers', 44.4194, 6.7340, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Pra-Loup / Uvernet-Fours', 44.3607, 6.6250, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],

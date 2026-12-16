@@ -2226,6 +2226,86 @@
       "noSunShare": 0,
       "points": 20
     },
+    "geotrek-17593": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-17780": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "geotrek-17782": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "geotrek-17827": {
+      "hours": 3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "geotrek-19595": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "geotrek-19728": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "geotrek-19741": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-19889": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "geotrek-19890": {
+      "hours": 2.1,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "geotrek-20039": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-20172": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-20190": {
+      "hours": 4,
+      "noSunShare": 0.06,
+      "points": 18
+    },
+    "geotrek-20216": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-32216": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-66760": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "geotrek-937542": {
+      "hours": 1.7,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "gionghi-baita-belem-belvedere": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -2439,6 +2519,16 @@
     "hautes-alpes-tour-du-bois": {
       "hours": 7.2,
       "noSunShare": 0,
+      "points": 20
+    },
+    "hautesalpes-17550": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautesalpes-17926": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
       "points": 20
     },
     "heidiland-sargans-mels-wine-route": {
@@ -7291,8 +7381,18 @@
       "noSunShare": 0.81,
       "points": 16
     },
+    "savoie-boucle-du-replat": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 11
+    },
     "savoie-croix-du-nivolet": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "savoie-grande-boucle-villarembert": {
+      "hours": 4.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -7311,10 +7411,20 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "savoie-les-drains": {
+      "hours": 3.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-montbenoit-par-la-barme": {
       "hours": 7.6,
       "noSunShare": 0,
       "points": 19
+    },
+    "savoie-pan-perdu": {
+      "hours": 3.4,
+      "noSunShare": 0,
+      "points": 17
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
       "hours": 3,
@@ -7325,6 +7435,16 @@
       "hours": 7,
       "noSunShare": 0,
       "points": 20
+    },
+    "savoie-sous-la-roche": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "savoie-tour-villages-montvernier": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 19
     },
     "seceda": {
       "hours": 7,

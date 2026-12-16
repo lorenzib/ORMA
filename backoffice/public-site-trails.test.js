@@ -827,8 +827,11 @@ describe('the existing-site verification boundary',()=>{
     // Rifugio Segavecchia to the Sboccata dei Bagnadori, Pianaccio to the
     // Bocca delle Tese, Vidiciatico to the Croce dei Colli, and Granaglione
     // above Porretta Terme.
-    expect(catalogue).toHaveLength(1763);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1761);
+    // Then 1787 and 1785 with twenty-four photo-held French Alps walks
+    // (Hautes-Alpes, Écrins, Bauges, Tarentaise and Maurienne) published
+    // with their route map (owner, 10 Dec).
+    expect(catalogue).toHaveLength(1787);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1785);
   });
 
   test('requires the artwork the public trail page needs',()=>{
