@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-lorenzo-pra-la-varda",
+  "distanceKm": 5.1,
+  "ascentM": 494,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 257
+    },
+    {
+      "km": 0.4,
+      "elev": 333
+    },
+    {
+      "km": 0.8,
+      "elev": 417
+    },
+    {
+      "km": 1.2,
+      "elev": 463
+    },
+    {
+      "km": 1.6,
+      "elev": 535
+    },
+    {
+      "km": 1.9,
+      "elev": 563
+    },
+    {
+      "km": 2.3,
+      "elev": 680
+    },
+    {
+      "km": 2.6,
+      "elev": 752
+    },
+    {
+      "km": 2.7,
+      "elev": 702
+    },
+    {
+      "km": 3,
+      "elev": 607
+    },
+    {
+      "km": 3.4,
+      "elev": 543
+    },
+    {
+      "km": 3.8,
+      "elev": 482
+    },
+    {
+      "km": 4.2,
+      "elev": 445
+    },
+    {
+      "km": 4.6,
+      "elev": 373
+    },
+    {
+      "km": 5,
+      "elev": 278
+    },
+    {
+      "km": 5.1,
+      "elev": 257
+    }
+  ]
+}

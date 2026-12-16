@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paluat-malga-valmaggiore",
+  "distanceKm": 3.6,
+  "ascentM": 60,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1557
+    },
+    {
+      "km": 0.3,
+      "elev": 1570
+    },
+    {
+      "km": 0.5,
+      "elev": 1551
+    },
+    {
+      "km": 0.6,
+      "elev": 1582
+    },
+    {
+      "km": 0.8,
+      "elev": 1602
+    },
+    {
+      "km": 1.1,
+      "elev": 1590
+    },
+    {
+      "km": 1.4,
+      "elev": 1595
+    },
+    {
+      "km": 1.7,
+      "elev": 1605
+    },
+    {
+      "km": 1.8,
+      "elev": 1623
+    },
+    {
+      "km": 1.9,
+      "elev": 1605
+    },
+    {
+      "km": 2.2,
+      "elev": 1595
+    },
+    {
+      "km": 2.5,
+      "elev": 1593
+    },
+    {
+      "km": 2.7,
+      "elev": 1602
+    },
+    {
+      "km": 3,
+      "elev": 1590
+    },
+    {
+      "km": 3.3,
+      "elev": 1570
+    },
+    {
+      "km": 3.6,
+      "elev": 1557
+    }
+  ]
+}

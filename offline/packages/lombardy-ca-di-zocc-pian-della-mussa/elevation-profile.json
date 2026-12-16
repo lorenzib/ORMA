@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-di-zocc-pian-della-mussa",
+  "distanceKm": 5.2,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1072
+    },
+    {
+      "km": 0.4,
+      "elev": 1114
+    },
+    {
+      "km": 0.8,
+      "elev": 1135
+    },
+    {
+      "km": 1.2,
+      "elev": 1168
+    },
+    {
+      "km": 1.6,
+      "elev": 1205
+    },
+    {
+      "km": 1.9,
+      "elev": 1240
+    },
+    {
+      "km": 2.3,
+      "elev": 1276
+    },
+    {
+      "km": 2.7,
+      "elev": 1303
+    },
+    {
+      "km": 3.1,
+      "elev": 1254
+    },
+    {
+      "km": 3.5,
+      "elev": 1218
+    },
+    {
+      "km": 3.9,
+      "elev": 1175
+    },
+    {
+      "km": 4.3,
+      "elev": 1148
+    },
+    {
+      "km": 4.7,
+      "elev": 1122
+    },
+    {
+      "km": 5.1,
+      "elev": 1081
+    },
+    {
+      "km": 5.2,
+      "elev": 1072
+    }
+  ]
+}

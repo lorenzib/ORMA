@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marmolada-davare-col-de-le-casiere",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 344,
+    "highestPointM": 1866,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 46.453623,
+    "lng": 11.967961,
+    "label": "The hamlet of Davare, Laste di Rocca Pietore, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4528364,
+      "lng": 11.9679093,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.2 km is mountain path (T2 on OSM) over steep meadows: keep your dog close on the way down.",
+    "Cows graze around Malga Laste in summer: keep your dog on the lead and give the herd room.",
+    "The slopes are open and sunny: carry water and avoid the midday heat with your dog.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Davare to the Col de le Casière by Malga Laste": "Da Davare al Col de le Casière per Malga Laste",
+    "The hamlet of Davare, Laste di Rocca Pietore, the published start": "La frazione di Davare, Laste di Rocca Pietore, la partenza indicata",
+    "About 2.2 km is mountain path (T2 on OSM) over steep meadows: keep your dog close on the way down.": "Circa 2,2 km sono sentiero di montagna (T2 su OSM) su prati ripidi: tieni il cane vicino in discesa.",
+    "Cows graze around Malga Laste in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche pascolano attorno a Malga Laste: tieni il cane al guinzaglio e lascia spazio alla mandria.",
+    "The slopes are open and sunny: carry water and avoid the midday heat with your dog.": "I versanti sono aperti e soleggiati: porta acqua ed evita con il cane il caldo di mezzogiorno."
+  }
+}

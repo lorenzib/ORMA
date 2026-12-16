@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 431A from Stavello up across open slopes and pastures to Naregna, and back the same way: 2.4 km there and back with 117 m of climb, about 0 h 55.": "Il sentiero 431A da Stavello su pendii aperti e pascoli fino a Naregna, e ritorno per la stessa via: 2,4 km andata e ritorno con 117 m di dislivello, circa 0 h 55.",
   "Start at Stavello: 1.2 km and about 117 m up to Naregna, then the same way back, about 0 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Stavello: 1,2 km e circa 117 m di salita fino a Naregna, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Stavello, Lovero, where waymarked path 431A starts": "Stavello, Lovero, dove parte il sentiero 431A",
   "Route map of Naregna from Stavello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stavello a Naregna: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

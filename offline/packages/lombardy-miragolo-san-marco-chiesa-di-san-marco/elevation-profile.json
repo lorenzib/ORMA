@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-miragolo-san-marco-chiesa-di-san-marco",
+  "distanceKm": 5,
+  "ascentM": 134,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 948
+    },
+    {
+      "km": 0.4,
+      "elev": 960
+    },
+    {
+      "km": 0.8,
+      "elev": 953
+    },
+    {
+      "km": 1.2,
+      "elev": 962
+    },
+    {
+      "km": 1.5,
+      "elev": 1009
+    },
+    {
+      "km": 1.7,
+      "elev": 1032
+    },
+    {
+      "km": 1.9,
+      "elev": 1021
+    },
+    {
+      "km": 2.3,
+      "elev": 1002
+    },
+    {
+      "km": 2.6,
+      "elev": 997
+    },
+    {
+      "km": 3,
+      "elev": 1011
+    },
+    {
+      "km": 3.4,
+      "elev": 1019
+    },
+    {
+      "km": 3.8,
+      "elev": 978
+    },
+    {
+      "km": 4.2,
+      "elev": 952
+    },
+    {
+      "km": 4.6,
+      "elev": 971
+    },
+    {
+      "km": 4.9,
+      "elev": 950
+    },
+    {
+      "km": 5,
+      "elev": 948
+    }
+  ]
+}

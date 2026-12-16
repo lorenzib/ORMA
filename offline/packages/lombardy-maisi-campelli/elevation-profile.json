@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-maisi-campelli",
+  "distanceKm": 7.2,
+  "ascentM": 457,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1098
+    },
+    {
+      "km": 0.6,
+      "elev": 1099
+    },
+    {
+      "km": 1.1,
+      "elev": 1196
+    },
+    {
+      "km": 1.7,
+      "elev": 1227
+    },
+    {
+      "km": 2.2,
+      "elev": 1318
+    },
+    {
+      "km": 2.8,
+      "elev": 1438
+    },
+    {
+      "km": 3,
+      "elev": 1461
+    },
+    {
+      "km": 3.3,
+      "elev": 1438
+    },
+    {
+      "km": 3.8,
+      "elev": 1420
+    },
+    {
+      "km": 4.3,
+      "elev": 1444
+    },
+    {
+      "km": 4.9,
+      "elev": 1347
+    },
+    {
+      "km": 5.5,
+      "elev": 1248
+    },
+    {
+      "km": 6,
+      "elev": 1240
+    },
+    {
+      "km": 6.5,
+      "elev": 1125
+    },
+    {
+      "km": 7,
+      "elev": 1086
+    },
+    {
+      "km": 7.1,
+      "elev": 1100
+    },
+    {
+      "km": 7.2,
+      "elev": 1098
+    }
+  ]
+}

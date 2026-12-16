@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-porzehuette-klapfsee",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 258,
+    "highestPointM": 1930,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.665931,
+    "lng": 12.582798,
+    "label": "Porzehütte car park by the Klapfsee, Dorfertal above Obertilliach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The track is the Porzehütte’s access road: hut vehicles use it, and some guides say cars may drive up at weekends, so keep your dog close.",
+    "Cattle may graze on the pasture round the hut in summer: keep your dog on a short lead there and give the herd room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Porzehütte from the Klapfsee": "Porzehütte dal Klapfsee",
+    "Porzehütte car park by the Klapfsee, Dorfertal above Obertilliach": "Parcheggio della Porzehütte presso il Klapfsee, Dorfertal sopra Obertilliach",
+    "The track is the Porzehütte’s access road: hut vehicles use it, and some guides say cars may drive up at weekends, so keep your dog close.": "La strada è l’accesso alla Porzehütte: la usano i mezzi del rifugio e alcune guide dicono che nel fine settimana possono salire anche le auto, quindi tieni il cane vicino.",
+    "Cattle may graze on the pasture round the hut in summer: keep your dog on a short lead there and give the herd room.": "D’estate possono pascolare mucche intorno al rifugio: tieni il cane al guinzaglio corto e lascia spazio alla mandria."
+  }
+}

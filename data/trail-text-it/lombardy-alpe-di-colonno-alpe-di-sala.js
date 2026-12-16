@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The waymarked path from Alpe di Colonno along across open slopes and pastures to Alpe di Sala, and back the same way: 2.5 km there and back with 118 m of climb, about 0 h 55.": "Il sentiero segnato dall’Alpe di Colonno su pendii aperti e pascoli fino all’Alpe di Sala, e ritorno per la stessa via: 2,5 km andata e ritorno con 118 m di dislivello, circa 0 h 55.",
   "Start at Alpe di Colonno: 1.2 km and about 28 m up to Alpe di Sala, then the same way back, about 0 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dall’Alpe di Colonno: 1,2 km e circa 28 m di salita fino all’Alpe di Sala, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Alpe di Colonno, Colonno, where the waymarked path starts": "Alpe di Colonno, Colonno, dove parte il sentiero segnato",
   "Route map of Alpe di Sala from Alpe di Colonno: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Colonno all’Alpe di Sala: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

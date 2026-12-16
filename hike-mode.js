@@ -1756,6 +1756,7 @@ function initHikeMode(map, trail, options){
       window.ORMADeviceHandoff.open({
         title:tx('Record this walk on your phone'),
         description:tx('Recording follows the phone you will carry on the trail.'),
+        note:tx('The code opens this walk on your phone, ready to record. Nothing is recorded on this computer.'),
         url:phoneUrl.href,
       });
     }
@@ -1781,6 +1782,7 @@ function initHikeMode(map, trail, options){
         window.ORMADeviceHandoff.open({
           title:tx('Record this walk on your phone'),
           description:tx('Recording follows the phone you will carry on the trail.'),
+          note:tx('The code opens this walk on your phone, ready to record. Nothing is recorded on this computer.'),
           url:window.location.href,
         });
         return;

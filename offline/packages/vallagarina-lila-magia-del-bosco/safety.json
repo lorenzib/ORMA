@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallagarina-lila-magia-del-bosco",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 47,
+    "highestPointM": 226,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.932196,
+    "lng": 11.091283,
+    "label": "The covered tennis courts by the playground at Calliano, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9327126,
+      "lng": 11.0908937,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9320396,
+      "lng": 11.0917724,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9318271,
+      "lng": 11.0932519,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9294418,
+      "lng": 11.102885,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Most of the path beside the stream is a mountain path (T2, about 1.6 km of the 2.6 km there and back), with roots, steps and wet rock near the water: watch your footing and keep your dog close.",
+    "The Rio Cavallo runs right beside the path: keep your dog out of the stream after heavy rain.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lila’s woodland path along the Rio Cavallo at Calliano": "Lila e la magia del bosco a Calliano",
+    "The covered tennis courts by the playground at Calliano, the published start": "I campi da tennis coperti vicino al parco giochi di Calliano, la partenza indicata",
+    "Most of the path beside the stream is a mountain path (T2, about 1.6 km of the 2.6 km there and back), with roots, steps and wet rock near the water: watch your footing and keep your dog close.": "Gran parte del sentiero lungo il torrente è un sentiero di montagna (T2, circa 1,6 km dei 2,6 km andata e ritorno), con radici, gradini e roccia bagnata vicino all’acqua: fai attenzione a dove metti i piedi e tieni il cane vicino.",
+    "The Rio Cavallo runs right beside the path: keep your dog out of the stream after heavy rain.": "Il Rio Cavallo scorre proprio accanto al sentiero: dopo forti piogge tieni il cane fuori dal torrente."
+  }
+}

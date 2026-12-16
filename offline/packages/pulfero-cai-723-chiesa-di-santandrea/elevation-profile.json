@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pulfero-cai-723-chiesa-di-santandrea",
+  "distanceKm": 7.3,
+  "ascentM": 641,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 206
+    },
+    {
+      "km": 0.6,
+      "elev": 202
+    },
+    {
+      "km": 1.1,
+      "elev": 277
+    },
+    {
+      "km": 1.7,
+      "elev": 443
+    },
+    {
+      "km": 2.2,
+      "elev": 498
+    },
+    {
+      "km": 2.8,
+      "elev": 575
+    },
+    {
+      "km": 3.3,
+      "elev": 713
+    },
+    {
+      "km": 3.7,
+      "elev": 796
+    },
+    {
+      "km": 3.9,
+      "elev": 736
+    },
+    {
+      "km": 4.4,
+      "elev": 600
+    },
+    {
+      "km": 5,
+      "elev": 508
+    },
+    {
+      "km": 5.5,
+      "elev": 476
+    },
+    {
+      "km": 6.1,
+      "elev": 291
+    },
+    {
+      "km": 6.6,
+      "elev": 210
+    },
+    {
+      "km": 7.1,
+      "elev": 193
+    },
+    {
+      "km": 7.2,
+      "elev": 202
+    },
+    {
+      "km": 7.3,
+      "elev": 206
+    }
+  ]
+}

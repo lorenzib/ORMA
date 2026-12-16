@@ -1,0 +1,15 @@
+// piedmont-ponte-di-barmafredda-bagnau in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 141 from Ponte di Barmafredda up through the woods past Tempio di Pradeltorno, Pradeltorno, Barma Mounastira and Bagnou to Bagnau, and back the same way": "il sentiero 141 dal Ponte di Barmafredda nel bosco passando per Tempio di Pradeltorno, Pradeltorno, Barma Mounastira e Bagnou fino a Bagnau, e ritorno per la stessa via",
+  "Waymarked path 141 from Ponte di Barmafredda up through the woods past Tempio di Pradeltorno, Pradeltorno, Barma Mounastira and Bagnou to Bagnau, and back the same way: 7.7 km there and back with 688 m of climb, about 4 h 40.": "Il sentiero 141 dal Ponte di Barmafredda nel bosco passando per Tempio di Pradeltorno, Pradeltorno, Barma Mounastira e Bagnou fino a Bagnau, e ritorno per la stessa via: 7,7 km andata e ritorno con 688 m di dislivello, circa 4 h 40.",
+  "Start at Ponte di Barmafredda: 3.8 km and about 585 m up to Bagnau, then the same way back, about 4 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Ponte di Barmafredda: 3,8 km e circa 585 m di salita fino a Bagnau, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Ponte di Barmafredda, Angrogna, where waymarked path 141 starts": "Ponte di Barmafredda, Angrogna, dove parte il sentiero 141",
+  "Route map of Bagnau from Ponte di Barmafredda: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte di Barmafredda a Bagnau: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Ponte di Barmafredda (Angrogna), at about 1,016 m. The red and white signs for waymarked path 141 start here.": "Parti dal Ponte di Barmafredda (Angrogna), a circa 1.016 m. Qui partono i segnavia bianco-rossi del sentiero 141.",
+  "Follow the signs for waymarked path 141 past Tempio di Pradeltorno, Pradeltorno, Barma Mounastira and Bagnou to Bagnau. Come back the same way.": "Segui i segnavia del sentiero 141 passando per Tempio di Pradeltorno, Pradeltorno, Barma Mounastira e Bagnou fino a Bagnau. Torna per la stessa via.",
+  "Waymarked path 141 signs at Ponte di Barmafredda; Tempio di Pradeltorno; Pradeltorno; Barma Mounastira; Bagnou; Bagnau; back the same way.": "Segnavia del sentiero 141 al Ponte di Barmafredda; Tempio di Pradeltorno; Pradeltorno; Barma Mounastira; Bagnou; Bagnau; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
