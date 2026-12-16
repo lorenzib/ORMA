@@ -786,6 +786,24 @@ html.orma-app #liMoveSearch{display:none !important;}
 .hp-df-opts input:checked + span{background:#3D5445;color:#fff;border-color:#F5F2E8;}
 .hp-df-opts input:checked + span small{color:#E4EADF;}
 .hp-df-opts input:focus-visible + span{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-health{width:100%;text-align:left;}
+.hp-df-health summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;box-sizing:border-box;padding:8px 14px;border-radius:12px;background:rgba(255,255,255,.94);color:var(--ink);cursor:pointer;}
+.hp-df-health summary::-webkit-details-marker{display:none;}
+.hp-df-health summary::after{content:"+";flex:none;font:400 22px/1 'Inter',sans-serif;color:#59695D;}
+.hp-df-health[open] summary::after{content:"\2013";}
+.hp-df-health summary:focus-visible{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-health summary b{display:block;font:600 15px/1.3 'Inter',sans-serif;}
+.hp-df-health summary small{display:block;font:400 13px/1.3 'Inter',sans-serif;color:#59695D;}
+.hp-df-health .hp-df-health-open,.hp-df-health[open] .hp-df-health-closed{display:none;}
+.hp-df-health[open] .hp-df-health-open{display:block;}
+.hp-df-conds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.hp-df-conds label{position:relative;cursor:pointer;}
+.hp-df-conds input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;}
+.hp-df-conds span{display:inline-flex;align-items:center;min-height:38px;box-sizing:border-box;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--ink);border:2px solid transparent;font:600 14px/1.2 'Inter',sans-serif;}
+.hp-df-conds input:checked + span{background:#3D5445;color:#fff;border-color:#F5F2E8;}
+.hp-df-conds input:focus-visible + span{outline:3px solid #F5F2E8;outline-offset:2px;}
+.hp-df-effect{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#EEF3EC;color:#2E4034;font:500 13px/1.4 'Inter',sans-serif;}
+.hp-df-effect[hidden]{display:none;}
 .hp-df-later{margin:0;color:#F1F5EF;font-size:var(--text-small,14px);text-shadow:0 1px 10px rgba(0,0,0,.6);}
 @media (max-width:700px){
   .hp-hero-inner .hp-df-title{font-size:28px !important;}

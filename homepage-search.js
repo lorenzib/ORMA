@@ -1298,6 +1298,38 @@
   function dfLine(key, fallback, anonFallback, name) {
     return name ? t(key, fallback, { name: name }) : t(key + '.anon', anonFallback);
   }
+  // The optional health line, as on the homepage photo (owner, 16 Dec 2026):
+  // the same six boxes, codes and words as homepage-dog-first.js.
+  var WIZ_CONDITIONS = [
+    ['joints', 'Joints or back'], ['recovering', 'Recovering from injury'], ['cardiac', 'Heart condition'],
+    ['overweight', 'Overweight'], ['heat', 'Struggles in heat, flat-nosed'], ['vision', 'Poor sight or hearing'],
+  ];
+  function wizConditions(w) {
+    if (Array.isArray(w.conditions)) return w.conditions;
+    var saved = state.custom && state.custom.profile && Array.isArray(state.custom.profile.conditions) ? state.custom.profile.conditions : [];
+    return saved.map(function (c) { return c === 'back' ? 'joints' : c; });
+  }
+  function wizEffectLines(codes) {
+    var has = function (c) { return codes.indexOf(c) !== -1; };
+    var out = [];
+    if (has('joints') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
+    if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
+    return out;
+  }
+  function wizHealthHtml(w) {
+    var codes = wizConditions(w);
+    var lines = wizEffectLines(codes);
+    var open = w.healthOpen || codes.length;
+    return '<details class="hp-wiz-health"' + (open ? ' open' : '') + '><summary><span><b>' + esc(t('hp.df.healthQ', 'Anything we should go easy on?')) + '</b>' +
+      '<small class="hp-wiz-health-closed">' + esc(t('hp.df.healthSub', 'Optional: joints, heart, heat…')) + '</small>' +
+      '<small class="hp-wiz-health-open">' + esc(t('hp.df.healthOpenSub', 'Tick what applies. Each one changes the scores.')) + '</small></span></summary>' +
+      '<div class="hp-wiz-conds">' + WIZ_CONDITIONS.map(function (c) {
+        return '<label><input type="checkbox" value="' + c[0] + '"' + (codes.indexOf(c[0]) !== -1 ? ' checked' : '') + '><span>' + esc(t('hp.df.cond.' + c[0], c[1])) + '</span></label>';
+      }).join('') + '</div>' +
+      '<p class="hp-wiz-effect" aria-live="polite"' + (lines.length ? '' : ' hidden') + '>' + esc(lines.join(' ')) + '</p></details>';
+  }
   function renderWizard() {
     var w = state.wiz;
     var name = (w.name || '').trim();
@@ -1328,9 +1360,21 @@
           { v: 'adult', label: t('hp.df.adult', 'Adult'), sub: t('hp.df.adultSub', '1 to 8') },
           { v: 'senior', label: t('hp.df.senior', 'Senior'), sub: t('hp.df.seniorSub', '9 and up') },
         ].map(function (o) { return subOpt(o, w.age, 'age'); }).join('') + '</div>' +
+        wizHealthHtml(w) +
         '<p class="hp-wiz-later">' + esc(dfLine('hp.df.later', 'Add more about {name} any time.', 'Add more about your dog any time.', name)) + '</p>';
     }
     el.wizBody.innerHTML = body;
+    var healthBox = el.wizBody.querySelector('.hp-wiz-health');
+    if (healthBox) {
+      healthBox.addEventListener('toggle', function () { state.wiz.healthOpen = healthBox.open; });
+      healthBox.addEventListener('change', function () {
+        state.wiz.conditions = Array.prototype.map.call(healthBox.querySelectorAll('input:checked'), function (i) { return i.value; });
+        var fx = healthBox.querySelector('.hp-wiz-effect');
+        var lines = wizEffectLines(state.wiz.conditions);
+        fx.textContent = lines.join(' ');
+        fx.hidden = !lines.length;
+      });
+    }
     var nameInput = document.getElementById('hpWizName');
     if (nameInput) {
       nameInput.addEventListener('input', function (e) { state.wiz.name = e.target.value; });
@@ -1422,6 +1466,12 @@
     var base = null;
     try { base = JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile') || 'null'); } catch (e) {}
     if (!base || typeof base !== 'object' || (name && base.name !== name)) base = {};
+    // The health boxes are the dog's conditions; untouched, the dog keeps
+    // what it had. "Joints or back" is one box: a "back" from the fuller
+    // profile stays while the box is ticked.
+    var had = Array.isArray(base.conditions) ? base.conditions : [];
+    var conditions = Array.isArray(w.conditions) ? w.conditions.slice() : had.slice();
+    if (Array.isArray(w.conditions) && conditions.indexOf('joints') !== -1 && had.indexOf('back') !== -1) conditions.push('back');
     var profile = {
       name: name || base.name || yourDog(),
       breed: base.breed || '',
@@ -1429,10 +1479,10 @@
       dob: null,
       ageBand: AGE_BAND[w.age] || '3-4',
       weightBand: SIZE_WEIGHT[w.size] || '15-20',
-      conditions: Array.isArray(base.conditions) ? base.conditions : [],
+      conditions: conditions,
       healthNotes: base.healthNotes || '',
-      jointIssues: !!base.jointIssues,
-      heatIssues: !!base.heatIssues,
+      jointIssues: conditions.indexOf('joints') !== -1 || conditions.indexOf('back') !== -1,
+      heatIssues: conditions.indexOf('heat') !== -1,
       behaviour: base.behaviour && typeof base.behaviour === 'object' ? base.behaviour : {},
       steepnessLimit: typeof base.steepnessLimit === 'number' ? base.steepnessLimit : null,
     };

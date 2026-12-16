@@ -107,6 +107,20 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <label><input type="radio" name="hpDfAge" value="senior"><span><b data-i18n="hp.df.senior">Senior</b><small data-i18n="hp.df.seniorSub">9 and up</small></span></label>
             </div>
           </fieldset>
+          <!-- One optional health line (owner, 16 Dec 2026): a guest's dog with bad
+               joints or a flat nose must not get a healthy dog's scores. -->
+          <details class="hp-df-health" id="hpDfHealth">
+            <summary><span><b data-i18n="hp.df.healthQ">Anything we should go easy on?</b><small class="hp-df-health-closed" data-i18n="hp.df.healthSub">Optional: joints, heart, heat…</small><small class="hp-df-health-open" data-i18n="hp.df.healthOpenSub">Tick what applies. Each one changes the scores.</small></span></summary>
+            <div class="hp-df-conds">
+              <label><input type="checkbox" name="hpDfCond" value="joints"><span data-i18n="hp.df.cond.joints">Joints or back</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="recovering"><span data-i18n="hp.df.cond.recovering">Recovering from injury</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="cardiac"><span data-i18n="hp.df.cond.cardiac">Heart condition</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="overweight"><span data-i18n="hp.df.cond.overweight">Overweight</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="heat"><span data-i18n="hp.df.cond.heat">Struggles in heat, flat-nosed</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="vision"><span data-i18n="hp.df.cond.vision">Poor sight or hearing</span></label>
+            </div>
+            <p class="hp-df-effect" id="hpDfEffect" aria-live="polite" hidden></p>
+          </details>
           <button type="submit" class="hp-df-go hp-df-go--wide" id="hpDfShow">Show your dog's walks</button>
           <p class="hp-df-later" id="hpDfLater">Add more about your dog any time.</p>
         </form>

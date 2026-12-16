@@ -236,6 +236,13 @@
     // Dog-side gaps are the one thing the reader can fix right now, the
     // card face turns them into a profile CTA instead of a caveat.
     const canOpenWizard = !!(window.DoloPawsWizard && typeof window.DoloPawsWizard.open === 'function');
+    // A dog added with the quick form has a name, size, age and perhaps a
+    // health tick, but no breed or chosen fitness. Once its person is logged
+    // in, the page asks for the rest (owner, 16 Dec 2026): the fuller profile
+    // is where breed, fitness and health are set, and each sharpens the score.
+    const signedIn = !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
+    const tellMore = !!(signedIn && view.dogName && profile && !String(profile.breed || '').trim());
+    const tellMoreText = esc(tr('recommendation.gap.tellMore', 'Tell us more about {name} to sharpen this score →', { name:view.dogName || '' }));
     const gapCta = !view.dogName
       ? (canOpenWizard
         ? `<p class="recommendation-gaps"><button type="button" class="recommendation-add-dog" data-add-dog>${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</button></p>`
@@ -245,7 +252,9 @@
             name:view.dogName,
             fields:friendlyList(view.dogGapFields),
           }))}</a></p>`
-        : '';
+        : tellMore
+          ? `<p class="recommendation-gaps"><a href="account.html">${tellMoreText}</a></p>`
+          : '';
 
     const thisRender = { score:view.score, forName:view.breakdownFor };
     pendingCallout = api.firstRunCallout(previousRender, thisRender, window.t);
@@ -306,7 +315,8 @@
       // right under it on phones, where the full card is far below (owner,
       // 16 Dec 2026). The same words and the same door as the card's own line.
       const addDogText = esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'));
-      const heroAddDog = view.dogName ? ''
+      const heroAddDog = view.dogName
+        ? (tellMore ? ` <a class="td2-verdict-add" href="account.html">${tellMoreText}</a>` : '')
         : canOpenWizard
           ? ` <button type="button" class="td2-verdict-add" data-add-dog>${addDogText}</button>`
           : ` <a class="td2-verdict-add" href="${esc(guestWizardHref())}">${addDogText}</a>`;
