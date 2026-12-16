@@ -20,7 +20,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Weissensee Bergbahn is a chairlift: plan to walk back down.": "La Weissensee Bergbahn è una seggiovia: preparati a scendere a piedi.",
   "On a lead": "Al guinzaglio",
   "Cattle grazing": "Bovini al pascolo",
-  "Forest tracks": "Strade forestali",
+  "Forest tracks": "Piste forestali",
   "Whole walk, by Carinthian law; carry a muzzle for buses.": "Tutta la passeggiata, per legge della Carinzia; porta la museruola per gli autobus.",
   "Naggler Alm pastures in summer: short lead, give the herd room.": "Pascoli della Naggler Alm d’estate: guinzaglio corto, lascia spazio alla mandria.",
   "Open to forestry vehicles: keep close when one passes.": "Aperte ai mezzi forestali: tienilo vicino quando ne passa uno.",

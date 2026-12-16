@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-trou-du-loup-peipin",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.6,
+    "ascentM": 602,
+    "highestPointM": 1088,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 44.136139,
+    "lng": 5.955989,
+    "label": "The town hall car park in Peipin (Peipin), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The climb can be steep and the descent slippery in bad weather, as the Département warns: wear walking shoes and keep your dog close on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Trou du Loup loop from Peipin": "Anello del Trou du Loup da Peipin",
+    "The town hall car park in Peipin (Peipin), the published start": "Il parcheggio del municipio di Peipin (Peipin), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The climb can be steep and the descent slippery in bad weather, as the Département warns: wear walking shoes and keep your dog close on the way down.": "La salita può essere ripida e la discesa scivolosa col brutto tempo, come avverte il Département: metti scarpe da escursionismo e tieni il cane vicino in discesa."
+  }
+}

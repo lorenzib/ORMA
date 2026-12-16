@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-sat-tresca-casera-vecia",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 679,
+    "highestPointM": 2156,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.34147,
+    "lng": 11.548873,
+    "label": "The Tresca car park at Pampeago, where SAT path E514 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.337287,
+      "lng": 11.5500693,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first and last 230 m follow the Pampeago road (SP215): keep your dog on a short lead there.",
+    "Cows graze the pastures along the Troso de Cornon in summer: keep your dog on a short lead near them.",
+    "A long walk at over 1,800 m with little shade on the open slopes: carry plenty of water and turn back if the weather changes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Troso de Cornon from Pampeago to the Casèra Vecia": "Il Troso de Cornon da Pampeago alla Casèra Vecia",
+    "The Tresca car park at Pampeago, where SAT path E514 begins": "Il parcheggio Tresca a Pampeago, dove inizia il sentiero SAT E514",
+    "The first and last 230 m follow the Pampeago road (SP215): keep your dog on a short lead there.": "I primi e gli ultimi 230 m seguono la strada di Pampeago (SP215): lì tieni il cane al guinzaglio corto.",
+    "Cows graze the pastures along the Troso de Cornon in summer: keep your dog on a short lead near them.": "D’estate le vacche pascolano lungo il Troso de Cornon: vicino a loro tieni il cane al guinzaglio corto.",
+    "A long walk at over 1,800 m with little shade on the open slopes: carry plenty of water and turn back if the weather changes.": "Una lunga escursione sopra i 1800 m con poca ombra sui pendii aperti: porta molta acqua e torna indietro se il tempo cambia."
+  }
+}

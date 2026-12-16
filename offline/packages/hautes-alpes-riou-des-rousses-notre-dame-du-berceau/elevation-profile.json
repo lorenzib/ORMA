@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-riou-des-rousses-notre-dame-du-berceau",
+  "distanceKm": 6.1,
+  "ascentM": 157,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2228
+    },
+    {
+      "km": 0.5,
+      "elev": 2234
+    },
+    {
+      "km": 0.9,
+      "elev": 2216
+    },
+    {
+      "km": 1.4,
+      "elev": 2230
+    },
+    {
+      "km": 1.9,
+      "elev": 2204
+    },
+    {
+      "km": 2.3,
+      "elev": 2191
+    },
+    {
+      "km": 2.8,
+      "elev": 2193
+    },
+    {
+      "km": 3.2,
+      "elev": 2192
+    },
+    {
+      "km": 3.6,
+      "elev": 2189
+    },
+    {
+      "km": 4.1,
+      "elev": 2215
+    },
+    {
+      "km": 4.6,
+      "elev": 2213
+    },
+    {
+      "km": 5,
+      "elev": 2212
+    },
+    {
+      "km": 5.5,
+      "elev": 2233
+    },
+    {
+      "km": 5.9,
+      "elev": 2230
+    },
+    {
+      "km": 6,
+      "elev": 2244
+    },
+    {
+      "km": 6.1,
+      "elev": 2228
+    }
+  ]
+}

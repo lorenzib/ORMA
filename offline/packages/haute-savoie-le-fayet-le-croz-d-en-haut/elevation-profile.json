@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-le-fayet-le-croz-d-en-haut",
+  "distanceKm": 6.3,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1161
+    },
+    {
+      "km": 0.1,
+      "elev": 1157
+    },
+    {
+      "km": 0.5,
+      "elev": 1175
+    },
+    {
+      "km": 1,
+      "elev": 1188
+    },
+    {
+      "km": 1.4,
+      "elev": 1284
+    },
+    {
+      "km": 1.9,
+      "elev": 1363
+    },
+    {
+      "km": 2.4,
+      "elev": 1487
+    },
+    {
+      "km": 2.9,
+      "elev": 1574
+    },
+    {
+      "km": 3.1,
+      "elev": 1600
+    },
+    {
+      "km": 3.3,
+      "elev": 1586
+    },
+    {
+      "km": 3.8,
+      "elev": 1523
+    },
+    {
+      "km": 4.2,
+      "elev": 1406
+    },
+    {
+      "km": 4.7,
+      "elev": 1286
+    },
+    {
+      "km": 5.2,
+      "elev": 1233
+    },
+    {
+      "km": 5.7,
+      "elev": 1184
+    },
+    {
+      "km": 6.2,
+      "elev": 1160
+    },
+    {
+      "km": 6.3,
+      "elev": 1161
+    }
+  ]
+}

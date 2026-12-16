@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-chiesetta-san-biagio",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.9,
+    "ascentM": 108,
+    "highestPointM": 577,
+    "expectedDuration": "40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.017334,
+    "lng": 11.289754,
+    "label": "The Parco Belvedere car park at Levico Terme, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The zigzag path down from the level lane is steep in places: keep your dog close and watch your footing.",
+    "The start and the short Via San Biagio are on quiet lanes: keep your dog on the lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The San Biagio chapel above Levico Terme": "La chiesetta di San Biagio sopra Levico Terme",
+    "The Parco Belvedere car park at Levico Terme, the published start": "Il parcheggio del Parco Belvedere a Levico Terme, la partenza indicata",
+    "The zigzag path down from the level lane is steep in places: keep your dog close and watch your footing.": "Il sentiero a tornantini che scende dalla stradina pianeggiante è ripido in alcuni punti: tieni il cane vicino e fai attenzione a dove metti i piedi.",
+    "The start and the short Via San Biagio are on quiet lanes: keep your dog on the lead there.": "La partenza e il breve tratto di Via San Biagio sono su stradine tranquille: lì tieni il cane al guinzaglio."
+  }
+}

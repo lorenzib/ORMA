@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-pre-des-fauges-les-bonnets",
+  "distanceKm": 2.8,
+  "ascentM": 41,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 980
+    },
+    {
+      "km": 0.2,
+      "elev": 988
+    },
+    {
+      "km": 0.5,
+      "elev": 997
+    },
+    {
+      "km": 0.7,
+      "elev": 1010
+    },
+    {
+      "km": 0.9,
+      "elev": 1020
+    },
+    {
+      "km": 1.1,
+      "elev": 1025
+    },
+    {
+      "km": 1.3,
+      "elev": 1030
+    },
+    {
+      "km": 1.5,
+      "elev": 1031
+    },
+    {
+      "km": 1.7,
+      "elev": 1025
+    },
+    {
+      "km": 1.9,
+      "elev": 1020
+    },
+    {
+      "km": 2.2,
+      "elev": 1010
+    },
+    {
+      "km": 2.4,
+      "elev": 997
+    },
+    {
+      "km": 2.6,
+      "elev": 990
+    },
+    {
+      "km": 2.8,
+      "elev": 980
+    }
+  ]
+}

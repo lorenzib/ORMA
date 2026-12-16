@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "voltago-agordino-cai-bl772-malga-luna",
+  "distanceKm": 6.1,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1160
+    },
+    {
+      "km": 0.5,
+      "elev": 1228
+    },
+    {
+      "km": 1,
+      "elev": 1261
+    },
+    {
+      "km": 1.4,
+      "elev": 1322
+    },
+    {
+      "km": 1.9,
+      "elev": 1428
+    },
+    {
+      "km": 2.3,
+      "elev": 1495
+    },
+    {
+      "km": 2.8,
+      "elev": 1585
+    },
+    {
+      "km": 3.1,
+      "elev": 1652
+    },
+    {
+      "km": 3.2,
+      "elev": 1604
+    },
+    {
+      "km": 3.7,
+      "elev": 1524
+    },
+    {
+      "km": 4.1,
+      "elev": 1456
+    },
+    {
+      "km": 4.6,
+      "elev": 1367
+    },
+    {
+      "km": 5.1,
+      "elev": 1281
+    },
+    {
+      "km": 5.5,
+      "elev": 1235
+    },
+    {
+      "km": 6,
+      "elev": 1180
+    },
+    {
+      "km": 6.1,
+      "elev": 1160
+    }
+  ]
+}

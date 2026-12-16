@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 413,
+    "highestPointM": 940,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 45.758247,
+    "lng": 6.473112,
+    "label": "Les Chamocières, Cohennoz, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Église Saint-Pierre de Cohennoz from Les Chamocières": "Da Les Chamocières alla Église Saint-Pierre de Cohennoz",
+    "Les Chamocières, Cohennoz, where the waymarked path starts": "Les Chamocières, Cohennoz, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

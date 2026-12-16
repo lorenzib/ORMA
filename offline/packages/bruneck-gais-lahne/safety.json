@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bruneck-gais-lahne",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 107,
+    "highestPointM": 944,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.839389,
+    "lng": 11.951341,
+    "label": "The Lahne recreation area at Gais, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8395791,
+      "lng": 11.9615116,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The recreation area is popular with families, buggies and joggers: keep your dog on a short lead and give way.",
+    "Dogs should stay out of the Kneipp pool, which is for people.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Lahne recreational trail at Gais": "Il sentiero ricreativo Lahne a Gais",
+    "The Lahne recreation area at Gais, the published start": "L’area ricreativa Lahne a Gais, la partenza indicata",
+    "The recreation area is popular with families, buggies and joggers: keep your dog on a short lead and give way.": "L’area ricreativa è frequentata da famiglie, passeggini e chi corre: tieni il cane al guinzaglio corto e cedi il passo.",
+    "Dogs should stay out of the Kneipp pool, which is for people.": "Il cane non deve entrare nella vasca Kneipp, che è per le persone."
+  }
+}

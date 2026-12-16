@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-rouelles-col-de-basmont",
+  "distanceKm": 4,
+  "ascentM": 494,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1289
+    },
+    {
+      "km": 0.3,
+      "elev": 1351
+    },
+    {
+      "km": 0.6,
+      "elev": 1423
+    },
+    {
+      "km": 0.9,
+      "elev": 1487
+    },
+    {
+      "km": 1.2,
+      "elev": 1554
+    },
+    {
+      "km": 1.5,
+      "elev": 1656
+    },
+    {
+      "km": 1.8,
+      "elev": 1735
+    },
+    {
+      "km": 2,
+      "elev": 1783
+    },
+    {
+      "km": 2.1,
+      "elev": 1766
+    },
+    {
+      "km": 2.4,
+      "elev": 1688
+    },
+    {
+      "km": 2.7,
+      "elev": 1582
+    },
+    {
+      "km": 3,
+      "elev": 1506
+    },
+    {
+      "km": 3.3,
+      "elev": 1442
+    },
+    {
+      "km": 3.6,
+      "elev": 1368
+    },
+    {
+      "km": 3.9,
+      "elev": 1310
+    },
+    {
+      "km": 4,
+      "elev": 1289
+    }
+  ]
+}

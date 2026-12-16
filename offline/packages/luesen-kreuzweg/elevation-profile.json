@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "luesen-kreuzweg",
+  "distanceKm": 5.3,
+  "ascentM": 136,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 979
+    },
+    {
+      "km": 0.2,
+      "elev": 953
+    },
+    {
+      "km": 0.4,
+      "elev": 990
+    },
+    {
+      "km": 0.8,
+      "elev": 1003
+    },
+    {
+      "km": 1.2,
+      "elev": 1045
+    },
+    {
+      "km": 1.6,
+      "elev": 1030
+    },
+    {
+      "km": 2,
+      "elev": 1027
+    },
+    {
+      "km": 2.4,
+      "elev": 1053
+    },
+    {
+      "km": 2.6,
+      "elev": 1064
+    },
+    {
+      "km": 2.8,
+      "elev": 1062
+    },
+    {
+      "km": 3.2,
+      "elev": 1038
+    },
+    {
+      "km": 3.6,
+      "elev": 1016
+    },
+    {
+      "km": 4,
+      "elev": 1002
+    },
+    {
+      "km": 4.4,
+      "elev": 998
+    },
+    {
+      "km": 4.8,
+      "elev": 990
+    },
+    {
+      "km": 5.2,
+      "elev": 967
+    },
+    {
+      "km": 5.3,
+      "elev": 979
+    }
+  ]
+}

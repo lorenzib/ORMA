@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "giudicarie-val-di-bondone-stabol-fresc-avalina",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 773,
+    "highestPointM": 2069,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.989972,
+    "lng": 10.629408,
+    "label": "The car park at the end of the road at Bondone di Sopra, above Roncone, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board grades the walk T2: the path up the Cengol dal Sal climbs steadily in bends and the descent on the old military road is long. Wear walking boots and keep your dog close on the steeper stretches.",
+    "Cows and chamois graze the pastures of Stabol Fresc and Avalina: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Val di Bondone loop to the Stabol Fresc and Avalina alps": "L’anello della Val di Bondone alle malghe Stabol Fresc e Avalina",
+    "The car park at the end of the road at Bondone di Sopra, above Roncone, the published start": "Il parcheggio al termine della strada a Bondone di Sopra, sopra Roncone, la partenza indicata",
+    "The board grades the walk T2: the path up the Cengol dal Sal climbs steadily in bends and the descent on the old military road is long. Wear walking boots and keep your dog close on the steeper stretches.": "L’ente classifica il percorso T2: il sentiero sul Cengol dal Sal sale costante a tornanti e la discesa sulla vecchia strada militare è lunga. Indossa scarponi da escursione e tieni il cane vicino nei tratti più ripidi.",
+    "Cows and chamois graze the pastures of Stabol Fresc and Avalina: keep your dog on a short lead near them.": "Sui pascoli di Stabol Fresc e Avalina pascolano vacche e camosci: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

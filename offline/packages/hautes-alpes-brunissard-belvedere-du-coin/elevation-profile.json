@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-brunissard-belvedere-du-coin",
+  "distanceKm": 4,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1741
+    },
+    {
+      "km": 0.1,
+      "elev": 1732
+    },
+    {
+      "km": 0.3,
+      "elev": 1738
+    },
+    {
+      "km": 0.6,
+      "elev": 1751
+    },
+    {
+      "km": 0.9,
+      "elev": 1763
+    },
+    {
+      "km": 1.2,
+      "elev": 1769
+    },
+    {
+      "km": 1.5,
+      "elev": 1777
+    },
+    {
+      "km": 1.8,
+      "elev": 1765
+    },
+    {
+      "km": 2.1,
+      "elev": 1761
+    },
+    {
+      "km": 2.3,
+      "elev": 1790
+    },
+    {
+      "km": 2.4,
+      "elev": 1776
+    },
+    {
+      "km": 2.7,
+      "elev": 1790
+    },
+    {
+      "km": 3,
+      "elev": 1756
+    },
+    {
+      "km": 3.3,
+      "elev": 1756
+    },
+    {
+      "km": 3.6,
+      "elev": 1747
+    },
+    {
+      "km": 3.9,
+      "elev": 1732
+    },
+    {
+      "km": 4,
+      "elev": 1741
+    }
+  ]
+}
