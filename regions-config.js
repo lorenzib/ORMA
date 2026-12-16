@@ -921,6 +921,9 @@
     // The Monferrato Astigiano: the village of Rocchetta Tanaro, beside its
     // natural park (Nominatim, 2 Dec 2026).
     ['Rocchetta Tanaro', 44.8587, 8.3457, 'Monferrato Astigiano', 'piedmont', 'asti'],
+    // The hills of the Monferrato Astigiano north of Asti: Albugnano, above the
+    // Dal Po al Monferrato trail (Nominatim, 16 Dec 2026).
+    ['Albugnano', 45.0780, 7.9712, 'Monferrato Astigiano', 'piedmont', 'asti'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],

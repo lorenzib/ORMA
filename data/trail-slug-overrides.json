@@ -14608,6 +14608,71 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "pine-malga-stramaiolo-rifugio-tonini": {
+      "name": "From the Malga Stramaiolo to the old Rifugio Tonini",
+      "slug": "malga-stramaiolo-ex-rifugio-tonini",
+      "gloss": "a walk from the car park below the Malga Stramaiolo, above Bedollo, up the pasture and through the wood to the Passo del Campivel, then along SAT path 443 (E5a) with gentle ups and downs to the old Rifugio Sprugio – Tonini, and back the same way"
+    },
+    "pine-bedollo-cros-del-cuc": {
+      "name": "Up to the Cròs del Cuc from Bedollo",
+      "slug": "bedollo-cros-del-cuc",
+      "gloss": "a walk from the upper part of Bedollo, by the Baita Alpina, up a gentle forest road with a couple of hairpins to the white cross on the Cròs del Cuc, a viewpoint over the lakes of the Altopiano di Piné, and back the same way"
+    },
+    "fornace-giro-degli-gnomi": {
+      "name": "The Gnomes’ loop on the Monte Piano above Fornace",
+      "slug": "fornace-giro-degli-gnomi",
+      "gloss": "a loop from Pian del Gacc above Fornace on the Sentiero di Monte Piano, through the woods and meadows of Fornace and Civezzano past the traces of medieval mining and 23 wooden sculptures of gnomes and figures from local legends"
+    },
+    "paneveggio-malga-juribello": {
+      "name": "To the Malga Juribello below the Pale di San Martino",
+      "slug": "malga-juribello-passo-rolle",
+      "gloss": "a walk in the Paneveggio – Pale di San Martino nature park from the fourth hairpin of the road up to the Passo Rolle, along a gravel road closed to traffic through the wood and out onto the pasture of the Malga Juribello, under the walls of the Pale di San Martino, and back the same way"
+    },
+    "fiemme-tesero-tagliafuoco-cornon": {
+      "name": "The sunny firebreak road above Tesero, below the Cornon",
+      "slug": "tesero-tagliafuoco-ai-piedi-del-cornon",
+      "gloss": "a sunny walk from Propian at Stava, above Tesero, past the last houses and out along the “tagliafuoco”, the firebreak forest road across the meadows and sparse woods below the Monte Cornon, with views of Tesero and the Lagorai, to Località Parti Venzan, and back the same way"
+    },
+    "fiemme-dossi-bassi-bellamonte": {
+      "name": "The Dossi Bassi path in the woods of Bellamonte",
+      "slug": "dossi-bassi-bellamonte",
+      "gloss": "a short loop from the playground at Bellamonte on the Dossi Bassi path through the quiet spruce wood, past the sensory path to the Belvedere Andreola, a natural terrace facing the Pale di San Martino and the Travignolo valley, and back to the start"
+    },
+    "primiero-abeti-giganti-giro-breve": {
+      "name": "The giant firs path in the Val Noana, short loop",
+      "slug": "sentiero-abeti-giganti-giro-breve-val-noana",
+      "gloss": "a short loop from the Casina Forestale di Valpiana in the Val Noana, above Mezzano, through a wild forest of centuries-old spruces, silver firs, beeches and yews, past a clearing of giant spruces and an ancient monumental yew, down to the Baracca del Pian Signor and back to the start"
+    },
+    "eggental-malga-costa-winter": {
+      "name": "Forest road 9 to the Malga Costa (Liegalm) in winter",
+      "slug": "malga-costa-liegalm-winter-nova-ponente",
+      "gloss": "a winter walk from below the Hotel Ganischgerhof on the edge of Deutschnofen (Nova Ponente) on waymarked path 9, a forest road winding gently through snowy woods and quiet clearings, up to the Malga Costa (Liegalm), and back the same way"
+    },
+    "primiero-navoi-oltra-madonna-del-sass": {
+      "name": "The Pinedi and Madonna del Sass loop from Transacqua",
+      "slug": "navoi-pine-oltra-madonna-del-sass-osne",
+      "gloss": "a loop from Via Navoi in Transacqua, up Via Boiola past Mason to the Pinedi path, through the woods to the hamlet of Oltra by the Val di Castel reserve, and back on a woodland path above the cycle path past the wayside chapel of the Madonna del Sass and over the meadows of Osne, facing the Pale di San Martino"
+    },
+    "valsugana-calceranica-100-scalini": {
+      "name": "The path of the 100 steps above Calceranica al Lago",
+      "slug": "calceranica-sentiero-dei-100-scalini",
+      "gloss": "a short loop from the town hall square of Calceranica al Lago up the old miners’ path of the hundred stone steps, among dry-stone walls and wooded terraces of the Mandola valley, onto the Passeggiata Mulét above the Lake of Caldonazzo, and back down by the Passeggiata le Laite"
+    },
+    "valsugana-laghetto-delle-prese": {
+      "name": "The Laghetto delle Prese from the Pozze above Roncegno",
+      "slug": "laghetto-delle-prese-pozze-roncegno",
+      "gloss": "a loop from the Pozze car park above Roncegno Terme up path 372B through the meadows towards the Rifugio Serot, along to the little emerald Laghetto delle Prese, then down a forest road past the old Agritur Rincher and back on the quiet mountain road to the start"
+    },
+    "monferrato-dal-po-tappa-1b": {
+      "name": "From Collina Magra to Cascina Luca on the Dal Po al Monferrato trail",
+      "slug": "dal-po-al-monferrato-collina-magra-cascina-luca",
+      "gloss": "a walk in the hills between Aramengo and Albugnano from the end of the lane north of Collina Magra, down the farm track to the Collina Magra junction and on along stage 1B of the Dal Po al Monferrato trail, past oaks, vineyards and farmsteads, the Cascina Panseglio and the San Grato pillar, across the Rio Rocca Vecchia and up the lane to Cascina Luca Vallana, and back the same way"
+    },
+    "fassa-sat-e579-paradores": {
+      "name": "SAT path 579 from Ronch to Paradores and the Val de Udai",
+      "slug": "sat-579-ronch-paradores-val-de-udai",
+      "gloss": "a short walk above the Val di Fassa on SAT path 579, from the hamlet of Ronch up the Strada de Cuch and a forest track through the woods and clearings to Paradores, at the entrance of the Val de Udai, and back the same way"
     }
   }
 }

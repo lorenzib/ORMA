@@ -6850,6 +6850,28 @@
         "highPoint": 1578
       }
     },
+    "eggental-malga-costa-winter": {
+      "highPoint": 1747,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Eggental – Val d’Ega, Passeggiata invernale alla Malga Costa (Outdooractive, winter tour; months not readable in the capture: default November to April, owner rule of 4 December 2026)",
+          "url": "https://www.outdooractive.com/it/r/55664598",
+          "accessedAt": "2026-12-16"
+        }
+      },
+      "winterOnly": {
+        "decided": "2026-12-16",
+        "why": "No summer page from the board for forest road 9 from the Ganischgerhof to the Malga Costa (Liegalm) in the lane’s capture, so there are no summer months on record; kept to the winter season."
+      }
+    },
     "eggental-malga-laab-loop": {
       "highPoint": 1794,
       "recommended": {
@@ -8187,6 +8209,20 @@
         "highPoint": 2164
       }
     },
+    "fassa-sat-e579-paradores": {
+      "highPoint": 1672,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1672
+      }
+    },
     "fassa-sat-passo-costalunga-paolina-hirzelweg": {
       "highPoint": 2221,
       "snow": {
@@ -8449,6 +8485,43 @@
           "url": "https://www.outdooractive.com/it/r/14462737",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "fiemme-dossi-bassi-bellamonte": {
+      "highPoint": 1383,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Dossi Bassi Bellamonte (Outdooractive, winter tour, cleared path; months not readable in the capture: default November to April, owner rule of 4 December 2026)",
+          "url": "https://www.outdooractive.com/it/r/54966472",
+          "accessedAt": "2026-12-16"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": {
+            "label": "APT Fiemme Cembra, Dossi Bassi Bellamonte (Outdooractive): the page describes the barefoot sensory path on the loop in summer (“qui d’estate si sperimenta a piedi nudi”)",
+            "url": "https://www.outdooractive.com/it/r/54966472",
+            "accessedAt": "2026-12-16"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-16",
+        "why": "A waymarked forest path the whole way (no meadow-only, groomed-only or frozen-lake stretch); no ski run on it; the board’s own page describes the loop’s summer use (the barefoot sensory path), and roads (none), dog rules and size pass the summer checks."
       }
     },
     "fiemme-giro-cavalese-castello": {
@@ -8767,6 +8840,43 @@
         "why": "No summer page from the board for the track from Stava to the Guagiola, so there are no summer months on record; kept to the board’s winter months."
       }
     },
+    "fiemme-tesero-tagliafuoco-cornon": {
+      "highPoint": 1209,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "APT Fiemme Cembra, Alle spalle di Tesero e ai piedi del Cornon (Outdooractive, winter tour, cleared path; months not readable in the capture: default November to April, owner rule of 4 December 2026)",
+          "url": "https://www.outdooractive.com/it/r/55295921",
+          "accessedAt": "2026-12-16"
+        },
+        "summer": {
+          "months": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source": {
+            "label": "APT Fiemme Cembra, Alle spalle di Tesero e ai piedi del Cornon (Outdooractive): “Classica passeggiata che gli abitanti di Tesero percorrono in tutte le stagioni”",
+            "url": "https://www.outdooractive.com/it/r/55295921",
+            "accessedAt": "2026-12-16"
+          }
+        }
+      },
+      "yearRound": {
+        "decided": "2026-12-16",
+        "why": "Forest road (the Aronchel firebreak road) and the quiet Via Propian the whole way (no meadow-only, groomed-only or frozen-lake stretch); no ski run on it; the board’s own page calls it a walk Tesero’s people take in every season, and roads (no tertiary or bigger), dog rules and size pass the summer checks."
+      }
+    },
     "fiemme-varena-spianez": {
       "highPoint": 1200,
       "recommended": {
@@ -8910,6 +9020,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1163
+      }
+    },
+    "fornace-giro-degli-gnomi": {
+      "highPoint": 974,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 974
       }
     },
     "forni-avoltri-osmcai-144-passo-volaia": {
@@ -21108,6 +21230,18 @@
         "highPoint": 658
       }
     },
+    "monferrato-dal-po-tappa-1b": {
+      "highPoint": 426,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 426
+      }
+    },
     "monferrato-rocchetta-tanaro-parco": {
       "highPoint": 219,
       "snow": {
@@ -24575,6 +24709,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1525
+      }
+    },
+    "paneveggio-malga-juribello": {
+      "highPoint": 1859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1859
       }
     },
     "passo-sommo-forte-sommo-alto": {
@@ -32063,6 +32212,18 @@
         "highPoint": 1207
       }
     },
+    "pine-bedollo-cros-del-cuc": {
+      "highPoint": 1511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1511
+      }
+    },
     "pine-ferrari-montagnaga-ciclabile": {
       "highPoint": 945,
       "recommended": {
@@ -32097,6 +32258,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1268
+      }
+    },
+    "pine-malga-stramaiolo-rifugio-tonini": {
+      "highPoint": 1895,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1895
       }
     },
     "pinzolo-osmsat-307b-malga-bandalors": {
@@ -32560,6 +32736,18 @@
         }
       }
     },
+    "primiero-abeti-giganti-giro-breve": {
+      "highPoint": 1177,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1177
+      }
+    },
     "primiero-anello-di-valpiana": {
       "highPoint": 1236,
       "recommended": {
@@ -32767,6 +32955,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1560
+      }
+    },
+    "primiero-navoi-oltra-madonna-del-sass": {
+      "highPoint": 993,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 993
       }
     },
     "primiero-percorso-verde": {
@@ -40784,6 +40984,18 @@
         "highPoint": 1919
       }
     },
+    "valsugana-calceranica-100-scalini": {
+      "highPoint": 595,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 595
+      }
+    },
     "valsugana-chiesetta-san-biagio": {
       "highPoint": 577,
       "snow": {
@@ -40794,6 +41006,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 577
+      }
+    },
+    "valsugana-laghetto-delle-prese": {
+      "highPoint": 1645,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1645
       }
     },
     "valsugana-malghe-alta-val-calamento": {

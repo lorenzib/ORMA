@@ -2396,6 +2396,11 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "eggental-malga-costa-winter": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "eggental-malga-laab-loop": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -2771,6 +2776,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "fassa-sat-e579-paradores": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 19
+    },
     "fassa-sat-passo-costalunga-paolina-hirzelweg": {
       "hours": 6,
       "noSunShare": 0,
@@ -2850,6 +2860,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 20
+    },
+    "fiemme-dossi-bassi-bellamonte": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 11
     },
     "fiemme-giro-cavalese-castello": {
       "hours": 6.5,
@@ -2941,6 +2956,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "fiemme-tesero-tagliafuoco-cornon": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "fiemme-varena-spianez": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -2995,6 +3015,11 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 13
+    },
+    "fornace-giro-degli-gnomi": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "forni-avoltri-osmcai-144-passo-volaia": {
       "hours": 4.7,
@@ -7601,6 +7626,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "monferrato-dal-po-tappa-1b": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "monferrato-rocchetta-tanaro-parco": {
       "hours": 7.5,
       "noSunShare": 0,
@@ -8683,6 +8713,11 @@
     },
     "paluzza-cai-463-malga-promosio": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "paneveggio-malga-juribello": {
+      "hours": 6.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -11626,6 +11661,11 @@
       "noSunShare": 0.53,
       "points": 19
     },
+    "pine-bedollo-cros-del-cuc": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 19
+    },
     "pine-ferrari-montagnaga-ciclabile": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -11634,6 +11674,11 @@
     "pine-giro-del-ceramont": {
       "hours": 4.5,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "pine-malga-stramaiolo-rifugio-tonini": {
+      "hours": 4.1,
+      "noSunShare": 0.3,
       "points": 20
     },
     "pinzolo-osmsat-307b-malga-bandalors": {
@@ -11801,6 +11846,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "primiero-abeti-giganti-giro-breve": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 13
+    },
     "primiero-anello-di-valpiana": {
       "hours": 0.9,
       "noSunShare": 0.4,
@@ -11853,6 +11903,11 @@
     },
     "primiero-monte-vederna": {
       "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "primiero-navoi-oltra-madonna-del-sass": {
+      "hours": 4.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -14616,10 +14671,20 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "valsugana-calceranica-100-scalini": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 8
+    },
     "valsugana-chiesetta-san-biagio": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 9
+    },
+    "valsugana-laghetto-delle-prese": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 17
     },
     "valsugana-malghe-alta-val-calamento": {
       "hours": 2.6,

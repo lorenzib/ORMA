@@ -2319,6 +2319,12 @@
       ],
       "highPoint": 1578
     },
+    "eggental-malga-costa-winter": {
+      "regions": [
+        "IT-32-BZ-17"
+      ],
+      "highPoint": 1747
+    },
     "eggental-malga-laab-loop": {
       "regions": [
         "IT-32-BZ-17"
@@ -2638,6 +2644,12 @@
       ],
       "highPoint": 2164
     },
+    "fassa-sat-e579-paradores": {
+      "regions": [
+        "IT-32-TN-16"
+      ],
+      "highPoint": 1672
+    },
     "fassa-sat-passo-costalunga-paolina-hirzelweg": {
       "regions": [
         "IT-32-BZ-18",
@@ -2737,6 +2749,12 @@
         "IT-32-TN-13"
       ],
       "highPoint": 2251
+    },
+    "fiemme-dossi-bassi-bellamonte": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1383
     },
     "fiemme-giro-cavalese-castello": {
       "regions": [
@@ -2850,6 +2868,12 @@
       ],
       "highPoint": 1367
     },
+    "fiemme-tesero-tagliafuoco-cornon": {
+      "regions": [
+        "IT-32-TN-09"
+      ],
+      "highPoint": 1209
+    },
     "fiemme-varena-spianez": {
       "regions": [
         "IT-32-TN-09"
@@ -2912,6 +2936,14 @@
         "IT-32-TN-17"
       ],
       "highPoint": 1163
+    },
+    "fornace-giro-degli-gnomi": {
+      "regions": [
+        "IT-32-TN-03",
+        "IT-32-TN-15",
+        "IT-32-TN-21"
+      ],
+      "highPoint": 974
     },
     "forni-avoltri-osmcai-144-passo-volaia": {
       "regions": [
@@ -7482,6 +7514,12 @@
       ],
       "highPoint": 1525
     },
+    "paneveggio-malga-juribello": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1859
+    },
     "passo-sommo-forte-sommo-alto": {
       "regions": [
         "IT-32-TN-06"
@@ -11155,6 +11193,12 @@
       ],
       "highPoint": 1207
     },
+    "pine-bedollo-cros-del-cuc": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1511
+    },
     "pine-ferrari-montagnaga-ciclabile": {
       "regions": [
         "IT-32-TN-21"
@@ -11167,6 +11211,12 @@
         "IT-32-TN-21"
       ],
       "highPoint": 1268
+    },
+    "pine-malga-stramaiolo-rifugio-tonini": {
+      "regions": [
+        "IT-32-TN-15"
+      ],
+      "highPoint": 1895
     },
     "pinzolo-osmsat-307b-malga-bandalors": {
       "regions": [
@@ -11292,6 +11342,12 @@
       ],
       "highPoint": 860
     },
+    "primiero-abeti-giganti-giro-breve": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 1177
+    },
     "primiero-anello-di-valpiana": {
       "regions": [
         "IT-32-TN-13"
@@ -11357,6 +11413,12 @@
         "IT-32-TN-13"
       ],
       "highPoint": 1560
+    },
+    "primiero-navoi-oltra-madonna-del-sass": {
+      "regions": [
+        "IT-32-TN-13"
+      ],
+      "highPoint": 993
     },
     "primiero-percorso-verde": {
       "regions": [
@@ -13215,11 +13277,23 @@
       ],
       "highPoint": 1919
     },
+    "valsugana-calceranica-100-scalini": {
+      "regions": [
+        "IT-32-TN-10"
+      ],
+      "highPoint": 595
+    },
     "valsugana-chiesetta-san-biagio": {
       "regions": [
         "IT-32-TN-10"
       ],
       "highPoint": 577
+    },
+    "valsugana-laghetto-delle-prese": {
+      "regions": [
+        "IT-32-TN-08"
+      ],
+      "highPoint": 1645
     },
     "valsugana-malghe-alta-val-calamento": {
       "regions": [

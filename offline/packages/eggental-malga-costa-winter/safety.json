@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-malga-costa-winter",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 474,
+    "highestPointM": 1747,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.389337,
+    "lng": 11.465764,
+    "label": "The small car park below the Hotel Ganischgerhof in Deutschnofen (Nova Ponente), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Icy patches on the forest road after a frost: wear good winter boots.",
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path at the clearings.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forest road 9 to the Malga Costa (Liegalm) in winter": "Lungo la strada forestale 9 alla Malga Costa d’inverno",
+    "The small car park below the Hotel Ganischgerhof in Deutschnofen (Nova Ponente), the published start": "Il piccolo parcheggio sotto l’Hotel Ganischgerhof a Nova Ponente, la partenza indicata",
+    "Icy patches on the forest road after a frost: wear good winter boots.": "Tratti ghiacciati sulla strada forestale dopo una gelata: indossa buoni scarponi invernali.",
+    "Forestry vehicles may use the forest road: keep your dog close and step aside when one comes.": "Sulla strada forestale possono passare mezzi forestali: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "Deutschnofen keeps dogs off farmed meadows: keep your dog on the path at the clearings.": "Nova Ponente vieta i cani sui prati coltivati: nelle radure tieni il cane sul sentiero."
+  }
+}

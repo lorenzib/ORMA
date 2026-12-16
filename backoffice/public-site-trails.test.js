@@ -944,8 +944,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3052 and 3050 with more photo-held Trentino walks built with
+    // their route map as the picture (owner, 10 December 2026), the Malga
+    // Costa winter walk and the Dal Po al Monferrato stage 1B the lane
+    // settled on 15 December 2026.
+    expect(catalogue).toHaveLength(3052);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3050);
   });
 
   test('requires the artwork the public trail page needs',()=>{

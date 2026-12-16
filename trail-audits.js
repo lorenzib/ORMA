@@ -249427,6 +249427,897 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'pine-malga-stramaiolo-rifugio-tonini': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Trento on Outdooractive: “Malga Stramaiolo - Ex Rifugio Tonini”, drawn there and back on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Bedollo for nearly the whole line, Baselga di Piné for a short stretch (Nominatim, 7 points); neither publishes a police or animal regulation with a dog rule: national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): no park, reserve or Natura 2000 site on the line. The page gives 6.8 km, 302 m up and down, 2:00 h, Facile, out from the Malga Stramaiolo car park to the old Rifugio Tonini and back the same way (its line already includes the return: measured 6.54 km, no doubling); ORMA uses the board’s climb and time. The page says the start can be reached on foot or by car by a forest road or by a path from the Passo Redebus: that is the way to the start, not a variant of the walk. Roads (OSM on the board’s line): no public road; about 1.2 km of the paved, permit-only forest road by the Malga Stramaiolo Alta (track grade 1) and about 1.3 km of gravel forest road, each counted both ways; the rest path. OSM sac_scale: about 2.6 km of path mountain_hiking (T2) between the malga and the hut, counted both ways: caution line. No other ORMA walk on the line. Between 1,659 m and 1,888 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Stramaiolo – Passo del Campivel – SAT 443 (E5a) – ex Rifugio Tonini (Bedollo, Altopiano di Piné)",
+      distance: 6.5,
+      elevation: 302,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as APT Trento draws it: from the Malga Stramaiolo car park to the old Rifugio Tonini and back, 6.8 km with 302 m of climb, 2:00 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the free car park (piazzola A) just below the Malga Stramaiolo (about 1,660 m), at the end of the narrow asphalt road that leaves the Passo Redebus road about 1 km below the pass, where the no-entry sign is. There is no public transport to the start.",
+        "sequence": "Climb the meadow to the Malga Stramaiolo Alta, well in view to the east of the car park and about 70 m higher. At the dirt road by the malga (1,737 m) cross the road at the SAT signs, go through the pasture fence and keep climbing up the meadow; the path rises to the right of a small hut, with a few high wooden steps at the start. Above the malga the path enters the wood and climbs to the Passo del Campivel (1,831 m), where it meets SAT path 443 (E5a) coming up from the Malga Stramaiolo Bassa. Turn right and follow path 443 north-east and then east: it goes up and down gently, with only about 70 m of climb in 1.5 to 1.8 km, and reaches the old Rifugio Sprugio – Tonini (1,900 m) from the south by a last short ramp. Come back the same way.",
+        "switches": "Up the meadow to the Malga Stramaiolo Alta; across the dirt road at the SAT signs and up the path into the wood; at the Passo del Campivel right onto SAT path 443 (E5a); along path 443 to the old Rifugio Tonini; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Malga Stramaiolo - Ex Rifugio Tonini (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/3907397",
+            "authority": "Azienda per il Turismo Trento, Monte Bondone, Altopiano di Piné e Valle di Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the line, the Malga Stramaiolo pasture, the Passo del Campivel or the old Rifugio Tonini (within 50 m of the line)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from The car park below the Malga Stramaiolo, above Bedollo, as APT Trento on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 16 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park below the Malga Stramaiolo up to the Passo del Campivel, then SAT path 443 (E5a) east to the old Rifugio Sprugio – Tonini, as APT Trento describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1 (OSM nodes 4251743236).",
+        elevation: "Official: 6.8 km there and back, 302 m up and 302 m down, 2:00 h, Facile, between 1,659 m and 1,888 m (APT Trento, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Malga Stramaiolo - Ex Rifugio Tonini” (Outdooractive tour 3907397, with figures, directions and line)",
+          "Comune di Bedollo (and Baselga di Piné): no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of the path between the malga and the hut is a mountain path (T2), with roots, stones and a few high wooden steps: watch your footing and keep your dog close","Cows graze the Malga Stramaiolo pastures in summer: keep your dog on a short lead in the pasture and near the malga"],
+      terrainType: "Meadow, forest road and mountain path",
+      shadeDescription: "Open across the pasture by the malga; shaded in the wood above it and along much of path 443.",
+      terrainDescription: "A short, quiet walk on the edge of the Lagorai above the Altopiano di Piné: up the pasture of the Malga Stramaiolo, where the fossil reptile Tridentinosaurus antiquus was found, through the wood to the Passo del Campivel and along a gentle stretch of SAT path 443 to the old Rifugio Tonini. The malga has a terrace with a mountain view and serves local products.",
+      waterDescription: "The Malga Stramaiolo serves drinks in its season. Carry water and a bowl for your dog on the path to the hut.",
+      dogNotes: "Keep your dog on a short lead in the pasture and near the malga, where cows graze in summer, and close on the mountain path.",
+      tips: "Park at the Malga Stramaiolo car park above Bedollo: 6.8 km there and back with 302 m of climb, 2 h as the board lists it. Most of the climb comes in the first half. Go once the snow has gone.",
+      sourceLinks: [
+        { label: "APT Trento, Malga Stramaiolo - Ex Rifugio Tonini (Outdooractive)", url: "https://www.outdooractive.com/it/r/3907397" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.156918, lng: 11.332339, label: "The car park below the Malga Stramaiolo, above Bedollo, the published start" },
+      desc: "From the Malga Stramaiolo above Bedollo up the pasture and through the wood to the Passo del Campivel, then along SAT path 443 to the old Rifugio Tonini, and back the same way: 6.8 km, 302 m of climb, 2 h."
+    },
+    'pine-bedollo-cros-del-cuc': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Trento on Outdooractive: “Alla Cròs del Cuc”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Bedollo for the whole line (Nominatim, 7 points; no police or animal regulation with a dog rule online): national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): no park or Natura 2000 site; the small Riserva locale Palù del Moser touches the line by the start (2 of 90 samples; local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own). The page gives 4.4 km, 191 m up and down, 1:30 h, Facile, from the Baita Alpina up to the cross and back (its line already includes the return: measured 4.47 km, no doubling); ORMA uses the board’s figures. The page tags the walk Dog-friendly. Roads (OSM on the board’s line): none; forest road (track grade 1) the whole way. OSM sac_scale not set. No other ORMA walk on the line. Between 1,322 m and 1,508 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bedollo (Baita Alpina) – forest road – Cròs del Cuc (Bedollo, Altopiano di Piné)",
+      distance: 4.5,
+      elevation: 191,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same forest road, as APT Trento draws it: 4.4 km with 191 m of climb, 1:30 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in the upper part of Bedollo, by the Baita Alpina restaurant (about 1,325 m); about fifty metres past it there is a free parking area by a playground. Buses B402 and B403 from Trento stop in Bedollo, below the start.",
+        "sequence": "Just past the Baita Alpina the forest road begins. Follow it as it climbs gently through the wood, with a couple of hairpins near the top, to the white cross on the top of the hill, the Cròs del Cuc, in about an hour. From the cross there is one of the best views of the Altopiano di Piné, over the lakes of Piazze and Serraia, with the Paganella, the Monte Bondone and the Monte Fravort behind. Come back the same way.",
+        "switches": "The forest road from the Baita Alpina; up through the wood with a couple of hairpins; the white cross on the Cròs del Cuc; back the same way.",
+        "sources": [
+          {
+            "label": "APT Trento, Alla Cròs del Cuc (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800199122",
+            "authority": "Azienda per il Turismo Trento, Monte Bondone, Altopiano di Piné e Valle di Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest road on the line, or of the white cross on the Cròs del Cuc (not only the view of the lakes)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from The car park by the playground above the Baita Alpina in Bedollo, as APT Trento on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The forest road from the Baita Alpina in the upper part of Bedollo up to the Cròs del Cuc, as APT Trento describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.9, km 0.9 (OSM nodes 1913711685, 8018959336).",
+        elevation: "Official: 4.4 km there and back, 191 m up and 191 m down, 1:30 h, Facile, between 1,322 m and 1,508 m (APT Trento, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Alla Cròs del Cuc” (Outdooractive tour 800199122, with figures, directions and line)",
+          "Comune di Bedollo: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): no park or Natura 2000 site on the line; the Riserva locale Palù del Moser touches it by the start, and local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Forestry vehicles may use the forest road: keep your dog close and step aside when one comes"],
+      terrainType: "Forest road",
+      shadeDescription: "Mostly shaded in the wood on the way up; open at the cross.",
+      terrainDescription: "An easy walk from the upper part of Bedollo, a village set like a terrace over the Altopiano di Piné, up a gentle forest road to the white cross on the Cròs del Cuc, one of the best viewpoints over the lakes of Piazze and Serraia, with the Paganella, the Monte Bondone and the Monte Fravort on the skyline. A good place for a family picnic.",
+      waterDescription: "No spring is mapped on the forest road (OSM); the Baita Alpina at the start serves food and drink. Carry water for your dog.",
+      dogNotes: "The board marks this walk as dog-friendly. Keep your dog close on the forest road, where forestry vehicles may pass.",
+      tips: "Park by the playground above the Baita Alpina in Bedollo: 4.4 km there and back with 191 m of climb, 1 h 30 as the board lists it. Bring a picnic for the view from the cross.",
+      sourceLinks: [
+        { label: "APT Trento, Alla Cròs del Cuc (Outdooractive)", url: "https://www.outdooractive.com/it/r/800199122" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.172518, lng: 11.300264, label: "The car park by the playground above the Baita Alpina in Bedollo, the published start" },
+      desc: "From the upper part of Bedollo up a gentle forest road to the white cross on the Cròs del Cuc, a viewpoint over the lakes of the Altopiano di Piné, and back the same way: 4.4 km, 191 m of climb, 1 h 30."
+    },
+    'fornace-giro-degli-gnomi': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Trento on Outdooractive: “Giro degli Gnomi”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Fornace for the whole line (Nominatim, 7 points); no police or animal regulation with a dog rule online: national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): ZSC IT3120089 Montepiano – Palù di Fornace on about 12 of 75 samples (Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers); no park or reserve. The page gives a loop of 5.2 km, 110 m up and down, 1:30 h, Facile, from Pian del Gacc; ORMA uses the board’s figures (measured on the board’s line: 5.07 km). The page’s note that the walk “can go on” towards the Lago di Santa Colomba and the Canope route is an onward option, not a variant. The page tags the walk Dog-friendly. Roads (OSM on the board’s line): about 1.1 km of quiet asphalt lane (unclassified, 22%); the rest forest road. OSM sac_scale not set. No other ORMA walk on the line. Between 850 m and 960 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian del Gacc – Sentiero di Monte Piano – Monte Piano woods (Fornace, Altopiano di Piné)",
+      distance: 5.1,
+      elevation: 110,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Pian del Gacc, as APT Trento publishes it: 5.2 km with 110 m of climb, 1:30 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the free car park at Pian del Gacc (about 860 m), on the SP71 above Fornace, reached from Civezzano. Buses from Trento stop in Fornace, below the start.",
+        "sequence": "From Pian del Gacc follow the signs of the Sentiero di Monte Piano, a loop of about 5 km through the woods and meadows of Fornace and Civezzano. Along the way you pass the traces of the busy mining of the Middle Ages, with spoil heaps, lime kilns and canope (old mine tunnels), and 23 wooden sculptures of gnomes, woodland folk and figures from local legends, carved since 1996 by Nino Puleo and other local sculptors. The signs bring you round the loop back to Pian del Gacc.",
+        "switches": "The Sentiero di Monte Piano from Pian del Gacc, signed the whole way; round the loop through the woods and meadows past the gnome sculptures and the old mining sites; back to Pian del Gacc.",
+        "sources": [
+          {
+            "label": "APT Trento, Giro degli Gnomi (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/800161312",
+            "authority": "Azienda per il Turismo Trento, Monte Bondone, Altopiano di Piné e Valle di Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or forest road on the loop, or of one of the wooden gnome sculptures beside it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.2 km from The car park at Pian del Gacc above Fornace, as APT Trento on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Pian del Gacc above Fornace, the Sentiero di Monte Piano, signed as a loop through the woods and meadows past the gnome sculptures and back to Pian del Gacc, as APT Trento describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 2444665252, 3676106817).",
+        elevation: "Official: 5.2 km loop, 110 m up and 110 m down, 1:30 h, Facile, between 850 m and 960 m (APT Trento, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Trento, “Giro degli Gnomi” (Outdooractive tour 800161312, with figures, directions and line)",
+          "Comune di Fornace: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): ZSC IT3120089 Montepiano – Palù di Fornace on part of the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km of the loop follows quiet asphalt lanes: keep your dog on a short lead there","Old mine tunnels and pits (canope) lie by the path: keep your dog on the path and out of them"],
+      terrainType: "Forest roads and quiet lanes",
+      shadeDescription: "Mostly shaded in the woods of the Monte Piano; a few open stretches across the meadows and on the lanes.",
+      terrainDescription: "A family loop through the woods and meadows of the Monte Piano above Fornace, past the traces of the famous medieval silver and lead mining, with spoil heaps, lime kilns and old mine tunnels, and 23 wooden sculptures of gnomes, woodland folk and figures from local legends hidden along the way.",
+      waterDescription: "No spring is mapped on the loop (OSM). Carry water and a bowl for your dog.",
+      dogNotes: "The board marks this walk as dog-friendly. Keep your dog on a short lead on the lanes and on the path near the old mine tunnels.",
+      tips: "Park at Pian del Gacc above Fornace: a 5.2 km loop with 110 m of climb, 1 h 30 as the board lists it. A good walk with children, who can look out for the gnomes.",
+      sourceLinks: [
+        { label: "APT Trento, Giro degli Gnomi (Outdooractive)", url: "https://www.outdooractive.com/it/r/800161312" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.130669, lng: 11.20422, label: "The car park at Pian del Gacc above Fornace, the published start" },
+      desc: "A loop from Pian del Gacc above Fornace through the woods and meadows of the Monte Piano, past the traces of medieval mining and 23 wooden gnome sculptures: 5.2 km, 110 m of climb, 1 h 30."
+    },
+    'paneveggio-malga-juribello': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Fiemme Cembra on Outdooractive: “A Malga Juribello con gusto”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Primiero San Martino di Castrozza for the whole line (Nominatim, 7 points; no police or animal regulation with a dog rule online). Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): Parco Naturale Paneveggio Pale di San Martino (park plan Art. 54 c.2: dogs always on a lead; no zone bans dogs): lead line; ZSC IT3120168 Lagorai Orientale – Cima Bocche, ZSC IT3120178 Pale di San Martino and ZPS IT3120160 Lagorai on parts of the line (Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers). The page gives 4.9 km, 90 m up and 100 m down, 1:30 h, Facile, from the fourth hairpin of the road to the Passo Rolle to the malga and back the same way (its line already includes the return: measured 4.78 km, no doubling); ORMA uses the board’s figures (measured on the line: 113 m up and down, EU-DEM 25 m). The page’s “in mezz’ora circa” is the time of the way out to the malga, not a second time for the walk. Roads (OSM on the board’s line): the SS50 is only touched at the start, at the hairpin; the rest gravel road closed to traffic (track). OSM sac_scale not set. No other ORMA walk on the line. Between 1,762 m and 1,867 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo Rolle road (fourth hairpin) – Malga Juribello (Primiero San Martino di Castrozza, Paneveggio – Pale di San Martino nature park)",
+      distance: 4.8,
+      elevation: 90,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same gravel road, as APT Fiemme Cembra draws it: 4.9 km with 90 m of climb, 1:30 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the fourth hairpin of the SS50 road that climbs from Paneveggio and Bellamonte to the Passo Rolle (about 1,775 m), about two kilometres below the pass, where a gravel road closed to traffic leaves on the left. This is the main road over the pass: park off the carriageway and keep your dog on a short lead there.",
+        "sequence": "At the fourth hairpin take the gravel road on the left, closed to traffic. It runs first in the shade of the wood, then comes out onto the pasture of the Malga Juribello, above which rise the rugged walls of the Pale di San Martino. In about half an hour of easy walking you reach the malga, where you can eat dishes made with its own cheese, cakes and grappas. Come back the same way.",
+        "switches": "The gravel road closed to traffic from the fourth hairpin of the Passo Rolle road; through the wood and out onto the pasture; the Malga Juribello; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, A Malga Juribello con gusto (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/27349651",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the gravel road to the Malga Juribello, or of the malga with the Pale di San Martino behind it (in season, no snow)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from The fourth hairpin of the road from Paneveggio up to the Passo Rolle, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The gravel road closed to traffic from the fourth hairpin of the Passo Rolle road to the Malga Juribello, as APT Fiemme Cembra describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 4.9 km there and back, 90 m up and 100 m down, 1:30 h, Facile, between 1,762 m and 1,867 m (APT Fiemme Cembra, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “A Malga Juribello con gusto” (Outdooractive tour 27349651, with figures, directions and line)",
+          "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco, Norme di Attuazione, Art. 54 c. 2 (Giunta Provinciale di Trento, del. n. 29 of 22.1.2016): “i cani devono sempre essere tenuti al guinzaglio”; no zone of the park bans dogs",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): the Parco Naturale Paneveggio Pale di San Martino, the ZSC Lagorai Orientale – Cima Bocche and Pale di San Martino and the ZPS Lagorai on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "Comune di Primiero San Martino di Castrozza: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start is at a hairpin of the SS50, the main road over the Passo Rolle: keep your dog on a short lead there","Cows graze the Malga Juribello pasture in summer: keep your dog on a short lead near them"],
+      terrainType: "A gravel road closed to traffic",
+      shadeDescription: "Shaded in the wood for the first part; the pasture round the malga is open and sunny.",
+      terrainDescription: "More a high stroll than a hike: an easy gravel road in the heart of the Paneveggio – Pale di San Martino nature park, through the wood and out onto the clearing of the Malga Juribello, where the white rock of the Pale di San Martino, a Dolomites UNESCO site, stands out against the green of the wood and the pastures. The malga serves its own cheeses, home-made cakes and grappas.",
+      waterDescription: "The Malga Juribello serves food and drink in its season. Carry water for your dog on warm days.",
+      dogNotes: "The Paneveggio – Pale di San Martino park asks for dogs always on a lead: keep your dog on a lead for the whole walk, and on a short lead near the grazing cows.",
+      tips: "Start at the fourth hairpin of the Passo Rolle road: 4.9 km there and back with 90 m of climb, 1 h 30 as the board lists it. Go in summer, when the malga is open, and stay for lunch.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, A Malga Juribello con gusto (Outdooractive)", url: "https://www.outdooractive.com/it/r/27349651" },
+        { label: "Parco Naturale Paneveggio Pale di San Martino, Piano del Parco (Norme di Attuazione, Art. 54)", url: "https://www.parcopan.org/ente-parco/il-piano-del-parco/" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.300102, lng: 11.763563, label: "The fourth hairpin of the road from Paneveggio up to the Passo Rolle, the published start" },
+      desc: "An easy walk in the Paneveggio park from the Passo Rolle road along a gravel road closed to traffic to the Malga Juribello, under the walls of the Pale di San Martino, and back the same way: 4.9 km, 90 m of climb, 1 h 30."
+    },
+    'fiemme-tesero-tagliafuoco-cornon': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Fiemme Cembra on Outdooractive: “Alle spalle di Tesero e ai piedi del Cornon”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Tesero for nearly the whole line, Panchià at the far end (Nominatim, 7 points). Tesero (police regulation Art. 48 c.1: dogs on a lead and with a muzzle or another safety device in all public areas): lead-and-muzzle line; Panchià publishes no dog rule online. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): none on the line. The page gives 6.9 km, 130 m up and down, 2:00 h, Facile, out from Propian to Parti Venzan and back the same way (its line already includes the return: measured 6.92 km, no doubling); ORMA uses the board’s figures. The page’s note that the walk can be lengthened to the church of Panchià is an optional extension, not drawn. Roads (OSM on the board’s line): about 1.5 km of Via Propian (residential, 22%, counted both ways); the rest forest road (the Aronchel firebreak road, track grade 2). OSM sac_scale not set. Winter rules: the board lists it as a cleared winter walk (Percorso sgomberato) and suggests microspikes after fresh snow; no snowshoe mention on the page. No other ORMA walk on the line. Between 1,116 m and 1,173 m; season: the board lists it as a winter walk on a cleared path, and the page capture does not show its months: default November to April season for a prepared winter path with no months (owner, 4 December 2026); year-round as a winter walk that works without snow (page: walked “in tutte le stagioni”). No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Propian (Stava) – the firebreak road below the Monte Cornon – Parti Venzan (Tesero, Val di Fiemme)",
+      distance: 6.9,
+      elevation: 130,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same way, as APT Fiemme Cembra draws it: 6.9 km with 130 m of climb, 2:00 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Località Propian at Stava, above Tesero (about 1,155 m), the start APT Fiemme Cembra publishes. The ski bus between Tesero and Pampeago stops at Propian.",
+        "sequence": "From Propian walk out on the first stretch of asphalt between the houses. After the last houses the way runs on as a dirt road into meadows and pastures dotted with sparse trees: this is the “tagliafuoco”, the firebreak forest road that cuts across the mountain so that fire engines can get through. It goes along with gentle descents, a few level stretches and the odd short climb, with views of the houses and bell towers of Tesero, the walls of the Monte Cornon above and the white peaks of the Lagorai; a bench halfway invites a rest. At Località Parti Venzan turn round and come back the same way.",
+        "switches": "Via Propian between the houses; the firebreak forest road below the Monte Cornon; to Località Parti Venzan; back the same way.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Alle spalle di Tesero e ai piedi del Cornon (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/55295921",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the firebreak road above Tesero, or of the bench halfway with the view of Tesero and the Lagorai): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.9 km from Località Propian at Stava, above Tesero, as APT Fiemme Cembra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Via Propian and the firebreak forest road below the Monte Cornon from Propian at Stava to Località Parti Venzan, as APT Fiemme Cembra describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.9 (OSM nodes 11510757569).",
+        elevation: "Official: 6.9 km there and back, 130 m up and 130 m down, 2:00 h, Facile, between 1,116 m and 1,173 m (APT Fiemme Cembra, Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Alle spalle di Tesero e ai piedi del Cornon” (Outdooractive tour 55295921, with figures, directions and line)",
+          "Comune di Tesero, Regolamento di Polizia Urbana, Art. 48 c.1: dogs may enter all public areas and areas open to the public on a lead and with a muzzle or another suitable safety device; Art. 48 c.2: no dogs in children’s play areas, schools or places of worship",
+          "Comune di Panchià: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): none on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first and last stretch follows Via Propian between the houses of Stava: keep your dog on a short lead there","The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather"],
+      terrainType: "A quiet village lane and a forest road",
+      shadeDescription: "Mostly open and sunny across the meadows and sparse woods; this sunny side is what makes it pleasant in winter.",
+      terrainDescription: "A classic walk that Tesero’s people take in every season: a sunny, panoramic forest road just behind the village but deep in the quiet of nature, across meadows and pastures dotted with trees below the Monte Cornon, with views of Tesero’s houses and bell towers and of the white peaks of the Lagorai.",
+      waterDescription: "No spring is mapped on the forest road (OSM). Carry water for your dog, also in winter.",
+      dogNotes: "Tesero’s police regulation (Art. 48) asks for dogs on a lead and with a muzzle or another safety device in all public areas: keep your dog on a lead and carry and use a muzzle.",
+      tips: "Start at Propian above Tesero: 6.9 km there and back with 130 m of climb, 2 h as the board lists it. Sunny all winter; carry microspikes after fresh snow.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Alle spalle di Tesero e ai piedi del Cornon (Outdooractive)", url: "https://www.outdooractive.com/it/r/55295921" },
+        { label: "Comune di Tesero, Regolamento di Polizia Urbana (dogs: Art. 48)", url: "https://www.comune.tesero.tn.it/content/download/669/10372/2/Regolamento%2Bdi%2BPolizia%2BUrbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.306579, lng: 11.505049, label: "Località Propian at Stava, above Tesero, the published start" },
+      desc: "A sunny walk from Propian above Tesero along the firebreak forest road below the Monte Cornon, with views of Tesero and the Lagorai, and back the same way: 6.9 km, 130 m of climb, 2 h."
+    },
+    'fiemme-dossi-bassi-bellamonte': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Fiemme Cembra on Outdooractive: “Dossi Bassi Bellamonte”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Predazzo for the whole line (Nominatim, 7 points; police regulation Art. 38 c.1: dogs always on a lead in public places and places open to the public): lead line. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): no park or Natura 2000 site; the Riserva locale Bagno dell’Orso on part of the line (local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own). The page gives a loop of 2.4 km, 30 m up and 35 m down, 0:50 h, Facile, from the playground at Bellamonte; ORMA uses the board’s figures (measured on the board’s line: 2.31 km). Shape: a lollipop, as the board’s own line goes (“incrociate il sentiero di partenza. Proseguendo in senso opposto rispetto all’andata, rientrate”): the path between the playground and the junction is walked out and back. Roads (OSM on the board’s line): only a few metres of Via Cece at the start; the rest forest path. OSM sac_scale not set. Winter rules: the board lists it as a cleared winter walk (Percorso sgomberato) and suggests microspikes after fresh snow; no snowshoe mention on the page. No other ORMA walk on the line. Between 1,351 m and 1,379 m; season: the board lists it as a winter walk on a cleared path, and the page capture does not show its months: default November to April season for a prepared winter path with no months (owner, 4 December 2026); year-round as a winter walk that works without snow (the page describes the loop’s summer sensory path). No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bellamonte (playground) – Dossi Bassi path – Belvedere Andreola (Predazzo, Val di Fiemme)",
+      distance: 2.3,
+      elevation: 30,
+      hours: '0.83',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the playground at Bellamonte, as APT Fiemme Cembra publishes it, with the first stretch of path walked out and back: 2.4 km with 30 m of climb, 0:50 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the playground in Bellamonte (about 1,350 m), the start APT Fiemme Cembra publishes. Bellamonte is reached by ski bus from Cavalese and Predazzo.",
+        "sequence": "From the playground take the path signed Dossi Bassi, to the left of the tennis court. It drops a little into the wood and turns right, where under tall spruces you meet the sensory path, walked barefoot in summer over earth, needles, stones and bark; in winter go past it, following the signs on the trees, along a level path through the quiet wood to the Belvedere Andreola, a natural terrace with a fine view of the Pale di San Martino and the Travignolo valley. Further on ignore the sign for Zaluna and keep on the path until you see the fence of a private hut: turn right and follow the fence through a thin, in places boggy wood, with the campsite glimpsed through the trees on your left. Just before a beehive the path turns right and drops slightly to meet the path you came in on: follow it back the other way to the start.",
+        "switches": "The Dossi Bassi path from the playground, left of the tennis court; right past the sensory path; level through the wood to the Belvedere Andreola; straight on past the Zaluna sign; right along the fence of a private hut; right before the beehive onto the path you came in on; back to the playground.",
+        "sources": [
+          {
+            "label": "APT Fiemme Cembra, Dossi Bassi Bellamonte (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/54966472",
+            "authority": "APT Fiemme Cembra",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Dossi Bassi path in the wood, or of the view from the Belvedere Andreola): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.4 km from The playground at Bellamonte, as APT Fiemme Cembra on Outdooractive publishes it; the stored line is drawn on 7 OSM ways along the published line, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The Dossi Bassi path from the playground at Bellamonte to the Belvedere Andreola and round, signed on the trees, as APT Fiemme Cembra describes it.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 11123872059).",
+        elevation: "Official: 2.4 km loop, 30 m up and 35 m down, 0:50 h, Facile, between 1,351 m and 1,379 m (APT Fiemme Cembra, Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Fiemme Cembra, “Dossi Bassi Bellamonte” (Outdooractive tour 54966472, with figures, directions and line)",
+          "Comune di Predazzo, Regolamento di Polizia Urbana (in force 12 December 2017), Art. 38 c.1: dogs always on a lead in public places and places open to the public",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): no park or Natura 2000 site; the Riserva locale Bagno dell’Orso on part of the line, and local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather","A stretch along the fence of a private hut runs through a thin wood that is boggy in places: keep your dog on the path"],
+      terrainType: "A forest path",
+      shadeDescription: "Shaded almost all the way under the spruces; open at the Belvedere Andreola.",
+      terrainDescription: "A quiet stroll in the snowy wood above Bellamonte, where the only sound is the snow creaking under your boots and the air smells of fir needles: past the summer sensory path to the Belvedere Andreola, a natural terrace facing the great walls of the Pale di San Martino and the Travignolo valley.",
+      waterDescription: "No spring is mapped on the loop (OSM); the pizzeria Terrazza Lagorai in Bellamonte serves food and drink. Carry water for your dog.",
+      dogNotes: "Predazzo asks for dogs always on a lead in public places and places open to the public: keep your dog on a lead.",
+      tips: "Start at the playground in Bellamonte: a 2.4 km loop with 30 m of climb, 50 minutes as the board lists it. A short winter stroll; carry microspikes after fresh snow.",
+      sourceLinks: [
+        { label: "APT Fiemme Cembra, Dossi Bassi Bellamonte (Outdooractive)", url: "https://www.outdooractive.com/it/r/54966472" },
+        { label: "Comune di Predazzo, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://www.comune.predazzo.tn.it/content/download/9669/118301/file/Regolamento_in_vigore_dal_12_12_2017.pdf" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.56, note: "the path from the playground into the wood is walked out and back, as the board draws it" },
+        { from: 1.76, to: 2.31, note: "the same path back to the playground" }
+      ],
+      startPoint: { lat: 46.310653, lng: 11.661233, label: "The playground at Bellamonte, the published start" },
+      desc: "A short loop from Bellamonte through the quiet spruce wood on the Dossi Bassi path to the Belvedere Andreola, facing the Pale di San Martino: 2.4 km, 30 m of climb, 50 minutes."
+    },
+    'primiero-abeti-giganti-giro-breve': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT San Martino di Castrozza, Primiero e Vanoi on Outdooractive: “Sentiero degli abeti giganti - giro breve”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Mezzano for the whole line (Nominatim, 7 points; no police or animal regulation with a dog rule online): national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): ZSC and ZPS IT3120126 Val Noana on the line (Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers); no park or reserve. The page gives a loop of 2.8 km, 65 m up and down, 2:00 h, Facile, from the Casina Forestale di Valpiana; ORMA uses the board’s figures (measured on the board’s line: 2.80 km). The page tags the walk Dog-friendly. Roads (OSM on the board’s line): none; forest path and forest roads. OSM sac_scale: about 1.4 km of the Sentiero degli Abeti Giganti mountain_hiking (T2): caution line. No other ORMA walk on the line. Between 1,112 m and 1,172 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casina Forestale di Valpiana – Sentiero degli Abeti Giganti – Baracca del Pian Signor (Mezzano, Val Noana)",
+      distance: 2.8,
+      elevation: 65,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Casina Forestale di Valpiana, as APT San Martino di Castrozza, Primiero e Vanoi publishes it: 2.8 km with 65 m of climb, 2:00 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park of the Casina Forestale di Valpiana (about 1,135 m) in the Val Noana: from the Imer industrial area follow the SP221 of the Val Noana for about six kilometres, turn right at a junction by a wayside shrine and climb on the asphalt road to the Casina. A wooden sculpture of a woodsman holding an open umbrella marks the start.",
+        "sequence": "From the Casina Forestale follow the signs of the Sentiero degli Abeti Giganti, short loop (anello breve). The path climbs gently on the right to a clearing full of spruces, then drops slightly before the climb to the foot of an ancient monumental yew. From there it goes down again to the Baracca del Pian Signor and back to the start.",
+        "switches": "The Sentiero degli Abeti Giganti, short loop, from the Casina Forestale di Valpiana; up on the right to the clearing of spruces; down and up to the monumental yew; down to the Baracca del Pian Signor; back to the Casina.",
+        "sources": [
+          {
+            "label": "APT San Martino di Castrozza, Primiero e Vanoi, Sentiero degli abeti giganti - giro breve (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/29624367",
+            "authority": "APT San Martino di Castrozza, Primiero e Vanoi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop, or of one of the giant firs or the monumental yew beside it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.8 km from The Casina Forestale di Valpiana in the Val Noana, as APT San Martino di Castrozza, Primiero e Vanoi on Outdooractive publishes it; the stored line is drawn on 10 OSM ways along the published line, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Casina Forestale di Valpiana in the Val Noana, the Sentiero degli Abeti Giganti, short loop (anello breve), up to the monumental yew, down to the Baracca del Pian Signor and back, as APT San Martino di Castrozza, Primiero e Vanoi describes it.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.7 (OSM nodes 4362813368).",
+        elevation: "Official: 2.8 km loop, 65 m up and 65 m down, 2:00 h, Facile, between 1,112 m and 1,172 m (APT San Martino di Castrozza, Primiero e Vanoi, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT San Martino di Castrozza, Primiero e Vanoi, “Sentiero degli abeti giganti - giro breve” (Outdooractive tour 29624367, with figures, directions and line)",
+          "Comune di Mezzano: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): ZSC and ZPS IT3120126 Val Noana on the line; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km of the loop is a mountain path (T2) with roots and short steep bits: watch your footing and keep your dog close"],
+      terrainType: "Forest path and forest roads",
+      shadeDescription: "Shaded almost all the way under the giant firs; a few clearings with views.",
+      terrainDescription: "A wild and magical forest in the Val Noana, where spruces, silver firs, beeches and yews have stood for centuries, some so tall they seem to touch the sky. The short loop steps quietly into the heart of the wood, past a clearing of giant spruces and an ancient monumental yew, with glimpses of the Dolomites from the clearings.",
+      waterDescription: "There is no drinking water and nowhere to eat along the path, the board says: carry water for you and your dog.",
+      dogNotes: "The board marks this walk as dog-friendly. Keep your dog close on the mountain path and in the Val Noana Natura 2000 site.",
+      tips: "Park at the Casina Forestale di Valpiana in the Val Noana: a 2.8 km loop with 65 m of climb, 2 h as the board lists it. Wear walking shoes and bring water and insect repellent in summer; not for pushchairs.",
+      sourceLinks: [
+        { label: "APT San Martino di Castrozza, Primiero e Vanoi, Sentiero degli abeti giganti - giro breve (Outdooractive)", url: "https://www.outdooractive.com/it/r/29624367" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.133093, lng: 11.844538, label: "The Casina Forestale di Valpiana in the Val Noana, the published start" },
+      desc: "A short loop through a wild forest of centuries-old firs, beeches and yews in the Val Noana above Mezzano, past a clearing of giant spruces and a monumental yew: 2.8 km, 65 m of climb, 2 h."
+    },
+    'eggental-malga-costa-winter': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Eggental – Val d’Ega on Outdooractive: “Passeggiata invernale alla Malga Costa”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Coordinator settlement of 15 December 2026: an unanswered visitor question about snowshoes on the page is not the page’s own equipment list or advice; the page itself does not mention snowshoes. Commune: Deutschnofen / Nova Ponente for the whole line (Nominatim, 7 points; dog regulation 2010, Art. 4 and 8: lead of at most 1.5 m in built-up areas and places open to the public, muzzle carried, no dogs on farmed land): lead line. Protected areas (OpenStreetMap protected areas, 16 Dec 2026): none on the line; the Hermermösl biotope lies about 50 m off it. The page gives 8.4 km, 474 m up and 469 m down, 2:40 h, Media, out on path 9 to the Malga Costa and back the same way (its line already includes the return: measured 8.34 km, no doubling); ORMA uses the board’s figures. Roads (OSM on the board’s line): none; gravel and concrete forest road (track grade 2) and a short path at the hut. OSM sac_scale not set. Winter rules: the board lists it as a winter walk; the page has no snowshoe mention. No other ORMA walk on the line. Between 1,267 m and 1,741 m; season: the board lists it as a winter walk on a cleared path, and the page capture does not show its months: default November to April season for a prepared winter path with no months (owner, 4 December 2026); winter-only (no summer page on record). No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Deutschnofen (below the Ganischgerhof) – path 9 – Malga Costa / Liegalm (Deutschnofen / Nova Ponente)",
+      distance: 8.3,
+      elevation: 474,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "There and back on the same path, as Eggental – Val d’Ega draws it: 8.4 km with 474 m of climb, 2:40 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start below the Hotel Ganischgerhof on the edge of Deutschnofen (Nova Ponente, about 1,270 m), where there is a small car park. Bus 181 from Bolzano stops at Nova Ponente, Ganischgerhof (lines 180, 182 and 184 connect from the rest of the valley).",
+        "sequence": "From the car park follow the well waymarked path 9, a forest road that winds gently up through snowy woods and open clearings above Deutschnofen. After about an hour and a half of walking you reach the quiet, welcoming Malga Costa (Liegalm), a good place for a rest in the heart of nature. Come back the same way.",
+        "switches": "Path 9 from below the Ganischgerhof; up the forest road through the woods and clearings; the Malga Costa (Liegalm); back the same way.",
+        "sources": [
+          {
+            "label": "Eggental – Val d’Ega, Passeggiata invernale alla Malga Costa (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/55664598",
+            "authority": "Eggental Tourismus – Val d’Ega Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the forest road on path 9 between Deutschnofen and the Malga Costa, or of the Malga Costa (Liegalm), taken in winter if possible): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 8.4 km from The small car park below the Hotel Ganischgerhof in Deutschnofen (Nova Ponente), as Eggental – Val d’Ega on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Path 9 from below the Hotel Ganischgerhof in Deutschnofen up to the Malga Costa (Liegalm), as Eggental – Val d’Ega describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 8.4 km there and back, 474 m up and 469 m down, 2:40 h, Media, between 1,267 m and 1,741 m (Eggental – Val d’Ega, Outdooractive, winter tour)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Eggental – Val d’Ega, “Passeggiata invernale alla Malga Costa” (Outdooractive tour 55664598, with figures, directions and line)",
+          "Gemeinde Deutschnofen / Comune di Nova Ponente, Verordnung über die Haltung und Führung von Hunden (Ratsbeschluss Nr. 6, 01.02.2010), Art. 4: a lead of at most 1.5 m in built-up areas and places open to the public, and a muzzle carried; Art. 8: no dogs in cemeteries, playgrounds, kindergarten and primary-school yards, or on farmed land such as meadows and fields",
+          "OpenStreetMap protected areas (16 Dec 2026): no park, reserve or biotope on the line; the Hermermösl biotope lies about 50 m off it",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Icy patches on the forest road after a frost: wear good winter boots","Forestry vehicles may use the forest road: keep your dog close and step aside when one comes","Deutschnofen keeps dogs off farmed meadows: keep your dog on the path at the clearings"],
+      terrainType: "A forest road",
+      shadeDescription: "Mostly in the wood, with a few open clearings on the way up.",
+      terrainDescription: "An authentic winter walk for lovers of peace and unspoilt nature: from the edge of Deutschnofen through snowy woods and silent clearings, in a fairy-tale landscape where the snow muffles every step, up to the idyllic Malga Costa (Liegalm), a cosy place for a rest in the alpine quiet.",
+      waterDescription: "No spring is mapped on the forest road (OSM). Carry water for your dog, also in winter.",
+      dogNotes: "Deutschnofen asks for a lead of at most 1.5 m in the village and places open to the public, with a muzzle carried, and keeps dogs off farmed meadows: keep your dog on a lead and on the path.",
+      tips: "Park below the Hotel Ganischgerhof in Deutschnofen, or come by bus 181: 8.4 km there and back with 474 m of climb, 2 h 40 as the board lists it. Wear good winter boots.",
+      sourceLinks: [
+        { label: "Eggental – Val d’Ega, Passeggiata invernale alla Malga Costa (Outdooractive)", url: "https://www.outdooractive.com/it/r/55664598" },
+        { label: "Gemeinde Deutschnofen, dog regulation (2010)", url: "https://www.gemeinde.deutschnofen.bz.it/system/web/GetDocument.ashx?fileId=1001871" },
+        { label: "OpenStreetMap protected areas (boundary=protected_area, leisure=nature_reserve), read 16 Dec 2026", url: "https://www.openstreetmap.org/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.389337, lng: 11.465764, label: "The small car park below the Hotel Ganischgerhof in Deutschnofen (Nova Ponente), the published start" },
+      desc: "A winter walk from Deutschnofen on forest road 9 through snowy woods and clearings to the Malga Costa (Liegalm), and back the same way: 8.4 km, 474 m of climb, 2 h 40."
+    },
+    'primiero-navoi-oltra-madonna-del-sass': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT San Martino di Castrozza, Primiero e Vanoi on Outdooractive: “Navoi – Pinè – Oltra – Madonna Del Sass – Osne”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Primiero San Martino di Castrozza and Mezzano (Nominatim, 7 points); neither publishes a police or animal regulation with a dog rule online: national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): no park or Natura 2000 site; the Riserva locale Val di Castel on part of the line by Oltra (local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own). The page gives a loop of 7.2 km, 380 m up and down, 2:30 h, Facile, from Via Navoi; ORMA uses the board’s figures (measured on the board’s line: 7.22 km). The page calls it a fine walk with your dog. Roads (OSM on the board’s line): no tertiary or bigger road; quiet lanes about 2.9 km (Via Boiola, Via Navoi, Via Caltene, Via delle Fonti, the Strada delle Osne and a service lane, residential, unclassified and service, about 40%, under the half); the rest woodland path (the Pinedi path, about 2.5 km) and the gravel cycle path by the Madonna del Sass. OSM sac_scale not set. The board’s Ormanico loop (row 430) shares none of the line. No other ORMA walk on the line (31% of the live La Guana walk lies on it, under the limits). Between 655 m and 1,020 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 98% and 98%.
+      area: "Transacqua (Via Navoi) – Via Boiola – Pinedi – Oltra – Madonna del Sass – Osne (Primiero San Martino di Castrozza and Mezzano)",
+      distance: 7.2,
+      elevation: 380,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Via Navoi in Transacqua, as APT San Martino di Castrozza, Primiero e Vanoi publishes it: 7.2 km with 380 m of climb, 2:30 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in Via Navoi, below the El Mondin restaurant, on the edge of Transacqua (about 745 m), the start APT San Martino di Castrozza, Primiero e Vanoi publishes. There is parking in several places in Transacqua.",
+        "sequence": "From the start follow Via Navoi past the hamlet of Navoi into Transacqua. At the junction with Via Caltene take the paved road and climb, then follow Via Boiola for at least 1 km, past the hamlet of Mason, to the sign for the Pinedi path. Follow the signs for Oltra along the path: past the Pinè you easily reach the hamlet of Oltra, where you can see the Val di Castel biotope. The way back runs on a path through the woods above the cycle path, past the wayside chapel of the Madonna del Sass (or dei Piai); the last part opens onto the meadows of Osne, with a fine view of the Pale di San Martino. A few steps more bring you to the end, by Via delle Fonti below the El Mondin.",
+        "switches": "Via Navoi into Transacqua; the paved road at Via Caltene and Via Boiola past Mason; the Pinedi path, signed for Oltra; Oltra by the Val di Castel; the woodland path above the cycle path past the Madonna del Sass; the meadows of Osne; Via delle Fonti back to the start.",
+        "sources": [
+          {
+            "label": "APT San Martino di Castrozza, Primiero e Vanoi, Navoi – Pinè – Oltra – Madonna Del Sass – Osne (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/38161270",
+            "authority": "APT San Martino di Castrozza, Primiero e Vanoi",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop, the Madonna del Sass chapel or the meadows of Osne with the Pale di San Martino): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from Via Navoi below the El Mondin restaurant in Transacqua, as APT San Martino di Castrozza, Primiero e Vanoi on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 7.2 km, with 98% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "Via Navoi and Via Boiola from Transacqua to the Pinedi path, the path to Oltra, and the woodland path past the Madonna del Sass and Osne back to Transacqua, as APT San Martino di Castrozza, Primiero e Vanoi describes them.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 0.7 (OSM nodes 13957421401, 1358269065).",
+        elevation: "Official: 7.2 km loop, 380 m up and 380 m down, 2:30 h, Facile, between 655 m and 1,020 m (APT San Martino di Castrozza, Primiero e Vanoi, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT San Martino di Castrozza, Primiero e Vanoi, “Navoi – Pinè – Oltra – Madonna Del Sass – Osne” (Outdooractive tour 38161270, with figures, directions and line)",
+          "Comune di Primiero San Martino di Castrozza (and Mezzano): no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): no park or Natura 2000 site; the Riserva locale Val di Castel on part of the line, and local reserves (riserve locali, L.P. 11/2007) publish no dog rule of their own",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first stretch climbs on the lanes of Transacqua, Mason and Via Boiola: keep your dog on a short lead there","The board warns that in winter the path can be very icy in the shady, damp parts of the wood, and that roots, stones and mud are common","The way back runs beside the cycle path: keep your dog close where bikes pass"],
+      terrainType: "Quiet lanes, woodland paths and a gravel cycle path",
+      shadeDescription: "Open and sunny on the first climb on the lanes; shaded on the woodland paths; open again over the meadows of Osne. The board suggests the afternoon for the sun.",
+      terrainDescription: "A fine loop that reaches Mezzano from Transacqua by an unusual series of paths: after a steep first climb, a beautiful, easy walk through unspoilt woods past the Val di Castel biotope at Oltra and the wayside chapel of the Madonna del Sass, ending on the meadows of Osne, with the old dovecote tower and a superb view of the Pale di San Martino.",
+      waterDescription: "No spring is mapped on the loop (OSM); Transacqua and Mezzano have restaurants and cafés. Carry water for your dog on the climb.",
+      dogNotes: "Keep your dog on a short lead on the lanes in Transacqua and Mason and close beside the cycle path; the board calls this a fine walk to take with your dog.",
+      tips: "Start in Via Navoi in Transacqua: a 7.2 km loop with 380 m of climb, 2 h 30 as the board lists it. The first climb is the hardest part; go in the afternoon for the best sun.",
+      sourceLinks: [
+        { label: "APT San Martino di Castrozza, Primiero e Vanoi, Navoi – Pinè – Oltra – Madonna Del Sass – Osne (Outdooractive)", url: "https://www.outdooractive.com/it/r/38161270" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.167724, lng: 11.826845, label: "Via Navoi below the El Mondin restaurant in Transacqua, the published start" },
+      desc: "A loop from Transacqua up to the Pinedi path and through the woods to Oltra, back past the Madonna del Sass chapel and over the meadows of Osne facing the Pale di San Martino: 7.2 km, 380 m of climb, 2 h 30."
+    },
+    'valsugana-calceranica-100-scalini': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - 100 scalini”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Calceranica al Lago for the whole line (Nominatim, 7 points; dog regulation DCC 44/2015 as amended 2025, Art. 9 c.2 a: a lead of at most 1.50 m in urban areas and places open to the public; Art. 10: large dogs always on a lead): lead line. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): none on the line. The page gives a loop of 1.8 km, 119 m up and 120 m down, 1:00 h, Facile, from the town hall square; ORMA uses the board’s figures (measured on the board’s line: 1.73 km). Shape: a lollipop, as the board’s own line goes: the lane between the square and the foot of the path is walked out and back (about 15% of the line). The page gives a description and a line but no turn-by-turn directions: the directions are written from the line and its named paths (Sentiero dei 100 scalini, Passeggiata Mulét, Passeggiata le Laite, all mapped and signed). Roads (OSM on the board’s line): about 80 m of Via Don Enrico Angeli (residential) and about 530 m of its concrete continuation (track grade 1), counted as lanes (about 35%, under the half); the rest path and stone steps (the 100 scalini path is foot-only, access=no for vehicles). OSM sac_scale: hiking (T1) at most. It leaves the village within 150 m and climbs into the wooded terraces: within the nature rule. No other ORMA walk on the line. Between 465 m and 585 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 95% and 95%.
+      area: "Calceranica al Lago (Piazza Municipio) – Sentiero dei 100 scalini – Passeggiata Mulét – Passeggiata le Laite (Calceranica al Lago, Valsugana)",
+      distance: 1.7,
+      elevation: 119,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Piazza Municipio in Calceranica al Lago, as APT Valsugana e Lagorai publishes it, with the lane from the square walked out and back: 1.8 km with 119 m of climb, 1:00 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at Piazza Municipio, the town hall square in the centre of Calceranica al Lago (about 465 m), the start APT Valsugana e Lagorai publishes; park in the village centre. Trains on the Valsugana line stop at Calceranica.",
+        "sequence": "From the square walk up Via Don Enrico Angeli out of the village, where the lane turns to concrete between the last houses and the terraces. Take the Sentiero dei 100 scalini, the old miners’ path of the Calceranica mining park, which climbs on restored stone steps between dry-stone walls through the wooded terraces of the Mandola valley, leaving the commune of Calceranica after about 150 m and climbing on towards the Vigolana plateau. At the top bear onto the Passeggiata Mulét, which runs along the slope above the Lake of Caldonazzo, then come down by the Passeggiata le Laite to Via Don Enrico Angeli and back to the square.",
+        "switches": "Via Don Enrico Angeli from the square; the Sentiero dei 100 scalini up the stone steps; the Passeggiata Mulét along the slope; down the Passeggiata le Laite; Via Don Enrico Angeli back to the square.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - 100 scalini (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/27009779",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the stone steps of the 100 scalini path, or of the Passeggiata Mulét above Calceranica): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.8 km from Piazza Municipio in Calceranica al Lago, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 1.7 km, with 95% of the published line within 25 m of it and 95% of it within 25 m of the published line.",
+        routeNumbers: "From Piazza Municipio in Calceranica al Lago up the Sentiero dei 100 scalini, along the Passeggiata Mulét and down the Passeggiata le Laite back to the square, as APT Valsugana e Lagorai draws the loop.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1, km 0.1, km 1.3, km 1.4 (OSM nodes 2412293175, 12883533505, 662487019, 2412293127).",
+        elevation: "Official: 1.8 km loop, 119 m up and 120 m down, 1:00 h, Facile, between 465 m and 585 m (APT Valsugana e Lagorai, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - 100 scalini” (Outdooractive tour 27009779, with figures, directions and line)",
+          "Comune di Calceranica al Lago, Regolamento per la detenzione, possesso, conduzione e circolazione dei cani (DCC 44 of 30 November 2015, amended by DCC 23 of 3 July 2025), Art. 9 c.2 a: a lead of at most 1.50 m in urban areas and places open to the public; Art. 10: large dogs always on a lead",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): none on the line",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The start and the end are on the lanes of Calceranica: keep your dog on a short lead there","The stone steps can be slippery when wet or covered in leaves: take them slowly"],
+      terrainType: "Stone steps, woodland paths and a short lane",
+      shadeDescription: "Partly shaded on the wooded terraces; the lane in the village is open.",
+      terrainDescription: "A short, characterful walk on the old miners’ path of the Calceranica mining park, where pyrite was dug from ancient times: a hundred restored stone steps and dry-stone walls climb through the wooded terraces of the Mandola valley, linking the shore of the Lake of Caldonazzo with the mountain above, with views over the lake from the Passeggiata Mulét.",
+      waterDescription: "No spring is mapped on the loop (OSM); Calceranica has cafés and fountains in the centre. Carry water for your dog on warm days.",
+      dogNotes: "Calceranica al Lago asks for a lead of at most 1.5 m in the village and places open to the public, and large dogs always on a lead: keep your dog on a lead.",
+      tips: "Start at Piazza Municipio in Calceranica al Lago: a 1.8 km loop with 119 m of climb, 1 h as the board lists it. A short walk that pairs well with a stroll by the lake.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - 100 scalini (Outdooractive)", url: "https://www.outdooractive.com/it/r/27009779" },
+        { label: "Comune di Calceranica al Lago, Regolamento cani 2025 (PDF), Art. 9–10", url: "https://www.comune.calceranica.tn.it/content/download/502/8178/6/Regolamento+detenzione%2C+possesso%2C+conduzione+e+circolazione+cani+aggiornato+03.07.2025.pdf" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.13, note: "the lane from the town hall square to the foot of the path is walked out and back, as the board draws it" },
+        { from: 1.59, to: 1.73, note: "the same lane back to the square" }
+      ],
+      startPoint: { lat: 46.002795, lng: 11.240885, label: "Piazza Municipio in Calceranica al Lago, the published start" },
+      desc: "A short loop from Calceranica al Lago up the hundred stone steps of the old miners’ path, along the Passeggiata Mulét above the Lake of Caldonazzo and back down: 1.8 km, 119 m of climb, 1 h."
+    },
+    'valsugana-laghetto-delle-prese': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // APT Valsugana e Lagorai on Outdooractive: “Passeggiata - Laghetto delle Prese, lo smeraldo del Lagorai”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Roncegno Terme for the whole line (Nominatim, 7 points; dog regulation DCC 33/2008, Art. 2 c.1 and Art. 5: dogs on a lead only in the public areas of built-up areas). Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): none on the line. The page gives a loop of 3.8 km, 216 m up and down, 1:25 h, Facile, from the Pozze car park; ORMA uses the board’s figures (measured on the board’s line: 3.83 km). Roads (OSM on the board’s line): no tertiary or bigger road; the mountain road from the Pozze (unclassified) about 1.9 km, of which about 1.1 km asphalt (28%) and the rest gravel or compacted, so the asphalt lanes stay under the half; the rest path 372B, forest road and path. OSM sac_scale: hiking (T1) at most. No other ORMA walk on the line. Between 1,429 m and 1,645 m; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 99% and 95%.
+      area: "Pozze di Roncegno – path 372B – Laghetto delle Prese – Agritur Rincher (Roncegno Terme, Lagorai)",
+      distance: 3.8,
+      elevation: 216,
+      hours: '1.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Pozze above Roncegno, as APT Valsugana e Lagorai publishes it: 3.8 km with 216 m of climb, 1:25 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the car park of the Le Pozze restaurant at Località Pozze (about 1,430 m), above Roncegno Terme, the start APT Valsugana e Lagorai publishes. There is no public transport to the start.",
+        "sequence": "From the car park take path 372B, which climbs north on a white road through the meadows towards the Rifugio Serot. Where it meets the asphalt road, pick up the path that leads to the Laghetto delle Prese, a little alpine lake of rare beauty, the emerald of the Lagorai; from the belvedere there is a fine view. For the way back, a forest road runs just above the lake: follow it down past the old Agritur Rincher until it joins the asphalt road, which takes you back to the start.",
+        "switches": "Path 372B from the Pozze car park, north through the meadows; at the asphalt road the path to the Laghetto delle Prese; the forest road above the lake down past the old Agritur Rincher; the asphalt road back to the Pozze.",
+        "sources": [
+          {
+            "label": "APT Valsugana e Lagorai, Passeggiata - Laghetto delle Prese, lo smeraldo del Lagorai (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/17105500",
+            "authority": "APT Valsugana e Lagorai",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the Laghetto delle Prese, or of the path to it from the Pozze): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.8 km from The car park of the Le Pozze restaurant at Pozze above Roncegno Terme, as APT Valsugana e Lagorai on Outdooractive publishes it; the stored line is drawn on 13 OSM ways along the published line, 3.8 km, with 99% of the published line within 25 m of it and 95% of it within 25 m of the published line.",
+        routeNumbers: "Path 372B from the Pozze towards the Rifugio Serot, the path to the Laghetto delle Prese, and the forest road and mountain road back past the old Agritur Rincher, as APT Valsugana e Lagorai describes them.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 3.8 km loop, 216 m up and 216 m down, 1:25 h, Facile, between 1,429 m and 1,645 m (APT Valsugana e Lagorai, Outdooractive)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "APT Valsugana e Lagorai, “Passeggiata - Laghetto delle Prese, lo smeraldo del Lagorai” (Outdooractive tour 17105500, with figures, directions and line)",
+          "Comune di Roncegno Terme, Regolamento concernente la detenzione di cani (DCC 33 of 15 October 2008), Art. 2 c.1 and Art. 5: dogs on a lead only in the public areas of built-up areas",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): none on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 40,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km of the way back follows the asphalt mountain road to the Pozze: keep your dog on a short lead there","Cows may graze the meadows round the Pozze in summer: keep your dog on a short lead near them"],
+      terrainType: "Meadow paths, a forest road and a quiet mountain road",
+      shadeDescription: "Open across the meadows and by the lake; some shade on the forest road on the way down.",
+      terrainDescription: "A very easy walk in the Lagorai above Roncegno Terme to discover the Laghetto delle Prese, a small alpine lake of rare beauty, the emerald of the Lagorai, set among meadows and woods below the Rifugio Serot, with a belvedere over the valley.",
+      waterDescription: "Your dog can drink at the Laghetto delle Prese; the Le Pozze restaurant at the start serves food and drink. Carry water on warm days.",
+      dogNotes: "Keep your dog on a short lead on the mountain road and near grazing cows; Roncegno Terme asks for a lead only in the public areas of built-up areas.",
+      tips: "Park at the Pozze above Roncegno Terme: a 3.8 km loop with 216 m of climb, 1 h 25 as the board lists it. Bring binoculars for the view from the belvedere.",
+      sourceLinks: [
+        { label: "APT Valsugana e Lagorai, Passeggiata - Laghetto delle Prese, lo smeraldo del Lagorai (Outdooractive)", url: "https://www.outdooractive.com/it/r/17105500" },
+        { label: "Comune di Roncegno Terme, Regolamento concernente la detenzione di cani (PDF)", url: "https://www.comune.roncegnoterme.tn.it/content/download/535/8589/2/Regolamento%2Bconcernente%2Bla%2Bdetenzione%2Bdi%2Bcani%2Bnel%2BComune%2Bdi%2BRoncegno%2BTerme.pdf" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.068726, lng: 11.380641, label: "The car park of the Le Pozze restaurant at Pozze above Roncegno Terme, the published start" },
+      desc: "A short loop from the Pozze above Roncegno up through the meadows to the little emerald Laghetto delle Prese and back down by forest road: 3.8 km, 216 m of climb, 1 h 25."
+    },
+    'monferrato-dal-po-tappa-1b': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // VisitPiemonte on Outdooractive: “Dal Po al Monferrato: Tappa 1B Collina Magra - Cascina Luca”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Lane settlement of 15 December 2026 under existing rules (no owner question): the stage starts at a track junction (Collina Magra, crossing of routes 160–161) about 640 m from the nearest public road, so ORMA starts it at the end of the asphalt lane north of the junction and walks the farm track in to the stage and back (start-access rule), with ORMA’s measured figures that include the walk-in both ways (“official figures miss the walk back”). The stage is published one way (4 km, 48 m up, 146 m down, 1:02 h), so it is walked there and back on the same path (owner rules of 12 and 16 November 2026: a walk published one way is walked there and back on the same path): 9.5 km (9.52 km drawn, with the walk-in), 220 m up and down, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466); under the caps. Commune: Albugnano for the whole line (Nominatim, 7 points; no police or animal regulation with a dog rule online): national rule. Protected areas (OpenStreetMap protected areas, 16 Dec 2026): none on the line. Roads (OSM on the drawn line): about 3.3 km of quiet asphalt lanes (residential and unclassified, about 35%, counted both ways, the end of the stage up to Cascina Luca); the provincial road of Campolungo only crossed (about 30 m, tertiary); the rest farm track and path. OSM sac_scale: hiking (T1). No other ORMA walk on the line. Between 275 m and 415 m; the Monferrato hills are in scope; the page capture does not show the board’s recommended months, so the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Collina Magra – Cascina Panseglio – Cascina Bertacca – Rio Rocca Vecchia – Cascina Luca Vallana (Albugnano, Monferrato)",
+      distance: 9.5,
+      elevation: 220,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Stage 1B is published one way (4 km). ORMA walks it there and back on the same path from the nearest road, with the farm track to the stage’s start walked both ways: 9.5 km with 220 m of climb, about 3 h, all measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start at the end of the asphalt lane north of Collina Magra (about 400 m), in the hills between Aramengo and Albugnano, where a gravel farm track leads south to the junction where stage 1B begins. Leave the car off the lane without blocking the farm tracks. This walk-in is not part of the published stage; ORMA adds it, about 640 m each way, so that the walk starts from a road.",
+        "sequence": "Walk south down the gravel farm track to Collina Magra, the junction with routes 160–161, and turn right onto stage 1B on a dirt road. After about 100 m downhill take the path on the right, lined with oaks and Turkey oaks, which curves right and keeps going down to a junction signed for path 8 of the Province of Asti. Keep right, along the wall of a house (number 84 to number 83), then follow the dirt road between vineyards and a long rosemary hedge, with a wide view over the Frascherina valley, Tonengo, the hamlet of Masio with its Romanesque church of San Giorgio and, far off, the bell tower of Cocconato. Pass the Cascina Panseglio (an agriturismo), keep on the white road past the turn for Cascina Striglia to Cascina Bertacca, go round the back of it and down to the votive pillar of San Grato, then through the trees to the little bridge over the Rio Rocca Vecchia and on to the provincial road of Campolungo. Cross it and follow the asphalt lane south-east along the valley floor, then up two steep hairpins to Cascina Luca Vallana, where the stage meets the Superga–Vezzolano–Crea route. Come back the same way.",
+        "switches": "The farm track south to the Collina Magra junction; right onto stage 1B and the oak-lined path; right at the path 8 junction past the houses; the dirt road through the vineyards past the Cascina Panseglio and Cascina Bertacca; the San Grato pillar and the Rio Rocca Vecchia; across the Campolungo road and up the lane to Cascina Luca Vallana; back the same way.",
+        "sources": [
+          {
+            "label": "Visit Piemonte, Dal Po al Monferrato: Tappa 1B Collina Magra - Cascina Luca (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/802961824",
+            "authority": "VisitPiemonte – Regional Marketing and Promotion",
+            "tag": "regional tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or farm track between Collina Magra and Cascina Luca, among the vineyards): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The end of the asphalt lane north of Collina Magra, between Aramengo and Albugnano, about 640 m from the stage’s start, as VisitPiemonte on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Stage 1B of the Dal Po al Monferrato trail, from Collina Magra (junction of routes 160–161) to Cascina Luca Vallana on the Superga–Vezzolano–Crea route, as VisitPiemonte describes it, reached by the farm track from the lane north of Collina Magra, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4 km, 48 m up and 146 m down, 1:02 h, Facile, between 269 m and 415 m (VisitPiemonte, Outdooractive). Measured by ORMA on the there-and-back line from the road, with the walk-in to Collina Magra both ways: 9.5 km, 220 m up and down, about 3 h, between 275 m and 415 m (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Visit Piemonte, “Dal Po al Monferrato: Tappa 1B Collina Magra - Cascina Luca” (Outdooractive tour 802961824, with figures, directions and line)",
+          "Comune di Albugnano: no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (16 Dec 2026): no park, reserve or Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The far end of the stage follows quiet asphalt lanes and crosses the provincial road of Campolungo: keep your dog on a short lead there and while crossing","The two steep hairpins up to Cascina Luca are often icy in winter, the board warns","Most of the walk is open among the vineyards: on warm days start early and carry plenty of water"],
+      terrainType: "Farm tracks, a woodland path and quiet lanes among vineyards",
+      shadeDescription: "Mostly open among vineyards and fields; a little shade on the oak-lined path and by the Rio Rocca Vecchia.",
+      terrainDescription: "A quiet walk in the Monferrato hills on a stage of the Dal Po al Monferrato trail, through oak and Turkey-oak woods, vineyards and fields past old farmsteads, with wide views over the Frascherina valley, the hamlets of Tonengo, the Romanesque church of San Giorgio at Masio and the bell tower of Cocconato in the distance.",
+      waterDescription: "No spring is mapped on the line (OSM); the Cascina Panseglio agriturismo is on the way. Carry plenty of water for your dog.",
+      dogNotes: "Keep your dog on a short lead on the lanes, while crossing the provincial road and past the farmsteads and vineyards.",
+      tips: "Start at the end of the lane north of Collina Magra: 9.5 km there and back with 220 m of climb, about 3 h by ORMA’s measure. Best in spring and autumn; avoid the heat of summer afternoons.",
+      sourceLinks: [
+        { label: "Visit Piemonte, Dal Po al Monferrato: Tappa 1B Collina Magra - Cascina Luca (Outdooractive)", url: "https://www.outdooractive.com/it/r/802961824" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap protected areas (boundary=protected_area, leisure=nature_reserve), read 16 Dec 2026", url: "https://www.openstreetmap.org/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.106598, lng: 7.973592, label: "The end of the asphalt lane north of Collina Magra, between Aramengo and Albugnano, about 640 m from the stage’s start" },
+      desc: "A walk in the Monferrato hills on stage 1B of the Dal Po al Monferrato trail, from Collina Magra through oak woods and vineyards past old farmsteads to Cascina Luca, and back the same way: 9.5 km, 220 m of climb, about 3 h."
+    },
+    'fassa-sat-e579-paradores': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-trentino-4, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the SAT path register (Catasto dei sentieri SAT): “Ronc - Ronch – Paradores - Val de Udai”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Line: SAT path E579 from the SAT path register (Catasto dei sentieri SAT al 30.11.2025, grade E), drawn on its OSM hiking route (relation 140470, operator Società degli Alpinisti Tridentini, reg_ref E579, from Ronc – Ronch to Paradores – Val de Udai, junction with path 580; 2.14 km). The register gives no climb or time, so ORMA walks the path there and back on the same line (owner rules of 12 and 16 November 2026: a walk published one way is walked there and back on the same path) and measures the figures on it: 4.2 km (4.25 km drawn), 221 m up and down, about 1 h 45 (EU-DEM 25 m, DIN 33466). Communes: San Giovanni di Fassa – Sèn Jan and Mazzin (Nominatim, 7 points); neither publishes a dog rule online: national rule. Protected areas (Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026)): none on the line. Roads (OSM on the line): about 0.7 km of the Strada de Cuch (residential, about 16%, counted both ways); the rest forest track (track grade 2). OSM sac_scale not set; cai_scale E. No other ORMA walk on the line. Between 1,511 m and 1,669 m; the register gives no months: the season is the snow estimate from the high point. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ronch – Strada de Cuch – SAT 579 – Paradores – Val de Udai (San Giovanni di Fassa – Sèn Jan and Mazzin, Val di Fassa)",
+      distance: 4.2,
+      elevation: 221,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "SAT path 579 is registered one way, from Ronch to Paradores (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 221 m of climb, about 1 h 45, measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "numbered",
+        "start": "Start in the hamlet of Ronch (Ronc, about 1,510 m), above the Val di Fassa between Pera and Mazzin, where SAT path 579 begins. This is ORMA’s reading of the path’s waymarked line, which has no written directions.",
+        "sequence": "From Ronch follow SAT path 579, marked with red and white waymarks, up the Strada de Cuch past the last houses. It becomes a forest track that climbs steadily through the woods and clearings above the valley to Paradores, at the entrance of the Val de Udai, where path 579 meets path 580. Come back the same way.",
+        "switches": "SAT path 579 from Ronch up the Strada de Cuch; the forest track through the woods and clearings; Paradores at the junction with path 580; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 579 (relation 140470, reg_ref E579), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo of the forest track on SAT path 579, the meadows at Paradores or the Val de Udai): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from The hamlet of Ronch above the Val di Fassa, where SAT path 579 begins, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "SAT path 579 from Ronch (Ronc) to Paradores at the entrance of the Val de Udai, as the SAT register lists it and OpenStreetMap maps it, and back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.2, km 0.2, km 0.6 (OSM nodes 302580692, 302580698, 302580688).",
+        elevation: "SAT register: 2.1 km one way, grade E, no climb or time. Measured by ORMA on the there-and-back line: 4.2 km, 221 m up and down, about 1 h 45, between 1,511 m and 1,669 m (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E579 “Ronc - Ronch – Paradores - Val de Udai”",
+          "Comune di San Giovanni di Fassa – Sèn Jan (and Mazzin): no police or animal regulation with a dog rule is published online, so the Italian national rule (Ministero della Salute dog ordinance of 6 August 2013, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Provincia autonoma di Trento, protected-area layers (WFS pub_natura2000: ZSC, ZPS, provincial and local reserves, parks; sampled every 50 m along the line, 16 Dec 2026): none on the line",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The first and last stretch follows the Strada de Cuch past the houses of Ronch: keep your dog on a short lead there","Forestry and farm vehicles may use the track: keep your dog close and step aside when one comes"],
+      terrainType: "A quiet lane and a forest track",
+      shadeDescription: "Shaded in the woods for much of the way; open in the clearings and at Paradores.",
+      terrainDescription: "A short, quiet walk above the Val di Fassa on a waymarked SAT path, from the old hamlet of Ronch through spruce and larch woods and small clearings to Paradores, at the mouth of the Val de Udai below the Catinaccio group, away from the busy valley floor.",
+      waterDescription: "No spring is mapped on the path (OSM). Carry water for your dog on the climb.",
+      dogNotes: "Keep your dog on a short lead past the houses of Ronch and close on the forest track, where vehicles may pass.",
+      tips: "Start at Ronch above the Val di Fassa: 4.2 km there and back with 221 m of climb, about 1 h 45 by ORMA’s measure. Go in summer, once the snow has gone.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E579 Ronc - Ronch – Paradores - Val de Udai", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Provincia autonoma di Trento, geoservices: Natura 2000 sites, reserves and parks (WFS)", url: "https://geoservices.cloud.provincia.tn.it/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities" },
+        { label: "OpenStreetMap relation 140470: SAT path E579", url: "https://www.openstreetmap.org/relation/140470" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.447754, lng: 11.691522, label: "The hamlet of Ronch above the Val di Fassa, where SAT path 579 begins" },
+      desc: "A short walk above the Val di Fassa on SAT path 579 from the hamlet of Ronch through the woods to Paradores, at the entrance of the Val de Udai, and back the same way: 4.2 km, 221 m of climb, about 1 h 45."
     }
   };
 

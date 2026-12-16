@@ -24121,6 +24121,110 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "pine-malga-stramaiolo-rifugio-tonini": {
+      "url": "https://www.outdooractive.com/it/r/3907397",
+      "publisher": "APT Trento – Visit Trento (on Outdooractive)",
+      "name": "Malga Stramaiolo - Ex Rifugio Tonini",
+      "quote": "Facile · Distanza 6,8 km · Durata 2:00 h · Salita 302 m · Discesa 302 m · Punto più alto 1.888 m · Punto più basso 1.659 m · “Il ritorno avviene lungo il percorso di andata.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "pine-bedollo-cros-del-cuc": {
+      "url": "https://www.outdooractive.com/it/r/800199122",
+      "publisher": "APT Trento – Visit Trento (on Outdooractive)",
+      "name": "Alla Cròs del Cuc",
+      "quote": "Facile · Distanza 4,4 km · Durata 1:30 h · Salita 191 m · Discesa 191 m · Punto più alto 1.508 m · Punto più basso 1.322 m · “Un punto panoramico facilmente raggiungibile per ammirare i laghi dell’Altopiano”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "fornace-giro-degli-gnomi": {
+      "url": "https://www.outdooractive.com/it/r/800161312",
+      "publisher": "APT Trento – Visit Trento (on Outdooractive)",
+      "name": "Giro degli Gnomi",
+      "quote": "Facile · Distanza 5,2 km · Durata 1:30 h · Salita 110 m · Discesa 110 m · Punto più alto 960 m · Punto più basso 850 m · “Circuiti tra natura e arte per emozionare grandi e piccini”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "paneveggio-malga-juribello": {
+      "url": "https://www.outdooractive.com/it/r/27349651",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "A Malga Juribello con gusto",
+      "quote": "Facile · Distanza 4,9 km · Durata 1:30 h · Salita 90 m · Discesa 100 m · Punto più alto 1.867 m · Punto più basso 1.762 m · “Rientro sullo stesso percorso.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "fiemme-tesero-tagliafuoco-cornon": {
+      "url": "https://www.outdooractive.com/it/r/55295921",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Alle spalle di Tesero e ai piedi del Cornon",
+      "quote": "Escursione invernale · Percorso sgomberato · Facile · Distanza 6,9 km · Durata 2:00 h · Salita 130 m · Discesa 130 m · Punto più alto 1.173 m · Punto più basso 1.116 m · “Il rientro avviene lungo lo stesso percorso.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "fiemme-dossi-bassi-bellamonte": {
+      "url": "https://www.outdooractive.com/it/r/54966472",
+      "publisher": "APT Fiemme Cembra (on Outdooractive)",
+      "name": "Dossi Bassi Bellamonte",
+      "quote": "Escursione invernale · Percorso sgomberato · Facile · Distanza 2,4 km · Durata 0:50 h · Salita 30 m · Discesa 35 m · Punto più alto 1.379 m · Punto più basso 1.351 m · “Una tranquilla passeggiata nella quiete del bosco innevato”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "primiero-abeti-giganti-giro-breve": {
+      "url": "https://www.outdooractive.com/it/r/29624367",
+      "publisher": "APT San Martino di Castrozza, Primiero e Vanoi (on Outdooractive)",
+      "name": "Sentiero degli abeti giganti - giro breve",
+      "quote": "Facile · Distanza 2,8 km · Durata 2:00 h · Salita 65 m · Discesa 65 m · Punto più alto 1.172 m · Punto più basso 1.112 m · “un luogo straordinario e selvaggio, ricco di alberi centenari”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "eggental-malga-costa-winter": {
+      "url": "https://www.outdooractive.com/it/r/55664598",
+      "publisher": "Eggental Tourismus – Val d’Ega Turismo (on Outdooractive)",
+      "name": "Passeggiata invernale alla Malga Costa",
+      "quote": "Escursione invernale · Media · Distanza 8,4 km · Durata 2:40 h · Salita 474 m · Discesa 469 m · Punto più alto 1.741 m · Punto più basso 1.267 m · “Il ritorno avviene lungo lo stesso sentiero.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "primiero-navoi-oltra-madonna-del-sass": {
+      "url": "https://www.outdooractive.com/it/r/38161270",
+      "publisher": "APT San Martino di Castrozza, Primiero e Vanoi (on Outdooractive)",
+      "name": "Navoi – Pinè – Oltra – Madonna Del Sass – Osne",
+      "quote": "Facile · Distanza 7,2 km · Durata 2:30 h · Salita 380 m · Discesa 380 m · Punto più alto 1.020 m · Punto più basso 655 m · “Ottima escursione da fare insieme al proprio cane”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "valsugana-calceranica-100-scalini": {
+      "url": "https://www.outdooractive.com/it/r/27009779",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - 100 scalini",
+      "quote": "Facile · Distanza 1,8 km · Durata 1:00 h · Salita 119 m · Discesa 120 m · Punto più alto 585 m · Punto più basso 465 m · “un importantissimo collegamento … tra le rive del lago e la montagna sovrastante”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "valsugana-laghetto-delle-prese": {
+      "url": "https://www.outdooractive.com/it/r/17105500",
+      "publisher": "APT Valsugana e Lagorai (on Outdooractive)",
+      "name": "Passeggiata - Laghetto delle Prese, lo smeraldo del Lagorai",
+      "quote": "Facile · Distanza 3,8 km · Durata 1:25 h · Salita 216 m · Discesa 216 m · Punto più alto 1.645 m · Punto più basso 1.429 m · “Passeggiata molto semplice che ci porta a scoprire un laghetto alpino di singolare bellezza.”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "monferrato-dal-po-tappa-1b": {
+      "url": "https://www.outdooractive.com/it/r/802961824",
+      "publisher": "VisitPiemonte – Regional Marketing and Promotion (on Outdooractive)",
+      "name": "Dal Po al Monferrato: Tappa 1B Collina Magra - Cascina Luca",
+      "quote": "Facile · Distanza 4 km · Durata 1:02 h · Salita 48 m · Discesa 146 m · Punto più alto 415 m · Punto più basso 269 m · one way, from the junction of routes 160–161 at Collina Magra to Cascina Luca Vallana, on the Superga–Vezzolano–Crea route",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "fassa-sat-e579-paradores": {
+      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
+      "name": "Ronc - Ronch – Paradores - Val de Udai",
+      "quote": "SAT path E579 “Ronc – Ronch – Paradores – Val de Udai (bivio 580)” (Catasto dei sentieri SAT al 30.11.2025; OpenStreetMap relation 140470, cai_scale E): 2.1 km one way, with no climb or time",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }
