@@ -249427,6 +249427,871 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'provence-defens-de-valpeironne-entrecasteaux': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Le Défens de Valpeironne”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the Place Bruny d’Entrecasteaux below the château, the stretch from the village to the Grand Pré walked both ways; the published 7 km, 190 m and 2h15 cover the whole walk, including a 500 m there-and-back on the track to a viewpoint over the Bresque valley (measured on the board’s GPX: 6.95 km, 146 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Commune: Entrecasteaux (Var). Roads, as the page gives them: village streets and the lower road to the bridge over the Bresque at both ends, one crossing of the D50, a main lane back down to the D50, and a stretch along the D50 past the wine cellar (“Prudence !”) before the lanes round the Grand Pré; the rest is forest tracks and paths. No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place Bruny d’Entrecasteaux – Grand Pré – piste N50 Vallon des Dalles – Défens de Valpeironne (Entrecasteaux)",
+      distance: 7,
+      elevation: 190,
+      hours: '2.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Entrecasteaux over the Bresque and up into the woods of the Défens de Valpeironne, with a short there-and-back to a viewpoint, back round the Grand Pré, as the board publishes it (7 km, 190 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Place Bruny d’Entrecasteaux at the foot of the château; a waymark post marks the start to the left of the garden.",
+        "sequence": "From the car park, walk along the left side of the château garden, go under the stone arch and turn right into the Rue de Lubac. Carry on along the lower road to the bridge and cross it. Go straight on for a few metres; where steps on the right lead down to the wash house, slip left between the two houses. Near the Grand Pré, just before the house, climb the stone-paved path to the D50. Cross straight over with care and keep climbing to a junction with a forest track. Turn left on the track for 500 m to the view over the Bresque valley, just past the water tank, then come back to the junction and carry on along the track. At the first crossroads after the antenna, go straight on; 50 m later turn left onto the track “N50 Vallon des Dalles”. After 400 m, go down the track on the left. At the next junction turn left again and stay on the main lane down to the D50. At the stop sign, walk carefully along the road to the right past the wine cellar. In the bend, by the olive cooperative below, slip left into the lane towards “Chemins de la Bastide / des Prés Fleuris”, and turn right at gate number 120. The lane goes round the Grand Pré back to the house you passed on the way out; carry on to the bridge and return to the car park the way you came.",
+        "switches": "Along the château garden, under the arch, right into the Rue de Lubac; down to the bridge and across; left between the two houses; up the paved path to the D50 and straight across; up to the forest track; left 500 m to the Bresque valley viewpoint and back; on along the track, straight on past the antenna; left on the “N50 Vallon des Dalles” track; left down after 400 m; left again, down the main lane to the D50; right along the road past the wine cellar; left into the lane towards the Prés Fleuris, right at gate 120; round the Grand Pré and back over the bridge to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Le Défens de Valpeironne (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_23.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the restored medieval village of Entrecasteaux and its château seen from the forest track above the Bresque valley): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The Place Bruny d’Entrecasteaux below the château (Entrecasteaux), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 35 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place Bruny d’Entrecasteaux, follow the red waymarks down over the Bresque, up across the D50 to the forest tracks of the Défens and along the “N50 Vallon des Dalles” track, then back down to the D50 and round the Grand Pré to the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km loop, 190 m of climb, 2 h 15, Facile, between 156 m and 298 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Le Défens de Valpeironne” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Le Défens de Valpeironne» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, paths and village lanes",
+      shadeDescription: "Shade in the woods of the Défens; the forest tracks, the D50 stretch and the lanes round the Grand Pré are partly open.",
+      terrainDescription: "From the restored medieval village of Entrecasteaux, a “Village de Caractère du Var”, the walk crosses the Bresque and climbs a stone-paved path into the woods of the Défens de Valpeironne. Forest tracks lead to a view over the Bresque valley and the village before the way back drops to the river meadows of the Grand Pré.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the village, across the D50 and on the stretch along it past the wine cellar.",
+      tips: "Start at the Place Bruny d’Entrecasteaux, below the château: 7 km with 190 m of climb, 2 h 15 as the tourist office lists, Facile. The walk crosses the D50 once and later follows it for a short stretch past the wine cellar: keep to the side of the road.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Le Défens de Valpeironne", url: "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_23.html" },
+        { label: "Provence Verte & Verdon: Le Défens de Valpeironne", url: "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_23.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/251/223/32169979/cirkwi_Entrecasteaux-Le-Defens-de-Valpeironne-fr-234021.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.91,"note":"A there-and-back along the track past the water tank to the viewpoint over the Bresque valley, as the page directs."}],
+      startPoint: { lat: 43.515518, lng: 6.242528, label: "The Place Bruny d’Entrecasteaux below the château (Entrecasteaux), the published start" },
+      desc: "A loop from the medieval village of Entrecasteaux over the Bresque and up into the woods of the Défens de Valpeironne, with a view over the valley: 7 km, 2 h 15 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-les-colles-entrecasteaux': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Les Colles”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the Place Bruny d’Entrecasteaux, the stretch from the village to the bridge over the Bresque walked both ways; the published 4.5 km, 155 m and 1h35 cover the whole walk (measured on the board’s GPX: 4.66 km, 142 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Commune: Entrecasteaux (Var). Roads, as the page gives them: village streets and the lower road to the bridge at both ends, two crossings of the D50 (“prudence !”), and the tarmac Chemin des Colles after the first crossing; the rest is a gravel path, forest-edge paths and woodland. The page names a stony descent between its point 6 and the D50. No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place Bruny d’Entrecasteaux – Pont Saint-Pierre – Chemin des Colles – Chemin des Simones (Entrecasteaux)",
+      distance: 4.5,
+      elevation: 155,
+      hours: '1.58',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short lollipop from Entrecasteaux over the Bresque and up onto the wooded hill of Les Colles, as the board publishes it (4.5 km, 155 m of climb, 1:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Place Bruny d’Entrecasteaux, at the foot of the château.",
+        "sequence": "From the car park, walk along the left side of the château, go under the stone arch and turn right into the Rue de Lubac. Carry on along the lower road to the bridge. Cross it, turn right and go straight on, then climb the gravel path to the left of house number 2 and follow it up to the D50. Cross straight over with care onto the tarmac lane signed “Chemin des Colles”. At the junction turn left towards the “Chemin des Simones”, and at the crossroads after the water tank ECX01 turn left again, still towards the Chemin des Simones. Go down the stony path on the left along the edge of the forest to the D50, cross with care and carry on down the other side. Turn left towards the village, then left again to the bridge you crossed on the way out. Cross it, turn right at once and return to the car park the way you came.",
+        "switches": "Along the château, under the arch, right into the Rue de Lubac; down to the bridge and across, right; up the gravel path left of house 2 to the D50; straight across onto the Chemin des Colles; left towards the Chemin des Simones; left again after the water tank ECX01; down the stony forest-edge path to the D50 and across; left towards the village, left to the bridge; over the bridge, right, back to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Les Colles (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_24.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Pont Saint-Pierre over the Bresque with the château of Entrecasteaux behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The Place Bruny d’Entrecasteaux below the château (Entrecasteaux), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 32 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place Bruny d’Entrecasteaux, follow the yellow waymarks down over the Bresque, up across the D50 on the Chemin des Colles, then left on the Chemin des Simones and back down across the D50 to the bridge and the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.5 km loop, 155 m of climb, 1 h 35, Très facile, between 156 m and 300 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Les Colles” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Les Colles» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The path down along the forest edge to the D50 is stony: take it slowly with your dog close"],
+      terrainType: "Gravel and stony paths, lanes and woodland",
+      shadeDescription: "Some shade on the wooded hill and along the forest edge; the lanes are open.",
+      terrainDescription: "A short family walk from the restored medieval village of Entrecasteaux, a “Village de Caractère du Var”. It crosses the Bresque on the Pont Saint-Pierre and climbs a gravel path and quiet lanes onto the wooded hill of Les Colles, then drops down a stony path along the forest edge.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the village, on the Chemin des Colles and at both crossings of the D50.",
+      tips: "Start at the Place Bruny d’Entrecasteaux, below the château: 4.5 km with 155 m of climb, 1 h 35 as the tourist office lists, Très facile. The walk crosses the D50 twice: take care.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Les Colles", url: "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_24.html" },
+        { label: "Provence Verte & Verdon: Les Colles", url: "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_24.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/11/70/32327179/cirkwi_Entrecasteaux-Les-colles-fr-234047.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.514834, lng: 6.241884, label: "The Place Bruny d’Entrecasteaux below the château (Entrecasteaux), the published start" },
+      desc: "A short family loop from Entrecasteaux over the Bresque and up onto the wooded hill of Les Colles: 4.5 km, 1 h 35 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-esparron-saint-martin-de-pallieres': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Entre Esparron et Saint Martin”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the car park above the town hall of Esparron-de-Pallières, the short stretch from the village to the cross (point 2) walked both ways; the published 8.5 km, 150 m and 2h30 cover the whole walk (measured on the board’s GPX: 8.27 km, 133 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Communes: Esparron-de-Pallières (start), Saint-Martin-de-Pallières (Var). Roads, as the page gives them: the streets of both villages, the road up into Saint-Martin, a small road and lanes past the cemetery, a few metres along the D470 and one crossing of it (“Prudence !”); the rest is the fire track of Les Prignons, woodland paths and a stream path. The page names possible flocks with protection dogs (patous). No dog rule known.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Esparron-de-Pallières – piste des Prignons – Saint-Martin-de-Pallières (Esparron-de-Pallières, Saint-Martin-de-Pallières)",
+      distance: 8.5,
+      elevation: 150,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Esparron-de-Pallières through the woods to the hilltop village of Saint-Martin-de-Pallières and back by another woodland path, as the board publishes it (8.5 km, 150 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park above the town hall in Esparron-de-Pallières, the board’s start.",
+        "sequence": "From the car park, leave the village towards “Les Prignons / Les Clos” and carry on along the fire track R82 “Prignons”. At the cross, go down the path on the left, cross the bridge and carry on under the trees. Near the main road, level with the bank, turn right onto the path that squeezes between two dry-stone walls and crosses the stream; keep straight on, ignoring side paths, past the wash house. At the junction, go up the road on the left to Saint-Martin-de-Pallières. After the bend, climb the steps and cross the park, turn right, then go up left towards the village. Turn right on the Place de la Mairie, then left into the Carriero dou Four; go straight on across the Place des Bancaou and left towards the château. Go under the archway and round the gardens on the left. Go down the small road on the left and turn left at once towards “Cimetière / Fontette”; turn right at the fire hydrant, and at the cemetery keep right to the main road. Walk a few metres along it, then at the oratory cross with care and turn right onto the path, which comes close to the road before winding away through the woods. At the crossroads keep right, then stay on the main path past a water tank to the edge of Esparron, back to the cross, and up to the car park.",
+        "switches": "Out towards Les Prignons on the fire track R82; left down the path at the cross, over the bridge; right between the dry-stone walls, across the stream, past the wash house; left up the road to Saint-Martin-de-Pallières; steps, park, up into the village; Place de la Mairie, Carriero dou Four, Place des Bancaou, under the archway by the château; left down the small road and left towards the cemetery; right at the hydrant, right at the cemetery to the road; across at the oratory, right on the woodland path; right at the crossroads, past the water tank back to the cross and the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Entre Esparron et Saint Martin (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-esparron-de-pallieres_1.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the hilltop village of Saint-Martin-de-Pallières and its château seen from the woodland track): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.5 km from The car park above the town hall (Esparron-de-Pallières), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 35 OSM ways along the published line, 8.3 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the car park above the town hall, follow the yellow waymarks out along the Prignons fire track, down across the stream to Saint-Martin-de-Pallières, then past its cemetery, across the D470 and back through the woods to Esparron, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.5 km loop, 150 m of climb, 2 h 30, Facile, between 418 m and 526 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Entre Esparron et Saint Martin” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Entre Esparron et Saint Martin» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Forest tracks, woodland paths and village streets",
+      shadeDescription: "Much of the walk is under trees, on the paths between the villages; the fire track at the start and the village streets are open.",
+      terrainDescription: "A gentle walk in the countryside between two small villages. A fire track and woodland paths lead past dry-stone walls, a stream and an old wash house to Saint-Martin-de-Pallières, a hilltop “Village de Caractère du Var” with a château and an unusual underground cistern, and a winding path through the woods brings you back.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead through both villages and at the D470, and watch for flocks guarded by protection dogs, as the page warns.",
+      tips: "Start at the car park above the town hall in Esparron-de-Pallières: 8.5 km with 150 m of climb, 2 h 30 as the tourist office lists, Facile. The walk crosses the D470 near an oratory: take care.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Entre Esparron et Saint Martin", url: "https://la-provence-verte.net/activites/randonnee-pedestre-esparron-de-pallieres_1.html" },
+        { label: "Provence Verte & Verdon: Entre Esparron et Saint Martin", url: "https://la-provence-verte.net/activites/randonnee-pedestre-esparron-de-pallieres_1.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/60/69/32589116/cirkwi_Esparron-de-Pallieres-Entre-Esparron-et-Saint-Martin-fr-234026.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.591384, lng: 5.849988, label: "The car park above the town hall (Esparron-de-Pallières), the published start" },
+      desc: "A gentle loop through the woods from Esparron-de-Pallières to the hilltop village of Saint-Martin-de-Pallières and back: 8.5 km, 2 h 30 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-foret-de-fox-amphoux': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Le trésor du petit peuple | La forêt de Fox Amphoux”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a loop from the car park at the start of the Ancien Chemin de Rognette, below the old village of Fox-Amphoux. The page gives 4.5 km, 65 m and 2h15 (the time includes the treasure-hunt game for children); measured on the board’s GPX the loop is 4.53 km with 36 m of climb (45% off the page), so the measured figures are used: 4.5 km, 36 m, about 1:15 h of walking. FFRandonnée-labelled circuit, waymarked by the CDRP 83, with “Randonner Autrement” panels. Commune: Fox-Amphoux (Var). Roads, as the page gives them: a few metres along the road from the car park (“prudence !”) and a path running parallel to the D232 to the water tanks; the rest is forest path and clearings. The page warns that a hollow near the end often floods after rain and is full of mosquitoes. The page names possible flocks with protection dogs (patous). No dog rule known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ancien Chemin de Rognette – Chapelle Saint-Ulfar – Estagnon – La Blaque (Fox-Amphoux)",
+      distance: 4.5,
+      elevation: 36,
+      hours: '1.25',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop through the oak woods below the old village of Fox-Amphoux to the Chapelle Saint-Ulfar and a clearing, as the board publishes it; figures measured on the board’s GPX (4.5 km, 36 m of climb, about 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the water tank at the entrance to the Ancien Chemin de Rognette, at the foot of the D232 that climbs to the old village of Fox-Amphoux.",
+        "sequence": "Leave the car park and walk a few metres along the road to the left, with care, then go through the gate on the left into the wood. At the well (don’t climb on it), go right; at the next junction keep right through the forest to the road. Just before it, turn left onto the small path running beside the road to the water tanks. Pass the picnic tables and go back into the forest on the left; at the next junction go left again towards “Estagnon / Chapelle”. At the chapel, take the path to the left of the oratory towards “Estagnon”. At the wooden barrier, turn left and cross the clearing, following the sighting posts, to the “table des secrets”. After the treasure, turn right towards “La Blaque”, and right again at the next junction back to the car park.",
+        "switches": "A few metres left along the road, left through the gate into the wood; right at the well, right again to the road; left on the path beside the road to the water tanks; past the picnic tables, left into the forest, left towards Estagnon / Chapelle; left of the oratory at the chapel towards Estagnon; left at the wooden barrier across the clearing to the table des secrets; right towards La Blaque, right again to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Le trésor du petit peuple | La forêt de Fox Amphoux (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-fox-amphoux_87.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the clearing of oaks with its picnic tables, or the small Chapelle Saint-Ulfar in the woods below Fox-Amphoux): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The car park at the start of the Ancien Chemin de Rognette (Fox-Amphoux), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Ancien Chemin de Rognette, follow the yellow waymarks and the Randonner Autrement panels through the gate into the wood, then along the road to the water tanks, on to the Chapelle Saint-Ulfar and the clearing, and back via La Blaque, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The page gives 4.5 km, 65 m of climb and 2 h 15 (including the children’s treasure hunt), Très facile; measured on the board’s own GPX (Terrarium DEM) the loop is 4.5 km with 36 m of climb, about 1:15 h of walking, between 456 m and 490 m, and those figures are used (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Le trésor du petit peuple | La forêt de Fox Amphoux” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Le trésor du petit peuple | La forêt de Fox Amphoux» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Woodland paths and clearings",
+      shadeDescription: "Mostly shaded: the page calls it a shady walk, through oak woods with a few open clearings.",
+      terrainDescription: "A short, almost flat walk through the oak woods below the old village of Fox-Amphoux, with picnic tables by the Chapelle Saint-Ulfar and its oratory and in a fine clearing of oaks. Panels along the way set a treasure hunt for children, ending at the “table des secrets”.",
+      waterDescription: "The page gives no water on the walk; it names a water point by the church in the old village, off the route. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the few metres of road at the start and beside the D232, and watch for flocks guarded by protection dogs, as the page warns.",
+      tips: "Start at the car park at the foot of the D232, below the old village of Fox-Amphoux: 4.5 km with 36 m of climb, about 1 h 15 of walking (the tourist office lists 2 h 15 with the treasure hunt). Avoid it after rain: near the end a hollow often floods and is full of mosquitoes. There are no toilets at the start; the nearest are in the old village.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Le trésor du petit peuple | La forêt de Fox Amphoux", url: "https://la-provence-verte.net/activites/randonnee-pedestre-fox-amphoux_87.html" },
+        { label: "Provence Verte & Verdon: Le trésor du petit peuple | La forêt de Fox Amphoux", url: "https://la-provence-verte.net/activites/randonnee-pedestre-fox-amphoux_87.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.581062, lng: 6.105184, label: "The car park at the start of the Ancien Chemin de Rognette (Fox-Amphoux), the published start" },
+      desc: "A short, shaded loop through the oak woods below Fox-Amphoux to a chapel and a clearing of oaks, on a children’s treasure-hunt trail: 4.5 km, about 1 h 15 measured on the board’s line."
+    },
+    'provence-au-coeur-du-defens-gareoult': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Au coeur du Défens”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a loop from the water reservoir at the top of the Chemin des Clos above Garéoult; the published 7 km, 240 m and 2h30 cover the whole walk (measured on the board’s GPX: 6.95 km, 245 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Commune: Garéoult (Var). Roads: the page names none on the walk itself (the approach by car goes up past the cemetery and through housing estates); the walk is on the fire track “Les Issards” and stony paths in the communal forest. The page says goats of the bergerie du Défens graze the area and names flocks with protection dogs (patous). No dog rule known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin des Clos – piste DFCI Les Issards – bergerie du Défens (Garéoult)",
+      distance: 7,
+      elevation: 240,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop on fire tracks and stony paths through the communal forest of the Défens above Garéoult, as the board publishes it (7 km, 240 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the water reservoir at the top of the Chemin des Clos in Garéoult: drive up towards the cemetery and straight on through the housing estates, and park on the left above the reservoir; a waymark post marks the start.",
+        "sequence": "Climb the fire track “Les Issards” past a first water tank. At the pair of tanks, carry on to the right along the main track, past a fenced water reserve. 500 m after the reserve, at the crossroads, go down the path on the right until you meet the track again. At the junction, turn right and stay on the main track. Turn left and pass the goat farm back to the start.",
+        "switches": "Up the fire track Les Issards past the first tank; right on the main track at the two tanks, past the fenced reserve; right down the path 500 m later back to the track; right at the junction, on along the main track; left past the goat farm to the start.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Au coeur du Défens (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-gareoult_50.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the stony track through the oak woods of the Défens above Garéoult, ideally with the goats of the bergerie): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The water reservoir at the top of the Chemin des Clos (Garéoult), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 10 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the reservoir at the top of the Chemin des Clos, follow the green waymarks up the fire track Les Issards, then right along the main track and down a path back to it, and round past the goat farm of the Défens to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km loop, 240 m of climb, 2 h 30, Facile, between 416 m and 637 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Au coeur du Défens” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Au coeur du Défens» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Fire tracks and stony forest paths",
+      shadeDescription: "Some shade under the oaks on the paths; the wide fire tracks are mostly open.",
+      terrainDescription: "The walk climbs into the communal forest on the heights above Garéoult, between oak woods and stony tracks, with views of the surrounding hills. Many goats from the bergerie du Défens graze here and you may meet them on the way.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Goats graze freely around the bergerie du Défens, with protection dogs: keep your dog on a lead through the forest and walk calmly past the herd.",
+      tips: "Start at the reservoir at the top of the Chemin des Clos above Garéoult: 7 km with 240 m of climb, 2 h 30 as the tourist office lists, Facile.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Au coeur du Défens", url: "https://la-provence-verte.net/activites/randonnee-pedestre-gareoult_50.html" },
+        { label: "Provence Verte & Verdon: Au coeur du Défens", url: "https://la-provence-verte.net/activites/randonnee-pedestre-gareoult_50.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/180/101/32466356/cirkwi_Gareoult-Au-cur-du-defens-fr-234038.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.344669, lng: 6.034178, label: "The water reservoir at the top of the Chemin des Clos (Garéoult), the published start" },
+      desc: "A loop through the oak woods and on stony tracks of the communal forest above Garéoult, past the goats of the bergerie du Défens: 7 km, 2 h 30 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-molieres-orris-la-roquebrussanne': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Des Molières vers les Orris”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a loop from the car park of the Maison du temps libre, 500 m south-west of the centre of La Roquebrussanne on the D64; the published 10 km, 330 m and 3h30 cover the whole walk, including a short there-and-back to the rock site of Les Orris (measured on the board’s GPX: 10.09 km, 279 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Commune: La Roquebrussanne (Var). Roads, as the page gives them: the Chemin des Molières for about 1.8 km at the start, the Chemin des Hauts des Molières through the hamlet and the Chemin des Ribas until it becomes a forest track; tarmac again by the houses and the Les Arbousiers holiday centre after the Ribas track; the Chemin des Baumes, the Avenue du Portail, the Rue Georges Clémenceau and the Avenue Saint-Sébastien through the village; and 300 m along the D64 from the roundabout back to the Chemin des Molières. This is a lot of lane and street for a 10 km walk: the builder’s road check decides. No flocks with protection dogs named (the page’s quote mentions transhumance bells). Dog rule: none known.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Maison du temps libre – Les Molières – source des Ribas – Notre-Dame d’Inspiration – pas de la Nible – Les Orris (La Roquebrussanne)",
+      distance: 10,
+      elevation: 330,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Roquebrussanne through Les Molières, past the spring of Les Ribas and the chapel of Notre-Dame d’Inspiration, with a short there-and-back to the rocks of Les Orris, as the board publishes it (10 km, 330 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Maison du temps libre, 500 m south-west of the centre of La Roquebrussanne on the D64 towards Garéoult; a waymark post stands at the car park entrance.",
+        "sequence": "From the car park, go right along the Chemin des Molières for 900 m, following the orange waymarks. Leave the Chemin des Ferrages on your left and stay right on the Chemin des Molières for another 900 m. At the junction, leave it for the Chemin des Hauts des Molières on the left, go through the hamlet of Les Molières and fork left onto the Chemin des Ribas, where the road becomes a forest track. At the DFCI barrier “Saint-Louis”, take the track on the left across the Riolet stream, past the spring of Les Ribas, and keep straight on for 1.5 km until you reach houses and a tarmac road again. After the Les Arbousiers holiday centre, turn right, leaving the Chemin du pas de Saint-Louis on your left. Before an oratory, climb right on the path to the chapel of Notre-Dame d’Inspiration and keep right below the house built against the chapel. After the reservoir, go straight on to the pas de la Nible, then down to the left, leaving a water tank ahead. Where the orange waymarks split, go right for a there-and-back to the rock site of Les Orris. Come back and carry on down the stony path, which comes out on the left onto the Chemin des Baumes; follow it to its end. At the junction go left onto the Avenue du Portail, which becomes the Rue Georges Clémenceau; at the church of the Transfiguration go straight on along the Avenue Saint-Sébastien to the roundabout, then follow the D64 for 300 m and turn left onto the Chemin des Molières back to the car park.",
+        "switches": "Right along the Chemin des Molières for 900 m; stay right past the Chemin des Ferrages for 900 m more; left on the Chemin des Hauts des Molières through the hamlet; left on the Chemin des Ribas, which becomes a track; left at the Saint-Louis barrier across the Riolet, past the Ribas spring, 1.5 km to the houses; right after Les Arbousiers; right up the path to Notre-Dame d’Inspiration, right below the house; straight on past the reservoir to the pas de la Nible, left down; right at the split for the there-and-back to Les Orris; down the stony path to the Chemin des Baumes; left on the Avenue du Portail, Rue Georges Clémenceau, Avenue Saint-Sébastien; 300 m along the D64, left on the Chemin des Molières to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Des Molières vers les Orris (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-la-roquebrussanne_49.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruin-shaped rock formations of Les Orris among Aleppo pines above La Roquebrussanne): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The car park of the Maison du temps libre (La Roquebrussanne), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 39 OSM ways along the published line, 10.1 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Maison du temps libre, follow the orange waymarks along the Chemin des Molières to the hamlet, then up the Ribas track past the spring to Notre-Dame d’Inspiration and the pas de la Nible, out and back to Les Orris and down through the village to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10 km loop, 330 m of climb, 3 h 30, Moyen, between 355 m and 552 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Des Molières vers les Orris” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Des Molières vers les Orris» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The way down from Les Orris to the Chemin des Baumes is a stony path: take it slowly with your dog close"],
+      terrainType: "Lanes, forest tracks and stony paths",
+      shadeDescription: "Some shade in the pine and oak woods along the Ribas track and around Les Orris; the lanes at the start and the village streets are open.",
+      terrainDescription: "Quiet lanes lead out to the hamlet of Les Molières, then a forest track crosses the Riolet stream past the spring of Les Ribas. The walk climbs to the chapel of Notre-Dame d’Inspiration and the pas de la Nible, among Aleppo pines and holm oaks, to the strange ruin-like rocks of Les Orris, once lived in and now home to shy animals such as the genet.",
+      waterDescription: "The page names the Riolet stream and the spring of Les Ribas along the forest track, but not whether the spring is drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the lanes at the start, through the village and on the 300 m along the D64 at the end.",
+      tips: "Start at the car park of the Maison du temps libre, 500 m from the centre of La Roquebrussanne on the D64: 10 km with 330 m of climb, 3 h 30 as the tourist office lists, Moyen. The last 300 m follow the D64: keep your dog close.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Des Molières vers les Orris", url: "https://la-provence-verte.net/activites/randonnee-pedestre-la-roquebrussanne_49.html" },
+        { label: "Provence Verte & Verdon: Des Molières vers les Orris", url: "https://la-provence-verte.net/activites/randonnee-pedestre-la-roquebrussanne_49.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":6.8,"note":"Where the orange waymarks split, a short there-and-back to the Orris site, as the page directs."}],
+      startPoint: { lat: 43.334823, lng: 5.982444, label: "The car park of the Maison du temps libre (La Roquebrussanne), the published start" },
+      desc: "A loop from La Roquebrussanne past springs, chapels and pine woods to the ruin-like rocks of Les Orris: 10 km, 3 h 30 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-huveaune-mantelette-nans-les-pins': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “De l'Huveaune à Mantelette”, drawn on 38 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the Parking La Ferrage in Nans-les-Pins, the streets from the car park to the chapel of la Miséricorde walked both ways. The page gives 7 km, 227 m and 2h15; measured on the board’s GPX the loop is 8.57 km with 196 m of climb (km 22% off the page), so the measured figures are used: 8.6 km, 196 m, 2:45 h. Not an FFRandonnée-labelled circuit; waymarked yellow, partly on the red-and-white GR9A and GR9. Commune: Nans-les-Pins (Var). The walk follows the Huveaune downstream on forest tracks and does not reach the Sources et vasques de l’Huveaune, where dogs are banned even on a lead; no other dog rule known. Roads, as the page gives them: the Rue du Jas, the Cours du Général de Gaulle and the Grande Rue through the village (both ways), the Chemin de l’Orge past the old rehabilitation centre and the stables, and a tarmac road at the Sermax works; the rest is the GR9 forest track along the Huveaune (2.5 km), a ford and a yellow-waymarked path back (3 km). No flocks or pastoral zone in the page text.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Parking La Ferrage – chapelle de la Miséricorde – Chemin de l’Orge – piste de l’Huveaune – Mantelette (Nans-les-Pins)",
+      distance: 8.6,
+      elevation: 196,
+      hours: '2.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Nans-les-Pins down the GR9 to the banks of the Huveaune and back through woods and olive groves, as the board publishes it; figures measured on the board’s GPX (8.6 km, 196 m of climb, 2:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking La Ferrage in Nans-les-Pins, the board’s start.",
+        "sequence": "Leave the car park towards the centre by the Rue du Jas, beside the supermarket, to the Cours du Général de Gaulle. Turn left and walk its whole length, then take the Grande Rue on the left, past the church of Saint-Laurent, to the chapel of la Miséricorde at the far end. Facing the chapel, take the Chemin de l’Orge on the left, on the red-and-white GR9A and the yellow waymarks. At the crossroads with the Chemin du Barry, keep straight on along the Chemin de l’Orge, still on the yellow waymarks. Pass the old respiratory rehabilitation centre, go round the stables and at the junction turn right onto the tarmac road by the Sermax works. There, leave the Chemin des Roys on your left and carry on to the right along the main track, the GR9, also waymarked yellow. Follow it for 2.5 km, joining and then running along the Huveaune, to the main junction of forest tracks. After the bridge over the river, turn right onto track S39 “L’Huveaune”, waymarked red and white, and soon cross the river at a ford. Leave the GR9 going off to the left and bear right on the yellow-waymarked path; follow it for 3 km back to the chapel of la Miséricorde. Turn left and return to the car park the way you came.",
+        "switches": "Rue du Jas to the Cours du Général de Gaulle, left along it; left up the Grande Rue past Saint-Laurent to the chapel of la Miséricorde; left on the Chemin de l’Orge (GR9A, yellow); straight on at the Chemin du Barry; past the old centre and the stables, right on the tarmac road at Sermax; right on the GR9 track, leaving the Chemin des Roys; 2.5 km along the Huveaune to the main track junction; over the bridge, right on track S39, across the ford; right on the yellow path, leaving the GR9; 3 km back to la Miséricorde; left, back through the village to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, De l'Huveaune à Mantelette (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-nans-les-pins_89.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Huveaune running beside the forest track below Nans-les-Pins, or the ford on track S39): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.6 km from The Parking La Ferrage (Nans-les-Pins), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 38 OSM ways along the published line, 8.6 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking La Ferrage, go through the village to the chapel of la Miséricorde, then follow the GR9A on the Chemin de l’Orge and the GR9 track down along the Huveaune to track S39, across the ford and back on the yellow-waymarked path to the chapel, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The page gives 7 km, 227 m of climb and 2 h 15, Facile; measured on the board’s own GPX (Terrarium DEM) the loop is 8.6 km with 196 m of climb, about 2:45 h, between 398 m and 522 m, and those figures are used (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “De l'Huveaune à Mantelette” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «De l'Huveaune à Mantelette» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "Commune of Nans-les-Pins: dogs are banned even on a lead at the Sources et vasques de l’Huveaune («Chiens interdits, y compris en laisse»); this walk does not go there",
+          "OpenStreetMap ways along the board’s line (38 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, paths and village lanes",
+      shadeDescription: "Shade along the Huveaune and in the woods of the return path; the village streets, the lanes and the olive groves are open.",
+      terrainDescription: "The walk leaves Nans-les-Pins on part of the Chemin des Roys, the old pilgrims’ way to the Sainte-Baume, then follows a forest track down beside the Huveaune, a small coastal river that drove the region’s early mills and workshops. The way back winds between woods of holm oak, cotton-leaved cistus and olive groves.",
+      waterDescription: "The walk runs beside the Huveaune and crosses it at a ford, but the page gives no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead through the village and on the lanes to the Sermax works; the walk stays well downstream of the Sources de l’Huveaune, where dogs are banned.",
+      tips: "Start at the Parking La Ferrage in Nans-les-Pins: 8.6 km with 196 m of climb, about 2 h 45 measured on the board’s line (the page lists 7 km and 2 h 15). Track S39 crosses the Huveaune at a ford, which may be deep after heavy rain.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: De l'Huveaune à Mantelette", url: "https://la-provence-verte.net/activites/randonnee-pedestre-nans-les-pins_89.html" },
+        { label: "Provence Verte & Verdon: De l'Huveaune à Mantelette", url: "https://la-provence-verte.net/activites/randonnee-pedestre-nans-les-pins_89.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":5.98,"note":"The board’s own line goes a few tens of metres out and back here, a short side trip it draws."}],
+      startPoint: { lat: 43.370222, lng: 5.783572, label: "The Parking La Ferrage (Nans-les-Pins), the published start" },
+      desc: "A family loop from Nans-les-Pins on the old Chemin des Roys and down a forest track beside the Huveaune, back through woods and olive groves: 8.6 km, about 2 h 45 measured on the board’s line."
+    },
+    'provence-fregourieres-ponteves': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Sentier découverte - Les Frégourières”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the car park on the Place du Grand Jardin in Pontevès, the stretch from the village to the oratory walked both ways; the published 3 km, 115 m and 1h00 cover the whole walk (measured on the board’s GPX: 3.03 km, 88 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83 (blue), with discovery panels. Commune: Pontevès (Var). Roads, as the page gives them: the Chemin de Benaille and the Rue des Puits out of the village to the oratory, where the tarmac ends (both ways); the rest is woodland path and track. The walk stays at the foot and on the north flank of the Petit Bessillon and does not go to its summit (the summit walks, with an aerial passage using the hands, are not part of this batch); the page carries no fire-damage notice for this walk. The page names a steady climb (about 14%) for 400 m after its point 3. No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place du Grand Jardin – Rue des Puits – oratoire – pied du Petit Bessillon (Pontevès)",
+      distance: 3,
+      elevation: 115,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short lollipop from Pontevès up through the woods to the foot of the Petit Bessillon and back along its north flank, as the board publishes it (3 km, 115 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Place du Grand Jardin, Chemin de Benaille, in Pontevès; if it is full there are about ten more spaces a little lower down, or the Parking de l’Ubac on the Chemin de Tavernes.",
+        "sequence": "Leave the car park and go up the Chemin de Benaille to the left, then turn right into the Rue des Puits to leave the village. At the oratory, turn left onto the path, leaving the tarmac, and enter the woods. Pass the start panel of the discovery trail and climb, following the main path as it winds. At the junction after the Petit Bessillon marker post, carry on up to the right on the discovery trail (panel) to the foot of the Petit Bessillon; this stretch climbs at about 14% for 400 m. At the top of the climb, by a huge oak, turn right. Follow the path along the north flank of the Petit Bessillon before it starts down. At the track, turn right and go straight on back to the oratory, then return to the car park the way you came.",
+        "switches": "Up the Chemin de Benaille, right into the Rue des Puits; left onto the path at the oratory, into the woods past the trail panel; up the winding main path; right at the junction after the Petit Bessillon marker, up to the foot of the hill; right at the big oak, along the north flank and down; right on the track back to the oratory; back through the village to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Sentier découverte - Les Frégourières (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-ponteves_21.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the wooded path on the north flank of the Petit Bessillon above Pontevès, or the huge oak at the top of the climb): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3 km from The car park on the Place du Grand Jardin (Pontevès), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 10 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place du Grand Jardin, follow the blue waymarks up the Rue des Puits to the oratory, then the discovery-trail panels up through the woods to the foot of the Petit Bessillon, along its north flank and back down the track to the oratory and the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3 km loop, 115 m of climb, 1 h, Très facile, between 383 m and 480 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Sentier découverte - Les Frégourières” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Sentier découverte - Les Frégourières» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","After the Petit Bessillon marker post the path climbs at about 14% for 400 m: let your dog set an easy pace"],
+      terrainType: "Woodland paths and a track",
+      shadeDescription: "Some shade in the woods on the climb and along the north flank of the Petit Bessillon; the village lanes are open.",
+      terrainDescription: "A short walk at the foot of the Petit Bessillon, a hill shaped like a small volcano above Pontevès, with wide views. Panels along the path explain the colours, trees and scents of the hills and the traces left by the people who shaped the landscape.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead through the village to the oratory, where the woodland path starts.",
+      tips: "Start at the car park on the Place du Grand Jardin in Pontevès: 3 km with 115 m of climb, 1 h as the tourist office lists, Très facile. If the car park is full, there are more spaces a little lower down and at the Parking de l’Ubac.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Sentier découverte - Les Frégourières", url: "https://la-provence-verte.net/activites/randonnee-pedestre-ponteves_21.html" },
+        { label: "Provence Verte & Verdon: Sentier découverte - Les Frégourières", url: "https://la-provence-verte.net/activites/randonnee-pedestre-ponteves_21.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/93/177/42053981/Ponteves-Sentier-decouverte-Les-Fregourieres-fr-234049.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.553122, lng: 6.030346, label: "The car park on the Place du Grand Jardin (Pontevès), the published start" },
+      desc: "A short discovery loop from Pontevès through the woods to the foot of the Petit Bessillon, with wide views and panels on the life of the hills: 3 km, 1 h as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-argeries-defens-rians': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Des Argéries au défens”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the roundabout at the start of the Chemin des Argéries in Rians, the Chemin des Argéries walked both ways; the published 9 km, 210 m and 2h50 cover the whole walk (measured on the board’s GPX: 9.28 km, 193 m). Not an FFRandonnée-labelled circuit; waymarked yellow. Commune: Rians (Var). Roads, as the page gives them: the Chemin des Argéries past the houses at the start and end, and the tarmac communal lane through the houses of the Défens to the edge of the D3, which is not followed; the rest is woodland path, the old cart road to Aix (chemin du Font de la Baume) and the piste de la Mort de Jean Blanc. The page warns of hunting from September to February. No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin des Argéries – Le Défens – chemin du Font de la Baume – piste de la Mort de Jean Blanc (Rians)",
+      distance: 9,
+      elevation: 210,
+      hours: '2.83',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from Rians along the Chemin des Argéries, up through the oak woods and the old road to Aix to the hills of the Défens, and back down with views over the village, as the board publishes it (9 km, 210 m of climb, 2:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start beside the roundabout at the start of the Chemin des Argéries in Rians, the board’s start.",
+        "sequence": "Follow the signs for Les Argéries – Les Bencauds and turn left onto the Chemin des Argéries. On the right you pass a first dovecote with a square roof; ahead on the heights stand the arch-shaped ruins of the chapel of Saint-Pierre. Where the first houses line the lane, carry on along the Chemin des Argéries, past a second, round-roofed dovecote. After the last houses on the right, take the path at right angles climbing on the left; a wooden post with an arrow shows the way. The start of the climb is a little steep, through shady woods of old downy oaks with box and holly. At the end of the path, at the crossroads by the first houses of the Défens, turn left and follow the tarmac communal lane to the edge of the D3 (the oratory of Notre-Dame is across the road). Turn right onto the chemin du Font de la Baume, the old cart road to Aix-en-Provence, climbing among thyme, rosemary and savory. At its end, turn right onto the piste de la Mort de Jean Blanc, leave two paths on the left, and after a few hundred metres reach a crossroads at the high point (512 m). Take the track on the right, which goes gently down past a viewpoint over the hills and the farmed valley, then past the relay antennas with the village coming into view. At the end of the loop, turn left onto the way back to Les Argéries; at the bottom of the long descent, turn right and after a few hundred metres you are back at the car park.",
+        "switches": "Left onto the Chemin des Argéries past the square-roofed dovecote; on past the houses and the round-roofed dovecote; left up the path at the wooden post after the last houses, through the oak woods; left at the Défens crossroads, along the tarmac lane to the edge of the D3; right onto the chemin du Font de la Baume, the old road to Aix; right on the piste de la Mort de Jean Blanc to the high point (512 m); right, gently down past the viewpoint and the relay antennas; left back to Les Argéries; right at the bottom to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Des Argéries au défens (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-rians_192.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the old cart road to Aix climbing through thyme and rosemary above Rians, or the view over the village from the descent): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The roundabout at the start of the Chemin des Argéries (Rians), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 23 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the roundabout on the Chemin des Argéries, follow the yellow waymarks along the lane past the dovecotes, up the path to the Défens, along the old road to Aix and the piste de la Mort de Jean Blanc to the high point, then down past the antennas and back along the Chemin des Argéries, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km loop, 210 m of climb, 2 h 50, Moyen, between 369 m and 509 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Des Argéries au défens” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Des Argéries au défens» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Lanes, old cart road, woodland paths and tracks",
+      shadeDescription: "Shade in the oak woods on the first climb; the old road to Aix, the tracks on the hills and the lane are mostly open.",
+      terrainDescription: "The walk follows the Chemin des Argéries past dovecotes turned into houses, then climbs through still-wild woods of century-old downy oaks to the Défens. The old cart road to Aix, lined with thyme, rosemary and savory, leads up past the marks of old charcoal-burners’ platforms to the hills, where spring brings orchids, asphodels and wild irises, with wide views over the village and the hills around.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the Chemin des Argéries and on the lane through the houses of the Défens to the D3.",
+      tips: "Start beside the roundabout on the Chemin des Argéries in Rians: 9 km with 210 m of climb, 2 h 50 as the tourist office lists, Moyen. From September to February the Défens is hunted: check the hunting calendar at the hunters’ hall, 38 rue de la République in Rians, before you go.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Des Argéries au défens", url: "https://la-provence-verte.net/activites/randonnee-pedestre-rians_192.html" },
+        { label: "Provence Verte & Verdon: Des Argéries au défens", url: "https://la-provence-verte.net/activites/randonnee-pedestre-rians_192.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.606366, lng: 5.750829, label: "The roundabout at the start of the Chemin des Argéries (Rians), the published start" },
+      desc: "A loop from Rians past old dovecotes, up through oak woods and along the old cart road to Aix to the hills of the Défens, with wide views over the village: 9 km, 2 h 50 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-rigaude-jas-pujade-rians': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Rigaude, les Jas et la Pujade par Val Cros”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a lollipop from the stadium car park on the Chemin de la Garde in Rians, the Chemin de la Rigaude and the lower Chemin des Jas walked both ways; the published 7 km, 160 m and 2h00 cover the whole walk (measured on the board’s GPX: 6.79 km, 128 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83. Commune: Rians (Var). Roads, as the page gives them: the Chemin de la Rigaude past houses at the start, 200 m of the Chemin des Jas, the Chemin des Pujades from the first houses after the forest, then 650 m up the Chemin des Jas and its tarmac descent back to the stadium; the rest is the fire track “Font de Coste”, a drove road (draille) and woodland paths. A fair share of this walk may be on lanes: the builder’s road check decides. The page warns of hunting from September to February and names possible flocks with protection dogs (patous). Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stade – Chemin de la Rigaude – Chemin des Jas – piste Font de Coste – Val Cros – Chemin des Pujades (Rians)",
+      distance: 7,
+      elevation: 160,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A lollipop from the stadium of Rians up into the forest of Font de Coste and Val Cros and back by the lanes of Les Pujades and Les Jas, as the board publishes it (7 km, 160 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the stadium car park on the Chemin de la Garde in Rians, where a panel marks the start of the walk.",
+        "sequence": "From the car park, climb the Chemin de la Rigaude. At the junction after the houses, take the hairpin bend on the left onto the Chemin des Jas. After 200 m, turn right in a hairpin onto the fire track “Font de Coste” and follow the main track to a crossroads; go down to the left. At the next junction, turn left to leave the Font de Coste track and, 50 m later, go down to the left. After the descent in a wide bend, at the open forest grassland, leave the track to slip left and climb the drove road (draille), then go down the small path to the first houses. Turn left as you leave the forest and go straight on along the Chemin des Pujades; at the second junction turn left again. Climb the Chemin des Jas on the left; after 650 m you are back at the junction from the way out. Carry straight on down the tarmac lane and take the hairpin bend back to the car park.",
+        "switches": "Up the Chemin de la Rigaude; left in the hairpin onto the Chemin des Jas; right after 200 m onto the Font de Coste track, to the crossroads, left down; left off the Font de Coste track, left down again after 50 m; left up the drove road at the forest grassland, down the path to the first houses; left out of the forest along the Chemin des Pujades, left at the second junction; left up the Chemin des Jas for 650 m to the first junction; straight down the tarmac lane and the hairpin to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Rigaude, les Jas et la Pujade par Val Cros (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-rians_91.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the dry-stone terraces (restanques) in the forest of Val Cros above Rians): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The stadium car park on the Chemin de la Garde (Rians), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 10 OSM ways along the published line, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the stadium car park, follow the yellow waymarks up the Chemin de la Rigaude and the Chemin des Jas to the Font de Coste fire track, then down through Val Cros on the drove road and back by the Chemin des Pujades and the Chemin des Jas, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km loop, 160 m of climb, 2 h, Très facile, between 386 m and 459 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Rigaude, les Jas et la Pujade par Val Cros” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Rigaude, les Jas et la Pujade par Val Cros» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Fire tracks, a drove road, woodland paths and lanes",
+      shadeDescription: "Some shade in the forest of Font de Coste and Val Cros; the lanes at the start and end and the forest grassland are open.",
+      terrainDescription: "An easy walk into the forest above Rians, where many dry-stone terraces (restanques) recall its old uses: grazing, charcoal-burning and truffle-growing. A drove road crosses a forest grassland, and several viewpoints look out over the surrounding hills.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the lanes at the start and end, and watch for flocks guarded by protection dogs, as the page warns.",
+      tips: "Start at the stadium car park on the Chemin de la Garde in Rians: 7 km with 160 m of climb, 2 h as the tourist office lists, Très facile. From September to February there may be drives on Wednesdays, Sundays and public holidays: check at the hunters’ hall, 38 rue de la République (next to the town hall), whether the Clos de Nielle area is concerned.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Rigaude, les Jas et la Pujade par Val Cros", url: "https://la-provence-verte.net/activites/randonnee-pedestre-rians_91.html" },
+        { label: "Provence Verte & Verdon: Rigaude, les Jas et la Pujade par Val Cros", url: "https://la-provence-verte.net/activites/randonnee-pedestre-rians_91.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/125/69/32785789/cirkwi_Rians-Rigaudeles-Jas-et-la-Pujade-par-Val-Cros-fr-282648.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.604279, lng: 5.755375, label: "The stadium car park on the Chemin de la Garde (Rians), the published start" },
+      desc: "An easy loop from Rians into the forest of Font de Coste and Val Cros, past old terraces and charcoal platforms, back by quiet lanes: 7 km, 2 h as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-a-l-ombre-des-bois-seillons': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “A l'ombre des bois”, drawn on 4 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a loop from the car park next to the recycling centre, 1276 Chemin des Carmes, Seillons-Source-d’Argens; the published 3 km, 100 m and 1h30 cover the whole walk (measured on the board’s GPX: 2.94 km, 93 m; measured time 1:00, the page’s time allows for the nature panels). FFRandonnée-labelled circuit, waymarked by the CDRP 83 (blue), with children’s nature panels. Commune: Seillons-Source-d’Argens (Var). Roads: none named; woodland path and track. The page’s visitor notice: the area (“Puits d’Agnier” sector) is hunted from August to February, check the hunters’ drive schedule. The page also warns that a shooting club near the end of the walk is active on Thursday and Saturday afternoons (13:30–16:00) and Sunday mornings (9:00–12:00). No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin des Carmes – Suei Rouvelong – Stèle de la Résistance – Puits d’Agnier woods (Seillons-Source-d’Argens)",
+      distance: 3,
+      elevation: 100,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop through the communal woods of Seillons-Source-d’Argens to the Suei Rouvelong and the Resistance memorial, as the board publishes it (3 km, 100 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park next to the recycling centre, 1276 Chemin des Carmes, Seillons-Source-d’Argens, by the start panel.",
+        "sequence": "Slip onto the woodland path to the right of the start panel and climb straight up it, staying on the main path and following the signs for “Suei Rouvelong”, a rain-fed pond used by hunters. At the suei, go down to the left towards “Stèle Résistance”; at the next junction turn left again, still towards the memorial, and reach it. At the memorial, turn left. At the junction with the sign “Chemin des Résistants et des parachutages”, carry on to the left along the track back to the start, past the shooting club.",
+        "switches": "Up the woodland path right of the start panel to the Suei Rouvelong; left down towards Stèle Résistance, left again to the memorial; left at the memorial; left on the track at the Chemin des Résistants et des parachutages sign, past the shooting club to the start.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, A l'ombre des bois (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_74.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shady woodland path in the communal forest of Seillons-Source-d’Argens, or the Suei Rouvelong pond): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3 km from The car park next to the recycling centre on the Chemin des Carmes (Seillons-Source-d’Argens), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 4 OSM ways along the published line, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Chemin des Carmes, follow the blue waymarks up through the woods to the Suei Rouvelong, then down to the Stèle de la Résistance and back along the Chemin des Résistants et des parachutages track to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3 km loop, 100 m of climb, 1 h 30, Très facile, between 311 m and 403 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “A l'ombre des bois” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «A l'ombre des bois» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (4 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog"],
+      terrainType: "Woodland path and track",
+      shadeDescription: "Mostly shaded: the page calls it a shady walk in the communal forest.",
+      terrainDescription: "A short family nature trail in the communal woods of Seillons-Source-d’Argens, with panels on animal tracks, plants and local history, a rain-fed pond, a memorial to the Resistance and the wartime parachute drops, and a view of the village.",
+      waterDescription: "The Suei Rouvelong is a rain-fed pond used by hunters, not drinking water, and the page gives no other water. Bring water and a bowl for your dog.",
+      dogNotes: "Near the end the track passes a shooting club: if your dog is afraid of bangs, avoid Thursday and Saturday afternoons and Sunday mornings, and keep it on a lead there.",
+      tips: "Start at the car park next to the recycling centre on the Chemin des Carmes: 3 km with 100 m of climb, 1 h 30 as the tourist office lists, Très facile. From August to February the woods are hunted: check the hunters’ drive schedule for the “Puits d’Agnier” sector before you go.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: A l'ombre des bois", url: "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_74.html" },
+        { label: "Provence Verte & Verdon: A l'ombre des bois", url: "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_74.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.50371, lng: 5.887121, label: "The car park next to the recycling centre on the Chemin des Carmes (Seillons-Source-d’Argens), the published start" },
+      desc: "A short, shaded family nature trail through the communal woods of Seillons-Source-d’Argens to a pond and a Resistance memorial: 3 km, 1 h 30 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-le-gascon-seillons': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Provence Verte & Verdon, itinéraires de randonnée: “Le Gascon”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Provence Verte & Verdon Tourisme walk page (Apidae): a loop from the esplanade at the barrier 600 m up a lane off the D70 (turn 50 m after the cave de Gaspard, towards Saint-Maximin); the published 7.5 km, 170 m and 2h30 cover the whole walk (measured on the board’s GPX: 7.37 km, 165 m). FFRandonnée-labelled circuit, waymarked by the CDRP 83 (blue). Commune: Seillons-Source-d’Argens (Var). Roads: none named on the walk itself (the 600 m lane is the access drive); it is track, forest path, a balcony path, plateau track and the 3 km valley track of the Vallon du Boucher. The page crosses an Espace Naturel Sensible. The page’s visitor notice: the “Boucher” sector is hunted from August to February (check the drive schedule), and the waymarks have worn away on the plateau as far as the descent into the Vallon du Boucher, so the GPX is strongly advised. The page names a steep, stony climb between its points 2 and 3 and advises walking boots. No flocks or pastoral zone in the page text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Esplanade below Le Gascon – sentier en balcon – plateau – Vallon du Boucher (Seillons-Source-d’Argens)",
+      distance: 7.5,
+      elevation: 170,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the esplanade above Seillons-Source-d’Argens up to a balcony path and the plateau and back down the Vallon du Boucher, as the board publishes it (7.5 km, 170 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the village, take the D70 towards Saint-Maximin, turn right 50 m after the cave de Gaspard and drive 600 m to the barrier; park on the esplanade on the right.",
+        "sequence": "From the car park, head to the far end of the esplanade and slip onto the track on the left. At the junction, carry on right along the olive grove, past a pond and a hunters’ post. Above the houses, climb the stony track on the left into the forest. At the end of this hard climb, turn right onto the balcony path. At the junction keep right, then right again to reach a track on the plateau, and follow it; here the waymarks have worn away, so keep to the GPX line. At the track junction (hunters’ post no. 20), turn left and follow the main track to start the descent. At the bottom, turn left and stay on the main track down the Vallon du Boucher, which narrows and zigzags for 3 km. At the barrier, turn left back to the car park.",
+        "switches": "To the far end of the esplanade, left on the track; right at the junction along the olive grove past the pond; left up the steep stony track into the forest above the houses; right on the balcony path; right and right again to the plateau track; left at hunters’ post 20, down the main track; left at the bottom, 3 km down the Vallon du Boucher; left at the barrier to the car park.",
+        "sources": [
+          {
+            "label": "Provence Verte & Verdon Tourisme, Le Gascon (GPX from the walk page)",
+            "url": "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_9.html",
+            "authority": "Provence Verte & Verdon Tourisme",
+            "tag": "tourism office walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shady, winding track of the Vallon du Boucher, or the view from the balcony path towards the Sainte-Victoire): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from The esplanade at the barrier off the D70 (Seillons-Source-d’Argens), as Provence Verte & Verdon, itinéraires de randonnée publishes it; the stored line is drawn on 12 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the esplanade off the D70, follow the blue waymarks along the olive grove and up the stony track into the forest, then right along the balcony path to the plateau, left at hunters’ post 20 and down the Vallon du Boucher back to the barrier, as the tourist office describes it; the waymarks are worn on the plateau, so use the GPX there.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.5 km loop, 170 m of climb, 2 h 30, Facile, between 334 m and 500 m (Provence Verte & Verdon Tourisme, walk page on la-provence-verte.net). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Provence Verte & Verdon Tourisme, “Le Gascon” (walk page)",
+          "Provence Verte & Verdon Tourisme, walk page «Le Gascon» on la-provence-verte.net: route, figures, directions and GPX (Apidae)",
+          "FFRandonnée-labelled circuit, waymarked by the CDRP 83 (Comité départemental de la randonnée pédestre du Var)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The climb from the houses into the forest is steep and stony, and the page advises walking boots: let your dog set an easy pace"],
+      terrainType: "Forest tracks, a balcony path and a valley track",
+      shadeDescription: "Shade in the oak forest on the climb and in the green, shady Vallon du Boucher; the balcony path and the plateau are open.",
+      terrainDescription: "On the heights above the village, the path climbs quickly through an oak forest, then runs along a balcony with wide views of the Loube, the Sainte-Baume, the Mont Aurélien, the Sainte-Victoire and the two Bessillons. The way down follows the cool, green Vallon du Boucher as it narrows and winds.",
+      waterDescription: "The page names a pond near the start, by a hunters’ post, but no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "The plateau and the valley are a hunting area from August to February: keep your dog close and on a lead on drive days.",
+      tips: "Start at the esplanade off the D70 (turn right 50 m after the cave de Gaspard, then 600 m to the barrier): 7.5 km with 170 m of climb, 2 h 30 as the tourist office lists, Facile. The tourist office warns that the waymarks have worn away on the plateau as far as the descent into the Vallon du Boucher: follow the GPX there. From August to February the “Boucher” sector is hunted: check the hunters’ drive schedule before you go.",
+      sourceLinks: [
+        { label: "Provence Verte & Verdon: Le Gascon", url: "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_9.html" },
+        { label: "Provence Verte & Verdon: Le Gascon", url: "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_9.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.498665, lng: 5.864541, label: "The esplanade at the barrier off the D70 (Seillons-Source-d’Argens), the published start" },
+      desc: "A loop above Seillons-Source-d’Argens through oak woods to a balcony path with views of the Sainte-Baume and the Sainte-Victoire, and down the cool Vallon du Boucher: 7.5 km, 2 h 30 as Provence Verte & Verdon Tourisme lists."
+    },
+    'provence-tournee-des-chenes-theze': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 10, Provence Verte and Sisteronais, Provence & Côte d’Azur).
+      // Rando Sisteron Alpes Provençales (Geotrek): “La tournée des Chênes (N°1)”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Geotrek “Boucle” (Communauté de communes du Sisteronais-Buëch, Rando Sisteron Alpes Provençales, trek 17180): a loop from the town hall of Thèze, with the Route de Thèze near the village walked both ways; the published 9.02 km, 265 m and 3 h cover the whole walk (drawn 9.01 km; measured climb 238 m). The optional side trip from La Corpatasse up to the village of Sigoyer (805 m) and its viewing table is not part of the drawn line or the figures (the line tops out at about 750 m). Communes: Thèze (start), Sigoyer (Alpes-de-Haute-Provence). Protected areas: none in the facts. Roads (local OSM extract of 10 Dec): 294 m of tertiary road (the D4 for 200 m, from where the route joins it south to Haut Planet, plus crossings), just under the 300 m limit; 2.6 km of unclassified farm lanes (including the Route de Thèze and the 2.5 km lane after La Pita); 0.2 km of village streets; the rest is track (4.1 km) and path (1.8 km). The board says to leave one track where it becomes private and carry on by a stony path. The route crosses the Mousson at a ford. No flocks or pastoral zone in the board text. Dog rule: none known.
+      // The stored line follows the board’s own line, 100% and 98%.
+      area: "Mairie de Thèze – Haut Planet – Les Sagnières – La Corpatasse – Chantemerle – Mousson (Thèze, Sigoyer)",
+      distance: 9,
+      elevation: 265,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Thèze over open farmland and through a pine wood to Les Sagnières, La Corpatasse and Chantemerle and back across the Mousson, with the Route de Thèze near the village walked both ways, as the board publishes it (9 km, 265 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the town hall of Thèze and park at the church car park: from Sisteron (17 km), take the D 4085, then the D 4 north to Thèze.",
+        "sequence": "From the town hall of Thèze, take the road heading north-east. At the first crossroads, turn right twice. Follow the Route de Thèze to the right; it turns into a track and then a path down to the D4. Follow the D4 due south for 200 m to Haut Planet, then take the farm track that climbs behind the farm to Les Sagnières. At the Les Sagnières junction (625 m), take the track on the left across the fields above the Ravin des Vignes. Take the track on the right beside a field and soon leave it where it becomes a private way, carrying on along a stony path. At La Corpatasse (670 m, marker 7), carry on along the track to the right; it soon becomes a path through a pine wood. At Chantemerle (670 m), go straight on down the path, cross the Mousson at a ford shortly after and climb back up to the road. Follow the road towards Thèze. After La Pita, at the crossroads, turn left for 2,500 m. Once back on the Route de Thèze, retrace your steps to the village square.",
+        "switches": "North-east from the town hall, right twice at the first crossroads; right along the Route de Thèze, track then path down to the D4; 200 m south on the D4 to Haut Planet; up the farm track behind the farm to Les Sagnières (625 m); left across the fields above the Ravin des Vignes; right beside a field, then on along the stony path where the track turns private; right on the track at La Corpatasse (marker 7), into the pine wood; straight down at Chantemerle, across the Mousson at the ford, up to the road; towards Thèze, left after La Pita for 2.5 km; back along the Route de Thèze to the village square.",
+        "sources": [
+          {
+            "label": "Communauté de communes du Sisteronais-Buëch, La tournée des Chênes (N°1) (Geotrek trek 17180)",
+            "url": "https://rando.sisteron-alpesprovencales.fr/trek/17180-La-tournee-des-Chenes-(N1)",
+            "authority": "Communauté de communes du Sisteronais-Buëch",
+            "tag": "intercommunal walking network",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the open farmland around Les Sagnières with the Durance valley and the lower Buëch valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The town hall of Thèze, parking by the church (Thèze), as Rando Sisteron Alpes Provençales (Geotrek) publishes it; the stored line is drawn on 22 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the town hall of Thèze, follow the Route de Thèze down to the D4 and south to Haut Planet, then up the farm track to Les Sagnières, along the stony path to La Corpatasse (marker 7), down through the pine wood to Chantemerle and the Mousson ford and back on the farm lanes to Thèze, as the board describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km loop, 265 m of climb, 3:00 h, Facile, between 525 m and 756 m (Communauté de communes du Sisteronais-Buëch, Geotrek record 17180 on Rando Sisteron Alpes Provençales). The stored line follows the board’s own Geotrek line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Communauté de communes du Sisteronais-Buëch, “La tournée des Chênes (N°1)” (Rando Sisteron Alpes Provençales)",
+          "Communauté de communes du Sisteronais-Buëch, Geotrek trek 17180 «La tournée des Chênes (N°1)» on rando.sisteron-alpesprovencales.fr: route, figures, directions and line",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Farm tracks and lanes, a stony path and a pine wood",
+      shadeDescription: "Some shade in the pine wood after La Corpatasse; the farm tracks, fields and lanes are open.",
+      terrainDescription: "A pleasant walk in very open country between Thèze and Sigoyer, best in spring and autumn. Farm tracks cross fields above the Ravin des Vignes to the hamlet of Les Sagnières, a stony path and a pine wood lead to Chantemerle, and a ford crosses the Mousson before farm lanes bring you back, with wide views over the Durance valley and the lower Buëch.",
+      waterDescription: "The route crosses the Mousson at a ford, but the board names no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the 200 m along the D4 and on the farm lanes back to Thèze, and keep it on the path where the board says the track turns private.",
+      tips: "Start at the town hall of Thèze, parking by the church, 17 km from Sisteron by the D 4085 and the D 4: 9 km with 265 m of climb, 3 h as the board lists, Facile. The board names three possible starts: Thèze, the hamlet of Les Sagnières (Forest des Grosses) and Sigoyer. From La Corpatasse an optional track climbs to the village of Sigoyer and its viewing table over the Durance valley and back; it is not included in the figures. The Mousson is crossed at a ford. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "Rando Sisteron Alpes Provençales: La tournée des Chênes (N°1)", url: "https://rando.sisteron-alpesprovencales.fr/trek/17180-La-tournee-des-Chenes-(N1)" },
+        { label: "Rando Sisteron Alpes Provençales: La tournée des Chênes (N°1)", url: "https://rando.sisteron-alpesprovencales.fr/trek/17180-La-tournee-des-Chenes-(N1)" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.318829, lng: 5.92143, label: "The town hall of Thèze, parking by the church (Thèze), the published start" },
+      desc: "A pleasant mid-season loop from Thèze over open farmland and through a pine wood, with wide views over the Durance valley and the lower Buëch: 9 km, 3 h as the Communauté de communes du Sisteronais-Buëch lists."
     }
   };
 

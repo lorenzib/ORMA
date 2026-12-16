@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-defens-de-valpeironne-entrecasteaux",
+  "distanceKm": 7,
+  "ascentM": 190,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 162
+    },
+    {
+      "km": 0.5,
+      "elev": 170
+    },
+    {
+      "km": 1.1,
+      "elev": 255
+    },
+    {
+      "km": 1.6,
+      "elev": 293
+    },
+    {
+      "km": 1.8,
+      "elev": 298
+    },
+    {
+      "km": 2.1,
+      "elev": 297
+    },
+    {
+      "km": 2.6,
+      "elev": 277
+    },
+    {
+      "km": 3.2,
+      "elev": 265
+    },
+    {
+      "km": 3.6,
+      "elev": 247
+    },
+    {
+      "km": 4.2,
+      "elev": 212
+    },
+    {
+      "km": 4.7,
+      "elev": 188
+    },
+    {
+      "km": 5.2,
+      "elev": 191
+    },
+    {
+      "km": 5.8,
+      "elev": 170
+    },
+    {
+      "km": 6.3,
+      "elev": 169
+    },
+    {
+      "km": 6.6,
+      "elev": 157
+    },
+    {
+      "km": 6.8,
+      "elev": 157
+    },
+    {
+      "km": 7,
+      "elev": 162
+    }
+  ]
+}

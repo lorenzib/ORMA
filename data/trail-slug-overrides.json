@@ -14608,6 +14608,71 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "provence-defens-de-valpeironne-entrecasteaux": {
+      "name": "Défens de Valpeironne loop from Entrecasteaux",
+      "slug": "defens-de-valpeironne-loop-from-entrecasteaux",
+      "gloss": "a loop from the château of Entrecasteaux across the Bresque and up through the woods of the Défens de Valpeironne, with a view over the Bresque valley, and back round the Grand Pré"
+    },
+    "provence-les-colles-entrecasteaux": {
+      "name": "Les Colles loop from Entrecasteaux",
+      "slug": "les-colles-loop-from-entrecasteaux",
+      "gloss": "a short family loop from the château of Entrecasteaux over the Bresque by the Pont Saint-Pierre and up onto the wooded hill of Les Colles"
+    },
+    "provence-esparron-saint-martin-de-pallieres": {
+      "name": "Saint-Martin-de-Pallières loop from Esparron-de-Pallières",
+      "slug": "saint-martin-de-pallieres-loop-from-esparron-de-pallieres",
+      "gloss": "a loop from Esparron-de-Pallières along woodland tracks and a stream to the hilltop village of Saint-Martin-de-Pallières and back through the woods"
+    },
+    "provence-foret-de-fox-amphoux": {
+      "name": "Forêt de Fox-Amphoux loop from the Ancien Chemin de Rognette",
+      "slug": "foret-de-fox-amphoux-loop-from-the-ancien-chemin-de-rognette",
+      "gloss": "a short shaded loop below the old village of Fox-Amphoux through oak woods to the Chapelle Saint-Ulfar and a clearing of oaks, on a children’s treasure-hunt trail"
+    },
+    "provence-au-coeur-du-defens-gareoult": {
+      "name": "Défens forest loop from Garéoult",
+      "slug": "defens-forest-loop-from-gareoult",
+      "gloss": "a loop from the top of the Chemin des Clos above Garéoult on fire tracks and stony paths through the oak woods of the communal forest of the Défens"
+    },
+    "provence-molieres-orris-la-roquebrussanne": {
+      "name": "Les Molières and Les Orris loop from La Roquebrussanne",
+      "slug": "les-molieres-and-les-orris-loop-from-la-roquebrussanne",
+      "gloss": "a loop from La Roquebrussanne through the hamlet of Les Molières, past the spring of Les Ribas and the chapel of Notre-Dame d’Inspiration to the rock formations of Les Orris"
+    },
+    "provence-huveaune-mantelette-nans-les-pins": {
+      "name": "Huveaune and Mantelette loop from Nans-les-Pins",
+      "slug": "huveaune-and-mantelette-loop-from-nans-les-pins",
+      "gloss": "a family loop from Nans-les-Pins on the old Chemin des Roys and the GR9 down to the banks of the Huveaune, back through woods and olive groves"
+    },
+    "provence-fregourieres-ponteves": {
+      "name": "Les Frégourières loop from Pontevès",
+      "slug": "les-fregourieres-loop-from-ponteves",
+      "gloss": "a short discovery loop from Pontevès up through the woods to the foot of the Petit Bessillon and back along its north flank"
+    },
+    "provence-argeries-defens-rians": {
+      "name": "Les Argéries and Le Défens loop from Rians",
+      "slug": "les-argeries-and-le-defens-loop-from-rians",
+      "gloss": "a loop from Rians along the Chemin des Argéries past old dovecotes, up through oak woods and the old cart road to Aix to the hills of the Défens, with views over the village"
+    },
+    "provence-rigaude-jas-pujade-rians": {
+      "name": "Rigaude, Les Jas and La Pujade loop from Rians",
+      "slug": "rigaude-les-jas-and-la-pujade-loop-from-rians",
+      "gloss": "an easy loop from the stadium of Rians up into the forest of Font de Coste and Val Cros, past old terraces and charcoal platforms, and back by the lanes of Les Pujades and Les Jas"
+    },
+    "provence-a-l-ombre-des-bois-seillons": {
+      "name": "Suei Rouvelong and Stèle de la Résistance woodland loop from Seillons-Source-d’Argens",
+      "slug": "suei-rouvelong-and-stele-de-la-resistance-woodland-loop-from-seillons-source-d-argens",
+      "gloss": "a short shaded nature-trail loop through the communal woods of Seillons-Source-d’Argens to the Suei Rouvelong pond and the Resistance memorial"
+    },
+    "provence-le-gascon-seillons": {
+      "name": "Le Gascon and Vallon du Boucher loop from Seillons-Source-d’Argens",
+      "slug": "le-gascon-and-vallon-du-boucher-loop-from-seillons-source-d-argens",
+      "gloss": "a loop above Seillons-Source-d’Argens up through oak woods to a balcony path and the plateau, with views of the Sainte-Baume and the Sainte-Victoire, and down the cool Vallon du Boucher"
+    },
+    "provence-tournee-des-chenes-theze": {
+      "name": "La tournée des Chênes loop from Thèze",
+      "slug": "la-tournee-des-chenes-loop-from-theze",
+      "gloss": "a loop from Thèze over open farmland to the hamlet of Les Sagnières, along a stony path and through a pine wood to Chantemerle, across the Mousson at a ford and back on farm lanes"
     }
   }
 }

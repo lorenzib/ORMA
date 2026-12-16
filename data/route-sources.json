@@ -24121,6 +24121,110 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "provence-defens-de-valpeironne-entrecasteaux": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_23.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Le Défens de Valpeironne",
+      "quote": "Départ : Place Bruny d'Entrecasteaux (au pied du château) · Boucle · Distance : 7 km · Dénivelé : +190 m · Durée : 2h15 · Difficulté : Facile · Balisage : Rouge",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-les-colles-entrecasteaux": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-entrecasteaux_24.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Les Colles",
+      "quote": "Départ : Place Bruny d'Entrecasteaux · Boucle · Distance : 4,5 km · Dénivelé : +155 m · Durée : 1h35 · Difficulté : Très facile · Balisage : Jaune",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-esparron-saint-martin-de-pallieres": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-esparron-de-pallieres_1.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Entre Esparron et Saint Martin",
+      "quote": "Départ : Parking au-dessus de la Mairie · Boucle · Distance : 8,5 km · Dénivelé : +150 m · Durée : 2h30 · Difficulté : Facile · Balisage : Jaune",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-foret-de-fox-amphoux": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-fox-amphoux_87.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Le trésor du petit peuple | La forêt de Fox Amphoux",
+      "quote": "Départ : Parking à l'entrée de l'Ancien Chemin de Rognette (citerne) au pied de la D232 · Boucle · Distance : 4,5 km · Dénivelé : +65 m · Durée : 2h15 · Difficulté : Très facile · Balisage : Jaune + Panneaux Randonner Autrement",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-au-coeur-du-defens-gareoult": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-gareoult_50.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Au coeur du Défens",
+      "quote": "Départ : Réservoir d'eau en haut du chemin des Clos · Boucle · Distance : 7 km · Dénivelé : +240 m · Durée : 2h30 · Difficulté : Facile · Balisage : Vert",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-molieres-orris-la-roquebrussanne": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-la-roquebrussanne_49.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Des Molières vers les Orris",
+      "quote": "Départ : Parking maison du temps libre · Boucle · Distance : 10 km · Dénivelé : +330 m · Durée : 3h30 · Difficulté : Moyen · Balisage : Orange",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-huveaune-mantelette-nans-les-pins": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-nans-les-pins_89.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "De l'Huveaune à Mantelette",
+      "quote": "Départ : Parking La Ferrage · Boucle · Distance : 7 km · Dénivelé : +227 m · Durée : 2h15 · Difficulté : Facile · Balisage : Jaune + Blanc/Rouge",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-fregourieres-ponteves": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-ponteves_21.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Sentier découverte - Les Frégourières",
+      "quote": "Départ : Parking Place du Grand Jardin - Chemin de Benaille · Boucle · Distance : 3 km · Dénivelé : +115 m · Durée : 1h00 · Difficulté : Très facile · Balisage : Bleu",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-argeries-defens-rians": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-rians_192.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Des Argéries au défens",
+      "quote": "Départ : Chemin des Argéries, en bord de rond-point · Boucle · Distance : 9 km · Dénivelé : +210 m · Durée : 2h50 · Difficulté : Moyen · Balisage : Jaune",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-rigaude-jas-pujade-rians": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-rians_91.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Rigaude, les Jas et la Pujade par Val Cros",
+      "quote": "Départ : Stade - Chemin de la garde · Boucle · Distance : 7 km · Dénivelé : +160 m · Durée : 2h00 · Difficulté : Très facile · Balisage : Jaune",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-a-l-ombre-des-bois-seillons": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_74.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "A l'ombre des bois",
+      "quote": "Départ : Parking à côté de la déchetterie - 1276 Chemin des Carmes · Boucle · Distance : 3 km · Dénivelé : +100 m · Durée : 1h30 · Difficulté : Très facile · Balisage : Bleu",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-le-gascon-seillons": {
+      "url": "https://la-provence-verte.net/activites/randonnee-pedestre-seillons-source-d-argens_9.html",
+      "publisher": "Provence Verte & Verdon Tourisme",
+      "name": "Le Gascon",
+      "quote": "Départ : esplanade à 600 m de la D70 après la cave de Gaspard · Boucle · Distance : 7,5 km · Dénivelé : +170 m · Durée : 2h30 · Difficulté : Facile · Balisage : Bleu",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "provence-tournee-des-chenes-theze": {
+      "url": "https://rando.sisteron-alpesprovencales.fr/trek/17180-La-tournee-des-Chenes-(N1)",
+      "publisher": "Communauté de communes du Sisteronais-Buëch",
+      "name": "La tournée des Chênes (N°1)",
+      "quote": "Départ : Mairie, Thèze · Boucle · Distance : 9 km · Dénivelé positif : 265 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }

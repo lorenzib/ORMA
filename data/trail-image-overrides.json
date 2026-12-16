@@ -36901,6 +36901,21 @@
       }
     },
     {
+      "id": "provence-a-l-ombre-des-bois-seillons",
+      "approvedReviewId": "orma-route-map-provence-a-l-ombre-des-bois-seillons",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-a-l-ombre-des-bois-seillons-route-map.jpg",
+        "heroImage": "images/trails/provence-a-l-ombre-des-bois-seillons-route-map.jpg",
+        "imageAlt": "Route map of Suei Rouvelong and Stèle de la Résistance woodland loop from Seillons-Source-d’Argens: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-aiguilles-de-valbelle",
       "approvedReviewId": "orma-route-map-provence-aiguilles-de-valbelle",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -36953,6 +36968,36 @@
         "imageIcon": "images/trails/provence-arche-du-ponadieu-saint-vallier-route-map.jpg",
         "heroImage": "images/trails/provence-arche-du-ponadieu-saint-vallier-route-map.jpg",
         "imageAlt": "Route map of Arche naturelle de Ponadieu loop from the Chemin de la Siagne: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-argeries-defens-rians",
+      "approvedReviewId": "orma-route-map-provence-argeries-defens-rians",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-argeries-defens-rians-route-map.jpg",
+        "heroImage": "images/trails/provence-argeries-defens-rians-route-map.jpg",
+        "imageAlt": "Route map of Les Argéries and Le Défens loop from Rians: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-au-coeur-du-defens-gareoult",
+      "approvedReviewId": "orma-route-map-provence-au-coeur-du-defens-gareoult",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-au-coeur-du-defens-gareoult-route-map.jpg",
+        "heroImage": "images/trails/provence-au-coeur-du-defens-gareoult-route-map.jpg",
+        "imageAlt": "Route map of Défens forest loop from Garéoult: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -37891,6 +37936,21 @@
       }
     },
     {
+      "id": "provence-defens-de-valpeironne-entrecasteaux",
+      "approvedReviewId": "orma-route-map-provence-defens-de-valpeironne-entrecasteaux",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-defens-de-valpeironne-entrecasteaux-route-map.jpg",
+        "heroImage": "images/trails/provence-defens-de-valpeironne-entrecasteaux-route-map.jpg",
+        "imageAlt": "Route map of Défens de Valpeironne loop from Entrecasteaux: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-defens-des-colettes",
       "approvedReviewId": "orma-route-map-provence-defens-des-colettes",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -37966,6 +38026,21 @@
       }
     },
     {
+      "id": "provence-esparron-saint-martin-de-pallieres",
+      "approvedReviewId": "orma-route-map-provence-esparron-saint-martin-de-pallieres",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-esparron-saint-martin-de-pallieres-route-map.jpg",
+        "heroImage": "images/trails/provence-esparron-saint-martin-de-pallieres-route-map.jpg",
+        "imageAlt": "Route map of Saint-Martin-de-Pallières loop from Esparron-de-Pallières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-ferme-brulee-demandolx",
       "approvedReviewId": "orma-route-map-provence-ferme-brulee-demandolx",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -38003,6 +38078,21 @@
         "imageIcon": "images/trails/provence-fissac-seyne-route-map.jpg",
         "heroImage": "images/trails/provence-fissac-seyne-route-map.jpg",
         "imageAlt": "Route map of Clairière de Fissac loop from the Col du Fanget: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-foret-de-fox-amphoux",
+      "approvedReviewId": "orma-route-map-provence-foret-de-fox-amphoux",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-foret-de-fox-amphoux-route-map.jpg",
+        "heroImage": "images/trails/provence-foret-de-fox-amphoux-route-map.jpg",
+        "imageAlt": "Route map of Forêt de Fox-Amphoux loop from the Ancien Chemin de Rognette: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -38063,6 +38153,21 @@
         "imageIcon": "images/trails/provence-foret-du-prieure-ganagobie-route-map.jpg",
         "heroImage": "images/trails/provence-foret-du-prieure-ganagobie-route-map.jpg",
         "imageAlt": "Route map of Forêt du Prieuré loop from Ganagobie: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-fregourieres-ponteves",
+      "approvedReviewId": "orma-route-map-provence-fregourieres-ponteves",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-fregourieres-ponteves-route-map.jpg",
+        "heroImage": "images/trails/provence-fregourieres-ponteves-route-map.jpg",
+        "imageAlt": "Route map of Les Frégourières loop from Pontevès: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -38198,6 +38303,21 @@
         "imageIcon": "images/trails/provence-hameaux-de-verdaches-route-map.jpg",
         "heroImage": "images/trails/provence-hameaux-de-verdaches-route-map.jpg",
         "imageAlt": "Route map of Hamlets of Verdaches loop from Verdaches: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-huveaune-mantelette-nans-les-pins",
+      "approvedReviewId": "orma-route-map-provence-huveaune-mantelette-nans-les-pins",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-huveaune-mantelette-nans-les-pins-route-map.jpg",
+        "heroImage": "images/trails/provence-huveaune-mantelette-nans-les-pins-route-map.jpg",
+        "imageAlt": "Route map of Huveaune and Mantelette loop from Nans-les-Pins: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -38371,6 +38491,21 @@
       }
     },
     {
+      "id": "provence-le-gascon-seillons",
+      "approvedReviewId": "orma-route-map-provence-le-gascon-seillons",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-le-gascon-seillons-route-map.jpg",
+        "heroImage": "images/trails/provence-le-gascon-seillons-route-map.jpg",
+        "imageAlt": "Route map of Le Gascon and Vallon du Boucher loop from Seillons-Source-d’Argens: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-les-charbonnieres",
       "approvedReviewId": "orma-route-map-provence-les-charbonnieres",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -38378,6 +38513,21 @@
         "imageIcon": "images/trails/provence-les-charbonnieres-route-map.jpg",
         "heroImage": "images/trails/provence-les-charbonnieres-route-map.jpg",
         "imageAlt": "Route map of Les Charbonnières loop from the Bergerie des Cuillerets: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-les-colles-entrecasteaux",
+      "approvedReviewId": "orma-route-map-provence-les-colles-entrecasteaux",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-les-colles-entrecasteaux-route-map.jpg",
+        "heroImage": "images/trails/provence-les-colles-entrecasteaux-route-map.jpg",
+        "imageAlt": "Route map of Les Colles loop from Entrecasteaux: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -38453,6 +38603,21 @@
         "imageIcon": "images/trails/provence-massif-du-defends-eyguieres-route-map.jpg",
         "heroImage": "images/trails/provence-massif-du-defends-eyguieres-route-map.jpg",
         "imageAlt": "Route map of Massif du Défends loop from Eyguières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-molieres-orris-la-roquebrussanne",
+      "approvedReviewId": "orma-route-map-provence-molieres-orris-la-roquebrussanne",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-molieres-orris-la-roquebrussanne-route-map.jpg",
+        "heroImage": "images/trails/provence-molieres-orris-la-roquebrussanne-route-map.jpg",
+        "imageAlt": "Route map of Les Molières and Les Orris loop from La Roquebrussanne: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -39091,6 +39256,21 @@
       }
     },
     {
+      "id": "provence-rigaude-jas-pujade-rians",
+      "approvedReviewId": "orma-route-map-provence-rigaude-jas-pujade-rians",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-rigaude-jas-pujade-rians-route-map.jpg",
+        "heroImage": "images/trails/provence-rigaude-jas-pujade-rians-route-map.jpg",
+        "imageAlt": "Route map of Rigaude, Les Jas and La Pujade loop from Rians: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-rocher-de-neuf-heures-digne-les-bains",
       "approvedReviewId": "orma-route-map-provence-rocher-de-neuf-heures-digne-les-bains",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -39653,6 +39833,21 @@
         "imageIcon": "images/trails/provence-tournairet-granges-de-la-brasque-route-map.jpg",
         "heroImage": "images/trails/provence-tournairet-granges-de-la-brasque-route-map.jpg",
         "imageAlt": "Route map of Tournairet loop from the Granges de la Brasque: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-tournee-des-chenes-theze",
+      "approvedReviewId": "orma-route-map-provence-tournee-des-chenes-theze",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tournee-des-chenes-theze-route-map.jpg",
+        "heroImage": "images/trails/provence-tournee-des-chenes-theze-route-map.jpg",
+        "imageAlt": "Route map of La tournée des Chênes loop from Thèze: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

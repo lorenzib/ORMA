@@ -11916,6 +11916,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-a-l-ombre-des-bois-seillons": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 13
+    },
     "provence-aiguilles-de-valbelle": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -11933,6 +11938,16 @@
     },
     "provence-arche-du-ponadieu-saint-vallier": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-argeries-defens-rians": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-au-coeur-du-defens-gareoult": {
+      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -12246,6 +12261,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-defens-de-valpeironne-entrecasteaux": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-defens-des-colettes": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -12271,6 +12291,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-esparron-saint-martin-de-pallieres": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-ferme-brulee-demandolx": {
       "hours": 5.3,
       "noSunShare": 0,
@@ -12283,6 +12308,11 @@
     },
     "provence-fissac-seyne": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-foret-de-fox-amphoux": {
+      "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -12305,6 +12335,11 @@
       "hours": 7.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-fregourieres-ponteves": {
+      "hours": 6,
+      "noSunShare": 0.14,
+      "points": 14
     },
     "provence-garagai-de-cagoloup": {
       "hours": 5.9,
@@ -12348,6 +12383,11 @@
     },
     "provence-hameaux-de-verdaches": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-huveaune-mantelette-nans-les-pins": {
+      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -12406,8 +12446,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-le-gascon-seillons": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-les-charbonnieres": {
       "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-colles-entrecasteaux": {
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -12433,6 +12483,11 @@
     },
     "provence-massif-du-defends-eyguieres": {
       "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-molieres-orris-la-roquebrussanne": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -12646,6 +12701,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "provence-rigaude-jas-pujade-rians": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-rocher-de-neuf-heures-digne-les-bains": {
       "hours": 7.5,
       "noSunShare": 0,
@@ -12833,6 +12893,11 @@
     },
     "provence-tournairet-granges-de-la-brasque": {
       "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tournee-des-chenes-theze": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },

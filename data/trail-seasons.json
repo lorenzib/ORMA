@@ -33003,6 +33003,18 @@
         }
       }
     },
+    "provence-a-l-ombre-des-bois-seillons": {
+      "highPoint": 404,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 404
+      }
+    },
     "provence-aiguilles-de-valbelle": {
       "highPoint": 655,
       "snow": {
@@ -33049,6 +33061,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 705
+      }
+    },
+    "provence-argeries-defens-rians": {
+      "highPoint": 509,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 509
+      }
+    },
+    "provence-au-coeur-du-defens-gareoult": {
+      "highPoint": 637,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 637
       }
     },
     "provence-aurel-terre-de-lavande": {
@@ -33803,6 +33839,18 @@
         "highPoint": 671
       }
     },
+    "provence-defens-de-valpeironne-entrecasteaux": {
+      "highPoint": 298,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 298
+      }
+    },
     "provence-defens-des-colettes": {
       "highPoint": 1361,
       "snow": {
@@ -33863,6 +33911,18 @@
         "highPoint": 995
       }
     },
+    "provence-esparron-saint-martin-de-pallieres": {
+      "highPoint": 526,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 526
+      }
+    },
     "provence-ferme-brulee-demandolx": {
       "highPoint": 1292,
       "snow": {
@@ -33899,6 +33959,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1621
+      }
+    },
+    "provence-foret-de-fox-amphoux": {
+      "highPoint": 491,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 491
       }
     },
     "provence-foret-de-pelicier-manosque": {
@@ -33949,6 +34021,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 702
+      }
+    },
+    "provence-fregourieres-ponteves": {
+      "highPoint": 485,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 485
       }
     },
     "provence-garagai-de-cagoloup": {
@@ -34057,6 +34141,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1375
+      }
+    },
+    "provence-huveaune-mantelette-nans-les-pins": {
+      "highPoint": 521,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 521
       }
     },
     "provence-la-forestiere-seyne": {
@@ -34193,6 +34289,18 @@
         "highPoint": 1162
       }
     },
+    "provence-le-gascon-seillons": {
+      "highPoint": 501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 501
+      }
+    },
     "provence-les-charbonnieres": {
       "highPoint": 795,
       "snow": {
@@ -34203,6 +34311,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 795
+      }
+    },
+    "provence-les-colles-entrecasteaux": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
       }
     },
     "provence-les-romeyeres-mison": {
@@ -34263,6 +34383,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 300
+      }
+    },
+    "provence-molieres-orris-la-roquebrussanne": {
+      "highPoint": 552,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 552
       }
     },
     "provence-mont-agaisen-sospel": {
@@ -34781,6 +34913,18 @@
         "highPoint": 950
       }
     },
+    "provence-rigaude-jas-pujade-rians": {
+      "highPoint": 459,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 459
+      }
+    },
     "provence-rocher-de-neuf-heures-digne-les-bains": {
       "highPoint": 847,
       "snow": {
@@ -35257,6 +35401,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2048
+      }
+    },
+    "provence-tournee-des-chenes-theze": {
+      "highPoint": 751,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 751
       }
     },
     "provence-traversee-des-miroirs-saint-pons": {

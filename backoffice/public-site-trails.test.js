@@ -944,8 +944,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3052 and 3050 with more walks in Provence & Côte d’Azur: the
+    // wooded hills of the Provence Verte in the Var, from the Sainte-Baume
+    // to the Bessillon, and the oak woods of Thèze.
+    expect(catalogue).toHaveLength(3052);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3050);
   });
 
   test('requires the artwork the public trail page needs',()=>{
