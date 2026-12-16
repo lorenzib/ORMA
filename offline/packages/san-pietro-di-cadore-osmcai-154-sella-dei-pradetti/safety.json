@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "san-pietro-di-cadore-osmcai-154-sella-dei-pradetti",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 200,
+    "highestPointM": 1760,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 46.602667,
+    "lng": 12.591082,
+    "label": "Forcella Zovo, where CAI path 154 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "San Pietro di Cadore asks for dogs on a lead in places open to the public.",
+    "About 114 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella dei Pradetti from Forcella Zovo": "Sella dei Pradetti da Forcella Zovo",
+    "Forcella Zovo, where CAI path 154 begins": "La Forcella Zovo, dove inizia il sentiero CAI 154",
+    "San Pietro di Cadore asks for dogs on a lead in places open to the public.": "San Pietro di Cadore chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 114 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 114 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

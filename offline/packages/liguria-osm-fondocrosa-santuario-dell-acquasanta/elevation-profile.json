@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-fondocrosa-santuario-dell-acquasanta",
+  "distanceKm": 2.2,
+  "ascentM": 100,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 53
+    },
+    {
+      "km": 0.1,
+      "elev": 44
+    },
+    {
+      "km": 0.2,
+      "elev": 58
+    },
+    {
+      "km": 0.3,
+      "elev": 102
+    },
+    {
+      "km": 0.5,
+      "elev": 122
+    },
+    {
+      "km": 0.7,
+      "elev": 117
+    },
+    {
+      "km": 0.8,
+      "elev": 127
+    },
+    {
+      "km": 0.9,
+      "elev": 130
+    },
+    {
+      "km": 1,
+      "elev": 118
+    },
+    {
+      "km": 1.2,
+      "elev": 115
+    },
+    {
+      "km": 1.3,
+      "elev": 128
+    },
+    {
+      "km": 1.5,
+      "elev": 114
+    },
+    {
+      "km": 1.6,
+      "elev": 121
+    },
+    {
+      "km": 1.8,
+      "elev": 108
+    },
+    {
+      "km": 2,
+      "elev": 62
+    },
+    {
+      "km": 2.2,
+      "elev": 53
+    }
+  ]
+}

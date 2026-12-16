@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rovedolo-grassi-vandei",
+  "distanceKm": 7.3,
+  "ascentM": 616,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 361
+    },
+    {
+      "km": 0.6,
+      "elev": 428
+    },
+    {
+      "km": 1.1,
+      "elev": 481
+    },
+    {
+      "km": 1.7,
+      "elev": 563
+    },
+    {
+      "km": 2.2,
+      "elev": 665
+    },
+    {
+      "km": 2.8,
+      "elev": 780
+    },
+    {
+      "km": 3.3,
+      "elev": 883
+    },
+    {
+      "km": 3.5,
+      "elev": 929
+    },
+    {
+      "km": 3.8,
+      "elev": 921
+    },
+    {
+      "km": 4.4,
+      "elev": 815
+    },
+    {
+      "km": 4.9,
+      "elev": 692
+    },
+    {
+      "km": 5.5,
+      "elev": 587
+    },
+    {
+      "km": 6,
+      "elev": 501
+    },
+    {
+      "km": 6.6,
+      "elev": 442
+    },
+    {
+      "km": 7.2,
+      "elev": 374
+    },
+    {
+      "km": 7.3,
+      "elev": 361
+    }
+  ]
+}

@@ -37,10 +37,12 @@ describe('trail header: seal, serif summary, score on phones (owner, 10 Dec)', (
   const rec = read('trail-recommendation.js');
 
   test('Verified is a seal after the title, its words on hover or tap', () => {
-    expect(blueprint).toContain("el.className = 'td-title-seal';");
+    expect(blueprint).toContain("el.className = style === 'verified' ? 'td-title-seal' : 'td-title-seal td-title-seal--reviewed';");
     expect(blueprint).toContain("el.setAttribute('aria-label', label);");
     expect(blueprint).toContain("el.setAttribute('data-tip', label);");
-    expect(blueprint).toContain('if (title && el.parentNode !== title) title.appendChild(el);');
+    // It follows the name, tied to its last word (15 Dec).
+    expect(blueprint).toContain('title.appendChild(el);');
+    expect(blueprint).toContain('keep.append(words[2], el);');
     expect(css).toContain('.td-title-seal:hover::after,html.tl-d .td2 #trailName .td-title-seal:focus::after{opacity:1;}');
   });
 

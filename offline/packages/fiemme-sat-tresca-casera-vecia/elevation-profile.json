@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-sat-tresca-casera-vecia",
+  "distanceKm": 11.2,
+  "ascentM": 679,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1855
+    },
+    {
+      "km": 0.9,
+      "elev": 1966
+    },
+    {
+      "km": 1.7,
+      "elev": 2048
+    },
+    {
+      "km": 2.6,
+      "elev": 2106
+    },
+    {
+      "km": 3.4,
+      "elev": 2154
+    },
+    {
+      "km": 3.7,
+      "elev": 2156
+    },
+    {
+      "km": 4.3,
+      "elev": 2003
+    },
+    {
+      "km": 5.1,
+      "elev": 1885
+    },
+    {
+      "km": 5.7,
+      "elev": 1791
+    },
+    {
+      "km": 6,
+      "elev": 1849
+    },
+    {
+      "km": 6.8,
+      "elev": 2009
+    },
+    {
+      "km": 7.7,
+      "elev": 2152
+    },
+    {
+      "km": 8.5,
+      "elev": 2099
+    },
+    {
+      "km": 9.4,
+      "elev": 2051
+    },
+    {
+      "km": 10.2,
+      "elev": 1995
+    },
+    {
+      "km": 11.1,
+      "elev": 1866
+    },
+    {
+      "km": 11.2,
+      "elev": 1855
+    }
+  ]
+}

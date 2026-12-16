@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-lun-les-omergues",
+  "distanceKm": 7,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 751
+    },
+    {
+      "km": 0.6,
+      "elev": 818
+    },
+    {
+      "km": 1.1,
+      "elev": 857
+    },
+    {
+      "km": 1.6,
+      "elev": 879
+    },
+    {
+      "km": 1.8,
+      "elev": 893
+    },
+    {
+      "km": 2.1,
+      "elev": 854
+    },
+    {
+      "km": 2.6,
+      "elev": 816
+    },
+    {
+      "km": 3.1,
+      "elev": 809
+    },
+    {
+      "km": 3.6,
+      "elev": 807
+    },
+    {
+      "km": 4.1,
+      "elev": 809
+    },
+    {
+      "km": 4.7,
+      "elev": 807
+    },
+    {
+      "km": 5.2,
+      "elev": 803
+    },
+    {
+      "km": 5.7,
+      "elev": 803
+    },
+    {
+      "km": 6.3,
+      "elev": 754
+    },
+    {
+      "km": 6.6,
+      "elev": 737
+    },
+    {
+      "km": 6.8,
+      "elev": 744
+    },
+    {
+      "km": 7,
+      "elev": 751
+    }
+  ]
+}

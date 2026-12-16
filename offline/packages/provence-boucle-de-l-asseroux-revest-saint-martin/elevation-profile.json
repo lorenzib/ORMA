@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-boucle-de-l-asseroux-revest-saint-martin",
+  "distanceKm": 3.7,
+  "ascentM": 74,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 743
+    },
+    {
+      "km": 0.3,
+      "elev": 766
+    },
+    {
+      "km": 0.6,
+      "elev": 763
+    },
+    {
+      "km": 0.8,
+      "elev": 770
+    },
+    {
+      "km": 1.1,
+      "elev": 765
+    },
+    {
+      "km": 1.4,
+      "elev": 772
+    },
+    {
+      "km": 1.7,
+      "elev": 767
+    },
+    {
+      "km": 2,
+      "elev": 743
+    },
+    {
+      "km": 2.1,
+      "elev": 739
+    },
+    {
+      "km": 2.2,
+      "elev": 753
+    },
+    {
+      "km": 2.5,
+      "elev": 783
+    },
+    {
+      "km": 2.8,
+      "elev": 791
+    },
+    {
+      "km": 2.9,
+      "elev": 793
+    },
+    {
+      "km": 3,
+      "elev": 779
+    },
+    {
+      "km": 3.3,
+      "elev": 759
+    },
+    {
+      "km": 3.6,
+      "elev": 747
+    },
+    {
+      "km": 3.7,
+      "elev": 743
+    }
+  ]
+}

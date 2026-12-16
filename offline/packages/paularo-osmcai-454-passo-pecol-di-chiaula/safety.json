@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-osmcai-454-passo-pecol-di-chiaula",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 796,
+    "highestPointM": 1800,
+    "expectedDuration": "5 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.57994,
+    "lng": 13.115771,
+    "label": "Casera Ramaz, where CAI path 454 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paularo asks for dogs on a lead in places open to the public.",
+    "About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Pecol di Chiaula from Casera Ramaz": "Passo Pecol di Chiaula da Casera Ramaz",
+    "Casera Ramaz, where CAI path 454 begins": "La Casera Ramaz, dove inizia il sentiero CAI 454",
+    "Paularo asks for dogs on a lead in places open to the public.": "Paularo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

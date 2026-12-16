@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valdisole-malga-tremenesca",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.7,
+    "ascentM": 451,
+    "highestPointM": 2019,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.390066,
+    "lng": 10.784107,
+    "label": "The Fontanon car park above Rabbi Bagni, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3912093,
+      "lng": 10.7850089,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3793899,
+      "lng": 10.7718968,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows graze the Tremenesca pastures in summer: keep your dog on a short lead near the herd and give the animals room.",
+    "The upper part crosses open pasture at about 2,000 m: carry water and turn back if a storm builds.",
+    "From late June to early September cars cannot reach the Fontanon car park: plan the shuttle or the hour’s walk up from Rabbi Bagni.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Tremenesca from the Fontanon": "Malga Tremenesca dal Fontanon",
+    "The Fontanon car park above Rabbi Bagni, the published start": "Il parcheggio del Fontanon sopra Rabbi Bagni, la partenza indicata",
+    "Cows graze the Tremenesca pastures in summer: keep your dog on a short lead near the herd and give the animals room.": "D’estate le mucche pascolano a Tremenesca: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali.",
+    "The upper part crosses open pasture at about 2,000 m: carry water and turn back if a storm builds.": "La parte alta attraversa pascoli aperti a circa 2000 m: porta acqua e torna indietro se si prepara un temporale.",
+    "From late June to early September cars cannot reach the Fontanon car park: plan the shuttle or the hour’s walk up from Rabbi Bagni.": "Da fine giugno a inizio settembre le auto non possono raggiungere il parcheggio del Fontanon: organizzati con la navetta o con l’ora di cammino da Rabbi Bagni."
+  }
+}

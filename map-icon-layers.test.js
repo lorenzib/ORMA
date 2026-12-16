@@ -166,9 +166,9 @@ describe('shared map icon layers', () => {
         type: 'symbol',
         minzoom: icons.ICON_MIN_ZOOM,
         layout: expect.objectContaining({
-          // Food starts behind the Layers control: water and huts are what a
-          // dog walker needs unprompted, everything else buried the route.
-          visibility: 'none',
+          // Water, huts and food start on together, behind one button on
+          // the map (15 Dec 2026).
+          visibility: 'visible',
           'icon-image': icons.getPoiMapIconExpression('food'),
         }),
       }),

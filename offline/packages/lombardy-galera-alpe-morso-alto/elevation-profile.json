@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-galera-alpe-morso-alto",
+  "distanceKm": 4.8,
+  "ascentM": 598,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 470
+    },
+    {
+      "km": 0.4,
+      "elev": 514
+    },
+    {
+      "km": 0.7,
+      "elev": 620
+    },
+    {
+      "km": 1.1,
+      "elev": 721
+    },
+    {
+      "km": 1.5,
+      "elev": 814
+    },
+    {
+      "km": 1.9,
+      "elev": 871
+    },
+    {
+      "km": 2.2,
+      "elev": 989
+    },
+    {
+      "km": 2.4,
+      "elev": 1073
+    },
+    {
+      "km": 2.5,
+      "elev": 1037
+    },
+    {
+      "km": 2.9,
+      "elev": 902
+    },
+    {
+      "km": 3.3,
+      "elev": 817
+    },
+    {
+      "km": 3.6,
+      "elev": 739
+    },
+    {
+      "km": 4,
+      "elev": 651
+    },
+    {
+      "km": 4.3,
+      "elev": 542
+    },
+    {
+      "km": 4.7,
+      "elev": 478
+    },
+    {
+      "km": 4.8,
+      "elev": 470
+    }
+  ]
+}

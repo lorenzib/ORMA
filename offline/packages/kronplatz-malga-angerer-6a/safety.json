@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kronplatz-malga-angerer-6a",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 302,
+    "highestPointM": 1412,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.748478,
+    "lng": 12.042264,
+    "label": "The Panorama car park above Mitterolang, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.7421139,
+      "lng": 12.0403255,
+      "label": "Acqua",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.7427295,
+      "lng": 12.0386675,
+      "label": "Punto acqua malga Angerer",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Above the Riedler farms the path is narrow and steep: take the descent slowly with your dog on a short lead.",
+    "The path passes farms and their meadows: keep your dog on the path and away from farm animals.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 6A to the Angerer Alm above Olang": "Alla Malga Angerer per il sentiero 6A sopra Valdaora",
+    "The Panorama car park above Mitterolang, the published start": "Il parcheggio della località Panorama sopra Valdaora di Mezzo, la partenza indicata",
+    "Above the Riedler farms the path is narrow and steep: take the descent slowly with your dog on a short lead.": "Sopra i masi Riedler il sentiero è stretto e ripido: scendi con calma, con il cane al guinzaglio corto.",
+    "The path passes farms and their meadows: keep your dog on the path and away from farm animals.": "Il sentiero passa vicino a masi e prati: tieni il cane sul sentiero e lontano dagli animali."
+  }
+}

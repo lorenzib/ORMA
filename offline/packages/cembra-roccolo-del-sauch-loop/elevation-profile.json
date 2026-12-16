@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cembra-roccolo-del-sauch-loop",
+  "distanceKm": 5.4,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1059
+    },
+    {
+      "km": 0.4,
+      "elev": 1106
+    },
+    {
+      "km": 0.8,
+      "elev": 1065
+    },
+    {
+      "km": 1.2,
+      "elev": 1055
+    },
+    {
+      "km": 1.6,
+      "elev": 1010
+    },
+    {
+      "km": 2.1,
+      "elev": 957
+    },
+    {
+      "km": 2.3,
+      "elev": 911
+    },
+    {
+      "km": 2.5,
+      "elev": 924
+    },
+    {
+      "km": 2.9,
+      "elev": 932
+    },
+    {
+      "km": 3.2,
+      "elev": 988
+    },
+    {
+      "km": 3.6,
+      "elev": 1021
+    },
+    {
+      "km": 4,
+      "elev": 1030
+    },
+    {
+      "km": 4.4,
+      "elev": 1047
+    },
+    {
+      "km": 4.8,
+      "elev": 1090
+    },
+    {
+      "km": 5.2,
+      "elev": 1080
+    },
+    {
+      "km": 5.4,
+      "elev": 1059
+    }
+  ]
+}

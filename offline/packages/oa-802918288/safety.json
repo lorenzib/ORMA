@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "oa-802918288",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 745,
+    "highestPointM": 2274,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.772555,
+    "lng": 7.835235,
+    "label": "The junction for the Castel Savoia on the regional road, Gressoney-Saint-Jean, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is a mountain path (T2), steep for most of the climb, as the board says: take it slowly with your dog, especially coming down.",
+    "The waymarks end in the Valle dei Principi: turn back there.",
+    "Cows may graze the Putzie and Skearpie farms in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Valle dei Principi above Gressoney-Saint-Jean": "La Valle dei Principi sopra Gressoney-Saint-Jean",
+    "The junction for the Castel Savoia on the regional road, Gressoney-Saint-Jean, the published start": "Il bivio per il Castel Savoia sulla strada regionale, Gressoney-Saint-Jean, la partenza ufficiale",
+    "The whole walk is a mountain path (T2), steep for most of the climb, as the board says: take it slowly with your dog, especially coming down.": "Tutta la gita è su sentiero di montagna (T2), ripido per gran parte della salita, come dice la scheda: procedi con calma con il cane, soprattutto in discesa.",
+    "The waymarks end in the Valle dei Principi: turn back there.": "La segnaletica finisce nella Valle dei Principi: torna indietro da lì.",
+    "Cows may graze the Putzie and Skearpie farms in summer: keep your dog on a short lead near them.": "D’estate le mucche possono pascolare agli alpeggi di Putzie e Skearpie: tieni il cane al guinzaglio corto vicino a loro."
+  }
+}

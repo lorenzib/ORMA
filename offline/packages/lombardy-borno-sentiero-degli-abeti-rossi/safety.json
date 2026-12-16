@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-borno-sentiero-degli-abeti-rossi",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 5.3,
+    "ascentM": 386,
+    "highestPointM": 1210,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.947239,
+    "lng": 10.205783,
+    "label": "Borno, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Borno, where the waymarked path starts": "Borno, dove parte il sentiero segnato",
+    "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

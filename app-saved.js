@@ -128,7 +128,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
 
   function routes(){
     const drafts = window.DoloPawsRouteDrafts ? window.DoloPawsRouteDrafts.read() : [];
-    let html = `<h2 class="app-saved-label">${esc(tx('My routes'))}${drafts.length ? ` · ${drafts.length}` : ''}</h2>`;
+    let html = '';
     if(!drafts.length){
       return html + `<a class="app-saved-route is-empty" href="route-planner.html"><span class="app-saved-ri">${PEN}</span>` +
         `<span class="app-saved-text"><span class="app-saved-name">${esc(tx('Draw a route'))}</span>` +
@@ -149,6 +149,17 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
   function message(title, copy, action){
     return `<div class="app-saved-empty"><p class="app-saved-empty-title">${esc(title)}</p>` +
       `<p class="app-saved-empty-copy">${esc(copy)}</p>${action || ''}</div>`;
+  }
+
+  // The same three tabs as the website's Saved (owner, 14 Dec 2026: one
+  // Saved design): Trails and My routes switch here, Offline maps is its page.
+  let view = 'trails';
+  function tabs(count){
+    const drafts = window.DoloPawsRouteDrafts ? window.DoloPawsRouteDrafts.read().length : 0;
+    const tab = (key, text, n) => `<button type="button" class="app-saved-tab" data-view="${key}"${view === key ? ' aria-current="page"' : ''}>${esc(text)}${n ? ` · ${n}` : ''}</button>`;
+    return `<nav class="app-saved-tabs" aria-label="${esc(tx('Saved'))}">` +
+      tab('trails', tx('Trails'), count) + tab('routes', tx('My routes'), drafts) +
+      `<a class="app-saved-tab" href="downloads.html">${esc(tx('Offline maps'))}</a></nav>`;
   }
 
   function draw(){
@@ -192,9 +203,11 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
         (count ? `<span class="app-saved-count">${esc(count === 1 ? tx('1 trail') : tx('{n} trails', { n:count }))}</span>` : '') +
       '</header>' +
       '<div class="app-saved-body">' +
-        (dog && count ? `<p class="app-saved-sub">${esc(tx('Ranked for {name} today', { name:dog }))}</p>` : '') +
-        (note ? `<p class="app-saved-status" role="status">${esc(note)}</p>` : '') +
-        body + routes() +
+        tabs(count) +
+        (view === 'routes' ? routes()
+          : (dog && count ? `<p class="app-saved-sub">${esc(tx('Ranked for {name} today', { name:dog }))}</p>` : '') +
+            (note ? `<p class="app-saved-status" role="status">${esc(note)}</p>` : '') +
+            body) +
       '</div>';
   }
 
@@ -243,6 +256,8 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
       return;
     }
     if(event.target.closest('[data-retry]')){ load(); return; }
+    const tabButton = event.target.closest('[data-view]');
+    if(tabButton){ view = tabButton.dataset.view; draw(); return; }
     const remove = event.target.closest('[data-remove]');
     if(!remove || busy || (!guest && !window.DoloPawsAuth)) return;
     const next = Object.assign({}, favs);

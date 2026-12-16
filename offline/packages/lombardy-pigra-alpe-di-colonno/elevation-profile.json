@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pigra-alpe-di-colonno",
+  "distanceKm": 13.5,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1001
+    },
+    {
+      "km": 1,
+      "elev": 1060
+    },
+    {
+      "km": 2.1,
+      "elev": 1083
+    },
+    {
+      "km": 3.1,
+      "elev": 1057
+    },
+    {
+      "km": 4.1,
+      "elev": 1243
+    },
+    {
+      "km": 5.2,
+      "elev": 1323
+    },
+    {
+      "km": 6.2,
+      "elev": 1362
+    },
+    {
+      "km": 7,
+      "elev": 1366
+    },
+    {
+      "km": 7.9,
+      "elev": 1372
+    },
+    {
+      "km": 8.1,
+      "elev": 1347
+    },
+    {
+      "km": 9.1,
+      "elev": 1282
+    },
+    {
+      "km": 10.1,
+      "elev": 1123
+    },
+    {
+      "km": 11.2,
+      "elev": 1079
+    },
+    {
+      "km": 12.2,
+      "elev": 1078
+    },
+    {
+      "km": 13.2,
+      "elev": 1043
+    },
+    {
+      "km": 13.5,
+      "elev": 1001
+    }
+  ]
+}

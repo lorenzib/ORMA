@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fiumana-mandrioli-di-sopra-269",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.5,
+    "ascentM": 737,
+    "highestPointM": 1053,
+    "expectedDuration": "5 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.913505,
+    "lng": 11.836551,
+    "label": "Fiumana, Santa Sofia, where CAI path 269 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mandrioli di Sopra from Fiumana": "Da Fiumana a Mandrioli di Sopra",
+    "Fiumana, Santa Sofia, where CAI path 269 starts": "Fiumana, Santa Sofia, dove parte il sentiero CAI 269",
+    "About 2.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-de-vincel-moustiers-sainte-marie",
+  "distanceKm": 10.1,
+  "ascentM": 422,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 648
+    },
+    {
+      "km": 0.8,
+      "elev": 696
+    },
+    {
+      "km": 1.6,
+      "elev": 806
+    },
+    {
+      "km": 2.3,
+      "elev": 903
+    },
+    {
+      "km": 3.1,
+      "elev": 979
+    },
+    {
+      "km": 3.2,
+      "elev": 989
+    },
+    {
+      "km": 3.9,
+      "elev": 940
+    },
+    {
+      "km": 4.6,
+      "elev": 969
+    },
+    {
+      "km": 5.4,
+      "elev": 956
+    },
+    {
+      "km": 6,
+      "elev": 960
+    },
+    {
+      "km": 6.8,
+      "elev": 960
+    },
+    {
+      "km": 7.5,
+      "elev": 911
+    },
+    {
+      "km": 8.3,
+      "elev": 906
+    },
+    {
+      "km": 9.1,
+      "elev": 799
+    },
+    {
+      "km": 9.9,
+      "elev": 668
+    },
+    {
+      "km": 10.1,
+      "elev": 648
+    }
+  ]
+}

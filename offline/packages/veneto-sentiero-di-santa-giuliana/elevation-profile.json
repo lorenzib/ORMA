@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-sentiero-di-santa-giuliana",
+  "distanceKm": 5,
+  "ascentM": 308,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 457
+    },
+    {
+      "km": 0.1,
+      "elev": 452
+    },
+    {
+      "km": 0.4,
+      "elev": 487
+    },
+    {
+      "km": 0.8,
+      "elev": 514
+    },
+    {
+      "km": 1.1,
+      "elev": 567
+    },
+    {
+      "km": 1.5,
+      "elev": 652
+    },
+    {
+      "km": 1.9,
+      "elev": 714
+    },
+    {
+      "km": 2.2,
+      "elev": 738
+    },
+    {
+      "km": 2.3,
+      "elev": 727
+    },
+    {
+      "km": 2.7,
+      "elev": 699
+    },
+    {
+      "km": 3.1,
+      "elev": 663
+    },
+    {
+      "km": 3.4,
+      "elev": 606
+    },
+    {
+      "km": 3.8,
+      "elev": 596
+    },
+    {
+      "km": 4.2,
+      "elev": 522
+    },
+    {
+      "km": 4.6,
+      "elev": 478
+    },
+    {
+      "km": 5,
+      "elev": 457
+    }
+  ]
+}

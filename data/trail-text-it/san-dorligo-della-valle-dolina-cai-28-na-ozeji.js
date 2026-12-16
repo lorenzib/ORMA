@@ -1,0 +1,16 @@
+// san-dorligo-della-valle-dolina-cai-28-na-ozeji in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 28 from Pesek in the Carso, up through woods and clearings, past Peski and Tumulo del Monte Cocusso / Velika Groblja, to Na Ožeji, and back the same way": "il sentiero CAI 28 da Pesek nel Carso, su tra boschi e radure, oltre Peski e oltre Tumulo del Monte Cocusso / Velika Groblja, fino a Na Ožeji, e ritorno per la stessa via",
+  "CAI path 28 from Pesek through woods and clearings, past Peski and Tumulo del Monte Cocusso / Velika Groblja, to Na Ožeji at about 662 m: 4.5 km there and back with 185 m of climb, about 1 h 35.": "Il sentiero CAI 28 da Pesek tra boschi e radure, oltre Peski e oltre Tumulo del Monte Cocusso / Velika Groblja, fino a Na Ožeji a circa 662 m: 4,5 km andata e ritorno con 185 m di dislivello, circa 1 h 35.",
+  "Start at Pesek: 2.2 km and about 185 m of climbing to Na Ožeji, then the same way back, about 1 h 35 in all, measured by ORMA.": "Parti da Pesek: 2,2 km e circa 185 m di salita fino a Na Ožeji, poi ritorno per la stessa via, circa 1 h 35 in tutto, misurate da ORMA.",
+  "The Val Rosandra reserve asks for dogs on a lead in the whole reserve": "La Riserva della Val Rosandra chiede i cani al guinzaglio in tutta la riserva",
+  "About 0.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 0,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "The car park at Pesek": "Il parcheggio di Pesek",
+  "Route map of Na Ožeji from Pesek: its line and its climb, drawn by ORMA": "Mappa del percorso Na Ožeji da Pesek: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Pesek (about 476 m), where CAI path 28 begins.": "Parti dal parcheggio di Pesek (circa 476 m), dove inizia il sentiero CAI 28.",
+  "Follow the red and white signs for CAI path 28 towards Na Ožeji. On the way the path passes Peski after about 0.6 km and Tumulo del Monte Cocusso / Velika Groblja after about 1.7 km. It reaches Na Ožeji (about 662 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 28 in direzione Na Ožeji. Lungo il percorso il sentiero passa per Peski dopo circa 0,6 km e per Tumulo del Monte Cocusso / Velika Groblja dopo circa 1,7 km. Arriva a Na Ožeji (circa 662 m) dopo 2,2 km. Torna per la stessa via.",
+  "CAI 28 signs from Pesek; past Peski; past Tumulo del Monte Cocusso / Velika Groblja; on to Na Ožeji; back the same way.": "Segnavia CAI 28 da Pesek; oltre Peski; oltre Tumulo del Monte Cocusso / Velika Groblja; fino a Na Ožeji; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

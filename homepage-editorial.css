@@ -958,3 +958,52 @@ html.orma-app #liMoveSearch{display:none !important;}
 .li-getapp-title{margin:4px 0 6px;font:600 15px/1.3 'Bricolage Grotesque',sans-serif;color:var(--ink);}
 .li-getapp-text{margin:0;font:400 13px/1.5 'Inter',sans-serif;color:var(--ink-soft);}
 .li-getapp-store{display:inline-flex;align-items:center;min-height:40px;margin-top:12px;padding:8px 16px;border-radius:var(--radius-pill);background:var(--brand-green);color:#fff;font:600 13px 'Inter',sans-serif;text-decoration:none;}
+
+/* ---- Computer website: a tighter top (owner, 14 Dec 2026) ----
+   The list's "369 trails", Show all trails, Sort and Saved sat in a 90px
+   header inside the list's own scrolling column, and the location notice
+   took a full-width row. script.js (liTightenTop) moves the header onto the
+   filter row's empty right half and the notice into the map; these rules
+   dress them there. Empty rows no longer cost a gap each. */
+@media (min-width:1041px){
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar{
+    grid-template-areas:"greet greet greet" "today today today" "search search search" "chips listhead listhead";
+    row-gap:0;
+  }
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar .li-today,
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar .li-search,
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar #liChips.li-chiprow,
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar .li-chipmenu-host,
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar > .li-list-head{margin-top:10px;}
+  html:not(.orma-app) #returningCustomerHomepage.li-tight #liToolbar > .li-list-head{
+    grid-area:listhead;align-self:center;position:static;z-index:auto;
+    display:flex;align-items:center;gap:10px;min-width:0;
+    padding:0;border:0;background:none;container-type:normal;
+  }
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-list-title-row,
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-active-row{display:contents;}
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-list-title{order:1;font-size:16px;}
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-list-count{display:none;}
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-list-showall{order:2;}
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-list-tools{order:3;margin-left:4px;}
+  /* Hide the trail list / Show trails: with its neighbours now, not floating
+     over the list's corner, so the map's own controls keep their places. */
+  #returningCustomerHomepage.li-tight #liToolbar > .li-list-head .li-trails-toggle{
+    order:4;position:static;display:inline-flex;min-width:0;height:32px;padding:0 10px;box-shadow:none;border-width:1px;
+  }
+  #returningCustomerHomepage.li-tight .li-body.list-collapsed .li-map-expand{top:10px;}
+  #returningCustomerHomepage.li-tight .li-body.list-collapsed .li-map .maplibregl-ctrl-top-right{top:46px;}
+  /* The location notice: a small card on the map, beside Layers. */
+  #returningCustomerHomepage.li-tight .li-map > .li-location-nudge{
+    position:absolute;z-index:6;top:50px;left:104px;right:auto;width:auto;max-width:min(430px,calc(100% - 170px));
+    margin:0;padding:7px 8px 7px 12px;gap:8px;box-shadow:0 4px 14px -10px rgba(23,42,28,.45);
+  }
+  #returningCustomerHomepage.li-tight .li-map > .li-location-nudge[hidden]{display:none;}
+}
+/* Phone website: Record is the tab right below, so the heading offers the
+   one thing the tab bar does not: Draw a route (owner, 14 Dec 2026). */
+@media (max-width:700px){
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liRecordBtn,
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liNewBtn{display:none;}
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liDrawRouteBtn.li-draw-route{display:inline-flex;margin-right:0;}
+}

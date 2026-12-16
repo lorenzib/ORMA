@@ -45,6 +45,7 @@
     ['Falcade / Val Biois', 46.3576, 11.8712, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Arabba', 46.4977, 11.8747, 'Val Badia', 'dolomites', 'belluno'],
     ['Alleghe', 46.4066, 12.0209, 'Belluno – Agordino', 'dolomites', 'belluno'],
+    ['Rocca Pietore / Marmolada', 46.4330, 11.9500, 'Marmolada – Rocca Pietore', 'dolomites', 'belluno'],
     ['Agordo', 46.2820, 12.0330, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Zoppè di Cadore', 46.3865, 12.1707, 'Cadore – Zoppè di Cadore', 'dolomites', 'belluno'],
     ['Pecol (Val di Zoldo)', 46.3933, 12.0974, 'Val di Zoldo', 'dolomites', 'belluno'],
@@ -478,7 +479,7 @@
     // In scope from 10 Dec 2026 (owner: "something in the center of Italy", speed push lane 5):
     // the Apennine national parks (Sibillini, Gran Sasso–Laga, Majella, Abruzzo Lazio e Molise,
     // Tosco-Emiliano, Foreste Casentinesi) plus Monte Amiata and Monte Cucco. Village centres are
-    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are the tuscany region's.
+    // the OSM place nodes (Photon, 10 Dec 2026). Garfagnana and the Apuan Alps are listed after Monte Cucco.
     ['Norcia', 42.7924, 13.0929, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Castelluccio', 42.8288, 13.2077, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
     ['Preci', 42.8792, 13.0387, 'Monti Sibillini – Norcia', 'apennines', 'perugia'],
@@ -550,6 +551,10 @@
     ['Bosco di Corniglio', 44.4461, 10.0358, 'Appennino Parmense', 'apennines', 'parma'],
     ['Prato Spilla', 44.3607, 10.1103, 'Appennino Parmense', 'apennines', 'parma'],
     ['Schia', 44.4762, 10.1787, 'Appennino Parmense', 'apennines', 'parma'],
+    ['Alta Val Tidone', 44.8425, 9.3752, 'Val Tidone', 'apennines', 'piacenza'],
+    ['Bettola', 44.7513, 9.5097, 'Val Nure', 'apennines', 'piacenza'],
+    ['Sarsina', 43.9441, 12.0719, 'Valle del Savio', 'apennines', 'forli-cesena'],
+    ['Alto Rabbi', 44.0137, 11.8443, 'Valle del Rabbi', 'apennines', 'forli-cesena'],
     ['Porretta Terme', 44.1530, 10.9750, 'Alto Reno', 'apennines', 'bologna'],
     ['Lizzano in Belvedere', 44.1620, 10.8930, 'Corno alle Scale', 'apennines', 'bologna'],
     ['Verghereto', 43.7937, 12.0063, 'Monte Fumaiolo', 'apennines', 'forli-cesena'],
@@ -589,6 +594,31 @@
     ['Sigillo', 43.3313, 12.7423, 'Monte Cucco', 'apennines', 'perugia'],
     ['Scheggia', 43.4039, 12.6661, 'Monte Cucco', 'apennines', 'perugia'],
     ['Pian delle Macinare', 43.3762, 12.7393, 'Monte Cucco', 'apennines', 'perugia'],
+    // Apuan Alps, Garfagnana and inner Lunigiana (coast + pre-Alps lane, 10 Dec 2026): the Apuan Alps are the
+    // northern Apennines' marble chain, so they join the apennines region; village centres from OSM place nodes.
+    ['Stazzema', 43.9937, 10.3112, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Seravezza', 43.9947, 10.2283, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Camaiore', 43.9417, 10.3036, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Palagnana (Stazzema)', 44.0030, 10.3560, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Arni (Stazzema)', 44.0597, 10.2333, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Massa', 44.0354, 10.1396, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Resceto (Massa)', 44.0710, 10.1760, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Montignoso', 44.0186, 10.1717, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Carrara', 44.0793, 10.0977, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Campocecina (Carrara)', 44.1000, 10.1080, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
+    ['Vagli Sotto', 44.1086, 10.2895, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Careggine', 44.1199, 10.3245, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Isola Santa (Careggine)', 44.0656, 10.3073, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Fornovolasco (Fabbriche di Vergemoli)', 44.0394, 10.3537, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Molazzana', 44.0717, 10.4172, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Gorfigliano (Minucciano)', 44.1636, 10.2591, 'Apuan Alps – Garfagnana', 'apennines', 'lucca'],
+    ['Castelnuovo di Garfagnana', 44.1101, 10.4103, 'Garfagnana', 'apennines', 'lucca'],
+    ['Gallicano', 44.0603, 10.4362, 'Garfagnana', 'apennines', 'lucca'],
+    ['Barga', 44.0750, 10.4810, 'Garfagnana', 'apennines', 'lucca'],
+    ['Piazza al Serchio', 44.1847, 10.2985, 'Garfagnana', 'apennines', 'lucca'],
+    ['Equi Terme (Fivizzano)', 44.1665, 10.1561, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fivizzano', 44.2380, 10.1250, 'Lunigiana', 'apennines', 'massa-carrara'],
+    ['Fosdinovo', 44.1336, 10.0180, 'Lunigiana', 'apennines', 'massa-carrara'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -710,11 +740,21 @@
     ['Bergläger (Adelboden)', 46.4688, 7.5332, 'Adelboden – Frutigen', 'switzerland', 'bern'],
     ['Kandersteg', 46.4947, 7.6745, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
     ['Selden (Gasterntal)', 46.4451, 7.7249, 'Kandersteg – Gasterntal', 'switzerland', 'bern'],
+    ['Grindelwald', 46.6242, 8.0339, 'Grindelwald – Bussalp', 'switzerland', 'bern'],
+    ['Reuti (Hasliberg)', 46.7327, 8.2092, 'Hasliberg – Brünig', 'switzerland', 'bern'],
+    ['Bussalp', 46.6505, 7.9906, 'Grindelwald – Bussalp', 'switzerland', 'bern'],
+    ['Brünig-Hasliberg', 46.7577, 8.1386, 'Hasliberg – Brünig', 'switzerland', 'bern'],
+    ['Hohfluh (Hasliberg)', 46.7520, 8.1717, 'Hasliberg – Brünig', 'switzerland', 'bern'],
+    ['Meiringen', 46.7275, 8.1872, 'Meiringen – Innertkirchen', 'switzerland', 'bern'],
+    ['Innertkirchen', 46.7055, 8.2290, 'Meiringen – Innertkirchen', 'switzerland', 'bern'],
+    ['Glaubenbielen', 46.8184, 8.0859, 'Giswil – Glaubenbielen', 'switzerland', 'obwalden'],
+    ['Giswil', 46.8336, 8.1806, 'Giswil – Glaubenbielen', 'switzerland', 'obwalden'],
     ['Cully', 46.4888, 6.7298, 'Lavaux', 'switzerland', 'vaud'],
     ['Epesses', 46.4911, 6.7484, 'Lavaux', 'switzerland', 'vaud'],
     ['Rivaz', 46.4767, 6.7787, 'Lavaux', 'switzerland', 'vaud'],
     ['Wangs', 47.0314, 9.4311, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
     ['Sargans', 47.0489, 9.4394, 'Heidiland – Sarganserland', 'switzerland', 'st-gallen'],
+    ['Braunwald', 46.9389, 8.9981, 'Glarus Süd – Braunwald', 'switzerland', 'glarus'],
     ['Morgins', 46.2373, 6.8568, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
     ['Champoussin', 46.2050, 6.8640, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
     ['Val-d\'Illiez', 46.2030, 6.8900, 'Val d\'Illiez – Dents du Midi', 'switzerland', 'valais'],
@@ -830,6 +870,9 @@
     ['Laghi', 45.8240, 11.2720, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Monte Novegno', 45.7700, 11.3150, 'Val Posina – Novegno', 'veneto', 'vicenza'],
     ['Crespadoro / La Piatta', 45.6730, 11.1650, 'Piccole Dolomiti – Valle del Chiampo', 'veneto', 'vicenza'],
+    // Monte Summano and the Asiago plateau (holds-veneto-2, 11 Dec 2026).
+    ['Piovene Rocchette', 45.7570, 11.4330, 'Monte Summano', 'veneto', 'vicenza'],
+    ['Asiago', 45.8760, 11.5090, 'Altopiano di Asiago', 'veneto', 'vicenza'],
     // Canale di Brenta and the west flank of Monte Grappa (Valbrenta, Bassano).
     ['Valstagna', 45.8550, 11.6600, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
     ['Campese', 45.7880, 11.7030, 'Canale di Brenta – Monte Grappa', 'veneto', 'vicenza'],
@@ -837,6 +880,9 @@
     // Lake Garda, Verona shore: Monte Baldo and its foothills. Without it Malcesine fell
     // across the lake to Tignale (Lombardy).
     ['Malcesine', 45.7640, 10.8090, 'Lake Garda – Monte Baldo', 'veneto', 'verona'],
+    // The hills above Verona and the Valpolicella edge of the Lessinia.
+    ['Quinzano / Torricelle', 45.4720, 10.9750, 'Colline veronesi – Valpolicella', 'veneto', 'verona'],
+    ['Negrar', 45.5290, 10.9380, 'Colline veronesi – Valpolicella', 'veneto', 'verona'],
     // Liguria: the Beigua park above the Riviera di Ponente (Varazze to
     // Arenzano) and the Valle Stura and Orba villages behind it.
     ['Varazze', 44.3600, 8.5770, 'Beigua – Riviera', 'liguria', 'savona'],
@@ -1090,6 +1136,9 @@
     ['La Roquebrussanne', 43.3384, 5.9787, 'Sainte-Baume', 'provence', 'var'],
     ['La Celle', 43.3843, 6.0016, 'Sainte-Baume', 'provence', 'var'],
     ['Tourves', 43.4108, 5.9281, 'Sainte-Baume', 'provence', 'var'],
+    ['Carry-le-Rouet', 43.3317, 5.1520, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
+    ['Sausset-les-Pins', 43.3314, 5.1097, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
+    ['Ensuès-la-Redonne', 43.3550, 5.2030, 'Côte Bleue', 'provence', 'bouches-du-rhone'],
     ['Pourcieux', 43.4626, 5.7894, 'Sainte-Baume', 'provence', 'var'],
     ['Pourrières', 43.4870, 5.7432, 'Sainte-Baume', 'provence', 'var'],
     ['Rians', 43.6026, 5.7340, 'Sainte-Baume', 'provence', 'var'],

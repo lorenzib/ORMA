@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "smarano-passeggiata-della-merlonga",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 125,
+    "highestPointM": 1111,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.344366,
+    "lng": 11.113039,
+    "label": "Località Merlonga above Smarano, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The viewing terraces stand above the steep slopes towards the lakes and the Val di San Romedio: keep your dog on its lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Merlonga walk above the lakes of Coredo and Tavon": "La passeggiata della Merlonga sopra i laghi di Coredo e Tavon",
+    "Località Merlonga above Smarano, the published start": "La località Merlonga sopra Smarano, la partenza ufficiale",
+    "The viewing terraces stand above the steep slopes towards the lakes and the Val di San Romedio: keep your dog on its lead there.": "Le terrazze panoramiche sono sopra i pendii ripidi verso i laghi e la Val di San Romedio: lì tieni il cane al guinzaglio."
+  }
+}

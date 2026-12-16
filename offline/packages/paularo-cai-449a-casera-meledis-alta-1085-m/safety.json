@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-cai-449a-casera-meledis-alta-1085-m",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 432,
+    "highestPointM": 1557,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.58057,
+    "lng": 13.12432,
+    "label": "., where CAI path 449A begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paularo asks for dogs on a lead in places open to the public.",
+    "Cows may graze around Casera Meledis Alta: 1085 M in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casera Meledis Alta: 1085 M from .": "Casera Meledis Alta: 1085 M da .",
+    "., where CAI path 449A begins": "., dove inizia il sentiero CAI 449A",
+    "Paularo asks for dogs on a lead in places open to the public.": "Paularo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "Cows may graze around Casera Meledis Alta: 1085 M in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Casera Meledis Alta: 1085 M: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-basati-terrinca",
+  "distanceKm": 11.6,
+  "ascentM": 467,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 422
+    },
+    {
+      "km": 0.9,
+      "elev": 425
+    },
+    {
+      "km": 1.8,
+      "elev": 442
+    },
+    {
+      "km": 2.6,
+      "elev": 462
+    },
+    {
+      "km": 3.4,
+      "elev": 475
+    },
+    {
+      "km": 4.2,
+      "elev": 467
+    },
+    {
+      "km": 4.8,
+      "elev": 534
+    },
+    {
+      "km": 5.1,
+      "elev": 522
+    },
+    {
+      "km": 6,
+      "elev": 503
+    },
+    {
+      "km": 6.9,
+      "elev": 522
+    },
+    {
+      "km": 7.8,
+      "elev": 482
+    },
+    {
+      "km": 8.6,
+      "elev": 475
+    },
+    {
+      "km": 9.5,
+      "elev": 434
+    },
+    {
+      "km": 10.2,
+      "elev": 389
+    },
+    {
+      "km": 10.4,
+      "elev": 411
+    },
+    {
+      "km": 11.3,
+      "elev": 396
+    },
+    {
+      "km": 11.6,
+      "elev": 422
+    }
+  ]
+}

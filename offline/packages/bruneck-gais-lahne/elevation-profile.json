@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bruneck-gais-lahne",
+  "distanceKm": 2.6,
+  "ascentM": 107,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 841
+    },
+    {
+      "km": 0.2,
+      "elev": 855
+    },
+    {
+      "km": 0.4,
+      "elev": 878
+    },
+    {
+      "km": 0.6,
+      "elev": 913
+    },
+    {
+      "km": 0.8,
+      "elev": 930
+    },
+    {
+      "km": 0.9,
+      "elev": 944
+    },
+    {
+      "km": 1,
+      "elev": 919
+    },
+    {
+      "km": 1.2,
+      "elev": 893
+    },
+    {
+      "km": 1.4,
+      "elev": 885
+    },
+    {
+      "km": 1.6,
+      "elev": 844
+    },
+    {
+      "km": 1.8,
+      "elev": 867
+    },
+    {
+      "km": 2,
+      "elev": 849
+    },
+    {
+      "km": 2.2,
+      "elev": 852
+    },
+    {
+      "km": 2.4,
+      "elev": 853
+    },
+    {
+      "km": 2.6,
+      "elev": 841
+    }
+  ]
+}

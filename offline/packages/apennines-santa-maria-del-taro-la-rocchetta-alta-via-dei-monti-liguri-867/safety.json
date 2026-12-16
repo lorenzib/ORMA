@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-santa-maria-del-taro-la-rocchetta-alta-via-dei-monti-liguri-867",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 533,
+    "highestPointM": 1204,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 21
+  },
+  "trailhead": {
+    "lat": 44.432812,
+    "lng": 9.489915,
+    "label": "Santa Maria del Taro, Tornolo, where waymarked path 867 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Rocchetta (Alta Via dei Monti Liguri) from Santa Maria del Taro": "Da Santa Maria del Taro a La Rocchetta (Alta Via dei Monti Liguri)",
+    "Santa Maria del Taro, Tornolo, where waymarked path 867 starts": "Santa Maria del Taro, Tornolo, dove parte il sentiero 867",
+    "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

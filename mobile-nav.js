@@ -13,7 +13,7 @@
   const navigationScript=document.currentScript;
   if(!window.ORMADeviceHandoff&&navigationScript&&navigationScript.src&&!document.querySelector('script[data-orma-device-handoff]')){
     const handoffScript=document.createElement('script');
-    handoffScript.src=new URL('device-handoff.js?v=20261208-2',navigationScript.src).href;
+    handoffScript.src=new URL('device-handoff.js?v=20261214-1',navigationScript.src).href;
     handoffScript.defer=true;
     handoffScript.dataset.ormaDeviceHandoff='true';
     document.head.appendChild(handoffScript);
@@ -111,7 +111,9 @@
   }
 
   function addDogAccountHref(){
-    return '/account.html?mode=add&next=' + encodeURIComponent(currentReturnTarget());
+    // The Italian home page is a folder; the account page returns to pages.
+    const target = currentReturnTarget().replace(/^it\/(?=$|[?#])/, 'it/index.html');
+    return '/account.html?mode=add&next=' + encodeURIComponent(target);
   }
 
   // The guest wizard lives on the homepage. Without a way back, adding a dog
@@ -120,17 +122,22 @@
   // action is left behind: it asked for a login the reader did not give.
   function guestWizardHref(){
     const target = currentReturnTarget();
-    if(target === '/') return '/?wizard=1';
+    // An Italian page asks the questions on the Italian home page and comes
+    // back to the Italian page (its address keeps the it/ in front: Italian
+    // pages resolve links from the site root).
+    const italian = /^it(?:\/|$)/.test(target);
+    const home = italian ? '/it/' : '/';
+    if(target === '/' || /^it\/?(?:index\.html)?(?:[?#]|$)/.test(target)) return home + '?wizard=1';
     // String surgery, not new URL(): the native app and framed pages report an
     // origin of "null", and a throw here would take the whole banner with it.
     const hashAt = target.indexOf('#');
     const hash = hashAt >= 0 ? target.slice(hashAt) : '';
     const [page, query = ''] = (hashAt >= 0 ? target.slice(0, hashAt) : target).split('?');
-    if(!/\.html$/.test(page)) return '/?wizard=1';
+    if(!/\.html$/.test(page)) return home + '?wizard=1';
     const params = new URLSearchParams(query);
     params.delete('action');
     const search = params.toString();
-    return '/?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : '') + hash);
+    return home + '?wizard=1&next=' + encodeURIComponent(page + (search ? '?' + search : '') + hash);
   }
 
   function installDogProfileBanner(){
@@ -376,6 +383,11 @@
   let memberLinksState = !!authSummary();
   function syncMemberLinks(member){
     memberLinksState = !!member;
+    // Hearts are a member's too (owner, 15 Dec 2026): the stylesheet hides
+    // every Save heart while this class says nobody is signed in. A guest
+    // class, not a member one, so a stale cached copy of either file leaves
+    // the hearts showing rather than taking them from a member.
+    document.documentElement.classList.toggle('orma-guest', !member);
     const show = (el, on) => { el.style.display = on ? '' : 'none'; };
     document.querySelectorAll('footer.hp-footer').forEach(footer => {
       footer.querySelectorAll('[data-member-only]').forEach(el => show(el, member));
@@ -387,7 +399,7 @@
         el.textContent = member ? copy('footer.yourWalks', 'My walks') : copy('footer.guestWalks', 'On the trail');
       });
       footer.querySelectorAll('[data-downloads-link]').forEach(el => {
-        el.textContent = member ? copy('footer.downloads', 'Downloaded trails') : copy('footer.offlineMaps', 'Offline maps');
+        el.textContent = copy('footer.offlineMaps', 'Offline maps');
       });
     });
     document.querySelectorAll('.site-tabbar .site-tab--saved').forEach(el => show(el, member));
@@ -661,10 +673,10 @@
         f === 'compare.html' ||
         f === 'trail.html'
       ) return 'trails';
-      if(f === 'saved.html') return 'saved';
-      // The dog's tab holds the journal, offline trails and settings
-      // (owner, 7 Dec 2026: four tabs).
-      if(f === 'dog.html' || f === 'journal.html' || f === 'downloads.html') return 'dog';
+      // Offline maps is the third tab of Saved (14 Dec 2026), so the bars
+      // mark Saved there, not Journal.
+      if(f === 'saved.html' || f === 'downloads.html') return 'saved';
+      if(f === 'dog.html' || f === 'journal.html') return 'dog';
       // Collections are part of Explore now; the top bar still marks them.
       if(f === 'collections.html' || f === 'collection.html') return tabbarMode ? 'trails' : 'collections';
       if(f === 'safety-guide.html') return 'safety';
@@ -873,7 +885,7 @@
       // Built since 2026-09-01 and never appended: a one-line deletion in an
       // unrelated commit took Saved trails off the phone menu entirely.
       menu.appendChild(savedItem);
-      menu.appendChild(menuItem(copy('mobile.downloads', 'Downloaded trails'), 'downloads.html', 'mobile.downloads'));
+      menu.appendChild(menuItem(copy('mobile.downloads', 'Offline maps'), 'downloads.html', 'mobile.downloads'));
       menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
       menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
@@ -982,14 +994,51 @@
       item('topbar.tab.explore', 'Explore', inApp ? 'index.html' : EXPLORE_HREF, key === 'trails');
       item('saved.nav.collections', 'Collections', 'collections.html', key === 'collections');
       item('saved.nav.safety', 'Dog safety', 'safety-guide.html', key === 'safety');
-      if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved');
-      item('saved.nav.journal', 'My walks', 'journal.html', pageFile.toLowerCase() === 'journal.html');
+      if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved' && pageFile.toLowerCase() !== 'downloads.html');
+      item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog');
+      item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
+      // The app has no footer: its menu ends with what the website keeps
+      // there (they were rows on the app's You screen until 14 Dec 2026).
+      const aboutRows = () => {
+        if(!inApp) return;
+        rule();
+        item('footer.about', 'About us', 'about.html', key === 'about');
+        item('footer.contact', 'Contact', 'contact.html', pageFile.toLowerCase() === 'contact.html');
+        item('footer.privacy', 'Privacy', 'privacy.html', pageFile.toLowerCase() === 'privacy.html');
+        item('footer.terms', 'Terms', 'terms.html', pageFile.toLowerCase() === 'terms.html');
+      };
+      if(!loggedIn) aboutRows();
       if(loggedIn){
         rule();
         item('mobile.notifications', 'Notifications', 'account.html#notifications', false);
         item('mobile.settings', 'Account settings', 'account.html#details', false);
         rule();
         item('mobile.logout', 'Log out', 'account.html?logout=1', false);
+        aboutRows();
+        // Phones have no bell: the unread count sits on the menu button and
+        // beside Notifications (same cached count as the computer's bell).
+        const row = menu.querySelector('a[href$="account.html#notifications"]');
+        const renderCount = count => {
+          let dot = btn.querySelector('.nav-menubtn-badge');
+          let tag = row && row.querySelector('.nav-menu-count');
+          if(count > 0){
+            if(!dot){ dot = document.createElement('span'); dot.className = 'nav-menubtn-badge'; dot.setAttribute('aria-hidden', 'true'); btn.appendChild(dot); }
+            if(row && !tag){ tag = document.createElement('span'); tag.className = 'nav-menu-count'; row.appendChild(tag); }
+            if(tag) tag.textContent = String(count);
+          } else {
+            if(dot) dot.remove();
+            if(tag) tag.remove();
+          }
+        };
+        let unseen = 0;
+        try {
+          const cached = parseInt(localStorage.getItem('dolopaws-notif-unread'), 10);
+          if(!isNaN(cached)) unseen = cached;
+        } catch(e){}
+        renderCount(unseen);
+        window.addEventListener('dolopaws-notifications-changed', event => {
+          renderCount(Number(event.detail && event.detail.unread) || 0);
+        });
       }
       wrap.append(btn, menu);
       function setOpen(open){
@@ -1025,7 +1074,7 @@
       if(loggedIn) linksEl.appendChild(navItem('Saved', 'saved.html', key === 'saved', 'saved.nav.saved'));
       // activeKey() files the journal under the dog's tab ('dog'): asking for
       // 'journal' here never lit My walks up (found 11 Dec 2026).
-      linksEl.appendChild(navItem('My walks', 'journal.html', key === 'dog', 'saved.nav.journal'));
+      linksEl.appendChild(navItem('Journal', 'journal.html', key === 'dog', 'saved.nav.journal'));
       if(loggedIn){
         // No Record a walk here (owner, 11 Dec 2026): a walk is recorded on
         // the phone you carry, so a computer's bar does not offer it. Phones
@@ -1167,7 +1216,7 @@
         ['trails', EXPLORE_HREF, 'trails', 'topbar.tab.explore', 'Explore'],
         ['saved', 'saved.html', 'heart', 'saved.nav.saved', 'Saved'],
         ['record', 'walk.html', 'record', 'appTabs.record', 'Record'],
-        ['dog', 'dog.html', 'book', 'topbar.tab.journalTab', 'Journal'],
+        ['dog', 'journal.html', 'book', 'topbar.tab.journalTab', 'Journal'],
       ].forEach(([key, href, iconName, i18nKey, fallback]) => {
         const link = document.createElement('a');
         link.className = 'site-tab site-tab--' + key;
@@ -1197,6 +1246,35 @@
       }, { once:true });
     }
     installTabbar();
+
+    // Explore is the home list (14 Dec 2026). The bars are built before the
+    // page knows whether it shows that list or the welcome page: a member's
+    // session arrives late, and a guest with a dog sees the list too. So the
+    // bars follow the list itself: while it is on screen they mark Explore.
+    (function followExploreList(){
+      if(pageFile.toLowerCase() !== 'index.html') return;
+      const list = document.getElementById('returningCustomerHomepage');
+      if(!list) return;
+      function sync(){
+        const on = !list.hidden;
+        const tab = document.querySelector('.site-tabbar .site-tab--trails');
+        if(tab){
+          if(on) tab.setAttribute('aria-current', 'page');
+          else tab.removeAttribute('aria-current');
+        }
+        linksEl.querySelectorAll('a[data-i18n="topbar.tab.explore"]').forEach(link => {
+          link.classList.toggle('active', on);
+          if(on) link.setAttribute('aria-current', 'page');
+          else link.removeAttribute('aria-current');
+        });
+      }
+      sync();
+      if(typeof MutationObserver === 'function'){
+        new MutationObserver(sync).observe(list, { attributes:true, attributeFilter:['hidden'] });
+        // The top bar is rebuilt when the session changes; mark it again.
+        new MutationObserver(sync).observe(linksEl, { childList:true });
+      }
+    })();
   }
 
   // The phone menu that used to sit behind a hamburger is gone: phones get

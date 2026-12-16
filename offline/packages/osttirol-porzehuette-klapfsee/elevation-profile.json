@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-porzehuette-klapfsee",
+  "distanceKm": 5.4,
+  "ascentM": 258,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1697
+    },
+    {
+      "km": 0.2,
+      "elev": 1677
+    },
+    {
+      "km": 0.4,
+      "elev": 1689
+    },
+    {
+      "km": 0.8,
+      "elev": 1724
+    },
+    {
+      "km": 1.3,
+      "elev": 1783
+    },
+    {
+      "km": 1.7,
+      "elev": 1796
+    },
+    {
+      "km": 2.1,
+      "elev": 1857
+    },
+    {
+      "km": 2.5,
+      "elev": 1887
+    },
+    {
+      "km": 2.7,
+      "elev": 1930
+    },
+    {
+      "km": 2.9,
+      "elev": 1887
+    },
+    {
+      "km": 3.3,
+      "elev": 1857
+    },
+    {
+      "km": 3.7,
+      "elev": 1796
+    },
+    {
+      "km": 4.1,
+      "elev": 1759
+    },
+    {
+      "km": 4.5,
+      "elev": 1724
+    },
+    {
+      "km": 5,
+      "elev": 1689
+    },
+    {
+      "km": 5.4,
+      "elev": 1684
+    }
+  ]
+}

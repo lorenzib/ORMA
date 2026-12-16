@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-montale-san-gottardo",
+  "distanceKm": 10.8,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 148
+    },
+    {
+      "km": 0.8,
+      "elev": 134
+    },
+    {
+      "km": 1.7,
+      "elev": 245
+    },
+    {
+      "km": 2.5,
+      "elev": 245
+    },
+    {
+      "km": 3.2,
+      "elev": 280
+    },
+    {
+      "km": 3.3,
+      "elev": 233
+    },
+    {
+      "km": 4,
+      "elev": 138
+    },
+    {
+      "km": 4.8,
+      "elev": 60
+    },
+    {
+      "km": 5.4,
+      "elev": 31
+    },
+    {
+      "km": 5.7,
+      "elev": 36
+    },
+    {
+      "km": 6.5,
+      "elev": 92
+    },
+    {
+      "km": 7.3,
+      "elev": 188
+    },
+    {
+      "km": 8.1,
+      "elev": 244
+    },
+    {
+      "km": 8.9,
+      "elev": 207
+    },
+    {
+      "km": 9.7,
+      "elev": 178
+    },
+    {
+      "km": 10.6,
+      "elev": 149
+    },
+    {
+      "km": 10.8,
+      "elev": 148
+    }
+  ]
+}
