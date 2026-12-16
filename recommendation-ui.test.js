@@ -169,9 +169,36 @@ describe('UX-04 canonical recommendation journey', () => {
     // A score card, as the wide-screen sidebar shows it (owner, 10 Dec).
     expect(heroVerdict.querySelector('.td2-verdict-score').textContent).toMatch(/^\d+%$/);
     expect(heroVerdict.querySelector('.td2-verdict-pill').textContent).toBe('Good with care');
-    expect(heroVerdict.querySelector('.td2-verdict-text').textContent).toBe('for a typical dog');
+    // No "for a typical dog" for a guest (owner, 16 Dec): the line below says it.
+    expect(heroVerdict.querySelector('.td2-verdict-text')).toBeNull();
+    expect(heroVerdict.textContent).not.toContain('typical dog');
     expect(heroVerdict.querySelector('a.td2-verdict-why').getAttribute('href')).toBe('#recommendationDecision');
+    // A guest gets the way to a personal score right under it (owner, 16 Dec):
+    // the last thing in the card, so it takes a line of its own on phones.
+    const addDog = heroVerdict.querySelector('.td2-verdict-add');
+    expect(addDog.textContent).toBe('Add your dog to sharpen this score →');
+    expect(heroVerdict.lastElementChild).toBe(addDog);
     expect(window.recommendTrail).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('the score card at the top of a phone: add your dog, white Directions (owner, 16 Dec)', () => {
+  const controller = fs.readFileSync(path.join(__dirname, 'trail-recommendation.js'), 'utf8');
+  const css = fs.readFileSync(path.join(__dirname, 'trail-page.css'), 'utf8');
+
+  test('only a guest gets the line, and it opens the dog questions in place', () => {
+    expect(controller).toContain("const heroAddDog = view.dogName ? ''");
+    expect(controller).toContain('class="td2-verdict-add" data-add-dog>');
+    expect(controller).toContain("[add, document.getElementById('heroVerdict')].forEach(host => {");
+  });
+
+  test('on phones the line sits under the verdict, full width', () => {
+    expect(css).toContain('>#heroVerdict:not([hidden]):has(> .td2-verdict-add){flex-wrap:wrap;row-gap:9px;padding-top:12px;padding-bottom:12px;}');
+    expect(css).toContain('#heroVerdict .td2-verdict-add{flex:1 0 100%;');
+  });
+
+  test('Directions is white on the phone website, as in the app', () => {
+    expect(css).toContain('.td2-hero .td2-actrow>.td2-btn-s{border-color:#2E4034;background:#fff;color:#2E4034;font-size:15px;}');
   });
 });
 
