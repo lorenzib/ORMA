@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-d-auvare-croix-sur-roudoule",
+  "distanceKm": 8.4,
+  "ascentM": 720,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 851
+    },
+    {
+      "km": 0.7,
+      "elev": 990
+    },
+    {
+      "km": 1.3,
+      "elev": 1083
+    },
+    {
+      "km": 2,
+      "elev": 1192
+    },
+    {
+      "km": 2.6,
+      "elev": 1250
+    },
+    {
+      "km": 2.9,
+      "elev": 1301
+    },
+    {
+      "km": 3.2,
+      "elev": 1285
+    },
+    {
+      "km": 3.9,
+      "elev": 1173
+    },
+    {
+      "km": 4.5,
+      "elev": 1109
+    },
+    {
+      "km": 5,
+      "elev": 1123
+    },
+    {
+      "km": 5.7,
+      "elev": 1056
+    },
+    {
+      "km": 6.3,
+      "elev": 995
+    },
+    {
+      "km": 7,
+      "elev": 965
+    },
+    {
+      "km": 7.6,
+      "elev": 911
+    },
+    {
+      "km": 8.2,
+      "elev": 856
+    },
+    {
+      "km": 8.4,
+      "elev": 851
+    }
+  ]
+}

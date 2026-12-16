@@ -137,7 +137,7 @@ function build(f, ctx) {
   const relName = f.osmName || `${S} – ${D}`;
   const quote = [`OpenStreetMap hiking route ${f.rel}`, f.osmName && `name ${f.osmName}`, f.ref && `ref ${f.ref}`, f.from && `from ${f.from}`, f.to && `to ${f.to}`, f.op && `operator ${f.op}`, f.src && `source ${f.src}`, f.rei && `RPE/REI code ${f.rei}`, f.sc && `sac_scale ${f.sc}`, f.network && `network ${f.network}`].filter(Boolean).join(' · ');
   const shapeNote = f.loop
-    ? `${f.ref ? `${cap(P)} is a waymarked loop` : 'A waymarked loop'} of ${km} km from ${S}${f.shape === 'lollipop' ? ' (a short stem out of the start is walked both ways)' : ''}, with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`
+    ? `${f.ref ? `${cap(P)} is a waymarked loop` : 'A waymarked loop'} of ${km} km from ${S}, with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`
     : `${cap(P)} runs one way, from ${S} to ${D} (${km1} km). ORMA walks it there and back on the same path: ${km} km with ${fmtM(f.up)} m of climb, about ${time}, the length, climb and time measured by ORMA.`;
   const elevationText = f.loop
     ? `${cap(P)}: ${km} km round from ${S}, between about ${fmtM(f.emin)} m and ${fmtM(f.emax)} m${f.sc ? `, grade ${f.sc}` : ''}, with ${fmtM(f.up)} m of climb, about ${time}, measured by ORMA (EU-DEM 25 m, DIN 33466).`
@@ -154,7 +154,7 @@ function build(f, ctx) {
   if (f.valley) more[f.valley] = valleyIt;
   const photo = f.photo || null;
   const w = {
-    id: f.id, rel: f.rel, ...(f.shape ? { shape: f.shape } : {}), code: f.ref || String(f.rel), page: REL(f.rel), name: N.name, slug: f.slug, gloss, pageName: relName,
+    id: f.id, rel: f.rel, code: f.ref || String(f.rel), page: REL(f.rel), name: N.name, slug: f.slug, gloss, pageName: relName,
     loop: f.loop, quote, area: f.area, km1: Math.round(f.km1 * 10) / 10, distance: Math.round(f.km * 10) / 10, elevation: Math.round(f.up),
     hours: hours(f.timeMin), comment, startLabel, guidance: { mode: 'landmarks', start: startG, sequence: seq, switches: sw }, routeNumbers, shapeNote, elevationText,
     photo, shade: f.shade, heat, hazards, terrainType, shadeDesc, terrainDesc, waterDesc, dogNotes: dog.en, tips, desc,

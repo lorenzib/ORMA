@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-serre-piston-le-touret",
+  "distanceKm": 5.3,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1952
+    },
+    {
+      "km": 0.4,
+      "elev": 2029
+    },
+    {
+      "km": 0.8,
+      "elev": 2113
+    },
+    {
+      "km": 1.2,
+      "elev": 2205
+    },
+    {
+      "km": 1.6,
+      "elev": 2278
+    },
+    {
+      "km": 2,
+      "elev": 2375
+    },
+    {
+      "km": 2.4,
+      "elev": 2454
+    },
+    {
+      "km": 2.6,
+      "elev": 2504
+    },
+    {
+      "km": 2.8,
+      "elev": 2476
+    },
+    {
+      "km": 3.2,
+      "elev": 2400
+    },
+    {
+      "km": 3.6,
+      "elev": 2323
+    },
+    {
+      "km": 4,
+      "elev": 2227
+    },
+    {
+      "km": 4.4,
+      "elev": 2137
+    },
+    {
+      "km": 4.8,
+      "elev": 2057
+    },
+    {
+      "km": 5.2,
+      "elev": 1979
+    },
+    {
+      "km": 5.3,
+      "elev": 1952
+    }
+  ]
+}

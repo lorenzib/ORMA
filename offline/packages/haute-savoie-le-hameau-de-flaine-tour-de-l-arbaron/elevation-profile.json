@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-le-hameau-de-flaine-tour-de-l-arbaron",
+  "distanceKm": 4.7,
+  "ascentM": 171,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1788
+    },
+    {
+      "km": 0.1,
+      "elev": 1783
+    },
+    {
+      "km": 0.4,
+      "elev": 1805
+    },
+    {
+      "km": 0.7,
+      "elev": 1850
+    },
+    {
+      "km": 1.1,
+      "elev": 1830
+    },
+    {
+      "km": 1.5,
+      "elev": 1797
+    },
+    {
+      "km": 1.8,
+      "elev": 1806
+    },
+    {
+      "km": 2.2,
+      "elev": 1841
+    },
+    {
+      "km": 2.5,
+      "elev": 1869
+    },
+    {
+      "km": 2.9,
+      "elev": 1893
+    },
+    {
+      "km": 3.1,
+      "elev": 1921
+    },
+    {
+      "km": 3.2,
+      "elev": 1900
+    },
+    {
+      "km": 3.5,
+      "elev": 1871
+    },
+    {
+      "km": 3.9,
+      "elev": 1823
+    },
+    {
+      "km": 4.3,
+      "elev": 1816
+    },
+    {
+      "km": 4.6,
+      "elev": 1788
+    },
+    {
+      "km": 4.7,
+      "elev": 1788
+    }
+  ]
+}

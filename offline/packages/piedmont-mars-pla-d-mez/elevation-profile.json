@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mars-pla-d-mez",
+  "distanceKm": 12.4,
+  "ascentM": 650,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 658
+    },
+    {
+      "km": 0.3,
+      "elev": 653
+    },
+    {
+      "km": 0.9,
+      "elev": 680
+    },
+    {
+      "km": 1.9,
+      "elev": 781
+    },
+    {
+      "km": 2.8,
+      "elev": 873
+    },
+    {
+      "km": 3.8,
+      "elev": 949
+    },
+    {
+      "km": 4.7,
+      "elev": 1045
+    },
+    {
+      "km": 5.7,
+      "elev": 1150
+    },
+    {
+      "km": 6.2,
+      "elev": 1217
+    },
+    {
+      "km": 6.4,
+      "elev": 1187
+    },
+    {
+      "km": 7.4,
+      "elev": 1074
+    },
+    {
+      "km": 8.3,
+      "elev": 984
+    },
+    {
+      "km": 9.3,
+      "elev": 913
+    },
+    {
+      "km": 10.2,
+      "elev": 802
+    },
+    {
+      "km": 11.2,
+      "elev": 715
+    },
+    {
+      "km": 12.1,
+      "elev": 654
+    },
+    {
+      "km": 12.4,
+      "elev": 658
+    }
+  ]
+}

@@ -1294,8 +1294,8 @@
       var matches = trails.map(function (t) { return { t: t, score: scoreOf(t) }; })
         .sort(function (a, b) { return b.score - a.score; });
       var dogName = state.custom ? state.custom.meta.name : ((w.name || '').trim() || yourDog());
-      var backToTrail = /^(?:trail\.html|trails\/)/.test(wizardReturn());
-      var backToPage = !backToTrail && !!wizardReturn() && !/^browse-trails\.html/.test(wizardReturn());
+      var backToTrail = /^(?:it\/)?(?:trail\.html|trails\/)/.test(wizardReturn());
+      var backToPage = !backToTrail && !!wizardReturn() && !/^(?:it\/)?browse-trails\.html/.test(wizardReturn());
       el.wizStepLabel.textContent = t('hp.wizard.done.step', 'Your matches');
       el.wizTitle.textContent = t('hp.wizard.done.title', '{name}’s profile is ready', { name: dogName });
       el.wizBars.forEach(function (b) { if (b) b.className = 'on'; });
@@ -1357,7 +1357,8 @@
   function wizardReturn() {
     var next = new URLSearchParams(window.location.search).get('next') || '';
     if (/^(?:[a-z]+:|\/\/|\/)/i.test(next)) return '';
-    return /^(?:(?:trail|browse-trails|compare|saved|journal|collections|collection|safety-guide|route-planner|downloads|how-scoring-works)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
+    // Italian pages live under it/ and are returned to as such.
+    return /^(?:it\/)?(?:(?:trail|browse-trails|compare|saved|journal|dog|collections|collection|safety-guide|route-planner|downloads|how-scoring-works|about|contact)\.html|(?:trails|guides)\/[a-z0-9-]+\.html)(?:\?[^#]*)?(?:#.*)?$/i.test(next) ? next : '';
   }
   function summaryRow(k, v) { return '<div class="hp-wiz-summary-row"><span>' + esc(k) + '</span><b>' + esc(v) + '</b></div>'; }
 

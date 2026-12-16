@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lardiers-l-hospitalet",
+  "distanceKm": 9.7,
+  "ascentM": 325,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 892
+    },
+    {
+      "km": 0.7,
+      "elev": 876
+    },
+    {
+      "km": 1.5,
+      "elev": 973
+    },
+    {
+      "km": 2.2,
+      "elev": 919
+    },
+    {
+      "km": 3,
+      "elev": 882
+    },
+    {
+      "km": 3.7,
+      "elev": 841
+    },
+    {
+      "km": 4.4,
+      "elev": 803
+    },
+    {
+      "km": 4.8,
+      "elev": 781
+    },
+    {
+      "km": 5,
+      "elev": 790
+    },
+    {
+      "km": 5.8,
+      "elev": 832
+    },
+    {
+      "km": 6.5,
+      "elev": 873
+    },
+    {
+      "km": 7.2,
+      "elev": 916
+    },
+    {
+      "km": 8,
+      "elev": 969
+    },
+    {
+      "km": 8.7,
+      "elev": 904
+    },
+    {
+      "km": 9.4,
+      "elev": 894
+    },
+    {
+      "km": 9.7,
+      "elev": 892
+    }
+  ]
+}

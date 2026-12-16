@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-baillenq-torrent-du-sapet",
+  "distanceKm": 3.6,
+  "ascentM": 159,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1487
+    },
+    {
+      "km": 0.3,
+      "elev": 1519
+    },
+    {
+      "km": 0.6,
+      "elev": 1524
+    },
+    {
+      "km": 0.8,
+      "elev": 1559
+    },
+    {
+      "km": 1.1,
+      "elev": 1584
+    },
+    {
+      "km": 1.4,
+      "elev": 1624
+    },
+    {
+      "km": 1.7,
+      "elev": 1645
+    },
+    {
+      "km": 1.9,
+      "elev": 1647
+    },
+    {
+      "km": 2.1,
+      "elev": 1665
+    },
+    {
+      "km": 2.2,
+      "elev": 1631
+    },
+    {
+      "km": 2.5,
+      "elev": 1586
+    },
+    {
+      "km": 2.7,
+      "elev": 1573
+    },
+    {
+      "km": 3,
+      "elev": 1537
+    },
+    {
+      "km": 3.3,
+      "elev": 1515
+    },
+    {
+      "km": 3.6,
+      "elev": 1491
+    }
+  ]
+}

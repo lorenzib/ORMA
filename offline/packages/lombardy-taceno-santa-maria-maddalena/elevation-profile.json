@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-taceno-santa-maria-maddalena",
+  "distanceKm": 5,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 518
+    },
+    {
+      "km": 0.4,
+      "elev": 573
+    },
+    {
+      "km": 0.8,
+      "elev": 571
+    },
+    {
+      "km": 1.1,
+      "elev": 577
+    },
+    {
+      "km": 1.5,
+      "elev": 635
+    },
+    {
+      "km": 1.9,
+      "elev": 700
+    },
+    {
+      "km": 2.3,
+      "elev": 771
+    },
+    {
+      "km": 2.5,
+      "elev": 775
+    },
+    {
+      "km": 2.6,
+      "elev": 761
+    },
+    {
+      "km": 3,
+      "elev": 738
+    },
+    {
+      "km": 3.3,
+      "elev": 657
+    },
+    {
+      "km": 3.8,
+      "elev": 601
+    },
+    {
+      "km": 4.1,
+      "elev": 576
+    },
+    {
+      "km": 4.5,
+      "elev": 563
+    },
+    {
+      "km": 4.9,
+      "elev": 532
+    },
+    {
+      "km": 5,
+      "elev": 518
+    }
+  ]
+}

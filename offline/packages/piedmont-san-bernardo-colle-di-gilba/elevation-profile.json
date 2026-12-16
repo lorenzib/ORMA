@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-bernardo-colle-di-gilba",
+  "distanceKm": 8.9,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1065
+    },
+    {
+      "km": 0.7,
+      "elev": 1129
+    },
+    {
+      "km": 1.4,
+      "elev": 1176
+    },
+    {
+      "km": 2.1,
+      "elev": 1162
+    },
+    {
+      "km": 2.7,
+      "elev": 1226
+    },
+    {
+      "km": 3.4,
+      "elev": 1339
+    },
+    {
+      "km": 4.1,
+      "elev": 1434
+    },
+    {
+      "km": 4.4,
+      "elev": 1524
+    },
+    {
+      "km": 4.6,
+      "elev": 1489
+    },
+    {
+      "km": 5.3,
+      "elev": 1370
+    },
+    {
+      "km": 6,
+      "elev": 1277
+    },
+    {
+      "km": 6.7,
+      "elev": 1192
+    },
+    {
+      "km": 7.3,
+      "elev": 1166
+    },
+    {
+      "km": 8,
+      "elev": 1173
+    },
+    {
+      "km": 8.7,
+      "elev": 1074
+    },
+    {
+      "km": 8.9,
+      "elev": 1065
+    }
+  ]
+}

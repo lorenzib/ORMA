@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paularo-osmcai-454-passo-pecol-di-chiaula",
+  "distanceKm": 11.7,
+  "ascentM": 796,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1052
+    },
+    {
+      "km": 0.9,
+      "elev": 1137
+    },
+    {
+      "km": 1.8,
+      "elev": 1271
+    },
+    {
+      "km": 2.7,
+      "elev": 1409
+    },
+    {
+      "km": 3.6,
+      "elev": 1495
+    },
+    {
+      "km": 4.5,
+      "elev": 1542
+    },
+    {
+      "km": 5.3,
+      "elev": 1697
+    },
+    {
+      "km": 6,
+      "elev": 1800
+    },
+    {
+      "km": 6.1,
+      "elev": 1771
+    },
+    {
+      "km": 7,
+      "elev": 1565
+    },
+    {
+      "km": 7.9,
+      "elev": 1530
+    },
+    {
+      "km": 8.8,
+      "elev": 1422
+    },
+    {
+      "km": 9.6,
+      "elev": 1319
+    },
+    {
+      "km": 10.5,
+      "elev": 1185
+    },
+    {
+      "km": 11.4,
+      "elev": 1088
+    },
+    {
+      "km": 11.7,
+      "elev": 1052
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cappella-san-giovanni-ca-d-sout",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 369,
+    "highestPointM": 849,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 9
+  },
+  "trailhead": {
+    "lat": 45.263259,
+    "lng": 7.442987,
+    "label": "Cappella San Giovanni, Germagnano, where CAI path 101B starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cà d'Sout from Cappella San Giovanni": "Dalla Cappella San Giovanni a Cà d'Sout",
+    "Cappella San Giovanni, Germagnano, where CAI path 101B starts": "Cappella San Giovanni, Germagnano, dove parte il sentiero CAI 101B",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

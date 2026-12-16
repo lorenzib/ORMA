@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-le-grazie-la-martina",
+  "distanceKm": 3.7,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 10
+    },
+    {
+      "km": 0.3,
+      "elev": 48
+    },
+    {
+      "km": 0.6,
+      "elev": 117
+    },
+    {
+      "km": 0.9,
+      "elev": 194
+    },
+    {
+      "km": 1.1,
+      "elev": 275
+    },
+    {
+      "km": 1.3,
+      "elev": 313
+    },
+    {
+      "km": 1.4,
+      "elev": 309
+    },
+    {
+      "km": 1.7,
+      "elev": 177
+    },
+    {
+      "km": 2,
+      "elev": 172
+    },
+    {
+      "km": 2.3,
+      "elev": 306
+    },
+    {
+      "km": 2.5,
+      "elev": 285
+    },
+    {
+      "km": 2.8,
+      "elev": 194
+    },
+    {
+      "km": 3.1,
+      "elev": 122
+    },
+    {
+      "km": 3.4,
+      "elev": 58
+    },
+    {
+      "km": 3.7,
+      "elev": 12
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-des-cols-hautes-duyes",
+  "distanceKm": 7.3,
+  "ascentM": 270,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1119
+    },
+    {
+      "km": 0.6,
+      "elev": 1159
+    },
+    {
+      "km": 1.1,
+      "elev": 1247
+    },
+    {
+      "km": 1.7,
+      "elev": 1233
+    },
+    {
+      "km": 2.2,
+      "elev": 1291
+    },
+    {
+      "km": 2.8,
+      "elev": 1349
+    },
+    {
+      "km": 3.3,
+      "elev": 1365
+    },
+    {
+      "km": 3.6,
+      "elev": 1377
+    },
+    {
+      "km": 3.9,
+      "elev": 1377
+    },
+    {
+      "km": 4.5,
+      "elev": 1317
+    },
+    {
+      "km": 5,
+      "elev": 1260
+    },
+    {
+      "km": 5.5,
+      "elev": 1215
+    },
+    {
+      "km": 6,
+      "elev": 1153
+    },
+    {
+      "km": 6.6,
+      "elev": 1137
+    },
+    {
+      "km": 7.1,
+      "elev": 1130
+    },
+    {
+      "km": 7.2,
+      "elev": 1117
+    },
+    {
+      "km": 7.3,
+      "elev": 1119
+    }
+  ]
+}

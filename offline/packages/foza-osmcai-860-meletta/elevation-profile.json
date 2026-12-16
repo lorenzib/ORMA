@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "foza-osmcai-860-meletta",
+  "distanceKm": 9.3,
+  "ascentM": 710,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1083
+    },
+    {
+      "km": 0.7,
+      "elev": 1167
+    },
+    {
+      "km": 1.4,
+      "elev": 1365
+    },
+    {
+      "km": 2.1,
+      "elev": 1529
+    },
+    {
+      "km": 2.8,
+      "elev": 1681
+    },
+    {
+      "km": 3.6,
+      "elev": 1744
+    },
+    {
+      "km": 3.9,
+      "elev": 1772
+    },
+    {
+      "km": 4.3,
+      "elev": 1735
+    },
+    {
+      "km": 5,
+      "elev": 1667
+    },
+    {
+      "km": 5.7,
+      "elev": 1627
+    },
+    {
+      "km": 6.3,
+      "elev": 1596
+    },
+    {
+      "km": 7,
+      "elev": 1506
+    },
+    {
+      "km": 7.7,
+      "elev": 1372
+    },
+    {
+      "km": 8.4,
+      "elev": 1242
+    },
+    {
+      "km": 9.1,
+      "elev": 1121
+    },
+    {
+      "km": 9.3,
+      "elev": 1144
+    }
+  ]
+}

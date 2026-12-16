@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-sant-eufemia-in-pietrapazza-passo-di-monte-carpano-209",
+  "distanceKm": 7,
+  "ascentM": 371,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 615
+    },
+    {
+      "km": 0.1,
+      "elev": 611
+    },
+    {
+      "km": 0.6,
+      "elev": 681
+    },
+    {
+      "km": 1.1,
+      "elev": 778
+    },
+    {
+      "km": 1.6,
+      "elev": 857
+    },
+    {
+      "km": 2.1,
+      "elev": 885
+    },
+    {
+      "km": 2.7,
+      "elev": 927
+    },
+    {
+      "km": 3.2,
+      "elev": 976
+    },
+    {
+      "km": 3.6,
+      "elev": 1010
+    },
+    {
+      "km": 3.8,
+      "elev": 988
+    },
+    {
+      "km": 4.3,
+      "elev": 931
+    },
+    {
+      "km": 4.9,
+      "elev": 885
+    },
+    {
+      "km": 5.4,
+      "elev": 867
+    },
+    {
+      "km": 5.9,
+      "elev": 778
+    },
+    {
+      "km": 6.4,
+      "elev": 681
+    },
+    {
+      "km": 7,
+      "elev": 622
+    }
+  ]
+}

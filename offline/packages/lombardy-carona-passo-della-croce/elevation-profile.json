@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-carona-passo-della-croce",
+  "distanceKm": 9.1,
+  "ascentM": 793,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1177
+    },
+    {
+      "km": 0.7,
+      "elev": 1389
+    },
+    {
+      "km": 1.4,
+      "elev": 1540
+    },
+    {
+      "km": 2.1,
+      "elev": 1676
+    },
+    {
+      "km": 2.8,
+      "elev": 1733
+    },
+    {
+      "km": 3.5,
+      "elev": 1779
+    },
+    {
+      "km": 4.1,
+      "elev": 1863
+    },
+    {
+      "km": 4.5,
+      "elev": 1937
+    },
+    {
+      "km": 4.7,
+      "elev": 1910
+    },
+    {
+      "km": 5.4,
+      "elev": 1813
+    },
+    {
+      "km": 6.1,
+      "elev": 1747
+    },
+    {
+      "km": 6.8,
+      "elev": 1722
+    },
+    {
+      "km": 7.5,
+      "elev": 1588
+    },
+    {
+      "km": 8.2,
+      "elev": 1446
+    },
+    {
+      "km": 8.9,
+      "elev": 1228
+    },
+    {
+      "km": 9.1,
+      "elev": 1177
+    }
+  ]
+}

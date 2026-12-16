@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-dosso-foce-di-dosso-loop",
+  "distanceKm": 1.7,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 222
+    },
+    {
+      "km": 0.1,
+      "elev": 250
+    },
+    {
+      "km": 0.3,
+      "elev": 267
+    },
+    {
+      "km": 0.4,
+      "elev": 302
+    },
+    {
+      "km": 0.5,
+      "elev": 317
+    },
+    {
+      "km": 0.6,
+      "elev": 338
+    },
+    {
+      "km": 0.8,
+      "elev": 319
+    },
+    {
+      "km": 0.9,
+      "elev": 326
+    },
+    {
+      "km": 1,
+      "elev": 315
+    },
+    {
+      "km": 1.1,
+      "elev": 341
+    },
+    {
+      "km": 1.3,
+      "elev": 340
+    },
+    {
+      "km": 1.4,
+      "elev": 378
+    },
+    {
+      "km": 1.5,
+      "elev": 407
+    },
+    {
+      "km": 1.6,
+      "elev": 424
+    },
+    {
+      "km": 1.7,
+      "elev": 424
+    }
+  ]
+}

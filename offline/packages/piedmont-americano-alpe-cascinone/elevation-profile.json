@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-americano-alpe-cascinone",
+  "distanceKm": 4.6,
+  "ascentM": 201,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 533
+    },
+    {
+      "km": 0.1,
+      "elev": 520
+    },
+    {
+      "km": 0.4,
+      "elev": 562
+    },
+    {
+      "km": 0.7,
+      "elev": 613
+    },
+    {
+      "km": 1,
+      "elev": 643
+    },
+    {
+      "km": 1.4,
+      "elev": 652
+    },
+    {
+      "km": 1.7,
+      "elev": 676
+    },
+    {
+      "km": 2.1,
+      "elev": 712
+    },
+    {
+      "km": 2.3,
+      "elev": 729
+    },
+    {
+      "km": 2.4,
+      "elev": 724
+    },
+    {
+      "km": 2.7,
+      "elev": 677
+    },
+    {
+      "km": 3.1,
+      "elev": 651
+    },
+    {
+      "km": 3.4,
+      "elev": 654
+    },
+    {
+      "km": 3.7,
+      "elev": 631
+    },
+    {
+      "km": 4.1,
+      "elev": 577
+    },
+    {
+      "km": 4.4,
+      "elev": 525
+    },
+    {
+      "km": 4.6,
+      "elev": 533
+    }
+  ]
+}

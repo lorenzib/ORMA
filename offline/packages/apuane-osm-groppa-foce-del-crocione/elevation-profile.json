@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-groppa-foce-del-crocione",
+  "distanceKm": 7.4,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 0.6,
+      "elev": 988
+    },
+    {
+      "km": 1.1,
+      "elev": 1033
+    },
+    {
+      "km": 1.6,
+      "elev": 1067
+    },
+    {
+      "km": 1.7,
+      "elev": 1060
+    },
+    {
+      "km": 2.3,
+      "elev": 1051
+    },
+    {
+      "km": 2.8,
+      "elev": 1029
+    },
+    {
+      "km": 3.4,
+      "elev": 1003
+    },
+    {
+      "km": 3.8,
+      "elev": 981
+    },
+    {
+      "km": 4.4,
+      "elev": 1035
+    },
+    {
+      "km": 4.9,
+      "elev": 1053
+    },
+    {
+      "km": 5.5,
+      "elev": 1055
+    },
+    {
+      "km": 6.1,
+      "elev": 1038
+    },
+    {
+      "km": 6.6,
+      "elev": 1012
+    },
+    {
+      "km": 7.2,
+      "elev": 896
+    },
+    {
+      "km": 7.4,
+      "elev": 888
+    }
+  ]
+}

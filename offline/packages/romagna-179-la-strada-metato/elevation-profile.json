@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-179-la-strada-metato",
+  "distanceKm": 6.7,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 940
+    },
+    {
+      "km": 0.5,
+      "elev": 961
+    },
+    {
+      "km": 0.6,
+      "elev": 981
+    },
+    {
+      "km": 1,
+      "elev": 947
+    },
+    {
+      "km": 1.5,
+      "elev": 856
+    },
+    {
+      "km": 2,
+      "elev": 888
+    },
+    {
+      "km": 2.5,
+      "elev": 855
+    },
+    {
+      "km": 3,
+      "elev": 713
+    },
+    {
+      "km": 3.3,
+      "elev": 658
+    },
+    {
+      "km": 3.5,
+      "elev": 678
+    },
+    {
+      "km": 4,
+      "elev": 808
+    },
+    {
+      "km": 4.5,
+      "elev": 883
+    },
+    {
+      "km": 5,
+      "elev": 871
+    },
+    {
+      "km": 5.5,
+      "elev": 929
+    },
+    {
+      "km": 6,
+      "elev": 952
+    },
+    {
+      "km": 6.5,
+      "elev": 956
+    },
+    {
+      "km": 6.7,
+      "elev": 940
+    }
+  ]
+}
