@@ -520,6 +520,8 @@ window.ORMA_TRAIL_NAMES_IT = {
   "engadin-corvatsch-murtel-fuorcla-surlej": "Fuorcla Surlej da Murtèl",
   "engadin-diavolezza-sass-queder": "Sass Queder dalla Diavolezza",
   "engadin-eulalia-and-gian-plaiv": "Sentiero Eulalia e Gian Plaiv, Zuoz",
+  "engadin-gravatscha-innauen": "Anello di Gravatscha nelle golene dell’Inn a Bever",
+  "engadin-la-punt-forest-route": "Sentiero didattico del bosco tra La Punt e Madulain",
   "engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej": "Da Murtèl a Surlej per Alpetta",
   "engadin-morteratsch-glacier-route": "Sentiero del ghiacciaio del Morteratsch",
   "engadin-nature-trail-la-senda-samedan-smartrail": "Sentiero natura La Senda, Samedan",

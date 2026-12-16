@@ -519,6 +519,7 @@
     'engadin-corvatsch-murtel-fuorcla-surlej': "Fuorcla Surlej from Murtèl",
     'engadin-diavolezza-sass-queder': "Sass Queder from Diavolezza",
     'engadin-eulalia-and-gian-plaiv': "Eulalia and Gian Plaiv trail, Zuoz",
+    'engadin-gravatscha-innauen': "Gravatscha floodplain loop from Bever",
     'engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej': "Murtèl to Surlej via Alpetta",
     'engadin-morteratsch-glacier-route': "Morteratsch glacier path",
     'engadin-nature-trail-la-senda-samedan-smartrail': "La Senda nature trail, Samedan",

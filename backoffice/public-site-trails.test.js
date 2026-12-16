@@ -946,8 +946,11 @@ describe('the existing-site verification boundary',()=>{
     // and the lavender plateau of Mison.
     // Then 3021 and 3019 after removing 18 walks that duplicated older live walks;
     // each old address now opens the walk it repeated (14 and 16 Dec).
-    expect(catalogue).toHaveLength(3021);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3019);
+    // Then 3023 and 3021 with two photo-held Upper Engadin walks built with
+    // their route map (holds-leftovers-1): the Gravatscha floodplain loop
+    // at Bever and the La Punt – Madulain forest nature trail.
+    expect(catalogue).toHaveLength(3023);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3021);
   });
 
   test('requires the artwork the public trail page needs',()=>{

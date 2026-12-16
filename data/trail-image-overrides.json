@@ -8031,6 +8031,36 @@
       }
     },
     {
+      "id": "engadin-gravatscha-innauen",
+      "approvedReviewId": "orma-route-map-engadin-gravatscha-innauen",
+      "approvedAt": "2026-12-16T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/engadin-gravatscha-innauen-route-map.jpg",
+        "heroImage": "images/trails/engadin-gravatscha-innauen-route-map.jpg",
+        "imageAlt": "Route map of Gravatscha floodplain loop from Bever: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "engadin-la-punt-forest-route",
+      "approvedReviewId": "orma-route-map-engadin-la-punt-forest-route",
+      "approvedAt": "2026-12-16T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/engadin-la-punt-forest-route-route-map.jpg",
+        "heroImage": "images/trails/engadin-la-punt-forest-route-route-map.jpg",
+        "imageAlt": "Route map of La Punt – Madulain forest nature trail: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej",
       "approvedReviewId": "commons-engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej-on-route",
       "approvedAt": "2026-11-04T12:00:00.000Z",

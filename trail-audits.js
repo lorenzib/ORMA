@@ -248149,6 +248149,141 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'engadin-gravatscha-innauen': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-leftovers-1: Upper Engadin walks from Engadin Tourismus AG on Outdooractive, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Engadin Tourismus AG on Outdooractive: “Percorso ad anello Gravatscha Innauen”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Bever and Samedan (geo.admin.ch commune boundaries, 9 points). Bever, Polizeigesetz (2007, rev. 2022) Art. 14, and Samedan, Polizeigesetz 6.61 Art. 17 and 22: a lead in the settlement area, no unsupervised dogs, and meadows and pastures (Samedan: hay meadows) closed to dogs from 15 May to 30 September: off-path rule, stated, not a walk ban. Protected areas (geo.admin.ch identify on the drawn line, 16 Dec 2026): the federal alluvial zone Isla Glischa – Arvins – Seglias (Auengebiet of national importance, no. 190; the federal ordinance sets no access or dog rule) and the wildlife rest zone Muottas, Val Champagna, Tschainas (no. 138, binding, 20 Dec–30 Apr, crossing on the marked path allowed); no hunting reserve, bird reserve or park. Bever publishes no ordinance of its own for the floodplain (commune law page and its Innauen pages, 16 Dec 2026). Roads (OSM on the board’s line): the Via Isellas (unclassified) 150 m and the lane by the airfield (Plazza aviatica) 50 m, with 30 m of service and asphalt track: about 230 m in all, under 300 m; the rest is the Gravatscha gravel track and riverside paths. OSM sac_scale hiking (T1) on 830 m of the riverside path. Shares no stretch with another ORMA walk. Page captured 16 Dec 2026: no closure or notice. Between 1,694 m and 1,702 m; the page capture does not show months, so the season is the snow estimate from the high point (the Gravatscha track is a cross-country ski track in winter). No photo on the walk that meets the rules (none within 30 m of the line): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bever (Isellas) – Gravatscha track – Lej Gravatscha – Gravatscha campsite (Samedan airfield) – Inn riverside path – Bever (Bever, Samedan)",
+      distance: 3.1,
+      elevation: 8,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Isellas car park at Bever round the Lej Gravatscha floodplain, as Engadin Tourismus AG describes and draws it (3.1 km, 8 m of climb, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Isellas car park just below Bever, on the Via Isellas, where an information board explains the Innauen project, the board’s start. Bever station is a short walk away.",
+        "sequence": "From the car park take the Gravatscha gravel track south across the floodplain. After about 400 m it passes the Lej Gravatscha pond; keep on the track along the revitalised Inn to the Gravatscha campsite and the restaurant by the Samedan airfield, about 1.5 km from the start. Turn back north past the campsite on the riverside path, which follows the Inn back to the Lej Gravatscha pond: from the dam you may see water birds, and the signs of the beavers. Go on past the pond to the Via Isellas and follow it back to the car park.",
+        "switches": "Gravatscha track south from the Isellas car park; past the Lej Gravatscha pond; on along the Inn to the Gravatscha campsite by the Samedan airfield; back north on the riverside path along the Inn; past the pond to the Via Isellas; along the Via Isellas to the car park.",
+        "sources": [
+          {
+            "label": "Engadin Tourismus AG, Percorso ad anello Gravatscha Innauen (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/56679396",
+            "authority": "Engadin Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo on the path within 30 m of the line, ideally the Lej Gravatscha pond or the Inn floodplain): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.1 km from The Isellas car park at Bever, by the information board on the Innauen project, as Engadin Tourismus AG on Outdooractive publishes it; the stored line is drawn on 18 OSM ways along the published line, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Isellas car park at Bever, south on the Gravatscha track past the Lej Gravatscha pond to the Gravatscha campsite by the Samedan airfield, then back north on the riverside path along the Inn to Bever, as Engadin Tourismus AG describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.1 km loop, 8 m up and down, 0:45 h, Facile (Engadin Tourismus AG, Outdooractive 56679396), between 1,694 m and 1,702 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Engadin Tourismus AG, “Percorso ad anello Gravatscha Innauen” (Outdooractive tour 56679396, with figures, directions and line)",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Bever, Polizeigesetz (3 Oct 2007, partly revised 12 Sep 2022), Art. 14: “Hunde sind im gesamten Siedlungsgebiet … an der Leine zu führen. Während der Vegetationszeit vom 15. Mai bis 30. September dürfen Hunde die Wiesen und Weiden nicht betreten” (https://www.gemeinde-bever.ch/fileadmin/user_upload/PDFs/PDFs_Gesetze/Polizeigesetz.pdf); Commune of Samedan, Polizeigesetz 6.61, Art. 17: lead in the whole settlement area, no unsupervised dogs; Art. 22: hay meadows closed 15 May–30 September (https://www.samedan.ch/public/upload/assets/1095/6.61%20Polizeigesetz_V1%20Publikation.pdf)",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line runs in the federal alluvial zone Isla Glischa – Arvins – Seglias (no. 190, no access or dog rule) and crosses the wildlife rest zone Muottas, Val Champagna, Tschainas (no. 138, binding, 20 Dec–30 Apr, crossing on the marked path allowed); no hunting reserve, bird reserve, national park or other park",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From 15 May to 30 September dogs may not enter the meadows and pastures of Bever and Samedan: keep your dog on the path across the floodplain","The Inn and its side channels run fast after rain and in the snowmelt: keep your dog out of the river","The loop passes the lane by the Samedan airfield and the Via Isellas back to the car park: keep your dog on a lead there"],
+      terrainType: "A level gravel track and riverside paths, with about 230 m of quiet lanes",
+      shadeDescription: "Open almost the whole way, across the floodplain; only a few trees along the Inn.",
+      terrainDescription: "A level family loop on the Inn floodplain between Bever and Samedan, where the river was freed from its dams and now shapes its own bed again: past the Lej Gravatscha pond, barbecue places and benches, with birds on the water and the signs of the beavers along the banks, and the peaks of the Upper Engadin all round.",
+      waterDescription: "No drinking fountain is listed on the page; the restaurant by the Gravatscha campsite is on the way. The Inn runs fast: carry water for your dog rather than letting it drink from the river.",
+      dogNotes: "Keep your dog on a lead in the village at the start and on the path across the floodplain: Bever and Samedan require a lead in their settlement areas, no dog may run unsupervised, and from 15 May to 30 September dogs may not enter the meadows and pastures.",
+      tips: "Start at the Isellas car park at Bever: 3.1 km with hardly any climb, 45 min as the board lists. Bring binoculars for the birds on the Lej Gravatscha.",
+      sourceLinks: [
+        { label: "Engadin Tourismus AG, Percorso ad anello Gravatscha Innauen (Outdooractive)", url: "https://www.outdooractive.com/it/r/56679396" },
+        { label: "Commune of Bever, Polizeigesetz (PDF), Art. 14: dogs", url: "https://www.gemeinde-bever.ch/fileadmin/user_upload/PDFs/PDFs_Gesetze/Polizeigesetz.pdf" },
+        { label: "Commune of Samedan, Polizeigesetz 6.61 (PDF), Art. 17 and 22", url: "https://www.samedan.ch/public/upload/assets/1095/6.61%20Polizeigesetz_V1%20Publikation.pdf" },
+        { label: "Federal inventory of alluvial zones: Isla Glischa – Arvins – Seglias (no. 190), object sheet", url: "https://api3.geo.admin.ch/featureattachments/ch.bafu.bundesinventare-auen/objectsheets/2017revision/nr190.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.55182, lng: 9.902723, label: "The Isellas car park at Bever, by the information board on the Innauen project, the published start" },
+      desc: "A level loop on the revitalised Inn floodplain at Bever, past the Lej Gravatscha pond to the Gravatscha campsite and back along the river: 3.1 km, 45 min as Engadin Tourismus AG lists."
+    },
+    'engadin-la-punt-forest-route': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-leftovers-1: Upper Engadin walks from Engadin Tourismus AG on Outdooractive, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // Engadin Tourismus AG on Outdooractive: “Percorso didattico della foresta La Punt - Madulain”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: La Punt Chamues-ch at the start and end, Madulain for most of the loop (geo.admin.ch commune boundaries, 9 points). La Punt Chamues-ch, Polizeigesetz (consolidated 27 Jul 2023) Art. 21 Abs. 2: no unsupervised dogs; a lead on playgrounds, in forests and on grazed pastures: lead line. Madulain publishes no police law online (commune law page). Protected areas (geo.admin.ch identify on the drawn line, 16 Dec 2026): the wildlife rest zone God Ars, God sur Sassella (no. 113, binding, communal decision 2003): no access on foot or for winter sports from 20 Dec to 30 Apr, so the walk is listed May to October; no federal hunting reserve, bird reserve, alluvial zone or park. Roads (OSM on the board’s line): none; forest roads (track grade 2–4) about 1.9 km and paths about 0.5 km. OSM sac_scale not set (T1). The page says the trail can be walked in either direction: the same loop, not a variant. Shares no stretch with another ORMA walk. Page captured 16 Dec 2026: no closure or notice. Between 1,705 m and 1,834 m. No photo on the walk that meets the rules (none within 30 m of the line): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Punt Chamues-ch (forest edge towards Madulain) – forest nature trail – God Ars – La Punt Chamues-ch (La Punt Chamues-ch, Madulain)",
+      distance: 2.4,
+      elevation: 146,
+      hours: '0.87',
+      routeShape: 'loop',
+      routeShapeNote: "A loop through the forest between La Punt Chamues-ch and Madulain, as Engadin Tourismus AG describes and draws it (2.4 km, 146 m of climb, 0:52 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the edge of the forest at the south-east end of La Punt Chamues-ch, on the Madulain side of the village (the Curtins lane), where the forest nature trail begins, the board’s start.",
+        "sequence": "Follow the nature-trail signs into the forest on a forest road, then a short path, and climb gently north-east through the larch and stone-pine forest above the Inn towards Madulain, past the labelled trees and plants and the carved wooden animals. After about 1.2 km the loop reaches its highest point, about 1,834 m, and turns back south-west on a higher forest road across the slope, with stretches of meadow and the picnic area with its fountain. Come down on the forest road and a last path to the forest edge and the start. The board says the loop can be walked in either direction.",
+        "switches": "Forest road into the forest from La Punt; gentle climb north-east towards Madulain past the plant labels and wooden animals; high point at about 1,834 m; back south-west on the higher forest road past the picnic area; down to the forest edge at La Punt.",
+        "sources": [
+          {
+            "label": "Engadin Tourismus AG, Percorso didattico della foresta La Punt - Madulain (Outdooractive, route description)",
+            "url": "https://www.outdooractive.com/it/r/23436578",
+            "authority": "Engadin Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer photo on the path within 30 m of the line, ideally the forest trail or one of the carved wooden animals): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.4 km from The edge of the forest at the south-east end of La Punt Chamues-ch, towards Madulain, as Engadin Tourismus AG on Outdooractive publishes it; the stored line is drawn on 12 OSM ways along the published line, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the forest edge at the south-east end of La Punt Chamues-ch, north-east on the forest nature trail towards Madulain and back south-west on the forest road to La Punt, as Engadin Tourismus AG describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.4 km loop, 146 m up and down, 0:52 h, Facile (Engadin Tourismus AG, Outdooractive 23436578), between 1,705 m and 1,834 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Engadin Tourismus AG, “Percorso didattico della foresta La Punt - Madulain” (Outdooractive tour 23436578, with figures, directions and line)",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of La Punt Chamues-ch, Polizeigesetz (consolidated 27 Jul 2023), Art. 21 Abs. 2: “Hunde dürfen nicht ohne Aufsicht frei laufen gelassen werden. Auf Kinderspielplätzen, in den Wäldern und auf bestossenen Viehweiden sind Hunde grundsätzlich an der Leine zu führen” (https://gemeinde-lapunt.ch/files/online-schalter/gesetze-und-verordnungen/polizeigesetz-27.07.2023.pdf); Commune of Madulain: publishes no police law online (madulain.ch, Zahlen und Gesetze)",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line runs in the wildlife rest zone God Ars, God sur Sassella (no. 113, binding, communal decision 2003, no access on foot or for winter sports 20 Dec–30 Apr); no hunting reserve, bird reserve, alluvial zone, national park or other park",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The loop runs in the wildlife rest zone God Ars, God sur Sassella, closed to walkers from 20 December to 30 April: walk it only from May to October","Forestry vehicles may use the forest roads: keep your dog close when one comes"],
+      terrainType: "Forest roads and forest paths, with short meadow stretches",
+      shadeDescription: "Mostly in the shade of the larch and stone-pine forest; the meadow stretches are open.",
+      terrainDescription: "A short family nature trail in the forest above the Inn between La Punt and Madulain: 34 labelled plants and 11 wooden animals carved from tree trunks line the way, with glimpses across the Upper Engadin from the meadows and a picnic area with a fountain.",
+      waterDescription: "A fountain at the picnic area on the loop, as the page describes. Carry water for your dog all the same.",
+      dogNotes: "Keep your dog on a lead in the forest: La Punt Chamues-ch requires a lead in its forests and on grazed pastures, and no dog may run unsupervised.",
+      tips: "Start at the forest edge on the Madulain side of La Punt: 2.4 km with 146 m of climb, 52 min as the board lists. Let children look for the eleven carved wooden animals.",
+      sourceLinks: [
+        { label: "Engadin Tourismus AG, Percorso didattico della foresta La Punt - Madulain (Outdooractive)", url: "https://www.outdooractive.com/it/r/23436578" },
+        { label: "Commune of La Punt Chamues-ch, Polizeigesetz (PDF), Art. 21: dogs", url: "https://gemeinde-lapunt.ch/files/online-schalter/gesetze-und-verordnungen/polizeigesetz-27.07.2023.pdf" },
+        { label: "Wildlife rest zones of Switzerland (wildruhezonen.ch)", url: "https://www.wildruhezonen.ch/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.576922, lng: 9.940476, label: "The edge of the forest at the south-east end of La Punt Chamues-ch, towards Madulain, the published start" },
+      desc: "A short forest nature trail between La Punt Chamues-ch and Madulain, past labelled plants and carved wooden animals, with a picnic area and fountain: 2.4 km, 52 min as Engadin Tourismus AG lists."
     }
   };
 

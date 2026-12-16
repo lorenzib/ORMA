@@ -14570,6 +14570,16 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "engadin-gravatscha-innauen": {
+      "name": "Gravatscha floodplain loop from Bever",
+      "slug": "gravatscha-innauen-loop-bever",
+      "gloss": "a flat loop on the revitalised Inn floodplain below Bever, from the Isellas car park along the Gravatscha track past the Lej Gravatscha pond to the Gravatscha campsite by the Samedan airfield, and back on the riverside path along the Inn"
+    },
+    "engadin-la-punt-forest-route": {
+      "name": "La Punt – Madulain forest nature trail",
+      "slug": "la-punt-madulain-forest-nature-trail",
+      "gloss": "a short loop on the forest nature trail between La Punt Chamues-ch and Madulain, on forest roads, paths and meadow stretches through the larch and stone-pine forest above the Inn, past 34 labelled plants and 11 carved wooden animals"
     }
   }
 }

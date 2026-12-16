@@ -7415,6 +7415,38 @@
         }
       }
     },
+    "engadin-gravatscha-innauen": {
+      "highPoint": 1701,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1701
+      }
+    },
+    "engadin-la-punt-forest-route": {
+      "highPoint": 1823,
+      "recommended": {
+        "months": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Wildlife rest zone God Ars, God sur Sassella (no. 113): no access on foot from 20 December to 30 April (geo.admin.ch, layer ch.bafu.wrz-wildruhezonen_portal); listed May to October",
+          "url": "https://map.geo.admin.ch/?layers=ch.bafu.wrz-wildruhezonen_portal",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
     "engadin-mid-station-murtel-alpetta-valley-station-corvatsch-surlej": {
       "highPoint": 2691,
       "recommended": {

@@ -23977,6 +23977,22 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "engadin-gravatscha-innauen": {
+      "url": "https://www.outdooractive.com/it/r/56679396",
+      "publisher": "Engadin Tourismus AG (the Engadin St. Moritz regional tourist board, on Outdooractive)",
+      "name": "Percorso ad anello Gravatscha Innauen",
+      "quote": "Facile · Distanza 3,1 km · Durata 0:45 h · Salita 8 m · Discesa 8 m · Punto più alto 1.702 m · Percorso ad anello · “Con la rivitalizzazione delle piane alluvionali di Bever, il luogo ha guadagnato in attrattiva e fascino unico”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "engadin-la-punt-forest-route": {
+      "url": "https://www.outdooractive.com/it/r/23436578",
+      "publisher": "Engadin Tourismus AG (the Engadin St. Moritz regional tourist board, on Outdooractive)",
+      "name": "Percorso didattico della foresta La Punt - Madulain",
+      "quote": "Facile · Distanza 2,4 km · Durata 0:52 h · Salita 146 m · Discesa 146 m · Punto più alto 1.834 m · Percorso ad anello · “Bello percorso didattico tra La Punt e Madulain”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
     }
   }
 }
