@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-vieu-lago-pilaz",
   "name": "Lago Pilaz from Vieu",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:47.208Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:40:29.455Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 318605,
@@ -217,7 +217,7 @@
       "label": "Lago Pilaz from Vieu routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76659,
-      "sha256": "12f8b520b81a9040fc4a34314eef16c16ef0462c1a279656439e87015896775a"
+      "sha256": "3fef72f05b7beab8266400a1d1b434e2aa9ecf9832cf6fe5ff7d320b0941e158"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lago Pilaz from Vieu safety information",
       "url": "safety.json",
       "bytes": 2351,
-      "sha256": "7755715241836cbeb3bde836627188a58c6d170d6fe0021fe73027a1cfffa463"
+      "sha256": "faf0144d39ceeb9ee2174cf14edfd80e93f3e0cacb5c0b61799246912b5d0db3"
     }
   ]
 }
