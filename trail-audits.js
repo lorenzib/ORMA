@@ -249427,6 +249427,933 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'ch-oa-15655904': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Berner Wanderwege on Outdooractive: “Blueme – alla torre panoramica sopra il lago di Thun”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Heiligenschwendi and Sigriswil (no dog rule of their own online: cantonal rule). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: the Schwendistrasse (unclassified) 1 km and village lanes 1.1 km, 21% of the line; 10 m of tertiary road crossed; the rest is forest track and path. OSM sac_scale hiking only (T1). Shares 5% of its line with the live Sigriswil–Blueme walk (interlaken-sigriswil-blueme) and 7% with Schwanden – Niesenbänkli in this batch. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Heiligenschwendi – Wolfgruebe – Blueme tower – Tschingelallmi – Margel – Ringoldswil (Chrinde) – Schwändigrabe – Heiligenschwendi (Heiligenschwendi, Sigriswil)",
+      distance: 10.1,
+      elevation: 410,
+      hours: '3.17',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Heiligenschwendi over the Blueme tower and back by Ringoldswil, as Berner Wanderwege describes and draws it (10.1 km, 410 m of climb, 3:10 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Heiligenschwendi, by the Alpenblick bus stop (STI bus from Thun) and the rehabilitation clinic, the board’s start; follow the yellow signs for Blueme.",
+        "sequence": "Walk along the road past the clinic and a car park. At the Weide signpost turn left and climb across a pasture. At Wolfgruebe take the Blueme Teuffenthal path, at first a forest road; at the fork about a kilometre on, turn right and climb a forest path to the top, where there is a rest area and the Blueme viewing tower. Go down towards Tschingelallmi: out of the woods the view opens over Lake Thun to the Niesen. From the Tschingelallmi signpost go straight on across pasture, forest and forest edge towards Gunten, over the Margel saddle to Margel Pt. 1185, and at the next junction turn right for Ringoldswil, on meadows and farm roads. At Chrinde Pt. 1033 turn right along a quiet hard-surfaced road; in the forest turn left on a path down into the Schwändigrabe, then climb back through the woods and along the pastures to the start.",
+        "switches": "Road past the clinic; left at the Weide signpost across the pasture; Blueme Teuffenthal path at Wolfgruebe; right at the fork, forest path up to the Blueme tower; down to Tschingelallmi; straight on towards Gunten over the Margel saddle; right at Margel for Ringoldswil; right at Chrinde Pt. 1033; left on the path down into the Schwändigrabe; up through the woods back to Heiligenschwendi.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Blueme – alla torre panoramica sopra il lago di Thun",
+            "url": "https://www.outdooractive.com/it/r/15655904",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a summer shot on the path, ideally the Blueme tower or the ridge): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.1 km from Heiligenschwendi, by the rehabilitation clinic and the Alpenblick bus stop, as Berner Wanderwege on Outdooractive publishes it; the stored line is drawn on 39 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Alpenblick bus stop in Heiligenschwendi, the yellow-signed Bernese hiking paths up to the Blueme tower, then down by Tschingelallmi and the Margel saddle to Ringoldswil/Chrinde and back through the Schwändigrabe to Heiligenschwendi, as Berner Wanderwege describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.1 km loop, 410 m up and down, 3:10 h, Media (Berner Wanderwege, Outdooractive 15655904), between 991 m and 1,394 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Blueme – alla torre panoramica sopra il lago di Thun”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Heiligenschwendi and Sigriswil publish publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","Short stretches on quiet village and farm roads near Heiligenschwendi and Ringoldswil: keep your dog close there"],
+      terrainType: "Forest paths and tracks, pasture paths and some quiet farm roads",
+      shadeDescription: "About two fifths in shade, in the forests below the Blueme and in the Schwändigrabe; the pastures towards Ringoldswil are open.",
+      terrainDescription: "A varied loop on the sunny terrace above Lake Thun, much of it in forest: up to the wooden Blueme tower, with its view over the Bernese Alps, the lake and the Niesen, then along the forest edge and over pastures towards Ringoldswil, with the lake and the Alps changing at every turn.",
+      waterDescription: "No drinking fountain is listed on the page; the clinic restaurant in Heiligenschwendi and the farm at Chrinde (Ringoldswil) serve food and drink. Carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Alpenblick bus stop in Heiligenschwendi: 10.1 km with 410 m of climb, 3 h 10 as the board lists. Climb the Blueme tower for the widest view.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Blueme – alla torre panoramica sopra il lago di Thun", url: "https://www.outdooractive.com/it/r/15655904" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.750122, lng: 7.686515, label: "Heiligenschwendi, by the rehabilitation clinic and the Alpenblick bus stop, the published start" },
+      desc: "A forest and pasture loop from Heiligenschwendi to the Blueme viewing tower and back by Ringoldswil, with Lake Thun and the Bernese Alps in view: 10.1 km, 3 h 10 as Berner Wanderwege lists."
+    },
+    'ch-oa-19255897': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Berner Wanderwege on Outdooractive: “Eulenweg Heiligenschwendi”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Heiligenschwendi (no dog rule of its own online: cantonal rule). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: 210 m of the road through Heiligenschwendi (tertiary) at the start and end, under the 300 m limit; the rest is forest path and track. The stem from the bus stop is walked both ways (17% of the line, the board’s own line). OSM sac_scale none; the page says the theme trail runs mostly on signed hiking paths (T1). Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 98% and 97%.
+      area: "Heiligenschwendi (Alpenblick) – Winterberg – Heiligenschwendi",
+      distance: 2.1,
+      elevation: 116,
+      hours: '1',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short loop with a stem, from the Alpenblick bus stop round the Winterberg, as Berner Wanderwege draws it (2.1 km, 116 m of climb, 1:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Alpenblick bus stop in Heiligenschwendi (STI bus from Thun), the board’s start.",
+        "sequence": "Walk a short way along the village road, then take the signed Eulenweg path up into the forest of the Winterberg. The loop runs round the hill on forest paths, past play stations and panels about the trees and shrubs; a short detour leads to the Hüniboden fire place, which the board recommends. Close the loop and come back down the same stem to the bus stop.",
+        "switches": "Village road from the Alpenblick stop; Eulenweg path up into the Winterberg forest; round the loop past the play stations; back down the same stem to the bus stop.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Eulenweg Heiligenschwendi",
+            "url": "https://www.outdooractive.com/it/r/19255897",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest path or an owl-trail panel on the loop): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.1 km from The Alpenblick bus stop in Heiligenschwendi, as Berner Wanderwege on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 2.2 km, with 98% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the Alpenblick bus stop in Heiligenschwendi, the signed Eulenweg theme trail up into the Winterberg forest, round the loop past the play stations and back down the same stem, as Berner Wanderwege describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.1 km loop, 116 m up and down, 1:00 h, Facile (Berner Wanderwege, Outdooractive 19255897), between 1,102 m and 1,217 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Eulenweg Heiligenschwendi”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Heiligenschwendi publishes publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The start and end follow the road through Heiligenschwendi for about 200 m: keep your dog on a lead there"],
+      terrainType: "Forest paths, with a short stretch of village road",
+      shadeDescription: "Mostly shaded, in the forest of the Winterberg.",
+      terrainDescription: "A short, gentle family loop in the forest of the Winterberg above Heiligenschwendi, with play stations along the way and panels about the trees and shrubs of the wood.",
+      waterDescription: "No drinking fountain is listed on the page. Carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Alpenblick bus stop in Heiligenschwendi: 2.1 km with 116 m of climb, about an hour as the board lists. The board suggests a detour to the Hüniboden fire place.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Eulenweg Heiligenschwendi", url: "https://www.outdooractive.com/it/r/19255897" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.750481, lng: 7.686212, label: "The Alpenblick bus stop in Heiligenschwendi, the published start" },
+      desc: "A short family loop on forest paths round the Winterberg above Heiligenschwendi, past play stations and tree panels: 2.1 km, 1 h as Berner Wanderwege lists."
+    },
+    'ch-oa-25084699': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Berner Wanderwege on Outdooractive: “Gstaad: l’ultimo paradiso in un mondo pazzo”, drawn there and back on 95 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Saanen (no dog rule of its own online: cantonal rule). Published one way from Saanenmöser station to Gstaad (6.9 km, 10 m up, 280 m down, 1:45 h) with the train back; walked there and back on the same path (owner, 1 Dec 2026: bus or train back): 13.7 km with 290 m of climb, time measured by ORMA (DIN 33466: about 4 h 10). The line passes the federal flat moor Rossweidli/Horefäng (no. 367), with no access or dog rule (geo.admin.ch identify, 16 Dec 2026); no hunting reserve, bird reserve or wildlife rest zone. Roads: quiet lanes and service roads (Löchlistrasse, Cheserystrasse, Grubenstrasse and others) 4.5 km of 13.7 km, 33%; no tertiary or bigger road; the rest is gravel path. Ends in Gstaad’s car-free centre. OSM sac_scale none, T1 on the page. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saanenmöser station – Promenadenweg – Schönried – Saali – Gruben – Gstaad (Saanen)",
+      distance: 13.7,
+      elevation: 290,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Berner Wanderwege publishes this walk one way, from Saanenmöser station to Gstaad (6.9 km, 10 m up, 280 m down, 1:45 h), with the train back. ORMA walks it there and back on the same path: 13.7 km with 290 m of climb. The time, about 4 h 10, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Saanenmöser railway station (MOB line from Zweisimmen), the board’s start, and follow the signs for Schönried.",
+        "sequence": "After a short way turn right onto the Promenadenweg, also signed as the Schönriederweg no. 447, a mostly level gravel path with eleven history panels, down to Schönried with views of the Gummfluh and the Rübelhorn. In Schönried turn right into the Waldmattenstrasse and left into the Grubenstrasse, then follow the signs for the Gstaad Panoramaweg: soon the path turns right on gravel towards Saali. Go on through Gruben, on quiet lanes and winding gravel paths, down to Gstaad and its car-free centre, the turning point. Come back the same way to Saanenmöser.",
+        "switches": "Signs for Schönried from the station; right onto the Promenadenweg (no. 447) to Schönried; right into the Waldmattenstrasse, left into the Grubenstrasse; Gstaad Panoramaweg, right on gravel towards Saali; through Gruben down to Gstaad, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Berner Wanderwege, Gstaad: l’ultimo paradiso in un mondo pazzo",
+            "url": "https://www.outdooractive.com/it/r/25084699",
+            "authority": "Berner Wanderwege",
+            "tag": "cantonal hiking-trail association",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the riverside path along the Saane/Louibach, summer (not the village street)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 6.9 km one way from Saanenmöser station by Schönried, Saali and Gruben to Gstaad, as Berner Wanderwege publishes it on Outdooractive (10 m up, 280 m down, 1:45 h); ORMA walks it there and back on the same path, 13.7 km with 290 m of climb, on the board’s own line.",
+        routeNumbers: "From Saanenmöser station, the Promenadenweg (Schönriederweg no. 447) down to Schönried, then the yellow-signed Gstaad Panoramaweg by Saali and Gruben to Gstaad, as Berner Wanderwege describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 6.9 km, 10 m up and 280 m down, 1:45 h, Facile (Berner Wanderwege, Outdooractive 25084699), between 1,049 m and 1,274 m. There and back on the same path: 13.7 km with 290 m of climb; about 4 h 10 measured by ORMA (DIN 33466), since the board times the walk one way only."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Berner Wanderwege, “Gstaad: l’ultimo paradiso in un mondo pazzo”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Saanen publishes publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line passes the federal flat moor Rossweidli/Horefäng (no. 367), with no access or dog rule; no hunting reserve, bird reserve, national park or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (95 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Almost no shade on the whole walk: on a hot day start early and carry plenty of water for your dog","About a third of the walk is on quiet lanes and service roads between the chalets: keep your dog close there","Saanenmöser station is the start: keep your dog on a lead on the platform and while crossing the railway"],
+      terrainType: "Gravel paths and quiet lanes between chalets and meadows",
+      shadeDescription: "Almost entirely open, across meadows above the valley.",
+      terrainDescription: "An easy, sunny panorama walk through the Saanenland, where alpine farming, old wooden chalets and the famous resort of Gstaad sit side by side: from the high pass of Saanenmöser down the history path to Schönried, then along gravel paths above the valley, with the Gummfluh and the Rübelhorn in view, to Gstaad.",
+      waterDescription: "No drinking fountain is listed on the page; hotels and restaurants in Saanenmöser, Schönried and Gstaad. Carry plenty of water for your dog: there is almost no shade.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at Saanenmöser station: 6.9 km to Gstaad as the board lists it, 13.7 km there and back with 290 m of climb, about 4 h 10 by ORMA’s estimate. Gstaad has a train back to Saanenmöser if you would rather not walk both ways.",
+      sourceLinks: [
+        { label: "Berner Wanderwege, Gstaad: l’ultimo paradiso in un mondo pazzo", url: "https://www.outdooractive.com/it/r/25084699" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.517297, lng: 7.311078, label: "Saanenmöser railway station, the published start" },
+      desc: "A gentle panorama walk from Saanenmöser by Schönried and Saali down to Gstaad, on gravel paths above the Saanenland meadows, and back the same way: 13.7 km, about 4 h 10."
+    },
+    'ch-oa-802066398': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Tourismus Adelboden-Lenk-Kandersteg on Outdooractive: “Wildnis-Trail Kandersteg”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Kandersteg (no dog rule of its own online: cantonal rule); the board’s own trail rules ask for dogs on a lead. No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: the Bahnhofstrasse and Innere Meriweg (tertiary) 180 m at the start and end, under the 300 m limit; village lanes 730 m (15%); the rest is forest path and track. OSM mountain_hiking (T2) 2.1 km of 4.8 km: caution line. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Kandersteg station – Höh – forest above Kandersteg – Kandersteg station (Kandersteg)",
+      distance: 4.8,
+      elevation: 170,
+      hours: '1.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Kandersteg station through the forest above the village, as Tourismus Adelboden-Lenk-Kandersteg describes and draws it (4.8 km, 170 m of climb, 1:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Kandersteg railway station, the board’s start; the trail leaves behind the station towards Höh.",
+        "sequence": "From behind the station follow the Wildnis-Trail signs via Höh into the forest above the village. The trail runs on forest paths past nine stations, with observation tasks, activities and a quiz on wilderness, climate change, animals and plants; scan the QR code at the start for the instructions. The loop comes back down to the village and the station.",
+        "switches": "Behind the station towards Höh; Wildnis-Trail signs into the forest; round the nine stations; back down to Kandersteg station.",
+        "sources": [
+          {
+            "label": "Tourismus Adelboden-Lenk-Kandersteg, Wildnis-Trail Kandersteg",
+            "url": "https://www.outdooractive.com/it/r/802066398",
+            "authority": "Tourismus Adelboden-Lenk-Kandersteg",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the trail through the wild forest (not a road frame)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from Kandersteg railway station, as Tourismus Adelboden-Lenk-Kandersteg on Outdooractive publishes it; the stored line is drawn on 37 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Start behind Kandersteg station and follow the signed Wildnis-Trail up via Höh into the forest, round its nine stations and back down to the station, as Tourismus Adelboden-Lenk-Kandersteg describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.8 km loop, 170 m up and down, 1:35 h, Facile (Tourismus Adelboden-Lenk-Kandersteg, Outdooractive 802066398), between 1,170 m and 1,338 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Tourismus Adelboden-Lenk-Kandersteg, “Wildnis-Trail Kandersteg”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Kandersteg publishes publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "Tourismus Adelboden-Lenk-Kandersteg, Wildnis-Trail Kandersteg (Outdooractive 802066398), trail rules: “tenere il cane al guinzaglio”",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km is a mountain path (T2) through the forest: wear proper shoes and take it slowly with your dog","The walk starts at a station and on the Bahnhofstrasse: keep your dog on a lead on the platform and on the road"],
+      terrainType: "Forest paths, partly mountain path, and a short stretch of village road",
+      shadeDescription: "Mostly shaded, in the forest above Kandersteg.",
+      terrainDescription: "A short theme loop in the wild forest above Kandersteg, made for families and school classes: nine stations invite you to look, try and puzzle out what wilderness means, how climate change touches the forest, and how animals and plants live in it.",
+      waterDescription: "No drinking fountain is listed on the page; cafés and fountains in Kandersteg at the start. Carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7). The board’s trail rules also ask you to keep your dog on a lead on the Wildnis-Trail.",
+      tips: "Start at Kandersteg station: 4.8 km with 170 m of climb, 1 h 35 as the board lists. Bring a phone for the QR codes at the stations.",
+      sourceLinks: [
+        { label: "Tourismus Adelboden-Lenk-Kandersteg, Wildnis-Trail Kandersteg", url: "https://www.outdooractive.com/it/r/802066398" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.495162, lng: 7.671878, label: "Kandersteg railway station, the published start" },
+      desc: "A short theme loop from Kandersteg station into the wild forest above the village, with nine stations about wilderness: 4.8 km, 1 h 35 as Tourismus Adelboden-Lenk-Kandersteg lists."
+    },
+    'ch-oa-25219509': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Surselva Tourismus AG on Outdooractive: “Senda d’art - percorso d’arte sul Reno”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Trun (Lescha da polizia 012.5: no dog lead rule; Graubünden has none). The line runs through the local nature area Ogna da Trun (communal), with no access or dog rule on the page; no federal hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify, 16 Dec 2026). Published one way (1.6 km) with no return given; walked there and back on the same path (owner, 12 Nov 2026): 3.1 km with 14 m of climb, time measured by ORMA (DIN 33466: about 50 min). Roads: none; footway and path the whole way. OSM sac_scale none, T1. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Trun – Ogna campsite – Senda d’art along the Vorderrhein (Trun)",
+      distance: 3.1,
+      elevation: 14,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes the art path one way (1.6 km, 14 m up, 0:25 h). ORMA walks it there and back on the same path: 3.1 km with 14 m of climb. The time, about 50 min, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Trun station (Rhaetian Railway), cross the railway by the Mazzetta garage and follow the signs for the campsite to the Ustria Ogna restaurant, where the art path begins and brochures are available.",
+        "sequence": "Follow the signed Senda d’art along the Vorderrhein, past more than fifty works by artists from the region, the rest of Switzerland and abroad: sculptures and figures in wood, iron, bronze, aluminium and stone, some figurative and some abstract, set among the trees by the river. At the end of the path turn round and come back the same way to the restaurant.",
+        "switches": "Over the railway by the Mazzetta garage; signs for the campsite to the Ustria Ogna; signed Senda d’art along the Rhine; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Senda d’art - percorso d’arte sul Reno",
+            "url": "https://www.outdooractive.com/it/r/25219509",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the art path along the Rhine): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 1.6 km one way along the Senda d’art by the Vorderrhein at Trun, as Surselva Tourismus AG publishes it on Outdooractive (14 m up, 0:25 h); ORMA walks it there and back on the same path, 3.1 km with 14 m of climb, on the board’s own line.",
+        routeNumbers: "The signed Senda d’art along the Vorderrhein from the Ogna campsite at Trun, as Surselva Tourismus AG describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.6 km, 14 m up, 0:25 h, Facile (Surselva Tourismus AG, Outdooractive 25219509), between 846 m and 860 m. There and back on the same path: 3.1 km with 14 m of climb; about 50 min measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Senda d’art - percorso d’arte sul Reno”",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Trun, Lescha da polizia 012.5: no dog lead rule found",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Vorderrhein is fast and cold: keep your dog out of the water and on a lead by the bank","The path is shared with families and visitors to the campsite: keep your dog close and away from the artworks"],
+      terrainType: "A flat riverside path",
+      shadeDescription: "Mostly open, by the river; a few trees along the bank.",
+      terrainDescription: "A short, flat stroll by the Vorderrhein at Trun, where more than fifty sculptures stand along the river: wood, iron, bronze, aluminium and stone, from realistic figures to abstract forms.",
+      waterDescription: "No drinking fountain is listed on the page; the Ustria Ogna at the start serves food and drink. Keep your dog out of the river.",
+      dogNotes: "Keep your dog on a lead by the river and near the campsite, and away from the artworks.",
+      tips: "Start at the Ustria Ogna by the Trun campsite, about ten minutes from the station: 3.1 km there and back, about 50 min by ORMA’s estimate. Guided tours are offered on request.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Senda d’art - percorso d’arte sul Reno", url: "https://www.outdooractive.com/it/r/25219509" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.741349, lng: 8.994246, label: "The Ustria Ogna restaurant at the Trun campsite, where the art path begins" },
+      desc: "A short, flat art path by the Vorderrhein at Trun, past more than fifty sculptures, and back the same way: 3.1 km, about 50 min."
+    },
+    'ch-oa-45783155': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Surselva Tourismus AG on Outdooractive: “Vella - Davos Munts”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Lumnezia (Lescha davart igl uorden public 111.100, Art. 8: no unsupervised dogs; a short lead only at schools, playgrounds, sports grounds, parks and restaurants: no path rule). The line passes the local nature areas Bual da Rumein and Davos Munts Nord (communal, no access or dog rule on the page); no federal hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify, 16 Dec 2026). Published one way (1.8 km) with no return given; walked there and back on the same path (owner, 12 Nov 2026): 3.7 km with 69 m of climb, time measured by ORMA (DIN 33466: about 1 h 05). Roads: 20 m of the Via Lumneziana (secondary) crossed at the start; village lanes 0.5 km (13%); the rest is farm track and path. OSM sac_scale none, T1. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vella (Sumsiaras) – Bual – Surval – Davos Munts lake (Lumnezia)",
+      distance: 3.7,
+      elevation: 69,
+      hours: '1.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes this walk one way, from Vella to the Davos Munts lake (1.8 km, 67 m up, 2 m down, 0:30 h). ORMA walks it there and back on the same path: 3.7 km with 69 m of climb. The time, about 1 h 05, is measured by ORMA (DIN 33466), not the board’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Vella, Sumsiaras post bus stop (line Ilanz – Vrin), the board’s start.",
+        "sequence": "Cross the valley road and climb briefly to the edge of the village at Bual. With the Péz Terri always in view, follow a farm track with hardly any gradient towards the head of the valley, past about thirty milestones marking dates in the history of Val Lumnezia, and benches for the view. By the houses of Surval the path turns right towards the Davos Munts bathing lake, the turning point. Come back the same way to Vella.",
+        "switches": "Across the valley road and up to Bual; farm track towards the head of the valley past the milestones; right by the houses of Surval to the Davos Munts lake, the turning point; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Vella - Davos Munts",
+            "url": "https://www.outdooractive.com/it/r/45783155",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path between Vella and Davos Munts (snow-free)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official 1.8 km one way from the Vella, Sumsiaras post bus stop to the Davos Munts bathing lake, as Surselva Tourismus AG publishes it on Outdooractive (67 m up, 2 m down, 0:30 h); ORMA walks it there and back on the same path, 3.7 km with 69 m of climb, on the board’s own line.",
+        routeNumbers: "From the Vella, Sumsiaras post bus stop, up to Bual and along the farm track past the history milestones towards Vattiz, then right at Surval to the Davos Munts bathing lake, as Surselva Tourismus AG describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 1.8 km, 67 m up and 2 m down, 0:30 h, Facile (Surselva Tourismus AG, Outdooractive 45783155), between 1,250 m and 1,316 m. There and back on the same path: 3.7 km with 69 m of climb; about 1 h 05 measured by ORMA (DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Vella - Davos Munts”",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Lumnezia, Lescha davart igl uorden public 111.100, Art. 8: no unsupervised dogs; a short lead only at schools, playgrounds, sports grounds, parks and restaurants (https://lumnezia.ch/sites/default/files/2025-01/111.100%20Lescha%20davart%20igl%20uorden%20public.pdf)",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["No shade on the way: on a hot day carry water for your dog","The walk starts by the valley road at Vella: keep your dog on a lead while crossing it"],
+      terrainType: "Farm track and path, with a short village lane",
+      shadeDescription: "Open the whole way, across meadows.",
+      terrainDescription: "A short, almost level walk across the sunny meadows of Val Lumnezia, facing the Péz Terri, on a farm track lined with about thirty milestones that tell the history of the valley, to a small bathing lake above Vattiz.",
+      waterDescription: "No drinking fountain is listed on the page; restaurants in Vella. The Davos Munts lake is a bathing lake: keep your dog out of the bathing area.",
+      dogNotes: "Keep your dog close on the village lane at the start and out of the bathing area at the Davos Munts lake.",
+      tips: "Start at the Vella, Sumsiaras post bus stop: 3.7 km there and back with 69 m of climb, about an hour by ORMA’s estimate. Bring a swimsuit in summer, as the board suggests.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Vella - Davos Munts", url: "https://www.outdooractive.com/it/r/45783155" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.716283, lng: 9.170989, label: "The Vella, Sumsiaras post bus stop, the published start" },
+      desc: "A short, almost level walk from Vella across the Val Lumnezia meadows, past the history milestones, to the Davos Munts bathing lake, and back the same way: 3.7 km, about 1 h."
+    },
+    'ch-oa-67530344': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Surselva Tourismus AG on Outdooractive: “Percorso con audio Hilarius a Surcuolm”, drawn on 10 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Obersaxen Mundaun (no communal dog rule found online; Graubünden has none). The line passes the local nature area Glaziallandschaft Bual (communal, no access or dog rule on the page); no federal hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify, 16 Dec 2026). The page lists it as “andata e ritorno” but its directions and line make a loop (Surcuolm – Caral – Valmata – Cuolm Grond – Waldeck – Pastira da Casa – Pradual – Surcuolm), 0% walked twice. Roads: the Bündner Rigi and Cuolm Sura lanes (unclassified) 1.3 km of 3.5 km (36%, under half); the rest is track and path. OSM sac_scale none, T1. Page captured 16 Dec 2026: Stato Aperto. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Surcuolm – Caral – Valmata – Cuolm Grond – Waldeck – Pastira da Casa – Pradual – Surcuolm (Obersaxen Mundaun)",
+      distance: 3.5,
+      elevation: 150,
+      hours: '1.08',
+      routeShape: 'loop',
+      routeShapeNote: "A short round from the top of Surcuolm by Cuolm Grond and Pradual, as Surselva Tourismus AG describes and draws it (3.5 km, 150 m of climb, 1:05 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the top of Surcuolm, where the trail leaves the village above the post bus stop (Surcuolm vitg), the board’s start.",
+        "sequence": "Follow the Hilarius signs up to Caral and on to Valmata and Cuolm Grond, on lanes, farm tracks and paths across the open slopes of the Mundaun. Fifteen wooden figures stand along the way; scan the QR code at each to hear its story. Go on by Waldeck and Pastira da Casa to Pradual, where a fire place invites a barbecue at the end, and back down into Surcuolm.",
+        "switches": "Up from the top of Surcuolm to Caral; Valmata; Cuolm Grond; Waldeck; Pastira da Casa; Pradual fire place; back down to Surcuolm.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Percorso con audio Hilarius a Surcuolm",
+            "url": "https://www.outdooractive.com/it/r/67530344",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the loop): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.5 km from The top of Surcuolm village, where the trail leaves the village, as Surselva Tourismus AG on Outdooractive publishes it; the stored line is drawn on 10 OSM ways along the published line, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the top of Surcuolm village, the signed Hilarius audio trail up to Caral, then by Valmata, Cuolm Grond, Waldeck and Pastira da Casa to Pradual and back down to Surcuolm, as Surselva Tourismus AG describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.5 km round, 150 m up and 146 m down, 1:05 h, Facile (Surselva Tourismus AG, Outdooractive 67530344), between 1,397 m and 1,548 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Percorso con audio Hilarius a Surcuolm”",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Obersaxen Mundaun: no communal dog rule found online",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (10 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","About a third of the loop is on quiet lanes above the village, used by the odd car: keep your dog close there"],
+      terrainType: "Quiet lanes, farm tracks and paths",
+      shadeDescription: "About half in shade, at the edge of the forest; the slopes by Caral and Cuolm Grond are open.",
+      terrainDescription: "A gentle discovery loop for families on the sunny slopes of the Mundaun above Surcuolm, with views over the Surselva: the woodpecker Hilarius leads the way past fifteen wooden figures, each with a story to hear by smartphone, and games along the path.",
+      waterDescription: "No drinking fountain is listed on the page; the Ustria Sil Plaz and the Ustria Hurti are near the trail. Carry water for your dog.",
+      dogNotes: "Keep your dog on a short lead near the cows on the pastures and close on the lanes.",
+      tips: "Start at the top of Surcuolm: 3.5 km with 150 m of climb, 1 h 05 as the board lists. Bring a phone for the stories, and something to grill at the Pradual fire place.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Percorso con audio Hilarius a Surcuolm", url: "https://www.outdooractive.com/it/r/67530344" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.757144, lng: 9.149291, label: "The top of Surcuolm village, where the trail leaves the village, the published start" },
+      desc: "A short family loop above Surcuolm, where the woodpecker Hilarius leads you past fifteen talking wooden figures, with views over the Surselva: 3.5 km, 1 h 05 as Surselva Tourismus AG lists."
+    },
+    'ch-oa-800134614': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Surselva Tourismus AG on Outdooractive: “Percorso esperienziale “Minas da Gulatsch””, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
+      // Commune: Ilanz/Glion (Rueun) (Polizeigesetz: lead in wildlife rest zones, at schools, playgrounds and parks; none on the line). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). The board publishes the walk there and back (4.1 km, 103 m up and down, 2:30 h) and draws it so; the drawn line measures 3.7 km, within 10%. Roads: 10 m of the Via da Pigniu (tertiary) crossed at the bus stop; the Via Gulatsch gravel road (unclassified) 1 km of 3.7 km (27%); the rest is forest path. OSM sac_scale none; the page says the narrow path is partly steep and needs sure feet (Media): caution line. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rueun (Minas da Gulatsch bus stop) – Via Gulatsch – Minas da Gulatsch (Ilanz/Glion)",
+      distance: 4.1,
+      elevation: 103,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Surselva Tourismus AG publishes this walk there and back on the same path (4.1 km, 103 m up and down, 2:30 h), and ORMA walks it as the board does.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Rueun, Minas da Gulatsch bus stop (bus 423 from Ilanz to Pigniu), the board’s start; there are only three parking places at the trailhead.",
+        "sequence": "Walk up the gravel road, climbing steadily, to the start of the theme trail by the small car park, the composting toilet and the first panels about the mines. From there a narrow, partly steep path runs through the forest and small clearings, past interactive stations, to the junction for the rest area or the bat caves, among them the cave of Rina the bat. Come back the same way.",
+        "switches": "Gravel road up from the bus stop; theme-trail start by the small car park; narrow path through the forest past the stations; junction for the rest area and the bat caves; back the same way.",
+        "sources": [
+          {
+            "label": "Surselva Tourismus AG, Percorso esperienziale “Minas da Gulatsch”",
+            "url": "https://www.outdooractive.com/it/r/800134614",
+            "authority": "Surselva Tourismus AG",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path to the old mines): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from The Rueun, Minas da Gulatsch bus stop, as Surselva Tourismus AG on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "The signed Minas da Gulatsch theme trail from the Rueun bus stop, up the gravel road and the forest path to the mines and bat caves, as Surselva Tourismus AG describes it, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official there and back: 4.1 km, 103 m up and down, 2:30 h, Media (Surselva Tourismus AG, Outdooractive 800134614), between 866 m and 958 m. The stored line follows the board’s own line (3.7 km measured)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Surselva Tourismus AG, “Percorso esperienziale “Minas da Gulatsch””",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Ilanz/Glion, Polizeigesetz: lead in wildlife rest zones, at schools, playgrounds and parks, none on this line (https://www.ilanz-glion.ch/gemeinde/gemeindeverwaltung/kanzlei/einwohnerkontrolle/hundewesen)",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The forest path is narrow and partly steep, and slippery when wet: the board advises against it in the wet; take it slowly with your dog","The caves shelter protected bats: keep your dog on a lead by the caves and out of them"],
+      terrainType: "Gravel road, then a narrow forest path",
+      shadeDescription: "Shaded almost the whole way, in the forest.",
+      terrainDescription: "A short walk into a quiet, out-of-the-way forest above Rueun, on the trail of the old ore miners and of the protected bats that now live in the mine caves, with stations to try, puzzles to solve and a little Romansh to learn along the way.",
+      waterDescription: "No drinking fountain is listed on the page; cafés in Rueun. Carry water for your dog.",
+      dogNotes: "Keep your dog on a lead near the bat caves and close on the narrow path.",
+      tips: "Take the bus to the Minas da Gulatsch stop, as parking is very limited: 4.1 km there and back with 103 m of climb, 2 h 30 as the board lists with time for the stations. Not advised in the wet.",
+      sourceLinks: [
+        { label: "Surselva Tourismus AG, Percorso esperienziale “Minas da Gulatsch”", url: "https://www.outdooractive.com/it/r/800134614" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.781094, lng: 9.143389, label: "The Rueun, Minas da Gulatsch bus stop, the published start" },
+      desc: "A short forest walk above Rueun on a narrow path to the old Gulatsch ore mines and their bat caves, and back the same way: 4.1 km, 2 h 30 as Surselva Tourismus AG lists."
+    },
+    'ch-oa-256314233': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Interlaken Tourismus on Outdooractive: “Schwanden – Niesenbänkli Ringoldswil”, drawn on 36 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Sigriswil (no dog rule of its own online: cantonal rule). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: the Schwandenstrasse (tertiary) 180 m in Schwanden, under the 300 m limit; the Hauetenweg and Eggenweg lanes 1.2 km (21%); the rest is farm track and path. The stem from Schwanden is walked both ways (29% of the line, the board’s own line). OSM sac_scale hiking only (T1). Shares 19% of its line with the live Sigriswil–Blueme walk and 13% with Oberhofen – Niesenbänkli in this batch. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schwanden (Sigriswil), Dorf – Schürmatte – Houete – Tschingelallmi – Ringoldswilallmi – Lengghubel (Niesenbänkli) – Chalberzun – Äschlenallmi – Margelwäldli – Gumistrog – Hubelweid – Schwanden (Sigriswil)",
+      distance: 5.9,
+      elevation: 228,
+      hours: '1.83',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem from Schwanden to the Niesenbänkli and back by the Äschlen common, as Interlaken Tourismus describes and draws it (5.9 km, 228 m of climb, 1:50 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Schwanden (Sigriswil), Dorf bus stop (STI bus 24), the board’s start; free parking at the Schwanden school.",
+        "sequence": "Climb gently by Schürmatte and Houete to the Margel saddle and along the level ground of the Tschingelallmi, with the Ringoldswil common below. Follow the road to the right as far as the forest edge, then turn left on the path along the forest edge to the Niesenbänkli on the Lengghubel, a bench and simple fire place facing the Niesen across Lake Thun. Come back by Chalberzun and the Äschlen common, through the Margelwäldli and by Gumistrog and Hubelweid, then down the stem to Schwanden.",
+        "switches": "Up by Schürmatte and Houete; along the Tschingelallmi; right along the road to the forest edge; left on the path to the Niesenbänkli; back by Chalberzun and the Äschlenallmi; Margelwäldli, Gumistrog and Hubelweid; down to Schwanden.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Schwanden – Niesenbänkli Ringoldswil",
+            "url": "https://www.outdooractive.com/it/r/256314233",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The Schwanden (Sigriswil), Dorf bus stop, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 36 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Schwanden (Sigriswil), Dorf bus stop, the yellow-signed Bernese hiking paths up by Schürmatte and Houete to the Tschingelallmi and the Niesenbänkli on the Lengghubel, then back by Chalberzun, the Äschlenallmi, Margelwäldli, Gumistrog and Hubelweid to Schwanden, as Interlaken Tourismus describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.9 km loop, 228 m up and down, 1:50 h, Media (Interlaken Tourismus, Outdooractive 256314233), between 1,022 m and 1,203 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Schwanden – Niesenbänkli Ringoldswil”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Sigriswil publishes publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (36 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 12,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","About 180 m on the road through Schwanden at the start and end: keep your dog on a lead there"],
+      terrainType: "Farm tracks, pasture and forest-edge paths, and quiet lanes",
+      shadeDescription: "Mostly open, across the commons above Lake Thun; some shade at the forest edge by the Niesenbänkli and in the Margelwäldli.",
+      terrainDescription: "An easy loop on the open commons above Lake Thun, with a dream view all the way: over the Margel saddle and along the level Tschingelallmi to the Niesenbänkli, a bench at the forest edge facing the Niesen, and back with the deep blue lake and the Bernese Alps in front of you.",
+      waterDescription: "No drinking fountain is listed on the page. Carry water for your dog: the commons are open and sunny.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Schwanden, Dorf bus stop: 5.9 km with 228 m of climb, 1 h 50 as the board lists. The Niesenbänkli has a simple fire place; gather your own wood in the forest, as the board says.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Schwanden – Niesenbänkli Ringoldswil", url: "https://www.outdooractive.com/it/r/256314233" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.735484, lng: 7.715443, label: "The Schwanden (Sigriswil), Dorf bus stop, the published start" },
+      desc: "An easy loop from Schwanden over the commons above Lake Thun to the Niesenbänkli, facing the Niesen, and back by the Äschlen common: 5.9 km, 1 h 50 as Interlaken Tourismus lists."
+    },
+    'ch-oa-256315297': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Interlaken Tourismus on Outdooractive: “Oberhofen - Niesenbänkli sopra il Lago di Thun”, drawn on 76 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Oberhofen am Thunersee and Sigriswil (no dog rule of their own online: cantonal rule). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: the Staatsstrasse (secondary) crossed at the start (10 m) and 50 m of the Dorf road (tertiary) in Ringoldswil, 60 m in all, under the 300 m limit; lanes and service roads 2.1 km (24%); the rest is track, path and steps. The board’s own line turns back once for a few metres at about 3 km (declared as a side trip). OSM sac_scale hiking only (T1). Shares 4% of its line with Schwanden – Niesenbänkli in this batch. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 99% and 98%.
+      area: "Oberhofen (Wichterheer) – Allmend – Wallisport – Riderbach gorge – Mehlbaumen (Ringoldswil) – Uf Chrinde – Lengg – Lengghubel (Niesenbänkli) – Mattacker – Chieni – Bloch – Oberhofen (Oberhofen am Thunersee, Sigriswil)",
+      distance: 8.7,
+      elevation: 605,
+      hours: '3.42',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Oberhofen up the Riderbach gorge to the Niesenbänkli and back by Chieni and the Blochhütte, as Interlaken Tourismus describes and draws it (8.7 km, 605 m of climb, 3:25 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Oberhofen, Wichterheer bus stop by Lake Thun (STI bus 21 from Thun, or the BLS boat to Oberhofen), the board’s start.",
+        "sequence": "Climb steeply up the historic Gass and on towards Allmend and Wallisport. A fine hiking path leads through the Riderbach gorge up to Mehlbaumen in Ringoldswil. At Uf Chrinde the path turns left; by Lengg and the Lengghubel you reach the Niesenbänkli, a bench with a view over Lake Thun to the Niesen and a fire place. Go on along the hiking path towards Ringoldswil, by Mattacker and Chieni, then take the forest road down towards Oberhofen; stop once more at the Blochhütte for the view, and come down to the bus stop.",
+        "switches": "Up the Gass; towards Allmend and Wallisport; path through the Riderbach gorge to Mehlbaumen; left at Uf Chrinde; Lengg and Lengghubel to the Niesenbänkli; by Mattacker and Chieni; forest road down by the Blochhütte to Oberhofen.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Oberhofen - Niesenbänkli sopra il Lago di Thun",
+            "url": "https://www.outdooractive.com/it/r/256315297",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.7 km from The Oberhofen, Wichterheer bus stop by Lake Thun, as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 76 OSM ways along the published line, 8.8 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
+        routeNumbers: "From the Oberhofen, Wichterheer bus stop, the yellow-signed Bernese hiking paths up the Gass by Allmend and Wallisport, through the Riderbach gorge to Mehlbaumen in Ringoldswil, by Uf Chrinde and Lengg to the Niesenbänkli, then back by Mattacker, Chieni and the Bloch forest road down to Oberhofen, as Interlaken Tourismus describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km loop, 605 m up and 590 m down, 3:25 h, Media (Interlaken Tourismus, Outdooractive 256315297), between 571 m and 1,175 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Oberhofen - Niesenbänkli sopra il Lago di Thun”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Oberhofen am Thunersee and Sigriswil publish publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (76 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The climb up the Gass and the Riderbach gorge is steep, with steps: take it slowly with an older dog","The walk starts by the lakeside main road in Oberhofen: keep your dog on a lead while crossing it and on the village lanes","Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly"],
+      terrainType: "Steep paths and steps, forest tracks and some quiet lanes",
+      shadeDescription: "About two fifths in shade, in the Riderbach gorge and on the forest road down; the slopes by Ringoldswil are open.",
+      terrainDescription: "A sporty loop from the shore of Lake Thun up the old village lane of Oberhofen and through the wooded Riderbach gorge to the terrace of Ringoldswil, where the Niesenbänkli rewards the climb with a breathtaking view over the deep blue lake to the Niesen.",
+      waterDescription: "No drinking fountain is listed on the page; cafés in Oberhofen. Carry water for your dog for the climb.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Oberhofen, Wichterheer bus stop: 8.7 km with 605 m of climb, 3 h 25 as the board lists. The Niesenbänkli has a fire place for a cervelat; gather your own wood, as the board says.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Oberhofen - Niesenbänkli sopra il Lago di Thun", url: "https://www.outdooractive.com/it/r/256315297" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.99,"note":"A few metres out and back on the board’s own line, at about 3 km, as Interlaken Tourismus draws it."}],
+      startPoint: { lat: 46.728844, lng: 7.670872, label: "The Oberhofen, Wichterheer bus stop by Lake Thun, the published start" },
+      desc: "A sporty loop from Oberhofen on Lake Thun up the Riderbach gorge to the Niesenbänkli, facing the Niesen, and back down by the Blochhütte: 8.7 km, 3 h 25 as Interlaken Tourismus lists."
+    },
+    'ch-oa-66883919': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Interlaken Tourismus on Outdooractive: “Escursione ad anello cascata Erschwanden”, drawn on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Bönigen (its Polizeireglement dog articles 41 and 78 were repealed on 7 June 2013: cantonal rule). No federal hunting reserve, bird reserve, park or wildlife rest zone on the line (geo.admin.ch identify, 16 Dec 2026). Roads: the Oberlandstrasse (tertiary) 40 m at a crossing; the Seestrasse and village lanes 1.7 km (19%); the rest is forest track and path. The board’s line walks the last stretch to the waterfall out and back (“ritorna indietro per un tratto”), declared as a side trip. The loop crosses the bed of the Houetenbach, which the page says usually carries little or no water: a crossing, not a stretch in the stream bed; caution line, as the page advises against the walk in heavy rain. OSM sac_scale hiking only (T1). Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bönigen See – Erschwandenbach – Erschwanden waterfall – Scholauenen – Stockeren – Bannwald – Oberallmi – Ankeweidli – Bömberge – Acherhubel – Bönigen See (Bönigen)",
+      distance: 8.7,
+      elevation: 211,
+      hours: '2.58',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Bönigen to the Erschwanden waterfall and the Oberallmi and back by Acherhubel, as Interlaken Tourismus describes and draws it (8.7 km, 211 m of climb, 2:35 h); the last stretch to the waterfall is walked out and back, as on the board’s line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Bönigen tourist office by Lake Brienz, at the Bönigen See bus stop (bus 103 from Interlaken Ost), the board’s start; paid parking behind the Hotel Seiler au Lac.",
+        "sequence": "Walk along Lake Brienz towards Iseltwald. Before the Bönigen forestry house turn right towards the Erschwandenbach and follow a narrow forest path up to the waterfall. To go on with the loop, come back down a short way and follow the signs for Scholauenen and Stockere, then on through the Bannwald to the Houetenbach, where you cross its stream bed, usually dry or nearly so. Follow the forest path towards Oberallmi, where a barbecue place looks over Bönigen and the Bödeli of Interlaken, Matten and Unterseen. Go on by Ankeweidli and Bömberge, down a path to the farm at Acherhubel with its farm shop, and past the Chrottegräbli, a restored stream, back to Bönigen.",
+        "switches": "Lakeshore towards Iseltwald; right before the forestry house towards the Erschwandenbach; forest path up to the waterfall and back a short way; signs for Scholauenen and Stockere; Bannwald; across the Houetenbach stream bed; forest path to Oberallmi; Ankeweidli and Bömberge; down to Acherhubel; past the Chrottegräbli back to Bönigen.",
+        "sources": [
+          {
+            "label": "Interlaken Tourismus, Escursione ad anello cascata Erschwanden",
+            "url": "https://www.outdooractive.com/it/r/66883919",
+            "authority": "Interlaken Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.7 km from The Bönigen tourist office by the lake (Bönigen See bus stop), as Interlaken Tourismus on Outdooractive publishes it; the stored line is drawn on 55 OSM ways along the published line, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Bönigen tourist office, along the lake towards Iseltwald, then up the Erschwandenbach path to the waterfall and back a short way, on by Scholauenen, Stockeren and the Bannwald to Oberallmi, then down by Ankeweidli, Bömberge and Acherhubel back to Bönigen See, as Interlaken Tourismus describes the loop.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km loop, 211 m up and down, 2:35 h, Facile (Interlaken Tourismus, Outdooractive 66883919), between 566 m and 738 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Interlaken Tourismus, “Escursione ad anello cascata Erschwanden”",
+          "Canton of Bern dog law (Hundegesetz, BSG 916.31, version of 1 April 2021), Art. 7 Abs. 1 lit. d: dogs must be on a lead “beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden)”, on pastures where livestock is grazing; lit. c also asks for a lead at stations and stops; Bönigen (its Polizeireglement dog articles 41 and 78 were repealed on 7 June 2013) publishes publishes no dog rule of its own online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: no federal hunting reserve, bird reserve, national park or wildlife rest zone on the line",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 63,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The loop crosses the stony bed of the Houetenbach, usually dry: after heavy rain the board advises against the walk, and you should not cross if water is running high","The path up to the Erschwanden waterfall is narrow: keep your dog close and away from the edge by the falls","The first stretch follows the lakeshore road and lanes of Bönigen: keep your dog on a lead there"],
+      terrainType: "Lakeshore lane, forest paths and tracks",
+      shadeDescription: "Mostly shaded, in the forests above Lake Brienz; the lakeshore at the start and the meadows by Acherhubel are open.",
+      terrainDescription: "A varied loop from the village of Bönigen at the west end of Lake Brienz: along the shore, up a narrow path to a waterfall hidden in the forest, through the Bannwald to the Oberallmi, with a grand view over Bönigen and the Bödeli of Interlaken, and down past a farm and a restored stream.",
+      waterDescription: "No drinking fountain is listed on the page; hotels and a pizzeria in Bönigen, and a farm shop at Acherhubel near the end. Carry water for your dog.",
+      dogNotes: "In the canton of Bern, keep your dog on a lead on any pasture where cows, sheep or goats are grazing (cantonal dog law, Art. 7).",
+      tips: "Start at the Bönigen tourist office: 8.7 km with 211 m of climb, 2 h 35 as the board lists. The Oberallmi barbecue place is a good stop; the farm shop at Acherhubel keeps opening hours. Not advised after heavy rain.",
+      sourceLinks: [
+        { label: "Interlaken Tourismus, Escursione ad anello cascata Erschwanden", url: "https://www.outdooractive.com/it/r/66883919" },
+        { label: "Canton of Bern dog law (Hundegesetz, BSG 916.31), Art. 7: lead on grazed pastures", url: "https://www.belex.sites.be.ch/app/de/texts_of_law/916.31" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.8,"note":"The last stretch of path to the Erschwanden waterfall and back, as the board’s text and line go (“ritorna indietro per un tratto”)."}],
+      startPoint: { lat: 46.688035, lng: 7.898305, label: "The Bönigen tourist office by the lake (Bönigen See bus stop), the published start" },
+      desc: "A varied loop from Bönigen on Lake Brienz to the Erschwanden waterfall in the forest and the Oberallmi lookout, and back by Acherhubel: 8.7 km, 2 h 35 as Interlaken Tourismus lists."
+    },
+    'ch-oa-11807480': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Viamala Tourismus on Outdooractive: “761 Lago di montagna Libi”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Muntogna da Schons (Mathon, Lohn): no communal dog rule found online; Graubünden has none. The line runs in the Beverin regional nature park (no dog rule of its own) and crosses the wildlife rest zone Ambanida – Closiras (no. 146), where from 20 December to 30 April access is allowed only on the marked paths (geo.admin.ch identify, 16 Dec 2026): the walk keeps to its marked path, and it is a summer walk. No federal hunting reserve or bird reserve. Roads: the Dros alp road (service) 0.6 km and village lanes in Mathon and Lohn 1.4 km, 21% of the line; no tertiary or bigger road. OSM mountain_hiking (T2) 1 km of 9.6 km, the steep climb from Mathon: caution line. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mathon – Mursenas – Libi lake – Lohn – tùn resùn sound forest – Mathon (Muntogna da Schons)",
+      distance: 9.7,
+      elevation: 513,
+      hours: '3.88',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Mathon to the Libi lake and back by Lohn, as Viamala Tourismus describes and draws it (9.7 km, 513 m of climb, 3:53 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in Mathon, the mountain village on the Schamserberg (post bus from Zillis), the board’s start.",
+        "sequence": "Follow the hiking path for Mursenas: a steep path climbs straight from Mathon to the maiensäss of Mursenas, with the Piz Beverin rising over the dry, flower-rich meadows. From Mursenas follow the signs on easier ground to the little Libi lake, with a fire place for lunch. Go down the alp road to the village of Lohn and its sound forest, then follow the tùn resùn sound trail as far as the roundabout, where you leave it for the path back to Mathon.",
+        "switches": "Hiking path up from Mathon to Mursenas; signs for Libi on easier ground to the lake; alp road down to Lohn; tùn resùn sound trail to the roundabout; path back to Mathon.",
+        "sources": [
+          {
+            "label": "Viamala Tourismus, 761 Lago di montagna Libi",
+            "url": "https://www.outdooractive.com/it/r/11807480",
+            "authority": "Viamala Tourismus",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.7 km from Mathon village, by the post bus stop, as Viamala Tourismus on Outdooractive publishes it; the stored line is drawn on 44 OSM ways along the published line, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Mathon, Viamala route 761 up the hiking path to Mursenas, then on to the Libi lake, down the alp road to Lohn and back along the tùn resùn sound trail and the path to Mathon, as Viamala Tourismus describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.7 km loop, 513 m up and down, 3:53 h, Media (Viamala Tourismus, Outdooractive 11807480), between 1,548 m and 2,016 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Viamala Tourismus, “761 Lago di montagna Libi”",
+          "Canton of Graubünden, Veterinärgesetz (BR 914.000) Art. 64 Abs. 2: no cantonal lead rule, communes regulate; Commune of Muntogna da Schons: no communal dog rule found online",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line runs in the Naturpark Beverin (regional nature park, no dog rule) and crosses the wildlife rest zone Ambanida – Closiras (no. 146, binding: from 20 Dec to 30 Apr access only on the marked paths); no hunting reserve or bird reserve",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The first climb from Mathon to Mursenas is a steep mountain path (T2), about 1 km: wear proper shoes and take it slowly with your dog","Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly","The line crosses the Ambanida – Closiras wildlife rest zone: from 20 December to 30 April stay on the marked path"],
+      terrainType: "Mountain paths, alp roads and meadow paths",
+      shadeDescription: "Mostly open, across meadows and pastures; some shade in the larch woods between Lohn and Mathon.",
+      terrainDescription: "A loop in the Beverin nature park on the Schamserberg, where the smallest Romansh idiom, Sutsilvan, is still spoken: up through dry, species-rich meadows to the maiensäss of Mursenas, across to the Libi lake at the foot of the Piz Beverin, and back by Lohn and its sound forest to Mathon, the village of the fine bells.",
+      waterDescription: "No drinking fountain is listed on the page; the Libi lake is about halfway, and Mathon and Lohn have a restaurant, a pizzeria and a shop. Carry water for your dog for the climb.",
+      dogNotes: "Keep your dog on a short lead near the cows on the pastures, and on the marked path in the wildlife rest zone.",
+      tips: "Start in Mathon: 9.7 km with 513 m of climb, 3 h 55 as the board lists. The fire place at the Libi lake is a good lunch stop; ask for the nature-park menu at the Muntsulej in Mathon.",
+      sourceLinks: [
+        { label: "Viamala Tourismus, 761 Lago di montagna Libi", url: "https://www.outdooractive.com/it/r/11807480" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.63758, lng: 9.414853, label: "Mathon village, by the post bus stop, the published start" },
+      desc: "A loop in the Beverin nature park from Mathon up to the Libi lake below the Piz Beverin and back by Lohn and its sound forest: 9.7 km, 3 h 55 as Viamala Tourismus lists."
+    },
+    'ch-oa-59558787': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Bellinzona e Valli Turismo on Outdooractive: “Giro del Castello di Serravalle (SvizzeraMobile 626)”, drawn on 63 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Serravalle (Malvaglia, Ludiano, Semione): no dog ordinance of its own found online, so the Ticino dog law applies. The line runs in the BLN landscape Paesaggio fluviale e antropico della Valle di Blenio, with no access or dog rule; no federal hunting reserve, bird reserve, park or wildlife rest zone (geo.admin.ch identify, 16 Dec 2026). Roads: 20 m of the Via Lucomagno (secondary) and 30 m of tertiary village roads crossed, 50 m in all; village lanes and service roads 1.5 km (24%); the rest is path and track. The stem from Malvaglia is walked both ways (21% of the line, the board’s own line). OSM mountain_hiking (T2) 950 m of 6.2 km, through the chestnut woods: caution line. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malvaglia (Rongie) – Ludiano – Selvapiana – Navone – Scarp – Semione – Serravalle castle – Malvaglia (Serravalle)",
+      distance: 6.2,
+      elevation: 460,
+      hours: '2.58',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem from Malvaglia by Selvapiana and Semione to Serravalle castle, as Bellinzona e Valli Turismo describes and draws it (6.2 km, 460 m of climb, 2:35 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the little square of Malvaglia Rongie, the board’s start; follow the green signs of route 626, Giro del castello di Serravalle.",
+        "sequence": "The path crosses the village of Ludiano, known for its grotti, the rustic cellars once used to keep cheese, salami and wine. It climbs through a chestnut wood to the old hamlet of Selvapiana, with its large buildings among the stone rustici, once the most populated of the upper hamlets. Go on to Navone, with the oratory of S. Maria Bambina, and the hamlet of Scarp with its fine stone rustici, then take the path down to the village of Semione and its villas. Before returning to Malvaglia, pass the ruins of Serravalle castle, first settled in the 9th century.",
+        "switches": "From Malvaglia Rongie through Ludiano; up through the chestnut wood to Selvapiana; Navone and the oratory of S. Maria Bambina; Scarp; path down to Semione; past the Serravalle castle ruins; back to Malvaglia.",
+        "sources": [
+          {
+            "label": "Bellinzona e Valli Turismo, Giro del Castello di Serravalle (SvizzeraMobile 626)",
+            "url": "https://www.outdooractive.com/it/r/59558787",
+            "authority": "Bellinzona e Valli Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.2 km from The little square of Malvaglia Rongie, as Bellinzona e Valli Turismo on Outdooractive publishes it; the stored line is drawn on 63 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the square of Malvaglia Rongie, SwitzerlandMobility local route 626 (green signs) through Ludiano and up to Selvapiana, then by Navone and Scarp down to Semione and past Serravalle castle back to Malvaglia, as Bellinzona e Valli Turismo describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.2 km loop, 460 m up and down, 2:35 h (Bellinzona e Valli Turismo, Outdooractive 59558787), between 374 m and 780 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bellinzona e Valli Turismo, “Giro del Castello di Serravalle (SvizzeraMobile 626)”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Comune di Serravalle: no dog ordinance of its own found online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line runs in the BLN landscape Paesaggio fluviale e antropico della Valle di Blenio, with no access or dog rule; no hunting reserve, bird reserve, national park or wildlife rest zone",
+          "OpenStreetMap ways along the board’s line (63 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 950 m is a mountain path (T2) through the chestnut woods: wear proper shoes and take it slowly with your dog","The walk passes through the villages of Malvaglia, Ludiano and Semione and crosses the valley road: keep your dog on a lead there","The lower Blenio valley is hot in summer: walk early, and carry water for your dog"],
+      terrainType: "Mule tracks and paths through chestnut woods, village lanes",
+      shadeDescription: "About two fifths in shade, in the chestnut woods; the villages and the castle hill are open.",
+      terrainDescription: "A loop of landscapes and history in the lower Blenio valley: through the grotto village of Ludiano, up through chestnut woods to the surprisingly large old hamlet of Selvapiana, by stone rustici and an oratory, down to Semione and its emigrants’ villas, and past the ruins of Serravalle castle, with views over the mountains all round.",
+      waterDescription: "No drinking fountain is listed on the page; village fountains and grotti in Ludiano and Semione. Carry water for your dog.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it.",
+      tips: "Start at Malvaglia Rongie: 6.2 km with 460 m of climb, 2 h 35 as the board lists. Good in every season at this low height; in summer walk early.",
+      sourceLinks: [
+        { label: "Bellinzona e Valli Turismo, Giro del Castello di Serravalle (SvizzeraMobile 626)", url: "https://www.outdooractive.com/it/r/59558787" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.415593, lng: 8.978241, label: "The little square of Malvaglia Rongie, the published start" },
+      desc: "A loop in the lower Blenio valley from Malvaglia through Ludiano and the chestnut woods to the old hamlet of Selvapiana, down to Semione and past Serravalle castle: 6.2 km, 2 h 35 as Bellinzona e Valli Turismo lists."
+    },
+    'ch-oa-65360968': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-switzerland-1: Swiss walks from Berner Wanderwege, Tourismus Adelboden-Lenk-Kandersteg, Surselva Tourismus AG, Interlaken Tourismus, Viamala Tourismus and Bellinzona e Valli Turismo on Outdooractive, built with their ORMA route map).
+      // Bellinzona e Valli Turismo on Outdooractive: “Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Airolo (Nante): no dog ordinance of its own found online, so the Ticino dog law applies. The line crosses the wildlife rest zone Alpe di Ravina – Garzonera (no. 37, binding, 24 December to 31 March: walkers are asked to stay on the routes marked on the plan; no dog rule given) (geo.admin.ch identify, 16 Dec 2026); no federal hunting reserve, bird reserve or park. The board publishes it as a prepared winter path (SwitzerlandMobility winter route 452, pink signs) with no months: built with the default November to April season (owner, 4 Dec 2026); no summer page from the board for this route, so it is not made year-round. No snowshoe mention on the page. The page’s “prolungare brevemente” to the hamlet of Giof is an optional extension, not a variant (owner, 3 Dec 2026). Roads: 90 m of the Via Nante (secondary), under the 300 m limit; lanes in Nante 0.6 km (10%); the rest is forest track. The stem from Nante is walked both ways (21% of the line, the board’s own line). OSM sac_scale none. Page captured 16 Dec 2026: no closure or notice. No photo on the walk that meets the rules (only dashcam, snow or signpost frames, or none within 30 m): built with the ORMA route map (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nante – Segna – Alpe Nuova – Ravina – Nante (Airolo)",
+      distance: 6,
+      elevation: 120,
+      hours: '1.92',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop with a stem from Nante by Segna to the Alpe Nuova and Ravina, as Bellinzona e Valli Turismo describes and draws it (6 km, 120 m of climb, 1:55 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Nante, the hamlet above Airolo on the Via Nante, the board’s start; follow the pink winter-route signs, Sentiero Nante-Alpe Nuova 452.",
+        "sequence": "From Nante follow the route on to Segna and up to the Alpe Nuova, on an even forest track without big climbs, sheltered from the wind in the woods. From the Alpe Nuova go on to Ravina, where the Chalet Ravina invites a break, and come back to Nante. If you want a slightly longer walk, the board suggests a detour to the hamlet of Giof.",
+        "switches": "From Nante on the pink 452 signs to Segna; forest track up to the Alpe Nuova; on to Ravina and the Chalet Ravina; back to Nante.",
+        "sources": [
+          {
+            "label": "Bellinzona e Valli Turismo, Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)",
+            "url": "https://www.outdooractive.com/it/r/65360968",
+            "authority": "Bellinzona e Valli Turismo",
+            "tag": "tourist board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the line (outdoors)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from Nante, the hamlet above Airolo, as Bellinzona e Valli Turismo on Outdooractive publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Nante, SwitzerlandMobility winter route 452 (pink signs) along the forest track to Segna and up to the Alpe Nuova, then on to Ravina and back to Nante, as Bellinzona e Valli Turismo describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 120 m up and down, 1:55 h, Media (Bellinzona e Valli Turismo, Outdooractive 65360968), between 1,380 m and 1,499 m. The stored line follows the board’s own line."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Bellinzona e Valli Turismo, “Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)”",
+          "Canton Ticino, Legge sui cani (RL 482.300), art. 7 cpv. 4: in places used by the public or by other animals, dogs must always be kept on a lead (“nei luoghi frequentati dal pubblico o da altri animali, i cani vanno sempre tenuti al guinzaglio”); Comune di Airolo: no dog ordinance of its own found online, so the cantonal rule applies",
+          "geo.admin.ch (Swiss federal geoportal), identify on the drawn line, 16 Dec 2026: the line crosses the wildlife rest zone Alpe di Ravina – Garzonera (no. 37, binding, 24 Dec to 31 Mar, “Si raccomanda di rimanere sui sentieri/itinerari indicati sul piano”, no dog rule); no hunting reserve, bird reserve or national park",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 26,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["In winter the path may be snowy or icy: wear good boots and check that it is prepared before you go","The loop crosses the Alpe di Ravina – Garzonera wildlife rest zone: from 24 December to 31 March stay on the marked route, as the board also asks","The start in Nante is on the Via Nante road: keep your dog on a lead there"],
+      terrainType: "Even forest tracks, with a short road stretch in Nante",
+      shadeDescription: "About a quarter in shade, in the forest; the hamlets and the alp clearings are open.",
+      terrainDescription: "A gentle, even loop in the upper Leventina above Airolo, almost entirely in the forest and sheltered from the wind, with views of the heart of the Swiss Alps from the clearings at the Alpe Nuova and Ravina.",
+      waterDescription: "No drinking fountain is listed on the page; the Chalet Ravina is on the way. Carry water for your dog.",
+      dogNotes: "Keep your dog on a lead wherever there are people or other animals: Ticino’s dog law requires it.",
+      tips: "Start at Nante above Airolo: 6 km with 120 m of climb, 1 h 55 as the board lists. A prepared winter path from November to April; stop at the Chalet Ravina.",
+      sourceLinks: [
+        { label: "Bellinzona e Valli Turismo, Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)", url: "https://www.outdooractive.com/it/r/65360968" },
+        { label: "Canton Ticino, Legge sui cani (RL 482.300)", url: "https://lexaris.de/book/version/documentflat/head/268459" },
+        { label: "Canton Ticino, wildlife rest zones decree", url: "https://www4.ti.ch/dt/da/ucp/temi/caccia/caccia/pubblicazione-decreto-delle-zone-di-tranquillita-per-la-fauna-selvatica/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.518746, lng: 8.618168, label: "Nante, the hamlet above Airolo, the published start" },
+      desc: "A gentle winter loop on forest tracks from Nante above Airolo by Segna to the Alpe Nuova and Ravina, sheltered from the wind: 6 km, 1 h 55 as Bellinzona e Valli Turismo lists."
     }
   };
 

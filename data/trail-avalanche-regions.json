@@ -1963,6 +1963,90 @@
       ],
       "highPoint": 1034
     },
+    "ch-oa-11807480": {
+      "regions": [
+        "CH-5222"
+      ],
+      "highPoint": 2028
+    },
+    "ch-oa-15655904": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1387
+    },
+    "ch-oa-19255897": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1212
+    },
+    "ch-oa-25084699": {
+      "regions": [
+        "CH-1222"
+      ],
+      "highPoint": 1275
+    },
+    "ch-oa-25219509": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 859
+    },
+    "ch-oa-256314233": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1219
+    },
+    "ch-oa-256315297": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1174
+    },
+    "ch-oa-45783155": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1340
+    },
+    "ch-oa-59558787": {
+      "regions": [
+        "CH-6113"
+      ],
+      "highPoint": 795
+    },
+    "ch-oa-65360968": {
+      "regions": [
+        "CH-6112"
+      ],
+      "highPoint": 1515
+    },
+    "ch-oa-66883919": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 740
+    },
+    "ch-oa-67530344": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1542
+    },
+    "ch-oa-800134614": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 976
+    },
+    "ch-oa-802066398": {
+      "regions": [
+        "CH-1231"
+      ],
+      "highPoint": 1356
+    },
     "chies-d-alpago-osmcai-934-dente-di-venal": {
       "regions": [
         "IT-34-BL-05"

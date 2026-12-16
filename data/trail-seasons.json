@@ -6074,6 +6074,184 @@
         }
       }
     },
+    "ch-oa-11807480": {
+      "highPoint": 2028,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2028
+      }
+    },
+    "ch-oa-15655904": {
+      "highPoint": 1387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1387
+      }
+    },
+    "ch-oa-19255897": {
+      "highPoint": 1212,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1212
+      }
+    },
+    "ch-oa-25084699": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "ch-oa-25219509": {
+      "highPoint": 859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 859
+      }
+    },
+    "ch-oa-256314233": {
+      "highPoint": 1219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1219
+      }
+    },
+    "ch-oa-256315297": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "ch-oa-45783155": {
+      "highPoint": 1340,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1340
+      }
+    },
+    "ch-oa-59558787": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
+      }
+    },
+    "ch-oa-65360968": {
+      "highPoint": 1515,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bellinzona e Valli Turismo, Sentiero Nante-Alpe Nuova (SvizzeraMobile 452): a prepared winter path with no months given, default November to April (owner, 4 Dec 2026)",
+          "url": "https://www.outdooractive.com/it/r/65360968",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "ch-oa-66883919": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
+    "ch-oa-67530344": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
+    "ch-oa-800134614": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
+      }
+    },
+    "ch-oa-802066398": {
+      "highPoint": 1356,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1356
+      }
+    },
     "chies-d-alpago-osmcai-934-dente-di-venal": {
       "highPoint": 1868,
       "snow": {

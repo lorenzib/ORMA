@@ -24121,6 +24121,118 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "ch-oa-15655904": {
+      "url": "https://www.outdooractive.com/it/r/15655904",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Blueme – alla torre panoramica sopra il lago di Thun",
+      "quote": "Media · Distanza 10,1 km · Durata 3:10 h · Salita 410 m · Discesa 410 m · Punto più alto 1.394 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-19255897": {
+      "url": "https://www.outdooractive.com/it/r/19255897",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Eulenweg Heiligenschwendi",
+      "quote": "Facile · Distanza 2,1 km · Durata 1:00 h · Salita 116 m · Discesa 116 m · Punto più alto 1.217 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-25084699": {
+      "url": "https://www.outdooractive.com/it/r/25084699",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Gstaad: l’ultimo paradiso in un mondo pazzo",
+      "quote": "Facile · Distanza 6,9 km · Durata 1:45 h · Salita 10 m · Discesa 280 m · Punto più alto 1.274 m · Da punto a punto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-802066398": {
+      "url": "https://www.outdooractive.com/it/r/802066398",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Wildnis-Trail Kandersteg",
+      "quote": "Facile · Distanza 4,8 km · Durata 1:35 h · Salita 170 m · Discesa 170 m · Punto più alto 1.338 m · Percorso ad anello · “tenere il cane al guinzaglio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-25219509": {
+      "url": "https://www.outdooractive.com/it/r/25219509",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Senda d’art - percorso d’arte sul Reno",
+      "quote": "Facile · Distanza 1,6 km · Durata 0:25 h · Salita 14 m · Discesa 0 m · Da punto a punto · “Lungo il percorso artistico di 1,5 chilometri sono ormai presenti più di 50 oggetti”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-45783155": {
+      "url": "https://www.outdooractive.com/it/r/45783155",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Vella - Davos Munts",
+      "quote": "Facile · Distanza 1,8 km · Durata 0:30 h · Salita 67 m · Discesa 2 m · Da punto a punto · “Lungo il percorso si trovano circa 30 pietre miliari con date di eventi storici importanti della Val Lumnezia”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-67530344": {
+      "url": "https://www.outdooractive.com/it/r/67530344",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso con audio Hilarius a Surcuolm",
+      "quote": "Facile · Aperto · Distanza 3,5 km · Durata 1:05 h · Salita 150 m · Discesa 146 m · Punto più alto 1.548 m · “il picchio Hilarius conduce gli escursionisti a 15 tappe”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-800134614": {
+      "url": "https://www.outdooractive.com/it/r/800134614",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso esperienziale “Minas da Gulatsch”",
+      "quote": "Media · Distanza 4,1 km · Durata 2:30 h · Salita 103 m · Discesa 103 m · Andata e ritorno · “Il ritorno avviene sullo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-256314233": {
+      "url": "https://www.outdooractive.com/it/r/256314233",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Schwanden – Niesenbänkli Ringoldswil",
+      "quote": "Media · Distanza 5,9 km · Durata 1:50 h · Salita 228 m · Discesa 228 m · Punto più alto 1.203 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-256315297": {
+      "url": "https://www.outdooractive.com/it/r/256315297",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Oberhofen - Niesenbänkli sopra il Lago di Thun",
+      "quote": "Media · Distanza 8,7 km · Durata 3:25 h · Salita 605 m · Discesa 590 m · Punto più alto 1.175 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-66883919": {
+      "url": "https://www.outdooractive.com/it/r/66883919",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Escursione ad anello cascata Erschwanden",
+      "quote": "Facile · Distanza 8,7 km · Durata 2:35 h · Salita 211 m · Discesa 211 m · Punto più alto 738 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-11807480": {
+      "url": "https://www.outdooractive.com/it/r/11807480",
+      "publisher": "Viamala Tourismus (the Viamala regional tourist board, on Outdooractive)",
+      "name": "761 Lago di montagna Libi",
+      "quote": "Media · Distanza 9,7 km · Durata 3:53 h · Salita 513 m · Discesa 513 m · Punto più alto 2.016 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-59558787": {
+      "url": "https://www.outdooractive.com/it/r/59558787",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys regional tourist board, on Outdooractive)",
+      "name": "Giro del Castello di Serravalle (SvizzeraMobile 626)",
+      "quote": "Distanza 6,2 km · Durata 2:35 h · Salita 460 m · Discesa 460 m · Punto più alto 780 m · Percorso ad anello · SvizzeraMobile 626",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-65360968": {
+      "url": "https://www.outdooractive.com/it/r/65360968",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys regional tourist board, on Outdooractive)",
+      "name": "Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)",
+      "quote": "Media · Distanza 6 km · Durata 1:55 h · Salita 120 m · Discesa 120 m · Punto più alto 1.499 m · Percorso ad anello · SvizzeraMobile 452 (sentiero invernale)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }
