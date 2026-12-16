@@ -981,8 +981,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    expect(catalogue).toHaveLength(3377);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3375);
+    // Then 3374 and 3372 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    expect(catalogue).toHaveLength(3374);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3372);
   });
 
   test('requires the artwork the public trail page needs',()=>{
