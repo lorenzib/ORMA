@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-barnengo-chiesa-di-sant-anna",
   "name": "Chiesa di Sant'Anna from Barnengo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:53.216Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:27:06.561Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1363079,
+  "packageBytes": 1363108,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9518,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Chiesa di Sant'Anna from Barnengo OSM offline map",
       "url": "map.svg",
-      "bytes": 1169192,
-      "sha256": "4f5051a1bdaf26cf02ca446ba141e259dda5d1a4f24c5e94da4a238ef96e7a97"
+      "bytes": 1169221,
+      "sha256": "dab869c05312e7a7d40523623bd25a17ae8fa4d532dd7b2712af21fa7eb59293"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Chiesa di Sant'Anna from Barnengo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 39962,
-      "sha256": "366b44ffada7652c586e61ae45fb0aae05a5de8a9f80cc019b56e3a594f0c5c9"
+      "sha256": "1446cc21e6910413d0222b403f535fe3efd83ae022a6add10c4a70be66cd1605"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa di Sant'Anna from Barnengo safety information",
       "url": "safety.json",
       "bytes": 1718,
-      "sha256": "7ca7bdf4d66078b135f810d345bc0409967020dd700a4053d54f15829033212f"
+      "sha256": "107e4cf7c504501560b6f59c0f7bd00efd072a3c70933d11500b542a44039957"
     }
   ]
 }

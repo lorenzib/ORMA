@@ -944,12 +944,42 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    // Then 3052 and 3050 with more photo-held Trentino walks built with
+    // Then 3021 and 3019 after removing 18 walks that duplicated older live walks;
+    // each old address now opens the walk it repeated (14 and 16 Dec).
+    // Then 3058 and 3056 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    // Then 3117 and 3115 with 59 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 4).
+    // Then 3139 and 3137 with twenty-two photo-held walks from the French
+    // Alps and the Alpi Marittime (Vanoise, Vercors, Haute-Savoie,
+    // Haut-Verdon, Ubaye, Valberg, Valle Gesso, Valle Pesio, Val Tanaro)
+    // published with their route map (owner, 10 Dec).
+    // Then 3192 and 3190 with 53 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 3b).
+    // Then 3275 and 3273 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3288 and 3286 with more walks in Provence & Côte d’Azur: the
+    // wooded hills of the Provence Verte in the Var, from the Sainte-Baume
+    // to the Bessillon, and the oak woods of Thèze.
+    // Then 3300 and 3298 with twelve photo-held French walks (Hautes-Alpes,
+    // Drôme, Vercors, Tarentaise and Maurienne) published with their route
+    // map (owner, 10 Dec).
+    // Then 3309 and 3307 with nine photo-held Liguria walks built with
+    // their route map as the picture (owner, 10 December 2026): Monte
+    // Carmo, Passo Fruia, Bric La Masca, the Lische of Prà, the Rampon
+    // stele, Creto, Monte Gottero, the Cinque Terre ridge and Monte
+    // Bignone.
+    // Then 3335 and 3333 with 26 walks on waymarked FFRandonnée and
+    // département paths in Savoie, Isère and Hautes-Alpes (OSM French Alps
+    // lane, batch 5).
+    // Then 3348 and 3346 with more photo-held Trentino walks built with
     // their route map as the picture (owner, 10 December 2026), the Malga
     // Costa winter walk and the Dal Po al Monferrato stage 1B the lane
     // settled on 15 December 2026.
-    expect(catalogue).toHaveLength(3052);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3050);
+    expect(catalogue).toHaveLength(3348);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3346);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -211,6 +211,10 @@
     if (!el) return;
     const style = trust && trust.tierBadgeStyle ? trust.tierBadgeStyle(t) : (t.curated === false ? 'imported' : 'verified');
     const label = trust ? trust.provenanceLabel(t) : (t.curated === false ? tx('Not yet verified') : tx('Verified by ORMA'));
+    // "Reviewed by ORMA" has no mark after the name (owner, 16 Dec 2026): the
+    // eye was confusing, and it marked the ordinary case. Only a verified walk
+    // carries a seal; the sentence under "About this page" still says "reviewed".
+    if (style === 'neutral') { el.hidden = true; return; }
     if (style === 'verified' || style === 'neutral') {
       // Verified is a green seal right after the title, its words on hover or
       // tap (owner, 10 Dec). It follows the name if the name is written again.
@@ -614,6 +618,8 @@
       document.addEventListener('click', (e) => {
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
+      const morePanel = moreMenu.querySelector('.td2-more-menu');
+      if (morePanel && window.OrmaSheetPull) window.OrmaSheetPull(morePanel, () => { moreMenu.open = false; });
     }
     // Out of season (21 Nov review): the first action is Save, which saves
     // the walk for its season, and Record moves into More. The label is
@@ -666,6 +672,7 @@
         sharePop.hidden = true;
         shareBtn.setAttribute('aria-expanded', 'false');
       };
+      if (window.OrmaSheetPull) window.OrmaSheetPull(sharePop, closeShare);
       const updateShareLinks = () => {
         const details = shareDetails();
         if (smsLink) smsLink.href = 'sms:?body=' + encodeURIComponent(details.text);

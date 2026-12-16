@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-colla-di-pra-lische",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 155,
+    "highestPointM": 510,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 44.456267,
+    "lng": 8.778539,
+    "label": "The Colla di Prà, the pass above Prà and Acquasanta (Genova), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "The path crosses several small streams and fords the Rio Cian de Figge: after heavy rain the crossings can be wet and slippery, so pick your day.",
+    "Little shade on the open hillside: on warm days go early or late and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lische Basse and Lische Alte loop from the Colla di Prà": "Anello delle Lische Basse e Lische Alte dalla Colla di Prà",
+    "The Colla di Prà, the pass above Prà and Acquasanta (Genova), the published start": "La Colla di Prà, il valico sopra Prà e Acquasanta (Genova), la partenza indicata",
+    "About 0.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 0,9 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The path crosses several small streams and fords the Rio Cian de Figge: after heavy rain the crossings can be wet and slippery, so pick your day.": "Il sentiero attraversa diversi ruscelli e guada il Rio Cian de Figge: dopo forti piogge i passaggi possono essere bagnati e scivolosi, scegli bene la giornata.",
+    "Little shade on the open hillside: on warm days go early or late and carry water for your dog.": "Poca ombra sul versante aperto: nelle giornate calde parti presto o tardi e porta acqua per il cane."
+  }
+}

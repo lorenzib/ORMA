@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-moliniere-chateau-d-ars",
+  "distanceKm": 7.2,
+  "ascentM": 280,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 765
+    },
+    {
+      "km": 0.2,
+      "elev": 767
+    },
+    {
+      "km": 0.6,
+      "elev": 736
+    },
+    {
+      "km": 1.1,
+      "elev": 672
+    },
+    {
+      "km": 1.7,
+      "elev": 620
+    },
+    {
+      "km": 2.2,
+      "elev": 579
+    },
+    {
+      "km": 2.8,
+      "elev": 535
+    },
+    {
+      "km": 3.3,
+      "elev": 501
+    },
+    {
+      "km": 3.6,
+      "elev": 485
+    },
+    {
+      "km": 3.8,
+      "elev": 491
+    },
+    {
+      "km": 4.3,
+      "elev": 524
+    },
+    {
+      "km": 4.9,
+      "elev": 568
+    },
+    {
+      "km": 5.4,
+      "elev": 613
+    },
+    {
+      "km": 5.9,
+      "elev": 647
+    },
+    {
+      "km": 6.5,
+      "elev": 718
+    },
+    {
+      "km": 7.1,
+      "elev": 766
+    },
+    {
+      "km": 7.2,
+      "elev": 765
+    }
+  ]
+}

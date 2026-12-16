@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-ponte-a-gaio-rifugiani",
+  "distanceKm": 3,
+  "ascentM": 358,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 725
+    },
+    {
+      "km": 0.2,
+      "elev": 778
+    },
+    {
+      "km": 0.5,
+      "elev": 854
+    },
+    {
+      "km": 0.7,
+      "elev": 928
+    },
+    {
+      "km": 0.9,
+      "elev": 961
+    },
+    {
+      "km": 1.1,
+      "elev": 1031
+    },
+    {
+      "km": 1.4,
+      "elev": 1056
+    },
+    {
+      "km": 1.5,
+      "elev": 1084
+    },
+    {
+      "km": 1.6,
+      "elev": 1056
+    },
+    {
+      "km": 1.8,
+      "elev": 1027
+    },
+    {
+      "km": 2,
+      "elev": 961
+    },
+    {
+      "km": 2.3,
+      "elev": 949
+    },
+    {
+      "km": 2.5,
+      "elev": 861
+    },
+    {
+      "km": 2.7,
+      "elev": 783
+    },
+    {
+      "km": 2.9,
+      "elev": 729
+    },
+    {
+      "km": 3,
+      "elev": 725
+    }
+  ]
+}

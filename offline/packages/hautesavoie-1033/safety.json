@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesavoie-1033",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.42,
+    "ascentM": 107,
+    "highestPointM": 639,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 45.850901,
+    "lng": 6.203932,
+    "label": "The gravel car park by the Talloires golf course at Echarvines, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.8495301,
+      "lng": 6.202264,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Part of the loop is in the Roc de Chère national nature reserve, where dogs must be on a lead: keep your dog on a lead and on the path there.",
+    "The way back runs along the golf course: keep your dog close and off the greens.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Roc de Chère loop from Echarvines": "Anello del Roc de Chère da Echarvines",
+    "The gravel car park by the Talloires golf course at Echarvines, the published start": "Il parcheggio in ghiaia accanto al campo da golf di Talloires a Echarvines, la partenza ufficiale",
+    "Part of the loop is in the Roc de Chère national nature reserve, where dogs must be on a lead: keep your dog on a lead and on the path there.": "Parte dell’anello è nella riserva naturale nazionale del Roc de Chère, dove i cani devono stare al guinzaglio: lì tieni il cane al guinzaglio e sul sentiero.",
+    "The way back runs along the golf course: keep your dog close and off the greens.": "Il ritorno costeggia il campo da golf: tieni il cane vicino e fuori dai green."
+  }
+}

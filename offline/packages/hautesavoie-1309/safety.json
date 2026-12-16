@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesavoie-1309",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.87,
+    "ascentM": 602,
+    "highestPointM": 1922,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.146393,
+    "lng": 6.581212,
+    "label": "The Les Molliettes car park at Praz-de-Lys, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1461768,
+      "lng": 6.5824869,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Parts of this walk are exposed; keep your dog close and on a short lead.",
+    "About 3.4 km of the walk, out and back, is a mountain path (T2); the scree slope and the last pitch to the summit are steep and a little harder, as the board warns: keep your dog on a short lead there.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.",
+    "The board warns that the Frête de Penaille and the Pas de l’Âne nearby are delicate passages to avoid: stay on the route to the Pic de Marcelly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pic de Marcelly from Praz-de-Lys": "Il Pic de Marcelly da Praz-de-Lys",
+    "The Les Molliettes car park at Praz-de-Lys, the published start": "Il parcheggio Les Molliettes a Praz-de-Lys, la partenza ufficiale",
+    "About 3.4 km of the walk, out and back, is a mountain path (T2); the scree slope and the last pitch to the summit are steep and a little harder, as the board warns: keep your dog on a short lead there.": "Circa 3,4 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2); il ghiaione e l’ultimo strappo verso la vetta sono ripidi e un po’ più difficili, come avverte la scheda: lì tieni il cane al guinzaglio corto.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.": "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou): tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti.",
+    "The board warns that the Frête de Penaille and the Pas de l’Âne nearby are delicate passages to avoid: stay on the route to the Pic de Marcelly.": "La scheda avverte che la Frête de Penaille e il Pas de l’Âne, nelle vicinanze, sono passaggi delicati da evitare: resta sul percorso per il Pic de Marcelly."
+  }
+}

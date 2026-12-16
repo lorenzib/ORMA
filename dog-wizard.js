@@ -15,7 +15,10 @@
     { id: 'basics', label: tx('Basics') },
     { id: 'breed',  label: tx('Breed & Size') },
     { id: 'health', label: tx('Health') },
-    { id: 'behaviour', label: tx('Behaviour') },
+    // No Behaviour step (owner, 16 Dec 2026): its six questions and "Preferred
+    // walk length" never moved a score, because no walk carries the matching
+    // facts yet. What a dog already has is kept and saved as it was; the step
+    // comes back when walks can be scored on it. Heat is the Health step's box.
     { id: 'review', label: tx('Review') },
   ];
 

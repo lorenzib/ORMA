@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-19711",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.59,
+    "ascentM": 294,
+    "highestPointM": 1914,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.878904,
+    "lng": 6.592796,
+    "label": "The large car park at the entrance of Puy-Chalvin, Puy-Saint-André, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of the way back is on the narrow road to Les Combes (the D35t): keep your dog on a lead there and step aside for cars.",
+    "A short stretch near the start of the canal is a steeper mountain path (T2, about 40 m): watch your footing.",
+    "Goats are kept in Puy-Chalvin and herds graze round Les Combes in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Canal de la Cime loop from Puy-Chalvin": "Anello del Canal de la Cime da Puy-Chalvin",
+    "The large car park at the entrance of Puy-Chalvin, Puy-Saint-André, the published start": "Il grande parcheggio all’ingresso di Puy-Chalvin, Puy-Saint-André, la partenza ufficiale",
+    "About 1.1 km of the way back is on the narrow road to Les Combes (the D35t): keep your dog on a lead there and step aside for cars.": "Circa 1,1 km del ritorno è sulla stretta strada per Les Combes (la D35t): lì tieni il cane al guinzaglio e fatti da parte per le auto.",
+    "A short stretch near the start of the canal is a steeper mountain path (T2, about 40 m): watch your footing.": "Un breve tratto vicino all’inizio del canale è un sentiero di montagna più ripido (T2, circa 40 m): fai attenzione a dove metti i piedi.",
+    "Goats are kept in Puy-Chalvin and herds graze round Les Combes in summer: keep your dog on a short lead near them.": "A Puy-Chalvin si allevano capre e d’estate intorno a Les Combes pascolano mandrie: vicino agli animali tieni il cane al guinzaglio corto."
+  }
+}

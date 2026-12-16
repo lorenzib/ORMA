@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-canal-de-rouchas-frach-notre-dame-du-berceau",
+  "distanceKm": 3.3,
+  "ascentM": 66,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2228
+    },
+    {
+      "km": 0.2,
+      "elev": 2242
+    },
+    {
+      "km": 0.5,
+      "elev": 2238
+    },
+    {
+      "km": 0.7,
+      "elev": 2239
+    },
+    {
+      "km": 1,
+      "elev": 2243
+    },
+    {
+      "km": 1.2,
+      "elev": 2251
+    },
+    {
+      "km": 1.5,
+      "elev": 2270
+    },
+    {
+      "km": 1.7,
+      "elev": 2261
+    },
+    {
+      "km": 1.8,
+      "elev": 2271
+    },
+    {
+      "km": 1.9,
+      "elev": 2248
+    },
+    {
+      "km": 2.2,
+      "elev": 2247
+    },
+    {
+      "km": 2.4,
+      "elev": 2243
+    },
+    {
+      "km": 2.7,
+      "elev": 2239
+    },
+    {
+      "km": 2.9,
+      "elev": 2244
+    },
+    {
+      "km": 3.2,
+      "elev": 2233
+    },
+    {
+      "km": 3.3,
+      "elev": 2228
+    }
+  ]
+}

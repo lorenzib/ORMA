@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-43452",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.82,
+    "ascentM": 320,
+    "highestPointM": 2069,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 45.313335,
+    "lng": 6.538409,
+    "label": "The Plan d’eau des Bruyères car park above Les Ménuires, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.2933684,
+      "lng": 6.5307094,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "An open alpine walk at about 2,000 m with no shade: carry water and watch for afternoon storms.",
+    "Torrents feed the lake and the shore is soft in places: keep your dog out of the water by the footbridges and away from the anglers’ lines.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tour du Lac du Lou from the Plan d’eau des Bruyères": "Giro del Lac du Lou dal Plan d’eau des Bruyères",
+    "The Plan d’eau des Bruyères car park above Les Ménuires, the published start": "Il parcheggio del Plan d’eau des Bruyères sopra Les Ménuires, la partenza ufficiale",
+    "An open alpine walk at about 2,000 m with no shade: carry water and watch for afternoon storms.": "Un percorso alpino aperto a circa 2.000 m senza ombra: porta acqua e attenzione ai temporali pomeridiani.",
+    "Torrents feed the lake and the shore is soft in places: keep your dog out of the water by the footbridges and away from the anglers’ lines.": "Il lago è alimentato da torrenti e la riva in alcuni punti è molle: tieni il cane fuori dall’acqua vicino alle passerelle e lontano dalle lenze dei pescatori.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare."
+  }
+}

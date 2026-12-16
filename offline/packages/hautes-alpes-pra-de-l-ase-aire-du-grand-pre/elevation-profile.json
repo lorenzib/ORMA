@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pra-de-l-ase-aire-du-grand-pre",
+  "distanceKm": 2.7,
+  "ascentM": 105,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 786
+    },
+    {
+      "km": 0.1,
+      "elev": 772
+    },
+    {
+      "km": 0.2,
+      "elev": 788
+    },
+    {
+      "km": 0.4,
+      "elev": 799
+    },
+    {
+      "km": 0.6,
+      "elev": 791
+    },
+    {
+      "km": 0.8,
+      "elev": 781
+    },
+    {
+      "km": 1,
+      "elev": 794
+    },
+    {
+      "km": 1.2,
+      "elev": 782
+    },
+    {
+      "km": 1.4,
+      "elev": 787
+    },
+    {
+      "km": 1.6,
+      "elev": 803
+    },
+    {
+      "km": 1.8,
+      "elev": 782
+    },
+    {
+      "km": 2,
+      "elev": 791
+    },
+    {
+      "km": 2.2,
+      "elev": 806
+    },
+    {
+      "km": 2.4,
+      "elev": 778
+    },
+    {
+      "km": 2.6,
+      "elev": 781
+    },
+    {
+      "km": 2.7,
+      "elev": 786
+    }
+  ]
+}

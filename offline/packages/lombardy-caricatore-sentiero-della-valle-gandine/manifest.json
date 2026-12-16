@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-sentiero-della-valle-gandine",
   "name": "Sentiero della Valle Gandine",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:29.781Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:30:36.704Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 600950,
+  "packageBytes": 491255,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60879,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Sentiero della Valle Gandine OSM offline map",
       "url": "map.svg",
-      "bytes": 345534,
-      "sha256": "5ff4025205621f15ae6fe29d641d74a1a4b81d23e0b07fd23f8b0d7e45fdf2b7"
+      "bytes": 235839,
+      "sha256": "b835da8188cb99dc2c51d1df8948bb900590658dede2b3667dfa7860835a2647"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Sentiero della Valle Gandine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102915,
-      "sha256": "a8ca04c703f7c41cbdbd1a11d722ceb5ce09730c8d27076bd66468df1a7691a5"
+      "sha256": "38d011a402b32a647e338c8f54bf82af806f005a7b47571c4eb3703b25e20741"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Sentiero della Valle Gandine safety information",
       "url": "safety.json",
       "bytes": 1953,
-      "sha256": "add21d274cbecff61f44c8277fd2781fd9cf3dcb53a21e04dff78d2257e004f6"
+      "sha256": "6384741bbb9ba72b9b56ab0eca1ac0b20d1496ae4f115b73db58e9c77b3ab140"
     }
   ]
 }

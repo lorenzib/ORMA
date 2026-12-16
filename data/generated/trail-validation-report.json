@@ -10,16 +10,16 @@
     "regions-config.js"
   ],
   "totals": {
-    "sourceRecords": 3052,
-    "canonicalRecords": 3052,
-    "published": 3040,
+    "sourceRecords": 3021,
+    "canonicalRecords": 3021,
+    "published": 3009,
     "draft": 12,
     "errors": 0
   },
   "byOrigin": {
     "curated": {
-      "total": 2905,
-      "published": 2900,
+      "total": 2874,
+      "published": 2869,
       "draft": 5
     },
     "osm": {

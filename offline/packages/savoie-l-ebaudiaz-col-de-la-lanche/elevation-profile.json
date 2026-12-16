@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-l-ebaudiaz-col-de-la-lanche",
+  "distanceKm": 2.6,
+  "ascentM": 442,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1616
+    },
+    {
+      "km": 0.2,
+      "elev": 1668
+    },
+    {
+      "km": 0.4,
+      "elev": 1727
+    },
+    {
+      "km": 0.6,
+      "elev": 1777
+    },
+    {
+      "km": 0.8,
+      "elev": 1850
+    },
+    {
+      "km": 1,
+      "elev": 1903
+    },
+    {
+      "km": 1.2,
+      "elev": 2012
+    },
+    {
+      "km": 1.3,
+      "elev": 2059
+    },
+    {
+      "km": 1.6,
+      "elev": 1923
+    },
+    {
+      "km": 1.7,
+      "elev": 1866
+    },
+    {
+      "km": 1.9,
+      "elev": 1799
+    },
+    {
+      "km": 2.1,
+      "elev": 1739
+    },
+    {
+      "km": 2.3,
+      "elev": 1690
+    },
+    {
+      "km": 2.5,
+      "elev": 1638
+    },
+    {
+      "km": 2.6,
+      "elev": 1616
+    }
+  ]
+}

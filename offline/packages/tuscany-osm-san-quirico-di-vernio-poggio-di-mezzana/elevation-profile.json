@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana",
+  "distanceKm": 10.4,
+  "ascentM": 614,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 285
+    },
+    {
+      "km": 0.8,
+      "elev": 404
+    },
+    {
+      "km": 1.6,
+      "elev": 542
+    },
+    {
+      "km": 2.4,
+      "elev": 669
+    },
+    {
+      "km": 3.2,
+      "elev": 750
+    },
+    {
+      "km": 4,
+      "elev": 771
+    },
+    {
+      "km": 4.7,
+      "elev": 787
+    },
+    {
+      "km": 5.2,
+      "elev": 872
+    },
+    {
+      "km": 5.5,
+      "elev": 832
+    },
+    {
+      "km": 6.2,
+      "elev": 779
+    },
+    {
+      "km": 7,
+      "elev": 755
+    },
+    {
+      "km": 7.8,
+      "elev": 680
+    },
+    {
+      "km": 8.6,
+      "elev": 611
+    },
+    {
+      "km": 9.4,
+      "elev": 434
+    },
+    {
+      "km": 10.2,
+      "elev": 324
+    },
+    {
+      "km": 10.4,
+      "elev": 285
+    }
+  ]
+}

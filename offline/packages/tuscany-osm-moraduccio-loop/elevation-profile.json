@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-moraduccio-loop",
+  "distanceKm": 8,
+  "ascentM": 420,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 328
+    },
+    {
+      "km": 0.6,
+      "elev": 443
+    },
+    {
+      "km": 1.2,
+      "elev": 516
+    },
+    {
+      "km": 1.8,
+      "elev": 605
+    },
+    {
+      "km": 2.4,
+      "elev": 726
+    },
+    {
+      "km": 3.1,
+      "elev": 753
+    },
+    {
+      "km": 3.7,
+      "elev": 745
+    },
+    {
+      "km": 4.2,
+      "elev": 703
+    },
+    {
+      "km": 4.8,
+      "elev": 567
+    },
+    {
+      "km": 5.4,
+      "elev": 490
+    },
+    {
+      "km": 6,
+      "elev": 444
+    },
+    {
+      "km": 6.6,
+      "elev": 382
+    },
+    {
+      "km": 7.2,
+      "elev": 338
+    },
+    {
+      "km": 7.8,
+      "elev": 304
+    },
+    {
+      "km": 8,
+      "elev": 279
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rufina-mulino-dei-pesci",
+  "distanceKm": 9.5,
+  "ascentM": 239,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 120
+    },
+    {
+      "km": 0.7,
+      "elev": 143
+    },
+    {
+      "km": 1.4,
+      "elev": 171
+    },
+    {
+      "km": 2.2,
+      "elev": 195
+    },
+    {
+      "km": 2.9,
+      "elev": 227
+    },
+    {
+      "km": 3.7,
+      "elev": 246
+    },
+    {
+      "km": 4.4,
+      "elev": 285
+    },
+    {
+      "km": 4.7,
+      "elev": 302
+    },
+    {
+      "km": 4.9,
+      "elev": 296
+    },
+    {
+      "km": 5.7,
+      "elev": 255
+    },
+    {
+      "km": 6.4,
+      "elev": 226
+    },
+    {
+      "km": 7.1,
+      "elev": 203
+    },
+    {
+      "km": 7.9,
+      "elev": 179
+    },
+    {
+      "km": 8.6,
+      "elev": 158
+    },
+    {
+      "km": 9.3,
+      "elev": 126
+    },
+    {
+      "km": 9.5,
+      "elev": 120
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-albisola-stele-rampon",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.9,
+    "ascentM": 380,
+    "highestPointM": 572,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 44.335968,
+    "lng": 8.479878,
+    "label": "The two lay-bys at the Passo del Pian di Grano, above Via Banco in Albisola Superiore, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.7 km of the walk is on quiet lanes (Via Priocco Superiore and Via Ranco) with the odd car: keep your dog close.",
+    "Mountain bikes use the tracks on these hills: keep your dog close and give way.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Stele Generale Rampon loop from the Passo del Pian di Grano": "Anello della Stele del Generale Rampon dal Passo del Pian di Grano",
+    "The two lay-bys at the Passo del Pian di Grano, above Via Banco in Albisola Superiore, the published start": "I due slarghi al Passo del Pian di Grano, sopra via Banco ad Albisola Superiore, la partenza indicata",
+    "About 1.7 km of the walk is on quiet lanes (Via Priocco Superiore and Via Ranco) with the odd car: keep your dog close.": "Circa 1,7 km del percorso sono su stradine tranquille (via Priocco Superiore e via Ranco) con qualche auto: tieni il cane vicino.",
+    "Mountain bikes use the tracks on these hills: keep your dog close and give way.": "Le sterrate di queste colline sono frequentate dalle mountain bike: tieni il cane vicino e dai la precedenza."
+  }
+}
