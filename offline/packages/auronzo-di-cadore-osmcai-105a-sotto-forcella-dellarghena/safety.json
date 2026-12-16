@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "auronzo-di-cadore-osmcai-105a-sotto-forcella-dellarghena",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 233,
+    "highestPointM": 2083,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 46.606356,
+    "lng": 12.273533,
+    "label": "Malga Rinbianco, where CAI path 105A begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.6051382,
+      "lng": 12.2733302,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Auronzo di Cadore asks for dogs on a lead in public places, and a muzzle on large dogs.",
+    "About 3.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sotto Forcella dell’Arghena from Malga Rinbianco": "Sotto Forcella dell’Arghena da Malga Rinbianco",
+    "Malga Rinbianco, where CAI path 105A begins": "La Malga Rinbianco, dove inizia il sentiero CAI 105A",
+    "Auronzo di Cadore asks for dogs on a lead in public places, and a muzzle on large dogs.": "Auronzo di Cadore chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
+    "About 3.6 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,6 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

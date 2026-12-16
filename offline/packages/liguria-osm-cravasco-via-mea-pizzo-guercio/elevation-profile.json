@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-cravasco-via-mea-pizzo-guercio",
+  "distanceKm": 6.1,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 485
+    },
+    {
+      "km": 0.5,
+      "elev": 457
+    },
+    {
+      "km": 0.9,
+      "elev": 448
+    },
+    {
+      "km": 1.4,
+      "elev": 500
+    },
+    {
+      "km": 1.8,
+      "elev": 500
+    },
+    {
+      "km": 2.3,
+      "elev": 517
+    },
+    {
+      "km": 2.8,
+      "elev": 542
+    },
+    {
+      "km": 3,
+      "elev": 564
+    },
+    {
+      "km": 3.2,
+      "elev": 546
+    },
+    {
+      "km": 3.6,
+      "elev": 524
+    },
+    {
+      "km": 4.1,
+      "elev": 500
+    },
+    {
+      "km": 4.5,
+      "elev": 507
+    },
+    {
+      "km": 5,
+      "elev": 471
+    },
+    {
+      "km": 5.3,
+      "elev": 431
+    },
+    {
+      "km": 5.5,
+      "elev": 442
+    },
+    {
+      "km": 5.9,
+      "elev": 467
+    },
+    {
+      "km": 6.1,
+      "elev": 485
+    }
+  ]
+}

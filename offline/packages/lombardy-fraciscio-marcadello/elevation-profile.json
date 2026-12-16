@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fraciscio-marcadello",
+  "distanceKm": 7.3,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1376
+    },
+    {
+      "km": 0.1,
+      "elev": 1372
+    },
+    {
+      "km": 0.6,
+      "elev": 1447
+    },
+    {
+      "km": 1.1,
+      "elev": 1534
+    },
+    {
+      "km": 1.7,
+      "elev": 1595
+    },
+    {
+      "km": 2.2,
+      "elev": 1710
+    },
+    {
+      "km": 2.8,
+      "elev": 1752
+    },
+    {
+      "km": 3.3,
+      "elev": 1743
+    },
+    {
+      "km": 3.8,
+      "elev": 1734
+    },
+    {
+      "km": 4.4,
+      "elev": 1754
+    },
+    {
+      "km": 4.9,
+      "elev": 1725
+    },
+    {
+      "km": 5.4,
+      "elev": 1633
+    },
+    {
+      "km": 6,
+      "elev": 1556
+    },
+    {
+      "km": 6.6,
+      "elev": 1477
+    },
+    {
+      "km": 7.1,
+      "elev": 1384
+    },
+    {
+      "km": 7.3,
+      "elev": 1376
+    }
+  ]
+}

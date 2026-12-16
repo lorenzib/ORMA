@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chiotto-castellaro",
+  "distanceKm": 14.7,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1124
+    },
+    {
+      "km": 1.1,
+      "elev": 1223
+    },
+    {
+      "km": 2.3,
+      "elev": 1391
+    },
+    {
+      "km": 3.4,
+      "elev": 1352
+    },
+    {
+      "km": 4.5,
+      "elev": 1405
+    },
+    {
+      "km": 5.6,
+      "elev": 1463
+    },
+    {
+      "km": 6.7,
+      "elev": 1557
+    },
+    {
+      "km": 7.6,
+      "elev": 1520
+    },
+    {
+      "km": 8,
+      "elev": 1557
+    },
+    {
+      "km": 8.8,
+      "elev": 1455
+    },
+    {
+      "km": 9.9,
+      "elev": 1399
+    },
+    {
+      "km": 11,
+      "elev": 1373
+    },
+    {
+      "km": 12.1,
+      "elev": 1374
+    },
+    {
+      "km": 13.2,
+      "elev": 1257
+    },
+    {
+      "km": 14.3,
+      "elev": 1142
+    },
+    {
+      "km": 14.7,
+      "elev": 1124
+    }
+  ]
+}

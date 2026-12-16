@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-nicolo-castellaro-loop",
+  "distanceKm": 2.4,
+  "ascentM": 116,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 40
+    },
+    {
+      "km": 0.2,
+      "elev": 86
+    },
+    {
+      "km": 0.4,
+      "elev": 133
+    },
+    {
+      "km": 0.6,
+      "elev": 141
+    },
+    {
+      "km": 0.7,
+      "elev": 109
+    },
+    {
+      "km": 0.9,
+      "elev": 126
+    },
+    {
+      "km": 1.1,
+      "elev": 121
+    },
+    {
+      "km": 1.3,
+      "elev": 89
+    },
+    {
+      "km": 1.5,
+      "elev": 94
+    },
+    {
+      "km": 1.7,
+      "elev": 94
+    },
+    {
+      "km": 1.9,
+      "elev": 80
+    },
+    {
+      "km": 2,
+      "elev": 54
+    },
+    {
+      "km": 2.2,
+      "elev": 35
+    },
+    {
+      "km": 2.4,
+      "elev": 15
+    }
+  ]
+}

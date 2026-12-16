@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maccari-rocciaia",
+  "distanceKm": 12.6,
+  "ascentM": 481,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 613
+    },
+    {
+      "km": 1,
+      "elev": 588
+    },
+    {
+      "km": 1.1,
+      "elev": 580
+    },
+    {
+      "km": 2,
+      "elev": 607
+    },
+    {
+      "km": 2.9,
+      "elev": 670
+    },
+    {
+      "km": 3.9,
+      "elev": 767
+    },
+    {
+      "km": 4.8,
+      "elev": 849
+    },
+    {
+      "km": 5.7,
+      "elev": 938
+    },
+    {
+      "km": 6.2,
+      "elev": 1027
+    },
+    {
+      "km": 6.7,
+      "elev": 960
+    },
+    {
+      "km": 7.7,
+      "elev": 870
+    },
+    {
+      "km": 8.6,
+      "elev": 779
+    },
+    {
+      "km": 9.6,
+      "elev": 681
+    },
+    {
+      "km": 10.5,
+      "elev": 614
+    },
+    {
+      "km": 11.5,
+      "elev": 582
+    },
+    {
+      "km": 12.5,
+      "elev": 611
+    },
+    {
+      "km": 12.6,
+      "elev": 613
+    }
+  ]
+}

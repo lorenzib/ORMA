@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-serina-cornalba",
+  "distanceKm": 5.8,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 826
+    },
+    {
+      "km": 0.5,
+      "elev": 910
+    },
+    {
+      "km": 0.9,
+      "elev": 917
+    },
+    {
+      "km": 1.3,
+      "elev": 921
+    },
+    {
+      "km": 1.8,
+      "elev": 909
+    },
+    {
+      "km": 2.2,
+      "elev": 914
+    },
+    {
+      "km": 2.7,
+      "elev": 908
+    },
+    {
+      "km": 2.9,
+      "elev": 934
+    },
+    {
+      "km": 3,
+      "elev": 932
+    },
+    {
+      "km": 3.5,
+      "elev": 912
+    },
+    {
+      "km": 3.9,
+      "elev": 905
+    },
+    {
+      "km": 4.4,
+      "elev": 917
+    },
+    {
+      "km": 4.8,
+      "elev": 914
+    },
+    {
+      "km": 5.3,
+      "elev": 916
+    },
+    {
+      "km": 5.7,
+      "elev": 857
+    },
+    {
+      "km": 5.8,
+      "elev": 826
+    }
+  ]
+}

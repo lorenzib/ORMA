@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-oltre-il-colle-chiesa-di-santa-maria-nascente",
+  "distanceKm": 4,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1015
+    },
+    {
+      "km": 0.3,
+      "elev": 1000
+    },
+    {
+      "km": 0.4,
+      "elev": 985
+    },
+    {
+      "km": 0.6,
+      "elev": 1004
+    },
+    {
+      "km": 0.9,
+      "elev": 1015
+    },
+    {
+      "km": 1.2,
+      "elev": 997
+    },
+    {
+      "km": 1.5,
+      "elev": 1085
+    },
+    {
+      "km": 1.8,
+      "elev": 1050
+    },
+    {
+      "km": 2.1,
+      "elev": 1042
+    },
+    {
+      "km": 2.4,
+      "elev": 1083
+    },
+    {
+      "km": 2.5,
+      "elev": 1087
+    },
+    {
+      "km": 2.7,
+      "elev": 1030
+    },
+    {
+      "km": 3,
+      "elev": 1020
+    },
+    {
+      "km": 3.3,
+      "elev": 1022
+    },
+    {
+      "km": 3.6,
+      "elev": 985
+    },
+    {
+      "km": 3.9,
+      "elev": 1016
+    },
+    {
+      "km": 4,
+      "elev": 1015
+    }
+  ]
+}

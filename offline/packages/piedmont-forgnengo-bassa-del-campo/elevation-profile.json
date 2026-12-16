@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-forgnengo-bassa-del-campo",
+  "distanceKm": 6.6,
+  "ascentM": 666,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 937
+    },
+    {
+      "km": 0.5,
+      "elev": 1068
+    },
+    {
+      "km": 1,
+      "elev": 1134
+    },
+    {
+      "km": 1.5,
+      "elev": 1269
+    },
+    {
+      "km": 2,
+      "elev": 1365
+    },
+    {
+      "km": 2.5,
+      "elev": 1438
+    },
+    {
+      "km": 3,
+      "elev": 1537
+    },
+    {
+      "km": 3.3,
+      "elev": 1605
+    },
+    {
+      "km": 3.4,
+      "elev": 1572
+    },
+    {
+      "km": 3.9,
+      "elev": 1444
+    },
+    {
+      "km": 4.4,
+      "elev": 1382
+    },
+    {
+      "km": 4.9,
+      "elev": 1272
+    },
+    {
+      "km": 5.5,
+      "elev": 1144
+    },
+    {
+      "km": 6,
+      "elev": 1070
+    },
+    {
+      "km": 6.4,
+      "elev": 968
+    },
+    {
+      "km": 6.6,
+      "elev": 937
+    }
+  ]
+}

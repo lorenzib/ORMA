@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "welsberg-korn-zum-brot",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 125,
+    "highestPointM": 1222,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 46.753888,
+    "lng": 12.095722,
+    "label": "The start of the theme path by the Ried and Sallastraße lanes west of Welsberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About two fifths of the walk is on the quiet Schießstandweg and short lanes: keep your dog on a short lead there.",
+    "The path crosses farmed fields and meadows, where Welsberg-Taisten keeps dogs off from March to October: keep your dog on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The grain-to-bread path at Welsberg": "Il sentiero dal grano al pane a Monguelfo",
+    "The start of the theme path by the Ried and Sallastraße lanes west of Welsberg": "L’inizio del sentiero tematico presso le stradine di Novale e Via Salla, a ovest di Monguelfo",
+    "About two fifths of the walk is on the quiet Schießstandweg and short lanes: keep your dog on a short lead there.": "Circa due quinti della passeggiata sono sulla tranquilla Via Bersaglio e su brevi stradine: lì tieni il cane al guinzaglio corto.",
+    "The path crosses farmed fields and meadows, where Welsberg-Taisten keeps dogs off from March to October: keep your dog on the path.": "Il sentiero attraversa campi e prati coltivati, vietati ai cani da marzo a ottobre a Monguelfo-Tesido: tieni il cane sul sentiero."
+  }
+}

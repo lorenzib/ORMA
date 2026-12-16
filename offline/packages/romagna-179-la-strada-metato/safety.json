@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-179-la-strada-metato",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 345,
+    "highestPointM": 981,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 43.809809,
+    "lng": 12.00679,
+    "label": "The hamlet of La Strada in the hills above Bagno di Romagna, where path 179 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.",
+    "The way out is downhill and the way back climbs about 320 m: keep some energy for the return.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From La Strada along path 179 past Poggio Castellaccio down the forest tracks to Metato": "Da La Strada a Metato per Poggio Castellaccio, sentiero 179",
+    "The hamlet of La Strada in the hills above Bagno di Romagna, where path 179 starts": "La frazione di La Strada sulle colline sopra Bagno di Romagna, dove parte il sentiero 179",
+    "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife.": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici.",
+    "The way out is downhill and the way back climbs about 320 m: keep some energy for the return.": "L’andata è in discesa e il ritorno sale di circa 320 m: tieni energie per il rientro."
+  }
+}

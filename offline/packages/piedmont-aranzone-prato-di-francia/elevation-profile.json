@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-aranzone-prato-di-francia",
+  "distanceKm": 4.8,
+  "ascentM": 183,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 842
+    },
+    {
+      "km": 0.4,
+      "elev": 899
+    },
+    {
+      "km": 0.7,
+      "elev": 909
+    },
+    {
+      "km": 1.1,
+      "elev": 907
+    },
+    {
+      "km": 1.5,
+      "elev": 916
+    },
+    {
+      "km": 1.8,
+      "elev": 931
+    },
+    {
+      "km": 2,
+      "elev": 947
+    },
+    {
+      "km": 2.2,
+      "elev": 939
+    },
+    {
+      "km": 2.6,
+      "elev": 941
+    },
+    {
+      "km": 2.9,
+      "elev": 931
+    },
+    {
+      "km": 3.3,
+      "elev": 926
+    },
+    {
+      "km": 3.6,
+      "elev": 904
+    },
+    {
+      "km": 4,
+      "elev": 906
+    },
+    {
+      "km": 4.3,
+      "elev": 900
+    },
+    {
+      "km": 4.7,
+      "elev": 843
+    },
+    {
+      "km": 4.8,
+      "elev": 842
+    }
+  ]
+}

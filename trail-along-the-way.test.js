@@ -34,6 +34,18 @@ describe('For your dog, along the way (owner’s Overview option B, 10 Dec 2026)
     expect(rows[3].ranges).toBeUndefined();
   });
 
+  test('a line naming a street (Straße, strada) takes the road km: no second lanes line (15 Dec 2026)', () => {
+    const named = [{ icon: 'dog', care: true, title: 'Keep close', text: 'Short stretches on the Bozner Straße at the start and finish: short lead.' }];
+    const rows = along.lines(walk, named);
+    expect(rows.find(r => r.title === 'Keep close').ranges).toHaveLength(1);
+    expect(rows.find(r => r.title === 'Lanes and streets')).toBeUndefined();
+  });
+
+  test('the one-line tag shows the first stretch and how many more (owner’s compact layout A, 15 Dec 2026)', () => {
+    expect(along.kmShort([{ from: 0, to: 0.4 }, { from: 0.7, to: 1.3 }, { from: 3.1, to: 4.2 }])).toBe('0–0.4 +2');
+    expect(along.kmShort([{ from: 0.6, to: 1.1 }])).toBe('0.6–1.1');
+  });
+
   test('no steep line under 15%, and a lanes line only when the card says nothing about roads', () => {
     const gentle = { ...walk, elevationProfile: [{ km: 0, elev: 1000 }, { km: 2, elev: 1100 }, { km: 4, elev: 1000 }] };
     const rows = along.lines(gentle, card.filter(r => r.icon !== 'dog'));

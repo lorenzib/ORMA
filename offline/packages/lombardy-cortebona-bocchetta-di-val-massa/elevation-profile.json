@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cortebona-bocchetta-di-val-massa",
+  "distanceKm": 7.8,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1765
+    },
+    {
+      "km": 0.6,
+      "elev": 1890
+    },
+    {
+      "km": 1.2,
+      "elev": 1994
+    },
+    {
+      "km": 1.8,
+      "elev": 2103
+    },
+    {
+      "km": 2.4,
+      "elev": 2148
+    },
+    {
+      "km": 3,
+      "elev": 2242
+    },
+    {
+      "km": 3.6,
+      "elev": 2253
+    },
+    {
+      "km": 3.9,
+      "elev": 2316
+    },
+    {
+      "km": 4.1,
+      "elev": 2283
+    },
+    {
+      "km": 4.6,
+      "elev": 2253
+    },
+    {
+      "km": 5.2,
+      "elev": 2171
+    },
+    {
+      "km": 5.8,
+      "elev": 2137
+    },
+    {
+      "km": 6.4,
+      "elev": 2029
+    },
+    {
+      "km": 7,
+      "elev": 1933
+    },
+    {
+      "km": 7.6,
+      "elev": 1809
+    },
+    {
+      "km": 7.8,
+      "elev": 1765
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-rocco-pietre-strette",
+  "distanceKm": 8.1,
+  "ascentM": 587,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 184
+    },
+    {
+      "km": 0.6,
+      "elev": 223
+    },
+    {
+      "km": 1.2,
+      "elev": 277
+    },
+    {
+      "km": 1.9,
+      "elev": 435
+    },
+    {
+      "km": 2.5,
+      "elev": 526
+    },
+    {
+      "km": 3.1,
+      "elev": 593
+    },
+    {
+      "km": 3.7,
+      "elev": 519
+    },
+    {
+      "km": 4.2,
+      "elev": 492
+    },
+    {
+      "km": 4.8,
+      "elev": 566
+    },
+    {
+      "km": 5.5,
+      "elev": 553
+    },
+    {
+      "km": 6.1,
+      "elev": 458
+    },
+    {
+      "km": 6.7,
+      "elev": 306
+    },
+    {
+      "km": 7.3,
+      "elev": 204
+    },
+    {
+      "km": 7.9,
+      "elev": 191
+    },
+    {
+      "km": 8,
+      "elev": 183
+    },
+    {
+      "km": 8.1,
+      "elev": 184
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-lutterkopf-durakopf",
+  "distanceKm": 11.2,
+  "ascentM": 652,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1633
+    },
+    {
+      "km": 0.9,
+      "elev": 1821
+    },
+    {
+      "km": 1.8,
+      "elev": 1994
+    },
+    {
+      "km": 2.6,
+      "elev": 2128
+    },
+    {
+      "km": 3.4,
+      "elev": 2179
+    },
+    {
+      "km": 4.3,
+      "elev": 2129
+    },
+    {
+      "km": 5.1,
+      "elev": 2219
+    },
+    {
+      "km": 5.4,
+      "elev": 2255
+    },
+    {
+      "km": 5.8,
+      "elev": 2182
+    },
+    {
+      "km": 6.7,
+      "elev": 2088
+    },
+    {
+      "km": 7.6,
+      "elev": 1977
+    },
+    {
+      "km": 8.4,
+      "elev": 1936
+    },
+    {
+      "km": 9.3,
+      "elev": 1890
+    },
+    {
+      "km": 10.1,
+      "elev": 1762
+    },
+    {
+      "km": 11,
+      "elev": 1685
+    },
+    {
+      "km": 11.2,
+      "elev": 1633
+    }
+  ]
+}

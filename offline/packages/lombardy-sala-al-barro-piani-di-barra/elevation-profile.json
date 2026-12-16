@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sala-al-barro-piani-di-barra",
+  "distanceKm": 7.1,
+  "ascentM": 421,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 231
+    },
+    {
+      "km": 0.6,
+      "elev": 284
+    },
+    {
+      "km": 1.1,
+      "elev": 345
+    },
+    {
+      "km": 1.6,
+      "elev": 351
+    },
+    {
+      "km": 2.2,
+      "elev": 461
+    },
+    {
+      "km": 2.7,
+      "elev": 537
+    },
+    {
+      "km": 3.1,
+      "elev": 562
+    },
+    {
+      "km": 3.5,
+      "elev": 613
+    },
+    {
+      "km": 3.7,
+      "elev": 606
+    },
+    {
+      "km": 4.2,
+      "elev": 547
+    },
+    {
+      "km": 4.7,
+      "elev": 461
+    },
+    {
+      "km": 5.3,
+      "elev": 390
+    },
+    {
+      "km": 5.8,
+      "elev": 343
+    },
+    {
+      "km": 6.4,
+      "elev": 301
+    },
+    {
+      "km": 6.9,
+      "elev": 247
+    },
+    {
+      "km": 7.1,
+      "elev": 231
+    }
+  ]
+}
