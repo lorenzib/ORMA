@@ -4411,6 +4411,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-albisola-stele-rampon": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-anello-colla-di-creto": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-arenzano-aguetta-lago-tina": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -4419,6 +4429,11 @@
     "liguria-av-colle-di-nava-passo-di-prale": {
       "hours": 6.9,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "liguria-avml-giogo-toirano-monte-carmo": {
+      "hours": 7.4,
+      "noSunShare": 0,
       "points": 20
     },
     "liguria-beactive-antola-casa-del-romano": {
@@ -4451,6 +4466,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-beigua-maddalena-passo-fruia": {
+      "hours": 2.8,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "liguria-beigua-piampaludo-monte-rama": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -4466,6 +4486,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-cappelletta-monte-gottero": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-cinque-terre-manarola-marvede": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -4476,6 +4501,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-cinque-terre-termine-cigoletta": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-colla-di-pra-lische": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-finale-balcone-sul-mare": {
       "hours": 8.6,
       "noSunShare": 0,
@@ -4483,6 +4518,11 @@
     },
     "liguria-genova-righi-trensasco": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-masone-bric-la-masca-spada": {
+      "hours": 5.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -5459,6 +5499,11 @@
     "liguria-portofino-vetta-paraggi-loop": {
       "hours": 6.7,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "liguria-san-romolo-monte-bignone": {
+      "hours": 8.3,
+      "noSunShare": 0,
       "points": 20
     },
     "limone-cascata-di-sopino": {

@@ -918,6 +918,15 @@
     ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
     ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
     ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
+    // Photo-held walks batch holds-liguria-1 (16 Dec 2026): the walks' published
+    // starts (OSM, on each walk's line).
+    ['Giogo di Toirano', 44.1690, 8.1600, 'Alta Via – Monte Carmo', 'liguria', 'savona'],
+    ['Colla di Prà (Genova)', 44.4563, 8.7785, 'Genova hills – Ponente', 'liguria', 'genova'],
+    ['Albisola Superiore', 44.3390, 8.5100, 'Savona hills', 'liguria', 'savona'],
+    ['Creto (Genova)', 44.4720, 9.0086, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
+    ['Passo della Cappelletta (Varese Ligure)', 44.4001, 9.6630, 'Val Petronio – Val di Vara', 'liguria', 'la-spezia'],
+    ['Passo del Termine (Vernazza)', 44.1536, 9.6719, 'Cinque Terre', 'liguria', 'la-spezia'],
+    ['San Romolo (Sanremo)', 43.8577, 7.7270, 'Sanremo hinterland', 'liguria', 'imperia'],
     // The Monferrato Astigiano: the village of Rocchetta Tanaro, beside its
     // natural park (Nominatim, 2 Dec 2026).
     ['Rocchetta Tanaro', 44.8587, 8.3457, 'Monferrato Astigiano', 'piedmont', 'asti'],

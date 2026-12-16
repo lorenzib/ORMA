@@ -24121,6 +24121,78 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "liguria-avml-giogo-toirano-monte-carmo": {
+      "url": "https://www.outdooractive.com/it/r/62676765",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "AVML Tappa n. 13: Giogo di Toirano - Giogo di Giustenice",
+      "quote": "Distanza 4,5 km · Durata 2:05 h · Salita 565 m · Discesa 230 m · Punto più alto 1.372 m · Punto più basso 807 m · Da punto a punto · “Giogo di Toirano (807 m) – Bric Pagliarina (1215 m) – Monte Carmo di Loano (1389 m) – Sentiero delle Scalette – Giogo di Giustenice (1143 m)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-beigua-maddalena-passo-fruia": {
+      "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=5981",
+      "publisher": "Parco naturale regionale del Beigua (Ente Parco)",
+      "name": "Itinerario Santa Maria Maddalena – Passo Fruia",
+      "quote": "Partenza: Santa Maria Maddalena (Campo Ligure) · Arrivo: Passo Fruia (Tiglieto) · Tempo di percorrenza: 1 ora 45 minuti · Difficoltà: E - Escursionistico · Lunghezza: 4.8 km · Segnavia: meno e pallino gialli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-masone-bric-la-masca-spada": {
+      "url": "https://www.outdooractive.com/it/r/804310473",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Masone -Cascina Troia - Rocca Gianni - Bric La Masca - La Spada nella Roccia - Masone",
+      "quote": "Media · Distanza 12 km · Durata 4:15 h · Salita 584 m · Discesa 586 m · Punto più alto 900 m · Punto più basso 394 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-colla-di-pra-lische": {
+      "url": "https://www.outdooractive.com/it/r/802343331",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "3 apr 2023 Colla di Prà - Lische Basse e Lische Alte",
+      "quote": "Facile · Distanza 6,7 km · Durata 2:02 h · Salita 155 m · Discesa 154 m · Punto più alto 473 m · Punto più basso 318 m · Percorso ad anello · “Breve ma interessante itinerario ad anello che percorre la testata della valle del Torrente Bránega”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-albisola-stele-rampon": {
+      "url": "https://www.outdooractive.com/it/r/802062072",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Albisola superiore - Stele Generale Rampon",
+      "quote": "Facile · Distanza 12,9 km · Durata 4:10 h · Salita 380 m · Discesa 376 m · Punto più alto 565 m · Punto più basso 287 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-anello-colla-di-creto": {
+      "url": "https://www.outdooractive.com/it/r/800861713",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Anello Colla di Creto",
+      "quote": "Media · Distanza 10,3 km · Durata 3:55 h · Salita 461 m · Discesa 460 m · Punto più alto 817 m · Punto più basso 464 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-cappelletta-monte-gottero": {
+      "url": "https://www.outdooractive.com/it/r/803923390",
+      "publisher": "CAI Sampierdarena (Outdooractive)",
+      "name": "Passo della Cappelletta – Passo del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta",
+      "quote": "Media · Distanza 11 km · Durata 4:05 h · Salita 574 m · Discesa 560 m · Punto più alto 1.623 m · Punto più basso 1.084 m · Percorso ad anello · “Si tratta del percorso più frequentato per salire sulla vetta del Monte Gottero”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-cinque-terre-termine-cigoletta": {
+      "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3584",
+      "publisher": "Parco Nazionale delle Cinque Terre (Ente Parco)",
+      "name": "598-3 (AV5T 1) Cigoletta - Il Termine",
+      "quote": "Tempo di andata: 3 ore 15 minuti · Tempo di ritorno: 3 ore 30 minuti · Difficoltà: E - Escursionistico · Lunghezza: 7.083 km · Dislivello: 329 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "liguria-san-romolo-monte-bignone": {
+      "url": "https://www.outdooractive.com/it/r/62677497",
+      "publisher": "be active LIGURIA – La Mia Liguria (Agenzia In Liguria, on Outdooractive)",
+      "name": "IM_18 San Romolo – Monte Bignone",
+      "quote": "Distanza 3,4 km · Durata 1:32 h · Salita 503 m · Discesa 2 m · Punto più alto 1.288 m · Punto più basso 785 m · Da punto a punto · “Dalla vetta si ritorna a San Romolo seguendo lo stesso itinerario di salita (1.45 ore, 4 ore in totale)”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }

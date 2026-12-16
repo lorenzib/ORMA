@@ -13861,6 +13861,36 @@
       }
     },
     {
+      "id": "liguria-albisola-stele-rampon",
+      "approvedReviewId": "orma-route-map-liguria-albisola-stele-rampon",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-albisola-stele-rampon-route-map.jpg",
+        "heroImage": "images/trails/liguria-albisola-stele-rampon-route-map.jpg",
+        "imageAlt": "Route map of Stele Generale Rampon loop from the Passo del Pian di Grano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-anello-colla-di-creto",
+      "approvedReviewId": "orma-route-map-liguria-anello-colla-di-creto",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-anello-colla-di-creto-route-map.jpg",
+        "heroImage": "images/trails/liguria-anello-colla-di-creto-route-map.jpg",
+        "imageAlt": "Route map of Monte Sella and Monte Alpe loop from Creto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-arenzano-aguetta-lago-tina",
       "approvedReviewId": "commons-liguria-arenzano-aguetta-lago-tina-on-route",
       "approvedAt": "2026-11-28T23:00:00.000Z",
@@ -13892,6 +13922,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capélla_de_Sàn_Benàrdo_(Àrmo)_-_vìsta_con_çéddro_de_l'Atlànte.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-avml-giogo-toirano-monte-carmo",
+      "approvedReviewId": "orma-route-map-liguria-avml-giogo-toirano-monte-carmo",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-avml-giogo-toirano-monte-carmo-route-map.jpg",
+        "heroImage": "images/trails/liguria-avml-giogo-toirano-monte-carmo-route-map.jpg",
+        "imageAlt": "Route map of Giogo di Toirano over Monte Carmo to the Giogo di Giustenice (Alta Via stage 13): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -13997,6 +14042,21 @@
       }
     },
     {
+      "id": "liguria-beigua-maddalena-passo-fruia",
+      "approvedReviewId": "orma-route-map-liguria-beigua-maddalena-passo-fruia",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-beigua-maddalena-passo-fruia-route-map.jpg",
+        "heroImage": "images/trails/liguria-beigua-maddalena-passo-fruia-route-map.jpg",
+        "imageAlt": "Route map of Santa Maria Maddalena to the Passo Fruia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-beigua-piampaludo-monte-rama",
       "approvedReviewId": "commons-liguria-beigua-piampaludo-monte-rama-on-route",
       "approvedAt": "2026-11-21T22:00:00.000Z",
@@ -14048,6 +14108,21 @@
       }
     },
     {
+      "id": "liguria-cappelletta-monte-gottero",
+      "approvedReviewId": "orma-route-map-liguria-cappelletta-monte-gottero",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-cappelletta-monte-gottero-route-map.jpg",
+        "heroImage": "images/trails/liguria-cappelletta-monte-gottero-route-map.jpg",
+        "imageAlt": "Route map of Monte Gottero loop from the Passo della Cappelletta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-cinque-terre-manarola-marvede",
       "approvedReviewId": "commons-liguria-cinque-terre-manarola-marvede-on-route",
       "approvedAt": "2026-12-01T22:00:00.000Z",
@@ -14082,6 +14157,36 @@
       }
     },
     {
+      "id": "liguria-cinque-terre-termine-cigoletta",
+      "approvedReviewId": "orma-route-map-liguria-cinque-terre-termine-cigoletta",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-cinque-terre-termine-cigoletta-route-map.jpg",
+        "heroImage": "images/trails/liguria-cinque-terre-termine-cigoletta-route-map.jpg",
+        "imageAlt": "Route map of Il Termine to the Cigoletta on the Cinque Terre ridge (path 598-3, AV5T): its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-colla-di-pra-lische",
+      "approvedReviewId": "orma-route-map-liguria-colla-di-pra-lische",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-colla-di-pra-lische-route-map.jpg",
+        "heroImage": "images/trails/liguria-colla-di-pra-lische-route-map.jpg",
+        "imageAlt": "Route map of Lische Basse and Lische Alte loop from the Colla di Prà: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-finale-balcone-sul-mare",
       "approvedReviewId": "commons-liguria-finale-balcone-sul-mare-on-route",
       "approvedAt": "2026-12-01T23:00:00.000Z",
@@ -14113,6 +14218,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_dal_percorso_Righi_-_Trensasco_-_Gennaio_2018.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-masone-bric-la-masca-spada",
+      "approvedReviewId": "orma-route-map-liguria-masone-bric-la-masca-spada",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-masone-bric-la-masca-spada-route-map.jpg",
+        "heroImage": "images/trails/liguria-masone-bric-la-masca-spada-route-map.jpg",
+        "imageAlt": "Route map of Bric La Masca and the Spada nella Roccia loop from Masone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -17042,6 +17162,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=480659856696662",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-san-romolo-monte-bignone",
+      "approvedReviewId": "orma-route-map-liguria-san-romolo-monte-bignone",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-san-romolo-monte-bignone-route-map.jpg",
+        "heroImage": "images/trails/liguria-san-romolo-monte-bignone-route-map.jpg",
+        "imageAlt": "Route map of San Romolo to Monte Bignone above Sanremo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

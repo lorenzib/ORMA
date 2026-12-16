@@ -249427,6 +249427,645 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'liguria-avml-giogo-toirano-monte-carmo': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “AVML Tappa n. 13: Giogo di Toirano - Giogo di Giustenice”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the page gives the route one way only.
+      // Communes: Toirano (start), Bardineto, Boissano and Giustenice (no commune dog rule found online: national rule). Natura 2000: the ridge is in ZSC IT1323112 Monte Carmo – Monte Settepani (Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026)); the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule; no park. A single stage of the Alta Via dei Monti Liguri, published one way (4.5 km, 565 m up, 230 m down, 2:05 h): walked there and back on the same path (owner rules of 12 and 16 November 2026 and 28 November 2026 (single stages of multi-day routes): a walk published one way is walked there and back on the same path, km doubled, climb = up + down, time measured): 9.2 km measured on the line, 795 m up and down (565 + 230), about 5 h 25 by DIN 33466. Roads: none (path 100%, OSM). OSM sac_scale: mountain_hiking (T2) over the whole line, no T3 or harder: caution line. The page warns that the path is not always obvious and the waymarks must be followed carefully: caution line. No other ORMA walk on the line (the live Bardineto – Giogo di Giustenice walk shares about 10%). Between 807 m and 1,389 m. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Giogo di Toirano – Bric Pagliarina – Monte Carmo di Loano – Sella del Carmo – Giogo di Giustenice (Toirano, Bardineto, Boissano, Giustenice)",
+      distance: 9.2,
+      elevation: 795,
+      hours: '5.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "be active LIGURIA publishes this Alta Via stage one way, from the Giogo di Toirano to the Giogo di Giustenice (4.5 km, 565 m up, 230 m down, 2:05 h). ORMA walks it there and back on the same path: 9.2 km with 795 m of climb; the time, about 5 h 25, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Giogo di Toirano (about 800 m), the pass on the road between Toirano and Bardineto, where stage 13 of the Alta Via dei Monti Liguri begins; there is room to park by the picnic area.",
+        "sequence": "Follow the Alta Via dei Monti Liguri waymarks (red-white-red with AV) south-east along the ridge, past the stone shelters called caselle that shepherds once used, up to Bric Pagliarina (1,215 m). Keep to the ridge to the broad top of Monte Carmo di Loano (1,389 m), one of the widest views in Liguria, over the Finalese, the coast from Pietra Ligure to Borghetto and, on clear days, the Alps. From the Sella del Carmo go down the Sentiero delle Scalette, past rocky dolomite outcrops, to the Giogo di Giustenice (1,143 m). Come back the same way.",
+        "switches": "Alta Via waymarks from the Giogo di Toirano along the ridge to Bric Pagliarina; on along the ridge to the top of Monte Carmo di Loano; down from the Sella del Carmo on the Sentiero delle Scalette to the Giogo di Giustenice; back the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, AVML Tappa n. 13: Giogo di Toirano - Giogo di Giustenice (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62676765",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path over Monte Carmo or of the Sentiero delle Scalette, in summer (owner, 28 Nov 2026: the trailhead signpost by the road is not enough)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from The Giogo di Toirano pass on the Toirano – Bardineto road, as be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Giogo di Toirano follow the Alta Via dei Monti Liguri waymarks along the ridge past Bric Pagliarina to Monte Carmo di Loano, then down the Sentiero delle Scalette to the Giogo di Giustenice, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.5 km, 565 m up and 230 m down, 2:05 h, between 807 m and 1,372 m (be active LIGURIA on Outdooractive). There and back on the same path: 9.2 km, 795 m up and down, between 807 m and 1,389 m; about 5 h 25 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “AVML Tappa n. 13: Giogo di Toirano - Giogo di Giustenice” (its tour page, with figures and line)",
+          "No dog rule found online for the Comuni di Toirano, Bardineto, Boissano and Giustenice, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Natura 2000: ZSC IT1323112 Monte Carmo – Monte Settepani on the ridge (Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026)); the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 9.2 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","The path is not always obvious on the ridge, as the page warns: follow the Alta Via waymarks carefully and turn back in mist","The ridge and the top of Monte Carmo are open and exposed to wind and sun: turn back in thunderstorms, and carry water, as there is none on the way"],
+      terrainType: "Ridge paths over grass and rock, and a stony descent",
+      shadeDescription: "Partly shaded: beech woods on the north side of the ridge; the summit of Monte Carmo and the rocky south side are open.",
+      terrainDescription: "A stage of the Alta Via dei Monti Liguri over Monte Carmo di Loano, the first real alpine summit west of the Colle di Cadibona. Its sea side is steep and bare, with dolomite and quartzite crags, while the north side falls in gentle beech-covered slopes towards Bardineto. Alpine plants grow here at the edge of their range, such as the alpine rose, and old dry-stone shepherds’ huts, the caselle, dot the slopes.",
+      waterDescription: "No water on the way, as the page says: fill up before you start and carry enough for you and your dog.",
+      dogNotes: "Keep your dog close on the open ridge and on the rocky Sentiero delle Scalette.",
+      tips: "Park at the Giogo di Toirano: 9.2 km there and back with 795 m of climb, about 5 h 25 by ORMA’s measure. Best from spring to autumn; avoid hot summer middays on the open ridge.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, AVML Tappa n. 13: Giogo di Toirano - Giogo di Giustenice", url: "https://www.outdooractive.com/it/r/62676765" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: EUAP protected areas and Natura 2000 layers (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.168977, lng: 8.15991, label: "The Giogo di Toirano pass on the Toirano – Bardineto road, the published start" },
+      desc: "Stage 13 of the Alta Via dei Monti Liguri from the Giogo di Toirano over Bric Pagliarina and Monte Carmo di Loano to the Giogo di Giustenice, and back the same way: 9.2 km, 795 m of climb, about 5 h 25."
+    },
+    'liguria-beigua-maddalena-passo-fruia': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website: “Itinerario Santa Maria Maddalena – Passo Fruia”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives the itinerary one way only.
+      // Communes: Campo Ligure (start) and Masone, with the Passo Fruia on the Tiglieto boundary (no commune dog rule found online: national rule). Park: about a third of the line is in the Parco naturale regionale del Beigua (EUAP0452; OpenStreetMap protected areas along the line (16 Dec 2026) and Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026)): lead everywhere in the park, and in the linked Natura 2000 sites from 31 March to 31 July (park leaflet; Piano Integrato art. 27.1.2 f). The park publishes the itinerary one way (4.8 km, 1 h 45, no climb given): walked there and back on the same path (owner rules of 12 and 16 November 2026 and 28 November 2026 (single stages of multi-day routes): a walk published one way is walked there and back on the same path, km doubled, climb = up + down, time measured): 9.5 km, 435 m up and down and about 3 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466). Roads: about 1.9 km of quiet lanes out and back (20%: Via Valle Masca and an unnamed lane), no tertiary or bigger road. OSM sac_scale: 7.6 km of T2 (mountain_hiking) out and back, no T3 or harder: caution line. No other ORMA walk on the line. Between about 370 m and 810 m. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Maria Maddalena – Passo Fruia (Campo Ligure, Masone, Tiglieto)",
+      distance: 9.5,
+      elevation: 435,
+      hours: '3.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Beigua park publishes this itinerary one way, from Santa Maria Maddalena to the Passo Fruia (4.8 km, 1 h 45). ORMA walks it there and back on the same path: 9.5 km with 435 m of climb, measured by ORMA from EU-DEM. The time, about 3 h 30, is measured by ORMA (DIN 33466), not the park’s.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Santa Maria Maddalena (about 370 m), in the Valle Stura between Masone and Campo Ligure, the start the Beigua park publishes; buses stop at Maddalena on Via Isola Giugno.",
+        "sequence": "Follow the park’s waymarks, a yellow dash and dot, up the quiet lane of the Valle Masca out of the hamlet. Where the tarmac ends, keep on the waymarked path as it climbs through chestnut and oak woods along the side of the valley, and up to the Passo Fruia (822 m), a saddle on the ridge between the Valle Stura and the Tiglieto side. Come back the same way.",
+        "switches": "Yellow dash-and-dot waymarks from Santa Maria Maddalena up the Valle Masca lane; on along the waymarked path through the woods; up to the Passo Fruia; back the same way.",
+        "sources": [
+          {
+            "label": "Parco del Beigua, Itinerario Santa Maria Maddalena – Passo Fruia (itinerary page)",
+            "url": "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=5981",
+            "authority": "Ente Parco del Beigua",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path from Santa Maria Maddalena to the Passo Fruia, in season (only dashcam frames on the lane so far)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from The hamlet of Santa Maria Maddalena above Campo Ligure, by the bus stop on Via Isola Giugno, as the Parco naturale regionale del Beigua (Ente Parco del Beigua), on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Santa Maria Maddalena follow the Beigua park’s yellow dash-and-dot waymarks up the Valle Masca lane and the woodland path to the Passo Fruia, then back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 4.8 km, 1 h 45, grade E (Parco del Beigua). There and back on the same path: 9.5 km, 435 m up and down, between about 370 m and 810 m; about 3 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466), since the park times the walk one way only and gives no climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco naturale regionale del Beigua, “Itinerario Santa Maria Maddalena – Passo Fruia” (its itinerary page, with figures and GPX)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "No dog rule found online for the Comuni di Campo Ligure, Masone and Tiglieto, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Parco naturale regionale del Beigua (EUAP0452) on about a third of the line (OpenStreetMap protected areas along the line (16 Dec 2026); Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026))",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 7.6 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","The first kilometre out of Santa Maria Maddalena is on a quiet lane open to cars: keep your dog close"],
+      terrainType: "Quiet lane and woodland path",
+      shadeDescription: "Mostly shaded: chestnut and oak woods on the climb; the lane at the start is more open.",
+      terrainDescription: "A quiet park path in the Beigua Geopark, from a hamlet on the Stura river up a side valley through chestnut and oak woods to the Passo Fruia, a wooded saddle on the ridge towards Tiglieto.",
+      waterDescription: "No drinking water is mapped on the path (OSM). Carry water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: the Beigua park requires a lead everywhere in the park, all year, and in its linked Natura 2000 sites from 31 March to 31 July.",
+      tips: "Start at Santa Maria Maddalena between Masone and Campo Ligure: 9.5 km there and back with 435 m of climb, about 3 h 30 by ORMA’s measure. A good walk from spring to autumn, and in mild winter weather.",
+      sourceLinks: [
+        { label: "Parco del Beigua, Itinerario Santa Maria Maddalena – Passo Fruia", url: "https://www.parcobeigua.it/iti_dettaglio.php?id_iti=5981" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: EUAP protected areas and Natura 2000 layers (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.518314, lng: 8.699626, label: "The hamlet of Santa Maria Maddalena above Campo Ligure, by the bus stop on Via Isola Giugno, the published start" },
+      desc: "A Beigua park path from Santa Maria Maddalena in the Valle Stura up through chestnut woods to the Passo Fruia, and back the same way: 9.5 km, 435 m of climb, about 3 h 30."
+    },
+    'liguria-masone-bric-la-masca-spada': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Masone -Cascina Troia - Rocca Gianni - Bric La Masca - La Spada nella Roccia - Masone”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Masone (no commune dog rule found online: national rule). Park: about a third of the line, round Rocca Gianni and Bric La Masca, is in the Parco naturale regionale del Beigua (OpenStreetMap protected areas along the line (16 Dec 2026)): lead everywhere in the park, and in the linked Natura 2000 sites from 31 March to 31 July (park leaflet; Piano Integrato art. 27.1.2 f). The page gives a loop of 12 km, 584 m up, 4:15 h, Media; ORMA uses the board’s figures (measured on the board’s line: 12.1 km). Shape: a lollipop, as the board’s own line goes: the stretch between the car park and the edge of Masone is walked out and back (about 18% of the line), plus a short side trip of about 50 m each way to the Spada nella Roccia (“svoltare nettamente a dx … verso la roccia della Spada nella Roccia, tornati sul sentiero”). Roads (OSM on the board’s line): about 3.5 km of quiet lanes and village streets (29%: Via Cascata del Serpente 2.1 km, Via Podestà, Via Durazzo Pallavicini), no tertiary or bigger road. OSM sac_scale: 5.9 km of T2 (mountain_hiking), no T3 or harder: caution line. Other ORMA walks: the live Cascata del Serpente – Forte Geremia loop from Masone shares about 18% of its line with this one. Between 394 m and 900 m. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Masone – Antica cartiera Savoi – Cascata del Serpente – Cascina Troia – Rocca Gianni – Bric La Masca – Spada nella Roccia – Masone (Masone)",
+      distance: 12.1,
+      elevation: 584,
+      hours: '4.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Masone, as the CAI Sezione di Sampierdarena publishes it, with the stretch between the car park and the edge of the village walked out and back and a short side trip to the Spada nella Roccia: 12 km with 584 m of climb, 4:15 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Oratorio, just outside the old centre of Masone (about 440 m), in the Valle Stura; AMT buses stop in Masone, and the Masone exit of the motorway is close by.",
+        "sequence": "From the car park walk a few metres to the narrow path and the second car park, then follow Via Pallavicini and the red waymarks to the ruins of the old Savoi paper mill. A short flight of steps on the right leads to a viewpoint over the Cascata del Serpente. Carry on along the waymarked lane and track up the valley for about 2.7 km to a rest area at Cascina Troia, then turn right and climb through the woods for about 1.1 km and on, right again on the red waymarks, to Rocca Gianni (901 m). Keep right on the red waymarks to Bric La Masca (902 m). Here turn sharp right on the path for about 100 m to the rock of the Spada nella Roccia, a sword set in the stone in 2020 by three men of Masone, on a natural terrace facing Monte Dente and Forte Geremia; a notebook and pen wait in a box under the rock. Back on the path, follow the red waymarks right for about 1.8 km, then left for about 800 m, and down to the car park in Masone.",
+        "switches": "Via Pallavicini and the red waymarks to the old Savoi paper mill; steps on the right to the viewpoint over the Cascata del Serpente; lane and track up the valley to Cascina Troia; right through the woods and on the red waymarks to Rocca Gianni and Bric La Masca; sharp right for about 100 m to the Spada nella Roccia and back; red waymarks down to Masone.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Masone -Cascina Troia - Rocca Gianni - Bric La Masca - La Spada nella Roccia - Masone (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/804310473",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path itself or of the Spada nella Roccia rock (the only photo so far is the Cascata del Serpente, 36 m off the line)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12 km from The car park by the Oratorio in Masone, Valle Stura, as the CAI Sezione di Sampierdarena on Outdooractive publishes it; the stored line is drawn on 47 OSM ways along the published line, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Oratorio car park in Masone follow the red waymarks past the old Savoi paper mill and Cascina Troia to Rocca Gianni and Bric La Masca, then on past the Spada nella Roccia and back down to Masone, as the CAI Sezione di Sampierdarena describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12 km, 584 m up and 586 m down, 4:15 h, Media, between 394 m and 900 m (CAI Sampierdarena on Outdooractive, tour 804310473). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Masone -Cascina Troia - Rocca Gianni - Bric La Masca - La Spada nella Roccia - Masone” (Outdooractive, tour 804310473)",
+          "Ente Parco del Beigua, “Perché i cani vanno tenuti al guinzaglio nel Parco del Beigua”: dogs must always be on a lead throughout the regional park (Piano Integrato del Parco, Misure Regolamentari Gestionali art. 27.1.2 f; fines of €1,000–10,000 under LR 28/2009 art. 18 c), and in the linked Natura 2000 sites from 31 March to 31 July",
+          "Parco naturale regionale del Beigua on about a third of the line, round Rocca Gianni and Bric La Masca (OpenStreetMap protected areas along the line (16 Dec 2026))",
+          "No dog rule found online for the Comune di Masone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","About a third of the walk is on quiet lanes and village streets in and around Masone, with the odd car: keep your dog close","The Spada nella Roccia stands on a natural rock terrace and the viewpoint over the Cascata del Serpente looks down a drop: keep your dog on a lead there"],
+      terrainType: "Quiet lanes, woodland tracks and rocky hill paths",
+      shadeDescription: "Mostly shaded in the woods on the climb and on the way down; the rocky tops of Rocca Gianni and Bric La Masca are open.",
+      terrainDescription: "A varied loop in the green hills above Masone, behind Genoa: past the ruins of an old paper mill and a viewpoint over the Cascata del Serpente, up through quiet woods to the rocky tops of Rocca Gianni and Bric La Masca, and on to the Spada nella Roccia, the sword in the stone that has become one of Masone’s best-loved sights, with a view of Monte Dente and Forte Geremia.",
+      waterDescription: "There are fountains in Masone, and OSM maps a drinking-water point by the rest area at Cascina Troia. Bring water and a bowl for your dog for the climb.",
+      dogNotes: "Keep your dog on a lead: the Beigua park requires one everywhere in the park, which this walk crosses round Rocca Gianni and Bric La Masca, and in its linked Natura 2000 sites from 31 March to 31 July; keep it short on the rock terrace of the Spada nella Roccia and at the viewpoint over the waterfall.",
+      tips: "Start at the Oratorio car park in Masone: 12 km with 584 m of climb, 4:15 h as CAI Sampierdarena lists. Good all year in mild weather; sign the notebook under the Spada nella Roccia.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Masone -Cascina Troia - Rocca Gianni - Bric La Masca - La Spada nella Roccia - Masone", url: "https://www.outdooractive.com/it/r/804310473" },
+        { label: "Parco del Beigua: why dogs must be on a lead in the park (PDF)", url: "https://www.parcobeigua.it/pdf/Perche.cani.guinzaglio.nel.Beigua.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":9.04,"note":"To the Spada nella Roccia and back to the path, about 50 m each way, as the page says (“svoltare nettamente a dx verso il sentiero e proseguire per 106 m, verso la roccia della Spada nella Roccia … tornati sul sentiero”)."}],
+      walkedTwice: [
+        { from: 0, to: 1.07, note: "The car park to the edge of Masone on the way out, as the page’s own track goes." },
+        { from: 11.05, to: 12.12, note: "The same stretch back to the car park, as the page’s own track goes (“svoltare a dx verso il sentiero stretto … Area parcheggio Masone”)." }
+      ],
+      startPoint: { lat: 44.50296, lng: 8.710251, label: "The car park by the Oratorio in Masone, Valle Stura, the published start" },
+      desc: "A loop from Masone past the old Savoi paper mill and the Cascata del Serpente, up through the woods to Rocca Gianni and Bric La Masca and the Spada nella Roccia, the sword in the stone, and back: 12 km, 4:15 h as CAI Sampierdarena lists."
+    },
+    'liguria-colla-di-pra-lische': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “3 apr 2023 Colla di Prà - Lische Basse e Lische Alte”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Commune: Genova (Prà): Genoa’s animal regulation, art. 18, requires a lead in places open to the public, parks and green areas, with a muzzle carried. No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site. The page is titled with the date of the CAI section’s outing (3 April 2023) but publishes the route itself in full, with directions, access, parking and the line: a route of the section, not a trip report. The page gives a loop of 6.7 km, 155 m up, 2:02 h, Facile; ORMA uses the board’s figures (measured on the board’s line: 6.72 km). About 10% of the line, the last few minutes back to the Colla di Prà, is walked twice, as the page says. Roads (OSM on the board’s line): 64 m of Via Acquasanta at the Colla di Prà; the rest path and a short track. OSM sac_scale: 0.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The path crosses several small streams (the Rio Nuccio, the Rio di Monte Cuccio and the Rio Cian de Figge), one of them by a ford (“si guada il Rio Cian de Figge”): stream crossings, not a riverbed stretch; caution line. Other ORMA walks: the live Acquasanta – Cappellina della Baiarda walk shares about 31% of its line with this loop, under the 50% duplicate line. Between 318 m and 473 m: a winter walk. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colla di Prà – Lische Basse – Rio di Monte Cuccio – Lische Alte – Colla di Prà (Genova)",
+      distance: 6.7,
+      elevation: 155,
+      hours: '2.03',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Colla di Prà round the head of the Branega valley, as the CAI Sezione di Sampierdarena publishes it, with the last few minutes back to the pass on the way out: 6.7 km with 155 m of climb, 2:02 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Colla di Prà (318 m), the pass between Prà and Acquasanta above Genoa, where there are a few parking places on the gravel. By car, take the lane up the Branega valley from Prà or the road from the Acquasanta station; by train, get off at Acquasanta and walk up the lane on the left to the pass.",
+        "sequence": "On the pass, leave the Sentiero Frassati on your left and take the gravel road that climbs gently. At a hairpin, leave the road for a level path waymarked with three full red dots into the lower Branega valley, the Lische Basse, named after a grass once used to make rope. The path runs level above the Rio Nuccio and its long string of pools and little waterfalls; cross the stream, then climb to a picnic area with a table and benches on a fine viewpoint. With a few ups and downs reach the Rio di Monte Cuccio, with a pretty waterfall, cross the Rio Cian de Figge and turn right on a long level traverse along the west side of the Scogli Neri. At the end of the traverse join the path with a full red square coming up from Prà (336 m) and climb it in a few bends through shrubs and rocks to a shelf with a power pylon and a junction (436 m). Leave the red square and turn left on the Lische Alte path (three full red dots). After another long traverse with small ups and downs, ford the Rio Cian de Figge, meet the Rio di Monte Cuccio again and walk on level between pines and rocks to the shelf where the Rio Nuccio rises. A little further the path joins the track of a gas pipeline (440 m), waymarked with an empty red square, and becomes a gravel road: go down it to the left in a few bends, back to the junction with the Lische Basse path, and turn right to the Colla di Prà in a few minutes.",
+        "switches": "Gravel road from the Colla di Prà, the Sentiero Frassati on the left; at a hairpin, the level path with three full red dots along the Lische Basse past the picnic area; right on the long traverse below the Scogli Neri; up the path with a full red square to the junction by the pylon; left on the Lische Alte path with three full red dots; the pipeline track with an empty red square down to the left; right back to the Colla di Prà.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, 3 apr 2023 Colla di Prà - Lische Basse e Lische Alte (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/802343331",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the Lische Basse or Lische Alte, or of a named point on it (the picnic area, the waterfalls of the Rio di Monte Cuccio)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.7 km from The Colla di Prà, the pass above Prà and Acquasanta (Genova), as the CAI Sezione di Sampierdarena on Outdooractive publishes it; the stored line is drawn on 15 OSM ways along the published line, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Colla di Prà follow the three full red dots along the Lische Basse, the full red square up to the pylon junction, then the three full red dots back along the Lische Alte to the pass.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 6.7 km, 155 m up and 154 m down, 2:02 h, Facile, between 318 m and 473 m (CAI Sampierdarena on Outdooractive, tour 802343331). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “3 apr 2023 Colla di Prà - Lische Basse e Lische Alte” (Outdooractive, tour 802343331)",
+          "Comune di Genova, Regolamento per la tutela e il benessere degli animali (DCC 6/2011, amended by DCC 49/2019), art. 18: dogs must always be on a lead in urban areas, in places open to the public and in parks and green areas, with a muzzle carried",
+          "No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.9 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","The path crosses several small streams and fords the Rio Cian de Figge: after heavy rain the crossings can be wet and slippery, so pick your day","Little shade on the open hillside: on warm days go early or late and carry water for your dog"],
+      terrainType: "Level hillside paths and a gravel track",
+      shadeDescription: "Mostly open: scrub, pines and rocks on the hillside, with little shade.",
+      terrainDescription: "A short, easy and very scenic loop round the head of the Branega valley, high above Prà and the sea: two almost level paths, the Lische Basse and the Lische Alte, cross little streams that tumble in pools and waterfalls, past a picnic area with a wide view.",
+      waterDescription: "Several streams cross the path, which your dog can drink from in the wet season; no drinking water is mapped (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Genoa’s animal regulation requires a lead in all places open to the public, parks and green areas included, with a muzzle carried.",
+      tips: "Park at the Colla di Prà, or come by train to Acquasanta: 6.7 km with 155 m of climb, 2:02 h as CAI Sampierdarena lists. Below 500 m and mostly sunny: a good winter walk.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): 3 apr 2023 Colla di Prà - Lische Basse e Lische Alte", url: "https://www.outdooractive.com/it/r/802343331" },
+        { label: "Comune di Genova: Regolamento per la tutela e il benessere degli animali, art. 18 (PDF)", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.456267, lng: 8.778539, label: "The Colla di Prà, the pass above Prà and Acquasanta (Genova), the published start" },
+      desc: "An easy loop from the Colla di Prà above Genoa round the head of the Branega valley, along the Lische Basse past pools and waterfalls and back along the Lische Alte: 6.7 km, 2:02 h as CAI Sampierdarena lists."
+    },
+    'liguria-albisola-stele-rampon': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Albisola superiore - Stele Generale Rampon”, drawn on 16 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Albisola Superiore (start; its police regulation, DCC 13/2022, asks for a lead only in public parks) and Savona, where most of the loop runs (no commune dog rule found online: national rule). No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site. The page gives a loop of 12.9 km, 380 m up, 4:10 h, Facile, from the two lay-bys at the Passo del Pian di Grano above Via Banco; ORMA uses the board’s figures (measured on the board’s line: 12.85 km). Shape: as the board’s own line goes, the stretch between the pass and the Pian del Bue is walked out and back, and so is the stretch round the Passo del Crovaro (“si torna indietro … si torna presso la cappelletta”): about 30% of the line walked twice (walkedTwice). Roads (OSM on the board’s line): about 1.7 km of quiet lanes (13%: Via Priocco Superiore and Via Ranco), no tertiary or bigger road; the rest dirt track (73%) and path. OSM sac_scale: hiking or untagged only. No other ORMA walk on the line. Between 287 m and 565 m: a winter walk. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Pian di Grano – Pian del Bue – Monte Castellazzo – Stele Generale Rampon – Bric Colletta – Passo del Crovaro – Monte Tinè (Albisola Superiore, Savona)",
+      distance: 12.9,
+      elevation: 380,
+      hours: '4.17',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Passo del Pian di Grano, as the CAI Sezione di Sampierdarena publishes it, with the first stretch to the Pian del Bue and the stretch round the Passo del Crovaro walked out and back: 12.9 km with 380 m of climb, 4:10 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo del Pian di Grano (about 290 m), above Albisola Superiore at the top of Via Banco, where you can park in two lay-bys, the start the CAI Sezione di Sampierdarena publishes.",
+        "sequence": "Take the dirt track towards the Pian del Bue and keep left at the fork. Carry on along the tracks over the wooded hills, past the little shrine at the Passo del Crovaro, towards Monte Castellazzo, and on to the stele of General Rampon, a memorial sculpture to the French general who held these hills in 1796. From the stele turn back and take the path on the right to Bric Colletta, follow it back to the shrine at the Passo del Crovaro, pass below Monte Tinè and return along the dirt track to the cars.",
+        "switches": "Dirt track from the Passo del Pian di Grano towards the Pian del Bue, left at the fork; tracks past the Passo del Crovaro towards Monte Castellazzo and on to the stele of General Rampon; back on the path on the right to Bric Colletta and the shrine at the Passo del Crovaro; below Monte Tinè and along the dirt track to the pass.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Albisola superiore - Stele Generale Rampon (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/802062072",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or the track on the walk, or of the stele of General Rampon): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.9 km from The two lay-bys at the Passo del Pian di Grano, above Via Banco in Albisola Superiore, as the CAI Sezione di Sampierdarena on Outdooractive publishes it; the stored line is drawn on 16 OSM ways along the published line, 12.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Passo del Pian di Grano follow the dirt track past the Pian del Bue and Monte Castellazzo to the stele of General Rampon, then back by Bric Colletta and the Passo del Crovaro to the pass.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 12.9 km, 380 m up and 376 m down, 4:10 h, Facile, between 287 m and 565 m (CAI Sampierdarena on Outdooractive, tour 802062072). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Albisola superiore - Stele Generale Rampon” (Outdooractive, tour 802062072)",
+          "Comune di Albisola Superiore, Regolamento di Polizia Urbana (DCC 13/2022): a lead in public parks, which the walk does not enter",
+          "No dog rule found online for the Comune di Savona, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site",
+          "OpenStreetMap ways along the board’s line (16 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the walk is on quiet lanes (Via Priocco Superiore and Via Ranco) with the odd car: keep your dog close","Mountain bikes use the tracks on these hills: keep your dog close and give way"],
+      terrainType: "Dirt tracks and woodland paths over low hills",
+      shadeDescription: "Half shaded: woods of pine, chestnut and oak along the tracks; the tops and the lanes are open.",
+      terrainDescription: "An easy, long walk on wide dirt tracks over the wooded hills behind Albisola and Savona, with glimpses of the sea, to the stele of General Rampon, a memorial to the battles of 1796 between the French and Austrian armies, and back over Bric Colletta.",
+      waterDescription: "No drinking water is mapped on the walk (OSM). Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the lanes and where mountain bikes pass.",
+      tips: "Drive up Via Banco from Albisola Superiore and park at the Passo del Pian di Grano: 12.9 km with 380 m of climb, 4:10 h as CAI Sampierdarena lists. Below 600 m: a good walk in winter.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Albisola superiore - Stele Generale Rampon", url: "https://www.outdooractive.com/it/r/802062072" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.57, note: "The Passo del Pian di Grano towards the Pian del Bue on the way out, as the page’s own track goes." },
+        { from: 3.3, to: 4.62, note: "The tracks round the Passo del Crovaro on the way out, as the page’s own track goes." },
+        { from: 9.11, to: 10.43, note: "The same tracks round the Passo del Crovaro on the way back (“tramite il sentiero si torna presso la cappelletta”)." },
+        { from: 12.29, to: 12.86, note: "Back to the cars at the pass on the same track (“ed in fine tramite la sterrata alle auto”)." }
+      ],
+      startPoint: { lat: 44.335968, lng: 8.479878, label: "The two lay-bys at the Passo del Pian di Grano, above Via Banco in Albisola Superiore, the published start" },
+      desc: "A loop on dirt tracks over the wooded hills above Albisola Superiore, from the Passo del Pian di Grano by Monte Castellazzo to the stele of General Rampon, and back by Bric Colletta: 12.9 km, 4:10 h as CAI Sampierdarena lists."
+    },
+    'liguria-anello-colla-di-creto': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Anello Colla di Creto”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Genova (Creto, the start; Genoa’s animal regulation, art. 18: a lead in places open to the public, parks and green areas, a muzzle carried), Sant’Olcese and Montoggio (no commune dog rule found online: national rule). No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site. The page gives a loop of 10.3 km, 461 m up, 3:55 h, Media; ORMA uses the board’s figures (measured on the board’s line: 10.18 km). Shape: a lollipop, as the board’s own line goes: the stretch from Creto to the Colle del Canile is walked out and back (“si ritorna al Colle del Canile ed in fine a Creto”), with two short passes near Monte Sella (“si torna leggermente indietro”), about 15% of the line in all (walkedTwice). Roads (OSM on the board’s line): 124 m of the Via di Creto (secondary) at the start, under the 300 m limit; about 750 m of Viale Villini di Creto, a quiet lane (7%); the rest path and track. OSM sac_scale: 6.8 km of T2 (mountain_hiking), no T3 or harder: caution line. No other ORMA walk on the line. Between 464 m and 817 m. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Creto – Colle del Canile – Monte Mezzano – Colle Carossino – Monte Sella – Cappelletta dell’Assunta – Monte Carossino – Monte Alpe – Creto (Genova, Sant’Olcese, Montoggio)",
+      distance: 10.2,
+      elevation: 461,
+      hours: '3.92',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Creto, as the CAI Sezione di Sampierdarena publishes it, with the stretch between Creto and the Colle del Canile walked out and back: 10.3 km with 461 m of climb, 3:55 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Creto (about 600 m), on the Colla di Creto in the hills behind Genoa, where AMT buses from Genoa to Montoggio stop; park in Creto.",
+        "sequence": "Walk along Viale Villini di Creto, waymarked for the Alta Via dei Monti Liguri, to the Colle del Canile (645 m). Take the path on the left, the Pista Noci, to the slopes of Monte Butegna, then the path on the right to a small walkers’ hut, and on along the Fomace path to Monte Mezzano (637 m). Take the path on the left to the Colle Carossino (800 m) and keep left up Monte Sella (812 m). Go down to the Cappelletta dell’Assunta, with tables and benches for a picnic. After the break, go back a little and take the path on the left below Monte Sella to Monte Carossino (839 m). Follow the path along the Costa Alpe and on the level to Monte Alpe (799 m). Below Monte Alpe, at a junction of three paths, take the middle one, back to the Colle del Canile and Creto.",
+        "switches": "Viale Villini di Creto with the Alta Via waymarks to the Colle del Canile; left on the Pista Noci; right to the small hut and on along the Fomace path to Monte Mezzano; left to the Colle Carossino and left up Monte Sella; down to the Cappelletta dell’Assunta and back a little; left below Monte Sella to Monte Carossino; along the Costa Alpe to Monte Alpe; the middle path at the junction below Monte Alpe back to the Colle del Canile and Creto.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Anello Colla di Creto (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/800861713",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path on the loop or of the Colla di Creto, Monte Sella or the Cappelletta dell’Assunta): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from The Colla di Creto, at the Creto bus stops on the Genova – Montoggio road, as the CAI Sezione di Sampierdarena on Outdooractive publishes it; the stored line is drawn on 31 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Creto follow the Alta Via waymarks to the Colle del Canile, then the Pista Noci and the Fomace path to Monte Mezzano, up to Monte Sella and the Cappelletta dell’Assunta, and back over Monte Carossino and Monte Alpe to Creto.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 10.3 km, 461 m up and 460 m down, 3:55 h, Media, between 464 m and 817 m (CAI Sampierdarena on Outdooractive, tour 800861713). The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Anello Colla di Creto” (Outdooractive, tour 800861713)",
+          "Comune di Genova, Regolamento per la tutela e il benessere degli animali (DCC 6/2011, amended by DCC 49/2019), art. 18: dogs must always be on a lead in urban areas, in places open to the public and in parks and green areas, with a muzzle carried",
+          "No dog rule found online for the Comuni di Sant’Olcese and Montoggio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 6.8 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","The walk starts on the Via di Creto, the Genova – Montoggio road, for about 120 m, and then follows Viale Villini di Creto, a quiet lane: keep your dog on a short lead there"],
+      terrainType: "Hill paths through woods and over grassy tops",
+      shadeDescription: "Half shaded: chestnut and oak woods on the slopes; the grassy tops of Monte Sella, Monte Carossino and Monte Alpe are open.",
+      terrainDescription: "A walk over a ring of grassy and wooded tops in the hills behind Genoa, between the Val Bisagno and the Valle Scrivia, from the Colla di Creto on the Alta Via dei Monti Liguri to Monte Sella, a picnic place by the little chapel of the Assunta, and back along the Costa Alpe.",
+      waterDescription: "OSM maps a drinking-water point on the Pista Noci, about 1.8 km from the start; Creto has a bar. Bring water and a bowl for your dog for the tops.",
+      dogNotes: "Keep your dog on a lead in Creto and on the lane: Genoa’s animal regulation requires a lead in places open to the public, with a muzzle carried.",
+      tips: "Take the bus from Genoa to Creto, or park there: 10.3 km with 461 m of climb, 3:55 h as CAI Sampierdarena lists. Good all year in mild weather; the Cappelletta dell’Assunta has tables for a picnic.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Anello Colla di Creto", url: "https://www.outdooractive.com/it/r/800861713" },
+        { label: "Comune di Genova: Regolamento per la tutela e il benessere degli animali, art. 18 (PDF)", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.73, note: "Creto to the Colle del Canile on the way out, on Viale Villini di Creto." },
+        { from: 5.41, to: 5.5, note: "A few metres near Monte Sella, walked again after the picnic stop (“dopo la sosta si torna leggermente indietro”)." },
+        { from: 7.27, to: 7.34, note: "The same few metres near Monte Sella, as the page’s own track goes." },
+        { from: 9.44, to: 10.18, note: "The Colle del Canile back to Creto (“si ritorna al Colle del Canile ed in fine a Creto”)." }
+      ],
+      startPoint: { lat: 44.471997, lng: 9.008642, label: "The Colla di Creto, at the Creto bus stops on the Genova – Montoggio road, the published start" },
+      desc: "A loop from the Colla di Creto behind Genoa over Monte Mezzano and Monte Sella to the Cappelletta dell’Assunta, and back over Monte Carossino and Monte Alpe: 10.3 km, 3:55 h as CAI Sampierdarena lists."
+    },
+    'liguria-cappelletta-monte-gottero': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the CAI Sezione di Sampierdarena on Outdooractive: “Passo della Cappelletta – Passo del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Varese Ligure (start, Liguria) and Albareto (province of Parma, Emilia-Romagna), on the regional boundary along the ridge (no commune dog rule found online: national rule). No park or reserve on the line (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026, and the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule for any Ligurian site. The page gives a loop of 11 km, 574 m up, 4:05 h, Media; ORMA uses the board’s figures (measured on the board’s line: 10.99 km). The page follows the “variante AV2” of the Alta Via up the ridge: that is the route’s own name for the path it takes, not an option offered to the walker (screen of 1 Dec 2026); the EE side path to the Lago Grande that it mentions is not taken (“noi si prosegue lungo il crinale”): caution line. Shape: a lollipop, as the board’s own line goes: the first kilometre from the pass and a short stretch near the Bocca del Lupo are walked out and back (“si ritorna infine sul percorso dell’andata”), about 19% of the line (walkedTwice). Roads: none (path and track, OSM). OSM sac_scale: 10 km of T2 (mountain_hiking), no T3 or harder: caution line. The page notes the access road to the pass, about 4 km of tarmac in poor repair from the Cento Croci road. No other ORMA walk on the line (the live Passo della Cappelletta – Monte Gottero walk shares about 5%). Between 1,084 m and 1,639 m: out of season in winter. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo della Cappelletta – Passo del Lupo – Bocca del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta (Varese Ligure, Albareto)",
+      distance: 11,
+      elevation: 574,
+      hours: '4.08',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the Passo della Cappelletta, as the CAI Sezione di Sampierdarena publishes it, with the first stretch from the pass walked out and back: 11 km with 574 m of climb, 4:05 h, the board’s own figures.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo della Cappelletta (about 1,080 m), below the wind turbines above Varese Ligure, where there is a clearing to park. It is reached by a side road of about 4 km, tarmac in poor repair, that leaves the road to the Passo di Cento Croci shortly before the pass.",
+        "sequence": "Set off on the dirt road with the Alta Via dei Monti Liguri waymarks, which runs level southwards, then leave it for a path on the left that climbs steeply over meadows. Past a cross in memory of the pilot Annibale Taddei, cross the ridge, go through a fence and round Monte Bertola, then down to the broad saddle of the Passo del Lupo (1,157 m). Go through another fence and join a dirt road; past a patch of conifers you enter the beech wood near the Bocca del Lupo (1,253 m). Climb a short steep, eroded stretch to a junction (1,300 m): leave the main Alta Via on your left, for the way back, and take the AV2 on the right up the wooded watershed to a saddle with a boundary stone (1,490 m). Just before it a faint side path on the left leads to the Lago Grande: it is graded EE, so stay on the ridge. The slope eases, you cross a few small clearings, leave the beech wood, go over a hump and, with a last steep climb, reach the grassy top of Monte Gottero (1,639 m). Go down the eastern spur of the mountain, steep and rough in the beech wood, to the Foce dei Tre Confini (1,408 m), a crossroads of paths where the Republic of Genoa, the Grand Duchy of Tuscany and the Duchy of Parma once met, as old sandstone boundary stones still show. Turn left on the main Alta Via, which crosses the north side of Monte Gottero with many ups and downs, back to the junction above the Bocca del Lupo, and return the way you came to the Passo della Cappelletta.",
+        "switches": "Alta Via dirt road from the Passo della Cappelletta; left on the steep path over the meadows past the Taddei cross; round Monte Bertola to the Passo del Lupo; dirt road into the beech wood past the Bocca del Lupo; right on the AV2 at the junction at 1,300 m up the ridge to Monte Gottero; down the eastern spur to the Foce dei Tre Confini; left on the main Alta Via round the north side; back from the junction the way you came.",
+        "sources": [
+          {
+            "label": "CAI Sezione di Sampierdarena, Passo della Cappelletta – Passo del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta (route description, Outdooractive)",
+            "url": "https://www.outdooractive.com/it/r/803923390",
+            "authority": "CAI Sezione di Sampierdarena",
+            "tag": "CAI section",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path or of the Monte Gottero summit): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11 km from The Passo della Cappelletta below the wind turbines, above Varese Ligure, as the CAI Sezione di Sampierdarena on Outdooractive publishes it; the stored line is drawn on 21 OSM ways along the published line, 11 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Passo della Cappelletta follow the Alta Via dei Monti Liguri past the Passo del Lupo, the AV2 up the ridge to Monte Gottero, down to the Foce dei Tre Confini and back on the Alta Via.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 11 km, 574 m up and 560 m down, 4:05 h, Media, between 1,084 m and 1,623 m (CAI Sampierdarena on Outdooractive, tour 803923390); the summit of Monte Gottero is at 1,639 m. The stored line follows the page’s own track."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "CAI Sezione di Sampierdarena, “Passo della Cappelletta – Passo del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta” (Outdooractive, tour 803923390)",
+          "No dog rule found online for the Comuni di Varese Ligure and Albareto, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "No park or reserve on the line, on the Ligurian or the Emilian side (OpenStreetMap protected areas along the line (16 Dec 2026)); the PCN Natura 2000 layer answered with errors on 16 Dec 2026; the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 10 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","A faint side path to the Lago Grande leaves the ridge just before the boundary stone at 1,490 m: it is graded EE, so stay on the ridge path","The descent from the summit to the Foce dei Tre Confini is steep and rough in the beech wood, and the summit is open to wind and storms: turn back in bad weather","The walk goes through livestock fences near Monte Bertola and the Passo del Lupo: close the gates behind you and keep your dog on a short lead near grazing animals"],
+      terrainType: "Mule tracks in beech woods and grassy ridges",
+      shadeDescription: "Mostly shaded in the beech woods on the north-west spur and the north side; the meadows near the start and the summit are open.",
+      terrainDescription: "The most popular way up Monte Gottero, the highest top between Liguria, Tuscany and Emilia: wide mule tracks through the beech woods of the north-western spur lead to a grassy, very panoramic summit, then down to the Foce dei Tre Confini, where old sandstone boundary stones still mark the meeting of three former states.",
+      waterDescription: "OSM maps a few springs near the Foce dei Tre Confini, but they may run dry: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead near grazing animals and through the livestock fences.",
+      tips: "Drive to the Passo della Cappelletta below the wind turbines: 11 km with 574 m of climb, 4:05 h as CAI Sampierdarena lists. Best from late spring to autumn; the last 4 km of road to the pass are in poor repair.",
+      sourceLinks: [
+        { label: "Outdooractive (CAI Sampierdarena): Passo della Cappelletta – Passo del Lupo – Monte Gottero – Foce dei Tre Confini – Passo della Cappelletta", url: "https://www.outdooractive.com/it/r/803923390" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 0.96, note: "The Passo della Cappelletta to the meadows on the way out, as the page’s own track goes." },
+        { from: 2.12, to: 2.22, note: "A short stretch below the junction near the Bocca del Lupo on the way out." },
+        { from: 8.89, to: 9, note: "The same short stretch on the way back (“si ritorna infine sul percorso dell’andata, presso il bivio poco a monte della Bocca del Lupo”)." },
+        { from: 10.03, to: 10.99, note: "Back to the pass the way you came (“ora è il percorso fatto all’andata fino al Passo della Cappelletta”)." }
+      ],
+      startPoint: { lat: 44.400095, lng: 9.663015, label: "The Passo della Cappelletta below the wind turbines, above Varese Ligure, the published start" },
+      desc: "A loop from the Passo della Cappelletta on the Alta Via through beech woods and up the AV2 ridge to the grassy summit of Monte Gottero, down to the Foce dei Tre Confini and back: 11 km, 4:05 h as CAI Sampierdarena lists."
+    },
+    'liguria-cinque-terre-termine-cigoletta': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // the Parco Nazionale delle Cinque Terre, on its own website: “598-3 (AV5T 1) Cigoletta - Il Termine”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the park gives the path one way, with its own times out and back.
+      // Communes: Vernazza, with the ridge on the boundary of Monterosso al Mare, Pignone and Riccò del Golfo (no commune dog rule found online). The ridge path runs along the boundary of the Parco Nazionale delle Cinque Terre (the page: “sul crinale delle Cinque Terre, confine del Parco”), with about 78% of the line inside it (OpenStreetMap protected areas along the line (16 Dec 2026)): the park asks for dogs always on a lead (FAQ 17). The park publishes path 598-3 one way, from the Cigoletta to Il Termine (7.083 km, 329 m of climb, 3 h 15 out and 3 h 30 back): walked there and back on the same path (owner rules of 12 and 16 November 2026 and 28 November 2026 (single stages of multi-day routes): a walk published one way is walked there and back on the same path, km doubled, climb = up + down, time measured), and started from the Il Termine end, which has a road, parking and a bus stop (Colle al Termine): 14 km; time = the park’s own outward + return times (6 h 45); climb measured (EU-DEM 25 m): 645 m up and down, as the park gives one height-gain figure only. Roads: about 600 m of service road near the Foce di Drignana (the page’s “strada sterrata e successivamente asfaltata”) and 127 m on or across the SP36 and SP38 at Il Termine and Drignana, under the 300 m limit (4% lanes). OSM sac_scale: 9.5 km of T2 (mountain_hiking) out and back, no T3 or harder: caution line. Other ORMA walks: the live Telegrafo – Cigoletta walk (598-2) ends where this one turns back. Between about 500 m and 780 m: a winter walk. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Termine – Sella Schisarola – Foce di Drignana – Sella Malpertuso – Monte Castello – Cigoletta (Vernazza, Cinque Terre ridge)",
+      distance: 14,
+      elevation: 645,
+      hours: '6.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The Cinque Terre park publishes path 598-3 one way, from the Cigoletta to Il Termine (7.1 km, 329 m of climb, 3 h 15 out and 3 h 30 back). ORMA walks it there and back on the same path from the Il Termine end: 14 km with 645 m of climb, measured by ORMA from EU-DEM; the time, 6 h 45, is the park’s own outward and return times added up.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Passo del Termine (542 m), the pass on the ridge road above Vernazza where path 598-3 of the Cinque Terre park ends; there is a bus stop (Colle al Termine). The park describes the path from the other end, the Cigoletta; ORMA walks it from Il Termine and back.",
+        "sequence": "Follow path 598-3 (AV5T, the Alta Via delle Cinque Terre) east along the ridge, gently up and then on the level, past the Sella Schisarola; a few minutes off the path on the right a turning leads to the little church of Santa Croce, with a fine view of the sea. Go down through chestnut and holm-oak woods to the Foce di Drignana, where path 508 goes down to Vernazza, and follow the tarmac and then the dirt road for a short stretch before the path climbs again. A long climb through chestnut, Turkey oak, holm oak and pine leads to the Sella Malpertuso (780 m), below Monte Malpertuso, the highest top of the Cinque Terre. Carry on along the ridge, the boundary of the park, on an earth path that is rough in places, past the Piana della Corvara and Monte Castello, and down to the Cigoletta (611 m), where the path meets path 507 from Vernazza to Riccò del Golfo. Come back the same way.",
+        "switches": "Path 598-3 (AV5T) east from the Passo del Termine past the Sella Schisarola; down to the Foce di Drignana and a short stretch of road; up through the woods to the Sella Malpertuso; on along the ridge past Monte Castello to the Cigoletta; back the same way.",
+        "sources": [
+          {
+            "label": "Parco Nazionale delle Cinque Terre, 598-3 (AV5T 1) Cigoletta - Il Termine (itinerary page)",
+            "url": "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3584",
+            "authority": "Ente Parco Nazionale delle Cinque Terre",
+            "tag": "park authority",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the ridge path between the Cigoletta and Il Termine (not the road)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.1 km from The Passo del Termine above Vernazza, by the Colle al Termine bus stop, at the end of the park’s path 598-3, as the Parco Nazionale delle Cinque Terre, on its own website publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 14 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Passo del Termine follow path 598-3 (AV5T) east along the Cinque Terre ridge past the Foce di Drignana and the Sella Malpertuso to the Cigoletta, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 7.1 km, 329 m of climb, 3 h 15 out and 3 h 30 back (Parco Nazionale delle Cinque Terre). There and back on the same path: 14 km, 645 m up and down, between about 500 m and 780 m, measured by ORMA (EU-DEM 25 m); 6 h 45 by the park’s own times."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Parco Nazionale delle Cinque Terre, “598-3 (AV5T 1) Cigoletta - Il Termine” (its itinerary page, with figures and track)",
+          "The walk runs along the ridge that bounds the Parco Nazionale delle Cinque Terre, which asks for dogs always on a lead in the park (“I cani possono essere condotti sempre al guinzaglio”; park FAQ, item 17)",
+          "The Cinque Terre park charges for the Sentiero Verde Azzurro (the coast path between the villages) only, with the Cinque Terre Card; this path is part of the free network (park FAQ, item 7)",
+          "No dog rule found online for the Comune di Vernazza, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 9.5 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","Near the Foce di Drignana the path follows a dirt road and a short stretch of tarmac, and it crosses the ridge road at Il Termine: keep your dog close","The earth path on the ridge is rough in places, and small wild animals cross it even by day: keep your dog on a lead"],
+      terrainType: "Ridge path through chestnut and holm-oak woods",
+      shadeDescription: "Mostly shaded: chestnut, Turkey oak, holm oak and pine woods along the ridge; a few clearings are open.",
+      terrainDescription: "The quiet high path of the Cinque Terre, far above the crowded coast: an earth path along the wooded ridge that bounds the national park, through chestnut, oak and pine woods, past the Sella Malpertuso below the highest top of the Cinque Terre, with glimpses of the sea and of the Val di Vara.",
+      waterDescription: "No drinking water is mapped on the ridge (OSM). Carry enough water for you and your dog.",
+      dogNotes: "The Cinque Terre park asks for dogs always on a lead; keep yours close where the path is rough and on the road stretches.",
+      tips: "Start at the Passo del Termine above Vernazza, by car or by bus: 14 km there and back with 645 m of climb, 6 h 45 by the park’s own times. Below 800 m and mostly in the woods: good in winter and on hot days alike. The ridge path is free (only the coast path needs the Cinque Terre Card).",
+      sourceLinks: [
+        { label: "Parco Nazionale delle Cinque Terre, 598-3 (AV5T 1) Cigoletta - Il Termine", url: "https://www.parconazionale5terre.it/iti_dettaglio.php?id_iti=3584" },
+        { label: "Parco Nazionale delle Cinque Terre, FAQ (item 17: dogs always on a lead)", url: "https://www.parconazionale5terre.it/pagina.php?id=334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.153638, lng: 9.671851, label: "The Passo del Termine above Vernazza, by the Colle al Termine bus stop, at the end of the park’s path 598-3" },
+      desc: "The high ridge path of the Cinque Terre from the Passo del Termine through chestnut and oak woods past the Foce di Drignana and the Sella Malpertuso to the Cigoletta, and back the same way: 14 km, 645 m of climb, 6 h 45 by the park’s times."
+    },
+    'liguria-san-romolo-monte-bignone': {
+      // Hand audit: 16 December 2026, verified on arrival (Photo-held walks batch holds-liguria-1, built with the ORMA route map as the picture (owner, 10 December 2026)).
+      // be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive: “IM_18 San Romolo – Monte Bignone”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), as the page gives the route one way only.
+      // Commune: Sanremo (no commune dog rule found online: national rule). Natura 2000: the line is in ZSC IT1315806 Monte Nero – Monte Bignone (Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026)); the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule; no park. The page gives the route one way up (3.4 km, 503 m up, 2 m down, 1:32 h in the header) and says to come back the same way, with text times of 2 h 15 up, 1 h 45 down and 4 h in all: two sets of times for the same line, so under the one-way rule (owner rules of 12 and 16 November 2026 and 28 November 2026 (single stages of multi-day routes): a walk published one way is walked there and back on the same path, km doubled, climb = up + down, time measured) the walk is built there and back with ORMA’s measured time, and both published sets are quoted: 6.6 km, 505 m up and down (503 + 2), about 3 h 30 by DIN 33466. Roads (OSM on the board’s line): about 660 m of village street out and back at San Romolo (residential, 10%; the page’s “strada asfaltata … 250 metri”), no tertiary or bigger road; a road is crossed once. OSM sac_scale: 4 km of T2 (mountain_hiking) out and back, no T3 or harder: caution line. No other ORMA walk on the line. Between 785 m and 1,299 m. No photo on the walk: built with the ORMA route map (owner, 10 December 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Romolo – Colle Termini di Bajardo – Madonna del Carmelo – Monte Bignone (Sanremo)",
+      distance: 6.6,
+      elevation: 505,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "be active LIGURIA publishes this walk one way up, from San Romolo to the top of Monte Bignone (3.4 km, 503 m of climb), and says to come back the same way. ORMA walks it there and back on the same path: 6.6 km with 505 m of climb. The page gives two times (1:32 h up in the header; 2 h 15 up, 1 h 45 down and 4 h in all in the text), so the time, about 3 h 30, is measured by ORMA (DIN 33466).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the square of San Romolo (about 785 m), the village in the hills above Sanremo, the start be active LIGURIA publishes; Riviera Trasporti buses 11 and 14 come up from Piazza Colombo in Sanremo.",
+        "sequence": "From the square follow the tarmac road that starts opposite the meadow and heads north between the houses. After about 250 m, at a left-hand bend, leave the road for a path climbing on the right into the wood (signpost “Monte Bignone”). A little further, cross a road and carry on up the path. After about 400 m you reach a four-way crossing of paths at the Colle Termini di Bajardo (955 m): take the one straight ahead, uphill, which from here also carries the waymarks of the Sentiero Liguria. Climb through chestnut, maritime pine and downy oak to the ridge of Monte Bignone, reached at a meadow with a few buildings and the little church of the Madonna del Carmelo. Carry on west to the top of Monte Bignone (1,299 m), with the remains of a pre-Roman hillfort, by a short dirt road and a path through the summit wood. Come back the same way.",
+        "switches": "Tarmac road north from the square; right on the path into the wood at the bend (signpost Monte Bignone); across a road and up to the crossing at the Colle Termini di Bajardo; straight on uphill with the Sentiero Liguria waymarks to the Madonna del Carmelo; west by dirt road and path to the summit; back the same way.",
+        "sources": [
+          {
+            "label": "be active LIGURIA, IM_18 San Romolo – Monte Bignone (Outdooractive tour)",
+            "url": "https://www.outdooractive.com/it/r/62677497",
+            "authority": "Regione Liguria (Agenzia In Liguria, “La Mia Liguria”)",
+            "tag": "regional tourism board",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a photo of the path or of the Monte Bignone summit (not the road; only car shots on Mapillary so far)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from The square of San Romolo above Sanremo, as be active LIGURIA (Agenzia In Liguria, the Region’s tourism agency) on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the square of San Romolo follow the signposted path to Monte Bignone past the Colle Termini di Bajardo, then the Sentiero Liguria waymarks to the summit, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official one way: 3.4 km, 503 m up and 2 m down, between 785 m and 1,288 m (be active LIGURIA on Outdooractive); 1:32 h in the header, 2 h 15 up and 4 h there and back in the text. There and back on the same path: 6.6 km, 505 m up and down, up to the summit at 1,299 m; about 3 h 30 measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "be active LIGURIA (Agenzia In Liguria) on Outdooractive, “IM_18 San Romolo – Monte Bignone” (its tour page, with figures and line)",
+          "No dog rule found online for the Comune di Sanremo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in places open to the public and a muzzle carried",
+          "Natura 2000: ZSC IT1315806 Monte Nero – Monte Bignone on the line (Ministero dell’Ambiente PCN layers (EUAP protected areas and Natura 2000 SIC/ZSC/ZPS, sampled every 300 m along the line, 16 Dec 2026)); the Ligurian conservation measures for Natura 2000 sites (DGR 537/2017) set no dog rule",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs","The first and last 300 m or so are on the village road of San Romolo, and the path crosses a road once: keep your dog close","The woods round San Romolo are popular with mountain bikers: keep your dog close and give way"],
+      terrainType: "Woodland paths and a short summit track",
+      shadeDescription: "Mostly shaded: chestnut, maritime pine and downy oak woods on the climb; the meadow by the church on the ridge is open.",
+      terrainDescription: "A steady climb through the wooded hills behind Sanremo to Monte Bignone, which rises to almost 1,300 m only a few kilometres from the sea. From the summit, with the remains of a pre-Roman hillfort of the fifth century BC, the view reaches from the coast over the Valle Armea to the Ligurian and Maritime Alps.",
+      waterDescription: "There is a drinking fountain on the square at San Romolo (OSM); none on the climb. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the village road and where mountain bikers pass.",
+      tips: "Take the bus or drive up to San Romolo above Sanremo: 6.6 km there and back with 505 m of climb, about 3 h 30 by ORMA’s measure. Good from spring to autumn, and on clear winter days when there is no snow on the top.",
+      sourceLinks: [
+        { label: "be active LIGURIA on Outdooractive, IM_18 San Romolo – Monte Bignone", url: "https://www.outdooractive.com/it/r/62677497" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: EUAP protected areas and Natura 2000 layers (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "Regione Liguria, conservation measures for the Natura 2000 sites (DGR 4 July 2017 n. 537, consolidated text)", url: "https://www.provincia.savona.it/sites/default/files/allegati/zsc/MDC_IT1325624.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.857741, lng: 7.726985, label: "The square of San Romolo above Sanremo, the published start" },
+      desc: "A woodland path from San Romolo above Sanremo up to the ridge and the summit of Monte Bignone, with its pre-Roman hillfort and a view from the sea to the Alps, and back the same way: 6.6 km, 505 m of climb, about 3 h 30."
     }
   };
 

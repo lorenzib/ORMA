@@ -14608,6 +14608,51 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "liguria-avml-giogo-toirano-monte-carmo": {
+      "name": "Giogo di Toirano over Monte Carmo to the Giogo di Giustenice (Alta Via stage 13)",
+      "slug": "giogo-di-toirano-monte-carmo-giogo-di-giustenice",
+      "gloss": "stage 13 of the Alta Via dei Monti Liguri from the Giogo di Toirano along the ridge over Bric Pagliarina and the summit of Monte Carmo di Loano, down the Sentiero delle Scalette to the Giogo di Giustenice, and back the same way"
+    },
+    "liguria-beigua-maddalena-passo-fruia": {
+      "name": "Santa Maria Maddalena to the Passo Fruia",
+      "slug": "santa-maria-maddalena-passo-fruia",
+      "gloss": "a park path from the hamlet of Santa Maria Maddalena above Campo Ligure, on a quiet lane and then through the woods of the Beigua park up to the Passo Fruia, and back the same way"
+    },
+    "liguria-masone-bric-la-masca-spada": {
+      "name": "Bric La Masca and the Spada nella Roccia loop from Masone",
+      "slug": "masone-rocca-gianni-bric-la-masca-spada-nella-roccia-loop",
+      "gloss": "a loop from Masone in the Valle Stura past the old Savoi paper mill and the viewpoint over the Cascata del Serpente, up through the woods by Cascina Troia to the rocky tops of Rocca Gianni and Bric La Masca, past the Spada nella Roccia, the sword in the stone, and back down to Masone"
+    },
+    "liguria-colla-di-pra-lische": {
+      "name": "Lische Basse and Lische Alte loop from the Colla di Prà",
+      "slug": "colla-di-pra-lische-basse-lische-alte-loop",
+      "gloss": "a short, almost level loop from the Colla di Prà above Genoa round the head of the Branega valley, along the Lische Basse past little lakes and waterfalls and back along the Lische Alte between pines and rocks"
+    },
+    "liguria-albisola-stele-rampon": {
+      "name": "Stele Generale Rampon loop from the Passo del Pian di Grano",
+      "slug": "passo-pian-di-grano-stele-generale-rampon-loop",
+      "gloss": "a loop on the wooded hills above Albisola Superiore and Savona, from the Passo del Pian di Grano on dirt tracks by the Pian del Bue and Monte Castellazzo to the stele of General Rampon, and back by Bric Colletta, the little shrine at the Passo del Crovaro and below Monte Tinè"
+    },
+    "liguria-anello-colla-di-creto": {
+      "name": "Monte Sella and Monte Alpe loop from Creto",
+      "slug": "creto-monte-sella-monte-alpe-loop",
+      "gloss": "a loop from the Colla di Creto in the hills behind Genoa on the Alta Via and the Pista Noci to Monte Mezzano, up over the Colle Carossino to Monte Sella and the picnic place by the Cappelletta dell’Assunta, and back over Monte Carossino and Monte Alpe"
+    },
+    "liguria-cappelletta-monte-gottero": {
+      "name": "Monte Gottero loop from the Passo della Cappelletta",
+      "slug": "passo-della-cappelletta-monte-gottero-loop",
+      "gloss": "a loop from the Passo della Cappelletta above Varese Ligure on the Alta Via over the Passo del Lupo into the beech woods, up the AV2 ridge to the grassy summit of Monte Gottero, down to the Foce dei Tre Confini with its old boundary stones, and back on the Alta Via round the north side of the mountain"
+    },
+    "liguria-cinque-terre-termine-cigoletta": {
+      "name": "Il Termine to the Cigoletta on the Cinque Terre ridge (path 598-3, AV5T)",
+      "slug": "il-termine-cigoletta-cinque-terre-ridge-path-598-3",
+      "gloss": "the high ridge path of the Cinque Terre (AV5T) from the Passo del Termine through chestnut and holm-oak woods, past the Foce di Drignana, to the Sella Malpertuso below the highest top of the Cinque Terre and on to the Cigoletta, and back the same way"
+    },
+    "liguria-san-romolo-monte-bignone": {
+      "name": "San Romolo to Monte Bignone above Sanremo",
+      "slug": "san-romolo-monte-bignone",
+      "gloss": "a woodland path from the village of San Romolo above Sanremo through chestnut, maritime pine and downy oak to the ridge of Monte Bignone, past the little church of the Madonna del Carmelo to the summit and its pre-Roman hillfort, and back the same way"
     }
   }
 }

@@ -944,8 +944,13 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3048 and 3046 with nine photo-held Liguria walks built with
+    // their route map as the picture (owner, 10 December 2026): Monte
+    // Carmo, Passo Fruia, Bric La Masca, the Lische of Prà, the Rampon
+    // stele, Creto, Monte Gottero, the Cinque Terre ridge and Monte
+    // Bignone.
+    expect(catalogue).toHaveLength(3048);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3046);
   });
 
   test('requires the artwork the public trail page needs',()=>{
