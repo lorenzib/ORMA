@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-coin-pont-de-peyra-bartino",
+  "distanceKm": 2.8,
+  "ascentM": 58,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1935
+    },
+    {
+      "km": 0.2,
+      "elev": 1948
+    },
+    {
+      "km": 0.4,
+      "elev": 1957
+    },
+    {
+      "km": 0.6,
+      "elev": 1961
+    },
+    {
+      "km": 0.9,
+      "elev": 1968
+    },
+    {
+      "km": 1.1,
+      "elev": 1978
+    },
+    {
+      "km": 1.3,
+      "elev": 1992
+    },
+    {
+      "km": 1.4,
+      "elev": 1994
+    },
+    {
+      "km": 1.5,
+      "elev": 1993
+    },
+    {
+      "km": 1.7,
+      "elev": 1979
+    },
+    {
+      "km": 1.9,
+      "elev": 1968
+    },
+    {
+      "km": 2.1,
+      "elev": 1961
+    },
+    {
+      "km": 2.3,
+      "elev": 1957
+    },
+    {
+      "km": 2.6,
+      "elev": 1948
+    },
+    {
+      "km": 2.8,
+      "elev": 1936
+    }
+  ]
+}

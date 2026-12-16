@@ -460,6 +460,16 @@
       "dogRules": [
         "stelvio-zones-a-b"
       ]
+    },
+    "isere-place-de-depot-de-bois-du-pas-de-l-ane-alpage-du-charmont-som": {
+      "dogRules": [
+        "saint-pierre-chartreuse-alpages-summer"
+      ]
+    },
+    "hautes-alpes-les-ollieux-col-de-la-coupa": {
+      "dogRules": [
+        "reallon-alpages-summer"
+      ]
     }
   },
   "checked": [
@@ -586,6 +596,42 @@
       "line": "This walk reaches the Lago di Tret (Felixer Weiher), where Senale-San Felice keeps dogs out of the lake and out of the marked zone around it from 1 June to 30 September. The rest of the year dogs may come, on a lead of at most 1.5 m.",
       "shutNote": "In {month} dogs are kept out of the marked zone at the Lago di Tret, which this walk crosses: they may come only from 1 October to 31 May.",
       "partNote": "In {month} check the date: dogs may come on this walk only from 1 October to 31 May, on a lead."
+    },
+    "saint-pierre-chartreuse-alpages-summer": {
+      "operator": "Commune de Saint-Pierre-de-Chartreuse, arrêté n° 23/2006 (dogs banned on the Chamechaude, Grand Som, Valombré-Malamille and Charmant Som alpages)",
+      "url": "https://www.saintpierredechartreuse.fr/uploads/2253/arrete-chiens-alpages-2006.pdf",
+      "accessedAt": "2026-12-15",
+      "allowed": {
+        "from": {
+          "day": 16,
+          "month": 10
+        },
+        "to": {
+          "day": 9,
+          "month": 6
+        }
+      },
+      "line": "This walk reaches the Charmant Som alpage, where Saint-Pierre-de-Chartreuse bans dogs from 10 June to 15 October while the herds graze. The rest of the year dogs may come.",
+      "shutNote": "In {month} dogs are banned on the Charmant Som alpage, which this walk reaches: they may come only from 16 October to 9 June.",
+      "partNote": "In {month} check the date: dogs may come on this walk only from 16 October to 9 June."
+    },
+    "reallon-alpages-summer": {
+      "operator": "Commune de Réallon, arrêté du maire n° AR P 202626 of 2 June 2026 (dogs banned on the commune's alpages)",
+      "url": "https://www.reallon.fr/sites/default/files/domaine/reallon_fr/documents/ar-p-202626-interdiction-chien-dalpage__1701546.pdf",
+      "accessedAt": "2026-12-15",
+      "allowed": {
+        "from": {
+          "day": 16,
+          "month": 10
+        },
+        "to": {
+          "day": 14,
+          "month": 6
+        }
+      },
+      "line": "This walk climbs into the Réallon alpages around La Gardette, where the commune bans dogs, even on a lead, during the grazing season from 15 June to 15 October. The rest of the year dogs may come.",
+      "shutNote": "In {month} dogs are banned, even on a lead, on the Réallon alpages this walk climbs into: they may come only from 16 October to 14 June.",
+      "partNote": "In {month} check the date: dogs may come on this walk only from 16 October to 14 June."
     }
   }
 }

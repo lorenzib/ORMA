@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-moulin-chateau-queyras",
+  "distanceKm": 3.9,
+  "ascentM": 433,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1397
+    },
+    {
+      "km": 0.3,
+      "elev": 1432
+    },
+    {
+      "km": 0.6,
+      "elev": 1481
+    },
+    {
+      "km": 0.9,
+      "elev": 1571
+    },
+    {
+      "km": 1.2,
+      "elev": 1659
+    },
+    {
+      "km": 1.5,
+      "elev": 1747
+    },
+    {
+      "km": 1.8,
+      "elev": 1779
+    },
+    {
+      "km": 2,
+      "elev": 1802
+    },
+    {
+      "km": 2.1,
+      "elev": 1789
+    },
+    {
+      "km": 2.4,
+      "elev": 1748
+    },
+    {
+      "km": 2.7,
+      "elev": 1680
+    },
+    {
+      "km": 3,
+      "elev": 1577
+    },
+    {
+      "km": 3.2,
+      "elev": 1495
+    },
+    {
+      "km": 3.5,
+      "elev": 1431
+    },
+    {
+      "km": 3.8,
+      "elev": 1379
+    },
+    {
+      "km": 3.9,
+      "elev": 1397
+    }
+  ]
+}

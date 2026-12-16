@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-place-de-depot-de-bois-du-pas-de-l-ane-alpage-du-charmont-som",
+  "distanceKm": 5.5,
+  "ascentM": 389,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1280
+    },
+    {
+      "km": 0.4,
+      "elev": 1347
+    },
+    {
+      "km": 0.8,
+      "elev": 1409
+    },
+    {
+      "km": 1.3,
+      "elev": 1489
+    },
+    {
+      "km": 1.7,
+      "elev": 1535
+    },
+    {
+      "km": 2.1,
+      "elev": 1584
+    },
+    {
+      "km": 2.5,
+      "elev": 1633
+    },
+    {
+      "km": 2.6,
+      "elev": 1661
+    },
+    {
+      "km": 2.8,
+      "elev": 1651
+    },
+    {
+      "km": 3.3,
+      "elev": 1611
+    },
+    {
+      "km": 3.7,
+      "elev": 1558
+    },
+    {
+      "km": 4.1,
+      "elev": 1499
+    },
+    {
+      "km": 4.5,
+      "elev": 1433
+    },
+    {
+      "km": 4.9,
+      "elev": 1363
+    },
+    {
+      "km": 5.3,
+      "elev": 1303
+    },
+    {
+      "km": 5.5,
+      "elev": 1280
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-saint-veran-draye-de-ville",
+  "distanceKm": 2.9,
+  "ascentM": 34,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2129
+    },
+    {
+      "km": 0.2,
+      "elev": 2120
+    },
+    {
+      "km": 0.4,
+      "elev": 2122
+    },
+    {
+      "km": 0.7,
+      "elev": 2136
+    },
+    {
+      "km": 0.9,
+      "elev": 2135
+    },
+    {
+      "km": 1,
+      "elev": 2144
+    },
+    {
+      "km": 1.1,
+      "elev": 2131
+    },
+    {
+      "km": 1.3,
+      "elev": 2124
+    },
+    {
+      "km": 1.4,
+      "elev": 2117
+    },
+    {
+      "km": 1.5,
+      "elev": 2120
+    },
+    {
+      "km": 1.7,
+      "elev": 2132
+    },
+    {
+      "km": 1.9,
+      "elev": 2140
+    },
+    {
+      "km": 2.2,
+      "elev": 2132
+    },
+    {
+      "km": 2.4,
+      "elev": 2127
+    },
+    {
+      "km": 2.6,
+      "elev": 2119
+    },
+    {
+      "km": 2.8,
+      "elev": 2130
+    },
+    {
+      "km": 2.9,
+      "elev": 2129
+    }
+  ]
+}
