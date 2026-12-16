@@ -3206,10 +3206,25 @@
       "noSunShare": 0.3,
       "points": 20
     },
+    "geotrek-19266": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 10
+    },
     "geotrek-19595": {
       "hours": 4.9,
       "noSunShare": 0,
       "points": 17
+    },
+    "geotrek-19703": {
+      "hours": 2.4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "geotrek-19711": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
     },
     "geotrek-19728": {
       "hours": 5,
@@ -3219,6 +3234,11 @@
     "geotrek-19741": {
       "hours": 4.7,
       "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-19790": {
+      "hours": 3.7,
+      "noSunShare": 0.05,
       "points": 20
     },
     "geotrek-19889": {
@@ -3234,6 +3254,11 @@
     "geotrek-20039": {
       "hours": 5.4,
       "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-20063": {
+      "hours": 1.4,
+      "noSunShare": 0.35,
       "points": 20
     },
     "geotrek-20172": {
@@ -3256,10 +3281,40 @@
       "noSunShare": 0,
       "points": 20
     },
+    "geotrek-43452": {
+      "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-43559": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "geotrek-45499": {
+      "hours": 2.7,
+      "noSunShare": 0.29,
+      "points": 14
+    },
+    "geotrek-45961": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "geotrek-61193": {
+      "hours": 4.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "geotrek-66760": {
       "hours": 4.9,
       "noSunShare": 0,
       "points": 18
+    },
+    "geotrek-67656": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 11
     },
     "geotrek-937542": {
       "hours": 1.7,
@@ -3808,6 +3863,11 @@
     },
     "hautesalpes-17550": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautesalpes-17677": {
+      "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },

@@ -951,6 +951,8 @@
     ['La Bérarde', 44.9327, 6.2921, 'Oisans', 'frenchalps', 'isere'],
     ['Vaujany', 45.1576, 6.0784, 'Oisans', 'frenchalps', 'isere'],
     ['La Chapelle-en-Vercors', 44.9682, 5.4161, 'Vercors', 'frenchalps', 'drome'],
+    // holds-mixed-1 (Nominatim, 16 Dec 2026): Crest, below the Vercors on the Drôme, 40 km from La Chapelle.
+    ['Crest', 44.7283, 5.0237, 'Vallée de la Drôme', 'frenchalps', 'drome'],
     ['La Grave', 45.0455, 6.3067, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Le Monêtier-les-Bains', 44.9761, 6.5099, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Briançon', 44.8984, 6.6436, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
@@ -970,6 +972,8 @@
     ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // holds-mixed-1 (Nominatim, 16 Dec 2026): Réallon for the Pissarotte walk (it fell through to Orcières, over the ridge).
+    ['Réallon', 44.6162, 6.3564, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     // Communes of the second Hautes-Alpes batch (Nominatim, 28 Nov 2026); Vallouise-Pelvoux is the village, not the commune centroid.
     ['Rambaud', 44.5455, 6.1330, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['La Bâtie-Vieille', 44.5541, 6.1621, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],

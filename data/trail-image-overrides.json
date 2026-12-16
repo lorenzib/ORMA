@@ -10048,6 +10048,21 @@
       }
     },
     {
+      "id": "geotrek-19266",
+      "approvedReviewId": "orma-route-map-geotrek-19266",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19266-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19266-route-map.jpg",
+        "imageAlt": "Route map of Pissarotte waterfall from Les Gourniers: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "geotrek-19595",
       "approvedReviewId": "orma-route-map-geotrek-19595",
       "approvedAt": "2026-12-15T18:00:00.000Z",
@@ -10055,6 +10070,36 @@
         "imageIcon": "images/trails/geotrek-19595-route-map.jpg",
         "heroImage": "images/trails/geotrek-19595-route-map.jpg",
         "imageAlt": "Route map of Along the Clarée from Le Rosier to the Pont de la Draye: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19703",
+      "approvedReviewId": "orma-route-map-geotrek-19703",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19703-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19703-route-map.jpg",
+        "imageAlt": "Route map of Le Mélézin from the Centre Montagne, Villard-Saint-Pancrace: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19711",
+      "approvedReviewId": "orma-route-map-geotrek-19711",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19711-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19711-route-map.jpg",
+        "imageAlt": "Route map of Canal de la Cime loop from Puy-Chalvin: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -10085,6 +10130,21 @@
         "imageIcon": "images/trails/geotrek-19741-route-map.jpg",
         "heroImage": "images/trails/geotrek-19741-route-map.jpg",
         "imageAlt": "Route map of Col des Ourdeis from the Chalets de l’Izoard: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-19790",
+      "approvedReviewId": "orma-route-map-geotrek-19790",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-19790-route-map.jpg",
+        "heroImage": "images/trails/geotrek-19790-route-map.jpg",
+        "imageAlt": "Route map of Chalets du Vallon loop from La Vachette: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -10130,6 +10190,21 @@
         "imageIcon": "images/trails/geotrek-20039-route-map.jpg",
         "heroImage": "images/trails/geotrek-20039-route-map.jpg",
         "imageAlt": "Route map of Col de Chabaud from Le Bourget, Cervières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-20063",
+      "approvedReviewId": "orma-route-map-geotrek-20063",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-20063-route-map.jpg",
+        "heroImage": "images/trails/geotrek-20063-route-map.jpg",
+        "imageAlt": "Route map of Remarkable larch of Bramousse from the hamlet of Bramousse: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -10198,6 +10273,81 @@
       }
     },
     {
+      "id": "geotrek-43452",
+      "approvedReviewId": "orma-route-map-geotrek-43452",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-43452-route-map.jpg",
+        "heroImage": "images/trails/geotrek-43452-route-map.jpg",
+        "imageAlt": "Route map of Tour du Lac du Lou from the Plan d’eau des Bruyères: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-43559",
+      "approvedReviewId": "orma-route-map-geotrek-43559",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-43559-route-map.jpg",
+        "heroImage": "images/trails/geotrek-43559-route-map.jpg",
+        "imageAlt": "Route map of Sentier Nature et Souvenirs from Tioulévé, Montsapey: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-45499",
+      "approvedReviewId": "orma-route-map-geotrek-45499",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-45499-route-map.jpg",
+        "heroImage": "images/trails/geotrek-45499-route-map.jpg",
+        "imageAlt": "Route map of Sentier des essences forestières from Pied Frais: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-45961",
+      "approvedReviewId": "orma-route-map-geotrek-45961",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-45961-route-map.jpg",
+        "heroImage": "images/trails/geotrek-45961-route-map.jpg",
+        "imageAlt": "Route map of Les Roches loop above Crest: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-61193",
+      "approvedReviewId": "orma-route-map-geotrek-61193",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-61193-route-map.jpg",
+        "heroImage": "images/trails/geotrek-61193-route-map.jpg",
+        "imageAlt": "Route map of Hauteville from Notre-Dame-du-Pré: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "geotrek-66760",
       "approvedReviewId": "orma-route-map-geotrek-66760",
       "approvedAt": "2026-12-15T18:00:00.000Z",
@@ -10205,6 +10355,21 @@
         "imageIcon": "images/trails/geotrek-66760-route-map.jpg",
         "heroImage": "images/trails/geotrek-66760-route-map.jpg",
         "imageAlt": "Route map of Boucle de Ronchat in the Nâves valley: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-67656",
+      "approvedReviewId": "orma-route-map-geotrek-67656",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-67656-route-map.jpg",
+        "heroImage": "images/trails/geotrek-67656-route-map.jpg",
+        "imageAlt": "Route map of La Puceronne loop from Pussy: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -11925,6 +12090,21 @@
         "imageIcon": "images/trails/hautesalpes-17550-route-map.jpg",
         "heroImage": "images/trails/hautesalpes-17550-route-map.jpg",
         "imageAlt": "Route map of Crête de Chabre loop from the Col de la Crousette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautesalpes-17677",
+      "approvedReviewId": "orma-route-map-hautesalpes-17677",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesalpes-17677-route-map.jpg",
+        "heroImage": "images/trails/hautesalpes-17677-route-map.jpg",
+        "imageAlt": "Route map of Chemin de la Durance from Châteauroux-les-Alpes: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

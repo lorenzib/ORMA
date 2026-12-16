@@ -24121,6 +24121,102 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "hautesalpes-17677": {
+      "url": "https://www.alpesrando.net/trek/17677",
+      "publisher": "Communauté de communes Serre-Ponçon",
+      "name": "Chemin de la Durance",
+      "quote": "Départ : Ancienne gare SNCF, Châteauroux-les-Alpes · Aller-retour · Distance : 5,6 km · Dénivelé positif : 137 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-19266": {
+      "url": "https://www.alpesrando.net/trek/19266",
+      "publisher": "Parc national des Écrins",
+      "name": "La cascade de la Pissarotte",
+      "quote": "Départ : Les Gourniers, Réallon · Boucle · Distance : 2 km · Dénivelé positif : 99 m · Durée : 1 h 30 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-20063": {
+      "url": "https://www.alpesrando.net/trek/20063",
+      "publisher": "Parc naturel régional du Queyras",
+      "name": "GUILLESTRE – Mélèze remarquable de Bramousse",
+      "quote": "Départ : Hameau de Bramousse, Guillestre · Boucle · Distance : 8,9 km · Dénivelé positif : 619 m · Durée : 3 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-19790": {
+      "url": "https://www.alpesrando.net/trek/19790",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Les Chalets du Vallon",
+      "quote": "Départ : La Vachette · Distance : 5,3 km · Dénivelé positif : 445 m · Durée : 3 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-19711": {
+      "url": "https://www.alpesrando.net/trek/19711",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Boucle du Canal de la Cime",
+      "quote": "Départ : Puy-Chalvin · Boucle · Distance : 6,6 km · Dénivelé positif : 294 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-19703": {
+      "url": "https://www.alpesrando.net/trek/19703",
+      "publisher": "Office de Tourisme des Hautes Vallées",
+      "name": "Le Mélézin depuis le Centre Montagne",
+      "quote": "Départ : Parking du Centre Montagne · Aller-retour · Distance : 7,9 km · Dénivelé positif : 600 m · Durée : 4 h · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-45961": {
+      "url": "https://rando.parc-du-vercors.fr/trek/45961",
+      "publisher": "Communauté de communes du Val de Drôme",
+      "name": "Les Roches",
+      "quote": "Départ : Crest · Boucle · Distance : 4,5 km · Dénivelé positif : 188 m · Durée : 1 h 45 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-45499": {
+      "url": "https://rando.parc-du-vercors.fr/trek/45499",
+      "publisher": "Parc naturel régional du Vercors",
+      "name": "Le sentier des essences forestières (Pied Frais)",
+      "quote": "Départ : La Rivière – Parking de Pied Frais · Boucle · Distance : 3 km · Dénivelé positif : 146 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-67656": {
+      "url": "https://rando.vanoise.com/trek/67656",
+      "publisher": "Assemblée du Pays Tarentaise Vanoise",
+      "name": "La Puceronne (B4)",
+      "quote": "Départ : Pussy, centre du village · Boucle · Distance : 2,5 km · Dénivelé positif : 134 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-61193": {
+      "url": "https://rando.vanoise.com/trek/61193",
+      "publisher": "Assemblée du Pays Tarentaise Vanoise",
+      "name": "Notre-Dame-du-Pré / Hauteville",
+      "quote": "Départ : Parking sous l’église, Notre-Dame-du-Pré · Aller-retour · Distance : 4,6 km · Dénivelé positif : 214 m · Durée : 2 h 30 · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-43452": {
+      "url": "https://rando.vanoise.com/trek/43452",
+      "publisher": "Parc national de la Vanoise",
+      "name": "Tour du Lac du Lou : échappée belle en famille",
+      "quote": "Départ : Parking du Plan d’eau des Bruyères · Boucle · Distance : 6,8 km · Dénivelé positif : 320 m · Durée : 3 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-43559": {
+      "url": "https://rando.vanoise.com/trek/43559",
+      "publisher": "Rando Vanoise’s Maurienne partner (structure “MT”)",
+      "name": "Sentier Nature et Souvenirs de Montsapey : immersion dans la vie d’autrefois",
+      "quote": "Départ : Tioulévé · Boucle · Distance : 2,5 km · Dénivelé positif : 133 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-67656",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.46,
+    "ascentM": 134,
+    "highestPointM": 870,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 45.550606,
+    "lng": 6.455787,
+    "label": "The car park after the bridge over the Pussy torrent, Pussy (La Léchère), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5524365,
+      "lng": 6.4534626,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5523677,
+      "lng": 6.4527337,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5476548,
+      "lng": 6.4553556,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About a third of the loop is on village and hamlet lanes in Pussy, La Croix and Les Pierres, with a few metres of the D213A by the bridge: keep your dog on a lead there.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Puceronne loop from Pussy": "Anello della Puceronne da Pussy",
+    "The car park after the bridge over the Pussy torrent, Pussy (La Léchère), the published start": "Il parcheggio dopo il ponte sul torrente di Pussy, Pussy (La Léchère), la partenza ufficiale",
+    "About a third of the loop is on village and hamlet lanes in Pussy, La Croix and Les Pierres, with a few metres of the D213A by the bridge: keep your dog on a lead there.": "Circa un terzo dell’anello è su stradine di paese e di frazione a Pussy, La Croix e Les Pierres, con pochi metri della D213A vicino al ponte: lì tieni il cane al guinzaglio.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.": "D’estate sui pascoli ci sono mucche: tieni il cane al guinzaglio corto vicino alle mandrie, aggirale con calma e richiudi i cancelli."
+  }
+}

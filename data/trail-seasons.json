@@ -9571,6 +9571,18 @@
         "highPoint": 2000
       }
     },
+    "geotrek-19266": {
+      "highPoint": 1580,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1580
+      }
+    },
     "geotrek-19595": {
       "highPoint": 1407,
       "snow": {
@@ -9581,6 +9593,36 @@
         ],
         "likelihood": "possible",
         "highPoint": 1407
+      }
+    },
+    "geotrek-19703": {
+      "highPoint": 1872,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1872
+      }
+    },
+    "geotrek-19711": {
+      "highPoint": 1914,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1914
       }
     },
     "geotrek-19728": {
@@ -9609,6 +9651,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2417
+      }
+    },
+    "geotrek-19790": {
+      "highPoint": 1839,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1839
       }
     },
     "geotrek-19889": {
@@ -9651,6 +9708,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2217
+      }
+    },
+    "geotrek-20063": {
+      "highPoint": 1989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1989
       }
     },
     "geotrek-20172": {
@@ -9708,6 +9780,70 @@
         "highPoint": 891
       }
     },
+    "geotrek-43452": {
+      "highPoint": 2069,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2069
+      }
+    },
+    "geotrek-43559": {
+      "highPoint": 1463,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1463
+      }
+    },
+    "geotrek-45499": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
+      }
+    },
+    "geotrek-45961": {
+      "highPoint": 402,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 402
+      }
+    },
+    "geotrek-61193": {
+      "highPoint": 1335,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1335
+      }
+    },
     "geotrek-66760": {
       "highPoint": 1206,
       "snow": {
@@ -9718,6 +9854,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1206
+      }
+    },
+    "geotrek-67656": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
       }
     },
     "geotrek-937542": {
@@ -11392,6 +11540,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1295
+      }
+    },
+    "hautesalpes-17677": {
+      "highPoint": 934,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 934
       }
     },
     "hautesalpes-17926": {
