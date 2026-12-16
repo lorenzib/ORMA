@@ -8218,6 +8218,54 @@
         }
       }
     },
+    "geotrek-44142": {
+      "highPoint": 910,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 910
+      }
+    },
+    "geotrek-58113": {
+      "highPoint": 1571,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1571
+      }
+    },
+    "geotrek-62226": {
+      "highPoint": 786,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 786
+      }
+    },
+    "geotrek-66877": {
+      "highPoint": 1425,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1425
+      }
+    },
     "gionghi-baita-belem-belvedere": {
       "highPoint": 1446,
       "snow": {
@@ -8808,6 +8856,102 @@
         "highPoint": 863
       }
     },
+    "hauteprovence-240749": {
+      "highPoint": 1715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1715
+      }
+    },
+    "hauteprovence-328200": {
+      "highPoint": 2534,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2534
+      }
+    },
+    "hauteprovence-328270": {
+      "highPoint": 1745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1745
+      }
+    },
+    "hauteprovence-328424": {
+      "highPoint": 1337,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1337
+      }
+    },
+    "hauteprovence-328614": {
+      "highPoint": 1344,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1344
+      }
+    },
+    "hauteprovence-328880": {
+      "highPoint": 1588,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1588
+      }
+    },
+    "hauteprovence-329119": {
+      "highPoint": 2248,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2248
+      }
+    },
     "hautes-alpes-balcons-de-rambaud": {
       "highPoint": 994,
       "snow": {
@@ -9029,6 +9173,59 @@
         ],
         "likelihood": "possible",
         "highPoint": 1099
+      }
+    },
+    "hautesavoie-1033": {
+      "highPoint": 639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 639
+      }
+    },
+    "hautesavoie-1111": {
+      "highPoint": 1627,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1627
+      }
+    },
+    "hautesavoie-1196": {
+      "highPoint": 1368,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1368
+      }
+    },
+    "hautesavoie-1309": {
+      "highPoint": 1922,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1922
       }
     },
     "heidiland-sargans-mels-wine-route": {
@@ -17708,6 +17905,89 @@
         }
       }
     },
+    "marittime-147596": {
+      "highPoint": 1727,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1727
+      }
+    },
+    "marittime-147598": {
+      "highPoint": 1284,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1284
+      }
+    },
+    "marittime-148425": {
+      "highPoint": 1996,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1996
+      }
+    },
+    "marittime-154534": {
+      "highPoint": 1434,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1434
+      }
+    },
+    "marittime-170022": {
+      "highPoint": 2457,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2457
+      }
+    },
+    "marittime-177107": {
+      "highPoint": 1719,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1719
+      }
+    },
     "marmolada-davare-col-de-le-casiere": {
       "highPoint": 1866,
       "recommended": {
@@ -18197,6 +18477,21 @@
         ],
         "likelihood": "likely",
         "highPoint": 2289
+      }
+    },
+    "mm-91036": {
+      "highPoint": 1974,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1974
       }
     },
     "moena-sat-e519-passo-carezza": {

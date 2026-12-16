@@ -21145,6 +21145,182 @@
       "quote": "Strecke 6,6 km · Dauer 1:57 h · Aufstieg 254 hm · Abstieg 254 hm · Höchster Punkt 1.055 m · Tiefster Punkt 811 m · „Wunderschöner Winterwanderung zum Wildgehege“",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "geotrek-62226": {
+      "url": "https://rando.vanoise.com/trek/62226",
+      "publisher": "Assemblée du Pays Tarentaise Vanoise",
+      "name": "Chemin de la Pérouse",
+      "quote": "Départ : Parking près de l’ancienne école, Saint Marcel · Aller-retour · Distance : 2,6 km · Dénivelé positif : 144 m · Durée : 1 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-66877": {
+      "url": "https://rando.vanoise.com/trek/66877",
+      "publisher": "Assemblée du Pays Tarentaise Vanoise",
+      "name": "L’Avancheraine (B19)",
+      "quote": "Départ : Accrobranche, Station de Valmorel · Boucle · Distance : 11,7 km · Dénivelé positif : 573 m · Durée : 4 h 30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-58113": {
+      "url": "https://rando.vanoise.com/trek/58113",
+      "publisher": "Parc national de la Vanoise",
+      "name": "Sentier du pèlerin : à la découverte du patrimoine religieux montagnard",
+      "quote": "Départ : Le sanctuaire Notre-Dame de la Vie · Boucle · Distance : 4,3 km · Dénivelé positif : 117 m · Durée : 2 h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "geotrek-44142": {
+      "url": "https://rando.parc-du-vercors.fr/trek/44142",
+      "publisher": "Parc naturel régional du Vercors",
+      "name": "Le chemin des écoliers",
+      "quote": "Départ : Saint-Julien-en-Vercors · Aller-retour · Distance : 1,8 km · Dénivelé positif : 23 m · Durée : 1 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hautesavoie-1111": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1111",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Chalets de Varan par le plateau d’Assy",
+      "quote": "Départ : Parking de la via ferrata Curalla · Aller-retour · Distance : 5,6 km · Dénivelé positif : 567 m · Durée : 3 h · Difficulté : Intermédiaire · Animaux acceptés",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hautesavoie-1196": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1196",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Lac des Evettes",
+      "quote": "Départ : Parking Les Grabilles, Praz-sur-Arly · Boucle · Distance : 4 km · Dénivelé positif : 202 m · Durée : 1 h 45 · Difficulté : Facile · Animaux acceptés",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hautesavoie-1309": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1309",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Pic de Marcelly",
+      "quote": "Départ : Praz-de-Lys · Aller-retour · Distance : 7,95 km · Dénivelé positif : 602 m · Durée : 3 h 30 · Difficulté : Intermédiaire · Animaux acceptés · Présence probable de chien de protection",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hautesavoie-1033": {
+      "url": "https://rando.nature-haute-savoie.fr/trek/1033",
+      "publisher": "Asters, Conservatoire d’espaces naturels de Haute-Savoie (CEN 74)",
+      "name": "Solide comme un Roc de Chère",
+      "quote": "Départ : Parking du golf d’Echarvines · Boucle · Distance : 2,4 km · Dénivelé positif : 107 m · Durée : 45 min · Difficulté : Facile · Animaux acceptés",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-328270": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328270",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Vasques de la Lance",
+      "quote": "Départ : Parking du Pont de la Serre, Colmars-les-Alpes · Aller-retour · Distance : 3,9 km · Dénivelé positif : 86 m · Durée : 1 h 15 · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-328614": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328614",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Cascade de la Lance",
+      "quote": "Départ : Office de Tourisme, Colmars-les-Alpes · Aller-retour · Distance : 2,7 km · Dénivelé positif : 74 m · Durée : 1 h · Difficulté : Très facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-328880": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328880",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Circuit de la Pinatelle",
+      "quote": "Départ : Village, Saint-Pons · Boucle · Distance : 5,2 km · Dénivelé positif : 357 m · Durée : 1 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-240749": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/240749",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Croix du Puy",
+      "quote": "Départ : Parking de l’église, Villars-Colmars · Boucle · Distance : 6,3 km · Dénivelé positif : 407 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-328200": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328200",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Lac Verdet",
+      "quote": "Départ : En bordure de la route du col de Restefond, Jausiers · Aller-retour · Distance : 3,7 km · Dénivelé positif : 104 m · Durée : 2 h 30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-329119": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/329119",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Le lac (itinéraire moyen)",
+      "quote": "Départ : Front des pistes, Pra Loup 1600, Uvernet-Fours · Aller-retour · Distance : 9,1 km · Dénivelé positif : 611 m · Durée : 4 h 30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "hauteprovence-328424": {
+      "url": "https://www.rando-alpes-haute-provence.fr/trek/328424",
+      "publisher": "Conseil départemental des Alpes-de-Haute-Provence",
+      "name": "Sentier de Guillem Maurin",
+      "quote": "Départ : Départ de la piste DFCI, Faucon-de-Barcelonnette · Boucle · Distance : 4,4 km · Dénivelé positif : 131 m · Durée : 1 h 15 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "mm-91036": {
+      "url": "https://destination.marittimemercantour.eu/trek/91036",
+      "publisher": "Parc national du Mercantour",
+      "name": "Le hameau de la Colle",
+      "quote": "Départ : Col de l’Espaul à Valberg (Commune de Péone) · Journée : boucle · Distance : 5,3 km · Dénivelé positif : 252 m · Durée : 3 h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-147596": {
+      "url": "https://destination.marittimemercantour.eu/trek/147596",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Il Colle dell’Arpione",
+      "quote": "Partenza: Desertetto (1085 m) · Arrivo: Colle dell’Arpione (1721 m) · Andata e ritorno · 4,7 km a senso unico · Dislivello positivo 648 m · Durata 2 h 10 (salita) · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-147598": {
+      "url": "https://destination.marittimemercantour.eu/trek/147598",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Lo Viol di Tàit",
+      "quote": "Partenza: Sant’Anna di Valdieri (969 m) · Anello · 3,5 km · Dislivello positivo 315 m · Durata 1 h 25 · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-148425": {
+      "url": "https://destination.marittimemercantour.eu/trek/148425",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Il Lagarot di Lourousa",
+      "quote": "Partenza: Terme di Valdieri (1353 m) · Arrivo: Lagarot di Lourousa (1971 m) · Andata e ritorno · 5 km a senso unico · Dislivello positivo 650 m · Durata 2 h 05 (salita) · Difficoltà: Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-154534": {
+      "url": "https://destination.marittimemercantour.eu/trek/154534",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "L’anello del Pis del Pesio",
+      "quote": "Partenza: Pian delle Gorre (1032 m) · Anello · 7,8 km · Dislivello positivo 569 m · Durata 3 h · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-177107": {
+      "url": "https://destination.marittimemercantour.eu/trek/177107",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "L’anello del Monte Armetta",
+      "quote": "Partenza: Rifugio Pian dell’Arma (1339 m) · Anello · 7,3 km · Dislivello positivo 447 m · Durata 2 h 45 · Difficoltà: Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "marittime-170022": {
+      "url": "https://destination.marittimemercantour.eu/trek/170022",
+      "publisher": "Ente di gestione delle Aree protette delle Alpi Marittime",
+      "name": "Il Rifugio Remondino",
+      "quote": "Partenza: Pian della Casa del Re (1735 m) · Arrivo: Rifugio Remondino (2464 m) · Andata e ritorno · 3,3 km a senso unico · Dislivello positivo 705 m · Durata 2 h 20 (salita) · Difficoltà: Media",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }

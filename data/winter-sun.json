@@ -2716,6 +2716,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "geotrek-44142": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "geotrek-58113": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "geotrek-62226": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "geotrek-66877": {
+      "hours": 3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "gionghi-baita-belem-belvedere": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -2891,6 +2911,41 @@
       "noSunShare": 0,
       "points": 10
     },
+    "hauteprovence-240749": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hauteprovence-328200": {
+      "hours": 3,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "hauteprovence-328270": {
+      "hours": 0.1,
+      "noSunShare": 0.76,
+      "points": 17
+    },
+    "hauteprovence-328424": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "hauteprovence-328614": {
+      "hours": 3.2,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "hauteprovence-328880": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hauteprovence-329119": {
+      "hours": 4.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "hautes-alpes-balcons-de-rambaud": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -2963,6 +3018,26 @@
     },
     "hautes-alpes-tour-du-bois": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautesavoie-1033": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "hautesavoie-1111": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautesavoie-1196": {
+      "hours": 3.1,
+      "noSunShare": 0.17,
+      "points": 18
+    },
+    "hautesavoie-1309": {
+      "hours": 6.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -6411,6 +6486,36 @@
       "noSunShare": 0,
       "points": 20
     },
+    "marittime-147596": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "marittime-147598": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "marittime-148425": {
+      "hours": 1.5,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "marittime-154534": {
+      "hours": 0.6,
+      "noSunShare": 0.45,
+      "points": 20
+    },
+    "marittime-170022": {
+      "hours": 2.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "marittime-177107": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "marmolada-davare-col-de-le-casiere": {
       "hours": 2.6,
       "noSunShare": 0.2,
@@ -6534,6 +6639,11 @@
     "misurina-cai-115-rifugio-fonda-savio": {
       "hours": 3.1,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "mm-91036": {
+      "hours": 7.6,
+      "noSunShare": 0,
       "points": 20
     },
     "moena-sat-e519-passo-carezza": {

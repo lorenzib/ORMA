@@ -222,6 +222,7 @@
     ['Tignes', 45.4685, 6.9060, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Courchevel', 45.4154, 6.6340, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['La Plagne', 45.5073, 6.6765, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
+    ['Saint-Marcel', 45.5125, 6.5674, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Méribel', 45.3966, 6.5654, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Pralognan-la-Vanoise', 45.3810, 6.7220, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Modane / Maurienne', 45.2016, 6.6580, 'Maurienne', 'savoy', 'savoie'],
@@ -841,6 +842,7 @@
     ['Vinadio', 44.3070, 7.1760, 'Valle Stura', 'piedmont', 'cuneo'],
     ['Terme di Valdieri', 44.2080, 7.2700, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Valdieri', 44.2780, 7.3910, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
+    ['Sant\'Anna di Valdieri', 44.2442, 7.3219, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Entracque', 44.2400, 7.3980, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     // Valle Vermenagna (Limone, Vernante, Roccavione) and Valle Pesio, east of
     // the Gesso; Garessio in the Val Tanaro (Monte Galero).
@@ -850,6 +852,7 @@
     ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
+    ['Caprauna', 44.1189, 7.9503, 'Val Tanaro', 'piedmont', 'cuneo'],
     ['Santo Stefano Roero', 44.7901, 7.9388, 'Roero', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
@@ -947,6 +950,7 @@
     ['La Bérarde', 44.9327, 6.2921, 'Oisans', 'frenchalps', 'isere'],
     ['Vaujany', 45.1576, 6.0784, 'Oisans', 'frenchalps', 'isere'],
     ['La Chapelle-en-Vercors', 44.9682, 5.4161, 'Vercors', 'frenchalps', 'drome'],
+    ['Saint-Julien-en-Vercors', 45.0502, 5.4494, 'Vercors', 'frenchalps', 'drome'],
     ['La Grave', 45.0455, 6.3067, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Le Monêtier-les-Bains', 44.9761, 6.5099, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Briançon', 44.8984, 6.6436, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
@@ -980,6 +984,7 @@
     ['Pra-Loup / Uvernet-Fours', 44.3607, 6.6250, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Larche', 44.4512, 6.8463, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Allos', 44.2409, 6.6289, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
+    ['Colmars-les-Alpes', 44.1814, 6.6270, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Saint-Étienne-de-Tinée', 44.2564, 6.9249, 'Tinée', 'frenchalps', 'alpes-maritimes'],
     ['Isola', 44.1861, 7.0520, 'Tinée', 'frenchalps', 'alpes-maritimes'],
     ['Saint-Sauveur-sur-Tinée', 44.0833, 7.1047, 'Tinée', 'frenchalps', 'alpes-maritimes'],

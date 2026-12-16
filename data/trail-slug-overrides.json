@@ -12748,6 +12748,116 @@
       "name": "Winter walk from Niederau past Foisching to Little Canada and back",
       "slug": "winter-walk-niederau-foisching",
       "gloss": "a winter there-and-back from Niederau in the Wildschönau along the Pesendorfbach and up the forest road past the Foisching snack inn and a large red-deer enclosure to “Little Canada”, a log cabin in a forest clearing, with views over Niederau and the front Wildschönau"
+    },
+    "geotrek-62226": {
+      "name": "Chemin de la Pérouse from Saint-Marcel",
+      "slug": "chemin-de-la-perouse-from-saint-marcel",
+      "gloss": "a short climb on a stony farm track and a woodland path from the village of Saint-Marcel to the cup-marked stone of La Pérouse, and back"
+    },
+    "geotrek-66877": {
+      "name": "L’Avancheraine loop from Valmorel",
+      "slug": "l-avancheraine-loop-from-valmorel",
+      "gloss": "a long loop from Valmorel through forest and flowery meadows to Plan Parc, down to the hamlet of Fey-Dessus and back up through the old villages of Les Avanchers"
+    },
+    "geotrek-58113": {
+      "name": "Sentier du pèlerin from Notre-Dame de la Vie",
+      "slug": "sentier-du-pelerin-from-notre-dame-de-la-vie",
+      "gloss": "a gentle loop in the Belleville valley from the Notre-Dame de la Vie sanctuary through the hamlet of Saint-Marcel and up the meadows to the Sainte-Anne oratory and the Sainte-Agathe chapel at Les Granges"
+    },
+    "geotrek-44142": {
+      "name": "Chemin des écoliers from Saint-Julien-en-Vercors",
+      "slug": "chemin-des-ecoliers-from-saint-julien-en-vercors",
+      "gloss": "a short, level walk from the village of Saint-Julien-en-Vercors along the old school path between dry-stone walls and hedges, past the art works of Causes aux Balcons, and back"
+    },
+    "hautesavoie-1111": {
+      "name": "Chalets de Varan from the Plateau d’Assy",
+      "slug": "chalets-de-varan-from-the-plateau-d-assy",
+      "gloss": "a steady climb from the Plateau d’Assy on a forest road and a mountain path through the Pennys state forest to the Curalla and Varan chalets below the Aiguille de Varan, with the Mont Blanc in view, and back"
+    },
+    "hautesavoie-1196": {
+      "name": "Lac des Evettes from Les Grabilles, Praz-sur-Arly",
+      "slug": "lac-des-evettes-from-les-grabilles-praz-sur-arly",
+      "gloss": "a family loop from Praz-sur-Arly down a woodland path by Le Riant to the little Evettes lake, with a view of the Aravis and the Mont Charvin, back on a wide forest track past a petrifying waterfall"
+    },
+    "hautesavoie-1309": {
+      "name": "Pic de Marcelly from Praz-de-Lys",
+      "slug": "pic-de-marcelly-from-praz-de-lys",
+      "gloss": "a climb from Praz-de-Lys past the Lac de Roy and the Roy chalet, up a scree slope and along the crest to the summit cross of the Pic de Marcelly above the Giffre valley, and back"
+    },
+    "hautesavoie-1033": {
+      "name": "Roc de Chère loop from Echarvines",
+      "slug": "roc-de-chere-loop-from-echarvines",
+      "gloss": "a short loop from Echarvines into the Roc de Chère nature reserve above Lake Annecy, to the crest viewpoint over the Petit Lac and the Tournette and down by the Patte d’Oie, back along the golf course"
+    },
+    "hauteprovence-328270": {
+      "name": "Vasques de la Lance from the Pont de la Serre",
+      "slug": "vasques-de-la-lance-from-the-pont-de-la-serre",
+      "gloss": "a short, easy walk from the Pont de la Serre above Colmars on a forest track and a path through larches along the Lance torrent to the rock pools and little falls it has carved, and back"
+    },
+    "hauteprovence-328614": {
+      "name": "Cascade de la Lance from Colmars-les-Alpes",
+      "slug": "cascade-de-la-lance-from-colmars-les-alpes",
+      "gloss": "a short walk from the fortified village of Colmars-les-Alpes up the Lance ravine on a track and a path to its waterfall, and back"
+    },
+    "hauteprovence-328880": {
+      "name": "Circuit de la Pinatelle from Saint-Pons",
+      "slug": "circuit-de-la-pinatelle-from-saint-pons",
+      "gloss": "a loop from the village of Saint-Pons above Barcelonnette up through the Riou-Bourdoux forest to the Crête des Cognetons, back down beside a stream on a path and a forest track"
+    },
+    "hauteprovence-240749": {
+      "name": "Croix du Puy loop from Villars-Colmars",
+      "slug": "croix-du-puy-loop-from-villars-colmars",
+      "gloss": "a forest loop from Villars-Colmars up through the Bois du Puy to the meadow and cross of the Croix du Puy above the upper Verdon, down a drier slope of black marl"
+    },
+    "hauteprovence-328200": {
+      "name": "Lac Verdet from the Restefond road",
+      "slug": "lac-verdet-from-the-restefond-road",
+      "gloss": "a high, gentle walk from the Bonette–Restefond road along a level old military track across a cirque, then up through the pastures to the little Lac Verdet at 2,500 m, and back"
+    },
+    "hauteprovence-329119": {
+      "name": "Lac de Costebelle from Pra Loup 1600",
+      "slug": "lac-de-costebelle-from-pra-loup-1600",
+      "gloss": "a climb without lifts from the foot of the Pra Loup 1600 slopes through the forest and up a track and a path past the shepherd’s hut to the Costebelle lake at 2,250 m, and back"
+    },
+    "hauteprovence-328424": {
+      "name": "Sentier de Guillem Maurin from Faucon-de-Barcelonnette",
+      "slug": "sentier-de-guillem-maurin-from-faucon-de-barcelonnette",
+      "gloss": "a gentle loop in the Ubaye valley on a fire track and the old balcony mule path between Faucon and Jausiers, back by the lanes of Les Sanières and L’Argile"
+    },
+    "mm-91036": {
+      "name": "Hamlet of La Colle from the Col de l’Espaul, Valberg",
+      "slug": "hamlet-of-la-colle-from-the-col-de-l-espaul-valberg",
+      "gloss": "a loop from the Col de l’Espaul above Valberg on a dirt track to the old hamlet of La Colle, up a wide path across the pastured terraces to a viewpoint over Beuil and Valberg, and back by the sheepfold"
+    },
+    "marittime-147596": {
+      "name": "Colle dell’Arpione from Desertetto",
+      "slug": "colle-dell-arpione-from-desertetto",
+      "gloss": "a climb from the hamlet of San Bernardo di Desertetto on a dirt road past old terraces and up a path through beech wood to a karst pasture valley full of sinkholes and the grassy Colle dell’Arpione, and back the same way"
+    },
+    "marittime-147598": {
+      "name": "Lo Viol di Tàit loop from Sant’Anna di Valdieri",
+      "slug": "lo-viol-di-tait-loop-from-sant-anna-di-valdieri",
+      "gloss": "a short loop from Sant’Anna di Valdieri up an old mule track through mixed woods and abandoned terraces to the hamlets of Tetti Bartola and Tetti Bariau, with their rye-thatched roofs, and back down a cobbled mule track"
+    },
+    "marittime-148425": {
+      "name": "Lagarot di Lourousa from Terme di Valdieri",
+      "slug": "lagarot-di-lourousa-from-terme-di-valdieri",
+      "gloss": "a climb from Terme di Valdieri over a long wooden footbridge and up a fine paved mule track in steady zigzags through beech, larch and fir to the meadow basin and clear pools of the Lagarot di Lourousa, and back the same way"
+    },
+    "marittime-154534": {
+      "name": "Pis del Pesio loop from Pian delle Gorre",
+      "slug": "pis-del-pesio-loop-from-pian-delle-gorre",
+      "gloss": "a loop in the Marguareis park from Pian delle Gorre along the Pesio torrent and up through beech and fir to the foot of the Pis del Pesio, a spring waterfall that bursts from a sheer rock wall, back down an old military mule track past the Saut waterfalls"
+    },
+    "marittime-177107": {
+      "name": "Monte Armetta loop from Rifugio Pian dell’Arma",
+      "slug": "monte-armetta-loop-from-rifugio-pian-dell-arma",
+      "gloss": "a loop from the Pian dell’Arma hut above Caprauna across old terraces and up a broad grassy ridge to the top of Monte Armetta, between the Alps and the sea, back along the crest and down an old mule track through larch wood"
+    },
+    "marittime-170022": {
+      "name": "Rifugio Remondino from Pian della Casa del Re",
+      "slug": "rifugio-remondino-from-pian-della-casa-del-re",
+      "gloss": "a steep climb from the Pian della Casa del Re plateau at the head of the Valletta valley up the Vallone dell’Assedras, over two footbridges and up long zigzags among rocks and scattered larches to the Remondino hut below the Argentera, and back the same way"
     }
   }
 }

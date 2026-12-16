@@ -5941,6 +5941,48 @@
       ],
       "highPoint": 1258
     },
+    "marittime-147596": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1727
+    },
+    "marittime-147598": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1284
+    },
+    "marittime-148425": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1996
+    },
+    "marittime-154534": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1434
+    },
+    "marittime-170022": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 2457
+    },
+    "marittime-177107": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1719
+    },
     "marmolada-davare-col-de-le-casiere": {
       "regions": [
         "IT-34-BL-01"

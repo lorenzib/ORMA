@@ -8578,6 +8578,66 @@
       }
     },
     {
+      "id": "geotrek-44142",
+      "approvedReviewId": "orma-route-map-geotrek-44142",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-44142-route-map.jpg",
+        "heroImage": "images/trails/geotrek-44142-route-map.jpg",
+        "imageAlt": "Route map of Chemin des écoliers from Saint-Julien-en-Vercors: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-58113",
+      "approvedReviewId": "orma-route-map-geotrek-58113",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-58113-route-map.jpg",
+        "heroImage": "images/trails/geotrek-58113-route-map.jpg",
+        "imageAlt": "Route map of Sentier du pèlerin from Notre-Dame de la Vie: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-62226",
+      "approvedReviewId": "orma-route-map-geotrek-62226",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-62226-route-map.jpg",
+        "heroImage": "images/trails/geotrek-62226-route-map.jpg",
+        "imageAlt": "Route map of Chemin de la Pérouse from Saint-Marcel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "geotrek-66877",
+      "approvedReviewId": "orma-route-map-geotrek-66877",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/geotrek-66877-route-map.jpg",
+        "heroImage": "images/trails/geotrek-66877-route-map.jpg",
+        "imageAlt": "Route map of L’Avancheraine loop from Valmorel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "gionghi-baita-belem-belvedere",
       "approvedReviewId": "mapillary-gionghi-baita-belem-belvedere-on-route",
       "approvedAt": "2026-12-04T14:00:00.000Z",
@@ -9143,6 +9203,111 @@
       }
     },
     {
+      "id": "hauteprovence-240749",
+      "approvedReviewId": "orma-route-map-hauteprovence-240749",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-240749-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-240749-route-map.jpg",
+        "imageAlt": "Route map of Croix du Puy loop from Villars-Colmars: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-328200",
+      "approvedReviewId": "orma-route-map-hauteprovence-328200",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-328200-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-328200-route-map.jpg",
+        "imageAlt": "Route map of Lac Verdet from the Restefond road: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-328270",
+      "approvedReviewId": "orma-route-map-hauteprovence-328270",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-328270-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-328270-route-map.jpg",
+        "imageAlt": "Route map of Vasques de la Lance from the Pont de la Serre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-328424",
+      "approvedReviewId": "orma-route-map-hauteprovence-328424",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-328424-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-328424-route-map.jpg",
+        "imageAlt": "Route map of Sentier de Guillem Maurin from Faucon-de-Barcelonnette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-328614",
+      "approvedReviewId": "orma-route-map-hauteprovence-328614",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-328614-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-328614-route-map.jpg",
+        "imageAlt": "Route map of Cascade de la Lance from Colmars-les-Alpes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-328880",
+      "approvedReviewId": "orma-route-map-hauteprovence-328880",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-328880-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-328880-route-map.jpg",
+        "imageAlt": "Route map of Circuit de la Pinatelle from Saint-Pons: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hauteprovence-329119",
+      "approvedReviewId": "orma-route-map-hauteprovence-329119",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hauteprovence-329119-route-map.jpg",
+        "heroImage": "images/trails/hauteprovence-329119-route-map.jpg",
+        "imageAlt": "Route map of Lac de Costebelle from Pra Loup 1600: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "hautes-alpes-balcons-de-rambaud",
       "approvedReviewId": "commons-hautes-alpes-balcons-de-rambaud-on-route",
       "approvedAt": "2026-11-28T23:30:00.000Z",
@@ -9395,6 +9560,66 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Village_de_Rambaud_Hautes-Alpes.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautesavoie-1033",
+      "approvedReviewId": "orma-route-map-hautesavoie-1033",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesavoie-1033-route-map.jpg",
+        "heroImage": "images/trails/hautesavoie-1033-route-map.jpg",
+        "imageAlt": "Route map of Roc de Chère loop from Echarvines: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautesavoie-1111",
+      "approvedReviewId": "orma-route-map-hautesavoie-1111",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesavoie-1111-route-map.jpg",
+        "heroImage": "images/trails/hautesavoie-1111-route-map.jpg",
+        "imageAlt": "Route map of Chalets de Varan from the Plateau d’Assy: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautesavoie-1196",
+      "approvedReviewId": "orma-route-map-hautesavoie-1196",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesavoie-1196-route-map.jpg",
+        "heroImage": "images/trails/hautesavoie-1196-route-map.jpg",
+        "imageAlt": "Route map of Lac des Evettes from Les Grabilles, Praz-sur-Arly: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautesavoie-1309",
+      "approvedReviewId": "orma-route-map-hautesavoie-1309",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautesavoie-1309-route-map.jpg",
+        "heroImage": "images/trails/hautesavoie-1309-route-map.jpg",
+        "imageAlt": "Route map of Pic de Marcelly from Praz-de-Lys: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -19927,6 +20152,96 @@
       }
     },
     {
+      "id": "marittime-147596",
+      "approvedReviewId": "orma-route-map-marittime-147596",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-147596-route-map.jpg",
+        "heroImage": "images/trails/marittime-147596-route-map.jpg",
+        "imageAlt": "Route map of Colle dell’Arpione from Desertetto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marittime-147598",
+      "approvedReviewId": "orma-route-map-marittime-147598",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-147598-route-map.jpg",
+        "heroImage": "images/trails/marittime-147598-route-map.jpg",
+        "imageAlt": "Route map of Lo Viol di Tàit loop from Sant’Anna di Valdieri: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marittime-148425",
+      "approvedReviewId": "orma-route-map-marittime-148425",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-148425-route-map.jpg",
+        "heroImage": "images/trails/marittime-148425-route-map.jpg",
+        "imageAlt": "Route map of Lagarot di Lourousa from Terme di Valdieri: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marittime-154534",
+      "approvedReviewId": "orma-route-map-marittime-154534",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-154534-route-map.jpg",
+        "heroImage": "images/trails/marittime-154534-route-map.jpg",
+        "imageAlt": "Route map of Pis del Pesio loop from Pian delle Gorre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marittime-170022",
+      "approvedReviewId": "orma-route-map-marittime-170022",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-170022-route-map.jpg",
+        "heroImage": "images/trails/marittime-170022-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Remondino from Pian della Casa del Re: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "marittime-177107",
+      "approvedReviewId": "orma-route-map-marittime-177107",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/marittime-177107-route-map.jpg",
+        "heroImage": "images/trails/marittime-177107-route-map.jpg",
+        "imageAlt": "Route map of Monte Armetta loop from Rifugio Pian dell’Arma: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "marmolada-davare-col-de-le-casiere",
       "approvedReviewId": "orma-route-map-marmolada-davare-col-de-le-casiere",
       "approvedAt": "2026-12-11T15:00:00.000Z",
@@ -20335,6 +20650,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:FondaSavioHuette_20150718.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "mm-91036",
+      "approvedReviewId": "orma-route-map-mm-91036",
+      "approvedAt": "2026-12-16T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/mm-91036-route-map.jpg",
+        "heroImage": "images/trails/mm-91036-route-map.jpg",
+        "imageAlt": "Route map of Hamlet of La Colle from the Col de l’Espaul, Valberg: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {

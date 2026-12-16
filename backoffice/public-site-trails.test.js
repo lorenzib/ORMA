@@ -904,8 +904,12 @@ describe('the existing-site verification boundary',()=>{
     // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
     // winter walk from Niederau (Wildschönau), all with the map picture
     // until a photo comes.
-    expect(catalogue).toHaveLength(2667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2665);
+    // Then 2689 and 2687 with twenty-two photo-held walks from the French
+    // Alps and the Alpi Marittime (Vanoise, Vercors, Haute-Savoie,
+    // Haut-Verdon, Ubaye, Valberg, Valle Gesso, Valle Pesio, Val Tanaro)
+    // published with their route map (owner, 10 Dec).
+    expect(catalogue).toHaveLength(2689);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2687);
   });
 
   test('requires the artwork the public trail page needs',()=>{
