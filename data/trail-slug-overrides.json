@@ -16350,6 +16350,281 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "apennines-panigaro-lago-di-faggio-801c": {
+      "name": "Lago di Faggio from Panigaro",
+      "slug": "lago-di-faggio-from-panigaro",
+      "gloss": "waymarked path 801C from Panigaro along through the woods to Lago di Faggio, and back the same way"
+    },
+    "apennines-caberra-round-807": {
+      "name": "Caberra round",
+      "slug": "caberra-round",
+      "gloss": "CAI path 807, a waymarked loop from Caberra through the woods, back to the start"
+    },
+    "apennines-san-giovanni-battista-perotti-053": {
+      "name": "Perotti from San Giovanni Battista",
+      "slug": "perotti-from-san-giovanni-battista",
+      "gloss": "waymarked path 053 from San Giovanni Battista along across open slopes and pastures to Perotti, and back the same way"
+    },
+    "apennines-caminata-boselli-gavi-163a": {
+      "name": "Gavi from Caminata Boselli",
+      "slug": "gavi-from-caminata-boselli",
+      "gloss": "waymarked path 163A from Caminata Boselli up across open slopes and pastures to Gavi, and back the same way"
+    },
+    "apennines-cicogni-praticchia-207": {
+      "name": "Praticchia from Cicogni",
+      "slug": "praticchia-from-cicogni",
+      "gloss": "waymarked path 207 from Cicogni up through the woods to Praticchia, and back the same way"
+    },
+    "apennines-rigolo-chiesa-costa-029": {
+      "name": "Costa from Rigolo Chiesa",
+      "slug": "costa-from-rigolo-chiesa",
+      "gloss": "waymarked path 029 from Rigolo Chiesa up through the woods to Costa, and back the same way"
+    },
+    "apennines-fontanavento-montelana-041": {
+      "name": "Montelana from Fontanavento",
+      "slug": "montelana-from-fontanavento",
+      "gloss": "waymarked path 041 from Fontanavento up through woods and clearings to Montelana, and back the same way"
+    },
+    "apennines-verano-san-lorenzo-155": {
+      "name": "San Lorenzo from Verano",
+      "slug": "san-lorenzo-from-verano",
+      "gloss": "waymarked path 155 from Verano along across open slopes and pastures to San Lorenzo, and back the same way"
+    },
+    "apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923": {
+      "name": "Chiesa di San Lorenzo Martire from Vezzolacca",
+      "slug": "chiesa-di-san-lorenzo-martire-from-vezzolacca",
+      "gloss": "CAI path 923 from Vezzolacca up through the woods past Monte Lucchi and Monte Mu to Chiesa di San Lorenzo Martire, and back the same way"
+    },
+    "apennines-mutti-dadomo-921": {
+      "name": "Dadomo from Mutti",
+      "slug": "dadomo-from-mutti",
+      "gloss": "CAI path 921 from Mutti along through the woods to Dadomo, and back the same way"
+    },
+    "apennines-ca-il-groppo-caselle-945": {
+      "name": "Caselle from Ca' Il Groppo",
+      "slug": "caselle-from-ca-il-groppo",
+      "gloss": "waymarked path 945 from Ca' Il Groppo down across open slopes and pastures past Abbazia di Val Tolla to Caselle, and back the same way"
+    },
+    "apennines-cappellazzi-gorro-sud-830a": {
+      "name": "Gorro Sud from Cappellazzi",
+      "slug": "gorro-sud-from-cappellazzi",
+      "gloss": "CAI path 830A from Cappellazzi up through woods and clearings past Groppo di Gorro to Gorro Sud, and back the same way"
+    },
+    "apennines-bisar-casoni-ovest-833e": {
+      "name": "Casoni Ovest from Bisar",
+      "slug": "casoni-ovest-from-bisar",
+      "gloss": "CAI path 833E from Bisar up across open slopes and pastures to Casoni Ovest, and back the same way"
+    },
+    "apennines-casa-bianca-monte-pietranera-806a": {
+      "name": "Monte Pietranera from Casa Bianca",
+      "slug": "monte-pietranera-from-casa-bianca",
+      "gloss": "CAI path 806A from Casa Bianca along through woods and clearings to Monte Pietranera, and back the same way"
+    },
+    "apennines-chalet-molinatico-round-am": {
+      "name": "Chalet Molinatico round",
+      "slug": "chalet-molinatico-round",
+      "gloss": "CAI path AM, a waymarked loop from Chalet Molinatico through woods and clearings past Lago Martino, al Mazzapello and Monte Molinatico, back to the start"
+    },
+    "apennines-cariseto-casale-135": {
+      "name": "Casale from Cariseto",
+      "slug": "casale-from-cariseto",
+      "gloss": "waymarked path 135 from Cariseto down through the woods to Casale, and back the same way"
+    },
+    "apennines-levaglie-tarsogno-localita-la-breva-853a": {
+      "name": "Tarsogno (Località La Breva) from Levaglie",
+      "slug": "tarsogno-localita-la-breva-from-levaglie",
+      "gloss": "waymarked path 853A from Levaglie up across open slopes and pastures to Tarsogno (Località La Breva), and back the same way"
+    },
+    "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816": {
+      "name": "Pianlavagnolo from Santuario della Natività di Maria Vergine",
+      "slug": "pianlavagnolo-from-santuario-della-nativita-di-maria-vergine",
+      "gloss": "the waymarked path from Santuario della Natività di Maria Vergine up through the woods to Pianlavagnolo, and back the same way"
+    },
+    "apennines-cisterna-storica-antico-lavatoio-869a": {
+      "name": "Antico Lavatoio from Cisterna Storica",
+      "slug": "antico-lavatoio-from-cisterna-storica",
+      "gloss": "waymarked path 869A from Cisterna Storica down through the woods to Antico Lavatoio, and back the same way"
+    },
+    "apennines-moiazze-chiesa-arcipretale-di-sant-antonio-martire-825c": {
+      "name": "Chiesa Arcipretale di Sant'Antonio Martire from Moiazze",
+      "slug": "chiesa-arcipretale-di-sant-antonio-martire-from-moiazze",
+      "gloss": "waymarked path 825C from Moiazze along through woods and clearings past Monumento Alpini to Chiesa Arcipretale di Sant'Antonio Martire, and back the same way"
+    },
+    "apennines-mazzi-beo-del-morgallo-865d": {
+      "name": "Beo del Morgallo from Mazzi",
+      "slug": "beo-del-morgallo-from-mazzi",
+      "gloss": "waymarked path 865D from Mazzi along through the woods to Beo del Morgallo, and back the same way"
+    },
+    "apennines-casone-vaserdi-albareto-846": {
+      "name": "Albareto from Casone Vaserdi",
+      "slug": "albareto-from-casone-vaserdi",
+      "gloss": "waymarked path 846 from Casone Vaserdi down through the woods to Albareto, and back the same way"
+    },
+    "apennines-metteglia-marsaglia-137": {
+      "name": "Marsaglia from Metteglia",
+      "slug": "marsaglia-from-metteglia",
+      "gloss": "waymarked path 137 from Metteglia up across open slopes and pastures to Marsaglia, and back the same way"
+    },
+    "apennines-due-bandiere-passo-pia-171": {
+      "name": "Passo Pia from Due Bandiere",
+      "slug": "passo-pia-from-due-bandiere",
+      "gloss": "waymarked path 171 from Due Bandiere up across open slopes and pastures past Monte Martini to Passo Pia, and back the same way"
+    },
+    "apennines-albergo-del-bosco-round-a11": {
+      "name": "Albergo del Bosco round",
+      "slug": "albergo-del-bosco-round",
+      "gloss": "waymarked path A11, a waymarked loop from Albergo del Bosco through the woods past Lago del Gallo and Laghett D'la Jesa, back to the start"
+    },
+    "apennines-fontana-della-piazza-di-roncole-frassineto-841b": {
+      "name": "Frassineto from Fontana di Roncole",
+      "slug": "frassineto-from-fontana-della-piazza-di-roncole",
+      "gloss": "waymarked path 841B from Fontana di Roncole along through the woods to Frassineto, and back the same way"
+    },
+    "apennines-casa-zucchelli-bergotto-708a": {
+      "name": "Bergotto from Casa Zucchelli",
+      "slug": "bergotto-from-casa-zucchelli",
+      "gloss": "waymarked path 708A from Casa Zucchelli along through the woods to Bergotto, and back the same way"
+    },
+    "apennines-noveglia-bergazzi-817": {
+      "name": "Bergazzi from Noveglia",
+      "slug": "bergazzi-from-noveglia",
+      "gloss": "waymarked path 817 from Noveglia up through woods and clearings to Bergazzi, and back the same way"
+    },
+    "apennines-fontanachiosa-casaleto-825f": {
+      "name": "Casaleto from Fontanachiosa",
+      "slug": "casaleto-from-fontanachiosa",
+      "gloss": "waymarked path 825F from Fontanachiosa along through the woods to Casaleto, and back the same way"
+    },
+    "apennines-piastra-di-varsi-round-813": {
+      "name": "Piastra di Varsi round",
+      "slug": "piastra-di-varsi-round",
+      "gloss": "CAI path 813, a waymarked loop from Piastra di Varsi through woods and clearings, back to the start"
+    },
+    "apennines-tre-croci-round-141": {
+      "name": "Tre Croci round",
+      "slug": "tre-croci-round",
+      "gloss": "CAI path 141, a waymarked loop from Tre Croci through the woods, back to the start"
+    },
+    "apennines-dragodena-vedettola-422c": {
+      "name": "Vedettola from Dragodena",
+      "slug": "vedettola-from-dragodena",
+      "gloss": "waymarked path 422C from Dragodena along through woods and clearings to Vedettola, and back the same way"
+    },
+    "apennines-isola-lago-di-ponte-563": {
+      "name": "Lago di Ponte from Isola",
+      "slug": "lago-di-ponte-from-isola",
+      "gloss": "CAI path 563 from Isola up through the woods to Lago di Ponte, and back the same way"
+    },
+    "apennines-isola-tesa-567": {
+      "name": "Tesa from Isola",
+      "slug": "tesa-from-isola",
+      "gloss": "CAI path 567 from Isola up through the woods to Tesa, and back the same way"
+    },
+    "apennines-chiesa-di-san-michele-tesa-569": {
+      "name": "Tesa from Chiesa di San Michele",
+      "slug": "tesa-from-chiesa-di-san-michele",
+      "gloss": "CAI path 569 from Chiesa di San Michele up through the woods to Tesa, and back the same way"
+    },
+    "apennines-buggiano-s-p-20-il-convento-575": {
+      "name": "Il Convento from Buggiano",
+      "slug": "s-p-20-il-convento-from-buggiano",
+      "gloss": "CAI path 575 from Buggiano up through woods and clearings to Il Convento, and back the same way"
+    },
+    "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131": {
+      "name": "Tre Casoni from Chiesa di Santa Maria Assunta",
+      "slug": "tre-casoni-from-chiesa-di-santa-maria-assunta",
+      "gloss": "CAI path 131 from Chiesa di Santa Maria Assunta up through the woods past Oratorio del Casone and Pieve di Borgo Capanne to Tre Casoni, and back the same way"
+    },
+    "apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623": {
+      "name": "Chiesa di Santa Maria Assunta in Baffadi from Rocca di Monte Battaglia",
+      "slug": "chiesa-di-santa-maria-assunta-in-baffadi-from-rocca-di-monte-battaglia",
+      "gloss": "CAI path 623 from Rocca di Monte Battaglia down through the woods past Monte Scappa to Chiesa di Santa Maria Assunta in Baffadi, and back the same way"
+    },
+    "apennines-la-villa-round-516": {
+      "name": "La Villa round",
+      "slug": "la-villa-round",
+      "gloss": "CAI path 516, a waymarked loop from La Villa through the woods past Castello di Monteobizzo, Monte della Campana and Poggio Castro, back to the start"
+    },
+    "apennines-lago-pontini-verghereto-169": {
+      "name": "Verghereto from Lago Pontini",
+      "slug": "verghereto-from-lago-pontini",
+      "gloss": "CAI path 169 from Lago Pontini along through the woods to Verghereto, and back the same way"
+    },
+    "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
+      "name": "Rifugio Albergo Prato Spilla from Rigoso",
+      "slug": "rifugio-albergo-prato-spilla-from-rigoso",
+      "gloss": "CAI path 703 from Rigoso up through woods and clearings past Passo Sasseda to Rifugio Albergo Prato Spilla, and back the same way"
+    },
+    "apennines-passo-serre-ca-d-albino-451": {
+      "name": "Cà D'Albino from Passo Serre",
+      "slug": "ca-d-albino-from-passo-serre",
+      "gloss": "CAI path 451 from Passo Serre down through the woods past Monte Rasola to Cà D'Albino, and back the same way"
+    },
+    "apennines-passo-serre-la-rasola-453": {
+      "name": "La Rasola from Passo Serre",
+      "slug": "la-rasola-from-passo-serre",
+      "gloss": "CAI path 453 from Passo Serre down through the woods to La Rasola, and back the same way"
+    },
+    "apennines-la-rasola-montecreto-455": {
+      "name": "Montecreto from La Rasola",
+      "slug": "montecreto-from-la-rasola",
+      "gloss": "CAI path 455 from La Rasola down through the woods past San Giovanni Battista to Montecreto, and back the same way"
+    },
+    "apennines-sant-urbano-i-casa-alfieri-480": {
+      "name": "Casa Alfieri from Sant'Urbano I",
+      "slug": "casa-alfieri-from-sant-urbano-i",
+      "gloss": "waymarked path 480 from Sant'Urbano I up through the woods past Cascate del Bucamante to Casa Alfieri, and back the same way"
+    },
+    "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {
+      "name": "Torrente Cedra di Trefiumi from Valditacca",
+      "slug": "torrente-cedra-di-trefiumi-from-valditacca",
+      "gloss": "waymarked path PFV from Valditacca along through woods and clearings past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi, and back the same way"
+    },
+    "apennines-mulino-della-piagna-pineto-670a": {
+      "name": "Pineto from Mulino della Piagna",
+      "slug": "pineto-from-mulino-della-piagna",
+      "gloss": "CAI path 670A from Mulino della Piagna up through the woods to Pineto, and back the same way"
+    },
+    "apennines-croce-di-petrella-poncema-624a": {
+      "name": "Poncema from Croce di Petrella",
+      "slug": "poncema-from-croce-di-petrella",
+      "gloss": "CAI path 624A from Croce di Petrella along across open slopes and pastures past Chiesa Parr. di San Martino Vescovo in Pantano and Oratorio di Monteferrara to Poncema, and back the same way"
+    },
+    "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a": {
+      "name": "Passo della Regina from Valestra",
+      "slug": "passo-della-regina-from-chiesa-parr-s-pietro-in-valestra",
+      "gloss": "CAI path 618A from Valestra along through the woods to Passo della Regina, and back the same way"
+    },
+    "apennines-ca-de-bocchi-torrente-dragone-586": {
+      "name": "Torrente Dragone from Cà De' Bocchi",
+      "slug": "torrente-dragone-from-ca-de-bocchi",
+      "gloss": "waymarked path 586 from Cà De' Bocchi down across open slopes and pastures to Torrente Dragone, and back the same way"
+    },
+    "apennines-ca-di-paullo-round-526": {
+      "name": "Cà di Paullo round",
+      "slug": "ca-di-paullo-round",
+      "gloss": "CAI path 526, a waymarked loop from Cà di Paullo through the woods past Monte della Croce, back to the start"
+    },
+    "apennines-olina-round-528": {
+      "name": "Olina round",
+      "slug": "olina-round",
+      "gloss": "CAI path 528, a waymarked loop from Olina across open slopes and pastures, back to the start"
+    },
+    "apennines-martiri-di-legoreccio-casalecchio-660d": {
+      "name": "Casalecchio from Martiri di Legoreccio",
+      "slug": "casalecchio-from-martiri-di-legoreccio",
+      "gloss": "CAI path 660D from Martiri di Legoreccio down through the woods to Casalecchio, and back the same way"
+    },
+    "apennines-la-caserma-pineta-di-scurano-762a": {
+      "name": "Pineta di Scurano from La Caserma",
+      "slug": "pineta-di-scurano-from-la-caserma",
+      "gloss": "waymarked path 762A from La Caserma along across open slopes and pastures to Pineta di Scurano, and back the same way"
+    },
+    "apennines-san-nicolo-beata-vergine-del-rosario-9": {
+      "name": "Beata Vergine del Rosario from San Nicolò",
+      "slug": "beata-vergine-del-rosario-from-san-nicolo",
+      "gloss": "waymarked path 9 from San Nicolò down through the woods to Beata Vergine del Rosario, and back the same way"
     }
   }
 }

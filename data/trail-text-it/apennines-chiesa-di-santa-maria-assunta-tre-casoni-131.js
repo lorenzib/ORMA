@@ -1,0 +1,17 @@
+// apennines-chiesa-di-santa-maria-assunta-tre-casoni-131 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 131 from Chiesa di Santa Maria Assunta up through the woods past Oratorio del Casone and Pieve di Borgo Capanne to Tre Casoni, and back the same way": "il sentiero CAI 131 dalla Chiesa di Santa Maria Assunta nel bosco passando per Oratorio del Casone e Pieve di Borgo Capanne fino a Tre Casoni, e ritorno per la stessa via",
+  "CAI path 131 from Chiesa di Santa Maria Assunta up through the woods past Oratorio del Casone and Pieve di Borgo Capanne to Tre Casoni, and back the same way: 7.5 km there and back with 346 m of climb, about 2 h 50.": "Il sentiero CAI 131 dalla Chiesa di Santa Maria Assunta nel bosco passando per Oratorio del Casone e Pieve di Borgo Capanne fino a Tre Casoni, e ritorno per la stessa via: 7,5 km andata e ritorno con 346 m di dislivello, circa 2 h 50.",
+  "Start at Chiesa di Santa Maria Assunta: 3.7 km and about 308 m up to Tre Casoni, then the same way back, about 2 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti dalla Chiesa di Santa Maria Assunta: 3,7 km e circa 308 m di salita fino a Tre Casoni, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 0.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Chiesa di Santa Maria Assunta, Alto Reno Terme, where CAI path 131 starts": "Chiesa di Santa Maria Assunta, Alto Reno Terme, dove parte il sentiero CAI 131",
+  "Route map of Tre Casoni from Chiesa di Santa Maria Assunta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria Assunta a Tre Casoni: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Chiesa di Santa Maria Assunta (Alto Reno Terme), at about 403 m. The red and white signs for CAI path 131 start here.": "Parti dalla Chiesa di Santa Maria Assunta (Alto Reno Terme), a circa 403 m. Qui partono i segnavia bianco-rossi del sentiero CAI 131.",
+  "Follow the signs for CAI path 131 past Oratorio del Casone and Pieve di Borgo Capanne to Tre Casoni. Come back the same way.": "Segui i segnavia del sentiero CAI 131 passando per Oratorio del Casone e Pieve di Borgo Capanne fino a Tre Casoni. Torna per la stessa via.",
+  "CAI path 131 signs at Chiesa di Santa Maria Assunta; Oratorio del Casone; Pieve di Borgo Capanne; Tre Casoni; back the same way.": "Segnavia del sentiero CAI 131 alla Chiesa di Santa Maria Assunta; Oratorio del Casone; Pieve di Borgo Capanne; Tre Casoni; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
