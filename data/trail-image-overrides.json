@@ -12757,21 +12757,6 @@
       }
     },
     {
-      "id": "isere-pre-rond-super-collet",
-      "approvedReviewId": "orma-route-map-isere-pre-rond-super-collet",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/isere-pre-rond-super-collet-route-map.jpg",
-        "heroImage": "images/trails/isere-pre-rond-super-collet-route-map.jpg",
-        "imageAlt": "Route map of Super Collet from Pré Rond: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "isere-saint-martin-de-clelles-les-beylloux",
       "approvedReviewId": "orma-route-map-isere-saint-martin-de-clelles-les-beylloux",
       "approvedAt": "2026-12-15T22:00:00.000Z",

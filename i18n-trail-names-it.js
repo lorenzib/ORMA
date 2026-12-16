@@ -819,7 +819,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "isere-les-chapelles-le-bouchet": "Da Les Chapelles a Le Bouchet",
   "isere-les-jaillets-col-du-rousset": "Da Les Jaillets al Col du Rousset",
   "isere-pre-des-fauges-les-bonnets": "Da Pré des Fauges a Les Bonnets",
-  "isere-pre-rond-super-collet": "Da Pré Rond a Super Collet",
   "isere-saint-martin-de-clelles-les-beylloux": "Da Saint-Martin-de-Clelles a Les Beylloux",
   "isere-tour-de-chichilianne": "Tour de Chichilianne",
   "isere-vanaire-la-croix-de-fraisse": "Da Vanaire a La Croix de Fraisse",
