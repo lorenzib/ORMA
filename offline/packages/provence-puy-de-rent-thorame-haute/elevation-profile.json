@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-puy-de-rent-thorame-haute",
+  "distanceKm": 6.8,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1435
+    },
+    {
+      "km": 0.2,
+      "elev": 1431
+    },
+    {
+      "km": 0.5,
+      "elev": 1465
+    },
+    {
+      "km": 1.1,
+      "elev": 1593
+    },
+    {
+      "km": 1.6,
+      "elev": 1701
+    },
+    {
+      "km": 2.1,
+      "elev": 1806
+    },
+    {
+      "km": 2.6,
+      "elev": 1935
+    },
+    {
+      "km": 3.1,
+      "elev": 1964
+    },
+    {
+      "km": 3.4,
+      "elev": 1988
+    },
+    {
+      "km": 3.6,
+      "elev": 1965
+    },
+    {
+      "km": 4.2,
+      "elev": 1935
+    },
+    {
+      "km": 4.7,
+      "elev": 1820
+    },
+    {
+      "km": 5.2,
+      "elev": 1712
+    },
+    {
+      "km": 5.7,
+      "elev": 1598
+    },
+    {
+      "km": 6.2,
+      "elev": 1471
+    },
+    {
+      "km": 6.7,
+      "elev": 1431
+    },
+    {
+      "km": 6.8,
+      "elev": 1435
+    }
+  ]
+}

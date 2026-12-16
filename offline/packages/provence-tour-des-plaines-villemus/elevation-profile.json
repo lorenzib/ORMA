@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-des-plaines-villemus",
+  "distanceKm": 3.8,
+  "ascentM": 103,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 580
+    },
+    {
+      "km": 0.1,
+      "elev": 569
+    },
+    {
+      "km": 0.3,
+      "elev": 580
+    },
+    {
+      "km": 0.6,
+      "elev": 599
+    },
+    {
+      "km": 0.9,
+      "elev": 621
+    },
+    {
+      "km": 1.2,
+      "elev": 646
+    },
+    {
+      "km": 1.4,
+      "elev": 658
+    },
+    {
+      "km": 1.6,
+      "elev": 671
+    },
+    {
+      "km": 1.8,
+      "elev": 666
+    },
+    {
+      "km": 2,
+      "elev": 647
+    },
+    {
+      "km": 2.3,
+      "elev": 653
+    },
+    {
+      "km": 2.6,
+      "elev": 651
+    },
+    {
+      "km": 2.9,
+      "elev": 624
+    },
+    {
+      "km": 3.2,
+      "elev": 611
+    },
+    {
+      "km": 3.4,
+      "elev": 597
+    },
+    {
+      "km": 3.7,
+      "elev": 580
+    },
+    {
+      "km": 3.8,
+      "elev": 580
+    }
+  ]
+}

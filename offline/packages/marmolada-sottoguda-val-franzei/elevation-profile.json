@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marmolada-sottoguda-val-franzei",
+  "distanceKm": 5.3,
+  "ascentM": 382,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1368
+    },
+    {
+      "km": 0.4,
+      "elev": 1416
+    },
+    {
+      "km": 0.8,
+      "elev": 1430
+    },
+    {
+      "km": 1.2,
+      "elev": 1511
+    },
+    {
+      "km": 1.6,
+      "elev": 1565
+    },
+    {
+      "km": 2,
+      "elev": 1658
+    },
+    {
+      "km": 2.4,
+      "elev": 1728
+    },
+    {
+      "km": 2.6,
+      "elev": 1756
+    },
+    {
+      "km": 2.8,
+      "elev": 1749
+    },
+    {
+      "km": 3.3,
+      "elev": 1690
+    },
+    {
+      "km": 3.6,
+      "elev": 1560
+    },
+    {
+      "km": 4.1,
+      "elev": 1511
+    },
+    {
+      "km": 4.5,
+      "elev": 1430
+    },
+    {
+      "km": 4.8,
+      "elev": 1422
+    },
+    {
+      "km": 5.3,
+      "elev": 1368
+    }
+  ]
+}
