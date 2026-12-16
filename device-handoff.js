@@ -51,7 +51,7 @@
     return {
       kicker:tx('In the ORMA app'),
       title:tx('Recording is in the ORMA app'),
-      text:tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, where GPS keeps running in your pocket.'),
+      text:tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, which keeps the screen on while you walk.'),
       soon:APP_STORE_URL?'':tx('The ORMA app is coming to the App Store soon.'),
       storeUrl:APP_STORE_URL,
       storeLabel:tx('Download on the App Store'),

@@ -1304,7 +1304,7 @@ window.ORMA_PHRASES_IT = {
   "Record in the app": "Registra nell’app",
   "In the ORMA app": "Nell’app ORMA",
   "Recording is in the ORMA app": "La registrazione è nell’app ORMA",
-  "A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, where GPS keeps running in your pocket.": "Un browser smette di seguirti quando lo schermo si blocca: le passeggiate si registrano nell’app ORMA, dove il GPS continua a funzionare anche in tasca.",
+  "A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, which keeps the screen on while you walk.": "Un browser smette di seguirti quando lo schermo si blocca: le passeggiate si registrano nell’app ORMA, che tiene lo schermo acceso mentre cammini.",
   "The ORMA app is coming to the App Store soon.": "L’app ORMA arriverà presto sull’App Store.",
   "Draw a route instead": "Disegna invece un percorso",
   "Back to Explore": "Torna a Esplora",

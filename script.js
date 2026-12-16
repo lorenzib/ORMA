@@ -4038,7 +4038,7 @@ function liFillGetAppPanel(button, panel){
   title.textContent = tx('Recording is in the ORMA app');
   const text = document.createElement('p');
   text.className = 'li-getapp-text';
-  text.textContent = tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, where GPS keeps running in your pocket.');
+  text.textContent = tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, which keeps the screen on while you walk.');
   panel.append(kick, title, text);
   if(!safeStore){
     const soon = document.createElement('p');
