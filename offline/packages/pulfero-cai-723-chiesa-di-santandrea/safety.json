@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pulfero-cai-723-chiesa-di-santandrea",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 641,
+    "highestPointM": 796,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 46.199678,
+    "lng": 13.46901,
+    "label": "Stupizza, where CAI path 723 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 402 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di Sant’Andrea from Stupizza": "Chiesa di Sant’Andrea da Stupizza",
+    "Stupizza, where CAI path 723 begins": "Stupizza, dove inizia il sentiero CAI 723",
+    "About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 402 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 402 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

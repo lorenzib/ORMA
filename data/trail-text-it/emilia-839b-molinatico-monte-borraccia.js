@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi",
   "The start is by the road at the chalet: keep your dog close at the car park": "La partenza è sulla strada presso lo chalet: al parcheggio tieni il cane vicino",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "The car park by the Chalet Molinatico above Borgo Val di Taro, where CAI path 839B starts": "Il parcheggio dello Chalet Molinatico sopra Borgo Val di Taro, dove parte il sentiero CAI 839B",
   "Route map of From the Chalet Molinatico along CAI path 839B on forest tracks to Monte Borraccia: its line and its climb, drawn by ORMA": "Mappa del percorso Dallo Chalet Molinatico al Monte Borraccia, sentiero CAI 839B: il tracciato e la salita, disegnati da ORMA",
   "Mostly open; some trees along the way.": "Per lo più scoperto; qualche albero lungo la via.",

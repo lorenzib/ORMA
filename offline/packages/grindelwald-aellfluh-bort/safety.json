@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grindelwald-aellfluh-bort",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 779,
+    "highestPointM": 1654,
+    "expectedDuration": "5 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 8
+  },
+  "trailhead": {
+    "lat": 46.62374,
+    "lng": 8.036407,
+    "label": "Grindelwald village, by the sports centre near the station"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk starts on the Dorfstrasse through Grindelwald village, with cars and buses, and about 1.5 km of village lanes: keep your dog on a short lead there and at the station.",
+    "Cows graze the meadows and alps towards Nodhalten and Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.",
+    "The path between the Tuftbach and the Aellfluh is quite steep: take it slowly, especially on the way down, and keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Grindelwald over the Aellfluh to Bort and back": "Da Grindelwald per l’Aellfluh fino a Bort e ritorno",
+    "Grindelwald village, by the sports centre near the station": "Il paese di Grindelwald, presso il centro sportivo vicino alla stazione",
+    "The walk starts on the Dorfstrasse through Grindelwald village, with cars and buses, and about 1.5 km of village lanes: keep your dog on a short lead there and at the station.": "Il percorso parte sulla Dorfstrasse attraverso il paese di Grindelwald, con auto e autobus, e circa 1,5 km di stradine del paese: lì e in stazione tieni il cane al guinzaglio corto.",
+    "Cows graze the meadows and alps towards Nodhalten and Bort in summer: keep your dog on a lead on grazed pastures, as Bern law asks, and walk round the herds calmly.": "D’estate le mucche pascolano sui prati e sugli alpeggi verso Nodhalten e Bort: tieni il cane al guinzaglio sui pascoli con il bestiame, come chiede la legge bernese, e aggira le mandrie con calma.",
+    "The path between the Tuftbach and the Aellfluh is quite steep: take it slowly, especially on the way down, and keep your dog close.": "Il sentiero tra il Tuftbach e l’Aellfluh è abbastanza ripido: affrontalo con calma, soprattutto in discesa, e tieni il cane vicino."
+  }
+}

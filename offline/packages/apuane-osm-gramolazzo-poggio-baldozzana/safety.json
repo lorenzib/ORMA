@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-gramolazzo-poggio-baldozzana",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.11,
+    "ascentM": 626,
+    "highestPointM": 1273,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.161844,
+    "lng": 10.229037,
+    "label": "Gramolazzo, where path 189 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gramolazzo to Poggio Baldozzana": "Da Gramolazzo al Poggio Baldozzana",
+    "Gramolazzo, where path 189 starts": "Gramolazzo, dove parte il sentiero 189",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+  }
+}

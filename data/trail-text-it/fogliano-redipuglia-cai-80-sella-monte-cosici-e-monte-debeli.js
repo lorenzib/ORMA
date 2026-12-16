@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Fogliano Redipuglia asks for dogs on a lead always, in public places": "Fogliano Redipuglia chiede i cani al guinzaglio sempre, nei luoghi pubblici",
   "Ronchi dei Legionari asks for dogs on a lead in public places, and a muzzle on medium and large dogs": "Ronchi dei Legionari chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di media e grossa taglia",
   "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
-  "Forest track": "Pista forestale",
+  "Forest track": "Strada forestale",
   "Redipuglia, where CAI path 80 begins": "Redipuglia, dove inizia il sentiero CAI 80",
   "Route map of Sella Monte Cosici e Monte Debeli from Redipuglia: its line and its climb, drawn by ORMA": "Mappa del percorso Sella Monte Cosici e Monte Debeli da Redipuglia: il tracciato e la salita, disegnati da ORMA",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",

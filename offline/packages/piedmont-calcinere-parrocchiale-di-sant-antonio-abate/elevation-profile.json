@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-calcinere-parrocchiale-di-sant-antonio-abate",
+  "distanceKm": 9,
+  "ascentM": 712,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 735
+    },
+    {
+      "km": 0.2,
+      "elev": 722
+    },
+    {
+      "km": 0.7,
+      "elev": 755
+    },
+    {
+      "km": 1.4,
+      "elev": 849
+    },
+    {
+      "km": 2.1,
+      "elev": 1034
+    },
+    {
+      "km": 2.7,
+      "elev": 1239
+    },
+    {
+      "km": 3.4,
+      "elev": 1299
+    },
+    {
+      "km": 4.1,
+      "elev": 1379
+    },
+    {
+      "km": 4.6,
+      "elev": 1409
+    },
+    {
+      "km": 4.7,
+      "elev": 1403
+    },
+    {
+      "km": 5.3,
+      "elev": 1329
+    },
+    {
+      "km": 6,
+      "elev": 1232
+    },
+    {
+      "km": 6.7,
+      "elev": 1089
+    },
+    {
+      "km": 7.4,
+      "elev": 893
+    },
+    {
+      "km": 8.1,
+      "elev": 764
+    },
+    {
+      "km": 8.7,
+      "elev": 722
+    },
+    {
+      "km": 9,
+      "elev": 735
+    }
+  ]
+}

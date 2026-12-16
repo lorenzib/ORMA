@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-miroglio-oratorio-santi-pietro-e-paolo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 274,
+    "highestPointM": 916,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 38
+  },
+  "trailhead": {
+    "lat": 44.290528,
+    "lng": 7.77593,
+    "label": "Miroglio, Frabosa Sottana, where waymarked path F12 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Oratorio Santi Pietro e Paolo from Miroglio": "Da Miroglio all’Oratorio Santi Pietro e Paolo",
+    "Miroglio, Frabosa Sottana, where waymarked path F12 starts": "Miroglio, Frabosa Sottana, dove parte il sentiero F12",
+    "About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 48% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

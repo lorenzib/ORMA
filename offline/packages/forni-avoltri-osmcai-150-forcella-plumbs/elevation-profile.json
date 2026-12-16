@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "forni-avoltri-osmcai-150-forcella-plumbs",
+  "distanceKm": 8.6,
+  "ascentM": 701,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1255
+    },
+    {
+      "km": 0.7,
+      "elev": 1327
+    },
+    {
+      "km": 1.3,
+      "elev": 1489
+    },
+    {
+      "km": 2,
+      "elev": 1585
+    },
+    {
+      "km": 2.6,
+      "elev": 1663
+    },
+    {
+      "km": 3.3,
+      "elev": 1764
+    },
+    {
+      "km": 3.9,
+      "elev": 1886
+    },
+    {
+      "km": 4.3,
+      "elev": 1957
+    },
+    {
+      "km": 4.5,
+      "elev": 1933
+    },
+    {
+      "km": 5.1,
+      "elev": 1794
+    },
+    {
+      "km": 5.8,
+      "elev": 1699
+    },
+    {
+      "km": 6.4,
+      "elev": 1590
+    },
+    {
+      "km": 7.1,
+      "elev": 1504
+    },
+    {
+      "km": 7.8,
+      "elev": 1365
+    },
+    {
+      "km": 8.4,
+      "elev": 1249
+    },
+    {
+      "km": 8.6,
+      "elev": 1255
+    }
+  ]
+}

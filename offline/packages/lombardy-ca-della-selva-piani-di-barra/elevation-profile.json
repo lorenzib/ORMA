@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-della-selva-piani-di-barra",
+  "distanceKm": 5.7,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 431
+    },
+    {
+      "km": 0.4,
+      "elev": 501
+    },
+    {
+      "km": 0.9,
+      "elev": 575
+    },
+    {
+      "km": 1.3,
+      "elev": 636
+    },
+    {
+      "km": 1.8,
+      "elev": 700
+    },
+    {
+      "km": 2.2,
+      "elev": 668
+    },
+    {
+      "km": 2.6,
+      "elev": 650
+    },
+    {
+      "km": 3,
+      "elev": 624
+    },
+    {
+      "km": 3.4,
+      "elev": 670
+    },
+    {
+      "km": 3.9,
+      "elev": 683
+    },
+    {
+      "km": 4.3,
+      "elev": 668
+    },
+    {
+      "km": 4.7,
+      "elev": 571
+    },
+    {
+      "km": 5.2,
+      "elev": 520
+    },
+    {
+      "km": 5.6,
+      "elev": 436
+    },
+    {
+      "km": 5.7,
+      "elev": 423
+    }
+  ]
+}

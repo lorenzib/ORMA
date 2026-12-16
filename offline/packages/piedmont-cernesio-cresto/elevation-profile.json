@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cernesio-cresto",
+  "distanceKm": 6.2,
+  "ascentM": 327,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 830
+    },
+    {
+      "km": 0.5,
+      "elev": 894
+    },
+    {
+      "km": 1,
+      "elev": 965
+    },
+    {
+      "km": 1.4,
+      "elev": 1017
+    },
+    {
+      "km": 1.9,
+      "elev": 1044
+    },
+    {
+      "km": 2.4,
+      "elev": 1086
+    },
+    {
+      "km": 2.8,
+      "elev": 1071
+    },
+    {
+      "km": 3.2,
+      "elev": 1074
+    },
+    {
+      "km": 3.7,
+      "elev": 1064
+    },
+    {
+      "km": 3.9,
+      "elev": 1088
+    },
+    {
+      "km": 4.2,
+      "elev": 1044
+    },
+    {
+      "km": 4.6,
+      "elev": 1027
+    },
+    {
+      "km": 5.1,
+      "elev": 953
+    },
+    {
+      "km": 5.6,
+      "elev": 917
+    },
+    {
+      "km": 6.1,
+      "elev": 853
+    },
+    {
+      "km": 6.2,
+      "elev": 830
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rozzo-monte-san-grato",
+  "distanceKm": 7.4,
+  "ascentM": 505,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 388
+    },
+    {
+      "km": 0.6,
+      "elev": 492
+    },
+    {
+      "km": 1.1,
+      "elev": 581
+    },
+    {
+      "km": 1.7,
+      "elev": 627
+    },
+    {
+      "km": 2.3,
+      "elev": 687
+    },
+    {
+      "km": 2.8,
+      "elev": 772
+    },
+    {
+      "km": 3.4,
+      "elev": 881
+    },
+    {
+      "km": 3.7,
+      "elev": 897
+    },
+    {
+      "km": 3.9,
+      "elev": 882
+    },
+    {
+      "km": 4.5,
+      "elev": 786
+    },
+    {
+      "km": 5,
+      "elev": 695
+    },
+    {
+      "km": 5.6,
+      "elev": 632
+    },
+    {
+      "km": 6.2,
+      "elev": 586
+    },
+    {
+      "km": 6.7,
+      "elev": 501
+    },
+    {
+      "km": 7.3,
+      "elev": 395
+    },
+    {
+      "km": 7.4,
+      "elev": 388
+    }
+  ]
+}

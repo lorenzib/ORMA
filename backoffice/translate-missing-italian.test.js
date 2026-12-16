@@ -47,7 +47,30 @@ describe('the worker writes the Italian a publication needs', () => {
     const { create } = fakeCreate();
     const applied = [];
     const missing = new Map([['Follow route EN04.', 'osm-12127424']]);
-    await main({ create, trailText:{ audit:() => ({ missing }), apply:d => applied.push(d) } });
+    await main({ create, pending:{}, trailText:{ audit:() => ({ missing }), apply:d => applied.push(d) } });
     expect(applied).toEqual([{ 'Follow route EN04.':'IT Follow route EN04.' }]);
+  });
+
+  test('hand-written Italian is used first and the model only for the rest', async () => {
+    const { create, calls } = fakeCreate();
+    const applied = [];
+    const missing = new Map([['Follow route EN04.', 'osm-1'], ['Turn left.', 'osm-1']]);
+    await main({ create, pending:{ 'Follow route EN04.':'Segui il percorso EN04.' },
+      trailText:{ audit:() => ({ missing }), apply:d => applied.push(d) } });
+    expect(calls).toEqual([['Turn left.']]);
+    expect(applied).toEqual([{ 'Follow route EN04.':'Segui il percorso EN04.', 'Turn left.':'IT Turn left.' }]);
+  });
+
+  test('with no model the hand-written Italian still applies and the rest is named in full', async () => {
+    const create = async () => { throw new Error('OpenAI request failed (429): no credits'); };
+    const applied = []; const lines = [];
+    const log = jest.spyOn(console, 'log').mockImplementation(line => lines.push(line));
+    const missing = new Map([['Follow route EN04.', 'osm-1'], ['A long sentence that the page shows in full.', 'osm-2']]);
+    const result = await main({ create, pending:{ 'Follow route EN04.':'Segui il percorso EN04.' },
+      trailText:{ audit:() => ({ missing }), apply:d => applied.push(d) } });
+    log.mockRestore();
+    expect(applied).toEqual([{ 'Follow route EN04.':'Segui il percorso EN04.' }]);
+    expect(result.untranslated).toEqual(['A long sentence that the page shows in full.']);
+    expect(lines).toContain('[orma-italian] MISSING {"trail":"osm-2","en":"A long sentence that the page shows in full."}');
   });
 });

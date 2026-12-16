@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-quinto-monte-fasce",
+  "distanceKm": 8,
+  "ascentM": 769,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 39
+    },
+    {
+      "km": 0.6,
+      "elev": 111
+    },
+    {
+      "km": 1.2,
+      "elev": 266
+    },
+    {
+      "km": 1.8,
+      "elev": 396
+    },
+    {
+      "km": 2.5,
+      "elev": 485
+    },
+    {
+      "km": 3,
+      "elev": 581
+    },
+    {
+      "km": 3.7,
+      "elev": 766
+    },
+    {
+      "km": 4,
+      "elev": 812
+    },
+    {
+      "km": 4.2,
+      "elev": 798
+    },
+    {
+      "km": 4.8,
+      "elev": 649
+    },
+    {
+      "km": 5.4,
+      "elev": 521
+    },
+    {
+      "km": 6,
+      "elev": 390
+    },
+    {
+      "km": 6.6,
+      "elev": 321
+    },
+    {
+      "km": 7.2,
+      "elev": 155
+    },
+    {
+      "km": 7.8,
+      "elev": 61
+    },
+    {
+      "km": 8,
+      "elev": 39
+    }
+  ]
+}

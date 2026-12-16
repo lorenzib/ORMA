@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-eira-monte-della-neve",
+  "distanceKm": 9.7,
+  "ascentM": 544,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2211
+    },
+    {
+      "km": 0.7,
+      "elev": 2292
+    },
+    {
+      "km": 1.5,
+      "elev": 2357
+    },
+    {
+      "km": 2.2,
+      "elev": 2440
+    },
+    {
+      "km": 2.9,
+      "elev": 2510
+    },
+    {
+      "km": 3.7,
+      "elev": 2579
+    },
+    {
+      "km": 4.4,
+      "elev": 2708
+    },
+    {
+      "km": 4.8,
+      "elev": 2765
+    },
+    {
+      "km": 5.2,
+      "elev": 2712
+    },
+    {
+      "km": 5.9,
+      "elev": 2579
+    },
+    {
+      "km": 6.6,
+      "elev": 2534
+    },
+    {
+      "km": 7.4,
+      "elev": 2440
+    },
+    {
+      "km": 8.1,
+      "elev": 2367
+    },
+    {
+      "km": 8.8,
+      "elev": 2300
+    },
+    {
+      "km": 9.6,
+      "elev": 2212
+    },
+    {
+      "km": 9.7,
+      "elev": 2211
+    }
+  ]
+}

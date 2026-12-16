@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-botanique-roseliere-sausset",
+  "distanceKm": 2.1,
+  "ascentM": 45,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 12
+    },
+    {
+      "km": 0.2,
+      "elev": 11
+    },
+    {
+      "km": 0.3,
+      "elev": 19
+    },
+    {
+      "km": 0.5,
+      "elev": 34
+    },
+    {
+      "km": 0.6,
+      "elev": 47
+    },
+    {
+      "km": 0.8,
+      "elev": 37
+    },
+    {
+      "km": 1,
+      "elev": 40
+    },
+    {
+      "km": 1.1,
+      "elev": 51
+    },
+    {
+      "km": 1.3,
+      "elev": 32
+    },
+    {
+      "km": 1.4,
+      "elev": 27
+    },
+    {
+      "km": 1.6,
+      "elev": 17
+    },
+    {
+      "km": 1.8,
+      "elev": 16
+    },
+    {
+      "km": 1.9,
+      "elev": 13
+    },
+    {
+      "km": 2,
+      "elev": 9
+    },
+    {
+      "km": 2.1,
+      "elev": 10
+    }
+  ]
+}
