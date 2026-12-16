@@ -184,6 +184,36 @@
       "reason": "roads",
       "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
       "removedAt": "2026-12-09"
+    },
+    {
+      "id": "comano-terme-sat-o333-passo-del-gotro",
+      "name": "Passo del Gotro from Rifugio Ghedina",
+      "slug": "passo-del-gotro-rifugio-ghedina",
+      "area": "Rifugio Ghedina – Passo del Gotro (Comano Terme, Val Rendena)",
+      "reason": "duplicate",
+      "note": "Runs 55% on the same path as campiglio-val-d-algone-malga-movlina (Val d’Algone: from Malga Nambi to Malga Movlina), already on ORMA; the 50% duplicate check of 14 December 2026 found it. Its address now opens that walk. Owner's decision, 15 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "campiglio-val-d-algone-malga-movlina"
+    },
+    {
+      "id": "pinzolo-sat-o277-lago-ritort",
+      "name": "Lago Ritort from Madonna di Campiglio",
+      "slug": "lago-ritort-madonna-di-campiglio",
+      "area": "Madonna di Campiglio – Lago Ritort (Pinzolo, Brenta)",
+      "reason": "duplicate",
+      "note": "Runs 55% on the same path as campiglio-lago-ritorto-nel-blu-dipinto-di-blu (Lago Ritorto), already on ORMA; the 50% duplicate check of 14 December 2026 found it. Its address now opens that walk. Owner's decision, 15 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "campiglio-lago-ritorto-nel-blu-dipinto-di-blu"
+    },
+    {
+      "id": "primiero-san-martino-di-castrozza-sat-e348-malga-rolle",
+      "name": "Malga Rolle from Ristorante Malga Ces",
+      "slug": "malga-rolle-ristorante-malga-ces",
+      "area": "Ristorante Malga Ces – Malga Rolle (Primiero San Martino di Castrozza, Primiero – Pale)",
+      "reason": "duplicate",
+      "note": "Runs 62% on the same path as primiero-laghi-di-colbricon (Laghi di Colbricon from Malga Rolle), already on ORMA; the 50% duplicate check of 14 December 2026 found it. Its address now opens that walk. Owner's decision, 15 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "primiero-laghi-di-colbricon"
     }
   ]
 }

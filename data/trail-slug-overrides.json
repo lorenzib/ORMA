@@ -1092,7 +1092,10 @@
     "campiglio-lago-ritorto-nel-blu-dipinto-di-blu": {
       "name": "Lago Ritorto",
       "slug": "lago-ritorto",
-      "gloss": "the climb from Patascoss to the Ritort lake"
+      "gloss": "the climb from Patascoss to the Ritort lake",
+      "retired": [
+        "lago-ritort-madonna-di-campiglio"
+      ]
     },
     "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa": {
       "name": "San Giuliano, Garzonè and Vacarsa lakes",
@@ -1847,7 +1850,10 @@
     "primiero-laghi-di-colbricon": {
       "name": "Laghi di Colbricon from Malga Rolle",
       "slug": "laghi-di-colbricon-malga-rolle",
-      "gloss": "a short forest walk to two mountain lakes"
+      "gloss": "a short forest walk to two mountain lakes",
+      "retired": [
+        "malga-rolle-ristorante-malga-ces"
+      ]
     },
     "altabadia-colfosco-rifugio-puez": {
       "name": "Colfosco to the Rifugio Puez",
@@ -3027,7 +3033,10 @@
     "campiglio-val-d-algone-malga-movlina": {
       "name": "Val d’Algone: from Malga Nambi to Malga Movlina",
       "slug": "val-d-algone-malga-nambi-malga-movlina",
-      "gloss": "a forest road and then a path through the beech woods of the Val d’Algone, from Malga Nambi up to the meadow terrace of Malga Movlina, with a wide view of the Brenta Dolomites and the Adamello–Presanella, and back the same way"
+      "gloss": "a forest road and then a path through the beech woods of the Val d’Algone, from Malga Nambi up to the meadow terrace of Malga Movlina, with a wide view of the Brenta Dolomites and the Adamello–Presanella, and back the same way",
+      "retired": [
+        "passo-del-gotro-rifugio-ghedina"
+      ]
     },
     "campiglio-bissina-passo-campo": {
       "name": "From the Malga Bissina dam to Passo Campo by the Lago di Campo",
@@ -4859,11 +4868,6 @@
       "slug": "baita-vesi-ponte-dei-carri",
       "gloss": "SAT path 452B from Ponte dei Carri in the Garda Trentino, up through the woods to Baita Vesì, and back the same way"
     },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "name": "Passo del Gotro from Rifugio Ghedina",
-      "slug": "passo-del-gotro-rifugio-ghedina",
-      "gloss": "SAT path 333 from Rifugio Ghedina in the Val Rendena, up through woods and clearings, past Malga Nambi, to Passo del Gotro, and back the same way"
-    },
     "ledro-sat-o435-bocca-di-saval": {
       "name": "Bocca di Saval from Malga Trat",
       "slug": "bocca-di-saval-malga-trat",
@@ -4928,11 +4932,6 @@
       "name": "Rifugio Monte San Pietro from Ballino - Chiesa",
       "slug": "rifugio-monte-san-pietro-ballino-chiesa",
       "gloss": "SAT path 406 from Ballino - Chiesa in the Garda Trentino, up through woods and clearings, past Castil (794 m) and Laghisoi (790 m), to Rifugio Monte San Pietro, and back the same way"
-    },
-    "pinzolo-sat-o277-lago-ritort": {
-      "name": "Lago Ritort from Madonna di Campiglio",
-      "slug": "lago-ritort-madonna-di-campiglio",
-      "gloss": "SAT path 277 from Madonna di Campiglio in the Brenta, up through woods and open meadows, past Eni and Bar Ristorante Malga Ritorto, to Lago Ritort, and back the same way"
     },
     "ossana-sat-o204-lago-di-barco": {
       "name": "Lago di Barco from Sant'Antonio",
@@ -5088,11 +5087,6 @@
       "name": "Malga Val del Lago from Val Malene",
       "slug": "malga-val-del-lago-val-malene",
       "gloss": "SAT path 367 from Val Malene in the Valsugana, up through woods and clearings, past Malga Quarazza and Dogo di Quarazza, to Malga Val del Lago, and back the same way"
-    },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "name": "Malga Rolle from Ristorante Malga Ces",
-      "slug": "malga-rolle-ristorante-malga-ces",
-      "gloss": "SAT path 348 from Ristorante Malga Ces in the Primiero – Pale, up through woods and clearings, past Rifugio Laghi di Colbricon and Chalet La Baita, to Malga Rolle, and back the same way"
     },
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
       "name": "Maso dei Nanei from Nolesca - Ponte sul Torrente Cismon",
