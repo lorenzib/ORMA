@@ -33123,6 +33123,18 @@
         "highPoint": 166
       }
     },
+    "provence-beaumont-de-pertuis-collines": {
+      "highPoint": 525,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 525
+      }
+    },
     "provence-belvedere-de-treguier-moustiers-sainte-marie": {
       "highPoint": 738,
       "snow": {
@@ -33193,6 +33205,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 826
+      }
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "highPoint": 206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 206
       }
     },
     "provence-boucle-de-boumandariel": {
@@ -33791,6 +33815,18 @@
         "highPoint": 237
       }
     },
+    "provence-cucuron-vaugines-pelerinage": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
+      }
+    },
     "provence-dalle-a-empreintes-viens": {
       "highPoint": 671,
       "snow": {
@@ -33951,6 +33987,18 @@
         "highPoint": 702
       }
     },
+    "provence-forteresse-de-mornas": {
+      "highPoint": 183,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 183
+      }
+    },
     "provence-garagai-de-cagoloup": {
       "highPoint": 968,
       "snow": {
@@ -34035,6 +34083,18 @@
         "highPoint": 1073
       }
     },
+    "provence-gypse-mormoiron": {
+      "highPoint": 338,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 338
+      }
+    },
     "provence-hameaux-de-sauze": {
       "highPoint": 1561,
       "snow": {
@@ -34083,6 +34143,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 759
+      }
+    },
+    "provence-la-parisienne-velleron": {
+      "highPoint": 166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 166
       }
     },
     "provence-la-rouerie-l-escale": {
@@ -34631,6 +34703,18 @@
         "highPoint": 961
       }
     },
+    "provence-plateau-des-courens-beaumes": {
+      "highPoint": 273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 273
+      }
+    },
     "provence-pointe-grenier-la-madrague": {
       "highPoint": 32,
       "snow": {
@@ -35018,6 +35102,18 @@
         "highPoint": 1629
       }
     },
+    "provence-sources-du-riou-aurel": {
+      "highPoint": 844,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 844
+      }
+    },
     "provence-sources-du-rouveiret-digne-les-bains": {
       "highPoint": 1104,
       "snow": {
@@ -35067,6 +35163,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1896
+      }
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "highPoint": 318,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 318
+      }
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "highPoint": 710,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 710
       }
     },
     "provence-tour-de-gauron-bergue": {
@@ -35129,6 +35249,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 906
+      }
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "highPoint": 253,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 253
       }
     },
     "provence-tour-de-praconteau-peyruis": {

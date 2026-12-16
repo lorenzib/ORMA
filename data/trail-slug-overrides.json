@@ -14608,6 +14608,61 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "provence-plateau-des-courens-beaumes": {
+      "name": "Plateau des Courens loop from Beaumes-de-Venise",
+      "slug": "plateau-des-courens-loop-from-beaumes-de-venise",
+      "gloss": "a loop from Beaumes-de-Venise past the chapel of Notre-Dame d’Aubune up to the Plateau des Courens and the Pierre du Diable, on to the chapel of Saint-Hilaire and the Castellas and back down through the woods"
+    },
+    "provence-forteresse-de-mornas": {
+      "name": "Mornas fortress loop from Mornas",
+      "slug": "mornas-fortress-loop-from-mornas",
+      "gloss": "a loop from the village of Mornas through the garrigue round the rocky spur of the medieval fortress and back"
+    },
+    "provence-la-parisienne-velleron": {
+      "name": "La Parisienne woods loop from Velleron",
+      "slug": "la-parisienne-woods-loop-from-velleron",
+      "gloss": "a loop from the Pont de Pichichi near Velleron through the holm-oak and pine woods of the foothills of the Monts de Vaucluse and along the bank of the Canal de Carpentras"
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "name": "Bondelon cart-track loop from Fontaine-de-Vaucluse",
+      "slug": "bondelon-cart-track-loop-from-fontaine-de-vaucluse",
+      "gloss": "a loop from Fontaine-de-Vaucluse on old cart tracks below the hill fort of Bondelon, past dry-stone walls and viewpoints over the Sorgue"
+    },
+    "provence-beaumont-de-pertuis-collines": {
+      "name": "Wooded hills and farmland loop from Beaumont-de-Pertuis",
+      "slug": "wooded-hills-and-farmland-loop-from-beaumont-de-pertuis",
+      "gloss": "a long loop from Beaumont-de-Pertuis north-west through fields, garrigue and pine and broadleaf woods of the Luberon and back"
+    },
+    "provence-cucuron-vaugines-pelerinage": {
+      "name": "Cucuron–Vaugines pilgrims’ way loop from Cucuron",
+      "slug": "cucuron-vaugines-pilgrims-way-loop-from-cucuron",
+      "gloss": "a loop from Cucuron through vineyards and wooded land west to Vaugines and back, past the chapelle de l’Ermitage"
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "name": "Tour de Mange-Tian loop from Goult",
+      "slug": "tour-de-mange-tian-loop-from-goult",
+      "gloss": "a short loop from Goult west through garrigue and woods, past bories, a windmill, a cave chapel and a miniature dry-stone village, and back up to the village"
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "name": "Tête du Soldat and Mur de la Peste loop from Lagnes",
+      "slug": "tete-du-soldat-and-mur-de-la-peste-loop-from-lagnes",
+      "gloss": "a loop from Lagnes up north-east into the Monts de Vaucluse through garrigue and cedar woods to the Tête du Soldat and along the Mur de la Peste, and back past old farming terraces"
+    },
+    "provence-sources-du-riou-aurel": {
+      "name": "Sources du Riou loop from Aurel",
+      "slug": "sources-du-riou-loop-from-aurel",
+      "gloss": "a loop from the perched village of Aurel west and north-west past lavender fields and a botanical trail to the springs of the Riou stream, and back through a scree slope and pine woods"
+    },
+    "provence-gypse-mormoiron": {
+      "name": "Le Gypse loop from Mormoiron",
+      "slug": "le-gypse-loop-from-mormoiron",
+      "gloss": "a short loop from Mormoiron through cherry orchards, vines and olive groves into a Scots pine wood with views to the Dentelles de Montmirail, and back with Mont Ventoux ahead"
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "name": "Toulourenc valley heritage path from Saint-Léger-du-Ventoux",
+      "slug": "toulourenc-valley-heritage-path-from-saint-leger-du-ventoux",
+      "gloss": "a there-and-back walk from the Chanteperdrix forest house at Saint-Léger-du-Ventoux east along the Toulourenc valley, with information panels on its geology and history"
     }
   }
 }

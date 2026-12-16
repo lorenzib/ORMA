@@ -24121,6 +24121,94 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "provence-plateau-des-courens-beaumes": {
+      "url": "https://www.provenceguide.com/equipements/cote-rhone/d11-beaumes-et-le-plateau-des-courens/provence-4600038-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "D11 Beaumes et le Plateau des Courens",
+      "quote": "Départ : Parking Place du Marché, Beaumes-de-Venise · Boucle · Distance : 6 km · Dénivelé : +249 m · Durée : 2h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-forteresse-de-mornas": {
+      "url": "https://www.provenceguide.com/equipements/cote-rhone/sentier-de-randonnee-forteresse-de-mornas/provence-5078996-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "Sentier de randonnée Forteresse de Mornas",
+      "quote": "Départ : place de la Fontaine · Boucle · Distance : 3 km · Dénivelé : +153 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-la-parisienne-velleron": {
+      "url": "https://www.provenceguide.com/equipements/avignon/a04-balade-decouverte-la-parisienne/provence-5517229-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "A04 Balade & Découverte - La Parisienne",
+      "quote": "Départ : Parking du Pont de Pichichi, chemin des Murets · Boucle · Distance : 6 km · Dénivelé : +101 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/m02-bondelon/provence-5855287-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "M02 Bondelon",
+      "quote": "Départ : Parking D25 ou D24 (payant) · Boucle · Distance : 7 km · Dénivelé : +257 m · Durée : 2h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-beaumont-de-pertuis-collines": {
+      "url": "https://www.provenceguide.com/equipements/luberon/beaumont-de-pertuis-entre-collines-boisees-et-cultures-ancestrales/provence-6718910-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales",
+      "quote": "Départ : Parking Gaston Bremond, Beaumont-de-Pertuis · Boucle · Distance : 12 km · Dénivelé : +283 m · Durée : 4h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-cucuron-vaugines-pelerinage": {
+      "url": "https://www.provenceguide.com/equipements/luberon/cucuron-vaugines-chemin-de-pelerinage/provence-6718925-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "CUCURON-VAUGINES - Chemin de pèlerinage",
+      "quote": "Départ : Office de tourisme (cours Pourrières), Cucuron · Boucle · Distance : 8 km · Dénivelé : +214 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "url": "https://www.provenceguide.com/equipements/luberon/goult-tour-de-mange-tian/provence-6718937-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "GOULT - Tour de Mange-Tian",
+      "quote": "Départ : Parking place de la Libération, Goult · Boucle · Distance : 4 km · Dénivelé : +253 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/lagnes-tete-du-soldat-et-mur-de-la-peste/provence-6718944-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "LAGNES - Tête du soldat et Mur de la peste",
+      "quote": "Départ : Place de la Mairie, Lagnes · Boucle · Distance : 9 km · Dénivelé : +300 m · Durée : 3h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-sources-du-riou-aurel": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/aurel-les-sources-du-riou/provence-6806177-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "AUREL - Les sources du Riou",
+      "quote": "Départ : Place de la Mairie, Aurel · Boucle · Distance : 7 km · Dénivelé : +268 m · Durée : 3h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-gypse-mormoiron": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/mormoiron-le-gypse/provence-6806252-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "MORMOIRON – Le gypse",
+      "quote": "Départ : Mormoiron - Parking du chemin de Ratoneau · Boucle · Distance : 4 km · Dénivelé : +147 m · Durée : 2h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/st-leger-du-ventoux-patrimoine-geologique-et-historique/provence-6806317-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique",
+      "quote": "Départ : Parking Maison forestière Chanteperdrix, St-Léger-du-Ventoux · Aller-retour · Distance : 8 km · Dénivelé : +426 m · Durée : 3h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
     }
   }
 }

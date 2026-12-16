@@ -944,8 +944,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3050 and 3048 with more walks in Provence & Côte d’Azur: the
+    // hills of the Vaucluse, from the Luberon and the Monts de Vaucluse to
+    // the Dentelles and the foot of the Ventoux.
+    expect(catalogue).toHaveLength(3050);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3048);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -249427,6 +249427,731 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'provence-plateau-des-courens-beaumes': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “D11 Beaumes et le Plateau des Courens”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page D11 on provenceguide.com (Apidae, Ventoux Provence tourist office, Beaumes-de-Venise): a loop from the Place du Marché in Beaumes-de-Venise; the page gives 6 km, 249 m and 2 h, Facile; measured on the board’s GPX 5.32 km and 188 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 6 km). Commune: Beaumes-de-Venise (Vaucluse). Waymarks: yellow and yellow-and-red, then blue from the Pierre du Diable, as the page says. Roads, as the page gives them: from the start you go round the cemetery onto the D21 and leave it at once towards the chapel of Saint-Sébastien (no length given, the directions turn off straight away); near the end a short bit of road before a stairway back into the village; the rest is path through garrigue and woods, vineyard edges and tracks. A hill walk on the south face of the Plateau des Courens (high point 289 m) through garrigue, woods and limestone, passing two chapels and the Castellas ruins; not a village stroll. The page says the route faces due south and advises avoiding very hot days and Mistral days. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place du Marché – Notre-Dame d’Aubune – Plateau des Courens – Pierre du Diable – Saint-Hilaire – Castellas (Beaumes-de-Venise)",
+      distance: 5.3,
+      elevation: 249,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Beaumes-de-Venise up the south face of the Plateau des Courens past two chapels and the Castellas and back through the woods, as the board publishes it (6 km on the page, 5.3 km measured; 249 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Place du Marché in Beaumes-de-Venise, the page’s start.",
+        "sequence": "From the Place du Marché, walk round the cemetery to the D21, turn left towards the chapel of Saint-Sébastien, then right towards the chapel of Notre-Dame d’Aubune, a Romanesque chapel with a medieval garden. Walk round the chapel and, just past the barrier, take the small path on the left that climbs the hillside. On the plateau, keep right as far as the Pierre du Diable, a big rock high above Notre-Dame d’Aubune. Just before the gap in the rock, turn right onto the small blue-waymarked path to the chapel of Saint-Hilaire. Beyond the chapel, go round the vineyard on its right-hand side; at the far end of the vines the ruins of the Castellas are on your right. Stay on the track and, shortly before the road, turn right onto the small path through the woods. Where it meets the forest track, carry straight on along the path opposite without going through the barrier. At the road, turn right and right again after the vineyard; then, opposite, climb left to a stairway that leads you back into the village.",
+        "switches": "Round the cemetery to the D21, left towards Saint-Sébastien, right to Notre-Dame d’Aubune; round the chapel, left up the small path after the barrier; right along the plateau to the Pierre du Diable; right before the gap on the blue path to Saint-Hilaire; round the vineyard on the right, Castellas on your right; along the track, right into the woods before the road; straight over the forest track (not through the barrier); right at the road, right after the vineyard, left up the stairway to the village.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, D11 Beaumes et le Plateau des Courens (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/cote-rhone/d11-beaumes-et-le-plateau-des-courens/provence-4600038-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Romanesque chapel of Notre-Dame d’Aubune below the limestone rocks of the Plateau des Courens, with the Dentelles de Montmirail behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.3 km from The car park on the Place du Marché (Beaumes-de-Venise), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 45 OSM ways along the published line, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place du Marché, follow the yellow and yellow-and-red waymarks past Notre-Dame d’Aubune up to the Plateau des Courens, then the blue waymarks from the Pierre du Diable on to Saint-Hilaire and the Castellas and back down to the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 249 m of climb, 2 h, Facile, between 84 m and 289 m (Vaucluse Provence Attractivité, walk page on provenceguide.com); measured on the board’s GPX: 5.3 km. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “D11 Beaumes et le Plateau des Courens” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «D11 Beaumes et le Plateau des Courens» on provenceguide.com: route, figures, directions and GPX (Apidae, Ventoux Provence tourist office)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Garrigue paths, woods and vineyard tracks",
+      shadeDescription: "Little shade on the south-facing climb and on the plateau; the path back through the woods is shaded.",
+      terrainDescription: "Small paths climb the south face of the Plateau des Courens, where a Gallo-Roman hill fort stood, through garrigue and limestone rocks with views over the plain of the Comtat Venaissin and the Dentelles de Montmirail. The walk passes the chapels of Notre-Dame d’Aubune and Saint-Hilaire, the ruins of the Castellas and the edge of the vineyards, then comes down through the woods to the village.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The first and last few minutes are on village streets and a short bit of the D21: keep your dog on a lead there.",
+      tips: "Start at the Place du Marché in Beaumes-de-Venise: 6 km with 249 m of climb, 2 h as the tourist office lists, Facile. The route faces due south: the page advises avoiding very hot days and days of strong Mistral. Spring and autumn suit it best.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: D11 Beaumes et le Plateau des Courens", url: "https://www.provenceguide.com/equipements/cote-rhone/d11-beaumes-et-le-plateau-des-courens/provence-4600038-1.html" },
+        { label: "Vaucluse Provence: D11 Beaumes et le Plateau des Courens", url: "https://www.provenceguide.com/equipements/cote-rhone/d11-beaumes-et-le-plateau-des-courens/provence-4600038-1.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/79/9/18745679/rando-courens-rectifie.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.121023, lng: 5.028483, label: "The car park on the Place du Marché (Beaumes-de-Venise), the published start" },
+      desc: "A loop from Beaumes-de-Venise up through garrigue and limestone to the Plateau des Courens, past two old chapels and the Castellas ruins, and back down through the woods: 6 km, 2 h as Vaucluse Provence lists."
+    },
+    'provence-forteresse-de-mornas': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “Sentier de randonnée Forteresse de Mornas”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page on provenceguide.com (Apidae, Provence Côte du Rhône tourist office; topo guide at the Bollène tourist office): a family loop from the Place de la Fontaine in Mornas; the page gives 3 km, 153 m and 1 h 30, Facile; measured on the board’s GPX 2.88 km and 130 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 3 km). Commune: Mornas (Vaucluse). The page has no step list: the directions follow the landmarks it names (village, garrigue path round the rocky spur, views of the fortress) with the yellow PR waymarking. Roads, as the page gives them: the start and end in the village; the page names no road walking on the circuit, which runs through garrigue. A short hill walk (high point 189 m) round the 137 m cliff of the fortress spur above the Rhône valley, through thyme and garrigue; the fortress is seen from the path, visiting it is separate. No flocks in the page text. Dog rule: the page’s walker code asks walkers to keep their dog on a lead (“Tenir votre chien en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place de la Fontaine – garrigue – Forteresse de Mornas (Mornas)",
+      distance: 2.9,
+      elevation: 153,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from Mornas through the garrigue round the spur of the medieval fortress and back, as the board publishes it (3 km on the page, 2.9 km measured; 153 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Place de la Fontaine in the village of Mornas, the page’s start.",
+        "sequence": "From the Place de la Fontaine, leave the village on the waymarked circuit and climb into the garrigue, which smells of thyme. The path goes right round the rocky spur that carries the medieval fortress, so you see its walls from several sides and understand why it guarded the Rhône valley. Complete the circuit round the spur and come back down to the village and the Place de la Fontaine.",
+        "switches": "From the Place de la Fontaine up into the garrigue; round the rocky spur below the fortress; back down to the village.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, Sentier de randonnée Forteresse de Mornas (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/cote-rhone/sentier-de-randonnee-forteresse-de-mornas/provence-5078996-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the walls of the Forteresse de Mornas on top of its cliff, seen from the garrigue path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.9 km from The Place de la Fontaine (Mornas), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 28 OSM ways along the published line, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Fontaine, follow the yellow PR waymarks up out of the village into the garrigue, then round the rocky spur of the fortress and back down to the square, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3 km loop, 153 m of climb, 1 h 30, Facile, between 36 m and 189 m (Vaucluse Provence Attractivité, walk page on provenceguide.com); measured on the board’s GPX: 2.9 km. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “Sentier de randonnée Forteresse de Mornas” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «Sentier de randonnée Forteresse de Mornas» on provenceguide.com: route, figures, directions and GPX (Apidae, Provence Côte du Rhône tourist office)",
+          "Vaucluse Provence Attractivité, walk page «Sentier de randonnée Forteresse de Mornas», walker code: «Tenir votre chien en laisse et refermer les clôtures»",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Garrigue paths round a rocky spur",
+      shadeDescription: "Little shade: the garrigue round the spur is open and sunny.",
+      terrainDescription: "A short path climbs from the village into fragrant garrigue and circles the rocky spur that carries the medieval fortress of Mornas, on a 137 m cliff above the Rhône valley. The fortress walls stay in view from different sides all the way round.",
+      waterDescription: "The page asks walkers to bring a bottle of water and to protect themselves from the sun; it names no water point on the walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the walk page asks walkers to keep their dog on a lead (“Tenir votre chien en laisse”). The page also asks walkers to close the fences behind them.",
+      tips: "Start on the Place de la Fontaine in Mornas (parking in the village centre or beside the N7): 3 km with 153 m of climb, 1 h 30 as the tourist office lists, Facile. The page says to respect closures when the area floods. The fortress can be visited separately, with re-enactments of life in the castle.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: Sentier de randonnée Forteresse de Mornas", url: "https://www.provenceguide.com/equipements/cote-rhone/sentier-de-randonnee-forteresse-de-mornas/provence-5078996-1.html" },
+        { label: "Vaucluse Provence: Sentier de randonnée Forteresse de Mornas", url: "https://www.provenceguide.com/equipements/cote-rhone/sentier-de-randonnee-forteresse-de-mornas/provence-5078996-1.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/112/61/37764464/CCRLP-depliantA4-Mornas_Forteresse2025_XS.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.203829, lng: 4.729913, label: "The Place de la Fontaine (Mornas), the published start" },
+      desc: "A short family loop from Mornas through thyme-scented garrigue round the cliff of the medieval fortress, with views of its walls from every side: 3 km, 1 h 30 as Vaucluse Provence lists."
+    },
+    'provence-la-parisienne-velleron': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “A04 Balade & Découverte - La Parisienne”, drawn on 22 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page A04 on provenceguide.com (Apidae, Office de Tourisme du Grand Avignon, “Balade & Découverte” nature series): a loop from the car park at the Pont de Pichichi on the Chemin des Murets, Velleron; the page gives 6 km, 101 m and 1 h 30, Facile; measured on the board’s GPX 6.59 km and 84 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 6 km). Commune: Velleron (Vaucluse). The page has no step list: the directions follow the landmarks it names (the woods of the foothills, the bank of the Canal de Carpentras) with the yellow PR waymarking. Roads, as the page gives them: access by the Chemin des Murets to the car park; the page names no road walking on the loop. Low walk (high point 168 m), but through a wooded, varied relief of holm oaks, pines and aromatic shrubs, the “espace remarquable” of the foothills of the Monts de Vaucluse, rather than fields. The page warns that the path along the canal can be muddy and slippery after rain and asks walkers to check for hunting drives in the hunting season. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pont de Pichichi – bois des contreforts des Monts de Vaucluse – Canal de Carpentras (Velleron)",
+      distance: 6.6,
+      elevation: 101,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A gentle loop on a short stem walked both ways from the Pont de Pichichi through the woods of the foothills of the Monts de Vaucluse and along the Canal de Carpentras, as the board publishes it (6 km on the page, 6.6 km measured; 101 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Pont de Pichichi on the Chemin des Murets, Velleron, the page’s start.",
+        "sequence": "From the car park at the Pont de Pichichi, follow the waymarked loop into the woods of the foothills of the Monts de Vaucluse, a small, varied relief covered in holm oaks, pines and aromatic shrubs. The loop also follows the bank of the Canal de Carpentras for a stretch before bringing you back to the car park.",
+        "switches": "From the Pont de Pichichi car park into the woods of the foothills; along the bank of the Canal de Carpentras; back to the car park.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, A04 Balade & Découverte - La Parisienne (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/avignon/a04-balade-decouverte-la-parisienne/provence-5517229-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through holm oaks and pines in the hills above Velleron, or the bank of the Canal de Carpentras): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.6 km from The car park at the Pont de Pichichi, Chemin des Murets (Velleron), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 22 OSM ways along the published line, 6.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the Pont de Pichichi, follow the yellow PR waymarks up into the wooded foothills of the Monts de Vaucluse, then round the loop along the bank of the Canal de Carpentras and back to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 101 m of climb, 1 h 30, Facile, between 91 m and 168 m (Vaucluse Provence Attractivité, walk page on provenceguide.com); measured on the board’s GPX: 6.6 km. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “A04 Balade & Découverte - La Parisienne” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «A04 Balade & Découverte - La Parisienne» on provenceguide.com: route, figures, directions and GPX (Apidae, Office de Tourisme du Grand Avignon)",
+          "OpenStreetMap ways along the board’s line (22 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","The path along the Canal de Carpentras can be muddy and slippery after rain, the page warns: avoid the day after rain and keep your dog close along the open canal"],
+      terrainType: "Woodland paths and a canal bank",
+      shadeDescription: "Much of the loop is under holm oaks and pines; the canal bank is more open.",
+      terrainDescription: "Paths wind through the small, varied hills that form the foothills of the Monts de Vaucluse, under holm oaks, pines and aromatic shrubs, home to discreet protected mammals such as the genet. Part of the loop follows the bank of the Canal de Carpentras.",
+      waterDescription: "The page names no drinking water on the walk; the Canal de Carpentras runs beside part of it. Bring water and a bowl for your dog.",
+      dogNotes: "The canal is open water along part of the loop: keep your dog close there so it doesn’t jump in.",
+      tips: "Start at the car park by the Pont de Pichichi on the Chemin des Murets, Velleron: 6 km with 101 m of climb, 1 h 30 as the tourist office lists, Facile. The page says the walk suits every season, best in autumn and spring. In the hunting season, check for hunting drives before you go.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: A04 Balade & Découverte - La Parisienne", url: "https://www.provenceguide.com/equipements/avignon/a04-balade-decouverte-la-parisienne/provence-5517229-1.html" },
+        { label: "Vaucluse Provence: A04 Balade & Découverte - La Parisienne", url: "https://www.provenceguide.com/equipements/avignon/a04-balade-decouverte-la-parisienne/provence-5517229-1.html" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/28/61/10566940/FS+-+espaces+remarquables_velleron.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.964626, lng: 5.0452, label: "The car park at the Pont de Pichichi, Chemin des Murets (Velleron), the published start" },
+      desc: "An easy loop from Velleron through the holm-oak and pine woods of the foothills of the Monts de Vaucluse and along the Canal de Carpentras: 6 km, 1 h 30 as Vaucluse Provence lists."
+    },
+    'provence-bondelon-fontaine-de-vaucluse': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “M02 Bondelon”, drawn on 44 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page M02 on provenceguide.com (Apidae): a loop from the paid car parks on the D25 or D24 in Fontaine-de-Vaucluse; the page gives 7 km, 257 m and 2 h 30, Facile; measured on the board’s GPX 7.63 km and 245 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 7 km). Commune: Fontaine-de-Vaucluse (Vaucluse). The page has no step list: the directions follow the landmarks it names (the old cart tracks with their polished ruts, the old hill fort of Bondelon above them, dry-stone walls, viewpoints over the Sorgue) with the yellow PR waymarking. Roads, as the page gives them: the start from a car park on the D25 or D24; the page names no road walking on the loop, which follows old cart tracks. A hill walk (high point 207 m) on old cart tracks through dry-stone terraces; the village sights the page lists (Petrarch’s gardens, the paper mill, the spring of the Sorgue) are extras, not the walk. The page says spring is the best season and asks for good walking shoes, water and a cap. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontaine-de-Vaucluse – chemins charretiers – oppidum de Bondelon – Sorgue (Fontaine-de-Vaucluse)",
+      distance: 7.6,
+      elevation: 257,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Fontaine-de-Vaucluse on old cart tracks below the hill fort of Bondelon, as the board publishes it (7 km on the page, 7.6 km measured; 257 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at one of the paid car parks on the D25 or D24 in Fontaine-de-Vaucluse, the page’s start.",
+        "sequence": "From the car park, follow the waymarked loop out onto the old cart tracks, where the rock still shows the polished ruts left by cart wheels, called rodans. The tracks run below the old hill fort of Bondelon, which overlooks the circuit, between dry-stone walls and terraces, with viewpoints over the valley of the Sorgue. Complete the loop back down to Fontaine-de-Vaucluse and the car park.",
+        "switches": "From the car park onto the old cart tracks; below the hill fort of Bondelon, past dry-stone walls; viewpoints over the Sorgue; back down to Fontaine-de-Vaucluse.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, M02 Bondelon (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/m02-bondelon/provence-5855287-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the polished cart ruts (rodans) in the limestone of an old cart track above Fontaine-de-Vaucluse, with dry-stone walls beside it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.6 km from The car park on the D25 or D24 (Fontaine-de-Vaucluse), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 44 OSM ways along the published line, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the D25 or D24, follow the yellow PR waymarks up onto the old cart tracks below the hill fort of Bondelon, then round past the dry-stone walls and the viewpoints over the Sorgue and back down to Fontaine-de-Vaucluse, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km loop, 257 m of climb, 2 h 30, Facile, between 71 m and 207 m (Vaucluse Provence Attractivité, walk page on provenceguide.com); measured on the board’s GPX: 7.6 km. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “M02 Bondelon” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «M02 Bondelon» on provenceguide.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (44 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Old cart tracks and dry-stone terraces",
+      shadeDescription: "The page says nothing about shade; plan for sun on the open tracks and viewpoints.",
+      terrainDescription: "Old cart tracks, still marked by smooth ruts worn into the rock, climb into the hills above Fontaine-de-Vaucluse below the old hill fort of Bondelon. The way passes dry-stone walls and other dry-stone work and opens onto views over the Sorgue.",
+      waterDescription: "The page asks walkers to bring water and names no water point on the walk. Bring water and a bowl for your dog.",
+      dogNotes: "Fontaine-de-Vaucluse is busy around the car parks and the spring: keep your dog on a lead there before and after the walk.",
+      tips: "Start at a paid car park on the D25 or D24 in Fontaine-de-Vaucluse: 7 km with 257 m of climb, 2 h 30 as the tourist office lists, Facile. The page recommends spring and asks for good walking shoes, water and a cap. In the village you can also see Petrarch’s gardens, the paper mill and the spring of the Sorgue.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: M02 Bondelon", url: "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/m02-bondelon/provence-5855287-1.html" },
+        { label: "Vaucluse Provence: M02 Bondelon", url: "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/m02-bondelon/provence-5855287-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.922025, lng: 5.127551, label: "The car park on the D25 or D24 (Fontaine-de-Vaucluse), the published start" },
+      desc: "A loop from Fontaine-de-Vaucluse on old cart tracks worn into the rock, below the hill fort of Bondelon and past dry-stone walls, with views over the Sorgue: 7 km, 2 h 30 as Vaucluse Provence lists."
+    },
+    'provence-beaumont-de-pertuis-collines': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales”, drawn on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): walk L14 of the Parc naturel régional du Luberon’s own selected walks, published by the agency, with a quote from a Chemins des Parcs trainee at the park. A loop from the Parking Gaston Brémond at Beaumont-de-Pertuis; the published 12 km, 283 m and 4h cover the whole walk (measured on the board’s GPX: 12.70 km, 238 m), so km1 uses the measured 12.7 km; the page gives 12 km. Commune: Beaumont-de-Pertuis (the page lists it under Pertuis), Vaucluse. Park: Parc naturel régional du Luberon. Protected areas: about 11% of the line is inside the protection perimeter of the Réserve naturelle géologique du Luberon, where only extracting fossils and minerals is banned; no rule on dogs. Roads, as the page gives them: the car park is at the south entrance of the village on the route de Mirabeau (D198); the page names no road stretch on the walk itself. The page calls it a long walk without much climb or technical difficulty, through farmland, garrigue and conifer and broadleaf woods. No flocks or pastoral zone in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking Gaston Brémond – fields and woods north-west of the village (Beaumont-de-Pertuis)",
+      distance: 12.7,
+      elevation: 283,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A long loop from Beaumont-de-Pertuis north-west through farmland and woods and back, as the board publishes it (12 km, 283 m of climb, 4:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking Gaston Brémond, at the south entrance of Beaumont-de-Pertuis on the route de Mirabeau (D198), the page’s start.",
+        "sequence": "From the Parking Gaston Brémond, follow the yellow PR waymarks out of Beaumont-de-Pertuis and head north-west through the fields of this old farming country, with garrigue between them and stretches of pine and broadleaf woodland. The loop reaches its far end about 4.5 km north-west of the village after some 7 km, then comes back by a different way, again alternating fields and woods, to the car park.",
+        "switches": "Out of the village from the Parking Gaston Brémond; north-west through fields, garrigue and woods; round the far end about 4.5 km out; back by a different way through woods and fields to the car park.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/luberon/beaumont-de-pertuis-entre-collines-boisees-et-cultures-ancestrales/provence-6718910-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path between lavandin fields and pine woods in the hills above Beaumont-de-Pertuis): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.7 km from Parking Gaston Brémond (Beaumont-de-Pertuis), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 46 OSM ways along the published line, 12.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking Gaston Brémond, follow the yellow PR waymarks north-west out of Beaumont-de-Pertuis through fields and woods, then round the loop and back to the car park, as the Luberon park’s walk L14 runs.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 12 km loop, 283 m of climb, 4 h, Difficile, between 342 m and 524 m (Vaucluse Provence Attractivité, walk page on provenceguide.com; Parc naturel régional du Luberon walk L14). Measured on the board’s GPX: 12.7 km, 238 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Luberon)",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Field tracks, garrigue and woodland paths",
+      shadeDescription: "Some shade in the pine and broadleaf woods; the fields and the garrigue between them are open.",
+      terrainDescription: "A long walk with little steep ground through the farming country of the southern Luberon: crop fields and lavandin, garrigue that flowers in spring, and stretches of pine and broadleaf woodland. The page suggests spring for the crops and flowers, or early summer for the cicadas and the lavandin.",
+      waterDescription: "No water point is given by the tourist board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The loop crosses farmland: keep your dog out of the crops and close to you near working fields. Part of the line is inside the protection perimeter of the Réserve naturelle géologique du Luberon: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the Parking Gaston Brémond at Beaumont-de-Pertuis: 12.7 km with 283 m of climb, 4 h as the page lists, Difficile for its length. Spring is the best time; in summer go early.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales", url: "https://www.provenceguide.com/equipements/luberon/beaumont-de-pertuis-entre-collines-boisees-et-cultures-ancestrales/provence-6718910-1.html" },
+        { label: "Vaucluse Provence: BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales", url: "https://www.provenceguide.com/equipements/luberon/beaumont-de-pertuis-entre-collines-boisees-et-cultures-ancestrales/provence-6718910-1.html" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.736641, lng: 5.689484, label: "Parking Gaston Brémond (Beaumont-de-Pertuis), the published start" },
+      desc: "A long, gentle loop from Beaumont-de-Pertuis through fields, flowering garrigue and pine and broadleaf woods of the southern Luberon: 12.7 km, 4 h as Vaucluse Provence lists."
+    },
+    'provence-cucuron-vaugines-pelerinage': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “CUCURON-VAUGINES - Chemin de pèlerinage”, drawn on 46 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): walk L12 of the Parc naturel régional du Luberon’s own selected walks, published by the agency, with a quote from a hiking guide of the compagnie Cèdres. A loop from the tourist office on the cours Pourrières in Cucuron, west to Vaugines and back; the published 8 km, 214 m and 1h30 cover the whole walk (measured on the board’s GPX: 7.88 km, 142 m), so km1 uses the measured 7.9 km; the page gives 8 km. Communes: Cucuron and Vaugines (Vaucluse). Park: Parc naturel régional du Luberon. Protected areas: about 100% of the line is inside the protection perimeter of the Réserve naturelle géologique du Luberon, where only extracting fossils and minerals is banned; no rule on dogs. Roads, as the page gives them: the walk crosses a road twice (before its point 4 and after point 6: “prudence en traversant la route”) and goes through the two villages; Vaugines’s centre bus stop is on the route. The page’s quote dwells on the heritage of the two villages, but the page sums the walk up as a walk between vineyards, a pond and wooded land, with the chapelle de l’Ermitage on the way; the line runs outside the villages between them. The page names a short balcony passage between its points 5 and 6. No flocks or pastoral zone in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cucuron – chapelle de l’Ermitage – Vaugines (Cucuron, Vaugines)",
+      distance: 7.9,
+      elevation: 214,
+      hours: '1.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Cucuron through vineyards and woods west to Vaugines and back, as the board publishes it (8 km, 214 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office on the cours Pourrières in Cucuron, the page’s start; park in front of it or below the Cave Louérion.",
+        "sequence": "From the tourist office in Cucuron, follow the yellow PR waymarks out of the village and north through vineyards and wooded land; the page names the chapelle de l’Ermitage on the way. The loop then turns west to Vaugines, crossing a road with care, and goes through the village. From Vaugines it comes back east towards Cucuron; there is a short balcony stretch above the slope, and a second road crossing before you return into Cucuron, home to the Bassin de l’Étang.",
+        "switches": "Out of Cucuron from the tourist office; north through vineyards and woods, past the chapelle de l’Ermitage; west to Vaugines, crossing a road with care; through Vaugines; back east along a short balcony stretch; across the road again; back into Cucuron.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, CUCURON-VAUGINES - Chemin de pèlerinage (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/luberon/cucuron-vaugines-chemin-de-pelerinage/provence-6718925-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path through the vineyards between Cucuron and Vaugines with the Luberon behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.9 km from The tourist office on the cours Pourrières (Cucuron), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 46 OSM ways along the published line, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the tourist office in Cucuron, follow the yellow PR waymarks north through vineyards and woods, then west to Vaugines and back east to Cucuron, as the Luberon park’s walk L12 runs.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8 km loop, 214 m of climb, 1 h 30, Facile, between 338 m and 486 m (Vaucluse Provence Attractivité, walk page on provenceguide.com; Parc naturel régional du Luberon walk L12). Measured on the board’s GPX: 7.9 km, 142 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “CUCURON-VAUGINES - Chemin de pèlerinage” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «CUCURON-VAUGINES - Chemin de pèlerinage» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Luberon)",
+          "Réserve naturelle géologique du Luberon (décret 87-827) and its protection perimeter (interprefectoral order 978 of 16 April 1996): only extracting fossils and minerals is banned; no rule on dogs",
+          "OpenStreetMap ways along the board’s line (46 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The loop crosses a road twice, once on the way out to Vaugines and once on the way back to Cucuron: keep your dog on a short lead at the crossings","On the way back there is a short balcony stretch above the slope: keep your dog close and on a lead there"],
+      terrainType: "Vineyard tracks, woodland paths and village streets",
+      shadeDescription: "Some shade in the wooded stretches; the vineyards are open.",
+      terrainDescription: "Tracks and paths between vineyards and wooded land at the foot of the Luberon link the villages of Cucuron and Vaugines, with the chapelle de l’Ermitage on the way. The page connects the route with the history of the Vaudois and names the Bassin de l’Étang in Cucuron.",
+      waterDescription: "No water point is given by the tourist board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The walk goes through two villages and past vineyards: keep your dog on a lead in the streets and out of the vines, as the page asks walkers to respect the farmers’ and winegrowers’ work. Part of the line is inside the protection perimeter of the Réserve naturelle géologique du Luberon: don’t let your dog dig, and leave fossils where they lie.",
+      tips: "Start at the tourist office on the cours Pourrières in Cucuron: 7.9 km with 214 m of climb, 1 h 30 as the page lists, Facile. Zou! buses stop in Cucuron and in the centre of Vaugines, on the route.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: CUCURON-VAUGINES - Chemin de pèlerinage", url: "https://www.provenceguide.com/equipements/luberon/cucuron-vaugines-chemin-de-pelerinage/provence-6718925-1.html" },
+        { label: "Vaucluse Provence: CUCURON-VAUGINES - Chemin de pèlerinage", url: "https://www.provenceguide.com/equipements/luberon/cucuron-vaugines-chemin-de-pelerinage/provence-6718925-1.html" },
+        { label: "Interprefectoral order on the protection perimeter of the Réserve naturelle géologique du Luberon (PDF)", url: "https://www.parcduluberon.fr/wp-content/uploads/2017/01/arrete_perimetre_protection.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.94,"note":"the short there-and-back to the chapel of l’Ermitage above Cucuron"}],
+      startPoint: { lat: 43.774326, lng: 5.440777, label: "The tourist office on the cours Pourrières (Cucuron), the published start" },
+      desc: "A loop from Cucuron through vineyards and wooded land to the village of Vaugines and back, past the chapelle de l’Ermitage: 7.9 km, 1 h 30 as Vaucluse Provence lists."
+    },
+    'provence-tour-de-mange-tian-goult': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “GOULT - Tour de Mange-Tian”, drawn on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): one of the Parc naturel régional du Luberon’s own selected walks, published by the agency, with a quote from a trainee at the park. A loop from the car park on the place de la Libération in Goult; the published 4 km, 253 m and 1h30 cover the whole walk (measured on the board’s GPX: 4.22 km, 225 m), so km1 uses the measured 4.2 km; the page gives 4 km. Commune: Goult (Vaucluse). Park: Parc naturel régional du Luberon. Protected areas: none given. Roads, as the page gives them: two crossings of the D60 (at its points 2 and 6: “prudence lors de la traversée de route”) and the calades (stepped lanes) of Goult at the end. The page names two fords (after points 2 and 5: turn back if the stream is in spate after rain) and, after point 4, a steep descent with a passage along a ledge (corniche) on a wooden footbridge. The walk alternates garrigue and forest and passes rural dry-stone heritage (bories, a windmill, a cave chapel, a miniature dry-stone village); it is a short hill walk, not a village stroll. No flocks or pastoral zone in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Place de la Libération – Mange-Tian – Goult (Goult)",
+      distance: 4.2,
+      elevation: 253,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short loop on a stem walked both ways from Goult west through garrigue and woods past dry-stone heritage and back up to the village, as the board publishes it (4 km, 253 m of climb, 1:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the place de la Libération, in front of the church of Goult, the page’s start.",
+        "sequence": "From the car park in front of the church, follow the yellow PR waymarks out of Goult and west. Cross the D60 with care, then ford the stream. The path alternates garrigue and forest past hidden bories, a windmill, a cave chapel and a miniature village built in dry stone. Further on comes a steep descent with a stretch along a ledge on a wooden footbridge; after it you ford the stream a second time. Cross the D60 again with care and climb back into Goult by its calades to the place de la Libération.",
+        "switches": "West out of Goult from the place de la Libération; across the D60; ford; through garrigue and forest past bories, the windmill, the cave chapel and the dry-stone miniature village; steeply down along the ledge and the wooden footbridge; second ford; across the D60 again; up the calades back to the start.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, GOULT - Tour de Mange-Tian (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/luberon/goult-tour-de-mange-tian/provence-6718937-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a borie or the dry-stone miniature village in the garrigue below Goult): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.2 km from The car park on the place de la Libération, in front of the church (Goult), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 39 OSM ways along the published line, 4.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the place de la Libération, follow the yellow PR waymarks west out of Goult, across the D60 and the stream, then round through garrigue and woods and back up the calades to the village, as the Luberon park describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km loop, 253 m of climb, 1 h 30, Facile, between 139 m and 253 m (Vaucluse Provence Attractivité, walk page on provenceguide.com; Parc naturel régional du Luberon). Measured on the board’s GPX: 4.2 km, 225 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “GOULT - Tour de Mange-Tian” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «GOULT - Tour de Mange-Tian» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Luberon)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The walk fords a stream twice: after rain, if it is in spate, turn back, as the page advises","A steep descent includes a stretch along a ledge on a wooden footbridge: keep your dog on a short lead and take it slowly"],
+      terrainType: "Garrigue and woodland paths, two fords, stepped lanes",
+      shadeDescription: "Shade in the forest stretches; the garrigue is open.",
+      terrainDescription: "Short but with some climb: paths alternate garrigue and forest below Goult, past rural heritage in dry stone such as bories, a windmill, a cave chapel and a miniature village, with views of the Luberon, the Monts de Vaucluse and Mont Ventoux. The walk ends up the stepped calades of the village.",
+      waterDescription: "The walk fords a stream twice, but the page gives no drinking-water point. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a short lead at the two crossings of the D60 and in the streets of Goult at the end.",
+      tips: "Start at the place de la Libération in Goult, in front of the church: 4.2 km with 253 m of climb, 1 h 30 as the page lists, Facile. Skip it after heavy rain, when the fords can be in spate.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: GOULT - Tour de Mange-Tian", url: "https://www.provenceguide.com/equipements/luberon/goult-tour-de-mange-tian/provence-6718937-1.html" },
+        { label: "Vaucluse Provence: GOULT - Tour de Mange-Tian", url: "https://www.provenceguide.com/equipements/luberon/goult-tour-de-mange-tian/provence-6718937-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.863035, lng: 5.243487, label: "The car park on the place de la Libération, in front of the church (Goult), the published start" },
+      desc: "A short loop from Goult through garrigue and woods past bories, a windmill and a cave chapel, with views of the Luberon and Mont Ventoux: 4.2 km, 1 h 30 as Vaucluse Provence lists."
+    },
+    'provence-tete-du-soldat-lagnes': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “LAGNES - Tête du soldat et Mur de la peste”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): walk L02 of the Parc naturel régional du Luberon’s own selected walks, published by the agency, with a quote from the park’s sports-nature officer. A loop from the Place de la Mairie in Lagnes; the published 9 km, 300 m and 3h cover the whole walk (measured on the board’s GPX: 8.51 km, 241 m), so km1 uses the measured 8.5 km; the page gives 9 km. Commune: Lagnes (Vaucluse). Park: Parc naturel régional du Luberon. Protected areas: none given. Roads, as the page gives them: “Partie sur route au départ de la randonnée”, a stretch of road out of the village at the start (length not given); the rest is path through garrigue and Mediterranean forest. The page warns of a rocky path (“sentier rocailleux”) and asks for good shoes. The quote mentions a longer combined walk that runs the other way and the separate Lagnes discovery trail; neither is a variant of this walk. No flocks or pastoral zone in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Place de la Mairie – Tête du Soldat – Mur de la Peste (Lagnes)",
+      distance: 8.5,
+      elevation: 300,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lagnes up into the Monts de Vaucluse to the Tête du Soldat and along the Mur de la Peste and back, as the board publishes it (9 km, 300 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Place de la Mairie in Lagnes, the page’s start; park there or in the Allée des Tilleuls car park next to it.",
+        "sequence": "From the Place de la Mairie, leave the perched village of Lagnes on the road for a short way, watching for cars. Then follow the yellow PR waymarks up north-east into the Monts de Vaucluse on rocky paths through garrigue and cedar woods. The high part of the loop takes in the Tête du Soldat and runs along a stretch of the Mur de la Peste, the dry-stone wall built against the plague. The loop then turns east and comes back south-west past old cultivation terraces, with wide views, to Lagnes.",
+        "switches": "Out of Lagnes on the road from the Place de la Mairie; north-east up rocky paths through garrigue and cedars; Tête du Soldat; along the Mur de la Peste; east, then back south-west past the terraces; down to the Place de la Mairie.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, LAGNES - Tête du soldat et Mur de la peste (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/lagnes-tete-du-soldat-et-mur-de-la-peste/provence-6718944-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the dry-stone Mur de la Peste among the garrigue and cedars above Lagnes): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.5 km from The Place de la Mairie (Lagnes), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 41 OSM ways along the published line, 8.4 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Mairie, follow the road out of Lagnes, then the yellow PR waymarks up north-east to the Tête du Soldat and along the Mur de la Peste, and back down past the terraces to the village, as the Luberon park’s walk L02 runs.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km loop, 300 m of climb, 3 h, Difficile, between 114 m and 326 m (Vaucluse Provence Attractivité, walk page on provenceguide.com; Parc naturel régional du Luberon walk L02). Measured on the board’s GPX: 8.5 km, 241 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “LAGNES - Tête du soldat et Mur de la peste” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «LAGNES - Tête du soldat et Mur de la peste» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Luberon)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The path is rocky, as the page warns: wear good shoes and check your dog’s paws","The walk starts with a stretch on the road out of Lagnes: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Rocky paths in garrigue and cedar woods",
+      shadeDescription: "Shade in the cedar and Mediterranean woods; the garrigue is open.",
+      terrainDescription: "A classic of the Monts de Vaucluse: rocky paths climb from the perched village of Lagnes through garrigue and Mediterranean forest with cedars, along the dry-stone Mur de la Peste and past old cultivation terraces, with wide views over the Luberon country.",
+      waterDescription: "No water point is given by the tourist board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead on the road at the start; up on the hill the rocky ground is hard on paws.",
+      tips: "Start on the Place de la Mairie in Lagnes: 8.5 km with 300 m of climb, 3 h as the page lists, Difficile. Zou! line 914 from L’Isle-sur-la-Sorgue stops on the square.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: LAGNES - Tête du soldat et Mur de la peste", url: "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/lagnes-tete-du-soldat-et-mur-de-la-peste/provence-6718944-1.html" },
+        { label: "Vaucluse Provence: LAGNES - Tête du soldat et Mur de la peste", url: "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/lagnes-tete-du-soldat-et-mur-de-la-peste/provence-6718944-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.891928, lng: 5.113663, label: "The Place de la Mairie (Lagnes), the published start" },
+      desc: "A loop from the perched village of Lagnes up rocky paths through garrigue and cedar woods to the Tête du Soldat and along the Mur de la Peste: 8.5 km, 3 h as Vaucluse Provence lists."
+    },
+    'provence-sources-du-riou-aurel': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “AUREL - Les sources du Riou”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): a loop from the Place de la Mairie in Aurel, with the Parc naturel régional du Mont-Ventoux as the page’s contact and a quote from the director of the Office de Tourisme Intercommunal Ventoux Sud. The page gives 7 km, 268 m and 3h, but the board’s own GPX measures 8.43 km (20% more) and 306 m, so the walk uses the measured figures: 8.4 km, 306 m, 3:00 h (the measured time matches the page’s 3h). Commune: Aurel (Vaucluse). Park: Parc naturel régional du Mont-Ventoux. Protected areas: none given. Roads, as the page gives them: two crossings of the D942 (at its points 4 and 5: “prudence lors de la traversée de la D942”); the quote says the walk alternates paths and tracks. The page says to walk round any flock and follow the rules with protection dogs (“chiens de protection”): patou line. It also asks walkers not to pick plants on the botanical trail or lavender in the fields, and to wear bright colours in the hunting season. No dog rule on the page.
+      // The stored line follows the board’s own line, 97% and 99%.
+      area: "Place de la Mairie – sentier botanique – sources du Riou (Aurel)",
+      distance: 8.4,
+      elevation: 306,
+      hours: '3',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Aurel west and north-west to the springs of the Riou and back through scree and pine woods; the stored figures are measured on the board’s GPX (8.4 km, 306 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Place de la Mairie in Aurel, where you can park, the page’s start.",
+        "sequence": "From the Place de la Mairie, leave the perched village of Aurel and follow the yellow PR waymarks west, then north-west, on paths and tracks past lavender fields and along a botanical trail with the local trees and shrubs named, to the springs of the Riou, a small stream that runs dry in summer. The loop crosses the D942 twice: take care each time. On the way you pass a scree slope, where the page’s author saw mouflons, before entering pine woods; the loop then comes back south-east to Aurel.",
+        "switches": "West out of Aurel from the Place de la Mairie; north-west past lavender fields and along the botanical trail; to the springs of the Riou; across the D942 twice with care; past the scree slope into the pine woods; back south-east to Aurel.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, AUREL - Les sources du Riou (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/mont-ventoux/aurel-les-sources-du-riou/provence-6806177-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the perched village of Aurel above flowering lavender fields in July): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.4 km from The Place de la Mairie (Aurel), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 37 OSM ways along the published line, 8.2 km, with 97% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Place de la Mairie, follow the yellow PR waymarks west out of Aurel, then north-west to the springs of the Riou, across the D942 and back south-east through the pine woods to the village.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured on the board’s GPX: 8.4 km loop, 306 m of climb, about 3:00 h, between 692 m and 841 m. The page gives 7 km, 268 m, 3 h, Facile, between 682 m and 785 m (Vaucluse Provence Attractivité, walk page on provenceguide.com). The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “AUREL - Les sources du Riou” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «AUREL - Les sources du Riou» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Mont-Ventoux, Office de Tourisme Intercommunal Ventoux Sud)",
+          "Figures measured on the board’s GPX (Terrarium elevation model): 8.43 km, 306 m of climb",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The loop crosses the D942 twice: keep your dog on a short lead and cross with care"],
+      terrainType: "Paths and tracks through fields, scree and pine woods",
+      shadeDescription: "Many stretches in pine woods; the lavender fields are open.",
+      terrainDescription: "Varied country below the perched village of Aurel: paths and tracks alternate, past lavender fields that flower in July and a botanical trail, to the springs of the little Riou. A scree slope, where mouflons can sometimes be seen, leads into pine woods.",
+      waterDescription: "The Riou is a small stream that runs dry in summer, as the page says; no drinking-water point is given. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead in the lavender fields and on the botanical trail, where nothing may be picked, and close to you on the scree, where wild mouflons live.",
+      tips: "Start on the Place de la Mairie in Aurel: 8.4 km with 306 m of climb, about 3 h (measured; the page says 7 km, 268 m, 3 h, Facile). July is lavender time; in the hunting season wear bright colours.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: AUREL - Les sources du Riou", url: "https://www.provenceguide.com/equipements/mont-ventoux/aurel-les-sources-du-riou/provence-6806177-1.html" },
+        { label: "Vaucluse Provence: AUREL - Les sources du Riou", url: "https://www.provenceguide.com/equipements/mont-ventoux/aurel-les-sources-du-riou/provence-6806177-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.128603, lng: 5.427641, label: "The Place de la Mairie (Aurel), the published start" },
+      desc: "A loop from the perched village of Aurel past lavender fields and a botanical trail to the springs of the Riou and back through scree and pine woods: 8.4 km, about 3 h as measured on the Vaucluse Provence line."
+    },
+    'provence-gypse-mormoiron': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “MORMOIRON – Le gypse”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): a loop from the car park on the chemin de Ratoneau in Mormoiron, with the Parc naturel régional du Mont-Ventoux as the page’s contact and a quote from the Office de Tourisme Intercommunal Ventoux Sud. The published 4 km, 147 m and 2h cover the whole walk (measured on the board’s GPX: 4.30 km, 116 m), so km1 uses the measured 4.3 km; the page gives 4 km. Commune: Mormoiron (Vaucluse). Park: Parc naturel régional du Mont-Ventoux. Protected areas: none given. Roads, as the page gives them: none named; the walk runs between cherry orchards, vineyards and olive groves and through a Scots pine wood. The page says to walk round any flock and follow the rules with protection dogs (“chiens de protection”): patou line. It asks walkers not to pick anything and to wear bright colours in the hunting season. No dog rule on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du chemin de Ratoneau – pine wood west of the village (Mormoiron)",
+      distance: 4.3,
+      elevation: 147,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from Mormoiron through orchards and a pine wood with views and back, as the board publishes it (4 km, 147 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the chemin de Ratoneau in Mormoiron, the page’s start.",
+        "sequence": "From the car park on the chemin de Ratoneau, follow the yellow PR waymarks south-west out of Mormoiron between cherry orchards, vineyards and old olive trees with gnarled trunks. The path turns west into a fragrant Scots pine wood, with viewpoints over the vineyards to the Dentelles de Montmirail. The loop then bends north and back east; near the end there is a wide view of Mont Ventoux and Mormoiron before you return to the car park.",
+        "switches": "South-west out of Mormoiron from the chemin de Ratoneau; between cherry orchards, vines and olive trees; west into the Scots pine wood and its viewpoints; north and back east, with Mont Ventoux ahead; back to the car park.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, MORMOIRON – Le gypse (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/mont-ventoux/mormoiron-le-gypse/provence-6806252-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the pine wood over the vineyards towards the Dentelles de Montmirail, or Mont Ventoux above Mormoiron): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.3 km from The car park on the chemin de Ratoneau (Mormoiron), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 19 OSM ways along the published line, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the chemin de Ratoneau, follow the yellow PR waymarks south-west out of Mormoiron, then west through the pine wood and back east to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km loop, 147 m of climb, 2 h, Facile, between 240 m and 342 m (Vaucluse Provence Attractivité, walk page on provenceguide.com). Measured on the board’s GPX: 4.3 km, 116 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “MORMOIRON – Le gypse” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «MORMOIRON – Le gypse» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Mont-Ventoux, Office de Tourisme Intercommunal Ventoux Sud)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Paths and tracks among orchards, vines and pines",
+      shadeDescription: "Shade in the Scots pine wood; the orchards, vines and olive groves are open.",
+      terrainDescription: "Small hills west of Mormoiron: the path runs between cherry orchards, vineyards and olive trees with gnarled trunks, then through a fragrant Scots pine wood with views over the vineyards to the Dentelles de Montmirail. The last stretch looks out over Mont Ventoux and the village.",
+      waterDescription: "No water point is given by the tourist board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The loop runs between orchards and vines: keep your dog out of the crops and close to you, as the page asks walkers not to pick anything.",
+      tips: "Start at the car park on the chemin de Ratoneau in Mormoiron: 4.3 km with 147 m of climb, 2 h as the page lists, Facile. In the hunting season wear bright colours.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: MORMOIRON – Le gypse", url: "https://www.provenceguide.com/equipements/mont-ventoux/mormoiron-le-gypse/provence-6806252-1.html" },
+        { label: "Vaucluse Provence: MORMOIRON – Le gypse", url: "https://www.provenceguide.com/equipements/mont-ventoux/mormoiron-le-gypse/provence-6806252-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.068064, lng: 5.181433, label: "The car park on the chemin de Ratoneau (Mormoiron), the published start" },
+      desc: "A short loop from Mormoiron between cherry orchards, vines and olive trees and through a Scots pine wood, with views to the Dentelles de Montmirail and Mont Ventoux: 4.3 km, 2 h as Vaucluse Provence lists."
+    },
+    'provence-toulourenc-saint-leger-du-ventoux': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 11, Vaucluse, Provence & Côte d’Azur).
+      // Provenceguide, itinéraires de randonnée en Vaucluse: “ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // Vaucluse Provence Attractivité walk page (Apidae): a there-and-back walk (Aller-retour) from the car park of the Maison forestière de Chanteperdrix at Saint-Léger-du-Ventoux, with the Parc naturel régional du Mont-Ventoux as the page’s contact. The published 8 km, 426 m and 3h cover the whole walk out and back (measured on the board’s GPX: 8.30 km, 394 m; the line goes out about 4.15 km and comes back the same way), so km1 uses the measured 8.3 km; the page gives 8 km. The visitor quote on the page says 350 m of climb; the page’s own figure of 426 m matches the measured line better (394 m) and is the one used. Commune: Saint-Léger-du-Ventoux (Vaucluse). Park: Parc naturel régional du Mont-Ventoux. Protected areas: none given. Roads, as the page gives them: the car park is just off the D40 after the bridge; no road stretch is named on the walk. A heritage trail on the geology and history of the Toulourenc valley with information panels along the way, in the hills of the valley, not a village stroll. The page says to walk round any flock and follow the rules with protection dogs (“chiens de protection”): patou line. It asks walkers not to pick anything and to wear bright colours in the hunting season. No dog rule on the page.
+      // The stored line follows the board’s own line, 99% and 97%.
+      area: "Maison forestière de Chanteperdrix – vallée du Toulourenc (Saint-Léger-du-Ventoux)",
+      distance: 8.3,
+      elevation: 426,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back walk from Chanteperdrix east along the Toulourenc valley and back the same way, as the board publishes it (8 km, 426 m of climb, 3:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Maison forestière de Chanteperdrix: from Saint-Léger-du-Ventoux take the D40 towards Sault and turn right into the car park just after the bridge, the page’s start.",
+        "sequence": "From the car park of the Maison forestière de Chanteperdrix, follow the yellow PR waymarks east along the Toulourenc valley. The path climbs above the valley to viewpoints, with information panels along the way on the valley’s geology and history. At the far end, about 4 km out, turn round and come back the same way to the car park.",
+        "switches": "East from the Chanteperdrix car park along the Toulourenc valley; up to the viewpoints past the information panels; turn round about 4 km out; back the same way.",
+        "sources": [
+          {
+            "label": "Vaucluse Provence Attractivité, ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique (GPX from the walk page)",
+            "url": "https://www.provenceguide.com/equipements/mont-ventoux/st-leger-du-ventoux-patrimoine-geologique-et-historique/provence-6806317-1.html",
+            "authority": "Vaucluse Provence Attractivité",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Toulourenc valley below the north face of Mont Ventoux from a viewpoint on the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from The car park of the Maison forestière de Chanteperdrix (Saint-Léger-du-Ventoux), as Provenceguide, itinéraires de randonnée en Vaucluse publishes it; the stored line is drawn on 35 OSM ways along the published line, 8.4 km, with 99% of the published line within 25 m of it and 97% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the Maison forestière de Chanteperdrix, follow the yellow PR waymarks east along the Toulourenc valley past the information panels, then back the same way to the car park.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8 km there and back, 426 m of climb, 3 h, Intermédiaire, between 400 m and 700 m (Vaucluse Provence Attractivité, walk page on provenceguide.com). Measured on the board’s GPX: 8.3 km, 394 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Vaucluse Provence Attractivité, “ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique” (walk page on provenceguide.com)",
+          "Vaucluse Provence Attractivité, walk page «ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique» on provenceguide.com: route, figures, directions and GPX (Apidae, Parc naturel régional du Mont-Ventoux)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 15 June to 15 September the Vaucluse prefecture closes the massifs on high fire-risk days (red level): check the next day’s map after 6 pm on risque-prevention-incendie.fr/vaucluse before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Valley-side paths with a steady climb",
+      shadeDescription: "The page gives no detail on shade; expect open stretches at the viewpoints.",
+      terrainDescription: "A heritage path in the Toulourenc valley: it climbs some 400 m in all to fine viewpoints, with information panels along the way on the valley’s rocks and history, and comes back the same way.",
+      waterDescription: "No water point is given by the tourist board on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close near the car park by the D40 at the start and end.",
+      tips: "Start at the car park of the Maison forestière de Chanteperdrix, off the D40 just after the bridge: 8.3 km there and back with 426 m of climb, 3 h as the page lists, Intermédiaire. In the hunting season wear bright colours.",
+      sourceLinks: [
+        { label: "Vaucluse Provence: ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique", url: "https://www.provenceguide.com/equipements/mont-ventoux/st-leger-du-ventoux-patrimoine-geologique-et-historique/provence-6806317-1.html" },
+        { label: "Vaucluse Provence: ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique", url: "https://www.provenceguide.com/equipements/mont-ventoux/st-leger-du-ventoux-patrimoine-geologique-et-historique/provence-6806317-1.html" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.208857, lng: 5.27806, label: "The car park of the Maison forestière de Chanteperdrix (Saint-Léger-du-Ventoux), the published start" },
+      desc: "A there-and-back walk from Saint-Léger-du-Ventoux up the side of the Toulourenc valley to fine viewpoints, past panels on its geology and history: 8.3 km, 3 h as Vaucluse Provence lists."
     }
   };
 

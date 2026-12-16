@@ -11966,6 +11966,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-beaumont-de-pertuis-collines": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-belvedere-de-treguier-moustiers-sainte-marie": {
       "hours": 7,
       "noSunShare": 0,
@@ -11995,6 +12000,11 @@
       "hours": 8.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-boucle-de-boumandariel": {
       "hours": 8.5,
@@ -12241,6 +12251,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-cucuron-vaugines-pelerinage": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-dalle-a-empreintes-viens": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -12306,6 +12321,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-forteresse-de-mornas": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 13
+    },
     "provence-garagai-de-cagoloup": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -12341,6 +12361,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-gypse-mormoiron": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 19
+    },
     "provence-hameaux-de-sauze": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -12358,6 +12383,11 @@
     },
     "provence-la-lebriere": {
       "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-la-parisienne-velleron": {
+      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -12586,6 +12616,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-plateau-des-courens-beaumes": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pointe-grenier-la-madrague": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -12741,6 +12776,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-sources-du-riou-aurel": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-sources-du-rouveiret-digne-les-bains": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -12758,6 +12798,16 @@
     },
     "provence-tete-du-garnier-beuil": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "hours": 5.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -12785,6 +12835,11 @@
       "hours": 7.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 18
     },
     "provence-tour-de-praconteau-peyruis": {
       "hours": 7.3,
