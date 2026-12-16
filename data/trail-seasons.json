@@ -39159,6 +39159,18 @@
         "highPoint": 288
       }
     },
+    "tuscany-osm-acquadalto-loop": {
+      "highPoint": 827,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 827
+      }
+    },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "highPoint": 1057,
       "snow": {
@@ -39267,6 +39279,18 @@
         "highPoint": 822
       }
     },
+    "tuscany-osm-casa-magona-casa-giuncaine": {
+      "highPoint": 730,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 730
+      }
+    },
     "tuscany-osm-casa-rossa-case-castiglione": {
       "highPoint": 476,
       "snow": {
@@ -39291,6 +39315,18 @@
         "highPoint": 998
       }
     },
+    "tuscany-osm-cascina-di-spedaletto-culipiana": {
+      "highPoint": 1123,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1123
+      }
+    },
     "tuscany-osm-case-lavacchini-rombiciaio": {
       "highPoint": 1363,
       "snow": {
@@ -39303,6 +39339,18 @@
         "highPoint": 1363
       }
     },
+    "tuscany-osm-casoli-lucchio": {
+      "highPoint": 691,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 691
+      }
+    },
     "tuscany-osm-castagno-d-andrea-il-casone": {
       "highPoint": 744,
       "snow": {
@@ -39313,6 +39361,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 744
+      }
+    },
+    "tuscany-osm-castello-di-valenzano-il-casotto": {
+      "highPoint": 958,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 958
       }
     },
     "tuscany-osm-cerreta-monte-coloreta": {
@@ -39337,6 +39397,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 676
+      }
+    },
+    "tuscany-osm-chitignano-sgolo-del-rogai": {
+      "highPoint": 1151,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1151
       }
     },
     "tuscany-osm-colonnata-carmignanello": {
@@ -39423,6 +39495,18 @@
         "highPoint": 751
       }
     },
+    "tuscany-osm-figline-bagnolo-di-sopra": {
+      "highPoint": 323,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 323
+      }
+    },
     "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio": {
       "highPoint": 383,
       "snow": {
@@ -39433,6 +39517,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 383
+      }
+    },
+    "tuscany-osm-fonte-del-baregno-l-imposto": {
+      "highPoint": 1386,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1386
       }
     },
     "tuscany-osm-galceti-passo-della-collina": {
@@ -39505,6 +39601,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1093
+      }
+    },
+    "tuscany-osm-giuliano-casa-taverni": {
+      "highPoint": 1065,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1065
       }
     },
     "tuscany-osm-grezzano-passo-del-giogo": {
@@ -39787,6 +39895,18 @@
         "highPoint": 746
       }
     },
+    "tuscany-osm-pietrabuona-sant-anna": {
+      "highPoint": 681,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 681
+      }
+    },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "highPoint": 1302,
       "snow": {
@@ -39845,6 +39965,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 607
+      }
+    },
+    "tuscany-osm-pontenano-abetina-dei-bardi": {
+      "highPoint": 1143,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1143
       }
     },
     "tuscany-osm-pontepetri-poggio-del-ronco": {
@@ -39989,6 +40121,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 535
+      }
+    },
+    "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
+      "highPoint": 1164,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1164
       }
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {

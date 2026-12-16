@@ -24785,6 +24785,102 @@
       "quote": "CA_RF · Rufina – Mulino dei Pesci · difficoltà E",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T09:00:00.000Z"
+    },
+    "tuscany-osm-figline-bagnolo-di-sopra": {
+      "url": "https://www.openstreetmap.org/relation/933508",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "412B: Bagnolo di Sopra – Figline Pian di Gello",
+      "quote": "412B · Bagnolo di Sopra – Figline Pian di Gello · difficoltà E · codice LPON412B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-cascina-di-spedaletto-culipiana": {
+      "url": "https://www.openstreetmap.org/relation/1026254",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "413: Cascina di Spedaletto – Culipiana",
+      "quote": "413 · Cascina di Spedaletto – Culipiana · difficoltà E · codice LPON4130",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-pietrabuona-sant-anna": {
+      "url": "https://www.openstreetmap.org/relation/3715776",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "255: Sant’Anna – Pietrabuona",
+      "quote": "255 · Sant’Anna – Pietrabuona · difficoltà E · 4.9 km · codice LPTN2550",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
+      "url": "https://www.openstreetmap.org/relation/6818501",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "427A: Faggio di San Giuseppe – Sasso Bibbio",
+      "quote": "427A · Faggio di San Giuseppe – Sasso Bibbio · difficoltà E · codice LPON427A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-acquadalto-loop": {
+      "url": "https://www.openstreetmap.org/relation/10742978",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "40: Acquadalto – Acquadalto",
+      "quote": "40 · Acquadalto – Acquadalto · tempo 5:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-casoli-lucchio": {
+      "url": "https://www.openstreetmap.org/relation/13405932",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "386: Casoli – Lucchio",
+      "quote": "386 · Casoli – Lucchio · difficoltà E · 4.2 km · tempo 2:10 · codice LLUN3860",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-pontenano-abetina-dei-bardi": {
+      "url": "https://www.openstreetmap.org/relation/944609",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "946: Sentiero 900 presso Abetina dei Bardi – Pontenano",
+      "quote": "946 · Sentiero 900 presso Abetina dei Bardi – Pontenano · difficoltà E · 5.0 km · codice LARC9460",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-castello-di-valenzano-il-casotto": {
+      "url": "https://www.openstreetmap.org/relation/3272068",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "016: Castello di Valenzano – Sentiero 015 presso Il Casotto",
+      "quote": "016 · Castello di Valenzano – Sentiero 015 presso Il Casotto · difficoltà T · codice LARE0160",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-chitignano-sgolo-del-rogai": {
+      "url": "https://www.openstreetmap.org/relation/15443900",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "028: Sentiero 50 presso Sgolo del Rogai – Chitignano",
+      "quote": "028 · Sentiero 50 presso Sgolo del Rogai – Chitignano · difficoltà E · codice LARE0280",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-fonte-del-baregno-l-imposto": {
+      "url": "https://www.openstreetmap.org/relation/15488258",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "013: Fonte del Baregno – Sentiero 012 presso l’Imposto",
+      "quote": "013 · Fonte del Baregno – Sentiero 012 presso l’Imposto · difficoltà E · codice LARE0130",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-giuliano-casa-taverni": {
+      "url": "https://www.openstreetmap.org/relation/15488570",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "011: Sentiero 003 presso Casa Taverni – Via Romea nei pressi di Giuliano",
+      "quote": "011 · Sentiero 003 presso Casa Taverni – Via Romea nei pressi di Giuliano · difficoltà E · codice LARE0110",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "tuscany-osm-casa-magona-casa-giuncaine": {
+      "url": "https://www.openstreetmap.org/relation/14945835",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "931A: Sentiero 30 presso Casa Giuncaine – Sentiero 31 presso Casa Magona",
+      "quote": "931A · Sentiero 30 presso Casa Giuncaine – Sentiero 31 presso Casa Magona · difficoltà T · 1.8 km · codice LARC931A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
     }
   }
 }
