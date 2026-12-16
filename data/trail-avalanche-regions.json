@@ -5203,6 +5203,30 @@
       ],
       "highPoint": 847
     },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 905
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1014
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 786
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 930
+    },
     "lombardy-osm-bratta-colderone": {
       "regions": [
         "IT-25-BG-02"
@@ -5215,11 +5239,41 @@
       ],
       "highPoint": 1009
     },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1018
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1014
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 1038
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 758
+    },
     "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 1059
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 837
     },
     "lombardy-osm-costa-di-serina-passo-barbata": {
       "regions": [
@@ -5240,11 +5294,23 @@
       ],
       "highPoint": 1820
     },
+    "lombardy-osm-frerola-algua-bracca": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 997
+    },
     "lombardy-osm-gromolo-monte-soresano": {
       "regions": [
         "IT-25-BG-02"
       ],
       "highPoint": 951
+    },
+    "lombardy-osm-luzzana-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 790
     },
     "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
       "regions": [
@@ -5258,6 +5324,12 @@
       ],
       "highPoint": 790
     },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 821
+    },
     "lombardy-osm-san-gregorio-colle-del-giogo": {
       "regions": [
         "IT-25-BG-02"
@@ -5270,6 +5342,36 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1582
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 999
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1046
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 749
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 884
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1011
     },
     "lombardy-osm-zogno-casel": {
       "regions": [

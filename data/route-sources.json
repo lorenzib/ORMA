@@ -24121,6 +24121,142 @@
       "quote": "Départ : Parking des Aires, Mison · Boucle · Distance : 5,1 km · Dénivelé positif : 170 m · Durée : 1 h 30 · Difficulté : Très facile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T12:00:00.000Z"
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "url": "https://www.openstreetmap.org/relation/12222714",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "155: Sottochiesa – Fraggio",
+      "quote": "155 · Sottochiesa – Fraggio · difficoltà E · tempo 1:10 · codice DBGA1550",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "url": "https://www.openstreetmap.org/relation/11092857",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "222B: Casere – Piana-Sasso del Ferro",
+      "quote": "222B · Casere – Piana-Sasso del Ferro · difficoltà E · 2.31 km · salita 323 m · tempo 1:00 · codice DVAA222B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "url": "https://www.openstreetmap.org/relation/14389136",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "314: Bregazzana – Monte Martica",
+      "quote": "314 · Bregazzana – Monte Martica · difficoltà E · 7.0 km · salita 529 m · tempo 2:30 · codice DVAA3140",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "url": "https://www.openstreetmap.org/relation/1653046",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "316: Bedero Valcuvia (via Ganna) – Monte Martica",
+      "quote": "316 · Bedero Valcuvia (via Ganna) – Monte Martica · difficoltà E · 4.0 km · tempo 2:30 · codice DVAA3160",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "url": "https://www.openstreetmap.org/relation/2346039",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "314B: Brinzio – Monte Martica",
+      "quote": "314B · Brinzio – Monte Martica · difficoltà E · 2.7 km · salita 515 m · tempo 1:30 · codice DVAA314B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "url": "https://www.openstreetmap.org/relation/12300528",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "704: Vigolo – Colle Cargadura",
+      "quote": "704 · Vigolo – Colle Cargadura · difficoltà E · tempo 1:30 · codice DBGA7040",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-frerola-algua-bracca": {
+      "url": "https://www.openstreetmap.org/relation/12089551",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "597: Frerola (Algua) – Bracca",
+      "quote": "597 · Frerola (Algua) – Bracca · difficoltà E · tempo 3:00 · codice DBGA5970",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "url": "https://www.openstreetmap.org/relation/9974447",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "536: Selvino – Trevasco (Nembro)",
+      "quote": "536 · Selvino – Trevasco (Nembro) · difficoltà E · codice DBGA5360",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "url": "https://www.openstreetmap.org/relation/14450428",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "461: Besano – Monte Pravello",
+      "quote": "461 · Besano – Monte Pravello · difficoltà E · 6.58 km · salita 684 m · tempo 2:20 · codice DVAA4610",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "url": "https://www.openstreetmap.org/relation/11826028",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "594A: Ambria – Pizzo di Spino",
+      "quote": "594A · Ambria – Pizzo di Spino · difficoltà E · codice DBGA594A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "url": "https://www.openstreetmap.org/relation/10932816",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "512: Vall’Alta (Albino) – Vall’Alta (Albino)",
+      "quote": "512 · Vall’Alta (Albino) – Vall’Alta (Albino) · difficoltà E · 8.7 km · salita 560 m · tempo 2:20 · codice DBGA5120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "url": "https://www.openstreetmap.org/relation/10765058",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "Corna Imagna – Corna Imagna",
+      "quote": "Corna Imagna – Corna Imagna · 5.0 km",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "url": "https://www.openstreetmap.org/relation/2858269",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "306: Rasa di Varese – Santa Maria del Monte",
+      "quote": "306 · Rasa di Varese – Santa Maria del Monte · difficoltà E · 1.5 km · salita 300 m · tempo 1:00 · codice DVAA3060",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-luzzana-loop": {
+      "url": "https://www.openstreetmap.org/relation/12253056",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "611: Luzzana – Luzzana",
+      "quote": "611 · Luzzana – Luzzana · difficoltà E · tempo 3:00 · codice DBGA6110",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "url": "https://www.openstreetmap.org/relation/14465979",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "380: Bedero Valcuvia – Monte Scerre’",
+      "quote": "380 · Bedero Valcuvia – Monte Scerre’ · difficoltà E · 2.296 km · salita 287 m · tempo 1:00 · codice DVAA3800",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "url": "https://www.openstreetmap.org/relation/12119239",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "229: Catene (Sorisole) – Forcella del Sorriso",
+      "quote": "229 · Catene (Sorisole) – Forcella del Sorriso",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "url": "https://www.openstreetmap.org/relation/12252976",
+      "publisher": "CAI waymarked paths of the Lombard pre-Alps (Rete Escursionistica Lombarda), kept by the CAI sections and parks, as mapped on OpenStreetMap",
+      "name": "610: Trescore Balneario – Pizzo Casgnola",
+      "quote": "610 · Trescore Balneario – Pizzo Casgnola · difficoltà E · tempo 1:50 · codice DBGA6100",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-11T14:00:00.000Z"
     }
   }
 }

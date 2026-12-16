@@ -6606,6 +6606,26 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "hours": 4.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "lombardy-osm-bratta-colderone": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -6616,8 +6636,33 @@
       "noSunShare": 0,
       "points": 12
     },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "hours": 5.2,
+      "noSunShare": 0.22,
+      "points": 18
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "hours": 6.3,
+      "noSunShare": 0.14,
+      "points": 14
+    },
     "lombardy-osm-cavaggio-corna-imagna-piazzacava": {
       "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -6636,9 +6681,19 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "lombardy-osm-frerola-algua-bracca": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-osm-gromolo-monte-soresano": {
       "hours": 3.5,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-osm-luzzana-loop": {
+      "hours": 6.8,
+      "noSunShare": 0,
       "points": 20
     },
     "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
@@ -6651,6 +6706,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 13
+    },
     "lombardy-osm-san-gregorio-colle-del-giogo": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -6658,6 +6718,31 @@
     },
     "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
       "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },

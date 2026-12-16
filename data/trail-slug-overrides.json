@@ -14608,6 +14608,91 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "lombardy-osm-sottochiesa-fraggio": {
+      "name": "Sottochiesa to Fraggio",
+      "slug": "sottochiesa-to-fraggio",
+      "gloss": "path 155 from Sottochiesa up through the woods and open slopes of the Bergamo pre-Alps to Fraggio, and back the same way"
+    },
+    "lombardy-osm-casere-piana-sasso-del-ferro": {
+      "name": "Casere to Piana-Sasso del Ferro",
+      "slug": "casere-to-piana-sasso-del-ferro",
+      "gloss": "path 222B from Casere up through the woods and open slopes of the Varese pre-Alps to Piana-Sasso del Ferro, and back the same way"
+    },
+    "lombardy-osm-bregazzana-monte-martica": {
+      "name": "Bregazzana to Monte Martica",
+      "slug": "bregazzana-to-monte-martica",
+      "gloss": "path 314 from Bregazzana up through the woods and open slopes of the Varese pre-Alps to Monte Martica, and back the same way"
+    },
+    "lombardy-osm-bedero-valcuvia-monte-martica": {
+      "name": "Bedero Valcuvia to Monte Martica",
+      "slug": "bedero-valcuvia-to-monte-martica",
+      "gloss": "path 316 from Bedero Valcuvia up through the woods and open slopes of the Varese pre-Alps to Monte Martica, and back the same way"
+    },
+    "lombardy-osm-brinzio-monte-martica": {
+      "name": "Brinzio to Monte Martica",
+      "slug": "brinzio-to-monte-martica",
+      "gloss": "path 314B from Brinzio up through the woods and open slopes of the Varese pre-Alps to Monte Martica, and back the same way"
+    },
+    "lombardy-osm-vigolo-colle-cargadura": {
+      "name": "Vigolo to Colle Cargadura",
+      "slug": "vigolo-to-colle-cargadura",
+      "gloss": "path 704 from Vigolo up through the woods and open slopes of the mountains above Lake Iseo to Colle Cargadura, and back the same way"
+    },
+    "lombardy-osm-frerola-algua-bracca": {
+      "name": "Frerola (Algua) to Bracca",
+      "slug": "frerola-algua-to-bracca",
+      "gloss": "path 597 from Frerola (Algua) up through the woods and open slopes of the Bergamo pre-Alps to Bracca, and back the same way"
+    },
+    "lombardy-osm-selvino-trevasco-nembro": {
+      "name": "Selvino to Trevasco (Nembro)",
+      "slug": "selvino-to-trevasco-nembro",
+      "gloss": "path 536 from Selvino down through the woods and open slopes of the Bergamo pre-Alps to Trevasco (Nembro), and back the same way"
+    },
+    "lombardy-osm-besano-monte-pravello": {
+      "name": "Besano to Monte Pravello",
+      "slug": "besano-to-monte-pravello",
+      "gloss": "path 461 from Besano up through the woods and open slopes of the Varese pre-Alps to Monte Pravello, and back the same way"
+    },
+    "lombardy-osm-ambria-pizzo-di-spino": {
+      "name": "Ambria to Pizzo di Spino",
+      "slug": "ambria-to-pizzo-di-spino",
+      "gloss": "path 594A from Ambria up through the woods and open slopes of the Bergamo pre-Alps to Pizzo di Spino, and back the same way"
+    },
+    "lombardy-osm-vall-alta-albino-loop": {
+      "name": "Vall’Alta (Albino) loop",
+      "slug": "vall-alta-albino-loop",
+      "gloss": "a loop on path 512 from Vall’Alta (Albino), past Santuario di Altino, through the woods and open slopes of the Bergamo pre-Alps"
+    },
+    "lombardy-osm-corna-imagna-loop": {
+      "name": "Corna Imagna loop",
+      "slug": "corna-imagna-loop",
+      "gloss": "a loop on the waymarked path from Corna Imagna, past Regorda, Cà Berizzi, Siva, Roncaglia, Calcinone and Cà Gavaggio, through the woods and open slopes of the Bergamo pre-Alps"
+    },
+    "lombardy-osm-rasa-di-varese-santa-maria-del-monte": {
+      "name": "Rasa di Varese to Santa Maria del Monte",
+      "slug": "rasa-di-varese-to-santa-maria-del-monte",
+      "gloss": "path 306 from Rasa di Varese up through the woods and open slopes of the Varese pre-Alps to Santa Maria del Monte, and back the same way"
+    },
+    "lombardy-osm-luzzana-loop": {
+      "name": "Luzzana loop",
+      "slug": "luzzana-loop",
+      "gloss": "a loop on path 611 from Luzzana, past Pizzo Casgnola and S. Antonio, through the woods and open slopes of the Bergamo pre-Alps"
+    },
+    "lombardy-osm-bedero-valcuvia-monte-scerre": {
+      "name": "Bedero Valcuvia to Monte Scerre",
+      "slug": "bedero-valcuvia-to-monte-scerre",
+      "gloss": "path 380 from Bedero Valcuvia up through the woods and open slopes of the Varese pre-Alps to Monte Scerre, and back the same way"
+    },
+    "lombardy-osm-catene-sorisole-forcella-del-sorriso": {
+      "name": "Catene (Sorisole) to Forcella del Sorriso",
+      "slug": "catene-sorisole-to-forcella-del-sorriso",
+      "gloss": "path 229 from Catene (Sorisole) up through the woods and open slopes of the Bergamo pre-Alps to Forcella del Sorriso, and back the same way"
+    },
+    "lombardy-osm-trescore-balneario-pizzo-casgnola": {
+      "name": "Trescore Balneario to Pizzo Casgnola",
+      "slug": "trescore-balneario-to-pizzo-casgnola",
+      "gloss": "path 610 from Trescore Balneario up through the woods and open slopes of the Bergamo pre-Alps to Pizzo Casgnola, and back the same way"
     }
   }
 }
