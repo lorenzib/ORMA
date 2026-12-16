@@ -1,0 +1,16 @@
+// hautes-alpes-pont-de-l-alp-l-alpe-du-lauzet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Pont de l'Alp up across open slopes and pastures past Chapelle Notre-Dame du Mont-Carmel to L'Alpe du Lauzet, and back the same way": "il sentiero segnato dal Pont de l'Alp su pendii aperti e pascoli passando per Chapelle Notre-Dame du Mont-Carmel fino a L'Alpe du Lauzet, e ritorno per la stessa via",
+  "The waymarked path from Pont de l'Alp up across open slopes and pastures past Chapelle Notre-Dame du Mont-Carmel to L'Alpe du Lauzet, and back the same way: 2.8 km there and back with 222 m of climb, about 1 h 30.": "Il sentiero segnato dal Pont de l'Alp su pendii aperti e pascoli passando per Chapelle Notre-Dame du Mont-Carmel fino a L'Alpe du Lauzet, e ritorno per la stessa via: 2,8 km andata e ritorno con 222 m di dislivello, circa 1 h 30.",
+  "Start at Pont de l'Alp: 1.4 km and about 222 m up to L'Alpe du Lauzet, then the same way back, about 1 h 30 in all, measured by ORMA. The top is at about 1,944 m, where snow lies late: a walk for summer and early autumn.": "Parti dal Pont de l'Alp: 1,4 km e circa 222 m di salita fino a L'Alpe du Lauzet, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. Il punto più alto è a circa 1.944 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Pont de l'Alp, Le Monêtier-les-Bains, where the waymarked path starts": "Pont de l'Alp, Le Monêtier-les-Bains, dove parte il sentiero segnato",
+  "Route map of L'Alpe du Lauzet from Pont de l'Alp: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pont de l'Alp a L'Alpe du Lauzet: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pont de l'Alp (Le Monêtier-les-Bains), at about 1,712 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont de l'Alp (Le Monêtier-les-Bains), a circa 1.712 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path past Chapelle Notre-Dame du Mont-Carmel to L'Alpe du Lauzet. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Notre-Dame du Mont-Carmel fino a L'Alpe du Lauzet. Torna per la stessa via.",
+  "The waymarked path signs at Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; back the same way.": "Segnavia del sentiero segnato al Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

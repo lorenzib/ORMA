@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "luesen-kreuzweg",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 136,
+    "highestPointM": 1064,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.745683,
+    "lng": 11.761989,
+    "label": "The Lüsener Straße by the Rosental hotel in Lüsen, where the Kreuzweg leaves the village"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.7458338,
+      "lng": 11.7609992,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.731232,
+      "lng": 11.782268,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The loop starts and ends on 240 m of the Lüsener Straße in the village and uses short stretches of farm lanes: keep your dog on a short lead there.",
+    "About 190 m of the path below the Rungg farms is a mountain path (T2): watch your footing.",
+    "The paths cross hay meadows and pass working farms: keep your dog on the path and away from farm animals.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Kreuzweg loop above Lüsen": "L’anello della Via Crucis sopra Luson",
+    "The Lüsener Straße by the Rosental hotel in Lüsen, where the Kreuzweg leaves the village": "La Via Luson vicino all’hotel Rosental a Luson, dove la Via Crucis lascia il paese",
+    "The loop starts and ends on 240 m of the Lüsener Straße in the village and uses short stretches of farm lanes: keep your dog on a short lead there.": "L’anello inizia e finisce su 240 m della Via Luson in paese e usa brevi tratti di stradine poderali: lì tieni il cane al guinzaglio corto.",
+    "About 190 m of the path below the Rungg farms is a mountain path (T2): watch your footing.": "Circa 190 m del sentiero sotto i masi di Rungg sono sentiero di montagna (T2): fai attenzione a dove metti i piedi.",
+    "The paths cross hay meadows and pass working farms: keep your dog on the path and away from farm animals.": "I sentieri attraversano prati da fieno e passano accanto a masi: tieni il cane sul sentiero e lontano dagli animali."
+  }
+}

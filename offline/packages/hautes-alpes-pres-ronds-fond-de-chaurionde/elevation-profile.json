@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pres-ronds-fond-de-chaurionde",
+  "distanceKm": 2.9,
+  "ascentM": 85,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1905
+    },
+    {
+      "km": 0.2,
+      "elev": 1945
+    },
+    {
+      "km": 0.5,
+      "elev": 1945
+    },
+    {
+      "km": 0.7,
+      "elev": 1954
+    },
+    {
+      "km": 0.9,
+      "elev": 1962
+    },
+    {
+      "km": 1.1,
+      "elev": 1963
+    },
+    {
+      "km": 1.3,
+      "elev": 1974
+    },
+    {
+      "km": 1.5,
+      "elev": 1965
+    },
+    {
+      "km": 1.6,
+      "elev": 1978
+    },
+    {
+      "km": 1.7,
+      "elev": 1966
+    },
+    {
+      "km": 1.9,
+      "elev": 1962
+    },
+    {
+      "km": 2.2,
+      "elev": 1953
+    },
+    {
+      "km": 2.4,
+      "elev": 1946
+    },
+    {
+      "km": 2.6,
+      "elev": 1945
+    },
+    {
+      "km": 2.8,
+      "elev": 1927
+    },
+    {
+      "km": 2.9,
+      "elev": 1905
+    }
+  ]
+}

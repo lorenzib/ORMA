@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bossare-loop",
+  "distanceKm": 3.5,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 262
+    },
+    {
+      "km": 0.3,
+      "elev": 242
+    },
+    {
+      "km": 0.5,
+      "elev": 233
+    },
+    {
+      "km": 0.8,
+      "elev": 237
+    },
+    {
+      "km": 0.9,
+      "elev": 215
+    },
+    {
+      "km": 1.1,
+      "elev": 230
+    },
+    {
+      "km": 1.3,
+      "elev": 272
+    },
+    {
+      "km": 1.6,
+      "elev": 322
+    },
+    {
+      "km": 1.8,
+      "elev": 350
+    },
+    {
+      "km": 2.1,
+      "elev": 395
+    },
+    {
+      "km": 2.4,
+      "elev": 379
+    },
+    {
+      "km": 2.6,
+      "elev": 296
+    },
+    {
+      "km": 2.9,
+      "elev": 274
+    },
+    {
+      "km": 3.2,
+      "elev": 247
+    },
+    {
+      "km": 3.4,
+      "elev": 257
+    },
+    {
+      "km": 3.5,
+      "elev": 262
+    }
+  ]
+}

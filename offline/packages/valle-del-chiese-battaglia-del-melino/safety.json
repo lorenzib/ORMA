@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-del-chiese-battaglia-del-melino",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.5,
+    "ascentM": 635,
+    "highestPointM": 1416,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 45.916319,
+    "lng": 10.602718,
+    "label": "The centre of Castel Condino, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9164063,
+      "lng": 10.602697,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9158148,
+      "lng": 10.6044677,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9151231,
+      "lng": 10.6019605,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.9192055,
+      "lng": 10.6026047,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.9 km of the walk is mountain path (T2), with a long, steady climb (an average gradient of about 21%): wear walking boots, take breaks and keep your dog close.",
+    "The first stretch and the end of the walk follow the village streets and lanes of Castel Condino: keep your dog on a short lead there.",
+    "Keep your dog away from the trenches at Plaze and the old positions on the Melino.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Monte Melino First World War positions from Castel Condino": "Le postazioni della Grande Guerra sul Monte Melino da Castel Condino",
+    "The centre of Castel Condino, the published start": "Il centro di Castel Condino, la partenza indicata",
+    "About 4.9 km of the walk is mountain path (T2), with a long, steady climb (an average gradient of about 21%): wear walking boots, take breaks and keep your dog close.": "Circa 4,9 km del percorso sono sentiero di montagna (T2), con una salita lunga e costante (pendenza media di circa il 21%): indossa scarponi da escursione, fai delle pause e tieni il cane vicino.",
+    "The first stretch and the end of the walk follow the village streets and lanes of Castel Condino: keep your dog on a short lead there.": "Il primo tratto e la fine del percorso seguono le vie e le stradine del paese di Castel Condino: lì tieni il cane al guinzaglio corto.",
+    "Keep your dog away from the trenches at Plaze and the old positions on the Melino.": "Tieni il cane lontano dalle trincee di Plaze e dalle vecchie postazioni sul Melino."
+  }
+}

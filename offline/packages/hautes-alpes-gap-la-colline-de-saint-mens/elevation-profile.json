@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-gap-la-colline-de-saint-mens",
+  "distanceKm": 4.7,
+  "ascentM": 195,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 751
+    },
+    {
+      "km": 0.4,
+      "elev": 775
+    },
+    {
+      "km": 0.7,
+      "elev": 826
+    },
+    {
+      "km": 1.1,
+      "elev": 856
+    },
+    {
+      "km": 1.4,
+      "elev": 881
+    },
+    {
+      "km": 1.8,
+      "elev": 887
+    },
+    {
+      "km": 2.1,
+      "elev": 910
+    },
+    {
+      "km": 2.5,
+      "elev": 923
+    },
+    {
+      "km": 2.8,
+      "elev": 936
+    },
+    {
+      "km": 3,
+      "elev": 956
+    },
+    {
+      "km": 3.2,
+      "elev": 920
+    },
+    {
+      "km": 3.5,
+      "elev": 852
+    },
+    {
+      "km": 3.9,
+      "elev": 834
+    },
+    {
+      "km": 4.3,
+      "elev": 799
+    },
+    {
+      "km": 4.6,
+      "elev": 760
+    },
+    {
+      "km": 4.7,
+      "elev": 753
+    }
+  ]
+}

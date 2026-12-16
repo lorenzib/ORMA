@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-aleve-4",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.63,
+    "ascentM": 530,
+    "highestPointM": 2054,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.590708,
+    "lng": 7.082843,
+    "label": "Borgata Alboin above Casteldelfino (1,500 m), where the road ends, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead.",
+    "Mountain path (T2) for most of the walk, rough and stony in places in the forest: watch your dog’s footing.",
+    "The short turn up to the ruined Grange Pralambert Sottano, about 40 m each way, is on a faint, steeper trace: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Alevè forest loop from Alboin by Lac Sec and Rifugio Bagnour": "L’anello del Bosco dell’Alevè da Alboin per il Lac Sec e il Rifugio Bagnour",
+    "Borgata Alboin above Casteldelfino (1,500 m), where the road ends, the published start": "Borgata Alboin sopra Casteldelfino (1.500 m), dove finisce la strada, la partenza ufficiale",
+    "Most of the walk is in the Monviso park, whose regulation asks for dogs on a lead.": "Gran parte del percorso è nel Parco del Monviso, il cui regolamento chiede i cani al guinzaglio.",
+    "Mountain path (T2) for most of the walk, rough and stony in places in the forest: watch your dog’s footing.": "Sentiero di montagna (T2) per gran parte del percorso, a tratti sconnesso e sassoso nel bosco: attenzione all’appoggio del cane.",
+    "The short turn up to the ruined Grange Pralambert Sottano, about 40 m each way, is on a faint, steeper trace: keep your dog close there.": "La breve deviazione fino ai ruderi delle Grange Pralambert Sottano, circa 40 m per lato, è su una traccia debole e più ripida: tieni il cane vicino."
+  }
+}

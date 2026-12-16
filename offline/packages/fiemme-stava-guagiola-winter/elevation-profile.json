@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-stava-guagiola-winter",
+  "distanceKm": 4.5,
+  "ascentM": 110,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1314
+    },
+    {
+      "km": 0.2,
+      "elev": 1295
+    },
+    {
+      "km": 0.4,
+      "elev": 1302
+    },
+    {
+      "km": 0.7,
+      "elev": 1322
+    },
+    {
+      "km": 1,
+      "elev": 1306
+    },
+    {
+      "km": 1.4,
+      "elev": 1351
+    },
+    {
+      "km": 1.5,
+      "elev": 1367
+    },
+    {
+      "km": 1.7,
+      "elev": 1335
+    },
+    {
+      "km": 2,
+      "elev": 1323
+    },
+    {
+      "km": 2.4,
+      "elev": 1323
+    },
+    {
+      "km": 2.7,
+      "elev": 1335
+    },
+    {
+      "km": 3.1,
+      "elev": 1351
+    },
+    {
+      "km": 3.4,
+      "elev": 1306
+    },
+    {
+      "km": 3.8,
+      "elev": 1322
+    },
+    {
+      "km": 4.1,
+      "elev": 1302
+    },
+    {
+      "km": 4.5,
+      "elev": 1314
+    }
+  ]
+}

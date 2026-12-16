@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-prati-frin-winter",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 141,
+    "highestPointM": 1704,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 46.421567,
+    "lng": 11.586425,
+    "label": "The valley station of the Tschein chairlift by the Hotel Moseralm at Carezza, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes.",
+    "The way crosses the Carezza cross-country ski tracks twice: keep your dog on a short lead and off the tracks.",
+    "Welschnofen requires a lead of at most 1.5 m and keeps dogs off farmed meadows: keep your dog on the path, also across the Frin meadows in summer.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "To the Frin meadows at Carezza in winter": "Ai prati Frin a Carezza d’inverno",
+    "The valley station of the Tschein chairlift by the Hotel Moseralm at Carezza, the published start": "La stazione a valle della seggiovia Tschein presso l’hotel Moseralm a Carezza, la partenza indicata",
+    "Icy patches on the prepared path after a frost: the board asks for good winter boots and, if needed, spikes.": "Tratti ghiacciati sul sentiero preparato dopo una gelata: l’ente richiede buoni scarponi invernali e, se serve, i ramponcini.",
+    "The way crosses the Carezza cross-country ski tracks twice: keep your dog on a short lead and off the tracks.": "Il percorso attraversa due volte le piste da fondo di Carezza: tieni il cane al guinzaglio corto e fuori dalle piste.",
+    "Welschnofen requires a lead of at most 1.5 m and keeps dogs off farmed meadows: keep your dog on the path, also across the Frin meadows in summer.": "Nova Levante richiede un guinzaglio di al massimo 1,5 m e vieta i cani sui prati coltivati: tieni il cane sul sentiero, d’estate anche attraverso i prati Frin."
+  }
+}

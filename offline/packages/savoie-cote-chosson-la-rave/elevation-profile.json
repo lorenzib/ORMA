@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-cote-chosson-la-rave",
+  "distanceKm": 4.2,
+  "ascentM": 209,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 527
+    },
+    {
+      "km": 0.3,
+      "elev": 556
+    },
+    {
+      "km": 0.6,
+      "elev": 577
+    },
+    {
+      "km": 1,
+      "elev": 598
+    },
+    {
+      "km": 1.3,
+      "elev": 663
+    },
+    {
+      "km": 1.6,
+      "elev": 703
+    },
+    {
+      "km": 2,
+      "elev": 738
+    },
+    {
+      "km": 2.1,
+      "elev": 743
+    },
+    {
+      "km": 2.2,
+      "elev": 738
+    },
+    {
+      "km": 2.6,
+      "elev": 702
+    },
+    {
+      "km": 2.9,
+      "elev": 663
+    },
+    {
+      "km": 3.2,
+      "elev": 604
+    },
+    {
+      "km": 3.5,
+      "elev": 578
+    },
+    {
+      "km": 3.8,
+      "elev": 560
+    },
+    {
+      "km": 4.2,
+      "elev": 530
+    }
+  ]
+}

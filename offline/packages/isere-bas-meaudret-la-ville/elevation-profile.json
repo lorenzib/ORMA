@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-bas-meaudret-la-ville",
+  "distanceKm": 7.5,
+  "ascentM": 152,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 948
+    },
+    {
+      "km": 0.6,
+      "elev": 954
+    },
+    {
+      "km": 1.1,
+      "elev": 954
+    },
+    {
+      "km": 1.7,
+      "elev": 961
+    },
+    {
+      "km": 2.3,
+      "elev": 983
+    },
+    {
+      "km": 2.8,
+      "elev": 1003
+    },
+    {
+      "km": 2.9,
+      "elev": 975
+    },
+    {
+      "km": 3.4,
+      "elev": 986
+    },
+    {
+      "km": 4,
+      "elev": 987
+    },
+    {
+      "km": 4.6,
+      "elev": 973
+    },
+    {
+      "km": 5.1,
+      "elev": 993
+    },
+    {
+      "km": 5.7,
+      "elev": 962
+    },
+    {
+      "km": 6.3,
+      "elev": 964
+    },
+    {
+      "km": 6.5,
+      "elev": 944
+    },
+    {
+      "km": 6.9,
+      "elev": 962
+    },
+    {
+      "km": 7.4,
+      "elev": 948
+    },
+    {
+      "km": 7.5,
+      "elev": 948
+    }
+  ]
+}
