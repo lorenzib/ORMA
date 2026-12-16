@@ -68285,7 +68285,7 @@
       shadeCoverage: 45,
       heatRisk: 'low',
       exposure: false,
-      surfaceHazards: ['Icy patches on lanes and forest paths after a frost', 'The Völser Weiher is used for ice skating in winter: keep your dog off the ice', 'Short stretches on the Bozner Straße in Völs at the start and finish: keep your dog on a short lead'],
+      surfaceHazards: ['Icy patches on lanes and forest paths after a frost', 'The Völser Weiher is used for ice skating in winter: keep your dog off the ice', 'About 3.2 km in four stretches where cars may pass, including the Bozner Straße in Völs at the start and finish: keep your dog on a short lead'],
       terrainType: 'Village lanes, farm roads and forest paths',
       shadeDescription: 'Woods around the Völser Weiher and on the way down to St. Konstantin; open meadows and village lanes elsewhere.',
       terrainDescription: 'A winter loop above Völs am Schlern: up past old manors and farms to the Völser Weiher, a small lake in the woods below the Schlern, then down to the church of St. Konstantin and back over the meadows.',

@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-15T20:19:24.564Z",
+  "generatedAt": "2026-12-15T23:18:04.514Z",
   "hazards": [
     {
       "id": "avalanche-euregio:avalanche-3:at-07-05",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T02:25:42.364Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "kufsteinerland-winterspaziergang-um-den-thiersee",
@@ -60,14 +60,15 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
       ],
       "trailNames": [
         "Lucknerhütte from the Glocknerwinkel"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-euregio:avalanche-3:at-07-09",
@@ -91,7 +92,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -123,7 +124,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -155,7 +156,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T02:25:42.364Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "wilder-kaiser-hintersteiner-see-runde",
@@ -200,7 +201,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T02:25:42.364Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "wilder-kaiser-hollenauer-kreuz-going",
@@ -238,7 +239,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T02:25:42.364Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "wilder-kaiser-hochsoell-runde",
@@ -276,7 +277,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-15T02:25:42.364Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpbachtal-alpbacher-heimatweg",
@@ -320,7 +321,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -352,7 +353,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel"
@@ -384,7 +385,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-11T02:25:45.514Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -416,7 +417,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -448,7 +449,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -482,7 +483,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-scuol-ftan",
@@ -518,7 +519,7 @@
       "effectiveAt": "2026-12-15T16:00:00Z",
       "expiresAt": "2026-12-16T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-vna-ramosch-via-veglia",
@@ -554,7 +555,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "krimml-finkau-leitenkammerklamm-plattenkogel"
@@ -586,7 +587,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -618,7 +619,7 @@
       "effectiveAt": "2026-12-14T16:00:00Z",
       "expiresAt": "2026-12-15T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -640,10 +641,10 @@
       "sourceLabel": "MeteoAlarm France",
       "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-france/9c152c36-c62d-4ab8-8633-ecb12cd590d1",
       "identifier": "2.49.0.0.250.0.FR.20261215160017.563028",
-      "effectiveAt": "2026-12-14T15:00:00+00:00",
+      "effectiveAt": "2026-12-15T15:00:00+00:00",
       "expiresAt": "2026-12-16T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -696,202 +697,6 @@
       "lastCheckedAt": "2026-12-13T11:16:42.885Z"
     },
     {
-      "id": "meteoalarm-austria:snow-icewarning:imst",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Snow-Icewarning",
-      "area": "Imst",
-      "title": "snow-icewarning warning for Imst",
-      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-austria",
-      "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/293bbd77-4b02-4910-b50f-3474f9154cfc",
-      "identifier": "2.49.0.0.40.0.AT.20261214055734.4897_1_702",
-      "effectiveAt": "2026-12-14T04:57:34+00:00",
-      "expiresAt": "2026-12-14T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-14T05:22:35.959Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "oetztal-stallwiesalm-winter",
-        "oetztal-schoenwieshuette-obergurgl",
-        "oetztal-kleblealm-soelden",
-        "oetztal-zwoelferkoepfl-issbruecke",
-        "oetztal-sattele-runde-ochsengarten",
-        "oetztal-waalweg-mooserstegle-soelden"
-      ],
-      "trailNames": [
-        "Up the winter forest road from Sölden to the Stallwiesalm",
-        "From Obergurgl through the stone-pine forest to the Schönwieshütte",
-        "From Sölden up the old alpine path to the Kleblealm",
-        "From the Issbrücke up the steep path to the Zwölferköpfl",
-        "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
-        "The Mooserstegle irrigation channel from Sölden into the Windachtal"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "meteoalarm-austria:snow-icewarning:innsbruck-land",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Snow-Icewarning",
-      "area": "Innsbruck (Land)",
-      "title": "snow-icewarning warning for Innsbruck (Land)",
-      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-austria",
-      "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/3694321c-9be8-488f-9493-0c5ee1399285",
-      "identifier": "2.49.0.0.40.0.AT.20261214055734.4897_1_703",
-      "effectiveAt": "2026-12-14T04:57:34+00:00",
-      "expiresAt": "2026-12-14T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-14T05:22:35.959Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "seefeld-wanderung-zur-haemmermoosalm",
-        "wipptal-zum-obernbergersee",
-        "seefeld-rundwanderung-um-den-weidachsee",
-        "seefeld-rundwanderung-gleirschhoehe",
-        "seefeld-winterrundwanderung-moeserer-see",
-        "seefeld-wanderung-zur-wildmoosalm",
-        "seefeld-winterrundwanderung-hoelltal",
-        "hall-wattens-baumkirchner-tal",
-        "seefeld-wanderung-entlang-dem-achweg",
-        "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
-        "seefeld-wanderung-zum-hochleithenkopf",
-        "seefeld-w18-winterwanderung-wildmoos",
-        "seefeld-w30-winterwanderung-friedensweg",
-        "seefeld-rundwanderung-wildmoos-lottenseehuette",
-        "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
-        "hall-wattens-st-magdalena-halltal",
-        "hall-wattens-runstboden-runde",
-        "hall-wattens-walderalm-krokus",
-        "hall-wattens-besinnungsweg-absam-gnadenwald",
-        "hall-wattens-gnadenwald-baumpfad",
-        "hall-wattens-piepmatzweg-wattens"
-      ],
-      "trailNames": [
-        "To the Hämmermoosalm",
-        "To the Obernberger See",
-        "Round the Weidachsee",
-        "Over the Gleirschhöhe from Scharnitz",
-        "Round the Möserer See from Mösern",
-        "Up to the Wildmoosalm from Seefeld",
-        "The Hölltal panorama loop above Reith",
-        "Through the Baumkirchner Tal",
-        "Along the Achweg in the Leutasch valley",
-        "Into the Gaistal to the Gaistalalm and the Tillfussalm",
-        "From Seefeld past the Wildsee to the Hochleithenkopf",
-        "From Ostbach through the Muggenmoos to the Wildmoosalm",
-        "The Path of Peace round the Möserer See to the Friedensglocke",
-        "From the Möserer See over the Wildmoos to the Lottenseehütte",
-        "From Mösern round the Brunschkopf to its viewing platform",
-        "Up the Halltal to St. Magdalena by the Fluchtsteig",
-        "The Runstboden round above the Halltal from Absam",
-        "Up to the Walderalm from St. Michael in Gnadenwald",
-        "The Besinnungsweg from Absam to St. Martin in Gnadenwald",
-        "The Gnadenwald tree trail along the forest edge",
-        "The Piepmatzweg up the Vögelsberg above Wattens"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "meteoalarm-austria:snow-icewarning:kitzb-hel",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Snow-Icewarning",
-      "area": "Kitzbühel",
-      "title": "snow-icewarning warning for Kitzbühel",
-      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-austria",
-      "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/b635e031-0db3-45a9-a072-56ac8fdfa274",
-      "identifier": "2.49.0.0.40.0.AT.20261214055734.4897_1_704",
-      "effectiveAt": "2026-12-14T04:57:34+00:00",
-      "expiresAt": "2026-12-14T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-14T05:22:35.959Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "wilder-kaiser-ellmauer-steinkreis",
-        "wilder-kaiser-schleierwasserfall-runde",
-        "wilder-kaiser-hollenauer-kreuz-going",
-        "wilder-kaiser-moor-and-more-rocky",
-        "wilder-kaiser-asten-runde-going",
-        "kitzbuehel-lebenberg-runde"
-      ],
-      "trailNames": [
-        "To the Ellmau stone circle from the Wochenbrunner Alm",
-        "The Schleierwasserfall round from Hüttling above Going",
-        "Up to the Hollenauer Kreuz from Going",
-        "The Rocky trail through the Moor & More forest above Going",
-        "Up to the Astberg and the Astbergsee from Going",
-        "The Lebenberg round from Kitzbühel by the Schwarzsee"
-      ],
-      "sourceStatus": "available"
-    },
-    {
-      "id": "meteoalarm-austria:snow-icewarning:kufstein",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Snow-Icewarning",
-      "area": "Kufstein",
-      "title": "snow-icewarning warning for Kufstein",
-      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-austria",
-      "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/daa66690-63b2-4f87-96a5-a8aa9a2eada2",
-      "identifier": "2.49.0.0.40.0.AT.20261214055734.4897_1_705",
-      "effectiveAt": "2026-12-14T04:57:34+00:00",
-      "expiresAt": "2026-12-14T07:00:00+00:00",
-      "firstPublishedAt": "2026-12-14T05:22:35.959Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "kufsteinerland-winterspaziergang-um-den-thiersee",
-        "alpbachtal-berglsteiner-see",
-        "alpbachtal-reintalersee-kramsach",
-        "alpbachtal-alpbacher-heimatweg",
-        "alpbachtal-kultour-burgenweg",
-        "wilder-kaiser-hintersteiner-see-runde",
-        "wilder-kaiser-hochsoell-runde",
-        "wilder-kaiser-kaiseralm-runde",
-        "wilder-kaiser-energieweg-soell",
-        "wilder-kaiser-sonnbichl-runde",
-        "wilder-kaiser-sonnseit-runde-ellmau",
-        "wilder-kaiser-wegscheid-hochalm-runde",
-        "wilder-kaiser-sunnseitweg-soell",
-        "wilder-kaiser-hintersteiner-see-walleralm",
-        "wildschoenau-franziskusweg-niederau-oberau",
-        "wildschoenau-hoesljoch-holzalm-runde",
-        "wildschoenau-eisstein-sonnberg-runde",
-        "wildschoenau-kragenjoch-runde",
-        "wildschoenau-niederau-foisching"
-      ],
-      "trailNames": [
-        "Around the Thiersee",
-        "Up to the Berglsteiner See",
-        "Round the Reintaler See",
-        "The Heimatweg loop round Alpbach",
-        "The KulTour castles loop from Rattenberg",
-        "Round the Hintersteiner See",
-        "Up to Hochsöll and the Stampfanger chapel from Söll",
-        "The Kaiseralm round from the Jägerwirt above Scheffau",
-        "The Energieweg winter walk from Söll along the Weissache",
-        "The Sonnbichl round from the Franzlhof above Söll",
-        "The Sonnseit round from Ellmau by the Wochenbrunner Alm and the Riedlhütte",
-        "Over the alm meadows to the Wegscheid-Hochalm from the Jägerwirt",
-        "The Sunnseitweg above Söll to the Stallhäusl inn",
-        "From the Hintersteiner See up to the Walleralm",
-        "The Franziskusweg from Niederau to Oberau and back",
-        "Round the Hösljoch and the Brixlegger Holzalm from Hinterthierbach",
-        "Round the Niederauer Sonnberg to the Eisstein",
-        "Round the Kragenjoch from Oberau",
-        "Winter walk from Niederau past Foisching to Little Canada and back"
-      ],
-      "sourceStatus": "available"
-    },
-    {
       "id": "meteoalarm-germany:snowfall:kreis-garmisch-partenkirchen",
       "state": "active",
       "severity": "moderate",
@@ -906,7 +711,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T05:09:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unternogg-hohe-bleick"
@@ -933,7 +738,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T05:09:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "winter-kreuth-schwarzentenn",
@@ -972,7 +777,7 @@
       "effectiveAt": "2026-12-13T08:00:00+00:00",
       "expiresAt": "2026-12-15T08:04:00+00:00",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-15T20:19:24.564Z",
+      "lastSeenAt": "2026-12-15T23:18:04.514Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aschau-baernsee-naturerlebnisweg",
