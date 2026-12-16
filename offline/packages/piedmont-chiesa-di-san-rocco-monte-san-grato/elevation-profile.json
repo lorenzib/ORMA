@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chiesa-di-san-rocco-monte-san-grato",
+  "distanceKm": 5.1,
+  "ascentM": 486,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 420
+    },
+    {
+      "km": 0.4,
+      "elev": 518
+    },
+    {
+      "km": 0.8,
+      "elev": 569
+    },
+    {
+      "km": 1.2,
+      "elev": 597
+    },
+    {
+      "km": 1.6,
+      "elev": 712
+    },
+    {
+      "km": 1.9,
+      "elev": 816
+    },
+    {
+      "km": 2.3,
+      "elev": 898
+    },
+    {
+      "km": 2.6,
+      "elev": 907
+    },
+    {
+      "km": 2.7,
+      "elev": 903
+    },
+    {
+      "km": 3.1,
+      "elev": 826
+    },
+    {
+      "km": 3.5,
+      "elev": 726
+    },
+    {
+      "km": 3.9,
+      "elev": 614
+    },
+    {
+      "km": 4.3,
+      "elev": 574
+    },
+    {
+      "km": 4.7,
+      "elev": 537
+    },
+    {
+      "km": 5,
+      "elev": 437
+    },
+    {
+      "km": 5.1,
+      "elev": 420
+    }
+  ]
+}

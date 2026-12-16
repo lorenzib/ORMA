@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-romito-magra-san-lorenzo",
+  "distanceKm": 2.8,
+  "ascentM": 211,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 10
+    },
+    {
+      "km": 0.1,
+      "elev": 9
+    },
+    {
+      "km": 0.2,
+      "elev": 11
+    },
+    {
+      "km": 0.4,
+      "elev": 28
+    },
+    {
+      "km": 0.6,
+      "elev": 93
+    },
+    {
+      "km": 0.8,
+      "elev": 142
+    },
+    {
+      "km": 1.1,
+      "elev": 181
+    },
+    {
+      "km": 1.3,
+      "elev": 213
+    },
+    {
+      "km": 1.4,
+      "elev": 225
+    },
+    {
+      "km": 1.5,
+      "elev": 218
+    },
+    {
+      "km": 1.7,
+      "elev": 183
+    },
+    {
+      "km": 1.9,
+      "elev": 149
+    },
+    {
+      "km": 2.1,
+      "elev": 103
+    },
+    {
+      "km": 2.3,
+      "elev": 33
+    },
+    {
+      "km": 2.5,
+      "elev": 11
+    },
+    {
+      "km": 2.7,
+      "elev": 9
+    },
+    {
+      "km": 2.8,
+      "elev": 10
+    }
+  ]
+}

@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 370V from Lasnigo along across open slopes and pastures past Oratorio dell'Addolorata, Chiesa dei Morti di Valmorana and Alpe di Megna to Chiesa di Sant'Antonio Abate, and back the same way: 4.1 km there and back with 128 m of climb, about 1 h 20.": "Il sentiero 370V da Lasnigo su pendii aperti e pascoli passando per Oratorio dell'Addolorata, Chiesa dei Morti di Valmorana e Alpe di Megna fino alla Chiesa di Sant'Antonio Abate, e ritorno per la stessa via: 4,1 km andata e ritorno con 128 m di dislivello, circa 1 h 20.",
   "Start at Lasnigo: 2.1 km and about 109 m up to Chiesa di Sant'Antonio Abate, then the same way back, about 1 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Lasnigo: 2,1 km e circa 109 m di salita fino alla Chiesa di Sant'Antonio Abate, poi ritorno per la stessa via, circa 1 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Lasnigo, where waymarked path 370V starts": "Lasnigo, dove parte il sentiero 370V",
   "Route map of Chiesa di Sant'Antonio Abate from Lasnigo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lasnigo alla Chiesa di Sant'Antonio Abate: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

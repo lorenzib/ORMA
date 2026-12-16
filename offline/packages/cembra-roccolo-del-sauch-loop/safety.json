@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cembra-roccolo-del-sauch-loop",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 213,
+    "highestPointM": 1106,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.199626,
+    "lng": 11.193847,
+    "label": "The car park on the road to the Lago Santo, above Cembra, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2157031,
+      "lng": 11.1946261,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 220 m near the Rifugio Sauch is mountain path (T2) on the Dürerweg: keep your dog close there.",
+    "The Roccolo del Sauch is a living hedge structure: keep your dog on a short lead inside it and don’t let it dig or mark the trees.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Roccolo del Sauch loop from the Lago Santo road": "L’anello del Roccolo del Sauch dalla strada del Lago Santo",
+    "The car park on the road to the Lago Santo, above Cembra, the published start": "Il parcheggio sulla strada per il Lago Santo, sopra Cembra, la partenza indicata",
+    "About 220 m near the Rifugio Sauch is mountain path (T2) on the Dürerweg: keep your dog close there.": "Circa 220 m vicino al Rifugio Sauch sono sentiero di montagna (T2) sul Dürerweg: lì tieni il cane vicino.",
+    "The Roccolo del Sauch is a living hedge structure: keep your dog on a short lead inside it and don’t let it dig or mark the trees.": "Il Roccolo del Sauch è una struttura di siepi vive: al suo interno tieni il cane al guinzaglio corto e non lasciarlo scavare o marcare gli alberi."
+  }
+}

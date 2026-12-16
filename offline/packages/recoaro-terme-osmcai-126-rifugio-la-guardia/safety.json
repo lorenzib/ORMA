@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "trailId": "recoaro-terme-osmcai-126-rifugio-la-guardia",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 421,
+    "highestPointM": 1138,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 45.731824,
+    "lng": 11.20139,
+    "label": "Staro Mille, where CAI path 126 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7308307,
+      "lng": 11.2010965,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.720897,
+      "lng": 11.1887725,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.719089,
+      "lng": 11.1864129,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7193227,
+      "lng": 11.1808121,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Valli del Pasubio asks for dogs on a lead along all its paths.",
+    "About 360 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio la Guardia from Staro Mille": "Rifugio la Guardia da Staro Mille",
+    "Staro Mille, where CAI path 126 begins": "Staro Mille, dove inizia il sentiero CAI 126",
+    "Valli del Pasubio asks for dogs on a lead along all its paths.": "Valli del Pasubio chiede i cani al guinzaglio lungo tutti i sentieri.",
+    "About 360 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 360 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

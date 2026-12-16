@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-saint-colomban-piegut",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 458,
+    "highestPointM": 1085,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.462837,
+    "lng": 6.137638,
+    "label": "The hamlet of Neyrac (Piégut), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "In Piégut you walk about 160 m along the Rue des Coudouniers, a through road: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Saint-Colomban loop from Neyrac": "Anello del Saint-Colomban da Neyrac",
+    "The hamlet of Neyrac (Piégut), the published start": "La frazione di Neyrac (Piégut), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "In Piégut you walk about 160 m along the Rue des Coudouniers, a through road: keep your dog on a short lead there and watch for cars.": "A Piégut percorri circa 160 m della Rue des Coudouniers, una strada di passaggio: lì tieni il cane al guinzaglio corto e attento alle auto."
+  }
+}

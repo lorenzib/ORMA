@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-lucknerhuette-glocknerwinkel",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.2,
+    "ascentM": 320,
+    "highestPointM": 2268,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 47.021642,
+    "lng": 12.688893,
+    "label": "Glocknerwinkel car park at the Lucknerhaus, above Kals"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board marks the walk red (“sure-footedness needed”), though the line is a gravel track almost all the way: watch your footing on the few rougher stretches near the streams.",
+    "The track is the hut’s access road: the odd hut or farm vehicle may come by, so keep your dog close.",
+    "Cattle graze in the Ködnitztal in summer: keep your dog on a short lead near the herd and give it room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lucknerhütte from the Glocknerwinkel": "Lucknerhütte dal Glocknerwinkel",
+    "Glocknerwinkel car park at the Lucknerhaus, above Kals": "Parcheggio Glocknerwinkel presso il Lucknerhaus, sopra Kals",
+    "The board marks the walk red (“sure-footedness needed”), though the line is a gravel track almost all the way: watch your footing on the few rougher stretches near the streams.": "L’ente turistico segna il percorso in rosso (“serve passo sicuro”), anche se la linea è quasi tutta su strada sterrata: fai attenzione ai pochi tratti più sconnessi vicino ai torrenti.",
+    "The track is the hut’s access road: the odd hut or farm vehicle may come by, so keep your dog close.": "La strada è l’accesso al rifugio: può passare qualche mezzo del rifugio o degli alpeggi, quindi tieni il cane vicino.",
+    "Cattle graze in the Ködnitztal in summer: keep your dog on a short lead near the herd and give it room.": "D’estate le mucche pascolano nella Ködnitztal: tieni il cane al guinzaglio corto vicino alla mandria e lascia spazio agli animali."
+  }
+}

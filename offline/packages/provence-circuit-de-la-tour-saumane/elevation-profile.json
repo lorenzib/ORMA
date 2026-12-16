@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-de-la-tour-saumane",
+  "distanceKm": 10.8,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 876
+    },
+    {
+      "km": 0.9,
+      "elev": 934
+    },
+    {
+      "km": 1.7,
+      "elev": 1011
+    },
+    {
+      "km": 2.5,
+      "elev": 1054
+    },
+    {
+      "km": 3.3,
+      "elev": 1153
+    },
+    {
+      "km": 4.1,
+      "elev": 1189
+    },
+    {
+      "km": 5,
+      "elev": 1207
+    },
+    {
+      "km": 5.6,
+      "elev": 1246
+    },
+    {
+      "km": 5.8,
+      "elev": 1245
+    },
+    {
+      "km": 6.5,
+      "elev": 1230
+    },
+    {
+      "km": 7.3,
+      "elev": 1190
+    },
+    {
+      "km": 8.1,
+      "elev": 1101
+    },
+    {
+      "km": 8.9,
+      "elev": 1028
+    },
+    {
+      "km": 9.8,
+      "elev": 958
+    },
+    {
+      "km": 10.6,
+      "elev": 889
+    },
+    {
+      "km": 10.8,
+      "elev": 876
+    }
+  ]
+}

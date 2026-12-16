@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "recoaro-terme-osmcai-126-rifugio-la-guardia",
+  "distanceKm": 6.2,
+  "ascentM": 421,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 912
+    },
+    {
+      "km": 0.5,
+      "elev": 971
+    },
+    {
+      "km": 1,
+      "elev": 1071
+    },
+    {
+      "km": 1.4,
+      "elev": 1048
+    },
+    {
+      "km": 1.9,
+      "elev": 1050
+    },
+    {
+      "km": 2.4,
+      "elev": 1040
+    },
+    {
+      "km": 2.8,
+      "elev": 1099
+    },
+    {
+      "km": 3.1,
+      "elev": 1138
+    },
+    {
+      "km": 3.3,
+      "elev": 1115
+    },
+    {
+      "km": 3.8,
+      "elev": 1037
+    },
+    {
+      "km": 4.3,
+      "elev": 1042
+    },
+    {
+      "km": 4.7,
+      "elev": 1035
+    },
+    {
+      "km": 5.2,
+      "elev": 1079
+    },
+    {
+      "km": 5.7,
+      "elev": 982
+    },
+    {
+      "km": 6.2,
+      "elev": 915
+    }
+  ]
+}

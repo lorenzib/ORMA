@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "antholz-rovina-altrasen",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 390,
+    "highestPointM": 1416,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.778217,
+    "lng": 12.051274,
+    "label": "The cemetery at Rasun di Sotto, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.778343,
+      "lng": 12.0503263,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The narrow path up to the Altrasen ruin is steep in places, as the board warns: wear proper shoes and keep your dog close.",
+    "The loop passes working farms at Obergoste and farmed meadows, where dogs are not allowed: keep your dog on the lead and on the path.",
+    "The first stretch follows a paved lane open to local traffic: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Altrasen castle ruin loop above Rasun di Sotto": "Giro delle rovine di Castel Rasun sopra Rasun di Sotto",
+    "The cemetery at Rasun di Sotto, the published start": "Il cimitero di Rasun di Sotto, la partenza indicata",
+    "The narrow path up to the Altrasen ruin is steep in places, as the board warns: wear proper shoes and keep your dog close.": "Lo stretto sentiero per la rovina di Altrasen è ripido in alcuni tratti, come avverte l’ente: indossa scarpe adatte e tieni il cane vicino a te.",
+    "The loop passes working farms at Obergoste and farmed meadows, where dogs are not allowed: keep your dog on the lead and on the path.": "L’anello passa accanto ai masi di Obergoste e a prati coltivati, dove i cani non sono ammessi: tieni il cane al guinzaglio e sul sentiero.",
+    "The first stretch follows a paved lane open to local traffic: keep your dog on a short lead there.": "Il primo tratto segue una stradina asfaltata aperta al traffico locale: lì tieni il cane al guinzaglio corto."
+  }
+}

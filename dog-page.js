@@ -7,6 +7,10 @@
   'use strict';
   var root = document.getElementById('dogPage');
   if(!root) return;
+  // On the Journal page (owner, 14 Dec 2026: one page for the dog and its
+  // walks) this draws the top part only: the dog, what its matches use and,
+  // for a guest, what an account keeps. The page lists a member's walks.
+  var headerOnly = root.getAttribute('data-dog-part') === 'header';
 
   function tr(key, fallback, vars){
     var text = typeof window.t === 'function' ? window.t(key) : '';
@@ -160,7 +164,12 @@
     var member = dog.kind === 'member' || dog.kind === 'member-empty';
     var name = dog.name || '';
     var title = name || tr('topbar.tab.dog', 'Your dog');
-    document.title = tr('topbar.tab.journalTab', 'Journal') + ' | ORMA';
+    if(!headerOnly) document.title = tr('topbar.tab.journalTab', 'Journal') + ' | ORMA';
+    root.setAttribute('data-dog-kind', dog.kind);
+    // No dog yet: on the Journal page the strip under the top bar already
+    // says "Add your dog", so this part stays empty.
+    if(headerOnly && (dog.kind === 'none' || dog.kind === 'member-empty')){ root.innerHTML = ''; return; }
+    var nameTag = headerOnly ? 'h2' : 'h1';
     var html = '';
 
     // The dog itself.
@@ -168,15 +177,15 @@
       ? '<span class="dg-avatar" style="background-image:url(' + esc(dog.photo) + ')" role="img" aria-label="' + esc(title) + '"></span>'
       : '<span class="dg-avatar" aria-hidden="true">' + esc(initials(name) || '') + '</span>';
     var edit = dog.kind === 'member'
-      ? 'account.html?' + (dog.id ? 'dog=' + encodeURIComponent(dog.id) + '&' : '') + 'next=dog.html'
+      ? 'account.html?' + (dog.id ? 'dog=' + encodeURIComponent(dog.id) + '&' : '') + 'next=journal.html'
       : dog.kind === 'guest' ? '/?dog=1' : '';
-    html += '<section class="dg-hero">' + avatar + '<div class="dg-who"><h1>' + esc(title) + '</h1>';
+    html += '<section class="dg-hero">' + avatar + '<div class="dg-who"><' + nameTag + '>' + esc(title) + '</' + nameTag + '>';
     var facts = dog.kind === 'none' || dog.kind === 'member-empty' ? '' : factsLine(dog);
     if(facts) html += '<p class="dg-facts">' + esc(facts) + '</p>';
     if(edit || (dog.dogs && dog.dogs.length > 1)){
       html += '<p class="dg-links">';
       if(edit) html += '<a href="' + esc(edit) + '">' + esc(tr('dog.edit', 'Edit profile')) + '</a>';
-      if(dog.dogs && dog.dogs.length > 1) html += '<a href="account.html">' + esc(tr('mobile.switchDog', 'Switch dog')) + '</a>';
+      if(dog.dogs && dog.dogs.length > 1) html += '<a href="account.html?next=journal.html">' + esc(tr('mobile.switchDog', 'Switch dog')) + '</a>';
       html += '</p>';
     }
     html += '</div></section>';
@@ -191,7 +200,7 @@
     if(dog.kind === 'none' || dog.kind === 'member-empty'){
       html += '<div class="dg-keep"><b>' + esc(tr('dog.none.title', 'Tell ORMA about your dog')) + '</b><p>' +
         esc(tr('dog.none.copy', 'Four quick questions, and every walk is scored for your dog.')) + '</p>' +
-        '<a class="dg-btn" href="' + (dog.kind === 'member-empty' ? 'account.html?mode=add&next=dog.html' : '/?dog=1') + '">' + esc(tr('dog.none.action', 'Add your dog')) + '</a></div>';
+        '<a class="dg-btn" href="' + (dog.kind === 'member-empty' ? 'account.html?mode=add&next=journal.html' : '/?dog=1') + '">' + esc(tr('dog.none.action', 'Add your dog')) + '</a></div>';
     }
 
     // A guest's dog: what a free account keeps.
@@ -206,28 +215,31 @@
     }
 
     // The dog's walks, from the journal.
+    // A member's walks are the Journal page's own list, just below.
     var entries = journalEntries();
-    if(dog.kind !== 'none'){
+    var listsWalks = !headerOnly || dog.kind === 'guest';
+    if(dog.kind !== 'none' && listsWalks){
       if(entries.length) html += weekHtml(entries);
       var heading = name ? tr('dog.walks.title', '{name}’s walks', { name:name }) : tr('dog.walks.titleAnon', 'Your walks');
       html += '<div class="dg-head"><h2>' + esc(heading) + '</h2>' +
-        (entries.length ? '<a href="journal.html">' + esc(tr('dog.walks.all', 'See all {n}', { n:entries.length })) + '</a>' : '') + '</div>';
+        (entries.length && !headerOnly ? '<a href="journal.html">' + esc(tr('dog.walks.all', 'See all {n}', { n:entries.length })) + '</a>' : '') + '</div>';
       if(entries.length){
-        html += entries.slice(0, 3).map(walkCard).join('');
+        html += entries.slice(0, headerOnly ? 20 : 3).map(walkCard).join('');
         if(member) html += '<div class="dg-adds"><a href="journal.html">' + esc(tr('dog.walks.add', '+ Add a past walk')) + '</a><a href="walk.html">' + esc(tr('dog.walks.record', 'Record a walk')) + '</a></div>';
       } else {
         html += '<a class="dg-walk dg-walk--empty" href="walk.html"><span class="dg-walk-icon" aria-hidden="true">+</span><span><b>' +
-          esc(tr('dog.walks.firstTitle', 'Your first walk goes here')) + '</b><small>' + esc(tr('dog.walks.firstCopy', 'Record it live, or add one you have done from My walks.')) + '</small></span></a>';
+          esc(tr('dog.walks.firstTitle', 'Your first walk goes here')) + '</b><small>' + esc(tr('dog.walks.firstCopy', 'Record it live, or add one you have already done.')) + '</small></span></a>';
       }
     }
 
-    // The rest of what the dog menu held.
+    // The rest of what the dog menu held: in the menu itself on the Journal page.
+    if(headerOnly){ root.innerHTML = html; return; }
     html += '<div class="dg-head"><h2>' + esc(tr('dog.more', 'More')) + '</h2></div><nav class="dg-rows">';
     if(member){
-      html += row('downloads.html', ICONS.offline, tr('dog.row.offline', 'Offline trails'));
+      html += row('downloads.html', ICONS.offline, tr('dog.row.offline', 'Offline maps'));
       html += row('safety-guide.html', ICONS.safety, tr('saved.nav.safety', 'Dog safety'));
       html += row('account.html#notifications', ICONS.bell, tr('dog.row.notifications', 'Notifications'));
-      html += row('settings.html', ICONS.settings, tr('dog.row.settings', 'Account and settings'));
+      html += row('settings.html', ICONS.settings, tr('dog.row.settings', 'Account settings'));
     } else {
       html += row('safety-guide.html', ICONS.safety, tr('saved.nav.safety', 'Dog safety'));
       html += row('settings.html', ICONS.settings, tr('dog.row.settingsGuest', 'Settings'));
@@ -241,11 +253,11 @@
   root.addEventListener('click', function(event){
     var auth = window.DoloPawsAuthUI;
     if(event.target.closest('[data-dog-save]')){
-      if(auth && typeof auth.openSignup === 'function') auth.openSignup({ next:'dog.html' });
-      else window.location.href = '/?view=signup&next=dog.html';
+      if(auth && typeof auth.openSignup === 'function') auth.openSignup({ next:'journal.html' });
+      else window.location.href = '/?view=signup&next=journal.html';
     } else if(event.target.closest('[data-dog-login]')){
-      if(auth && typeof auth.openLogin === 'function') auth.openLogin({ next:'dog.html' });
-      else window.location.href = '/?view=login&next=dog.html';
+      if(auth && typeof auth.openLogin === 'function') auth.openLogin({ next:'journal.html' });
+      else window.location.href = '/?view=login&next=journal.html';
     }
   });
 

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-pellegrino-parmense-monte-santa-cristina-804",
+  "distanceKm": 14.5,
+  "ascentM": 609,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 416
+    },
+    {
+      "km": 1.1,
+      "elev": 530
+    },
+    {
+      "km": 2.2,
+      "elev": 587
+    },
+    {
+      "km": 3.3,
+      "elev": 665
+    },
+    {
+      "km": 4.4,
+      "elev": 704
+    },
+    {
+      "km": 5.4,
+      "elev": 790
+    },
+    {
+      "km": 6.5,
+      "elev": 860
+    },
+    {
+      "km": 7.2,
+      "elev": 922
+    },
+    {
+      "km": 7.5,
+      "elev": 911
+    },
+    {
+      "km": 8.6,
+      "elev": 837
+    },
+    {
+      "km": 9.8,
+      "elev": 728
+    },
+    {
+      "km": 10.9,
+      "elev": 670
+    },
+    {
+      "km": 12,
+      "elev": 593
+    },
+    {
+      "km": 13.1,
+      "elev": 556
+    },
+    {
+      "km": 14.2,
+      "elev": 433
+    },
+    {
+      "km": 14.4,
+      "elev": 416
+    },
+    {
+      "km": 14.5,
+      "elev": 416
+    }
+  ]
+}

@@ -16,12 +16,14 @@
  */
 
 function initDetailPois(map, trail){
-  // What a dog walker needs unprompted is water and shelter. Food and
-  // sightseeing are planning extras and now start behind the Layers control
-  // rather than covering the route on first paint.
+  // One button on the map, "Water, huts and food", shows these three
+  // together and starts on (owner, 15 Dec 2026, option L). Sights have no
+  // switch on this map and stay off.
   // Group names here match the icon-system's ('water'), not trail.js's
-  // chip key for the same layer ('fountains').
-  const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts']);
+  // key for the same layer ('fountains').
+  // On a phone only the water close to the walk is drawn.
+  const PHONE_MAP = !!(typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width:700px)').matches);
+  const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food']);
   if (!trail || typeof trail.lat !== 'number' || typeof trail.lng !== 'number') return;
   const icons = window.DoloPawsIcons;
   const iconMinZoom = icons ? icons.ICON_MIN_ZOOM : 12;
@@ -47,6 +49,26 @@ function initDetailPois(map, trail){
     if (!g || g.type !== 'Point') return false;
     const [lng, lat] = g.coordinates;
     return lat >= minLat && lat <= maxLat && lng >= minLng && lng <= maxLng;
+  };
+
+  // Within about 150 m of the walk's line: water a dog can reach from the
+  // path, not every fountain in the valley.
+  const NEAR_ROUTE_M = 150;
+  const closeToRoute = f => {
+    const path = trail.path || [];
+    const [lng, lat] = f.geometry.coordinates;
+    if (path.length < 2) return true;
+    const kx = 111320 * Math.cos(lat * Math.PI / 180), ky = 110540;
+    const px = lng * kx, py = lat * ky;
+    for (let i = 1; i < path.length; i++) {
+      const ax = path[i - 1][1] * kx, ay = path[i - 1][0] * ky;
+      const bx = path[i][1] * kx, by = path[i][0] * ky;
+      const dx = bx - ax, dy = by - ay;
+      const len = dx * dx + dy * dy;
+      const u = len ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / len)) : 0;
+      if (Math.hypot(px - (ax + u * dx), py - (ay + u * dy)) <= NEAR_ROUTE_M) return true;
+    }
+    return false;
   };
 
   const esc = (typeof trEsc === 'function') ? trEsc
@@ -202,7 +224,7 @@ function initDetailPois(map, trail){
       if (typeof window.onDetailWaterReady === 'function'){
         try { window.onDetailWaterReady(near); } catch (e) {}
       }
-      addPoiLayerSet('detail-water', near, 'water');
+      addPoiLayerSet('detail-water', PHONE_MAP ? near.filter(closeToRoute) : near, 'water');
     })
     .catch(() => {});
 

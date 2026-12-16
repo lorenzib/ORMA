@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-di-zoldo-cai-bl491-casera-del-mugon",
+  "distanceKm": 7.8,
+  "ascentM": 392,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 817
+    },
+    {
+      "km": 0.6,
+      "elev": 896
+    },
+    {
+      "km": 1.2,
+      "elev": 973
+    },
+    {
+      "km": 1.8,
+      "elev": 990
+    },
+    {
+      "km": 2.4,
+      "elev": 1041
+    },
+    {
+      "km": 3,
+      "elev": 1067
+    },
+    {
+      "km": 3.5,
+      "elev": 1031
+    },
+    {
+      "km": 4,
+      "elev": 1042
+    },
+    {
+      "km": 4.6,
+      "elev": 1058
+    },
+    {
+      "km": 5,
+      "elev": 1072
+    },
+    {
+      "km": 5.2,
+      "elev": 1058
+    },
+    {
+      "km": 5.8,
+      "elev": 1009
+    },
+    {
+      "km": 6.4,
+      "elev": 1003
+    },
+    {
+      "km": 7,
+      "elev": 923
+    },
+    {
+      "km": 7.6,
+      "elev": 830
+    },
+    {
+      "km": 7.8,
+      "elev": 817
+    }
+  ]
+}

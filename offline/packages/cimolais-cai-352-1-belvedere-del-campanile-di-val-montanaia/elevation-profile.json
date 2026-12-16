@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia",
+  "distanceKm": 1.6,
+  "ascentM": 232,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1227
+    },
+    {
+      "km": 0.1,
+      "elev": 1275
+    },
+    {
+      "km": 0.3,
+      "elev": 1278
+    },
+    {
+      "km": 0.4,
+      "elev": 1320
+    },
+    {
+      "km": 0.5,
+      "elev": 1357
+    },
+    {
+      "km": 0.6,
+      "elev": 1397
+    },
+    {
+      "km": 0.8,
+      "elev": 1438
+    },
+    {
+      "km": 0.9,
+      "elev": 1438
+    },
+    {
+      "km": 1,
+      "elev": 1397
+    },
+    {
+      "km": 1.1,
+      "elev": 1362
+    },
+    {
+      "km": 1.3,
+      "elev": 1307
+    },
+    {
+      "km": 1.4,
+      "elev": 1278
+    },
+    {
+      "km": 1.5,
+      "elev": 1275
+    },
+    {
+      "km": 1.6,
+      "elev": 1235
+    }
+  ]
+}

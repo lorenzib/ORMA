@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asti-vs-trevescovi",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 87,
+    "highestPointM": 257,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 44.813948,
+    "lng": 8.344748,
+    "label": "The Tre Vescovi car park and rest area, the published access point"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is in the Val Sarmassa nature reserve, where dogs are allowed only on a lead.",
+    "The descent above Lago Valtiverno is slippery in rain: the park asks walkers to take it carefully, so keep your dog close there.",
+    "Keep your dog out of the vineyards, which are private and sometimes sprayed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Tre Vescovi and Lago Valtiverno loop in the Val Sarmassa reserve": "L’anello Tre Vescovi – Lago Valtiverno nella Riserva della Val Sarmassa",
+    "The Tre Vescovi car park and rest area, the published access point": "Il parcheggio e l’area sosta Tre Vescovi, il punto di accesso ufficiale",
+    "Part of the walk is in the Val Sarmassa nature reserve, where dogs are allowed only on a lead.": "Parte della gita è nella Riserva naturale della Val Sarmassa, dove i cani sono ammessi solo al guinzaglio.",
+    "The descent above Lago Valtiverno is slippery in rain: the park asks walkers to take it carefully, so keep your dog close there.": "La discesa a monte del Lago Valtiverno è scivolosa con la pioggia: il Parco chiede di percorrerla con prudenza, quindi tieni il cane vicino.",
+    "Keep your dog out of the vineyards, which are private and sometimes sprayed.": "Tieni il cane fuori dai vigneti, che sono privati e a volte trattati."
+  }
+}

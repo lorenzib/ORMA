@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cornetti-alpe-pian-sale",
+  "distanceKm": 4.9,
+  "ascentM": 296,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1442
+    },
+    {
+      "km": 0.4,
+      "elev": 1525
+    },
+    {
+      "km": 0.8,
+      "elev": 1508
+    },
+    {
+      "km": 1.1,
+      "elev": 1564
+    },
+    {
+      "km": 1.4,
+      "elev": 1592
+    },
+    {
+      "km": 1.5,
+      "elev": 1582
+    },
+    {
+      "km": 1.9,
+      "elev": 1545
+    },
+    {
+      "km": 2.3,
+      "elev": 1580
+    },
+    {
+      "km": 2.5,
+      "elev": 1582
+    },
+    {
+      "km": 2.9,
+      "elev": 1547
+    },
+    {
+      "km": 3.3,
+      "elev": 1558
+    },
+    {
+      "km": 3.7,
+      "elev": 1585
+    },
+    {
+      "km": 4.1,
+      "elev": 1508
+    },
+    {
+      "km": 4.4,
+      "elev": 1535
+    },
+    {
+      "km": 4.8,
+      "elev": 1459
+    },
+    {
+      "km": 4.9,
+      "elev": 1442
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valle-del-chiese-giro-delle-maresse",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.4,
+    "ascentM": 712,
+    "highestPointM": 2084,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.931956,
+    "lng": 10.585018,
+    "label": "The Malga Table, above Castel Condino, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9371143,
+      "lng": 10.5545916,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.3 km of the walk is mountain path (T2) on paths SAT 251 and 252 between the Bocca di Bosco and the lake, with uneven and steeper ground: wear walking boots and keep your dog close.",
+    "Keep your dog away from the old trenches and war remains on the Cima Pissola and at the Bosco camp.",
+    "Cows graze around the Malga Table and the Malga Maresse in summer: keep your dog on a short lead near them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Maresse loop over the Cima Pissola to the Lago delle Maresse": "Il giro delle Maresse sulla Cima Pissola fino al lago delle Maresse",
+    "The Malga Table, above Castel Condino, the published start": "Malga Table, sopra Castel Condino, la partenza indicata",
+    "About 2.3 km of the walk is mountain path (T2) on paths SAT 251 and 252 between the Bocca di Bosco and the lake, with uneven and steeper ground: wear walking boots and keep your dog close.": "Circa 2,3 km del percorso sono sentiero di montagna (T2) sui sentieri SAT 251 e 252 tra la Bocca di Bosco e il lago, su fondo irregolare e più ripido: indossa scarponi da escursione e tieni il cane vicino.",
+    "Keep your dog away from the old trenches and war remains on the Cima Pissola and at the Bosco camp.": "Tieni il cane lontano dalle vecchie trincee e dai resti di guerra sulla Cima Pissola e all’accampamento di Bosco.",
+    "Cows graze around the Malga Table and the Malga Maresse in summer: keep your dog on a short lead near them.": "D’estate le vacche pascolano intorno a Malga Table e Malga Maresse: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

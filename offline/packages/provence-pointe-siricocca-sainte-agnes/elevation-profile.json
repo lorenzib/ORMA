@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pointe-siricocca-sainte-agnes",
+  "distanceKm": 10.1,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 595
+    },
+    {
+      "km": 0.7,
+      "elev": 594
+    },
+    {
+      "km": 0.8,
+      "elev": 599
+    },
+    {
+      "km": 1.6,
+      "elev": 652
+    },
+    {
+      "km": 2.3,
+      "elev": 731
+    },
+    {
+      "km": 3.1,
+      "elev": 824
+    },
+    {
+      "km": 3.7,
+      "elev": 921
+    },
+    {
+      "km": 4.5,
+      "elev": 1022
+    },
+    {
+      "km": 5.3,
+      "elev": 964
+    },
+    {
+      "km": 6,
+      "elev": 882
+    },
+    {
+      "km": 6.8,
+      "elev": 745
+    },
+    {
+      "km": 7.6,
+      "elev": 720
+    },
+    {
+      "km": 8.3,
+      "elev": 633
+    },
+    {
+      "km": 9.1,
+      "elev": 618
+    },
+    {
+      "km": 9.9,
+      "elev": 615
+    },
+    {
+      "km": 10.1,
+      "elev": 595
+    }
+  ]
+}

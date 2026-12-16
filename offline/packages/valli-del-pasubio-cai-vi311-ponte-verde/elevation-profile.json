@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valli-del-pasubio-cai-vi311-ponte-verde",
+  "distanceKm": 2.6,
+  "ascentM": 443,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 915
+    },
+    {
+      "km": 0.2,
+      "elev": 998
+    },
+    {
+      "km": 0.4,
+      "elev": 1058
+    },
+    {
+      "km": 0.6,
+      "elev": 1106
+    },
+    {
+      "km": 0.8,
+      "elev": 1163
+    },
+    {
+      "km": 1,
+      "elev": 1237
+    },
+    {
+      "km": 1.2,
+      "elev": 1332
+    },
+    {
+      "km": 1.3,
+      "elev": 1354
+    },
+    {
+      "km": 1.4,
+      "elev": 1332
+    },
+    {
+      "km": 1.6,
+      "elev": 1245
+    },
+    {
+      "km": 1.8,
+      "elev": 1163
+    },
+    {
+      "km": 2,
+      "elev": 1106
+    },
+    {
+      "km": 2.2,
+      "elev": 1058
+    },
+    {
+      "km": 2.4,
+      "elev": 998
+    },
+    {
+      "km": 2.6,
+      "elev": 916
+    }
+  ]
+}

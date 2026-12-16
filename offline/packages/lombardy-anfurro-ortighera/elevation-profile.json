@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-anfurro-ortighera",
+  "distanceKm": 9.9,
+  "ascentM": 721,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 681
+    },
+    {
+      "km": 0.8,
+      "elev": 728
+    },
+    {
+      "km": 1.5,
+      "elev": 777
+    },
+    {
+      "km": 2.3,
+      "elev": 795
+    },
+    {
+      "km": 3,
+      "elev": 658
+    },
+    {
+      "km": 3.8,
+      "elev": 854
+    },
+    {
+      "km": 4.5,
+      "elev": 721
+    },
+    {
+      "km": 5.2,
+      "elev": 708
+    },
+    {
+      "km": 5.9,
+      "elev": 863
+    },
+    {
+      "km": 6,
+      "elev": 866
+    },
+    {
+      "km": 6.7,
+      "elev": 738
+    },
+    {
+      "km": 6.9,
+      "elev": 649
+    },
+    {
+      "km": 7.4,
+      "elev": 776
+    },
+    {
+      "km": 8.1,
+      "elev": 770
+    },
+    {
+      "km": 8.9,
+      "elev": 738
+    },
+    {
+      "km": 9.6,
+      "elev": 689
+    },
+    {
+      "km": 9.9,
+      "elev": 681
+    }
+  ]
+}

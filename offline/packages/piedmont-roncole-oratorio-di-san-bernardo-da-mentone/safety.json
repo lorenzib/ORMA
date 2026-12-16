@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roncole-oratorio-di-san-bernardo-da-mentone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 631,
+    "highestPointM": 1130,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.721978,
+    "lng": 8.220029,
+    "label": "Roncole, Postua, where waymarked path 725 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Oratorio di San Bernardo da Mentone from Roncole": "Da Roncole all’Oratorio di San Bernardo da Mentone",
+    "Roncole, Postua, where waymarked path 725 starts": "Roncole, Postua, dove parte il sentiero 725",
+    "About 6.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 6,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

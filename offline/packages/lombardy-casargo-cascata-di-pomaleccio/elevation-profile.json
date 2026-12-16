@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-casargo-cascata-di-pomaleccio",
+  "distanceKm": 2.4,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 830
+    },
+    {
+      "km": 0.1,
+      "elev": 837
+    },
+    {
+      "km": 0.2,
+      "elev": 865
+    },
+    {
+      "km": 0.3,
+      "elev": 873
+    },
+    {
+      "km": 0.6,
+      "elev": 893
+    },
+    {
+      "km": 0.8,
+      "elev": 928
+    },
+    {
+      "km": 0.9,
+      "elev": 950
+    },
+    {
+      "km": 1,
+      "elev": 934
+    },
+    {
+      "km": 1.2,
+      "elev": 928
+    },
+    {
+      "km": 1.3,
+      "elev": 929
+    },
+    {
+      "km": 1.5,
+      "elev": 942
+    },
+    {
+      "km": 1.7,
+      "elev": 923
+    },
+    {
+      "km": 1.9,
+      "elev": 888
+    },
+    {
+      "km": 2.2,
+      "elev": 870
+    },
+    {
+      "km": 2.3,
+      "elev": 849
+    },
+    {
+      "km": 2.4,
+      "elev": 836
+    }
+  ]
+}

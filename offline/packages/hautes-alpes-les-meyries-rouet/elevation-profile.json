@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-meyries-rouet",
+  "distanceKm": 2.4,
+  "ascentM": 92,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1712
+    },
+    {
+      "km": 0.2,
+      "elev": 1726
+    },
+    {
+      "km": 0.4,
+      "elev": 1744
+    },
+    {
+      "km": 0.6,
+      "elev": 1764
+    },
+    {
+      "km": 0.7,
+      "elev": 1788
+    },
+    {
+      "km": 0.9,
+      "elev": 1803
+    },
+    {
+      "km": 1.1,
+      "elev": 1806
+    },
+    {
+      "km": 1.2,
+      "elev": 1811
+    },
+    {
+      "km": 1.3,
+      "elev": 1807
+    },
+    {
+      "km": 1.4,
+      "elev": 1804
+    },
+    {
+      "km": 1.6,
+      "elev": 1804
+    },
+    {
+      "km": 1.8,
+      "elev": 1766
+    },
+    {
+      "km": 2,
+      "elev": 1749
+    },
+    {
+      "km": 2.2,
+      "elev": 1728
+    },
+    {
+      "km": 2.4,
+      "elev": 1711
+    }
+  ]
+}

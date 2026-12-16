@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-des-monges-bayons",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.2,
+    "ascentM": 597,
+    "highestPointM": 1566,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 44.309055,
+    "lng": 6.151113,
+    "label": "The car park by the church of Esparron-la-Bâtie (Bayons), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.0 km is a mountain path (T2), including the zigzags up from Beaudinard: wear proper shoes and give your dog rests.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Monges loop from Esparron-la-Bâtie": "Anello del Lac des Monges da Esparron-la-Bâtie",
+    "The car park by the church of Esparron-la-Bâtie (Bayons), the published start": "Il parcheggio accanto alla chiesa di Esparron-la-Bâtie (Bayons), la partenza ufficiale",
+    "About 3.0 km is a mountain path (T2), including the zigzags up from Beaudinard: wear proper shoes and give your dog rests.": "Circa 3,0 km sono un sentiero di montagna (T2), compresi i tornanti in salita da Beaudinard: porta scarpe adatte e concedi pause al cane.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

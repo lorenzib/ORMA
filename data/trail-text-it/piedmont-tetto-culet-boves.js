@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path L21A from Tetto Culet up through the woods past Colletto del Moro and Pian del Soglio to Boves, and back the same way: 3.5 km there and back with 194 m of climb, about 1 h 30.": "Il sentiero L21A dal Tetto Culet nel bosco passando per Colletto del Moro e Pian del Soglio fino a Boves, e ritorno per la stessa via: 3,5 km andata e ritorno con 194 m di dislivello, circa 1 h 30.",
   "Start at Tetto Culet: 1.8 km and about 194 m up to Boves, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Tetto Culet: 1,8 km e circa 194 m di salita fino a Boves, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Tetto Culet, Robilante, where waymarked path L21A starts": "Tetto Culet, Robilante, dove parte il sentiero L21A",
   "Route map of Boves from Tetto Culet: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Tetto Culet a Boves: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

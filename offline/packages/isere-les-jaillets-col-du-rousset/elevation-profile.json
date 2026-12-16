@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-jaillets-col-du-rousset",
+  "distanceKm": 3.4,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.3,
+      "elev": 726
+    },
+    {
+      "km": 0.5,
+      "elev": 769
+    },
+    {
+      "km": 0.8,
+      "elev": 800
+    },
+    {
+      "km": 1,
+      "elev": 833
+    },
+    {
+      "km": 1.3,
+      "elev": 868
+    },
+    {
+      "km": 1.6,
+      "elev": 908
+    },
+    {
+      "km": 1.7,
+      "elev": 922
+    },
+    {
+      "km": 1.8,
+      "elev": 917
+    },
+    {
+      "km": 2,
+      "elev": 881
+    },
+    {
+      "km": 2.3,
+      "elev": 840
+    },
+    {
+      "km": 2.5,
+      "elev": 810
+    },
+    {
+      "km": 2.8,
+      "elev": 774
+    },
+    {
+      "km": 3.1,
+      "elev": 738
+    },
+    {
+      "km": 3.3,
+      "elev": 696
+    },
+    {
+      "km": 3.4,
+      "elev": 677
+    }
+  ]
+}

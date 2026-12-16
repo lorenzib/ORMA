@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Madonna della Neve: 5.7 km and about 650 m up to San Bernardo di Mares, then the same way back, about 4 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dalla Madonna della Neve: 5,7 km e circa 650 m di salita fino a San Bernardo di Mares, poi ritorno per la stessa via, circa 4 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Madonna della Neve, Canischio, where waymarked path 453 starts": "Madonna della Neve, Canischio, dove parte il sentiero 453",
   "Route map of San Bernardo di Mares from Madonna della Neve: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Madonna della Neve a San Bernardo di Mares: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

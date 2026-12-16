@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bessimo-inferiore-anfurro",
+  "distanceKm": 5.4,
+  "ascentM": 446,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 257
+    },
+    {
+      "km": 0.5,
+      "elev": 301
+    },
+    {
+      "km": 0.8,
+      "elev": 365
+    },
+    {
+      "km": 1.2,
+      "elev": 407
+    },
+    {
+      "km": 1.6,
+      "elev": 472
+    },
+    {
+      "km": 2.1,
+      "elev": 555
+    },
+    {
+      "km": 2.4,
+      "elev": 632
+    },
+    {
+      "km": 2.7,
+      "elev": 692
+    },
+    {
+      "km": 2.8,
+      "elev": 668
+    },
+    {
+      "km": 3.2,
+      "elev": 575
+    },
+    {
+      "km": 3.6,
+      "elev": 498
+    },
+    {
+      "km": 4,
+      "elev": 444
+    },
+    {
+      "km": 4.4,
+      "elev": 383
+    },
+    {
+      "km": 4.9,
+      "elev": 315
+    },
+    {
+      "km": 5.3,
+      "elev": 266
+    },
+    {
+      "km": 5.4,
+      "elev": 257
+    }
+  ]
+}

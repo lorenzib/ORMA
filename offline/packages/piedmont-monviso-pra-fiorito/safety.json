@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monviso-pra-fiorito",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.9,
+    "ascentM": 780,
+    "highestPointM": 2315,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 44.702897,
+    "lng": 7.136846,
+    "label": "The car park by the Ponte Riundin over the Po (1,540 m), below the Pian del Re road above Crissolo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Monviso protected areas, whose regulation asks for dogs on a lead.",
+    "About 9.9 km of mountain path (T2) there and back, less trodden above the Meire Balmasse and steeper below the Balze di Cesare: watch your dog’s footing.",
+    "A long outing (6 h) on open ground up to 2,320 m: start early, carry water and turn back before the afternoon storms.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Laghi di Pra Fiorito from Ponte Riundin": "I Laghi di Pra Fiorito da Ponte Riundin",
+    "The car park by the Ponte Riundin over the Po (1,540 m), below the Pian del Re road above Crissolo, the published start": "Il parcheggio presso il Ponte Riundin sul Po (1.540 m), sotto la strada del Pian del Re sopra Crissolo, la partenza ufficiale",
+    "Most of the walk is in the Monviso protected areas, whose regulation asks for dogs on a lead.": "Gran parte della gita è nelle aree protette del Monviso, il cui regolamento chiede i cani al guinzaglio.",
+    "About 9.9 km of mountain path (T2) there and back, less trodden above the Meire Balmasse and steeper below the Balze di Cesare: watch your dog’s footing.": "Circa 9,9 km di sentiero di montagna (T2) andata e ritorno, meno battuto sopra le Meire Balmasse e più ripido sotto le Balze di Cesare: attenzione all’appoggio del cane.",
+    "A long outing (6 h) on open ground up to 2,320 m: start early, carry water and turn back before the afternoon storms.": "Una gita lunga (6 ore) su terreno aperto fino a 2.320 m: parti presto, porta acqua e torna prima dei temporali del pomeriggio."
+  }
+}

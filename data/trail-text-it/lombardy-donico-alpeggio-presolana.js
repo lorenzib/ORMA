@@ -1,0 +1,16 @@
+// lombardy-donico-alpeggio-presolana in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 319 from Donico up across open slopes and pastures past Colle della Presolana to Alpeggio Presolana, and back the same way": "il sentiero CAI 319 da Donico su pendii aperti e pascoli passando per Colle della Presolana fino all’Alpeggio Presolana, e ritorno per la stessa via",
+  "CAI path 319 from Donico up across open slopes and pastures past Colle della Presolana to Alpeggio Presolana, and back the same way: 10.7 km there and back with 641 m of climb, about 4 h 45.": "Il sentiero CAI 319 da Donico su pendii aperti e pascoli passando per Colle della Presolana fino all’Alpeggio Presolana, e ritorno per la stessa via: 10,7 km andata e ritorno con 641 m di dislivello, circa 4 h 45.",
+  "Start at Donico: 5.3 km and about 457 m up to Alpeggio Presolana, then the same way back, about 4 h 45 in all, measured by ORMA. The top is at about 1,682 m, where snow lies late: a walk for summer and early autumn.": "Parti da Donico: 5,3 km e circa 457 m di salita fino all’Alpeggio Presolana, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 1.682 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 3.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Donico, Castione della Presolana, where CAI path 319 starts": "Donico, Castione della Presolana, dove parte il sentiero CAI 319",
+  "Route map of Alpeggio Presolana from Donico: its line and its climb, drawn by ORMA": "Mappa del percorso Da Donico all’Alpeggio Presolana: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Donico (Castione della Presolana), at about 1,270 m; there is a car park. The red and white signs for CAI path 319 start here.": "Parti da Donico (Castione della Presolana), a circa 1.270 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 319.",
+  "Follow the signs for CAI path 319 past Colle della Presolana to Alpeggio Presolana. Come back the same way.": "Segui i segnavia del sentiero CAI 319 passando per Colle della Presolana fino all’Alpeggio Presolana. Torna per la stessa via.",
+  "CAI path 319 signs at Donico; Colle della Presolana; Alpeggio Presolana; back the same way.": "Segnavia del sentiero CAI 319 a Donico; Colle della Presolana; Alpeggio Presolana; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
