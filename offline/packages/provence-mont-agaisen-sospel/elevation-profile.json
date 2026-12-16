@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-agaisen-sospel",
+  "distanceKm": 8.6,
+  "ascentM": 460,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 351
+    },
+    {
+      "km": 0.7,
+      "elev": 404
+    },
+    {
+      "km": 1.3,
+      "elev": 479
+    },
+    {
+      "km": 2,
+      "elev": 548
+    },
+    {
+      "km": 2.6,
+      "elev": 629
+    },
+    {
+      "km": 3.2,
+      "elev": 683
+    },
+    {
+      "km": 3.8,
+      "elev": 680
+    },
+    {
+      "km": 4.5,
+      "elev": 688
+    },
+    {
+      "km": 4.7,
+      "elev": 707
+    },
+    {
+      "km": 5.1,
+      "elev": 679
+    },
+    {
+      "km": 5.8,
+      "elev": 657
+    },
+    {
+      "km": 6.4,
+      "elev": 651
+    },
+    {
+      "km": 7.1,
+      "elev": 553
+    },
+    {
+      "km": 7.7,
+      "elev": 442
+    },
+    {
+      "km": 8.4,
+      "elev": 360
+    },
+    {
+      "km": 8.5,
+      "elev": 350
+    },
+    {
+      "km": 8.6,
+      "elev": 351
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-noveis-cappella-di-san-martino",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 680,
+    "highestPointM": 1149,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 45.71554,
+    "lng": 8.187636,
+    "label": "Alpe Noveis, Caprile, where waymarked path H12 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappella di San Martino from Alpe Noveis": "Dall’Alpe Noveis alla Cappella di San Martino",
+    "Alpe Noveis, Caprile, where waymarked path H12 starts": "Alpe Noveis, Caprile, dove parte il sentiero H12",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

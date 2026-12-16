@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-crete-de-pierre-mont-authon",
+  "distanceKm": 11.9,
+  "ascentM": 467,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1137
+    },
+    {
+      "km": 0.2,
+      "elev": 1132
+    },
+    {
+      "km": 0.9,
+      "elev": 1181
+    },
+    {
+      "km": 1.8,
+      "elev": 1293
+    },
+    {
+      "km": 2.7,
+      "elev": 1304
+    },
+    {
+      "km": 3.6,
+      "elev": 1326
+    },
+    {
+      "km": 4.5,
+      "elev": 1358
+    },
+    {
+      "km": 5.5,
+      "elev": 1395
+    },
+    {
+      "km": 6.4,
+      "elev": 1488
+    },
+    {
+      "km": 6.8,
+      "elev": 1564
+    },
+    {
+      "km": 7.2,
+      "elev": 1536
+    },
+    {
+      "km": 8.2,
+      "elev": 1499
+    },
+    {
+      "km": 9,
+      "elev": 1325
+    },
+    {
+      "km": 9.9,
+      "elev": 1227
+    },
+    {
+      "km": 10.8,
+      "elev": 1203
+    },
+    {
+      "km": 11.8,
+      "elev": 1163
+    },
+    {
+      "km": 11.9,
+      "elev": 1137
+    }
+  ]
+}

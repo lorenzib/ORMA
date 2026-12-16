@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-campelle-sentiero-dell-acqua",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 101,
+    "highestPointM": 1493,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.151435,
+    "lng": 11.516769,
+    "label": "The chapel of the Rifugio Carlettini, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1560849,
+      "lng": 11.5258282,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1561413,
+      "lng": 11.5275474,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Almost half the walk is on the quiet paved road of the Val Campelle, which cars use to reach the rifugi: keep your dog on a short lead there.",
+    "The path runs beside the Torrente Maso: keep your dog away from the water when the stream is high.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero dell’acqua in the Val Campelle": "Il Sentiero dell’acqua in Val Campelle",
+    "The chapel of the Rifugio Carlettini, the published start": "La chiesetta del rifugio Carlettini, la partenza ufficiale",
+    "Almost half the walk is on the quiet paved road of the Val Campelle, which cars use to reach the rifugi: keep your dog on a short lead there.": "Quasi metà del percorso segue la tranquilla strada asfaltata della Val Campelle, percorsa dalle auto dirette ai rifugi: lì tieni il cane al guinzaglio corto.",
+    "The path runs beside the Torrente Maso: keep your dog away from the water when the stream is high.": "Il sentiero costeggia il Torrente Maso: quando il torrente è in piena tieni il cane lontano dall’acqua."
+  }
+}

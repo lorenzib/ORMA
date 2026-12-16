@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cepp-ross-tamon",
+  "distanceKm": 2.5,
+  "ascentM": 285,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 437
+    },
+    {
+      "km": 0.2,
+      "elev": 458
+    },
+    {
+      "km": 0.4,
+      "elev": 503
+    },
+    {
+      "km": 0.6,
+      "elev": 575
+    },
+    {
+      "km": 0.8,
+      "elev": 622
+    },
+    {
+      "km": 1,
+      "elev": 651
+    },
+    {
+      "km": 1.2,
+      "elev": 695
+    },
+    {
+      "km": 1.3,
+      "elev": 719
+    },
+    {
+      "km": 1.4,
+      "elev": 695
+    },
+    {
+      "km": 1.6,
+      "elev": 652
+    },
+    {
+      "km": 1.8,
+      "elev": 630
+    },
+    {
+      "km": 1.9,
+      "elev": 575
+    },
+    {
+      "km": 2.1,
+      "elev": 514
+    },
+    {
+      "km": 2.3,
+      "elev": 461
+    },
+    {
+      "km": 2.5,
+      "elev": 440
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carano-passeggiata-dei-pini",
+  "distanceKm": 4.2,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1097
+    },
+    {
+      "km": 0.3,
+      "elev": 1154
+    },
+    {
+      "km": 0.6,
+      "elev": 1175
+    },
+    {
+      "km": 0.7,
+      "elev": 1193
+    },
+    {
+      "km": 1,
+      "elev": 1171
+    },
+    {
+      "km": 1.3,
+      "elev": 1166
+    },
+    {
+      "km": 1.6,
+      "elev": 1128
+    },
+    {
+      "km": 1.9,
+      "elev": 1080
+    },
+    {
+      "km": 2.2,
+      "elev": 1059
+    },
+    {
+      "km": 2.5,
+      "elev": 1102
+    },
+    {
+      "km": 2.8,
+      "elev": 1116
+    },
+    {
+      "km": 3.2,
+      "elev": 1132
+    },
+    {
+      "km": 3.5,
+      "elev": 1154
+    },
+    {
+      "km": 3.8,
+      "elev": 1138
+    },
+    {
+      "km": 4.1,
+      "elev": 1113
+    },
+    {
+      "km": 4.2,
+      "elev": 1097
+    }
+  ]
+}

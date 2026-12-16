@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-santa-maria-del-carmine-chiesa-di-sant-eufemia-in-221",
+  "distanceKm": 10.7,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 962
+    },
+    {
+      "km": 0.7,
+      "elev": 1018
+    },
+    {
+      "km": 0.8,
+      "elev": 991
+    },
+    {
+      "km": 1.6,
+      "elev": 1008
+    },
+    {
+      "km": 2.5,
+      "elev": 953
+    },
+    {
+      "km": 3.3,
+      "elev": 900
+    },
+    {
+      "km": 4.1,
+      "elev": 786
+    },
+    {
+      "km": 5,
+      "elev": 625
+    },
+    {
+      "km": 5.2,
+      "elev": 594
+    },
+    {
+      "km": 5.6,
+      "elev": 594
+    },
+    {
+      "km": 6.4,
+      "elev": 758
+    },
+    {
+      "km": 7.2,
+      "elev": 831
+    },
+    {
+      "km": 8.1,
+      "elev": 950
+    },
+    {
+      "km": 8.8,
+      "elev": 969
+    },
+    {
+      "km": 9.7,
+      "elev": 987
+    },
+    {
+      "km": 10.5,
+      "elev": 972
+    },
+    {
+      "km": 10.7,
+      "elev": 962
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "grezzana-osmcai-273-croce-di-romagnano",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 386,
+    "highestPointM": 765,
+    "expectedDuration": "4 h",
+    "difficulty": "Moderate",
+    "shadePercent": 7
+  },
+  "trailhead": {
+    "lat": 45.518169,
+    "lng": 11.051113,
+    "label": "Tenda di Azzago, where CAI path 273 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Grezzana asks for dogs on a lead in places open to the public.",
+    "About 4.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Croce di Romagnano from Tenda di Azzago": "Croce di Romagnano da Tenda di Azzago",
+    "Tenda di Azzago, where CAI path 273 begins": "Tenda di Azzago, dove inizia il sentiero CAI 273",
+    "Grezzana asks for dogs on a lead in places open to the public.": "Grezzana chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 4.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 4,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

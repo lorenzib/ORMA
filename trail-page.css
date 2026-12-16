@@ -54,19 +54,6 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-expand-btn{position:absolute;right:16px;bottom:52px;z-index:7;min-height:36px;font:600 12px 'Inter',sans-serif;background:var(--card);border:1px solid var(--paper-line);padding:7px 13px;border-radius:9px;box-shadow:0 2px 6px rgba(0,0,0,.15);cursor:pointer;color:var(--ink);}
 .trail-map-box .map-btn--terrain{right:16px;bottom:96px;z-index:7;}
 .route-data-notice{position:absolute;top:12px;left:12px;z-index:7;max-width:min(300px,calc(100% - 86px));margin:0;padding:10px 12px;border-radius:10px;background:rgba(251,250,244,.96);border:1px solid var(--paper-line);box-shadow:0 2px 8px rgba(0,0,0,.14);font:600 11.5px/1.45 'Inter',sans-serif;color:var(--ink);}
-.map-nearest-directions{position:absolute;left:14px;bottom:56px;z-index:8;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:9px 13px;border:1px solid rgba(46,64,52,.12);border-radius:11px;background:#3E7A91;color:#fff;box-shadow:0 4px 14px rgba(23,42,28,.22);font:700 12px/1.2 'Inter',sans-serif;cursor:pointer;}
-.map-nearest-directions:hover{background:#32697e;}
-.map-nearest-directions:focus-visible{outline:3px solid rgba(159,199,214,.85);outline-offset:2px;}
-.map-nearest-directions[hidden]{display:none;}
-.map-nearest-directions[aria-busy="true"]{cursor:wait;opacity:.78;}
-.map-nearest-directions-panel{position:absolute;left:14px;bottom:102px;z-index:8;width:min(340px,calc(100% - 28px));max-height:min(280px,48%);overflow:auto;padding:10px 12px;border:1px solid rgba(46,64,52,.14);border-radius:11px;background:rgba(255,255,255,.97);box-shadow:0 4px 14px rgba(23,42,28,.18);color:#2E4034;font:600 11px/1.45 'Inter',sans-serif;backdrop-filter:blur(8px);}
-.map-nearest-directions-panel[hidden]{display:none;}
-.map-nearest-directions-status{margin:0;}
-.map-nearest-directions-steps{margin-top:8px;padding-top:7px;border-top:1px solid rgba(46,64,52,.13);}
-.map-nearest-directions-steps[hidden]{display:none;}
-.map-nearest-directions-steps summary{color:#32697e;font-weight:800;cursor:pointer;}
-.map-nearest-directions-steps ol{margin:7px 0 0;padding-left:20px;color:#53675A;font-weight:600;}
-.map-nearest-directions-steps li+li{margin-top:4px;}
 .map-loop-open{position:absolute;top:12px;left:88px;z-index:8;min-height:36px;padding:7px 12px;border:0;border-radius:9px;background:rgba(255,255,255,.95);color:#2E4034;box-shadow:0 2px 8px rgba(23,42,28,.16);font:700 11.5px/1.2 'Inter',sans-serif;cursor:pointer;}
 .map-loop-open[hidden]{display:none;}
 .map-loop-open[aria-pressed="true"]{background:#3D5445;color:#fff;}
@@ -88,10 +75,9 @@ h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;}
 .map-loop-action--primary{margin-left:auto;border-color:#2E4034;background:#3D5445;color:#fff;}
 .map-loop-action:disabled{cursor:not-allowed;opacity:.45;}
 .map-loop-composer[data-state="closed"] .map-loop-action--primary{background:#E5E1D7;color:#68756D;border-color:#E5E1D7;}
-.trail-map-box.loop-composer-active .td-layer-switch,.trail-map-box.loop-composer-active .mobile-map-hike-slot,.trail-map-box.loop-composer-active .map-nearest-directions,.trail-map-box.loop-composer-active .map-nearest-directions-panel{display:none!important;}
+.trail-map-box.loop-composer-active .td-layer-switch,.trail-map-box.loop-composer-active .mobile-map-hike-slot{display:none!important;}
 .map-access-marker{display:grid;place-items:center;width:28px;height:28px;border:3px solid #fff;border-radius:50%;background:#3E7A91;box-shadow:0 3px 10px rgba(23,42,28,.32);color:#fff;font:800 12px/1 'Inter',sans-serif;}
 .map-access-marker--you{width:20px;height:20px;background:#3D5445;font-size:0;}
-.trail-map-box.hike-status-visible .map-nearest-directions,.trail-map-box.hike-status-visible .map-nearest-directions-panel{display:none;}
 .legend-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;}
 
 /* Sub tabs */
@@ -515,7 +501,7 @@ body{background:#EFECE2;}
    Top-left is the same Layers dropdown used on the main map. */
 .td2 .map-expand-btn{top:12px;right:12px;bottom:auto;height:36px;min-height:36px;}
 .td2 .trail-map-box.hike-status-visible .map-expand-btn{top:12px;bottom:auto;}
-.td2 .trail-map-box .maplibregl-ctrl-top-right{top:48px;}
+.td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;}
 .td2 .map-btn{top:12px;left:12px;bottom:auto;}
 .td2 .map-panel{top:52px;left:12px;bottom:auto;}
 .td2 .td-live-pill{top:12px;left:102px;}
@@ -534,9 +520,7 @@ body{background:#EFECE2;}
 .td2 .trail-map-box.map-fs #mapHikeRejoinBtn{bottom:218px!important;}
 .td2 .trail-map-box.map-fs .td-layer-switch{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));}
 .td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .td-layer-switch{bottom:132px;}
-.td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .map-nearest-directions{bottom:176px;}
-.td2 .trail-map-box.map-fs:has(.td2-elev:not([hidden])) .map-nearest-directions-panel{bottom:222px;}
-.td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 36px);right:env(safe-area-inset-right);}
+.td2 .trail-map-box.map-fs .maplibregl-ctrl-top-right{top:calc(max(12px,env(safe-area-inset-top)) + 128px);right:env(safe-area-inset-right);}
 .td2 .trail-map-box.map-fs .map-expand-btn{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));}
 .td2 .mobile-map-hike-slot{display:none;}
 
@@ -548,10 +532,8 @@ body{background:#EFECE2;}
   .td2 .trail-map-box .map-btn{top:12px;left:12px;}
   .td2 .trail-map-box .map-panel{top:56px;left:12px;max-width:calc(100% - 24px);}
   .td2 .trail-map-box .td-live-pill{top:14px;left:50%;right:auto;transform:translateX(-50%);max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-  .td2 .trail-map-box .maplibregl-ctrl-top-right{top:56px;right:0;}
+  .td2 .trail-map-box .maplibregl-ctrl-top-right{top:140px;right:0;}
   .td2 .trail-map-box .td-layer-switch{left:12px;bottom:12px;gap:5px;}
-  .td2 .trail-map-box .map-nearest-directions{left:12px;bottom:58px;}
-  .td2 .trail-map-box .map-nearest-directions-panel{left:12px;bottom:104px;width:min(340px,calc(100% - 24px));}
   .td2 .trail-map-box .map-hazard-report-btn{right:12px;bottom:60px;}
   .td2 .trail-map-box .td-layer-switch button{padding:8px 10px;}
   .td2 .mobile-map-hike-slot{position:absolute;right:12px;bottom:12px;z-index:9;display:block;}
@@ -572,7 +554,7 @@ body{background:#EFECE2;}
      over; the detailed status shows above the panel only when it has
      something to say (.hk-routine means it would only repeat the panel). */
   .td2 .trail-map-box.map-fs:has(.hk-live){--hk-dock:calc(168px + env(safe-area-inset-bottom));}
-  .td2 .trail-map-box.map-fs:has(.hk-live) :is(#detailLayersBtn,#nearbyMapBtn,.map-panel,.maplibregl-ctrl-top-right,#mapExpandBtn,.td2-elev,.td-layer-switch,.map-nearest-directions,.map-nearest-directions-panel,.mobile-map-hike-slot,#mapPauseHikeBtn,#mapStartHikeBtn,.td-live-pill){display:none!important;}
+  .td2 .trail-map-box.map-fs:has(.hk-live) :is(#detailLayersBtn,#nearbyMapBtn,.map-panel,.maplibregl-ctrl-top-right,#mapExpandBtn,.td2-elev,.td-layer-switch,.mobile-map-hike-slot,#mapPauseHikeBtn,#mapStartHikeBtn,.td-live-pill){display:none!important;}
   .td2 .trail-map-box.map-fs:has(.hk-live) .map-hazard-report-btn{top:max(12px,env(safe-area-inset-top))!important;right:12px!important;bottom:auto!important;}
   .td2 .trail-map-box.map-fs:has(.hk-live) #mapHikeDock:not([hidden]){display:block;}
   .td2 .trail-map-box.map-fs:has(.hk-live.hk-routine) #mapHikeStatus{display:none!important;}
@@ -727,21 +709,25 @@ body{background:#EFECE2;}
 .recommendation-reasons li::before{content:'';position:absolute;left:2px;top:.6em;width:7px;height:7px;border-radius:50%;background:#C69A3A;}
 .recommendation-reasons li.is-stop::before{background:#B5473A;}
 .recommendation-reasons li.is-note::before{background:#9AA79D;}
-.recommendation-fits{margin-top:12px;}
-.recommendation-reasons+.recommendation-fits{padding-top:10px;border-top:1px solid #E5E2D8;}
-.recommendation-fits strong{display:block;margin-bottom:6px;color:#2E4034;font:700 12.5px/1.4 'Inter',sans-serif;}
-.recommendation-fits ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
-.recommendation-fits li{padding:2px 9px;border-radius:999px;background:#E3EEE3;color:#3B6A47;font:700 11.5px/1.5 'Inter',sans-serif;}
-.recommendation-points{margin-top:12px;}
-.recommendation-points .recommendation-how{margin-top:8px;}
-.recommendation-points summary{cursor:pointer;width:max-content;max-width:100%;color:#3E7A91;font:700 12px 'Inter',sans-serif;}
-.recommendation-points summary:hover{text-decoration:underline;}
-.recommendation-points ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px;}
-.recommendation-points li{display:flex;justify-content:space-between;gap:12px;color:#3E4A40;font:500 12.5px/1.5 'Inter',sans-serif;}
-.recommendation-points-rest small{display:block;color:#6B7A6E;font-size:11.5px;font-weight:500;}
-.recommendation-points-value{font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
-.recommendation-points-value.is-cost{color:#7A5A12;}
-.recommendation-points-value.is-stop{color:#8E2F24;}
+/* The score as one sum (owner, 14 Dec 2026): 100, a line per factor that
+   costs points with its reason, one line for what costs nothing, the total. */
+.recommendation-sum{list-style:none;margin:0;padding:0;border-top:1px solid #E5E2D8;}
+.recommendation-sum>li{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:8px 0;border-bottom:1px solid #E5E2D8;color:#3E4A40;font:500 13px/1.45 'Inter',sans-serif;}
+.recommendation-sum-name{min-width:0;}
+.recommendation-sum-name b{display:block;font-weight:700;color:#2E4034;}
+.recommendation-sum-name small{display:block;margin-top:1px;color:#59695D;font-size:12.5px;font-weight:400;}
+.recommendation-sum-name ul{list-style:disc;margin:2px 0 0;padding-left:16px;color:#59695D;font-size:12.5px;font-weight:400;}
+.recommendation-sum-name ul li+li{margin-top:1px;}
+.recommendation-sum-name .recommendation-sum-together{margin-top:3px;font-size:11.5px;color:#6B7A6E;}
+.recommendation-sum-points{flex:none;min-width:38px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums;color:#6B7A6E;}
+.recommendation-sum .is-start b,.recommendation-sum .is-free b{font-weight:600;}
+.recommendation-sum .is-cost .recommendation-sum-points{color:#7A5A12;}
+.recommendation-sum .is-stop .recommendation-sum-points{color:#8E2F24;}
+.recommendation-sum .is-total{border-bottom:0;border-top:1px solid #2E4034;margin-top:-1px;padding-top:9px;}
+.recommendation-sum .is-total b,.recommendation-sum .is-total .recommendation-sum-points{font-weight:800;color:#2E4034;font-size:14px;}
+.recommendation-know{margin-top:12px;}
+.recommendation-know h4{margin:0 0 6px;color:#2E4034;font:700 12.5px/1.4 'Inter',sans-serif;}
+.recommendation-know h4 small{margin-left:6px;color:#6B7A6E;font-size:11.5px;font-weight:500;}
 .recommendation-breakdown-note{margin:10px 0 0;color:#6B7A6E;font:600 12px/1.5 'Inter',sans-serif;}
 .recommendation-how{display:inline-block;margin-top:10px;color:#3E7A91;font:700 12px 'Inter',sans-serif;text-decoration:none;}
 .recommendation-how:hover{text-decoration:underline;}
@@ -1093,6 +1079,10 @@ body{background:#EFECE2;}
    shows a dotted underline only on hover or keyboard focus. */
 html body a.q-src{color:inherit;text-decoration:none;}
 html body a.q-src:hover,html body a.q-src:focus-visible{text-decoration:underline;text-decoration-style:dotted;text-underline-offset:2px;}
+/* The dog sentences' sources, cited openly but small (owner, 14 Dec). */
+.td2 .sp-sources{margin:2px 0 0;font-size:11.5px;line-height:1.35;color:#6B786F;}
+.td2 .sp-sources a{color:inherit;font-weight:400;text-decoration:underline;text-decoration-color:rgba(107,120,111,.45);text-underline-offset:2px;}
+.td2 .sp-sources a:hover{text-decoration-color:currentColor;}
 .td2-when .sp-months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;list-style:none;padding:0;margin:10px 0 6px;max-width:460px;}
 .td2-when .sp-month{text-align:center;font-size:12px;font-weight:600;padding:6px 0;border-radius:6px;border:2px solid transparent;}
 .td2-when .sp-month--good{background:#BFDDB8;color:#1D4523;}
@@ -1547,9 +1537,10 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .recommendation-breakdown h3{margin:0 0 4px;color:var(--tp-soft);font:600 13px/1.3 'Inter',sans-serif;letter-spacing:0;text-transform:none;}
   .td2 .recommendation-reasons{gap:0;border-top:1px solid var(--tp-line);}
   .td2 .recommendation-reasons li,.td2 .recommendation-reasons li.has-icon{padding-top:9px;padding-bottom:9px;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 14px/1.35 'Inter',sans-serif;}
-  .td2 .recommendation-reasons+.recommendation-fits{border-top:0;}
-  .td2 .recommendation-fits strong{display:none;}
-  .td2 .recommendation-fits li{background:#F1EFE4;color:var(--tp-ink);font:500 12px/1.5 'Inter',sans-serif;}
+  .td2 .recommendation-sum,.td2 .recommendation-sum>li{border-color:var(--tp-line);}
+  .td2 .recommendation-sum>li{color:var(--tp-ink);font-size:14px;}
+  .td2 .recommendation-sum-name small,.td2 .recommendation-sum-name ul{font-size:13px;color:var(--tp-soft);}
+  .td2 .recommendation-sum-name .recommendation-sum-together{font-size:12px;}
   .td2 .tp-side-actions{padding:4px 20px 20px;}
   .td2 .tp-side-actions .td2-hero-actions{display:block;margin:0;padding:0;max-width:none;}
   .td2 .tp-side-actions .td2-actrow{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:8px;width:100%;max-width:none;}
@@ -1643,11 +1634,20 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .tp-reasons .recommendation-reasons li,.td2 .tp-reasons .recommendation-reasons li.has-icon{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--tp-line);color:var(--tp-ink);font:400 16px/1.45 'Inter',sans-serif;}
   .td2 .tp-reasons .recommendation-reasons li .orma-icon{width:40px;height:40px;}
   .td2 .tp-reasons .recommendation-reasons li:last-child{border-bottom:0;}
-  .td2 .tp-reasons .recommendation-fits{margin:4px 0 14px;padding-top:14px;border-top:1px solid var(--tp-line);}
-  .td2 .tp-reasons .recommendation-fits ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;}
-  .td2 .tp-reasons .recommendation-fits li{padding:4px 12px;border-radius:999px;font-size:14px;}
-  .td2 .tp-reasons .recommendation-points,.td2 .tp-reasons .recommendation-how{display:none;}
-  .td2 .td2-fit-shell .recommendation-breakdown>h3,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-reasons,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-fits,.td2 .td2-fit-shell .recommendation-breakdown>.recommendation-breakdown-note{display:none;}
+  .td2 .tp-reasons .recommendation-sum{margin-top:6px;}
+  .td2 .tp-reasons .recommendation-sum>li{padding:12px 0;font-size:16px;}
+  .td2 .tp-reasons .recommendation-sum-name small,.td2 .tp-reasons .recommendation-sum-name ul{font-size:14.5px;}
+  .td2 .tp-reasons .recommendation-sum-name .recommendation-sum-together{font-size:12.5px;}
+  .td2 .tp-reasons .recommendation-sum .is-total b,.td2 .tp-reasons .recommendation-sum .is-total .recommendation-sum-points{font-size:17px;}
+  .td2 .tp-reasons .recommendation-know{margin:14px 0 6px;}
+  .td2 .tp-reasons .recommendation-know h4{font-size:15px;}
+  .td2 .tp-reasons .recommendation-know h4 small{font-size:12.5px;}
+  .td2 .tp-reasons .recommendation-how{display:none;}
+  /* The score card on a wide screen: the score and verdict lead, so the
+     "Why N%" title is not repeated; the sum itself shows, open. */
+  .td2 .td2-fit-shell .recommendation-breakdown>h3{display:none;}
+  .td2 .td2-fit-shell .recommendation-sum>li{font-size:13.5px;padding:8px 0;}
+  .td2 .td2-fit-shell .recommendation-sum-name small,.td2 .td2-fit-shell .recommendation-sum-name ul{font-size:12.5px;}
   .td2 .td2-fit-shell .recommendation-breakdown{margin-top:10px;}
   /* Score card: the score leads, Directions is the main button. */
   .td2 .td2-fit-shell .recommendation-head h2{gap:10px 14px;}
@@ -1697,4 +1697,160 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2 .td2-hero .td2-route-card .td2-route-switch{display:flex;width:100%;}
   .td2 .td2-route-card .td2-route-switch button{flex:1;}
   .td2-route-card{margin-top:10px;}
+}
+
+/* ---- The calmer map (owner, 15 Dec 2026) ------------------------------------
+   On a phone each mark is a numbered dot with its label in a pill. One
+   column of three icons, top right: expand, water-huts-food on or off, the
+   hazard flag. The map type is on the full-screen map only. Nothing sits
+   under the map, and nothing in the small map's bottom-left corner. */
+.along-mark-n{display:none;}
+/* The sign-in box opens over the full-screen map, not behind it (the map is
+   at 300): a guest who taps the hazard flag there sees it. */
+body.map-fs-open #authModal{z-index:320;}
+.td2 .trail-map-box :is(#detailLayersBtn,#detailLayersPanel,.map-nearby-btn){display:none!important;}
+/* The column: one white rounded stack with thin dividers. Icons only;
+   each button keeps its name for screen readers and as a tooltip. */
+.td2 .trail-map-box .map-tools{position:absolute;z-index:9;top:12px;right:12px;display:flex;flex-direction:column;overflow:hidden;border:1px solid #DEDDD0;border-radius:13px;background:#fff;box-shadow:0 4px 14px rgba(20,30,24,.2);}
+.td2 .trail-map-box .map-tools>button{position:static;display:grid;place-items:center;width:42px;height:42px;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:#fff;box-shadow:none;color:#27352B;cursor:pointer;}
+.td2 .trail-map-box .map-tools>button[hidden]{display:none;}
+/* styles.css gives small phone controls an invisible, larger tap area. In
+   the column it would be anchored to the column and lie over the next
+   button, so a tap on one icon reached another: each cell is its own
+   target here. */
+.td2 #trailMapBox .map-tools>button::after{content:none;}
+.td2 .trail-map-box .map-tools>button+button{border-top:1px solid #E6E3D8;}
+.td2 .trail-map-box .map-tools>button svg{width:18px;height:18px;}
+.td2 .trail-map-box .map-tools>button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;}
+.td2 .trail-map-box .map-tools>button:hover{background:#F4F2EA;}
+.td2 .trail-map-box .map-tools>.map-hazard-report-btn{color:#8F3827;}
+/* On: a dark green cell with a white icon. Off: white, dark icon. */
+.td2 .trail-map-box .map-tools>.map-details-btn.on{background:#3D5445;color:#fff;}
+.td2 .trail-map-box .map-tools>button:focus-visible{outline:3px solid #FFD666;outline-offset:-3px;}
+.td2 .trail-map-box.map-fs .map-tools{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));}
+.td2 .trail-map-box.map-fs:has(.hk-live) .map-details-btn{display:none!important;}
+/* Bottom left, full-screen map only: the map type and, on a phone, the
+   Elevation button over it. */
+.td2 .map-corner{display:none;position:absolute;z-index:9;left:14px;bottom:14px;flex-direction:column-reverse;align-items:flex-start;gap:8px;pointer-events:none;}
+.td2 .trail-map-box.map-fs .map-corner{display:flex;}
+.td2 .map-corner>*{pointer-events:auto;}
+.td2 .map-corner-btn{display:inline-flex;align-items:center;gap:8px;min-height:38px;margin:0;padding:0 14px;border:1px solid #DEDDD0;border-radius:11px;background:#fff;color:#27352B;box-shadow:0 4px 14px rgba(20,30,24,.2);font:700 13px/1 'Inter',sans-serif;white-space:nowrap;cursor:pointer;}
+.td2 .map-corner-btn[hidden]{display:none!important;}
+.td2 .map-corner-btn svg{flex:none;}
+.td2 .map-corner-btn.on{border-color:#3D5445;background:#3D5445;color:#fff;}
+.td2 .map-elevation-btn{display:none;}
+/* The map type never shows on the small map, and on the full-screen map
+   only once the page script has put it in the corner and wired it: there is
+   never a switch on screen that a tap cannot reach. */
+.td2 .trail-map-box .td-layer-switch{display:none;}
+.td2 .trail-map-box.map-fs .map-corner .td-layer-switch{position:static;display:inline-flex;gap:0;padding:3px;border:1px solid #DEDDD0;border-radius:12px;background:#fff;box-shadow:0 4px 14px rgba(20,30,24,.2);}
+.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button{min-height:32px;padding:0 12px;border:0;border-radius:9px;background:none;box-shadow:none;color:#27352B;font:700 13px/1 'Inter',sans-serif;cursor:pointer;}
+.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button.on,.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button[aria-pressed="true"]{background:#3D5445;color:#fff;}
+.td2 .trail-map-box.map-fs .map-corner .td-layer-switch button:disabled{opacity:.45;cursor:default;}
+.td2 .map-corner :is(.map-corner-btn,.td-layer-switch button):focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
+.td2 .trail-map-box.map-fs .map-corner{left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));}
+/* The elevation strip along the bottom lifts the corner. */
+.td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .map-corner{bottom:132px;}
+.td2 .trail-map-box.map-fs:has(.hk-live) .map-corner,.trail-map-box.loop-composer-active .map-corner{display:none!important;}
+/* The photo tile takes the top-left corner the layers button left. */
+html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
+/* Not on the full-screen map: the corner is the Record button's there. */
+html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
+
+/* The walk's photo in a pop-up: click outside, the X or Escape closes it. */
+.photo-pop{position:fixed;inset:0;z-index:420;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(20,28,23,.72);}
+.photo-pop-in{position:relative;margin:0;max-width:min(1100px,100%);}
+.photo-pop-in img{display:block;max-width:100%;max-height:calc(100dvh - 96px);border-radius:14px;background:#DDE3D3;box-shadow:0 12px 40px rgba(0,0,0,.4);}
+.photo-pop-in figcaption{margin-top:8px;color:#F1EFE4;font:500 12px/1.4 'Inter',sans-serif;text-align:center;}
+.photo-pop-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.95);color:#27352B;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer;}
+.photo-pop-close:focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
+.tl-phototile,#tdHeroPhoto{cursor:zoom-in;}
+
+@media(max-width:700px){
+  /* A numbered dot with its label; the script picks the side (right by
+     default, then left, above or below) so the pill stays on the map. */
+  .td2 .along-mark{position:relative;display:block;width:22px;height:22px;}
+  .td2 .along-mark-dot{display:grid;place-items:center;width:22px;height:22px;pointer-events:auto;cursor:pointer;}
+  .td2 .along-mark-n{display:block;color:#fff;font:800 11.5px/1 'Inter',sans-serif;}
+  .td2 .along-mark.is-on .along-mark-dot{box-shadow:0 0 0 3px #FFD666,0 1px 3px rgba(0,0,0,.3);}
+  .td2 .along-mark-label{position:absolute;top:50%;left:calc(100% + 6px);transform:translateY(-50%);padding:3px 10px;color:#27352B!important;font:600 12.5px/1.4 'Inter',sans-serif;}
+  .td2 .along-mark--l .along-mark-label{left:auto;right:calc(100% + 6px);}
+  .td2 .along-mark--t .along-mark-label{top:auto;bottom:calc(100% + 6px);left:50%;transform:translateX(calc(-50% + var(--along-dx,0px)));}
+  .td2 .along-mark--b .along-mark-label{top:calc(100% + 6px);left:50%;transform:translateX(calc(-50% + var(--along-dx,0px)));}
+  /* No free side: the dot keeps its number, the label is not drawn. */
+  .td2 .along-mark--bare .along-mark-label{visibility:hidden;}
+  /* Pinch zooms: no +/- buttons. The locate button stays. */
+  .td2 .trail-map-box .maplibregl-ctrl-zoom-in,.td2 .trail-map-box .maplibregl-ctrl-zoom-out{display:none;}
+  .td2 .trail-map-box .maplibregl-ctrl-group:has(>.maplibregl-ctrl-zoom-in):not(:has(>.maplibregl-ctrl-compass)){display:none;}
+  .td2 .map-corner{left:12px;bottom:12px;}
+  .td2 .trail-map-box.map-fs .map-elevation-btn{display:inline-flex;}
+  .td2 .map-corner-btn{min-height:40px;border-radius:12px;font-size:14px;}
+  .td2 .trail-map-box.map-fs .map-corner{left:max(12px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));}
+  /* The elevation strip on the full-screen map is the chart alone. */
+  .td2 .trail-map-box.map-fs>.td2-elev>.td2-mobile-card-toggle{display:none;}
+  .td2 .trail-map-box.map-fs>.td2-elev .td2-mobile-card-body{display:block;}
+  html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}
+  /* The Record button, bottom right, clears the open elevation strip. */
+  .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .mobile-map-hike-slot{bottom:132px;}
+  .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:116px!important;}
+}
+
+/* ---- One block under the title (owner, 15 Dec 2026) ----
+   Phone website and app alike: the name, the season notice, then one card
+   with the score on top and the four facts below, then the buttons. The
+   score and the facts were two cards with a gap; joined they give the
+   buttons back about one button's height. A walk whose facts sit with the
+   route-shape switch keeps the score as a card of its own. */
+@media(max-width:700px){
+  html .td2 .td2-hero .td2-hero-copy{display:flex;flex-direction:column;align-items:stretch;gap:0;}
+  html .td2 .td2-hero .td2-hero-copy>*{order:9;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-title-row{order:1;}
+  html .td2 .td2-hero .td2-hero-copy>#heroRating{order:2;}
+  html .td2 .td2-hero .td2-hero-copy>#trailNameGloss,html .td2 .td2-hero .td2-hero-copy>.tl-more{order:3;}
+  html .td2 .td2-hero .td2-hero-copy>#trailNameGloss{margin-top:4px;}
+  html .td2 .td2-hero .td2-hero-copy>#tdSeasonStrip{order:4;margin:8px 0 0;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-tags{order:5;}
+  html .td2 .td2-hero .td2-hero-copy>.td2-tags:not(:has(> :not([hidden]):not(.is-empty))){display:none;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict{order:6;}
+  html .td2 .td2-hero .td2-hero-copy>#trailFacts,html .td2 .td2-hero .td2-hero-copy>.td2-facts-block{order:7;}
+  html .td2 .td2-hero .td2-hero-copy>.td-actions{order:10;margin-top:12px;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden]){display:flex;flex-wrap:nowrap;align-items:center;gap:12px;margin:10px 0 0;padding:7px 14px;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden]):has(~ #trailFacts){border-bottom-color:#ECEADF;border-radius:14px 14px 0 0;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score{flex:none;min-width:0;height:auto;padding:0;border-radius:0;background:none;font:700 26px/1 'Bricolage Grotesque',sans-serif;color:#2C5C34;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="caution"]{color:#8A5A12;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="stop"]{color:#8A2E1C;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-score[data-tone="unknown"]{color:#33403A;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-mid{flex:1;min-width:0;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:2px 8px;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-pill{height:24px;padding:0 10px;font-size:13px;font-weight:600;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-text{font:400 13px/1.2 'Inter',sans-serif;color:#59695D;}
+  html .td2 .td2-hero #heroVerdict .td2-verdict-why{flex:none;margin-left:auto;font-size:14px;}
+  html .td2 .td2-hero .td2-hero-copy>#trailFacts{margin:10px 0 0;padding:7px 0;border:1px solid #DEDDD0;border-radius:14px;background:#FDFCF7;}
+  html .td2 .td2-hero .td2-hero-copy>#heroVerdict:not([hidden])~#trailFacts{margin-top:0;border-top:0;border-radius:0 0 14px 14px;}
+}
+
+/* ---- Guests: no heart and no Save on the trail page (owner, 15 Dec 2026) ----
+   trail.js sets html.td-guest while nobody is signed in. Out of season the
+   row is then Directions and More (Record is in More, as for a member). */
+html.td-guest .td2 #detailSaveBtn,
+html.td-guest .td2 #tdSaveForSeason,
+html.td-guest [data-recommendation-save]{display:none!important;}
+@media(max-width:700px){
+  html.td-guest.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn svg{display:inline;}
+}
+
+/* For your dog, along the way: one line per note (owner's compact layout A,
+   15 Dec 2026), every width. Same icons, smaller; title and text run on;
+   the km tag sits at the right. */
+.td2 #td2SafetyCard .safety-row{align-items:center;gap:12px;padding:9px 0;}
+.td2 #td2SafetyCard .safety-row .pill.pill--icon,.td2 #td2SafetyCard .safety-row .pill .orma-icon,.td2 #td2SafetyCard .safety-row .pill-ring{width:30px;height:30px;}
+.td2 #td2SafetyCard .safety-row .pill-ring .orma-icon{width:17px;height:17px;}
+.td2 #td2SafetyCard .safety-row-copy{flex:1;min-width:0;line-height:1.45;}
+.td2 #td2SafetyCard .safety-row-copy b{display:inline;margin:0 4px 0 0;font:700 15px/1.45 'Inter',sans-serif;color:var(--tp-ink,#2E4034);}
+.td2 #td2SafetyCard .safety-row-copy small{display:inline;margin:0;font-size:14px;line-height:1.45;color:var(--tp-soft,#6B7A6E);}
+.td2 #td2SafetyCard .safety-row-guide{display:inline;margin:0 0 0 6px;font-size:13px;}
+.td2 #td2SafetyCard .tp-km{flex:none;margin:0 0 0 auto;white-space:nowrap;}
+@media(max-width:600px){
+  .td2 #td2SafetyCard .safety-row{padding:8px 0;gap:10px;}
+  .td2 #td2SafetyCard .safety-row-copy b{font-size:14px;}
+  .td2 #td2SafetyCard .safety-row-copy small{font-size:13px;}
 }

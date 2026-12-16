@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campel-cima-calisio",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 362,
+    "highestPointM": 1082,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.090652,
+    "lng": 11.164772,
+    "label": "The car park of the former Rifugio Campel above Villamontagna, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "OSM marks about 490 m of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.",
+    "Old mine workings and the ruins of the Forte Casara lie beside the path: keep your dog on the path and away from openings and walls.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Campel to Cima Calisio above Trento": "Dal Campel alla Cima Calisio sopra Trento",
+    "The car park of the former Rifugio Campel above Villamontagna, the published start": "Il parcheggio dell’ex rifugio Campel sopra Villamontagna, la partenza ufficiale",
+    "OSM marks about 490 m of the path as a mountain path (T2): wear proper shoes and take it slowly with your dog.": "OSM segna circa 490 m del sentiero come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane.",
+    "Old mine workings and the ruins of the Forte Casara lie beside the path: keep your dog on the path and away from openings and walls.": "Accanto al sentiero ci sono antichi scavi minerari e i ruderi del forte Casara: tieni il cane sul sentiero, lontano da aperture e muri."
+  }
+}

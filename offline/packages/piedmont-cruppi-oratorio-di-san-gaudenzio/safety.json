@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cruppi-oratorio-di-san-gaudenzio",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 177,
+    "highestPointM": 664,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.106707,
+    "lng": 8.281873,
+    "label": "Cruppi, Domodossola, where waymarked path D01A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Oratorio di San Gaudenzio from Cruppi": "Da Cruppi all’Oratorio di San Gaudenzio",
+    "Cruppi, Domodossola, where waymarked path D01A starts": "Cruppi, Domodossola, dove parte il sentiero D01A",
+    "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

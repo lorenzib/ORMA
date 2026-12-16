@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-saut-du-moine-simiane-la-rotonde",
+  "distanceKm": 6.4,
+  "ascentM": 152,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 576
+    },
+    {
+      "km": 0.1,
+      "elev": 579
+    },
+    {
+      "km": 0.5,
+      "elev": 549
+    },
+    {
+      "km": 1,
+      "elev": 529
+    },
+    {
+      "km": 1.5,
+      "elev": 515
+    },
+    {
+      "km": 2,
+      "elev": 542
+    },
+    {
+      "km": 2.5,
+      "elev": 548
+    },
+    {
+      "km": 2.9,
+      "elev": 533
+    },
+    {
+      "km": 3.3,
+      "elev": 512
+    },
+    {
+      "km": 3.8,
+      "elev": 498
+    },
+    {
+      "km": 4.3,
+      "elev": 494
+    },
+    {
+      "km": 4.7,
+      "elev": 474
+    },
+    {
+      "km": 4.8,
+      "elev": 476
+    },
+    {
+      "km": 5.3,
+      "elev": 489
+    },
+    {
+      "km": 5.8,
+      "elev": 504
+    },
+    {
+      "km": 6.3,
+      "elev": 561
+    },
+    {
+      "km": 6.4,
+      "elev": 576
+    }
+  ]
+}

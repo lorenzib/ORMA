@@ -3276,6 +3276,7 @@ function initLoggedInShell(){
   if(collapseBtn) collapseBtn.addEventListener('click', () => {
     setTrailsCollapsed(!liBody.classList.contains('list-collapsed'));
   });
+  liTightenTop();
 
   // Notification bell opens the full notification centre from the design.
   const bellBtn = document.getElementById('liBellBtn');
@@ -3982,6 +3983,45 @@ function liEmptyStateHtml(buttonId){
 // Store address yet, so the panel sends people to the phone website, which
 // can be added to the home screen; once index.html carries the address in
 // data-app-store-url the panel shows the store button as well.
+// Computer website: the list's count, Sort and Saved ride on the filter row,
+// the hide-list button joins them, and the location notice sits inside the
+// map, so the first trail starts higher (owner, 14 Dec 2026). Narrower
+// windows and the app keep everything where the markup has it.
+function liTightenTop(){
+  const home = document.getElementById('returningCustomerHomepage');
+  const toolbar = document.getElementById('liToolbar');
+  const head = home && home.querySelector('.li-list-head');
+  const map = home && home.querySelector('.li-map');
+  if(!home || !toolbar || !head || !map || typeof window.matchMedia !== 'function') return;
+  if(document.documentElement.classList.contains('orma-app')) return;
+  const wide = window.matchMedia('(min-width:1041px)');
+  const moved = [];
+  const move = (el, parent) => {
+    if(!el) return;
+    moved.push([el, el.parentNode, el.nextSibling]);
+    parent.appendChild(el);
+  };
+  const apply = () => {
+    const on = !!wide.matches;
+    if(on === home.classList.contains('li-tight')) return;
+    home.classList.toggle('li-tight', on);
+    if(on){
+      move(head, toolbar);
+      move(document.getElementById('liCollapseTrailsBtn'), head);
+      move(document.getElementById('liLocationNudge'), map);
+    } else {
+      while(moved.length){
+        const [el, parent, next] = moved.pop();
+        parent.insertBefore(el, next && next.parentNode === parent ? next : null);
+      }
+    }
+    if(trailMapInstance) requestAnimationFrame(() => trailMapInstance.resize());
+  };
+  apply();
+  if(typeof wide.addEventListener === 'function') wide.addEventListener('change', apply);
+  else if(typeof wide.addListener === 'function') wide.addListener(apply);
+}
+
 function liFillGetAppPanel(button, panel){
   const label = document.getElementById('liGetAppLabel');
   if(label) label.textContent = tx('Record in the app');

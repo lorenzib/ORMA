@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-asti-rt-grangiro",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 109,
+    "highestPointM": 221,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 44.857181,
+    "lng": 8.318065,
+    "label": "The Sant’Emiliano car park in the Rocchetta Tanaro park, the published access point"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is in the Rocchetta Tanaro natural park, where dogs are allowed only on a lead.",
+    "About 1.6 km is on quiet country lanes, part of it asphalt: keep your dog close for the odd car.",
+    "The forest tracks in the stream valleys are muddy after rain: watch your dog’s footing.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Gran Giro of the Rocchetta Tanaro park": "Il Gran Giro del Parco di Rocchetta Tanaro",
+    "The Sant’Emiliano car park in the Rocchetta Tanaro park, the published access point": "Il parcheggio di Sant’Emiliano nel Parco di Rocchetta Tanaro, il punto di accesso ufficiale",
+    "Most of the walk is in the Rocchetta Tanaro natural park, where dogs are allowed only on a lead.": "Gran parte della gita è nel Parco naturale di Rocchetta Tanaro, dove i cani sono ammessi solo al guinzaglio.",
+    "About 1.6 km is on quiet country lanes, part of it asphalt: keep your dog close for the odd car.": "Circa 1,6 km sono su stradine di campagna tranquille, in parte asfaltate: tieni il cane vicino per qualche auto.",
+    "The forest tracks in the stream valleys are muddy after rain: watch your dog’s footing.": "Le piste forestali nelle valli dei rii sono fangose dopo la pioggia: attenzione all’appoggio del cane."
+  }
+}

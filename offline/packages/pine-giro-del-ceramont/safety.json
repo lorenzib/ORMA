@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pine-giro-del-ceramont",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 216,
+    "highestPointM": 1268,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.152241,
+    "lng": 11.257228,
+    "label": "The Rifugio Ceramont (ex baita del Nello) above Rizzolaga, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1580714,
+      "lng": 11.2811635,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board notes a short narrow stretch of path near the capitello of Sant’Antonio: keep your dog close there.",
+    "The forest roads are open to forestry vehicles: keep your dog close if one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Round Monte Ceramont above Rizzolaga": "Due passi attorno al Ceramont sopra Rizzolaga",
+    "The Rifugio Ceramont (ex baita del Nello) above Rizzolaga, the published start": "Il rifugio Ceramont (ex baita del Nello) sopra Rizzolaga, la partenza ufficiale",
+    "The board notes a short narrow stretch of path near the capitello of Sant’Antonio: keep your dog close there.": "L’APT segnala un piccolo tratto di sentiero stretto nei pressi del capitello di Sant’Antonio: lì tieni il cane vicino.",
+    "The forest roads are open to forestry vehicles: keep your dog close if one comes.": "Le strade forestali sono percorse dai mezzi forestali: se ne arriva uno tieni il cane vicino."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelir-forte-dossaccio",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.1,
+    "ascentM": 330,
+    "highestPointM": 1830,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.310673,
+    "lng": 11.689128,
+    "label": "Località Castelir above Bellamonte, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Round the fort the walkways run beside the deep moat and the high walls: keep your dog on its lead there.",
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forte Dossaccio from Castelir": "Il Forte Dossaccio da Castelir",
+    "Località Castelir above Bellamonte, the published start": "La località Castelir sopra Bellamonte, la partenza ufficiale",
+    "Round the fort the walkways run beside the deep moat and the high walls: keep your dog on its lead there.": "Attorno al forte le passerelle corrono accanto al profondo fossato e alle alte mura: lì tieni il cane al guinzaglio.",
+    "The forest roads are used by forestry and farm vehicles: keep your dog close if one comes.": "Le strade forestali sono percorse da mezzi forestali e agricoli: se ne arriva uno tieni il cane vicino."
+  }
+}

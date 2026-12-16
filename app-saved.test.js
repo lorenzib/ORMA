@@ -56,7 +56,10 @@ describe('the app Saved tab', () => {
     await flush();
     expect(document.body.classList.contains('app-saved-hub')).toBe(true);
     const labels = [...hub.querySelectorAll('.app-saved-label')].map(node => node.textContent);
-    expect(labels).toEqual(['Good today · 2', 'Not today · 2', 'My routes']);
+    expect(labels).toEqual(['Good today · 2', 'Not today · 2']);
+    // The same three tabs as the website (owner, 14 Dec 2026).
+    expect([...hub.querySelectorAll('.app-saved-tab')].map(node => node.textContent)).toEqual(['Trails · 4', 'My routes', 'Offline maps']);
+    expect(hub.querySelector('a.app-saved-tab').getAttribute('href')).toBe('downloads.html');
     expect(names(hub, '.app-saved-card:not(.is-dim)')).toEqual(['Lago di Braies loop', 'Gustav Mahler path']);
     expect(names(hub, '.app-saved-card.is-dim')).toEqual(['Seceda ridge', 'Steep gully']);
     const verdicts = [...hub.querySelectorAll('.app-saved-verdict')].map(node => node.textContent);
@@ -99,6 +102,7 @@ describe('the app Saved tab', () => {
     expect(hub.querySelector('.app-saved-empty-title').textContent).toBe('Keep a shortlist for Pippy');
     expect(hub.querySelector('.app-saved-empty a').getAttribute('href')).toBe('index.html');
     expect(hub.querySelector('[data-login]')).toBeNull();
+    hub.querySelector('[data-view="routes"]').click();
     const route = hub.querySelector('.app-saved-route.is-empty');
     expect(route.getAttribute('href')).toBe('route-planner.html');
     expect(route.textContent).toContain('Draw a route');

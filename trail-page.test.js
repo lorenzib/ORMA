@@ -178,7 +178,7 @@ describe('trail page map controls', () => {
     const live = '.td2 .trail-map-box.map-fs:has(.hk-live)';
     const hidden = html.slice(html.indexOf(`${live} :is(`), html.indexOf('{display:none!important;}', html.indexOf(`${live} :is(`)));
     for(const control of ['#detailLayersBtn', '.maplibregl-ctrl-top-right', '#mapExpandBtn', '.td2-elev',
-      '.td-layer-switch', '.map-nearest-directions', '#mapPauseHikeBtn']){
+      '.td-layer-switch', '#mapPauseHikeBtn']){
       expect(hidden).toContain(control);
     }
     expect(hidden).not.toContain('hazard');
@@ -190,44 +190,34 @@ describe('trail page map controls', () => {
     expect(hikeMode).toContain("<small>/km</small>");
   });
 
-  test('uses the main-map Layers pattern and removes the redundant map key', () => {
+  test('keeps a chip for every map layer and removes the redundant map key', () => {
     const html = require('./test-support/trail-page-source')();
     document.body.innerHTML = html;
     expect(document.querySelector('.map-key--bar')).toBeNull();
-    expect(document.getElementById('detailLayersBtn')).not.toBeNull();
-    const panel = document.getElementById('detailLayersPanel');
-    expect(panel).not.toBeNull();
-    // Every POI group that is hidden by default has its own chip: things
-    // that used to be visible must be reachable, not merely gone.
-    expect([...panel.querySelectorAll('button')].map(button => button.id)).toEqual([
-      'routesToggle', 'fountainsToggle', 'hutsToggle', 'foodToggle',
-      'placesToggle', 'liftsToggle', 'contoursToggle', 'nearbyToggle',
-    ]);
-    expect(document.getElementById('fountainsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('hutsToggle').getAttribute('aria-pressed')).toBe('true');
+    // One button on the map since 15 Dec 2026 (option L): no Layers button,
+    // no panel and no chips in the page; trail.js adds "Water, huts and food".
+    expect(document.getElementById('detailLayersBtn')).toBeNull();
+    expect(document.getElementById('detailLayersPanel')).toBeNull();
+    expect(document.querySelector('.map-chip')).toBeNull();
     // No veterinary chip: the OSM coverage behind it was too thin to show
     // someone deciding where to walk a dog, and an empty map read as "no vet
     // nearby" rather than "nobody has mapped one". Removed 2026-10-15.
     expect(document.getElementById('veterinaryToggle')).toBeNull();
-    expect(document.getElementById('foodToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(document.getElementById('placesToggle').getAttribute('aria-pressed')).toBe('false');
     expect(document.getElementById('routePointToggle')).toBeNull();
     expect(html).not.toContain('Route to a mapped point');
   });
 
-  test('marked routes and relief are on by default, opt-out via the toggle', () => {
+  test('marked routes and relief are on by default', () => {
     const html = require('./test-support/trail-page-source')();
     const trail = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
     const home = fs.readFileSync(path.join(__dirname, 'script.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'explore-map.js'), 'utf8');
     document.body.innerHTML = html;
-    const toggle = document.getElementById('routesToggle');
-    expect(toggle.getAttribute('aria-pressed')).toBe('true');
-    expect(toggle.className).toContain('on');
     // The hiking network starts visible on both interactive maps (our own
     // routes via the shared map-style.js helper, Waymarked as the fallback),
-    // and both carry the always-on hillshade. The chip hides whichever is drawn.
+    // and both carry the always-on hillshade. The trail page has no switch
+    // for it since 15 Dec 2026: the routes are always on there.
     expect(trail).toContain('ORMAMapStyle.addHikingRoutes(map');
-    expect(trail).toContain('window.ORMAMapStyle.setHikingRoutesVisible(map, showing);');
+    expect(trail).not.toContain('setHikingRoutesVisible');
     expect(home).toContain('style.addHikingRoutes(map, {');
     expect(fs.readFileSync(path.join(__dirname, 'map-style.js'), 'utf8'))
       .toContain("visibility: config.visible === false ? 'none' : 'visible'");
@@ -247,7 +237,7 @@ describe('trail page map controls', () => {
     const nearbyWrap = document.getElementById('nearbyTrails');
     expect(nearbyWrap).not.toBeNull();
     expect(nearbyWrap.querySelector('h3').textContent).toMatch(/Similar trails/i);
-    expect(document.getElementById('nearbyToggle')).not.toBeNull();
+    expect(document.getElementById('nearbyToggle')).toBeNull();
 
     expect(document.getElementById('decisionBar')).toBeNull();
     expect(html).not.toContain('Gentler nearby');
@@ -357,8 +347,10 @@ describe('trail page map controls', () => {
     expect(list.closest('.td2-map-stack')).not.toBeNull();
     expect(document.getElementById('nearbyWalksList')).not.toBeNull();
     // Start pins and their names are visible without opening Layers.
-    expect(trail).toMatch(/id: 'nearby-trail-points-circle',[\s\S]*?layout: \{ visibility: 'visible' \}/);
-    expect(trail).toMatch(/id: 'nearby-trail-points-label',[\s\S]*?visibility: 'visible',/);
+    // From the start on a computer; on a phone they wait for the layers
+    // sheet's "Walks nearby" switch (15 Dec 2026).
+    expect(trail).toMatch(/id: 'nearby-trail-points-circle',[\s\S]*?layout: \{ visibility: isPhoneMap\(\) \? 'none' : 'visible' \}/);
+    expect(trail).toMatch(/id: 'nearby-trail-points-label',[\s\S]*?visibility: isPhoneMap\(\) \? 'none' : 'visible',/);
     expect(trail).toContain("geometry: { type: 'Point', coordinates: [item.startPoint[1], item.startPoint[0]] },");
     // The card carries the match and a way to the walk's page.
     expect(trail).toContain('nearbyMatchText(match)');
@@ -406,8 +398,8 @@ describe('trail page map controls', () => {
     const html = require('./test-support/trail-page-source')();
     const bundle = fs.readFileSync(path.join(__dirname, 'trail-app.bundle.js'), 'utf8');
 
-    expect(html).toContain('i18n.js?v=20261210-2');
-    expect(html).toContain('trail-app.bundle.js?v=20261211-1');
+    expect(html).toContain('i18n.js?v=20261214-3');
+    expect(html).toContain('trail-app.bundle.js?v=20261214-3');
     expect(html).toContain('trail-mobile.css?v=20261201-1');
     [
       'trail-photo-provenance.js', 'trail-weather-window.js', 'hike-mode.js',
@@ -610,7 +602,8 @@ describe('trail page map controls', () => {
     expect(section).toContain("tx('We haven’t recorded the signs on this walk yet. Follow the line on the map.')");
 
     // The sourced cases keep their real guidance.
-    expect(section).toContain("guidanceSteps.steps.map(step => step.source");
+    // Plain steps: the hidden source links went on 14 Dec 2026.
+    expect(section).toContain("guidanceSteps.steps.map(step => esc(trailWords(step.text)))");
     expect(section).toContain("tx('Begin the hike on trail <b>{trail}</b>.', { trail: esc(routeSwitches[0].from) })");
 
     // The built bundle is what the browser runs, so it has to carry the fix.
@@ -901,7 +894,7 @@ describe('trail page map controls', () => {
     expect(document.querySelector('[data-maplayer="map"]').textContent).toBe('Map');
     expect(document.querySelector('[data-maplayer="satellite"]').textContent).toBe('Satellite');
     expect(document.querySelector('[data-map3d]').textContent).toBe('3D');
-    expect(trail).toContain('mapBox.appendChild(elevationPanel)');
+    expect(trail).toContain('if(elevationPanel.parentNode !== mapBox) mapBox.appendChild(elevationPanel);');
     expect(trail).toContain('route elevation`');
     expect(trail).toContain("'hillshade-method': 'igor'");
     expect(trail).toContain("on ? tx('Close map') : tx('Expand map')");
@@ -927,15 +920,10 @@ describe('trail page map controls', () => {
     document.body.innerHTML = html;
 
     expect(document.getElementById('mobileMapHikeSlot')).not.toBeNull();
-    expect(document.getElementById('routesToggle').getAttribute('aria-pressed')).toBe('true');
     expect(document.getElementById('routePointToggle')).toBeNull();
-    // Water and huts start on; food and points of interest are one tap away.
-    expect(document.getElementById('fountainsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('hutsToggle').getAttribute('aria-pressed')).toBe('true');
-    expect(document.getElementById('foodToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(document.getElementById('placesToggle').getAttribute('aria-pressed')).toBe('false');
-    expect(trail).toContain('const poiStates = { fountains: true, huts: true, food: false, places: false }');
-    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts'])");
+    // Water, huts and food start on together, behind one button (15 Dec 2026).
+    expect(trail).toContain('const poiStates = { fountains: detailsOn, huts: detailsOn, food: detailsOn, places: false }');
+    expect(detailPois).toContain("const DEFAULT_VISIBLE_GROUPS = new Set(['water', 'huts', 'food'])");
     // Collision handling on the POI symbols: ~40 identical pins over a 7.5 km
     // route made the route the least visible thing on the map.
     expect(detailPois).toContain("'icon-allow-overlap': false");
@@ -981,22 +969,14 @@ describe('trail page map controls', () => {
     expect(html).toContain('.td2 #mapStartHikeBtn{display:none!important;}');
   });
 
-  test('selected route points reuse overlapping published walking graphs', () => {
-    const source = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
-    expect(source).toContain('routingEntriesForPoint(target, origin)');
-    expect(source).toContain("plan.mode === 'mapped-point'");
-    expect(source).toContain('Open directions to selected point');
-  });
-
-  test('labels and positions automatic trail directions above the map-style switch', () => {
+  test('the map carries no directions button of its own (owner, 14 Dec)', () => {
     const html = require('./test-support/trail-page-source')();
     const source = fs.readFileSync(path.join(__dirname, 'trail.js'), 'utf8');
-    expect(html).toContain('<span data-i18n="page.trail.getDirectionsToTrail">Get directions to trail</span>');
-    expect(html).toContain('.map-nearest-directions{position:absolute;left:14px;bottom:56px;');
+    expect(html).not.toContain('page.trail.getDirectionsToTrail');
+    expect(html).not.toContain('.map-nearest-directions');
     expect(html).toContain('.td-layer-switch{position:absolute;bottom:14px;left:14px;');
-    expect(source).toContain("const defaultLabel = tx('Get directions to trail')");
-    expect(source).toContain("setButtonLabel(tx('Calculating directions…'))");
-    expect(source).toContain("setButtonLabel(tx('Try again'))");
+    expect(source).not.toContain("tx('Get directions to trail')");
+    expect(source).not.toContain('routeToSelectedPoint');
   });
 
   test('trail photos form a compact responsive rail without default figure spacing', () => {

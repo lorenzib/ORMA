@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-le-valli-i-poggioli-339",
+  "distanceKm": 5,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 617
+    },
+    {
+      "km": 0.4,
+      "elev": 623
+    },
+    {
+      "km": 0.8,
+      "elev": 588
+    },
+    {
+      "km": 0.9,
+      "elev": 584
+    },
+    {
+      "km": 1.1,
+      "elev": 611
+    },
+    {
+      "km": 1.5,
+      "elev": 602
+    },
+    {
+      "km": 1.9,
+      "elev": 635
+    },
+    {
+      "km": 2.3,
+      "elev": 709
+    },
+    {
+      "km": 2.6,
+      "elev": 731
+    },
+    {
+      "km": 3,
+      "elev": 661
+    },
+    {
+      "km": 3.4,
+      "elev": 626
+    },
+    {
+      "km": 3.7,
+      "elev": 608
+    },
+    {
+      "km": 4.1,
+      "elev": 584
+    },
+    {
+      "km": 4.5,
+      "elev": 626
+    },
+    {
+      "km": 4.9,
+      "elev": 611
+    },
+    {
+      "km": 5,
+      "elev": 617
+    }
+  ]
+}
