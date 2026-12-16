@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-araches-la-frasse-boucle-des-alpages",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 157,
+    "highestPointM": 1104,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 48
+  },
+  "trailhead": {
+    "lat": 46.042963,
+    "lng": 6.632199,
+    "label": "Arâches-la-Frasse, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0425809,
+      "lng": 6.6305707,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0426162,
+      "lng": 6.6326013,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0249937,
+      "lng": 6.6342008,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.025363,
+      "lng": 6.6359092,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Arâches-la-Frasse, where the waymarked path starts": "Arâches-la-Frasse, dove parte il sentiero segnato",
+    "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

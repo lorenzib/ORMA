@@ -904,8 +904,11 @@ describe('the existing-site verification boundary',()=>{
     // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
     // winter walk from Niederau (Wildschönau), all with the map picture
     // until a photo comes.
-    expect(catalogue).toHaveLength(2667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2665);
+    // Then 2720 and 2718 with 53 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 3b).
+    expect(catalogue).toHaveLength(2720);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2718);
   });
 
   test('requires the artwork the public trail page needs',()=>{

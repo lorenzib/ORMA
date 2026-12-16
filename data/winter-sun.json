@@ -2851,6 +2851,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "haute-savoie-araches-la-frasse-boucle-des-alpages": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "haute-savoie-chalets-de-doran": {
       "hours": 4.6,
       "noSunShare": 0.05,
@@ -2870,6 +2875,11 @@
       "hours": 2.5,
       "noSunShare": 0.3,
       "points": 20
+    },
+    "haute-savoie-les-troncs-david-kolly": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 13
     },
     "haute-savoie-pierre-fendue-from-lintre": {
       "hours": 5.3,
@@ -2896,13 +2906,63 @@
       "noSunShare": 0,
       "points": 13
     },
+    "hautes-alpes-canal-de-pierre-dimanche-gaudissard-la-route": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "hautes-alpes-canal-de-rouchas-frach-notre-dame-du-berceau": {
+      "hours": 2.8,
+      "noSunShare": 0.13,
+      "points": 15
+    },
+    "hautes-alpes-chabottonnes-chapelle-du-moulin": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "hautes-alpes-clos-raffin": {
       "hours": 4.2,
       "noSunShare": 0,
       "points": 16
     },
+    "hautes-alpes-clot-des-nais-les-paras": {
+      "hours": 0.5,
+      "noSunShare": 0.77,
+      "points": 13
+    },
+    "hautes-alpes-col-de-barteaux-col-de-granon": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "hautes-alpes-col-de-l-izoard-clot-la-cime": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "hautes-alpes-combe-lagier-chapelle-saint-pierre-et-saint-paul": {
+      "hours": 1.8,
+      "noSunShare": 0.15,
+      "points": 13
+    },
+    "hautes-alpes-espinasses-le-trente-pas": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-forest-les-lagiers-maison-forestiere-de-joubelle": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "hautes-alpes-forts-dauphin-trois-tetes": {
       "hours": 3.9,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "hautes-alpes-grand-parcher-entre-parapin-et-gyronde": {
+      "hours": 3.5,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -2910,6 +2970,11 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "hautes-alpes-la-martre-les-chalmettes": {
+      "hours": 2.4,
+      "noSunShare": 0,
+      "points": 13
     },
     "hautes-alpes-lac-de-roue": {
       "hours": 6.7,
@@ -2951,8 +3016,48 @@
       "noSunShare": 0,
       "points": 20
     },
+    "hautes-alpes-le-clos-chenu-la-montagne": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "hautes-alpes-le-moulin-glacis-parking-bus": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "hautes-alpes-le-moulin-ravin-de-la-grande-combe": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-les-maisons-neuves-pont-de-rubrent": {
+      "hours": 0.7,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "hautes-alpes-les-meyries-les-bachasses": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "hautes-alpes-les-terrassettes": {
       "hours": 4.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-moissiere-la-pinouse": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "hautes-alpes-nevache-pont-du-rately": {
+      "hours": 0.1,
+      "noSunShare": 0.78,
+      "points": 18
+    },
+    "hautes-alpes-plampinet-oratoire-saint-roch": {
+      "hours": 4.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -2961,10 +3066,35 @@
       "noSunShare": 0,
       "points": 20
     },
+    "hautes-alpes-pra-de-l-ase-aire-du-grand-pre": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "hautes-alpes-pra-prunier-la-posette": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 15
+    },
     "hautes-alpes-tour-du-bois": {
       "hours": 7.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "hautes-alpes-valpreveyre-les-traverses": {
+      "hours": 4.8,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "hautes-alpes-villargaudin-villargaudin-l-auche": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "hautes-alpes-ville-vieille-chapelle-saint-roch": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 14
     },
     "heidiland-sargans-mels-wine-route": {
       "hours": 6.4,
@@ -3071,6 +3201,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isere-champ-piala-la-soldanelle": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "isere-chenevarie-croix-de-lichou": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 13
+    },
     "isere-circuit-pedestre-alpage-des-cloutons": {
       "hours": 4.8,
       "noSunShare": 0.2,
@@ -3080,6 +3220,36 @@
       "hours": 5.2,
       "noSunShare": 0.05,
       "points": 20
+    },
+    "isere-durette-les-obereaux": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "isere-fontaine-col-de-fraisse": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "isere-grange-neuve-le-cret-brule": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-hameau-du-git-les-maitres": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "isere-la-croix-blanche-montouvrard": {
+      "hours": 4.1,
+      "noSunShare": 0.12,
+      "points": 17
+    },
+    "isere-la-truite-pas-de-pertuson": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 14
     },
     "isere-la-vallee-de-la-gresse": {
       "hours": 6.4,
@@ -3091,15 +3261,70 @@
       "noSunShare": 0.2,
       "points": 20
     },
+    "isere-le-chateau-les-blancs": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "isere-le-col-de-l-arzelier-la-soldanelle": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 15
+    },
     "isere-le-fort-du-murier": {
       "hours": 5.4,
       "noSunShare": 0,
       "points": 19
     },
+    "isere-le-muret-refuge-d-aiguebelle": {
+      "hours": 0,
+      "noSunShare": 1,
+      "points": 16
+    },
     "isere-le-plateau-de-la-moliere": {
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "isere-le-tuf-bajin": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "isere-les-couteras-mas-roux": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "isere-les-peyrouses-col-du-fau": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-moliniere-chateau-d-ars": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-montaud-le-coing": {
+      "hours": 3.7,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "isere-pre-garet-bergerie-des-ayes": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "isere-saint-pierre-d-allevard-la-cochette": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-thoranne-les-granges-col-de-papavet": {
+      "hours": 2.6,
+      "noSunShare": 0.42,
+      "points": 19
     },
     "isere-tour-de-chichilianne": {
       "hours": 5.7,
@@ -11641,6 +11866,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "savoie-baracuchet-alpage-de-prabel": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 12
+    },
     "savoie-boucle-de-la-fullie": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -11650,6 +11880,11 @@
       "hours": 0.2,
       "noSunShare": 0.81,
       "points": 16
+    },
+    "savoie-charaville-a-la-decouverte-de-mercury": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
     },
     "savoie-croix-du-nivolet": {
       "hours": 7.8,
@@ -11666,15 +11901,40 @@
       "noSunShare": 0,
       "points": 8
     },
+    "savoie-la-chal-col-de-la-chal": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "savoie-la-fornache-le-clot-albanel": {
+      "hours": 4.8,
+      "noSunShare": 0.11,
+      "points": 18
+    },
     "savoie-lac-des-cerces-trois-lacs": {
       "hours": 3.8,
       "noSunShare": 0.05,
       "points": 20
     },
+    "savoie-le-chatelard-le-palatieux": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "savoie-le-chesnay-eglise-saint-sauveur": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 12
+    },
     "savoie-montbenoit-par-la-barme": {
       "hours": 7.6,
       "noSunShare": 0,
       "points": 19
+    },
+    "savoie-prasier-combazerou": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 12
     },
     "savoie-promenade-confort-lac-et-barrage-de-saint-guerin": {
       "hours": 3,
@@ -11685,6 +11945,11 @@
       "hours": 7,
       "noSunShare": 0,
       "points": 20
+    },
+    "savoie-villard-bernon-croix-du-jet": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 11
     },
     "seceda": {
       "hours": 7,
