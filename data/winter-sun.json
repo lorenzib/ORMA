@@ -1001,6 +1001,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "auronzo-bersaglio": {
       "hours": 5.8,
       "noSunShare": 0,

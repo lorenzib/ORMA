@@ -1046,6 +1046,24 @@
       ],
       "highPoint": 2060
     },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 840
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 860
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 825
+    },
     "auronzo-bersaglio": {
       "regions": [
         "IT-34-BL-03"
@@ -1923,6 +1941,12 @@
         "IT-32-TN-08"
       ],
       "highPoint": 1651
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "regions": [
+        "IT-34-BL-06"
+      ],
+      "highPoint": 892
     },
     "civezzano-sat-e471-montepiano": {
       "regions": [

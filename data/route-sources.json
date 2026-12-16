@@ -21145,6 +21145,38 @@
       "quote": "Strecke 6,6 km · Dauer 1:57 h · Aufstieg 254 hm · Abstieg 254 hm · Höchster Punkt 1.055 m · Tiefster Punkt 811 m · „Wunderschöner Winterwanderung zum Wildgehege“",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-14T18:00:00.000Z"
+    },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit",
+      "quote": "Comuni di Attimis e Faedis · sentiero A11 · Anello 1: Sentiero dei Folletti-Piante Medicinali",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit",
+      "quote": "Comuni di Attimis e Faedis · sentiero A12 · Anello 2: Sentiero della Strega - Piante Tossiche",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit – Chiesa di Sant'Anna",
+      "quote": "Comuni di Attimis e Faedis · sentiero A13 · Sentiero delle piante agane - Le piante alimentari",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+      "publisher": "Regione del Veneto, Elenco regionale dei sentieri alpini (DGR 952/2016, Allegato A; LR 11/2013, art. 48 bis)",
+      "name": "Capitello Santa Ottilia – Passo Scaletta",
+      "quote": "Elenco regionale dei sentieri alpini (DGR 952/2016) · TV · 1031 · Dorsale Visentin - Cesen Cison di Valmarino Capitello Santa Ottilia - da S.P. 635 Passo Scaletta - inn. sent. 991 · T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T05:06:00.000Z"
     }
   }
 }

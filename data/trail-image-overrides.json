@@ -3084,6 +3084,51 @@
       }
     },
     {
+      "id": "attimis-path-a11-sentiero-dei-folletti",
+      "approvedReviewId": "orma-route-map-attimis-path-a11-sentiero-dei-folletti",
+      "approvedAt": "2026-12-16T04:20:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/attimis-path-a11-sentiero-dei-folletti-route-map.jpg",
+        "heroImage": "images/trails/attimis-path-a11-sentiero-dei-folletti-route-map.jpg",
+        "imageAlt": "Route map of Sentiero dei Folletti loop from Subit: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "attimis-path-a12-sentiero-della-strega",
+      "approvedReviewId": "orma-route-map-attimis-path-a12-sentiero-della-strega",
+      "approvedAt": "2026-12-16T04:20:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/attimis-path-a12-sentiero-della-strega-route-map.jpg",
+        "heroImage": "images/trails/attimis-path-a12-sentiero-della-strega-route-map.jpg",
+        "imageAlt": "Route map of Sentiero della Strega loop from Subit: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "attimis-path-a13-chiesa-di-sant-anna",
+      "approvedReviewId": "orma-route-map-attimis-path-a13-chiesa-di-sant-anna",
+      "approvedAt": "2026-12-16T04:20:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/attimis-path-a13-chiesa-di-sant-anna-route-map.jpg",
+        "heroImage": "images/trails/attimis-path-a13-chiesa-di-sant-anna-route-map.jpg",
+        "imageAlt": "Route map of Chiesa di Sant'Anna from Subit: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "auronzo-bersaglio",
       "approvedReviewId": "orma-route-map-auronzo-bersaglio",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -5545,6 +5590,21 @@
         "imageIcon": "images/trails/cinte-tesino-baita-della-pace-route-map.jpg",
         "heroImage": "images/trails/cinte-tesino-baita-della-pace-route-map.jpg",
         "imageAlt": "Route map of Baita della Pace on Cima Presa above Cinte Tesino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "cison-di-valmarino-cai-tv1031-passo-scaletta",
+      "approvedReviewId": "orma-route-map-cison-di-valmarino-cai-tv1031-passo-scaletta",
+      "approvedAt": "2026-12-16T05:06:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cison-di-valmarino-cai-tv1031-passo-scaletta-route-map.jpg",
+        "heroImage": "images/trails/cison-di-valmarino-cai-tv1031-passo-scaletta-route-map.jpg",
+        "imageAlt": "Route map of Passo Scaletta from Capitello Santa Ottilia: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

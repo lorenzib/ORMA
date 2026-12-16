@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:15:58.621Z",
+  "generatedAt": "2026-12-16T15:46:04.723Z",
   "regions": {
     "dolomites": {
-      "trailCount": 686,
-      "trails": "data/regions/dolomites-trails.js?v=8895a62f1d6f",
+      "trailCount": 687,
+      "trails": "data/regions/dolomites-trails.js?v=c139f021767d",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=37d0d38f2aec",
@@ -672,7 +672,7 @@
         "trento-osmsat-401-monte-calisio": "data/trail-details/trento-osmsat-401-monte-calisio.js?v=29b89eb27652",
         "sarmede-osmcai-982b-pian-della-loc": "data/trail-details/sarmede-osmcai-982b-pian-della-loc.js?v=2fa97c885239",
         "fregona-osmcai-982a-passo-crosetta": "data/trail-details/fregona-osmcai-982a-passo-crosetta.js?v=fac2e79c4039",
-        "valdobbiadene-osmcai-1011-malga-mariech": "data/trail-details/valdobbiadene-osmcai-1011-malga-mariech.js?v=e22203aabb2d",
+        "valdobbiadene-osmcai-1011-malga-mariech": "data/trail-details/valdobbiadene-osmcai-1011-malga-mariech.js?v=6a8274444b59",
         "barcis-osmcai-980-bivacco-val-di-zea": "data/trail-details/barcis-osmcai-980-bivacco-val-di-zea.js?v=f66157fb6894",
         "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": "data/trail-details/tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine.js?v=585e1a053795",
         "canazei-osmsat-627-rifugio-boe": "data/trail-details/canazei-osmsat-627-rifugio-boe.js?v=deac1692235c",
@@ -691,6 +691,7 @@
         "paluat-malga-valmaggiore": "data/trail-details/paluat-malga-valmaggiore.js?v=53b178aee92f",
         "ferrari-biotopo-laghestel": "data/trail-details/ferrari-biotopo-laghestel.js?v=7d93e918a428",
         "albiano-biotopo-monte-barco": "data/trail-details/albiano-biotopo-monte-barco.js?v=de7ca5e8db2b",
+        "cison-di-valmarino-cai-tv1031-passo-scaletta": "data/trail-details/cison-di-valmarino-cai-tv1031-passo-scaletta.js?v=0dab936f8d0c",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -1278,8 +1279,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 67,
-      "trails": "data/regions/friuli-trails.js?v=8f7726638263",
+      "trailCount": 70,
+      "trails": "data/regions/friuli-trails.js?v=391a8b3f1f5d",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -1347,7 +1348,10 @@
         "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": "data/trail-details/santo-stefano-di-cadore-osmcai-197-malga-chiastellin.js?v=6d28831261c5",
         "paularo-osmcai-454-passo-pecol-di-chiaula": "data/trail-details/paularo-osmcai-454-passo-pecol-di-chiaula.js?v=027fb2654f9d",
         "resia-osmcai-738-forcella-praduline": "data/trail-details/resia-osmcai-738-forcella-praduline.js?v=f760e0d5701b",
-        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6"
+        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6",
+        "attimis-path-a11-sentiero-dei-folletti": "data/trail-details/attimis-path-a11-sentiero-dei-folletti.js?v=45841e495c8b",
+        "attimis-path-a12-sentiero-della-strega": "data/trail-details/attimis-path-a12-sentiero-della-strega.js?v=fe4836b2e634",
+        "attimis-path-a13-chiesa-di-sant-anna": "data/trail-details/attimis-path-a13-chiesa-di-sant-anna.js?v=a90360c9127c"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -3496,6 +3500,7 @@
     "paluat-malga-valmaggiore": "dolomites",
     "ferrari-biotopo-laghestel": "dolomites",
     "albiano-biotopo-monte-barco": "dolomites",
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -4113,6 +4118,9 @@
     "paularo-osmcai-454-passo-pecol-di-chiaula": "friuli",
     "resia-osmcai-738-forcella-praduline": "friuli",
     "resia-osmcai-739a-ricovero-casera-nischiuarch": "friuli",
+    "attimis-path-a11-sentiero-dei-folletti": "friuli",
+    "attimis-path-a12-sentiero-della-strega": "friuli",
+    "attimis-path-a13-chiesa-di-sant-anna": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -8146,6 +8154,10 @@
     "grindelwald-aellfluh-bort": "grindelwald-aellfluh-bort-and-back",
     "haslital-kugelweg-reuti-bidmi": "kugelweg-hasliberg-reuti-bidmi-and-back",
     "wildschoenau-niederau-foisching": "winter-walk-niederau-foisching",
+    "attimis-path-a11-sentiero-dei-folletti": "sentiero-dei-folletti-subit",
+    "attimis-path-a12-sentiero-della-strega": "sentiero-della-strega-subit",
+    "attimis-path-a13-chiesa-di-sant-anna": "chiesa-di-sant-anna-subit",
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": "passo-scaletta-capitello-santa-ottilia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -10815,6 +10827,10 @@
     "grindelwald-aellfluh-bort-and-back": "grindelwald-aellfluh-bort",
     "kugelweg-hasliberg-reuti-bidmi-and-back": "haslital-kugelweg-reuti-bidmi",
     "winter-walk-niederau-foisching": "wildschoenau-niederau-foisching",
+    "sentiero-dei-folletti-subit": "attimis-path-a11-sentiero-dei-folletti",
+    "sentiero-della-strega-subit": "attimis-path-a12-sentiero-della-strega",
+    "chiesa-di-sant-anna-subit": "attimis-path-a13-chiesa-di-sant-anna",
+    "passo-scaletta-capitello-santa-ottilia": "cison-di-valmarino-cai-tv1031-passo-scaletta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -2880,6 +2880,42 @@
         "highPoint": 2060
       }
     },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "highPoint": 840,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 840
+      }
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "highPoint": 860,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 860
+      }
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "highPoint": 825,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 825
+      }
+    },
     "auronzo-bersaglio": {
       "highPoint": 1110,
       "recommended": {
@@ -5261,6 +5297,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1651
+      }
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
       }
     },
     "civezzano-sat-e471-montepiano": {

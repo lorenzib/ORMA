@@ -224056,6 +224056,270 @@
       ],
       startPoint: { lat: 47.449636, lng: 12.092537, label: "Niederau, by the Hotel Staffler" },
       desc: "A winter walk from Niederau along a stream and up a quiet road and forest roads past the Foisching inn and a red-deer enclosure to the Little Canada log cabin in the woods, and back the same way. 6.6 km, about 2 h."
+    },
+    'attimis-path-a11-sentiero-dei-folletti': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Friuli, OSM east lane: Attimis–Faedis commune paths).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Subit”, drawn on 18 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Attimis. Dog rules: Attimis: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 22 m of tertiary or bigger road in all, 231 m of quiet lanes in all; no T2 or harder grade. Attimis–Faedis path A11 (Comuni di Attimis e Faedis), named with its time and climb on the communes’ map https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf: OSM hiking relation 12013944 (ref A11, operator Comuni di Attimis e Faedis, sac_scale -), chained 3245 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 254 m up and 220 m down one way, high point 838 m. Start access: car park within 200 m (OSM). Shade 97% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Subit (Attimis, Valli del Torre)",
+      distance: 3.2,
+      elevation: 474,
+      hours: '3.34',
+      routeShape: 'loop',
+      routeShapeNote: "Path A11 is a waymarked loop from Subit on the Attimis and Faedis path map (Sentieri di Attimis e Faedis), which gives about 1 h 40, 180 m of climb. ORMA measured it on its OSM line: 3.2 km with 474 m of climb, about 3 h 20.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Subit (about 707 m), where Attimis–Faedis path A11 begins.",
+        "sequence": "Follow the purple and white signs for Attimis–Faedis path A11 towards Subit. The path comes back round to Subit after 3.2 km.",
+        "switches": "Attimis–Faedis A11 signs from Subit; round to Subit.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A11 (relation 12013944), the path’s waymarked line",
+            "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.2 km from The car park at Subit, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 18 OSM ways along the published line, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the purple and white signs for Attimis–Faedis path A11 from Subit, round the loop and back to Subit, as the Attimis–Faedis path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: about 1 h 40, 180 m of climb (the Attimis and Faedis path map (Sentieri di Attimis e Faedis), path A11). Measured by ORMA on the OSM line (relation 12013944): 3.2 km with 474 m of climb, about 3 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12013944: path A11 “Subit”",
+          "Comune di Attimis: no police or animal regulation with a dog rule was found online (Polizia rurale 2002 Art. 5: guard dogs only), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (18 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The walk crosses or briefly follows a main road (about 22 m in all): keep your dog on a short lead there","About 231 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet Attimis–Faedis loop in the Valli del Torre: from Subit (about 707 m) through the woods, up to about 838 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.2 km and a spring at about 1.8 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Subit: the loop is 3.2 km with about 474 m of climbing, about 3 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path A11: Subit", url: "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.205799, lng: 13.345268, label: "The car park at Subit" },
+      desc: "Attimis–Faedis path A11, a loop from Subit through the woods: 3.2 km with 474 m of climb, about 3 h 20."
+    },
+    'attimis-path-a12-sentiero-della-strega': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Friuli, OSM east lane: Attimis–Faedis commune paths).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Subit”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Attimis. Dog rules: Attimis: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 40 m of quiet lanes in all; no T2 or harder grade. Attimis–Faedis path A12 (Comuni di Attimis e Faedis), named with its time and climb on the communes’ map https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf: OSM hiking relation 12014138 (ref A12, operator Comuni di Attimis e Faedis, sac_scale -), chained 2207 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 126 m up and 107 m down one way, high point 856 m. Start access: car park within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Subit (Attimis, Valli del Torre)",
+      distance: 2.2,
+      elevation: 126,
+      hours: '0.91',
+      routeShape: 'loop',
+      routeShapeNote: "Path A12 is a waymarked loop from Subit on the Attimis and Faedis path map (Sentieri di Attimis e Faedis), which gives 100 m of climb. ORMA measured it on its OSM line: 2.2 km with 126 m of climb, about 0 h 55.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Subit (about 730 m), where Attimis–Faedis path A12 begins.",
+        "sequence": "Follow the purple and white signs for Attimis–Faedis path A12 towards Subit. The path comes back round to Subit after 2.2 km.",
+        "switches": "Attimis–Faedis A12 signs from Subit; round to Subit.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A12 (relation 12014138), the path’s waymarked line",
+            "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.2 km from The car park at Subit, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 6 OSM ways along the published line, 2.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the purple and white signs for Attimis–Faedis path A12 from Subit, round the loop and back to Subit, as the Attimis–Faedis path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: 100 m of climb (the Attimis and Faedis path map (Sentieri di Attimis e Faedis), path A12). Measured by ORMA on the OSM line (relation 12014138): 2.2 km with 126 m of climb, about 0 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12014138: path A12 “Subit”",
+          "Comune di Attimis: no police or animal regulation with a dog rule was found online (Polizia rurale 2002 Art. 5: guard dogs only), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet Attimis–Faedis loop in the Valli del Torre: from Subit (about 730 m) through the woods, up to about 856 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Subit: the loop is 2.2 km with about 126 m of climbing, about 0 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path A12: Subit", url: "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.207, lng: 13.343617, label: "The car park at Subit" },
+      desc: "Attimis–Faedis path A12, a loop from Subit through the woods: 2.2 km with 126 m of climb, about 0 h 55."
+    },
+    'attimis-path-a13-chiesa-di-sant-anna': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Friuli, OSM east lane: Attimis–Faedis commune paths).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Subit – Chiesa di Sant'Anna”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Attimis. Dog rules: Attimis: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Attimis–Faedis path A13 (Comuni di Attimis e Faedis), named with its time and climb on the communes’ map https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf: OSM hiking relation 2887154 (ref A13, operator Comuni di Attimis e Faedis, sac_scale -), chained 2896 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 175 m up and 154 m down one way, high point 824 m. Start access: car park within 200 m (OSM). Shade 91% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Subit – Chiesa di Sant'Anna (Attimis, Valli del Torre)",
+      distance: 5.8,
+      elevation: 329,
+      hours: '2.48',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path A13 is a waymarked path on the Attimis and Faedis path map (Sentieri di Attimis e Faedis), between Subit and Chiesa di Sant'Anna, which gives about 1 h 30, 150 m of climb one way. ORMA walks it there and back on the same path: 5.8 km with 329 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Subit (about 708 m), where Attimis–Faedis path A13 begins.",
+        "sequence": "Follow the purple and white signs for Attimis–Faedis path A13 towards Chiesa di Sant'Anna. On the way the path passes Duola after about 0.5 km. It reaches Chiesa di Sant'Anna (about 730 m) after 2.9 km. Come back the same way.",
+        "switches": "Attimis–Faedis A13 signs from Subit; past Duola; on to Chiesa di Sant'Anna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A13 (relation 2887154), the path’s waymarked line",
+            "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from The car park at Subit, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for Attimis–Faedis path A13 and Chiesa di Sant'Anna from Subit, as the Attimis–Faedis path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official: about 1 h 30, 150 m of climb (the Attimis and Faedis path map (Sentieri di Attimis e Faedis), path A13). Measured by ORMA on the OSM line (relation 2887154): 5.8 km with 329 m of climb, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 2887154: path A13 “Subit – Chiesa di Sant'Anna”",
+          "Comune di Attimis: no police or animal regulation with a dog rule was found online (Polizia rurale 2002 Art. 5: guard dogs only), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet Attimis–Faedis path in the Valli del Torre: from Subit (about 708 m) through the woods, past Duola, to Chiesa di Sant'Anna (about 730 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Subit: 2.9 km and about 175 m of climbing to Chiesa di Sant'Anna, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path A13: Subit – Chiesa di Sant'Anna", url: "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.206924, lng: 13.339445, label: "The car park at Subit" },
+      desc: "Attimis–Faedis path A13 from Subit through the woods, past Duola, to Chiesa di Sant'Anna at about 730 m: 5.8 km there and back with 329 m of climb, about 2 h 30."
+    },
+    'cison-di-valmarino-cai-tv1031-passo-scaletta': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Veneto, OSM east lane: Veneto list path on the Visentin–Cesen ridge).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Capitello Santa Ottilia – Passo Scaletta”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cison di Valmarino. Dog rules: Cison di Valmarino: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 562): TV 1031 “Dorsale Visentin - Cesen Cison di Valmarino Capitello Santa Ottilia - da S.P. 635 Passo Scaletta - inn. sent. 991”, grade T. OSM tags: cai_scale -, operator -. Line: OSM hiking relation 6870055 (ref 1031), chained 2747 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 621 m up and 22 m down one way, high point 895 m. Start access: public road within 200 m (OSM). Shade 87% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Capitello Santa Ottilia – Passo Scaletta (Cison di Valmarino, Vallata – Prealpi Trevigiane)",
+      distance: 5.5,
+      elevation: 643,
+      hours: '4.12',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 1031 one way, between Capitello Santa Ottilia and Passo Scaletta (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.5 km with 643 m of climb, about 4 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Capitello Santa Ottilia (about 292 m), where CAI path 1031 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 1031 towards Passo Scaletta. It reaches Passo Scaletta (about 895 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 1031 signs from Capitello Santa Ottilia; on to Passo Scaletta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 1031 (relation 6870055), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Capitello Santa Ottilia, where CAI path 1031 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 1031 and Passo Scaletta from Capitello Santa Ottilia, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 304000549).",
+        elevation: "Official one way: grade T, between Capitello Santa Ottilia and Passo Scaletta (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 1031, province TV). There and back on the same path: 5.5 km with 643 m of climb in all, about 4 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 1031 (province TV) “Capitello Santa Ottilia – Passo Scaletta”",
+          "Comune di Cison di Valmarino: no police or animal regulation with a dog rule was found online (no dog regulation online), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3240024 Dorsale prealpina tra Valdobbiadene e Serravalle; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Vallata – Prealpi Trevigiane: from Capitello Santa Ottilia (about 292 m) through the woods to Passo Scaletta (about 895 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the narrow stretches.",
+      tips: "Start at Capitello Santa Ottilia: 2.7 km and about 621 m of climbing to Passo Scaletta, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: TV 1031 Capitello Santa Ottilia – Passo Scaletta", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.985443, lng: 12.172674, label: "Capitello Santa Ottilia, where CAI path 1031 begins" },
+      desc: "CAI path 1031 from Capitello Santa Ottilia through the woods to Passo Scaletta at about 895 m: 5.5 km there and back with 643 m of climb, about 4 h 05."
     }
   };
 

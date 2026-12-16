@@ -12748,6 +12748,26 @@
       "name": "Winter walk from Niederau past Foisching to Little Canada and back",
       "slug": "winter-walk-niederau-foisching",
       "gloss": "a winter there-and-back from Niederau in the Wildschönau along the Pesendorfbach and up the forest road past the Foisching snack inn and a large red-deer enclosure to “Little Canada”, a log cabin in a forest clearing, with views over Niederau and the front Wildschönau"
+    },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "name": "Sentiero dei Folletti loop from Subit",
+      "slug": "sentiero-dei-folletti-subit",
+      "gloss": "Attimis–Faedis path A11, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "name": "Sentiero della Strega loop from Subit",
+      "slug": "sentiero-della-strega-subit",
+      "gloss": "Attimis–Faedis path A12, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "name": "Chiesa di Sant'Anna from Subit",
+      "slug": "chiesa-di-sant-anna-subit",
+      "gloss": "Attimis–Faedis path A13 from Subit in the Valli del Torre, along through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way"
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "name": "Passo Scaletta from Capitello Santa Ottilia",
+      "slug": "passo-scaletta-capitello-santa-ottilia",
+      "gloss": "CAI path 1031 from Capitello Santa Ottilia in the Vallata – Prealpi Trevigiane, up through the woods to Passo Scaletta, and back the same way"
     }
   }
 }

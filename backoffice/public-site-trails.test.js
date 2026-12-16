@@ -904,8 +904,12 @@ describe('the existing-site verification boundary',()=>{
     // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
     // winter walk from Niederau (Wildschönau), all with the map picture
     // until a photo comes.
-    expect(catalogue).toHaveLength(2667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2665);
+    // Then 2671 and 2669 with 3 walks on the purple-and-white paths of the
+    // Attimis and Faedis path map, the communes’ own network (owner rule of
+    // 15 Dec: a commune page names the route), drawn from the OSM line with
+    // all figures measured by ORMA (OSM east lane)
+    expect(catalogue).toHaveLength(2671);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2669);
   });
 
   test('requires the artwork the public trail page needs',()=>{
