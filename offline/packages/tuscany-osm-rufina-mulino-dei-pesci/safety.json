@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rufina-mulino-dei-pesci",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.55,
+    "ascentM": 239,
+    "highestPointM": 302,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.826549,
+    "lng": 11.490652,
+    "label": "Rufina, where path CA_RF starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The path crosses or briefly follows a road (about 100 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rufina to Mulino dei Pesci": "Da Rufina al Mulino dei Pesci",
+    "Rufina, where path CA_RF starts": "Rufina, dove parte il sentiero CA_RF",
+    "About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or briefly follows a road (about 100 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 100 m): lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-refuge-agnel-refuge-agnel-d-hiver",
+  "distanceKm": 7.5,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2264
+    },
+    {
+      "km": 0.6,
+      "elev": 2297
+    },
+    {
+      "km": 1.1,
+      "elev": 2328
+    },
+    {
+      "km": 1.7,
+      "elev": 2358
+    },
+    {
+      "km": 2.3,
+      "elev": 2401
+    },
+    {
+      "km": 2.9,
+      "elev": 2474
+    },
+    {
+      "km": 3.4,
+      "elev": 2540
+    },
+    {
+      "km": 3.7,
+      "elev": 2569
+    },
+    {
+      "km": 3.9,
+      "elev": 2556
+    },
+    {
+      "km": 4.5,
+      "elev": 2487
+    },
+    {
+      "km": 5.1,
+      "elev": 2429
+    },
+    {
+      "km": 5.6,
+      "elev": 2365
+    },
+    {
+      "km": 6.2,
+      "elev": 2335
+    },
+    {
+      "km": 6.7,
+      "elev": 2304
+    },
+    {
+      "km": 7.3,
+      "elev": 2267
+    },
+    {
+      "km": 7.5,
+      "elev": 2264
+    }
+  ]
+}

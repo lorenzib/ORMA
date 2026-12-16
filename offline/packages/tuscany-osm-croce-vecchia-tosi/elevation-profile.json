@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-croce-vecchia-tosi",
+  "distanceKm": 7.2,
+  "ascentM": 349,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1209
+    },
+    {
+      "km": 0.6,
+      "elev": 1140
+    },
+    {
+      "km": 1.1,
+      "elev": 1066
+    },
+    {
+      "km": 1.7,
+      "elev": 1042
+    },
+    {
+      "km": 2.2,
+      "elev": 986
+    },
+    {
+      "km": 2.8,
+      "elev": 926
+    },
+    {
+      "km": 3.3,
+      "elev": 899
+    },
+    {
+      "km": 3.6,
+      "elev": 857
+    },
+    {
+      "km": 3.8,
+      "elev": 887
+    },
+    {
+      "km": 4.3,
+      "elev": 913
+    },
+    {
+      "km": 4.9,
+      "elev": 953
+    },
+    {
+      "km": 5.4,
+      "elev": 1028
+    },
+    {
+      "km": 6,
+      "elev": 1068
+    },
+    {
+      "km": 6.6,
+      "elev": 1108
+    },
+    {
+      "km": 7.1,
+      "elev": 1200
+    },
+    {
+      "km": 7.2,
+      "elev": 1211
+    }
+  ]
+}

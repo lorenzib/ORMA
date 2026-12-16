@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-fontaine-col-de-fraisse",
+  "distanceKm": 3.8,
+  "ascentM": 202,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 744
+    },
+    {
+      "km": 0.3,
+      "elev": 764
+    },
+    {
+      "km": 0.6,
+      "elev": 785
+    },
+    {
+      "km": 0.9,
+      "elev": 833
+    },
+    {
+      "km": 1.2,
+      "elev": 895
+    },
+    {
+      "km": 1.4,
+      "elev": 927
+    },
+    {
+      "km": 1.7,
+      "elev": 945
+    },
+    {
+      "km": 1.9,
+      "elev": 947
+    },
+    {
+      "km": 2,
+      "elev": 945
+    },
+    {
+      "km": 2.3,
+      "elev": 927
+    },
+    {
+      "km": 2.6,
+      "elev": 895
+    },
+    {
+      "km": 3,
+      "elev": 804
+    },
+    {
+      "km": 3.2,
+      "elev": 786
+    },
+    {
+      "km": 3.5,
+      "elev": 754
+    },
+    {
+      "km": 3.7,
+      "elev": 747
+    },
+    {
+      "km": 3.8,
+      "elev": 744
+    }
+  ]
+}

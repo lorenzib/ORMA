@@ -30,7 +30,7 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
 <link rel="stylesheet" href="styles.css?v=20261216-1">
 <link rel="stylesheet" href="homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="homepage-editorial.css?v=20261214-2">
+  <link rel="stylesheet" href="homepage-editorial.css?v=20261216-2">
 <link rel="stylesheet" href="geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="discovery-filters.css">
 </head>
@@ -107,6 +107,20 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <label><input type="radio" name="hpDfAge" value="senior"><span><b data-i18n="hp.df.senior">Senior</b><small data-i18n="hp.df.seniorSub">9 and up</small></span></label>
             </div>
           </fieldset>
+          <!-- One optional health line (owner, 16 Dec 2026): a guest's dog with bad
+               joints or a flat nose must not get a healthy dog's scores. -->
+          <details class="hp-df-health" id="hpDfHealth">
+            <summary><span><b data-i18n="hp.df.healthQ">Anything we should go easy on?</b><small class="hp-df-health-closed" data-i18n="hp.df.healthSub">Optional: joints, heart, heat…</small><small class="hp-df-health-open" data-i18n="hp.df.healthOpenSub">Tick what applies. Each one changes the scores.</small></span></summary>
+            <div class="hp-df-conds">
+              <label><input type="checkbox" name="hpDfCond" value="joints"><span data-i18n="hp.df.cond.joints">Joints or back</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="recovering"><span data-i18n="hp.df.cond.recovering">Recovering from injury</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="cardiac"><span data-i18n="hp.df.cond.cardiac">Heart condition</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="overweight"><span data-i18n="hp.df.cond.overweight">Overweight</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="heat"><span data-i18n="hp.df.cond.heat">Struggles in heat, flat-nosed</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="vision"><span data-i18n="hp.df.cond.vision">Poor sight or hearing</span></label>
+            </div>
+            <p class="hp-df-effect" id="hpDfEffect" aria-live="polite" hidden></p>
+          </details>
           <button type="submit" class="hp-df-go hp-df-go--wide" id="hpDfShow">Show your dog's walks</button>
           <p class="hp-df-later" id="hpDfLater">Add more about your dog any time.</p>
         </form>
@@ -386,6 +400,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-fhead">
           <span data-i18n="browse.filters.title">Filter trails</span>
           <button type="button" id="liFiltersReset" data-i18n="browse.filters.resetAll">Reset all</button>
+          <button type="button" id="liFiltersClose" class="li-fclose" aria-label="Close" data-i18n-aria-label="hp.wizard.close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         </div>
         <div class="li-fsec" data-i18n="browse.filters.quick">Quick filters</div>
         <div class="li-quick-filters" aria-label="Quick dog filters" data-i18n-aria-label="browse.quick.aria">
@@ -660,15 +675,20 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="map-style.js?v=20261120-3" defer></script>
 <script src="basemap-poi-click.js" defer></script>
 <script src="dog-routes-layer.js?v=20260826-1" defer></script>
-<script src="explore-map.js?v=20261207-1" defer></script>
+<script src="explore-map.js?v=20261216-1" defer></script>
 <script src="browse-map.js?v=20261120-1" defer></script>
 <script src="trail-access-directions.js?v=20260815-4" defer></script>
 <script src="trail-route-refs.js?v=20261119-5" defer></script>
 <script src="area-dropdown.js" defer></script>
-<script src="script.js?v=20261214-2" defer></script>
+<script src="script.js?v=20261216-2" defer></script>
+<!-- The phone website has the app's Explore (owner, 16 Dec 2026): the Where
+     sheet, the search in the header, and Layers and Terrain on the map. Both
+     scripts do nothing on a wider screen. -->
+<script src="app-screens.js?v=20261216-1" defer></script>
+<script src="app-explore.js?v=20261216-1" defer></script>
 <script src="dog-wizard.js?v=20260917-1" defer></script>
 <script src="collections-data.js?v=20261210-1" defer></script>
 <script src="trail-weather-window.js?v=20261106-2"></script><script src="homepage-conditions.js?v=20260908-2"></script><script src="homepage-search.js?v=20261216-1" defer></script><script src="homepage-dog-first.js?v=20261211-1" defer></script>
-<script src="homepage-mobile.js?v=20261120-om1" defer></script>
+<script src="homepage-mobile.js?v=20261216-1" defer></script>
 </body>
 </html>

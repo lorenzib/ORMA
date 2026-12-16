@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-ollieux-col-de-la-coupa",
+  "distanceKm": 8,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1617
+    },
+    {
+      "km": 0.6,
+      "elev": 1687
+    },
+    {
+      "km": 1.2,
+      "elev": 1780
+    },
+    {
+      "km": 1.8,
+      "elev": 1860
+    },
+    {
+      "km": 2.4,
+      "elev": 1948
+    },
+    {
+      "km": 3,
+      "elev": 2061
+    },
+    {
+      "km": 3.7,
+      "elev": 2231
+    },
+    {
+      "km": 4,
+      "elev": 2312
+    },
+    {
+      "km": 4.2,
+      "elev": 2291
+    },
+    {
+      "km": 4.8,
+      "elev": 2104
+    },
+    {
+      "km": 5.4,
+      "elev": 1983
+    },
+    {
+      "km": 6,
+      "elev": 1889
+    },
+    {
+      "km": 6.6,
+      "elev": 1801
+    },
+    {
+      "km": 7.2,
+      "elev": 1714
+    },
+    {
+      "km": 7.8,
+      "elev": 1644
+    },
+    {
+      "km": 8,
+      "elev": 1617
+    }
+  ]
+}

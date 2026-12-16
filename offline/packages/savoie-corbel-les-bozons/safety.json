@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-corbel-les-bozons",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 225,
+    "highestPointM": 1008,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 45.429118,
+    "lng": 5.8245,
+    "label": "Corbel, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4291746,
+      "lng": 5.8244871,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4315477,
+      "lng": 5.8193256,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4388127,
+      "lng": 5.8128191,
+      "label": "Fontaine Marie Golin",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4422255,
+      "lng": 5.8105023,
+      "label": "Fontaine Sanou",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Bozons from Corbel": "Da Corbel a Les Bozons",
+    "Corbel, where the waymarked path starts": "Corbel, dove parte il sentiero segnato",
+    "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-chateau-les-blancs",
+  "distanceKm": 3.2,
+  "ascentM": 331,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 398
+    },
+    {
+      "km": 0.2,
+      "elev": 441
+    },
+    {
+      "km": 0.5,
+      "elev": 487
+    },
+    {
+      "km": 0.8,
+      "elev": 540
+    },
+    {
+      "km": 1,
+      "elev": 595
+    },
+    {
+      "km": 1.2,
+      "elev": 650
+    },
+    {
+      "km": 1.5,
+      "elev": 711
+    },
+    {
+      "km": 1.6,
+      "elev": 735
+    },
+    {
+      "km": 1.7,
+      "elev": 722
+    },
+    {
+      "km": 1.9,
+      "elev": 663
+    },
+    {
+      "km": 2.1,
+      "elev": 628
+    },
+    {
+      "km": 2.4,
+      "elev": 540
+    },
+    {
+      "km": 2.6,
+      "elev": 496
+    },
+    {
+      "km": 2.9,
+      "elev": 449
+    },
+    {
+      "km": 3.1,
+      "elev": 413
+    },
+    {
+      "km": 3.2,
+      "elev": 398
+    }
+  ]
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bricchiolero-alpe-ciurella",
   "name": "Alpe Ciurella from Bricchiolero",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:33.231Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:10:29.370Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 342379,
+  "packageBytes": 342187,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.15161,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1600,
-    "edgeCount": 1602,
-    "trailNodeCount": 419,
+    "nodeCount": 1596,
+    "edgeCount": 1598,
+    "trailNodeCount": 418,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Alpe Ciurella from Bricchiolero routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 75919,
-      "sha256": "3eeb782c84ab553b00935ea55bf82cb535cfcc06891bc5f684391ddc29fa7b1c"
+      "bytes": 75727,
+      "sha256": "5acd13e2b4c9b0bf96d4055036223ca6acea0e916b915bcb49961225349bdb8f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Alpe Ciurella from Bricchiolero safety information",
       "url": "safety.json",
       "bytes": 1717,
-      "sha256": "81cfa578ff0f014cf2a47f299f42d970d4694de5584941319bcf3d8dce224a4c"
+      "sha256": "0c7f39beddd31220e4ffec64ecee21aaf01774a0e794cd81ddc878c5274e5b03"
     }
   ]
 }

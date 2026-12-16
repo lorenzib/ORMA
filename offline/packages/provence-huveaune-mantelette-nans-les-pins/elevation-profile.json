@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-huveaune-mantelette-nans-les-pins",
+  "distanceKm": 8.6,
+  "ascentM": 196,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 398
+    },
+    {
+      "km": 0.7,
+      "elev": 426
+    },
+    {
+      "km": 1.3,
+      "elev": 448
+    },
+    {
+      "km": 2,
+      "elev": 430
+    },
+    {
+      "km": 2.7,
+      "elev": 456
+    },
+    {
+      "km": 3.3,
+      "elev": 481
+    },
+    {
+      "km": 3.9,
+      "elev": 432
+    },
+    {
+      "km": 4.6,
+      "elev": 418
+    },
+    {
+      "km": 5.1,
+      "elev": 418
+    },
+    {
+      "km": 5.8,
+      "elev": 468
+    },
+    {
+      "km": 6.3,
+      "elev": 521
+    },
+    {
+      "km": 6.5,
+      "elev": 518
+    },
+    {
+      "km": 7.1,
+      "elev": 509
+    },
+    {
+      "km": 7.7,
+      "elev": 480
+    },
+    {
+      "km": 8.4,
+      "elev": 403
+    },
+    {
+      "km": 8.6,
+      "elev": 398
+    }
+  ]
+}
