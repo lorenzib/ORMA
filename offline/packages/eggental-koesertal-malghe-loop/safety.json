@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-koesertal-malghe-loop",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.1,
+    "ascentM": 283,
+    "highestPointM": 1728,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 46.392472,
+    "lng": 11.41499,
+    "label": "The square in front of the sanctuary of Maria Weißenstein (Pietralba), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3914079,
+      "lng": 11.4138251,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3915654,
+      "lng": 11.4128465,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3753891,
+      "lng": 11.3954772,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3752851,
+      "lng": 11.3951789,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The alps serve food and drink and keep animals in summer: keep your dog on a short lead around the huts and the grazing cattle.",
+    "The paths cross farmed meadows, where Aldein and Deutschnofen do not allow dogs: keep your dog on the path.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Köser valley alps loop from Maria Weißenstein": "Il giro delle malghe della Valle Köser da Pietralba",
+    "The square in front of the sanctuary of Maria Weißenstein (Pietralba), the published start": "Il piazzale davanti al santuario di Pietralba, la partenza indicata",
+    "The alps serve food and drink and keep animals in summer: keep your dog on a short lead around the huts and the grazing cattle.": "D’estate le malghe servono da mangiare e da bere e tengono animali: intorno alle malghe e vicino al bestiame al pascolo tieni il cane al guinzaglio corto.",
+    "The paths cross farmed meadows, where Aldein and Deutschnofen do not allow dogs: keep your dog on the path.": "I sentieri attraversano prati coltivati, dove Aldino e Nova Ponente non ammettono i cani: tieni il cane sul sentiero."
+  }
+}

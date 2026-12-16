@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-razet-col-de-castillon",
+  "distanceKm": 8.3,
+  "ascentM": 619,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 705
+    },
+    {
+      "km": 0.6,
+      "elev": 765
+    },
+    {
+      "km": 1.3,
+      "elev": 886
+    },
+    {
+      "km": 1.9,
+      "elev": 993
+    },
+    {
+      "km": 2.6,
+      "elev": 1121
+    },
+    {
+      "km": 3.2,
+      "elev": 1124
+    },
+    {
+      "km": 3.8,
+      "elev": 1156
+    },
+    {
+      "km": 4.4,
+      "elev": 1256
+    },
+    {
+      "km": 5,
+      "elev": 1160
+    },
+    {
+      "km": 5.6,
+      "elev": 1075
+    },
+    {
+      "km": 6.2,
+      "elev": 911
+    },
+    {
+      "km": 6.9,
+      "elev": 788
+    },
+    {
+      "km": 7.5,
+      "elev": 772
+    },
+    {
+      "km": 8.1,
+      "elev": 716
+    },
+    {
+      "km": 8.3,
+      "elev": 705
+    }
+  ]
+}

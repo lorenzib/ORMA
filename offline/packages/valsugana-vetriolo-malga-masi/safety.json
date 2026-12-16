@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-vetriolo-malga-masi",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 318,
+    "highestPointM": 1786,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.042018,
+    "lng": 11.317483,
+    "label": "Vetriolo Terme, where the Strada del Pian de la Casara leaves the SP11"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0504583,
+      "lng": 11.3454686,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The start is on the SP11 at Vetriolo Terme: keep your dog on a short lead there and while you cross.",
+    "Forestry and farm vehicles may use the forest road: keep your dog close and step aside when one comes.",
+    "Cows may graze at the Malga Masi in summer: keep your dog on a short lead near them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Vetriolo to the Malga Masi on the Pian de la Casara road": "Da Vetriolo a Malga Masi sulla strada del Pian de la Casara",
+    "Vetriolo Terme, where the Strada del Pian de la Casara leaves the SP11": "Vetriolo Terme, dove la Strada del Pian de la Casara lascia la SP11",
+    "The start is on the SP11 at Vetriolo Terme: keep your dog on a short lead there and while you cross.": "La partenza è sulla SP11 a Vetriolo Terme: lì e mentre attraversi tieni il cane al guinzaglio corto.",
+    "Forestry and farm vehicles may use the forest road: keep your dog close and step aside when one comes.": "Sulla strada forestale possono passare mezzi forestali e agricoli: tieni il cane vicino e fatti da parte quando ne arriva uno.",
+    "Cows may graze at the Malga Masi in summer: keep your dog on a short lead near them.": "D’estate a Malga Masi possono pascolare le vacche: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

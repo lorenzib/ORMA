@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mavignola-valchestria",
+  "distanceKm": 6.9,
+  "ascentM": 667,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1232
+    },
+    {
+      "km": 0.5,
+      "elev": 1323
+    },
+    {
+      "km": 1.1,
+      "elev": 1403
+    },
+    {
+      "km": 1.6,
+      "elev": 1497
+    },
+    {
+      "km": 2.1,
+      "elev": 1583
+    },
+    {
+      "km": 2.6,
+      "elev": 1727
+    },
+    {
+      "km": 3.2,
+      "elev": 1831
+    },
+    {
+      "km": 3.5,
+      "elev": 1883
+    },
+    {
+      "km": 3.6,
+      "elev": 1863
+    },
+    {
+      "km": 4.1,
+      "elev": 1761
+    },
+    {
+      "km": 4.6,
+      "elev": 1621
+    },
+    {
+      "km": 5.2,
+      "elev": 1528
+    },
+    {
+      "km": 5.7,
+      "elev": 1449
+    },
+    {
+      "km": 6.2,
+      "elev": 1346
+    },
+    {
+      "km": 6.7,
+      "elev": 1249
+    },
+    {
+      "km": 6.9,
+      "elev": 1232
+    }
+  ]
+}

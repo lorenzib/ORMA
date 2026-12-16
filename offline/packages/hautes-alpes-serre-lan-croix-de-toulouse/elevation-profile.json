@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-serre-lan-croix-de-toulouse",
+  "distanceKm": 2.4,
+  "ascentM": 119,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1840
+    },
+    {
+      "km": 0.2,
+      "elev": 1862
+    },
+    {
+      "km": 0.4,
+      "elev": 1888
+    },
+    {
+      "km": 0.6,
+      "elev": 1902
+    },
+    {
+      "km": 0.7,
+      "elev": 1921
+    },
+    {
+      "km": 0.9,
+      "elev": 1937
+    },
+    {
+      "km": 1.1,
+      "elev": 1960
+    },
+    {
+      "km": 1.2,
+      "elev": 1966
+    },
+    {
+      "km": 1.3,
+      "elev": 1960
+    },
+    {
+      "km": 1.5,
+      "elev": 1937
+    },
+    {
+      "km": 1.6,
+      "elev": 1922
+    },
+    {
+      "km": 1.9,
+      "elev": 1897
+    },
+    {
+      "km": 2,
+      "elev": 1891
+    },
+    {
+      "km": 2.2,
+      "elev": 1869
+    },
+    {
+      "km": 2.4,
+      "elev": 1844
+    }
+  ]
+}

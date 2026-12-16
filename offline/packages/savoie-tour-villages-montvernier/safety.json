@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-tour-villages-montvernier",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 260,
+    "highestPointM": 1046,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.320754,
+    "lng": 6.3445,
+    "label": "The car park opposite the Ô P’tits Lacets restaurant, 164 rue de la Mairie, Montvernier, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.3203741,
+      "lng": 6.345383,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.320214,
+      "lng": 6.3428849,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3209864,
+      "lng": 6.3428772,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3239022,
+      "lng": 6.3388659,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.3273357,
+      "lng": 6.3377561,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses the D77, the Lacets de Montvernier road popular with cyclists, three times and walks a few metres on it: keep your dog on a short lead there.",
+    "Hamlet lanes in Montvernier, Le Noirey and Montbrunal: keep your dog close where cars can pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tour des villages de Montvernier": "Giro dei villaggi di Montvernier",
+    "The car park opposite the Ô P’tits Lacets restaurant, 164 rue de la Mairie, Montvernier, the published start": "Il parcheggio di fronte al ristorante Ô P’tits Lacets, 164 rue de la Mairie, Montvernier, la partenza ufficiale",
+    "The walk crosses the D77, the Lacets de Montvernier road popular with cyclists, three times and walks a few metres on it: keep your dog on a short lead there.": "Il percorso attraversa tre volte la D77, la strada dei Lacets de Montvernier molto frequentata dai ciclisti, e ne percorre pochi metri: lì tieni il cane al guinzaglio corto.",
+    "Hamlet lanes in Montvernier, Le Noirey and Montbrunal: keep your dog close where cars can pass.": "Stradine delle frazioni a Montvernier, Le Noirey e Montbrunal: tieni il cane vicino dove possono passare auto."
+  }
+}

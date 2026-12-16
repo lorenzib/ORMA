@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lavis-punto-panoramico-zambel",
+  "distanceKm": 2.4,
+  "ascentM": 155,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 246
+    },
+    {
+      "km": 0.2,
+      "elev": 290
+    },
+    {
+      "km": 0.4,
+      "elev": 347
+    },
+    {
+      "km": 0.6,
+      "elev": 350
+    },
+    {
+      "km": 0.8,
+      "elev": 342
+    },
+    {
+      "km": 0.9,
+      "elev": 320
+    },
+    {
+      "km": 1.1,
+      "elev": 323
+    },
+    {
+      "km": 1.3,
+      "elev": 342
+    },
+    {
+      "km": 1.5,
+      "elev": 320
+    },
+    {
+      "km": 1.6,
+      "elev": 342
+    },
+    {
+      "km": 1.9,
+      "elev": 350
+    },
+    {
+      "km": 2,
+      "elev": 347
+    },
+    {
+      "km": 2.2,
+      "elev": 290
+    },
+    {
+      "km": 2.4,
+      "elev": 290
+    }
+  ]
+}

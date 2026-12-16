@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-moret-les-epallets",
+  "distanceKm": 4,
+  "ascentM": 261,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 949
+    },
+    {
+      "km": 0.3,
+      "elev": 1010
+    },
+    {
+      "km": 0.6,
+      "elev": 1074
+    },
+    {
+      "km": 0.8,
+      "elev": 1087
+    },
+    {
+      "km": 0.9,
+      "elev": 1070
+    },
+    {
+      "km": 1.2,
+      "elev": 1039
+    },
+    {
+      "km": 1.5,
+      "elev": 1050
+    },
+    {
+      "km": 1.8,
+      "elev": 1028
+    },
+    {
+      "km": 2.1,
+      "elev": 1022
+    },
+    {
+      "km": 2.4,
+      "elev": 1056
+    },
+    {
+      "km": 2.7,
+      "elev": 1039
+    },
+    {
+      "km": 3,
+      "elev": 1067
+    },
+    {
+      "km": 3.3,
+      "elev": 1080
+    },
+    {
+      "km": 3.6,
+      "elev": 1020
+    },
+    {
+      "km": 3.9,
+      "elev": 955
+    },
+    {
+      "km": 4,
+      "elev": 949
+    }
+  ]
+}

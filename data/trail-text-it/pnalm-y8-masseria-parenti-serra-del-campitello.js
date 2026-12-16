@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Turn back at the Serra del Campitello: path Y9 beyond is closed to dogs by the park": "Torna indietro alla Serra del Campitello: il sentiero Y9 oltre è chiuso ai cani dal Parco",
   "The start is on the SR479, a through road: keep your dog on a short lead until you are on the track": "La partenza è sulla SR479, una strada di transito: tieni il cane al guinzaglio corto finché non sei sulla carrareccia",
   "The top is open high ground: turn back in mist or storms": "La cima è un terreno alto e aperto: torna indietro con nebbia o temporali",
-  "Track and mountain path": "Carrareccia e sentiero di montagna",
+  "Track and mountain path": "Pista e sentiero di montagna",
   "Masseria Parenti on the SR479 south of Scanno, where park path Y8 starts": "Masseria Parenti sulla SR479 a sud di Scanno, dove parte il sentiero Y8 del Parco",
   "Route map of From Masseria Parenti near Scanno up park path Y8 to the Serra del Campitello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Masseria Parenti alla Serra del Campitello, sentiero Y8: il tracciato e la salita, disegnati da ORMA",
   "Shaded in the woods on the way up; open on the high pastures at the top.": "All’ombra nel bosco in salita; scoperto sui pascoli in cima.",

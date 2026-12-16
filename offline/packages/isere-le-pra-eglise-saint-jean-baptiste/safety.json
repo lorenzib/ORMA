@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-pra-eglise-saint-jean-baptiste",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 142,
+    "highestPointM": 619,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 45.12612,
+    "lng": 5.804175,
+    "label": "Le Pra, Vaulnaveys-le-Haut, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Église Saint-Jean-Baptiste from Le Pra": "Da Le Pra alla Église Saint-Jean-Baptiste",
+    "Le Pra, Vaulnaveys-le-Haut, where the waymarked path starts": "Le Pra, Vaulnaveys-le-Haut, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-la-gravella-immacolata-concezione-di-maria",
   "name": "Immacolata Concezione di Maria from La Gravella",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:56.700Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:02:36.832Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 336662,
+  "packageBytes": 336184,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.11704,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1233,
-    "edgeCount": 1247,
+    "nodeCount": 1223,
+    "edgeCount": 1238,
     "trailNodeCount": 129,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Immacolata Concezione di Maria from La Gravella routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 59643,
-      "sha256": "0c7bce4c4dbc4f1e26fdbf84a621d8057ae442af364e093dfa3d93aaf14468df"
+      "bytes": 59165,
+      "sha256": "9f3de09f06f9d2cbd514d9df4ac854a09ffbf8a2a592181f3a96a70dbb1717c2"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Immacolata Concezione di Maria from La Gravella safety information",
       "url": "safety.json",
       "bytes": 1734,
-      "sha256": "b7cca69e9446c80b80ed33ac9a69acc928cf8de2814b69872bfb5f6015caeaca"
+      "sha256": "dc087cf02d3b0543151b9a69d87d3b025ab698d1555ba7c0fd38c3a3b38603a0"
     }
   ]
 }

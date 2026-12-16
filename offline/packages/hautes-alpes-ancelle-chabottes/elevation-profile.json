@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-ancelle-chabottes",
+  "distanceKm": 2.5,
+  "ascentM": 84,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1356
+    },
+    {
+      "km": 0.2,
+      "elev": 1369
+    },
+    {
+      "km": 0.4,
+      "elev": 1395
+    },
+    {
+      "km": 0.6,
+      "elev": 1405
+    },
+    {
+      "km": 0.8,
+      "elev": 1411
+    },
+    {
+      "km": 1,
+      "elev": 1396
+    },
+    {
+      "km": 1.2,
+      "elev": 1370
+    },
+    {
+      "km": 1.4,
+      "elev": 1369
+    },
+    {
+      "km": 1.5,
+      "elev": 1391
+    },
+    {
+      "km": 1.7,
+      "elev": 1422
+    },
+    {
+      "km": 1.8,
+      "elev": 1411
+    },
+    {
+      "km": 1.9,
+      "elev": 1405
+    },
+    {
+      "km": 2.1,
+      "elev": 1396
+    },
+    {
+      "km": 2.3,
+      "elev": 1369
+    },
+    {
+      "km": 2.5,
+      "elev": 1358
+    }
+  ]
+}

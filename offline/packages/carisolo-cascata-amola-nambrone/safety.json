@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carisolo-cascata-amola-nambrone",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 6.1,
+    "ascentM": 392,
+    "highestPointM": 1363,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.186433,
+    "lng": 10.771183,
+    "label": "The lay-by at Ponte di Pimont on the SS239 above Carisolo, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1990369,
+      "lng": 10.7568118,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.2009669,
+      "lng": 10.7537394,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "OSM marks about 2.5 km of the way each way as a mountain path (T2), with a very steep 800 m stretch of forest road: wear proper shoes and take it slowly with your dog.",
+    "The rocks and the little bridge by the Cascata Amola are wet with spray: keep your dog close there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cascata Amola and Nambrone from Ponte di Pimont": "Cascata Amola e Nambrone da Ponte di Pimont",
+    "The lay-by at Ponte di Pimont on the SS239 above Carisolo, the published start": "La piazzola di Ponte di Pimont sulla SS239 sopra Carisolo, la partenza ufficiale",
+    "OSM marks about 2.5 km of the way each way as a mountain path (T2), with a very steep 800 m stretch of forest road: wear proper shoes and take it slowly with your dog.": "OSM segna circa 2,5 km del percorso, a ogni passaggio, come sentiero di montagna (T2), con un tratto di forestale molto ripido di 800 m: porta scarpe adatte e procedi con calma insieme al cane.",
+    "The rocks and the little bridge by the Cascata Amola are wet with spray: keep your dog close there.": "Le rocce e il ponticello vicino alla Cascata Amola sono bagnati dagli spruzzi: lì tieni il cane vicino."
+  }
+}

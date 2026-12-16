@@ -217,19 +217,15 @@ function createMapOverlayControls(map, containerId, allLiftMarkers){
   (function buildLayerSwitch(){
     const host = map.getContainer();
     if(!host || host.querySelector('.td-layer-switch')) return;
-    // The app opens all three from its Terrain button (app-explore.js); a
-    // phone browser has room for 3D only.
-    const terrainOnly = !document.documentElement.classList.contains('orma-app')
-      && window.matchMedia && window.matchMedia('(max-width:700px)').matches;
+    // Map, Satellite and 3D. Phones, app and website alike, open them from
+    // the Terrain button (app-explore.js; owner, 16 Dec 2026).
     const wrap = document.createElement('div');
-    wrap.className = 'td-layer-switch td-layer-switch--home' + (terrainOnly ? ' td-layer-switch--terrain-only' : '');
+    wrap.className = 'td-layer-switch td-layer-switch--home';
     wrap.setAttribute('role', 'group');
-    wrap.setAttribute('aria-label', terrainOnly ? emTx('Terrain') : emTx('Map style'));
-    wrap.innerHTML = terrainOnly
-      ? '<button type="button" data-map3d aria-pressed="false">' + emTx('Terrain') + '</button>'
-      : '<button type="button" data-maplayer="map" class="on" aria-pressed="true">' + emTx('Map') + '</button>' +
-        '<button type="button" data-maplayer="satellite" aria-pressed="false">' + emTx('Satellite') + '</button>' +
-        '<button type="button" data-map3d aria-pressed="false">3D</button>';
+    wrap.setAttribute('aria-label', emTx('Map style'));
+    wrap.innerHTML = '<button type="button" data-maplayer="map" class="on" aria-pressed="true">' + emTx('Map') + '</button>' +
+      '<button type="button" data-maplayer="satellite" aria-pressed="false">' + emTx('Satellite') + '</button>' +
+      '<button type="button" data-map3d aria-pressed="false">3D</button>';
     host.appendChild(wrap);
     wrap.addEventListener('click', (e) => {
       const threeD = e.target.closest('[data-map3d]');

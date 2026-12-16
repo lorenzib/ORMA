@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-adrets-le-lanat-villard-chateau",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 136,
+    "highestPointM": 891,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 59
+  },
+  "trailhead": {
+    "lat": 45.271153,
+    "lng": 5.967561,
+    "label": "Les Adrets, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 210 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Lanat - Villard Château from Les Adrets": "Da Les Adrets a Le Lanat - Villard Château",
+    "Les Adrets, where the waymarked path starts": "Les Adrets, dove parte il sentiero segnato",
+    "The path crosses or follows a road for about 210 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 210 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

@@ -43,9 +43,11 @@ describe('Trail page hand-over to the phone (B6)', () => {
     expect(handoff).toContain('class="device-handoff__note" hidden');
     expect(handoff).toContain('class="device-handoff__store" hidden');
     expect(handoff).toContain("const APP_STORE_URL_RAW='';");
-    expect(handoff).toContain("store.hidden=!APP_STORE_URL;");
+    expect(handoff).toContain("store.hidden=!copy.storeUrl;");
     expect(handoff).not.toContain('Best used outdoors');
-    expect(read('hike-mode.js').match(/note:tx\('The code opens this walk on your phone, ready to record\./g)).toHaveLength(2);
+    // The website does not record (owner, 16 Dec 2026): the sheet no longer
+    // sends a walk to the phone website.
+    expect(read('hike-mode.js')).not.toContain('The code opens this walk on your phone');
   });
 });
 

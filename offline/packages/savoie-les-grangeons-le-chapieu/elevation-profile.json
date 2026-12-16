@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-grangeons-le-chapieu",
+  "distanceKm": 4.9,
+  "ascentM": 149,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 637
+    },
+    {
+      "km": 0.4,
+      "elev": 675
+    },
+    {
+      "km": 0.7,
+      "elev": 700
+    },
+    {
+      "km": 1.2,
+      "elev": 753
+    },
+    {
+      "km": 1.5,
+      "elev": 745
+    },
+    {
+      "km": 1.9,
+      "elev": 736
+    },
+    {
+      "km": 2.2,
+      "elev": 726
+    },
+    {
+      "km": 2.6,
+      "elev": 727
+    },
+    {
+      "km": 3,
+      "elev": 736
+    },
+    {
+      "km": 3.4,
+      "elev": 742
+    },
+    {
+      "km": 3.7,
+      "elev": 755
+    },
+    {
+      "km": 3.8,
+      "elev": 745
+    },
+    {
+      "km": 4.1,
+      "elev": 706
+    },
+    {
+      "km": 4.5,
+      "elev": 675
+    },
+    {
+      "km": 4.8,
+      "elev": 641
+    },
+    {
+      "km": 4.9,
+      "elev": 637
+    }
+  ]
+}

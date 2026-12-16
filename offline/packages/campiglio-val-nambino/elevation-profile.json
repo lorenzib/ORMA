@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campiglio-val-nambino",
+  "distanceKm": 5.8,
+  "ascentM": 262,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1515
+    },
+    {
+      "km": 0.5,
+      "elev": 1556
+    },
+    {
+      "km": 0.9,
+      "elev": 1601
+    },
+    {
+      "km": 1.3,
+      "elev": 1632
+    },
+    {
+      "km": 1.8,
+      "elev": 1660
+    },
+    {
+      "km": 2.2,
+      "elev": 1680
+    },
+    {
+      "km": 2.6,
+      "elev": 1775
+    },
+    {
+      "km": 3,
+      "elev": 1768
+    },
+    {
+      "km": 3.4,
+      "elev": 1711
+    },
+    {
+      "km": 3.9,
+      "elev": 1651
+    },
+    {
+      "km": 4.3,
+      "elev": 1634
+    },
+    {
+      "km": 4.8,
+      "elev": 1630
+    },
+    {
+      "km": 5.2,
+      "elev": 1568
+    },
+    {
+      "km": 5.6,
+      "elev": 1521
+    },
+    {
+      "km": 5.8,
+      "elev": 1515
+    }
+  ]
+}
