@@ -58,6 +58,9 @@
   /* Two ways out of the gate: log in, or go back. In the app the tab bar is
      hidden here and there is no swipe-back, so "Not now" is the only exit. */
   .wr-gate-actions{display:flex;flex-direction:column;align-items:center;gap:10px;}
+  .wr-apponly-kick{margin:0 0 8px!important;color:#B9C4B6;font:800 11px/1.2 'Inter',sans-serif!important;letter-spacing:.12em;text-transform:uppercase;}
+  .wr-gate-card .wr-apponly-soon{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-weight:700;}
+  .wr-gate-card .wr-apponly-soon[hidden],.wr-gate-card a[hidden]{display:none;}
   .wr-gate-card .wr-gate-later{background:none;color:#DDE5D8;min-height:44px;box-sizing:border-box;padding:13px 18px;font-weight:700;}
   /* Until a recording starts, a phone keeps the four tabs under the Record
      screen, so there is always a way out (walk-page.js draws them). */
@@ -113,6 +116,23 @@
     <div class="wr-gate-actions">
       <a href="/?view=signup&amp;next=journal.html" id="wrGateLogin" data-i18n="page.walk.createAFreeAccount">Create a free account</a>
       <a href="/" class="wr-gate-later" id="wrGateLater" data-i18n="page.walk.notNow">Not now</a>
+    </div>
+  </div>
+</div>
+
+<!-- The website does not record (owner, 16 Dec 2026): this is the whole
+     screen there. walk-page.js fills the words and shows it; the app never
+     sees it. -->
+<div class="wr-gate wr-apponly" id="wrAppOnly" hidden>
+  <div class="wr-gate-card">
+    <p class="wr-apponly-kick" id="wrAppOnlyKick"></p>
+    <h1 id="wrAppOnlyTitle"></h1>
+    <p id="wrAppOnlyText"></p>
+    <p class="wr-apponly-soon" id="wrAppOnlySoon" hidden></p>
+    <div class="wr-gate-actions">
+      <a id="wrAppOnlyStore" hidden target="_blank" rel="noopener"></a>
+      <a href="route-planner.html" class="wr-gate-later" id="wrAppOnlyPlan"></a>
+      <a href="./?view=explore" class="wr-gate-later" id="wrAppOnlyBack"></a>
     </div>
   </div>
 </div>

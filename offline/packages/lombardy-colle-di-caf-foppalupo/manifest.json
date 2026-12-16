@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-colle-di-caf-foppalupo",
   "name": "Foppalupo from Colle di Caf",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:49.930Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:41:39.368Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 519188,
+  "packageBytes": 498327,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73787,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1852,
-    "edgeCount": 1861,
-    "trailNodeCount": 238,
+    "nodeCount": 1848,
+    "edgeCount": 1856,
+    "trailNodeCount": 234,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Foppalupo from Colle di Caf OSM offline map",
       "url": "map.svg",
-      "bytes": 277306,
-      "sha256": "a441276c773714c8507b51fe53e4502cb9f9f9817baf23a7bcda2886ef84eb2a"
+      "bytes": 256677,
+      "sha256": "ab109bba2addd44b1a1f02af57d7c4584be2cc0811329106b0374ced4b369d8c"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Foppalupo from Colle di Caf routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 87725,
-      "sha256": "813be4f8fab58a79d01e9581d28f1eed86e4b160ccf67a56a2c79300e1a15edd"
+      "bytes": 87493,
+      "sha256": "2d6b60682aa93ed44de4d13e7125e700d7ef04831a002cf3a93a9e304f75ebd7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Foppalupo from Colle di Caf safety information",
       "url": "safety.json",
       "bytes": 1727,
-      "sha256": "0bce2d12299bd9431b2c7fdc9a431b2cab90426f8e77125670f0c0e093a7ab5e"
+      "sha256": "df8b17febc90f34af122513e064d37bc676846f3412d7491ee3449b6d950bba0"
     }
   ]
 }

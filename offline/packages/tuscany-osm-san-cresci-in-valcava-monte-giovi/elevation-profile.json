@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
+  "distanceKm": 12.5,
+  "ascentM": 438,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 403
+    },
+    {
+      "km": 1,
+      "elev": 426
+    },
+    {
+      "km": 1.9,
+      "elev": 484
+    },
+    {
+      "km": 2.8,
+      "elev": 565
+    },
+    {
+      "km": 3.8,
+      "elev": 602
+    },
+    {
+      "km": 4.8,
+      "elev": 702
+    },
+    {
+      "km": 5.7,
+      "elev": 774
+    },
+    {
+      "km": 6.3,
+      "elev": 812
+    },
+    {
+      "km": 6.5,
+      "elev": 791
+    },
+    {
+      "km": 7.4,
+      "elev": 744
+    },
+    {
+      "km": 8.4,
+      "elev": 642
+    },
+    {
+      "km": 9.4,
+      "elev": 549
+    },
+    {
+      "km": 10.3,
+      "elev": 508
+    },
+    {
+      "km": 11.2,
+      "elev": 434
+    },
+    {
+      "km": 12.2,
+      "elev": 404
+    },
+    {
+      "km": 12.5,
+      "elev": 403
+    }
+  ]
+}

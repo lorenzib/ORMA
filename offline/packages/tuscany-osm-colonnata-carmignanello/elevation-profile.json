@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-colonnata-carmignanello",
+  "distanceKm": 3.7,
+  "ascentM": 203,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 154
+    },
+    {
+      "km": 0.1,
+      "elev": 144
+    },
+    {
+      "km": 0.3,
+      "elev": 154
+    },
+    {
+      "km": 0.6,
+      "elev": 165
+    },
+    {
+      "km": 0.9,
+      "elev": 214
+    },
+    {
+      "km": 1.1,
+      "elev": 249
+    },
+    {
+      "km": 1.4,
+      "elev": 283
+    },
+    {
+      "km": 1.7,
+      "elev": 321
+    },
+    {
+      "km": 1.8,
+      "elev": 334
+    },
+    {
+      "km": 1.9,
+      "elev": 327
+    },
+    {
+      "km": 2.2,
+      "elev": 292
+    },
+    {
+      "km": 2.5,
+      "elev": 259
+    },
+    {
+      "km": 2.7,
+      "elev": 221
+    },
+    {
+      "km": 3,
+      "elev": 173
+    },
+    {
+      "km": 3.3,
+      "elev": 152
+    },
+    {
+      "km": 3.6,
+      "elev": 148
+    },
+    {
+      "km": 3.7,
+      "elev": 154
+    }
+  ]
+}

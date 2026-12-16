@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-roti-poggio-cattarelle",
+  "distanceKm": 2.3,
+  "ascentM": 190,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 816
+    },
+    {
+      "km": 0.2,
+      "elev": 836
+    },
+    {
+      "km": 0.4,
+      "elev": 844
+    },
+    {
+      "km": 0.5,
+      "elev": 857
+    },
+    {
+      "km": 0.7,
+      "elev": 880
+    },
+    {
+      "km": 0.9,
+      "elev": 945
+    },
+    {
+      "km": 1,
+      "elev": 991
+    },
+    {
+      "km": 1.2,
+      "elev": 985
+    },
+    {
+      "km": 1.4,
+      "elev": 945
+    },
+    {
+      "km": 1.6,
+      "elev": 884
+    },
+    {
+      "km": 1.7,
+      "elev": 858
+    },
+    {
+      "km": 1.9,
+      "elev": 844
+    },
+    {
+      "km": 2.1,
+      "elev": 838
+    },
+    {
+      "km": 2.3,
+      "elev": 817
+    }
+  ]
+}

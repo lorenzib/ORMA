@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-galceti-passo-della-collina",
+  "distanceKm": 13.2,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 80
+    },
+    {
+      "km": 1,
+      "elev": 227
+    },
+    {
+      "km": 2,
+      "elev": 397
+    },
+    {
+      "km": 3,
+      "elev": 361
+    },
+    {
+      "km": 4,
+      "elev": 316
+    },
+    {
+      "km": 5,
+      "elev": 382
+    },
+    {
+      "km": 6,
+      "elev": 462
+    },
+    {
+      "km": 6.7,
+      "elev": 495
+    },
+    {
+      "km": 6.8,
+      "elev": 494
+    },
+    {
+      "km": 7.9,
+      "elev": 412
+    },
+    {
+      "km": 8.8,
+      "elev": 349
+    },
+    {
+      "km": 9.8,
+      "elev": 316
+    },
+    {
+      "km": 10.8,
+      "elev": 366
+    },
+    {
+      "km": 11.8,
+      "elev": 260
+    },
+    {
+      "km": 12.8,
+      "elev": 112
+    },
+    {
+      "km": 13.2,
+      "elev": 80
+    }
+  ]
+}

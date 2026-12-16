@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-lavone-passo-del-santellone",
   "name": "Passo del Santellone from Lavone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:33.260Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:47:20.179Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 746188,
+  "packageBytes": 717466,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75129,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Passo del Santellone from Lavone OSM offline map",
       "url": "map.svg",
-      "bytes": 441186,
-      "sha256": "b31040d09a658847b596b55eab526e163ec7d6432142d93366e6c89a2799487f"
+      "bytes": 412464,
+      "sha256": "3dd67e07e74a4dd69c8fc66e4f8b35b8c0fd732522601eec1348ff7e7822e22f"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Passo del Santellone from Lavone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 128402,
-      "sha256": "598e7ebc8f54d7b544d85a68c316898bbabad9fdb6f2f116190187e2b62d5292"
+      "sha256": "cd3b9ba38060ddf00733775c46b575f97b63b334d11b1abdce57b29887288c98"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Passo del Santellone from Lavone safety information",
       "url": "safety.json",
       "bytes": 1653,
-      "sha256": "04839955013bd9211c0339d159d93319944a1c001b52aef120f26b9c53374289"
+      "sha256": "7c3210ac1f3f8786272d178fe69dd85c4c18e765e76b9507e51ce8542287b47d"
     }
   ]
 }

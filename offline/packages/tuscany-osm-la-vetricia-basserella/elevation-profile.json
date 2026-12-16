@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-la-vetricia-basserella",
+  "distanceKm": 7.5,
+  "ascentM": 448,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1326
+    },
+    {
+      "km": 0.6,
+      "elev": 1324
+    },
+    {
+      "km": 1.1,
+      "elev": 1318
+    },
+    {
+      "km": 1.7,
+      "elev": 1346
+    },
+    {
+      "km": 2.3,
+      "elev": 1446
+    },
+    {
+      "km": 2.8,
+      "elev": 1515
+    },
+    {
+      "km": 3.4,
+      "elev": 1572
+    },
+    {
+      "km": 3.7,
+      "elev": 1616
+    },
+    {
+      "km": 3.9,
+      "elev": 1605
+    },
+    {
+      "km": 4.4,
+      "elev": 1533
+    },
+    {
+      "km": 5,
+      "elev": 1443
+    },
+    {
+      "km": 5.6,
+      "elev": 1352
+    },
+    {
+      "km": 6.1,
+      "elev": 1322
+    },
+    {
+      "km": 6.7,
+      "elev": 1347
+    },
+    {
+      "km": 7.3,
+      "elev": 1306
+    },
+    {
+      "km": 7.5,
+      "elev": 1326
+    }
+  ]
+}

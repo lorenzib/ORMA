@@ -1477,7 +1477,10 @@ describe('map-first returning homepage layout contract', () => {
     expect(script).toContain("mapShell.classList.toggle('map-layers-open', open)");
     expect(script).toContain("layersBtn.setAttribute('aria-expanded', String(open))");
     expect(script).toContain("window.matchMedia('(max-width:700px)').matches");
-    expect(script).toContain("'<button type=\"button\" data-map3d aria-pressed=\"false\">' + emTx('Terrain') + '</button>'");
+    // Phones open Map, Satellite and 3D from Terrain (app-explore.js), in the
+    // app and on the phone website (owner, 16 Dec 2026); no 3D-only switch.
+    expect(script).toContain("'<button type=\"button\" data-map3d aria-pressed=\"false\">3D</button>'");
+    expect(script).not.toContain('td-layer-switch--terrain-only');
   });
 
   test('groups card actions on the left and gives the dog match a larger right panel', () => {

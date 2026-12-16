@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-la-pritta-madonna-di-peralba",
   "name": "Madonna di Peralba from La Pritta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:42.853Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:51:16.720Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 268694,
@@ -217,7 +217,7 @@
       "label": "Madonna di Peralba from La Pritta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27960,
-      "sha256": "6d65b07a170a9ec905ca69ee007c673b336ef23e3c3efbea5b6ce29b5ef8895c"
+      "sha256": "506ac74eafee4d41dd0fb073accec4de495cc5e1e20722963bf6fba54ebcc0c7"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Madonna di Peralba from La Pritta safety information",
       "url": "safety.json",
       "bytes": 1597,
-      "sha256": "413ea6cff6d0fa4e6f0864d4b858869068a6f937dc02fd6e88914e904552e79e"
+      "sha256": "39cbab7d404d15395f653a613e87afcffde654fa1ae44695e5bb200e1f2def47"
     }
   ]
 }

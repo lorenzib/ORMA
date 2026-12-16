@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-mastrolino-tre-alberi",
   "name": "Tre Alberi from Alpe Mastrolino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:40.711Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:50:19.086Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 406195,
@@ -217,7 +217,7 @@
       "label": "Tre Alberi from Alpe Mastrolino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77636,
-      "sha256": "ddd56a856d28e0b19f5654dda9c170518766f36d8af6932f03c4c3a715fbe6cc"
+      "sha256": "22d60c69c199d70978db9f69537c9799e713c731aca0e2922f9a154b1ddb820e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Tre Alberi from Alpe Mastrolino safety information",
       "url": "safety.json",
       "bytes": 1684,
-      "sha256": "0614d94840cd83a4603302549e85de49844a91821216b04edf5d4be89f3965aa"
+      "sha256": "7f964642a57884c33173ab162e29722fdcd43455b6281c45c25cb071e9efaf52"
     }
   ]
 }
