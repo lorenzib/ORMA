@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-auberts-refuge-du-pre-la-chaumette",
+  "distanceKm": 8.9,
+  "ascentM": 379,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1477
+    },
+    {
+      "km": 0.7,
+      "elev": 1530
+    },
+    {
+      "km": 1.4,
+      "elev": 1575
+    },
+    {
+      "km": 2,
+      "elev": 1605
+    },
+    {
+      "km": 2.7,
+      "elev": 1655
+    },
+    {
+      "km": 3.4,
+      "elev": 1761
+    },
+    {
+      "km": 4,
+      "elev": 1809
+    },
+    {
+      "km": 4.2,
+      "elev": 1817
+    },
+    {
+      "km": 4.6,
+      "elev": 1814
+    },
+    {
+      "km": 5.3,
+      "elev": 1789
+    },
+    {
+      "km": 6,
+      "elev": 1692
+    },
+    {
+      "km": 6.6,
+      "elev": 1618
+    },
+    {
+      "km": 7.3,
+      "elev": 1579
+    },
+    {
+      "km": 8,
+      "elev": 1551
+    },
+    {
+      "km": 8.6,
+      "elev": 1482
+    },
+    {
+      "km": 8.9,
+      "elev": 1477
+    }
+  ]
+}
