@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pieve-tesino-lago-dei-aseni",
+  "distanceKm": 11.8,
+  "ascentM": 798,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1114
+    },
+    {
+      "km": 0.9,
+      "elev": 1226
+    },
+    {
+      "km": 1.8,
+      "elev": 1332
+    },
+    {
+      "km": 2.7,
+      "elev": 1436
+    },
+    {
+      "km": 3.6,
+      "elev": 1545
+    },
+    {
+      "km": 4.5,
+      "elev": 1678
+    },
+    {
+      "km": 5.2,
+      "elev": 1710
+    },
+    {
+      "km": 5.8,
+      "elev": 1934
+    },
+    {
+      "km": 6.1,
+      "elev": 1857
+    },
+    {
+      "km": 7,
+      "elev": 1685
+    },
+    {
+      "km": 7.9,
+      "elev": 1616
+    },
+    {
+      "km": 8.8,
+      "elev": 1474
+    },
+    {
+      "km": 9.7,
+      "elev": 1339
+    },
+    {
+      "km": 10.6,
+      "elev": 1253
+    },
+    {
+      "km": 11.5,
+      "elev": 1151
+    },
+    {
+      "km": 11.8,
+      "elev": 1114
+    }
+  ]
+}

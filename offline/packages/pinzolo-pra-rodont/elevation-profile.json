@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pinzolo-pra-rodont",
+  "distanceKm": 7.4,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 775
+    },
+    {
+      "km": 0.3,
+      "elev": 774
+    },
+    {
+      "km": 0.6,
+      "elev": 817
+    },
+    {
+      "km": 1.1,
+      "elev": 917
+    },
+    {
+      "km": 1.7,
+      "elev": 1026
+    },
+    {
+      "km": 2.3,
+      "elev": 1168
+    },
+    {
+      "km": 2.8,
+      "elev": 1305
+    },
+    {
+      "km": 3.4,
+      "elev": 1443
+    },
+    {
+      "km": 3.7,
+      "elev": 1501
+    },
+    {
+      "km": 3.9,
+      "elev": 1494
+    },
+    {
+      "km": 4.4,
+      "elev": 1331
+    },
+    {
+      "km": 5,
+      "elev": 1241
+    },
+    {
+      "km": 5.5,
+      "elev": 1097
+    },
+    {
+      "km": 6.1,
+      "elev": 969
+    },
+    {
+      "km": 6.6,
+      "elev": 857
+    },
+    {
+      "km": 7.2,
+      "elev": 775
+    },
+    {
+      "km": 7.4,
+      "elev": 775
+    }
+  ]
+}

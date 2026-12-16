@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carisolo-cascata-amola-nambrone",
+  "distanceKm": 6.2,
+  "ascentM": 392,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 985
+    },
+    {
+      "km": 0.5,
+      "elev": 1031
+    },
+    {
+      "km": 1,
+      "elev": 1102
+    },
+    {
+      "km": 1.4,
+      "elev": 1190
+    },
+    {
+      "km": 1.9,
+      "elev": 1281
+    },
+    {
+      "km": 2.4,
+      "elev": 1363
+    },
+    {
+      "km": 2.8,
+      "elev": 1358
+    },
+    {
+      "km": 3.2,
+      "elev": 1358
+    },
+    {
+      "km": 3.7,
+      "elev": 1344
+    },
+    {
+      "km": 4.1,
+      "elev": 1343
+    },
+    {
+      "km": 4.6,
+      "elev": 1204
+    },
+    {
+      "km": 5.1,
+      "elev": 1144
+    },
+    {
+      "km": 5.5,
+      "elev": 1056
+    },
+    {
+      "km": 6,
+      "elev": 1008
+    },
+    {
+      "km": 6.1,
+      "elev": 974
+    },
+    {
+      "km": 6.2,
+      "elev": 980
+    }
+  ]
+}

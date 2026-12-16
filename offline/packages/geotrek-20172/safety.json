@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-20172",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 447,
+    "highestPointM": 1963,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 44.977862,
+    "lng": 6.504874,
+    "label": "The car park at the end of Le Monêtier-les-Bains, on the right after the traffic lights, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.2 km is a mountain path (T2), and the board warns that the descent below Puy Jaumar is steep and slippery: take it slowly with your dog.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "The pastures are fenced: close every gate behind you, as the board asks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Puy du Cros and Puy Jaumar loop from Le Monêtier-les-Bains": "Anello di Puy du Cros e Puy Jaumar da Le Monêtier-les-Bains",
+    "The car park at the end of Le Monêtier-les-Bains, on the right after the traffic lights, the published start": "Il parcheggio in fondo a Le Monêtier-les-Bains, a destra dopo il semaforo, la partenza ufficiale",
+    "About 2.2 km is a mountain path (T2), and the board warns that the descent below Puy Jaumar is steep and slippery: take it slowly with your dog.": "Circa 2,2 km sono un sentiero di montagna (T2), e la scheda avverte che la discesa sotto Puy Jaumar è ripida e scivolosa: affrontala con calma con il cane.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "The pastures are fenced: close every gate behind you, as the board asks.": "I pascoli sono recintati: richiudi ogni cancello dopo il passaggio, come chiede la scheda."
+  }
+}

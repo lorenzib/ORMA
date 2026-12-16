@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cinte-tesino-baita-della-pace",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.3,
+    "ascentM": 435,
+    "highestPointM": 1651,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.054846,
+    "lng": 11.601783,
+    "label": "The car park at Pra’ della Castellana in the Montemezza meadows, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0549234,
+      "lng": 11.6017073,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board warns of a fall risk at the viewpoint by the hut: keep your dog on its lead there.",
+    "The old military mule track above the hairpin is steep: take it slowly with your dog.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Baita della Pace on Cima Presa above Cinte Tesino": "La Baita della Pace su Cima Presa sopra Cinte Tesino",
+    "The car park at Pra’ della Castellana in the Montemezza meadows, the published start": "Il parcheggio di Pra’ della Castellana nei prati di Montemezza, la partenza ufficiale",
+    "The board warns of a fall risk at the viewpoint by the hut: keep your dog on its lead there.": "L’APT segnala il rischio di caduta al punto panoramico vicino alla baita: lì tieni il cane al guinzaglio.",
+    "The old military mule track above the hairpin is steep: take it slowly with your dog.": "L’antica mulattiera militare sopra il tornante è ripida: procedi con calma insieme al cane.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-32216",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.1,
+    "ascentM": 306,
+    "highestPointM": 891,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 45.795959,
+    "lng": 6.148601,
+    "label": "The church of Saint-Eustache, by the town-hall car park, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.79604,
+      "lng": 6.14869,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The walk crosses departmental roads several times, as the park warns, including the D912 twice: keep your dog on a short lead at every crossing.",
+    "A few fairly steep stretches on the paths up from the Laudon: take them slowly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Boucle des Fournis from Saint-Eustache": "Anello dei Fournis da Saint-Eustache",
+    "The church of Saint-Eustache, by the town-hall car park, the published start": "La chiesa di Saint-Eustache, presso il parcheggio del municipio, la partenza ufficiale",
+    "The walk crosses departmental roads several times, as the park warns, including the D912 twice: keep your dog on a short lead at every crossing.": "Il percorso attraversa più volte strade dipartimentali, come avverte il parco, tra cui due volte la D912: a ogni attraversamento tieni il cane al guinzaglio corto.",
+    "A few fairly steep stretches on the paths up from the Laudon: take them slowly.": "Alcuni tratti piuttosto ripidi sui sentieri che salgono dal Laudon: affrontali con calma."
+  }
+}

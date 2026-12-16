@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallesabbia-vaiale-passo-della-berga",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 722,
+    "highestPointM": 1594,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.78485,
+    "lng": 10.415639,
+    "label": "Vaiale, by the Agriturismo Piccole Dolomiti, 8 km up the road from Lavenone towards Presegno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Almost the whole path, about 3.7 km each way, is mountain path (T2 on OSM) on a steep crest: keep your dog close, above all on the way down.",
+    "A long climb: more than 700 m up and down in all; take it slowly with an older dog.",
+    "Cattle and horses may use the same crest: keep your dog on the lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vaiale to the Passo della Berga (CAI 439)": "Da Vaiale al Passo della Berga (CAI 439)",
+    "Vaiale, by the Agriturismo Piccole Dolomiti, 8 km up the road from Lavenone towards Presegno, the published start": "Vaiale, vicino all’Agriturismo Piccole Dolomiti, 8 km sulla strada da Lavenone verso Presegno, la partenza indicata",
+    "Almost the whole path, about 3.7 km each way, is mountain path (T2 on OSM) on a steep crest: keep your dog close, above all on the way down.": "Quasi tutto il sentiero, circa 3,7 km per senso, è sentiero di montagna (T2 su OSM) su una cresta ripida: tieni il cane vicino, soprattutto in discesa.",
+    "A long climb: more than 700 m up and down in all; take it slowly with an older dog.": "Una salita lunga: più di 700 m di salita e discesa in tutto; vai piano con un cane anziano.",
+    "Cattle and horses may use the same crest: keep your dog on the lead near them.": "Bovini e cavalli possono percorrere la stessa cresta: vicino a loro tieni il cane al guinzaglio."
+  }
+}

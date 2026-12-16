@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-pons-valbelle",
+  "distanceKm": 4.8,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 562
+    },
+    {
+      "km": 0.4,
+      "elev": 580
+    },
+    {
+      "km": 0.7,
+      "elev": 608
+    },
+    {
+      "km": 1.1,
+      "elev": 632
+    },
+    {
+      "km": 1.5,
+      "elev": 660
+    },
+    {
+      "km": 1.9,
+      "elev": 696
+    },
+    {
+      "km": 2.2,
+      "elev": 779
+    },
+    {
+      "km": 2.4,
+      "elev": 882
+    },
+    {
+      "km": 2.5,
+      "elev": 832
+    },
+    {
+      "km": 2.9,
+      "elev": 709
+    },
+    {
+      "km": 3.3,
+      "elev": 665
+    },
+    {
+      "km": 3.6,
+      "elev": 636
+    },
+    {
+      "km": 4,
+      "elev": 614
+    },
+    {
+      "km": 4.4,
+      "elev": 591
+    },
+    {
+      "km": 4.7,
+      "elev": 566
+    },
+    {
+      "km": 4.8,
+      "elev": 562
+    }
+  ]
+}

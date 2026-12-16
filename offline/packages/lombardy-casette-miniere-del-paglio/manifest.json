@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casette-miniere-del-paglio",
   "name": "Miniere del Paglio from Casette",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:06.416Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:12:13.728Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 918021,
+  "packageBytes": 851407,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87039,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4226,
-    "edgeCount": 4247,
+    "nodeCount": 4175,
+    "edgeCount": 4198,
     "trailNodeCount": 342,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Miniere del Paglio from Casette OSM offline map",
       "url": "map.svg",
-      "bytes": 547570,
-      "sha256": "6fa8e57323022b9db28ccef17bbcf3f930fbf1ab3e16b422fefeab73f6ba3409"
+      "bytes": 483308,
+      "sha256": "ba75cc2e731a25a91415f944734a1c6b3c192a8d8420459098ded27dbef7ff94"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Miniere del Paglio from Casette routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 205660,
-      "sha256": "279aae1acf79ad2b53cff3e445bbe88d9bf8e1cf4c5e0d32383abcb6e5bca0d2"
+      "bytes": 203308,
+      "sha256": "5acef6cb80d4ef280a2c7748221dfa6012506ad247bca8ac2a511343198d04bf"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Miniere del Paglio from Casette stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 986,
-      "sha256": "f8f8475f68e8387c1bff263b68e61597ed3230840ed21d75182efcab22e2edb1"
+      "sha256": "902c141a7b31dfed1dc33729f57aedb9401d1a6d6de1df2bac712e47530be6a8"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Miniere del Paglio from Casette safety information",
       "url": "safety.json",
       "bytes": 1662,
-      "sha256": "ef5a27f9ad8884c2a4c1c90acf83d410df7f698eec5e5e223b76e2ac7e9c70c6"
+      "sha256": "43ccfa79293e7cd1fbd9bad3876c293ec80d078ef9aa774e1734284dcc70c870"
     }
   ]
 }
