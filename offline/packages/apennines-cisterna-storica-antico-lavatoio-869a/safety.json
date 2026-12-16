@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cisterna-storica-antico-lavatoio-869a",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 394,
+    "highestPointM": 907,
+    "expectedDuration": "3 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 86
+  },
+  "trailhead": {
+    "lat": 44.432225,
+    "lng": 9.468035,
+    "label": "Cisterna Storica, Tornolo, where waymarked path 869A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Antico Lavatoio from Cisterna Storica": "Da Cisterna Storica ad Antico Lavatoio",
+    "Cisterna Storica, Tornolo, where waymarked path 869A starts": "Cisterna Storica, Tornolo, dove parte il sentiero 869A",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

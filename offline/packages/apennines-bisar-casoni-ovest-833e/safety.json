@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-bisar-casoni-ovest-833e",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.7,
+    "ascentM": 213,
+    "highestPointM": 629,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 44.51398,
+    "lng": 9.849425,
+    "label": "Bisar, Borgo Val di Taro, where CAI path 833E starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casoni Ovest from Bisar": "Da Bisar a Casoni Ovest",
+    "Bisar, Borgo Val di Taro, where CAI path 833E starts": "Bisar, Borgo Val di Taro, dove parte il sentiero CAI 833E",
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

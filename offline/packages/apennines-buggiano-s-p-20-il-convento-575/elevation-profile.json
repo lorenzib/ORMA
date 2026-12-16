@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-buggiano-s-p-20-il-convento-575",
+  "distanceKm": 11.5,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 317
+    },
+    {
+      "km": 0.9,
+      "elev": 479
+    },
+    {
+      "km": 1.8,
+      "elev": 569
+    },
+    {
+      "km": 2.6,
+      "elev": 593
+    },
+    {
+      "km": 3.5,
+      "elev": 566
+    },
+    {
+      "km": 4.4,
+      "elev": 554
+    },
+    {
+      "km": 5.2,
+      "elev": 498
+    },
+    {
+      "km": 6,
+      "elev": 501
+    },
+    {
+      "km": 6.8,
+      "elev": 516
+    },
+    {
+      "km": 7.7,
+      "elev": 561
+    },
+    {
+      "km": 8.6,
+      "elev": 599
+    },
+    {
+      "km": 9,
+      "elev": 609
+    },
+    {
+      "km": 9.5,
+      "elev": 589
+    },
+    {
+      "km": 10.3,
+      "elev": 481
+    },
+    {
+      "km": 11.2,
+      "elev": 373
+    },
+    {
+      "km": 11.5,
+      "elev": 317
+    }
+  ]
+}

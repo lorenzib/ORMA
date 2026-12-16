@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-albergo-del-bosco-round-a11",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 159,
+    "highestPointM": 928,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 44.695554,
+    "lng": 9.713359,
+    "label": "Albergo del Bosco, Morfasso, where waymarked path A11 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 275 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Albergo del Bosco round": "Anello di Albergo del Bosco",
+    "Albergo del Bosco, Morfasso, where waymarked path A11 starts": "Albergo del Bosco, Morfasso, dove parte il sentiero A11",
+    "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 17% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 275 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 275 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

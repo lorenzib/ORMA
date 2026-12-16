@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-mazzi-beo-del-morgallo-865d",
+  "distanceKm": 4,
+  "ascentM": 232,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 928
+    },
+    {
+      "km": 0.4,
+      "elev": 880
+    },
+    {
+      "km": 0.6,
+      "elev": 844
+    },
+    {
+      "km": 0.9,
+      "elev": 804
+    },
+    {
+      "km": 1.2,
+      "elev": 813
+    },
+    {
+      "km": 1.5,
+      "elev": 827
+    },
+    {
+      "km": 1.8,
+      "elev": 866
+    },
+    {
+      "km": 2.1,
+      "elev": 883
+    },
+    {
+      "km": 2.4,
+      "elev": 824
+    },
+    {
+      "km": 2.7,
+      "elev": 815
+    },
+    {
+      "km": 3,
+      "elev": 811
+    },
+    {
+      "km": 3.1,
+      "elev": 803
+    },
+    {
+      "km": 3.3,
+      "elev": 818
+    },
+    {
+      "km": 3.6,
+      "elev": 872
+    },
+    {
+      "km": 3.9,
+      "elev": 915
+    },
+    {
+      "km": 4,
+      "elev": 928
+    }
+  ]
+}

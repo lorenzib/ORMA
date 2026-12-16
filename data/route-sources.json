@@ -14353,6 +14353,446 @@
       "quote": "OpenStreetMap hiking route 9957951 · ref 853 · to Tosini · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-14T12:00:00.000Z"
+    },
+    "apennines-panigaro-lago-di-faggio-801c": {
+      "url": "https://www.openstreetmap.org/relation/10043295",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Panigaro – Lago di Faggio",
+      "quote": "OpenStreetMap hiking route 10043295 · ref 801C · to Panigaro · operator Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-caberra-round-807": {
+      "url": "https://www.openstreetmap.org/relation/10043313",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Caberra – Caberra",
+      "quote": "OpenStreetMap hiking route 10043313 · ref 807 · to Caberra · operator CAI Parma, sottosezione di Fidenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-san-giovanni-battista-perotti-053": {
+      "url": "https://www.openstreetmap.org/relation/10043358",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "San Giovanni Battista – Perotti",
+      "quote": "OpenStreetMap hiking route 10043358 · ref 053 · to Perotti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-caminata-boselli-gavi-163a": {
+      "url": "https://www.openstreetmap.org/relation/10047358",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Caminata Boselli – Gavi",
+      "quote": "OpenStreetMap hiking route 10047358 · ref 163A · to Gavi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cicogni-praticchia-207": {
+      "url": "https://www.openstreetmap.org/relation/10047533",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cicogni – Praticchia",
+      "quote": "OpenStreetMap hiking route 10047533 · ref 207 · to Praticchia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rigolo-chiesa-costa-029": {
+      "url": "https://www.openstreetmap.org/relation/10057311",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rigolo Chiesa – Costa",
+      "quote": "OpenStreetMap hiking route 10057311 · ref 029 · to Costa · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontanavento-montelana-041": {
+      "url": "https://www.openstreetmap.org/relation/10057397",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Fontanavento – Montelana",
+      "quote": "OpenStreetMap hiking route 10057397 · ref 041 · to Montelana · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-verano-san-lorenzo-155": {
+      "url": "https://www.openstreetmap.org/relation/10057404",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Verano – San Lorenzo",
+      "quote": "OpenStreetMap hiking route 10057404 · ref 155 · to Chiesa di Calenzano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923": {
+      "url": "https://www.openstreetmap.org/relation/10066115",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Vezzolacca – Chiesa di San Lorenzo Martire",
+      "quote": "OpenStreetMap hiking route 10066115 · ref 923 · to Bore · operator CAI PIACENZA · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mutti-dadomo-921": {
+      "url": "https://www.openstreetmap.org/relation/10066250",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Mutti – Dadomo",
+      "quote": "OpenStreetMap hiking route 10066250 · ref 921 · to Dadomo · operator CAI PIACENZA · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-il-groppo-caselle-945": {
+      "url": "https://www.openstreetmap.org/relation/10066614",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Ca' Il Groppo – Caselle",
+      "quote": "OpenStreetMap hiking route 10066614 · ref 945 · to Percorso 917 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cappellazzi-gorro-sud-830a": {
+      "url": "https://www.openstreetmap.org/relation/10072006",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cappellazzi – Gorro Sud",
+      "quote": "OpenStreetMap hiking route 10072006 · ref 830A · to Gorro sud · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-bisar-casoni-ovest-833e": {
+      "url": "https://www.openstreetmap.org/relation/10072159",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Pian della Stella - Casoni Ovest",
+      "quote": "OpenStreetMap hiking route 10072159 · name Pian della Stella - Casoni Ovest · ref 833E · to Casoni Ovest · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casa-bianca-monte-pietranera-806a": {
+      "url": "https://www.openstreetmap.org/relation/11039147",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Bianca – Monte Pietranera",
+      "quote": "OpenStreetMap hiking route 11039147 · ref 806A · to Valico di Sant'Antonio · operator Club Alpino Italiano - sezione di Parma (sottosezione di Fidenza) · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chalet-molinatico-round-am": {
+      "url": "https://www.openstreetmap.org/relation/11064355",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello del Molinatico",
+      "quote": "OpenStreetMap hiking route 11064355 · name Anello del Molinatico · ref AM · to Chalet del Molinatico · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cariseto-casale-135": {
+      "url": "https://www.openstreetmap.org/relation/11204152",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cariseto – Casale",
+      "quote": "OpenStreetMap hiking route 11204152 · ref 135 · to Cariseto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-levaglie-tarsogno-localita-la-breva-853a": {
+      "url": "https://www.openstreetmap.org/relation/12684454",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Marzuola Tarsogno (Località La Breva)",
+      "quote": "OpenStreetMap hiking route 12684454 · name Marzuola Tarsogno (Località La Breva) · ref 853A · to Tarsogno (Località La Breva) · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816": {
+      "url": "https://www.openstreetmap.org/relation/13740816",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Santuario della Natività di Maria Vergine – Pianlavagnolo",
+      "quote": "OpenStreetMap hiking route 13740816 · to Pianlavagnolo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cisterna-storica-antico-lavatoio-869a": {
+      "url": "https://www.openstreetmap.org/relation/13804019",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cisterna Storica – Antico Lavatoio",
+      "quote": "OpenStreetMap hiking route 13804019 · ref 869A · to Pianlavagnolo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-moiazze-chiesa-arcipretale-di-sant-antonio-martire-825c": {
+      "url": "https://www.openstreetmap.org/relation/13806446",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Bedonia - Forana",
+      "quote": "OpenStreetMap hiking route 13806446 · name Bedonia - Forana · ref 825C · to Follo · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mazzi-beo-del-morgallo-865d": {
+      "url": "https://www.openstreetmap.org/relation/14778412",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Case Mazzi - Beo del Morgallo",
+      "quote": "OpenStreetMap hiking route 14778412 · name Case Mazzi - Beo del Morgallo · ref 865D · to Beo del Morgallo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casone-vaserdi-albareto-846": {
+      "url": "https://www.openstreetmap.org/relation/15868944",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello dei Castagni di Albareto - da Albareto alla strada del Passo dei 2 Santi",
+      "quote": "OpenStreetMap hiking route 15868944 · name Anello dei Castagni di Albareto - da Albareto alla strada del Passo dei 2 Santi · ref 846 · to Strada del Passo dei 2 Santi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-metteglia-marsaglia-137": {
+      "url": "https://www.openstreetmap.org/relation/16115660",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Metteglia – Marsaglia",
+      "quote": "OpenStreetMap hiking route 16115660 · ref 137 · to Marsaglia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-due-bandiere-passo-pia-171": {
+      "url": "https://www.openstreetmap.org/relation/16127478",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Due Bandiere – Passo Pia",
+      "quote": "OpenStreetMap hiking route 16127478 · ref 171 · to Passo Pia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-albergo-del-bosco-round-a11": {
+      "url": "https://www.openstreetmap.org/relation/17544511",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello dei laghi naturali del Rudo e del Gallo",
+      "quote": "OpenStreetMap hiking route 17544511 · name Anello dei laghi naturali del Rudo e del Gallo · ref A11 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontana-della-piazza-di-roncole-frassineto-841b": {
+      "url": "https://www.openstreetmap.org/relation/18778621",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Fontana di Roncole – Frassineto",
+      "quote": "OpenStreetMap hiking route 18778621 · ref 841B · to Frassineto · operator Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casa-zucchelli-bergotto-708a": {
+      "url": "https://www.openstreetmap.org/relation/19018353",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Zucchelli – Bergotto",
+      "quote": "OpenStreetMap hiking route 19018353 · ref 708A · to Bergotto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-noveglia-bergazzi-817": {
+      "url": "https://www.openstreetmap.org/relation/19715635",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Noveglia – Bergazzi",
+      "quote": "OpenStreetMap hiking route 19715635 · ref 817 · to Bergazzi · operator Gruppo Sentieri Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontanachiosa-casaleto-825f": {
+      "url": "https://www.openstreetmap.org/relation/20462424",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casaleto-Fontanachiosa",
+      "quote": "OpenStreetMap hiking route 20462424 · name Casaleto-Fontanachiosa · ref 825F · to Fontanachiosa · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-piastra-di-varsi-round-813": {
+      "url": "https://www.openstreetmap.org/relation/21374453",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Piastra di Varsi-Rocca-Tosca-Città d'Umbrìa",
+      "quote": "OpenStreetMap hiking route 21374453 · name Sentiero Piastra di Varsi-Rocca-Tosca-Città d'Umbrìa · ref 813 · to Rocca di Varsi · operator Club Alpino Italiano - Sezione di Parma · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-tre-croci-round-141": {
+      "url": "https://www.openstreetmap.org/relation/2317494",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Tre Croci – Tre Croci",
+      "quote": "OpenStreetMap hiking route 2317494 · ref 141 · to Rifugio Monte Cavallo (Percorso 153) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-dragodena-vedettola-422c": {
+      "url": "https://www.openstreetmap.org/relation/3594385",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Dragodena – Vedettola",
+      "quote": "OpenStreetMap hiking route 3594385 · ref 422C · to Vedettola · operator Comunità Montana Appennino Modena Est · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-isola-lago-di-ponte-563": {
+      "url": "https://www.openstreetmap.org/relation/4030048",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Isola – Lago di Ponte",
+      "quote": "OpenStreetMap hiking route 4030048 · ref 563 · to Lago di Ponte · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-isola-tesa-567": {
+      "url": "https://www.openstreetmap.org/relation/4863178",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Isola – Tesa",
+      "quote": "OpenStreetMap hiking route 4863178 · ref 567 · to Percorso CAI 553 (Villaggio Monte Freddo) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-di-san-michele-tesa-569": {
+      "url": "https://www.openstreetmap.org/relation/4863561",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Chiesa di San Michele – Tesa",
+      "quote": "OpenStreetMap hiking route 4863561 · ref 569 · to Percorso CAI 553 (Villaggio Monte Freddo) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-buggiano-s-p-20-il-convento-575": {
+      "url": "https://www.openstreetmap.org/relation/4863727",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Buggiano – Il Convento",
+      "quote": "OpenStreetMap hiking route 4863727 · ref 575 · to S. P. 20 (Il Convento) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131": {
+      "url": "https://www.openstreetmap.org/relation/6336520",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Chiesa di Santa Maria Assunta – Tre Casoni",
+      "quote": "OpenStreetMap hiking route 6336520 · ref 131 · to Tre Casoni (percorso 101) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623": {
+      "url": "https://www.openstreetmap.org/relation/7752632",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rocca di Monte Battaglia – Chiesa di Santa Maria Assunta in Baffadi",
+      "quote": "OpenStreetMap hiking route 7752632 · ref 623 · to Monte Battaglia · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-villa-round-516": {
+      "url": "https://www.openstreetmap.org/relation/9224458",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello Pavullo",
+      "quote": "OpenStreetMap hiking route 9224458 · name Anello Pavullo · ref 516 · to Pavullo del Frignano · operator CAI Pavullo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-lago-pontini-verghereto-169": {
+      "url": "https://www.openstreetmap.org/relation/9741075",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Diego Brighi",
+      "quote": "OpenStreetMap hiking route 9741075 · name Sentiero Diego Brighi · ref 169 · to Verghereto · operator CAI Cesena;Fumaiolo Sentieri · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
+      "url": "https://www.openstreetmap.org/relation/1114107",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rigoso – Rifugio Albergo Prato Spilla",
+      "quote": "OpenStreetMap hiking route 1114107 · ref 703 · to Prato Spilla · operator Club Alpino Italiano - sezione di Parma · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-passo-serre-ca-d-albino-451": {
+      "url": "https://www.openstreetmap.org/relation/3997119",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Passo Serre – Cà D'Albino",
+      "quote": "OpenStreetMap hiking route 3997119 · ref 451 · to Passo Serre · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-passo-serre-la-rasola-453": {
+      "url": "https://www.openstreetmap.org/relation/3997120",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Passo Serre – La Rasola",
+      "quote": "OpenStreetMap hiking route 3997120 · ref 453 · to Passo Serre · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-rasola-montecreto-455": {
+      "url": "https://www.openstreetmap.org/relation/3997121",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "La Rasola – Montecreto",
+      "quote": "OpenStreetMap hiking route 3997121 · ref 455 · to La Rasola · operator CAI Modena · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-sant-urbano-i-casa-alfieri-480": {
+      "url": "https://www.openstreetmap.org/relation/7875372",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sant'Urbano I – Casa Alfieri",
+      "quote": "OpenStreetMap hiking route 7875372 · ref 480 · to Casa Alfieri · operator C.A.I. · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {
+      "url": "https://www.openstreetmap.org/relation/10101007",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso Verde delle Frazioni",
+      "quote": "OpenStreetMap hiking route 10101007 · name Percorso Verde delle Frazioni · ref PFV · to Torrente Cedra di Trefiumi · operator Parchi del Ducato · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mulino-della-piagna-pineto-670a": {
+      "url": "https://www.openstreetmap.org/relation/10130881",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Mulino della Piagna – Pineto",
+      "quote": "OpenStreetMap hiking route 10130881 · ref 670A · to Pineto · operator CAI Reggio Emilia · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-croce-di-petrella-poncema-624a": {
+      "url": "https://www.openstreetmap.org/relation/10156887",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Croce di Petrella – Poncema",
+      "quote": "OpenStreetMap hiking route 10156887 · ref 624A · to Croce di Petrella · operator CAI Reggio Emilia · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a": {
+      "url": "https://www.openstreetmap.org/relation/10183571",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Valestra – Passo della Regina",
+      "quote": "OpenStreetMap hiking route 10183571 · ref 618A · to Passo della Regina · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-de-bocchi-torrente-dragone-586": {
+      "url": "https://www.openstreetmap.org/relation/10188505",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cà De' Bocchi – Torrente Dragone",
+      "quote": "OpenStreetMap hiking route 10188505 · ref 586 · to Torrente Dragone · operator Comunità Montana Modena Ovest · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-di-paullo-round-526": {
+      "url": "https://www.openstreetmap.org/relation/10394887",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cà di Paullo – Cà di Paullo",
+      "quote": "OpenStreetMap hiking route 10394887 · ref 526 · to Pavullo · operator CAI Pavullo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-olina-round-528": {
+      "url": "https://www.openstreetmap.org/relation/11822687",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Olina – Olina",
+      "quote": "OpenStreetMap hiking route 11822687 · ref 528 · to Olina · operator CAI Pavullo nel Frignano · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-martiri-di-legoreccio-casalecchio-660d": {
+      "url": "https://www.openstreetmap.org/relation/11987210",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Martiri di Legoreccio – Casalecchio",
+      "quote": "OpenStreetMap hiking route 11987210 · ref 660D · to Percorso 660B · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-caserma-pineta-di-scurano-762a": {
+      "url": "https://www.openstreetmap.org/relation/14127213",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "La Caserma (Centro Parco) - Pineta di Scurano",
+      "quote": "OpenStreetMap hiking route 14127213 · name La Caserma (Centro Parco) - Pineta di Scurano · ref 762A · to Pineta di Scurano · operator Parchi del Ducato · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-san-nicolo-beata-vergine-del-rosario-9": {
+      "url": "https://www.openstreetmap.org/relation/17499077",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "percorso comunale 9",
+      "quote": "OpenStreetMap hiking route 17499077 · name percorso comunale 9 · ref 9 · to Fanano piazza Corsini · operator comune di Sestola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
     }
   }
 }

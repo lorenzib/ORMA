@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-albergo-del-bosco-round-a11",
+  "distanceKm": 4.1,
+  "ascentM": 159,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 808
+    },
+    {
+      "km": 0.3,
+      "elev": 842
+    },
+    {
+      "km": 0.6,
+      "elev": 884
+    },
+    {
+      "km": 0.9,
+      "elev": 887
+    },
+    {
+      "km": 1.2,
+      "elev": 917
+    },
+    {
+      "km": 1.5,
+      "elev": 909
+    },
+    {
+      "km": 1.8,
+      "elev": 928
+    },
+    {
+      "km": 2.1,
+      "elev": 887
+    },
+    {
+      "km": 2.4,
+      "elev": 842
+    },
+    {
+      "km": 2.7,
+      "elev": 807
+    },
+    {
+      "km": 3,
+      "elev": 768
+    },
+    {
+      "km": 3.2,
+      "elev": 757
+    },
+    {
+      "km": 3.4,
+      "elev": 769
+    },
+    {
+      "km": 3.7,
+      "elev": 784
+    },
+    {
+      "km": 4,
+      "elev": 802
+    },
+    {
+      "km": 4.1,
+      "elev": 808
+    }
+  ]
+}

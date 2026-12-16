@@ -829,8 +829,10 @@ describe('the existing-site verification boundary',()=>{
     // above Porretta Terme.
     // Then 1818 and 1816 with 55 walks on waymarked OSM/CAI paths in the
     // Emilia-Romagna Apennines (Apennines OSM batch 1).
-    expect(catalogue).toHaveLength(1818);
-    expect(currentSiteTrails(catalogue)).toHaveLength(1816);
+    // Then 1873 and 1871 with 55 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 2).
+    expect(catalogue).toHaveLength(1873);
+    expect(currentSiteTrails(catalogue)).toHaveLength(1871);
   });
 
   test('requires the artwork the public trail page needs',()=>{

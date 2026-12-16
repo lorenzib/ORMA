@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ca-de-bocchi-torrente-dragone-586",
+  "distanceKm": 5.2,
+  "ascentM": 340,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 939
+    },
+    {
+      "km": 0.4,
+      "elev": 868
+    },
+    {
+      "km": 0.8,
+      "elev": 810
+    },
+    {
+      "km": 1.2,
+      "elev": 743
+    },
+    {
+      "km": 1.6,
+      "elev": 705
+    },
+    {
+      "km": 2,
+      "elev": 664
+    },
+    {
+      "km": 2.4,
+      "elev": 632
+    },
+    {
+      "km": 2.6,
+      "elev": 597
+    },
+    {
+      "km": 2.8,
+      "elev": 632
+    },
+    {
+      "km": 3.1,
+      "elev": 678
+    },
+    {
+      "km": 3.6,
+      "elev": 705
+    },
+    {
+      "km": 4,
+      "elev": 743
+    },
+    {
+      "km": 4.3,
+      "elev": 791
+    },
+    {
+      "km": 4.7,
+      "elev": 868
+    },
+    {
+      "km": 5.1,
+      "elev": 939
+    },
+    {
+      "km": 5.2,
+      "elev": 939
+    }
+  ]
+}

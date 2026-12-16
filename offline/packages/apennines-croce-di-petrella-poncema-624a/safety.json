@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-croce-di-petrella-poncema-624a",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 234,
+    "highestPointM": 704,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 19
+  },
+  "trailhead": {
+    "lat": 44.481529,
+    "lng": 10.521656,
+    "label": "Croce di Petrella, Carpineti, where CAI path 624A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Poncema from Croce di Petrella": "Dalla Croce di Petrella a Poncema",
+    "Croce di Petrella, Carpineti, where CAI path 624A starts": "Croce di Petrella, Carpineti, dove parte il sentiero CAI 624A",
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 43% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-buggiano-s-p-20-il-convento-575",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.5,
+    "ascentM": 500,
+    "highestPointM": 609,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 39
+  },
+  "trailhead": {
+    "lat": 44.087033,
+    "lng": 11.746437,
+    "label": "Buggiano, Tredozio, where CAI path 575 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Il Convento from Buggiano": "Da Buggiano al Convento",
+    "Buggiano, Tredozio, where CAI path 575 starts": "Buggiano, Tredozio, dove parte il sentiero CAI 575",
+    "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

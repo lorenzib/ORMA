@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cariseto-casale-135",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 506,
+    "highestPointM": 980,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 44.647933,
+    "lng": 9.379069,
+    "label": "Cariseto, Cerignale, where waymarked path 135 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 200 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casale from Cariseto": "Da Cariseto a Casale",
+    "Cariseto, Cerignale, where waymarked path 135 starts": "Cariseto, Cerignale, dove parte il sentiero 135",
+    "The path crosses or follows a road for about 200 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

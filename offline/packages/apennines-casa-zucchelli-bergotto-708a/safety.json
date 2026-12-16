@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casa-zucchelli-bergotto-708a",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 156,
+    "highestPointM": 594,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 69
+  },
+  "trailhead": {
+    "lat": 44.509074,
+    "lng": 9.950069,
+    "label": "Casa Zucchelli, Berceto, where waymarked path 708A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bergotto from Casa Zucchelli": "Dalla Casa Zucchelli a Bergotto",
+    "Casa Zucchelli, Berceto, where waymarked path 708A starts": "Casa Zucchelli, Berceto, dove parte il sentiero 708A",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

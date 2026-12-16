@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-due-bandiere-passo-pia-171",
+  "distanceKm": 11.5,
+  "ascentM": 536,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 213
+    },
+    {
+      "km": 0.9,
+      "elev": 335
+    },
+    {
+      "km": 1.7,
+      "elev": 455
+    },
+    {
+      "km": 2.6,
+      "elev": 517
+    },
+    {
+      "km": 3.5,
+      "elev": 603
+    },
+    {
+      "km": 4.4,
+      "elev": 674
+    },
+    {
+      "km": 5.2,
+      "elev": 684
+    },
+    {
+      "km": 5.7,
+      "elev": 714
+    },
+    {
+      "km": 6,
+      "elev": 699
+    },
+    {
+      "km": 6.8,
+      "elev": 692
+    },
+    {
+      "km": 7.7,
+      "elev": 617
+    },
+    {
+      "km": 8.6,
+      "elev": 567
+    },
+    {
+      "km": 9.5,
+      "elev": 468
+    },
+    {
+      "km": 10.3,
+      "elev": 375
+    },
+    {
+      "km": 11.2,
+      "elev": 235
+    },
+    {
+      "km": 11.5,
+      "elev": 213
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casone-vaserdi-albareto-846",
+  "distanceKm": 11.3,
+  "ascentM": 591,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1010
+    },
+    {
+      "km": 0.9,
+      "elev": 1036
+    },
+    {
+      "km": 1.7,
+      "elev": 928
+    },
+    {
+      "km": 2.6,
+      "elev": 773
+    },
+    {
+      "km": 3.4,
+      "elev": 738
+    },
+    {
+      "km": 4.3,
+      "elev": 692
+    },
+    {
+      "km": 5.2,
+      "elev": 587
+    },
+    {
+      "km": 5.6,
+      "elev": 521
+    },
+    {
+      "km": 5.9,
+      "elev": 551
+    },
+    {
+      "km": 6.7,
+      "elev": 668
+    },
+    {
+      "km": 7.6,
+      "elev": 704
+    },
+    {
+      "km": 8.4,
+      "elev": 755
+    },
+    {
+      "km": 9.3,
+      "elev": 883
+    },
+    {
+      "km": 10.2,
+      "elev": 992
+    },
+    {
+      "km": 10.6,
+      "elev": 1069
+    },
+    {
+      "km": 11,
+      "elev": 1033
+    },
+    {
+      "km": 11.3,
+      "elev": 1010
+    }
+  ]
+}

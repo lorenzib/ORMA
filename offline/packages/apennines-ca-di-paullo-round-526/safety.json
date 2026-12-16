@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ca-di-paullo-round-526",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 279,
+    "highestPointM": 889,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 44.317633,
+    "lng": 10.827356,
+    "label": "Cà di Paullo, Pavullo nel Frignano, where CAI path 526 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cà di Paullo round": "Anello di Cà di Paullo",
+    "Cà di Paullo, Pavullo nel Frignano, where CAI path 526 starts": "Cà di Paullo, Pavullo nel Frignano, dove parte il sentiero CAI 526",
+    "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}
