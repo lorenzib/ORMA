@@ -27224,13 +27224,22 @@ if(document.querySelector('.td2')){
       const forWhom = view.dogName
         ? tr('recommendation.hero.forDog', 'for {name}', { name:view.dogName })
         : tr('recommendation.hero.forGuest', 'for a typical dog');
+      // A guest's score is a typical dog's: the way to a personal one sits
+      // right under it on phones, where the full card is far below (owner,
+      // 16 Dec 2026). The same words and the same door as the card's own line.
+      const addDogText = esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'));
+      const heroAddDog = view.dogName ? ''
+        : canOpenWizard
+          ? ` <button type="button" class="td2-verdict-add" data-add-dog>${addDogText}</button>`
+          : ` <a class="td2-verdict-add" href="${esc(guestWizardHref())}">${addDogText}</a>`;
       hero.innerHTML =
         (Number.isFinite(view.score)
           ? `<span class="td2-verdict-score" data-tone="${esc(view.tone || 'unknown')}">${esc(String(Math.round(view.score)))}%</span> ` +
             `<span class="td2-verdict-mid"><span class="td2-verdict-pill" data-tone="${esc(view.tone || 'unknown')}">${esc(view.conclusion)}</span> ` +
             `<span class="td2-verdict-text">${esc(forWhom)}</span></span> `
           : `<span class="td2-verdict-text">${esc(view.heroSummary)}</span> `) +
-        `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>`;
+        `<a class="td2-verdict-why" href="#recommendationDecision">${esc(tr('recommendation.hero.why', 'Why'))} <span aria-hidden="true">→</span></a>` +
+        (Number.isFinite(view.score) ? heroAddDog : '');
       hero.dataset.scored = 'true';
       hero.hidden = false;
     }
@@ -27336,14 +27345,15 @@ if(document.querySelector('.td2')){
     if(!profile) profile = guestProfile();
     renderDecision(trail, profile);
     const add = document.getElementById('recommendationDecision');
-    const trigger = add && add.querySelector('[data-add-dog]');
-    if(trigger){
-      // Opened in place, and told to come back here rather than to a payoff
-      // screen listing other trails.
-      trigger.addEventListener('click', () => {
+    // Opened in place, and told to come back here rather than to a payoff
+    // screen listing other trails. The card's line and the one under the
+    // score at the top of a phone are both redrawn with each render.
+    [add, document.getElementById('heroVerdict')].forEach(host => {
+      const trigger = host && host.querySelector('[data-add-dog]');
+      if(trigger) trigger.addEventListener('click', () => {
         window.DoloPawsWizard.open(null, { returnToPage:true });
       });
-    }
+    });
     if(pendingCallout){
       // A visible change, once, so the reader sees the score move rather than
       // finding a different number where the old one was.
