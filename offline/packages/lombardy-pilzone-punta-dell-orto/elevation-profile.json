@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pilzone-punta-dell-orto",
+  "distanceKm": 6.1,
+  "ascentM": 757,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 200
+    },
+    {
+      "km": 0.5,
+      "elev": 270
+    },
+    {
+      "km": 0.9,
+      "elev": 394
+    },
+    {
+      "km": 1.4,
+      "elev": 494
+    },
+    {
+      "km": 1.9,
+      "elev": 672
+    },
+    {
+      "km": 2.3,
+      "elev": 769
+    },
+    {
+      "km": 2.8,
+      "elev": 879
+    },
+    {
+      "km": 3,
+      "elev": 964
+    },
+    {
+      "km": 3.2,
+      "elev": 938
+    },
+    {
+      "km": 3.6,
+      "elev": 791
+    },
+    {
+      "km": 4.1,
+      "elev": 704
+    },
+    {
+      "km": 4.6,
+      "elev": 544
+    },
+    {
+      "km": 5,
+      "elev": 449
+    },
+    {
+      "km": 5.5,
+      "elev": 305
+    },
+    {
+      "km": 5.9,
+      "elev": 218
+    },
+    {
+      "km": 6.1,
+      "elev": 200
+    }
+  ]
+}

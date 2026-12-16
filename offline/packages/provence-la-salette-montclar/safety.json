@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-la-salette-montclar",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 170,
+    "highestPointM": 1373,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 44.397695,
+    "lng": 6.334027,
+    "label": "The Route de Serre Nauzet (Montclar), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The last stretch is a path beside the Col Saint-Jean road: keep your dog on the lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Salette loop from Montclar": "Anello de La Salette da Montclar",
+    "The Route de Serre Nauzet (Montclar), the published start": "La Route de Serre Nauzet (Montclar), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The last stretch is a path beside the Col Saint-Jean road: keep your dog on the lead there.": "L’ultimo tratto è un sentiero lungo la strada del Col Saint-Jean: lì tieni il cane al guinzaglio."
+  }
+}

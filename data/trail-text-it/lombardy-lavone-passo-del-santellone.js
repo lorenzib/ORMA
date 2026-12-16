@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path 332 from Lavone up across open slopes and pastures past Pario Venturo and Pario to Passo del Santellone, and back the same way: 8.4 km there and back with 424 m of climb, about 3 h 20.": "Il sentiero 332 da Lavone su pendii aperti e pascoli passando per Pario Venturo e Pario fino al Passo del Santellone, e ritorno per la stessa via: 8,4 km andata e ritorno con 424 m di dislivello, circa 3 h 20.",
   "Start at Lavone: 4.2 km and about 398 m up to Passo del Santellone, then the same way back, about 3 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Lavone: 4,2 km e circa 398 m di salita fino al Passo del Santellone, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Lavone, Pezzaze, where waymarked path 332 starts": "Lavone, Pezzaze, dove parte il sentiero 332",
   "Route map of Passo del Santellone from Lavone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lavone al Passo del Santellone: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

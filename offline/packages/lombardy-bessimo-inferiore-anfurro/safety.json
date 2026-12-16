@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bessimo-inferiore-anfurro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 446,
+    "highestPointM": 692,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.867756,
+    "lng": 10.14532,
+    "label": "Bessimo Inferiore, Rogno, where waymarked path 139 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Anfurro from Bessimo Inferiore": "Da Bessimo Inferiore ad Anfurro",
+    "Bessimo Inferiore, Rogno, where waymarked path 139 starts": "Bessimo Inferiore, Rogno, dove parte il sentiero 139",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

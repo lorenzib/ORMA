@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-lun-les-omergues",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 167,
+    "highestPointM": 893,
+    "expectedDuration": "3 h",
+    "difficulty": "Moderate",
+    "shadePercent": 16
+  },
+  "trailhead": {
+    "lat": 44.174651,
+    "lng": 5.638922,
+    "label": "The car park on the Place du Marché in Montfroc (Les Omergues), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The loop crosses the D946 twice and ends on a small paved road for about 1.4 km: keep your dog close there.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col de Lun and Piedblacun loop from Montfroc": "Anello del Col de Lun e di Piedblacun da Montfroc",
+    "The car park on the Place du Marché in Montfroc (Les Omergues), the published start": "Il parcheggio della Place du Marché a Montfroc (Les Omergues), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The loop crosses the D946 twice and ends on a small paved road for about 1.4 km: keep your dog close there.": "L’anello attraversa due volte la D946 e finisce su una stradina asfaltata per circa 1,4 km: lì tieni il cane vicino.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi."
+  }
+}

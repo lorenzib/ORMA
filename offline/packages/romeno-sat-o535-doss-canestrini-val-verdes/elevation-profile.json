@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romeno-sat-o535-doss-canestrini-val-verdes",
+  "distanceKm": 5.3,
+  "ascentM": 336,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 944
+    },
+    {
+      "km": 0.4,
+      "elev": 894
+    },
+    {
+      "km": 0.8,
+      "elev": 808
+    },
+    {
+      "km": 1.2,
+      "elev": 793
+    },
+    {
+      "km": 1.5,
+      "elev": 734
+    },
+    {
+      "km": 1.6,
+      "elev": 766
+    },
+    {
+      "km": 2,
+      "elev": 749
+    },
+    {
+      "km": 2.4,
+      "elev": 807
+    },
+    {
+      "km": 2.7,
+      "elev": 803
+    },
+    {
+      "km": 3.1,
+      "elev": 779
+    },
+    {
+      "km": 3.5,
+      "elev": 750
+    },
+    {
+      "km": 3.9,
+      "elev": 770
+    },
+    {
+      "km": 4.4,
+      "elev": 800
+    },
+    {
+      "km": 4.8,
+      "elev": 871
+    },
+    {
+      "km": 5.1,
+      "elev": 932
+    },
+    {
+      "km": 5.3,
+      "elev": 944
+    }
+  ]
+}

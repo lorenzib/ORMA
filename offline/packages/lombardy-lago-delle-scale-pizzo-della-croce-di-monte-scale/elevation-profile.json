@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale",
+  "distanceKm": 5,
+  "ascentM": 494,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1947
+    },
+    {
+      "km": 0.4,
+      "elev": 1987
+    },
+    {
+      "km": 0.8,
+      "elev": 2080
+    },
+    {
+      "km": 1.2,
+      "elev": 2173
+    },
+    {
+      "km": 1.5,
+      "elev": 2278
+    },
+    {
+      "km": 1.9,
+      "elev": 2385
+    },
+    {
+      "km": 2.3,
+      "elev": 2418
+    },
+    {
+      "km": 2.4,
+      "elev": 2431
+    },
+    {
+      "km": 2.6,
+      "elev": 2427
+    },
+    {
+      "km": 3,
+      "elev": 2405
+    },
+    {
+      "km": 3.4,
+      "elev": 2297
+    },
+    {
+      "km": 3.8,
+      "elev": 2194
+    },
+    {
+      "km": 4.2,
+      "elev": 2102
+    },
+    {
+      "km": 4.5,
+      "elev": 2001
+    },
+    {
+      "km": 4.9,
+      "elev": 1943
+    },
+    {
+      "km": 5,
+      "elev": 1943
+    }
+  ]
+}

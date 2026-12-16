@@ -1,0 +1,15 @@
+// apennines-chiesa-di-santa-maria-del-carmine-chiesa-di-sant-eufemia-in-221 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 221 from Chiesa di Santa Maria del Carmine down through the woods to Chiesa di Sant'Eufemia in Pietrapazza, and back the same way": "il sentiero CAI 221 dalla Chiesa di Santa Maria del Carmine nel bosco fino alla Chiesa di Sant'Eufemia in Pietrapazza, e ritorno per la stessa via",
+  "CAI path 221 from Chiesa di Santa Maria del Carmine down through the woods to Chiesa di Sant'Eufemia in Pietrapazza, and back the same way: 10.8 km there and back with 498 m of climb, about 4 h.": "Il sentiero CAI 221 dalla Chiesa di Santa Maria del Carmine nel bosco fino alla Chiesa di Sant'Eufemia in Pietrapazza, e ritorno per la stessa via: 10,8 km andata e ritorno con 498 m di dislivello, circa 4 h.",
+  "Start at Chiesa di Santa Maria del Carmine: 5.4 km and about 78 m up to Chiesa di Sant'Eufemia in Pietrapazza, then the same way back, about 4 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Chiesa di Santa Maria del Carmine: 5,4 km e circa 78 m di salita fino alla Chiesa di Sant'Eufemia in Pietrapazza, poi ritorno per la stessa via, circa 4 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 5.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Chiesa di Santa Maria del Carmine, Bagno di Romagna, where CAI path 221 starts": "Chiesa di Santa Maria del Carmine, Bagno di Romagna, dove parte il sentiero CAI 221",
+  "Route map of Chiesa di Sant'Eufemia in Pietrapazza from Chiesa di Santa Maria del Carmine: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Santa Maria del Carmine alla Chiesa di Sant'Eufemia in Pietrapazza: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Chiesa di Santa Maria del Carmine (Bagno di Romagna), at about 959 m. The red and white signs for CAI path 221 start here.": "Parti dalla Chiesa di Santa Maria del Carmine (Bagno di Romagna), a circa 959 m. Qui partono i segnavia bianco-rossi del sentiero CAI 221.",
+  "Follow the signs for CAI path 221 to Chiesa di Sant'Eufemia in Pietrapazza. Come back the same way.": "Segui i segnavia del sentiero CAI 221 fino alla Chiesa di Sant'Eufemia in Pietrapazza. Torna per la stessa via.",
+  "CAI path 221 signs at Chiesa di Santa Maria del Carmine; Chiesa di Sant'Eufemia in Pietrapazza; back the same way.": "Segnavia del sentiero CAI 221 alla Chiesa di Santa Maria del Carmine; Chiesa di Sant'Eufemia in Pietrapazza; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

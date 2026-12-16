@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "duino-aurisina-devin-nabrezina-cai-3a-grotta-di-coisce",
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 133,
+    "highestPointM": 266,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 45.79664,
+    "lng": 13.60711,
+    "label": "The car park at Medeazza / Medjevas"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-11",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grotta di Coisce from Medeazza / Medjevas": "Grotta di Coisce da Medeazza / Medjevas",
+    "The car park at Medeazza / Medjevas": "Il parcheggio di Medeazza / Medjevas"
+  }
+}

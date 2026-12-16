@@ -18,6 +18,12 @@
   let dialog=null;
   let returnFocus=null;
 
+  // The app's App Store address. Empty while the app is a private test build:
+  // the sheet then sends people to the website on their phone, which records
+  // too. Set it here and on #liGetAppBtn (index.html) once the app is public.
+  const APP_STORE_URL_RAW='';
+  const APP_STORE_URL=/^https:\/\/apps\.apple\.com\//.test(APP_STORE_URL_RAW)?APP_STORE_URL_RAW:'';
+
   function mediaMatches(query){
     return typeof window.matchMedia==='function'&&window.matchMedia(query).matches;
   }
@@ -163,6 +169,7 @@
       .device-handoff__eyebrow{margin:0 48px 8px 0;color:#3E7A91;font:800 10px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}.device-handoff h2{margin:0 48px 10px 0;font:700 34px/1.05 'Bricolage Grotesque',Inter,sans-serif}.device-handoff__intro{margin:0;color:#68736B;font:400 14px/1.55 Inter,sans-serif}
       .device-handoff__body{display:grid;grid-template-columns:210px minmax(0,1fr);gap:24px;align-items:center;margin-top:26px;padding-top:26px;border-top:1px solid #E4E0D3}.device-handoff__qr{display:grid;place-items:center;min-height:210px;padding:10px;border:1px solid #E4E0D3;border-radius:16px;background:#fff}.device-handoff__qr svg{display:block;width:188px;height:188px}.device-handoff__qr-fallback{color:#68736B;font:600 12px/1.4 Inter,sans-serif;text-align:center}
       .device-handoff__instructions{margin:0 0 15px;font:600 14px/1.45 Inter,sans-serif}.device-handoff__url{display:block;max-width:100%;overflow:hidden;margin:0 0 14px;color:#68736B;font:500 11px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;text-overflow:ellipsis;white-space:nowrap}.device-handoff__actions{display:grid;gap:9px}.device-handoff__actions button,.device-handoff__actions a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:0 14px;border-radius:10px;font:800 12px/1 Inter,sans-serif;text-decoration:none;cursor:pointer}.device-handoff__copy{border:1px solid #2E4034;background:#3D5445;color:#fff}.device-handoff__share{border:1px solid #D7DDD7;background:#fff;color:#2E4034}
+      .device-handoff__note{margin:20px 0 0;color:#68736B;font:400 13.5px/1.55 Inter,sans-serif}.device-handoff__note[hidden],.device-handoff__store[hidden]{display:none}.device-handoff__store{display:inline-block;margin-top:14px;padding:11px 18px;border-radius:10px;background:#1B1F19;color:#fff;font:700 13.5px/1.2 Inter,sans-serif;text-decoration:none}
       @media(max-width:620px){.device-handoff{padding:14px}.device-handoff__panel{padding:28px 22px;border-radius:19px}.device-handoff h2{font-size:29px}.device-handoff__body{grid-template-columns:1fr}.device-handoff__qr{width:210px;justify-self:center}}
     `;
     document.head.appendChild(style);
@@ -184,7 +191,7 @@
     dialog.innerHTML=`
       <section class="device-handoff__panel" role="dialog" aria-modal="true" aria-labelledby="deviceHandoffTitle" aria-describedby="deviceHandoffIntro">
         <button class="device-handoff__close" type="button" aria-label="${tx('Close')}">×</button>
-        <p class="device-handoff__eyebrow">${tx('Best used outdoors')}</p>
+        <p class="device-handoff__eyebrow">${tx('On your phone')}</p>
         <h2 id="deviceHandoffTitle">${tx('Continue on your phone')}</h2>
         <p id="deviceHandoffIntro" class="device-handoff__intro"></p>
         <div class="device-handoff__body">
@@ -195,6 +202,8 @@
             <div class="device-handoff__actions"><button class="device-handoff__copy" type="button">${tx('Copy link')}</button><a class="device-handoff__share" href="#">${tx('Share by email')}</a></div>
           </div>
         </div>
+        <p class="device-handoff__note" hidden></p>
+        <a class="device-handoff__store" hidden target="_blank" rel="noopener">${tx('Download on the App Store')}</a>
       </section>`;
     document.body.appendChild(dialog);
     const closeButton=dialog.querySelector('.device-handoff__close');
@@ -236,6 +245,14 @@
     const shareLink=modal.querySelector('.device-handoff__share');
     const shareTitle=options&&options.title||tx('Continue on your phone');
     shareLink.href=`mailto:?subject=${encodeURIComponent(`ORMA | ${shareTitle}`)}&body=${encodeURIComponent(tx('Open this ORMA link on your phone:\n{url}', { url:target }))}`;
+    // What happens after the scan, said in a line (a trail page says the walk
+    // opens ready to record), and the App Store button once the app is public.
+    const note=modal.querySelector('.device-handoff__note');
+    note.textContent=options&&options.note||'';
+    note.hidden=!note.textContent;
+    const store=modal.querySelector('.device-handoff__store');
+    store.hidden=!APP_STORE_URL;
+    if(APP_STORE_URL) store.href=APP_STORE_URL;
     const copyButton=modal.querySelector('.device-handoff__copy');
     copyButton.textContent=tx('Copy link');
     copyButton.onclick=()=>copyLink(target,copyButton);

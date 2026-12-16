@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-del-pis-colle-della-gianna",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.5,
+    "ascentM": 652,
+    "highestPointM": 2414,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 44.748612,
+    "lng": 7.08191,
+    "label": "Grange del Pis, Bobbio Pellice, where waymarked path 111 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 7.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle della Gianna from Grange del Pis": "Dalle Grange del Pis al Colle della Gianna",
+    "Grange del Pis, Bobbio Pellice, where waymarked path 111 starts": "Grange del Pis, Bobbio Pellice, dove parte il sentiero 111",
+    "About 7.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 7,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-terza-cantoniera-bocchetta-di-forcola",
+  "distanceKm": 7.9,
+  "ascentM": 457,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2296
+    },
+    {
+      "km": 0.6,
+      "elev": 2373
+    },
+    {
+      "km": 1.2,
+      "elev": 2427
+    },
+    {
+      "km": 1.8,
+      "elev": 2513
+    },
+    {
+      "km": 2.4,
+      "elev": 2581
+    },
+    {
+      "km": 3,
+      "elev": 2625
+    },
+    {
+      "km": 3.6,
+      "elev": 2711
+    },
+    {
+      "km": 3.9,
+      "elev": 2754
+    },
+    {
+      "km": 4.1,
+      "elev": 2748
+    },
+    {
+      "km": 4.7,
+      "elev": 2645
+    },
+    {
+      "km": 5.3,
+      "elev": 2602
+    },
+    {
+      "km": 5.9,
+      "elev": 2539
+    },
+    {
+      "km": 6.5,
+      "elev": 2455
+    },
+    {
+      "km": 7.1,
+      "elev": 2389
+    },
+    {
+      "km": 7.7,
+      "elev": 2316
+    },
+    {
+      "km": 7.9,
+      "elev": 2296
+    }
+  ]
+}

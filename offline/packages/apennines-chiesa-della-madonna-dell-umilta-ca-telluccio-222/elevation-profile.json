@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-della-madonna-dell-umilta-ca-telluccio-222",
+  "distanceKm": 11,
+  "ascentM": 507,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 237
+    },
+    {
+      "km": 0.8,
+      "elev": 210
+    },
+    {
+      "km": 1.7,
+      "elev": 282
+    },
+    {
+      "km": 2.5,
+      "elev": 279
+    },
+    {
+      "km": 3.3,
+      "elev": 317
+    },
+    {
+      "km": 4.2,
+      "elev": 402
+    },
+    {
+      "km": 5,
+      "elev": 456
+    },
+    {
+      "km": 5.5,
+      "elev": 545
+    },
+    {
+      "km": 5.7,
+      "elev": 512
+    },
+    {
+      "km": 6.5,
+      "elev": 402
+    },
+    {
+      "km": 7.4,
+      "elev": 365
+    },
+    {
+      "km": 8.2,
+      "elev": 262
+    },
+    {
+      "km": 9,
+      "elev": 254
+    },
+    {
+      "km": 9.8,
+      "elev": 225
+    },
+    {
+      "km": 10.1,
+      "elev": 209
+    },
+    {
+      "km": 10.7,
+      "elev": 231
+    },
+    {
+      "km": 11,
+      "elev": 237
+    }
+  ]
+}

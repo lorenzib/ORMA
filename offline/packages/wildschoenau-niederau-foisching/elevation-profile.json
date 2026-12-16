@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "wildschoenau-niederau-foisching",
+  "distanceKm": 6.6,
+  "ascentM": 254,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 820
+    },
+    {
+      "km": 0.5,
+      "elev": 828
+    },
+    {
+      "km": 1,
+      "elev": 847
+    },
+    {
+      "km": 1.5,
+      "elev": 901
+    },
+    {
+      "km": 2,
+      "elev": 978
+    },
+    {
+      "km": 2.5,
+      "elev": 1006
+    },
+    {
+      "km": 2.9,
+      "elev": 1068
+    },
+    {
+      "km": 3,
+      "elev": 1060
+    },
+    {
+      "km": 3.5,
+      "elev": 1044
+    },
+    {
+      "km": 4,
+      "elev": 994
+    },
+    {
+      "km": 4.5,
+      "elev": 971
+    },
+    {
+      "km": 5.1,
+      "elev": 901
+    },
+    {
+      "km": 5.5,
+      "elev": 844
+    },
+    {
+      "km": 6.1,
+      "elev": 833
+    },
+    {
+      "km": 6.5,
+      "elev": 809
+    },
+    {
+      "km": 6.6,
+      "elev": 820
+    }
+  ]
+}

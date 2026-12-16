@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-castello-di-larciano-larciano-167b",
+  "distanceKm": 6.5,
+  "ascentM": 388,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 537
+    },
+    {
+      "km": 0.5,
+      "elev": 555
+    },
+    {
+      "km": 1,
+      "elev": 628
+    },
+    {
+      "km": 1.5,
+      "elev": 713
+    },
+    {
+      "km": 2,
+      "elev": 658
+    },
+    {
+      "km": 2.5,
+      "elev": 620
+    },
+    {
+      "km": 3,
+      "elev": 527
+    },
+    {
+      "km": 3.3,
+      "elev": 495
+    },
+    {
+      "km": 3.4,
+      "elev": 511
+    },
+    {
+      "km": 3.9,
+      "elev": 595
+    },
+    {
+      "km": 4.4,
+      "elev": 631
+    },
+    {
+      "km": 4.9,
+      "elev": 703
+    },
+    {
+      "km": 5.4,
+      "elev": 650
+    },
+    {
+      "km": 5.9,
+      "elev": 569
+    },
+    {
+      "km": 6.4,
+      "elev": 538
+    },
+    {
+      "km": 6.5,
+      "elev": 537
+    }
+  ]
+}

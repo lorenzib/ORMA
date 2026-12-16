@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazza-brembana-chiesa-di-san-rocco",
+  "distanceKm": 9.3,
+  "ascentM": 744,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 542
+    },
+    {
+      "km": 0.7,
+      "elev": 684
+    },
+    {
+      "km": 1.4,
+      "elev": 815
+    },
+    {
+      "km": 1.8,
+      "elev": 872
+    },
+    {
+      "km": 2.1,
+      "elev": 838
+    },
+    {
+      "km": 2.8,
+      "elev": 792
+    },
+    {
+      "km": 3.5,
+      "elev": 739
+    },
+    {
+      "km": 4.2,
+      "elev": 635
+    },
+    {
+      "km": 4.8,
+      "elev": 588
+    },
+    {
+      "km": 5.5,
+      "elev": 741
+    },
+    {
+      "km": 6.3,
+      "elev": 787
+    },
+    {
+      "km": 6.9,
+      "elev": 822
+    },
+    {
+      "km": 7.6,
+      "elev": 841
+    },
+    {
+      "km": 8.4,
+      "elev": 698
+    },
+    {
+      "km": 9,
+      "elev": 605
+    },
+    {
+      "km": 9.3,
+      "elev": 542
+    }
+  ]
+}

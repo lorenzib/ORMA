@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pas-des-portes-noyers-sur-jabron",
+  "distanceKm": 4.5,
+  "ascentM": 85,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1125
+    },
+    {
+      "km": 0.3,
+      "elev": 1154
+    },
+    {
+      "km": 0.4,
+      "elev": 1154
+    },
+    {
+      "km": 0.7,
+      "elev": 1142
+    },
+    {
+      "km": 1,
+      "elev": 1135
+    },
+    {
+      "km": 1.4,
+      "elev": 1126
+    },
+    {
+      "km": 1.7,
+      "elev": 1119
+    },
+    {
+      "km": 2.1,
+      "elev": 1077
+    },
+    {
+      "km": 2.2,
+      "elev": 1057
+    },
+    {
+      "km": 2.4,
+      "elev": 1077
+    },
+    {
+      "km": 2.7,
+      "elev": 1117
+    },
+    {
+      "km": 3.1,
+      "elev": 1125
+    },
+    {
+      "km": 3.4,
+      "elev": 1137
+    },
+    {
+      "km": 3.8,
+      "elev": 1142
+    },
+    {
+      "km": 4.1,
+      "elev": 1154
+    },
+    {
+      "km": 4.5,
+      "elev": 1125
+    }
+  ]
+}

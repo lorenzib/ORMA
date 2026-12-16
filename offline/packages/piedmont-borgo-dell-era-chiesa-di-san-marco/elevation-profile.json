@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgo-dell-era-chiesa-di-san-marco",
+  "distanceKm": 3,
+  "ascentM": 189,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 492
+    },
+    {
+      "km": 0.1,
+      "elev": 473
+    },
+    {
+      "km": 0.2,
+      "elev": 482
+    },
+    {
+      "km": 0.5,
+      "elev": 479
+    },
+    {
+      "km": 0.7,
+      "elev": 491
+    },
+    {
+      "km": 0.9,
+      "elev": 523
+    },
+    {
+      "km": 1.2,
+      "elev": 580
+    },
+    {
+      "km": 1.4,
+      "elev": 629
+    },
+    {
+      "km": 1.5,
+      "elev": 652
+    },
+    {
+      "km": 1.6,
+      "elev": 640
+    },
+    {
+      "km": 1.8,
+      "elev": 589
+    },
+    {
+      "km": 2,
+      "elev": 541
+    },
+    {
+      "km": 2.3,
+      "elev": 506
+    },
+    {
+      "km": 2.5,
+      "elev": 490
+    },
+    {
+      "km": 2.7,
+      "elev": 480
+    },
+    {
+      "km": 3,
+      "elev": 495
+    }
+  ]
+}

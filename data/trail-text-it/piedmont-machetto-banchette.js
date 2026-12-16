@@ -4,7 +4,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Waymarked path P31 from Machetto along across open slopes and pastures to Banchette, and back the same way: 5.9 km there and back with 418 m of climb, about 3 h.": "Il sentiero P31 da Machetto su pendii aperti e pascoli fino a Banchette, e ritorno per la stessa via: 5,9 km andata e ritorno con 418 m di dislivello, circa 3 h.",
   "Start at Machetto: 3.0 km and about 233 m up to Banchette, then the same way back, about 3 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Machetto: 3,0 km e circa 233 m di salita fino a Banchette, poi ritorno per la stessa via, circa 3 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "Forest track and path": "Pista forestale e sentiero",
+  "Forest track and path": "Strada forestale e sentiero",
   "Machetto, Bioglio, where waymarked path P31 starts": "Machetto, Bioglio, dove parte il sentiero P31",
   "Route map of Banchette from Machetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Machetto a Banchette: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-acquasanta-passo-del-turchino",
+  "distanceKm": 13.5,
+  "ascentM": 541,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 172
+    },
+    {
+      "km": 1,
+      "elev": 305
+    },
+    {
+      "km": 2.1,
+      "elev": 375
+    },
+    {
+      "km": 3.1,
+      "elev": 329
+    },
+    {
+      "km": 4.1,
+      "elev": 447
+    },
+    {
+      "km": 5.1,
+      "elev": 528
+    },
+    {
+      "km": 6.2,
+      "elev": 568
+    },
+    {
+      "km": 7,
+      "elev": 572
+    },
+    {
+      "km": 7.3,
+      "elev": 577
+    },
+    {
+      "km": 8,
+      "elev": 560
+    },
+    {
+      "km": 9,
+      "elev": 476
+    },
+    {
+      "km": 10.1,
+      "elev": 384
+    },
+    {
+      "km": 11.1,
+      "elev": 362
+    },
+    {
+      "km": 12.1,
+      "elev": 345
+    },
+    {
+      "km": 13.1,
+      "elev": 205
+    },
+    {
+      "km": 13.5,
+      "elev": 172
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piani-d-erna-rifugio-luigi-azzoni",
+  "distanceKm": 10.1,
+  "ascentM": 789,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1310
+    },
+    {
+      "km": 0.8,
+      "elev": 1319
+    },
+    {
+      "km": 1.5,
+      "elev": 1407
+    },
+    {
+      "km": 2.3,
+      "elev": 1507
+    },
+    {
+      "km": 3.1,
+      "elev": 1408
+    },
+    {
+      "km": 3.8,
+      "elev": 1514
+    },
+    {
+      "km": 4.5,
+      "elev": 1673
+    },
+    {
+      "km": 5,
+      "elev": 1810
+    },
+    {
+      "km": 5.2,
+      "elev": 1800
+    },
+    {
+      "km": 6,
+      "elev": 1579
+    },
+    {
+      "km": 6.8,
+      "elev": 1396
+    },
+    {
+      "km": 7.5,
+      "elev": 1487
+    },
+    {
+      "km": 8.3,
+      "elev": 1397
+    },
+    {
+      "km": 9.1,
+      "elev": 1366
+    },
+    {
+      "km": 9.7,
+      "elev": 1288
+    },
+    {
+      "km": 9.8,
+      "elev": 1300
+    },
+    {
+      "km": 10.1,
+      "elev": 1310
+    }
+  ]
+}

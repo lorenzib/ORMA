@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-vedun-cappella-dei-santi-leonardo-e-bernardo",
+  "distanceKm": 4.4,
+  "ascentM": 273,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1529
+    },
+    {
+      "km": 0.3,
+      "elev": 1504
+    },
+    {
+      "km": 0.4,
+      "elev": 1490
+    },
+    {
+      "km": 0.7,
+      "elev": 1562
+    },
+    {
+      "km": 1,
+      "elev": 1617
+    },
+    {
+      "km": 1.4,
+      "elev": 1652
+    },
+    {
+      "km": 1.7,
+      "elev": 1696
+    },
+    {
+      "km": 2,
+      "elev": 1725
+    },
+    {
+      "km": 2.2,
+      "elev": 1738
+    },
+    {
+      "km": 2.4,
+      "elev": 1724
+    },
+    {
+      "km": 2.7,
+      "elev": 1692
+    },
+    {
+      "km": 3.1,
+      "elev": 1652
+    },
+    {
+      "km": 3.4,
+      "elev": 1619
+    },
+    {
+      "km": 3.7,
+      "elev": 1563
+    },
+    {
+      "km": 4,
+      "elev": 1496
+    },
+    {
+      "km": 4.4,
+      "elev": 1533
+    }
+  ]
+}

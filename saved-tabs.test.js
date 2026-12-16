@@ -47,8 +47,8 @@ describe('Saved tabs', () => {
 
   test('every tab word has Italian', () => {
     const i18n = read('i18n.js');
-    for(const [key, it] of [['saved.tabs.trails', 'Sentieri'], ['saved.tabs.drafts', 'Bozze'],
-      ['saved.tabs.phone', 'Su questo telefono'], ['saved.title', 'Salvati'], ['page.saved.myRoutes', 'Bozze']]){
+    for(const [key, it] of [['saved.tabs.trails', 'Sentieri'], ['saved.tabs.drafts', 'I miei percorsi'],
+      ['saved.tabs.phone', 'Mappe offline'], ['saved.title', 'Salvati'], ['page.saved.myRoutes', 'I miei percorsi']]){
       expect(i18n).toContain(`'${key}': '${it}'`);
     }
   });

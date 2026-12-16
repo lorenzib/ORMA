@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad",
+  "distanceKm": 5.4,
+  "ascentM": 117,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 10
+    },
+    {
+      "km": 0.4,
+      "elev": 28
+    },
+    {
+      "km": 0.8,
+      "elev": 51
+    },
+    {
+      "km": 1.2,
+      "elev": 67
+    },
+    {
+      "km": 1.7,
+      "elev": 68
+    },
+    {
+      "km": 2.1,
+      "elev": 41
+    },
+    {
+      "km": 2.5,
+      "elev": 38
+    },
+    {
+      "km": 2.8,
+      "elev": 38
+    },
+    {
+      "km": 3.2,
+      "elev": 37
+    },
+    {
+      "km": 3.6,
+      "elev": 64
+    },
+    {
+      "km": 3.9,
+      "elev": 71
+    },
+    {
+      "km": 4.1,
+      "elev": 70
+    },
+    {
+      "km": 4.5,
+      "elev": 65
+    },
+    {
+      "km": 4.9,
+      "elev": 41
+    },
+    {
+      "km": 5.3,
+      "elev": 15
+    },
+    {
+      "km": 5.4,
+      "elev": 10
+    }
+  ]
+}

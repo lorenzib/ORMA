@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-grand-palier-lieuche",
+  "distanceKm": 9.3,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 818
+    },
+    {
+      "km": 0.2,
+      "elev": 810
+    },
+    {
+      "km": 0.7,
+      "elev": 870
+    },
+    {
+      "km": 1.4,
+      "elev": 1006
+    },
+    {
+      "km": 2.1,
+      "elev": 1047
+    },
+    {
+      "km": 2.8,
+      "elev": 1026
+    },
+    {
+      "km": 3.6,
+      "elev": 1109
+    },
+    {
+      "km": 4.3,
+      "elev": 1129
+    },
+    {
+      "km": 5,
+      "elev": 1140
+    },
+    {
+      "km": 5.6,
+      "elev": 1119
+    },
+    {
+      "km": 6.3,
+      "elev": 1056
+    },
+    {
+      "km": 7,
+      "elev": 997
+    },
+    {
+      "km": 7.7,
+      "elev": 929
+    },
+    {
+      "km": 8.4,
+      "elev": 885
+    },
+    {
+      "km": 9.1,
+      "elev": 825
+    },
+    {
+      "km": 9.3,
+      "elev": 818
+    }
+  ]
+}
