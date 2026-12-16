@@ -52,6 +52,30 @@
     later.textContent = line('hp.df.later', 'Add more about {name} any time.', 'Add more about your dog any time.', name);
   }
 
+  // The optional health line (owner, 16 Dec 2026). Each box is a condition the
+  // score reads; the note under the boxes says what the ticks will change.
+  var health = document.getElementById('hpDfHealth');
+  var effect = document.getElementById('hpDfEffect');
+  function tickedConditions() {
+    return Array.prototype.map.call(aboutStep.querySelectorAll('input[name="hpDfCond"]:checked'), function (i) { return i.value; });
+  }
+  function effectLines(codes) {
+    var has = function (c) { return codes.indexOf(c) !== -1; };
+    var out = [];
+    if (has('joints') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
+    if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
+    return out;
+  }
+  function paintEffect() {
+    if (!effect) return;
+    var lines = effectLines(tickedConditions());
+    effect.textContent = lines.join(' ');
+    effect.hidden = !lines.length;
+  }
+  if (health) health.addEventListener('change', paintEffect);
+
   function picked(group) {
     var input = aboutStep.querySelector('input[name="' + group + '"]:checked');
     return input ? input.value : '';
@@ -72,6 +96,13 @@
     if (size) pick('hpDfSize', size);
     var age = existing.ageBand === 'u1' ? 'puppy' : existing.ageBand === '9-10' || existing.ageBand === '11-12' || existing.ageBand === '13plus' ? 'senior' : existing.ageBand ? 'adult' : '';
     if (age) pick('hpDfAge', age);
+    // What the dog already has is ticked, and the line opens to show it.
+    var had = Array.isArray(existing.conditions) ? existing.conditions : [];
+    had.forEach(function (code) {
+      var box = aboutStep.querySelector('input[name="hpDfCond"][value="' + (code === 'back' ? 'joints' : code) + '"]');
+      if (box) box.checked = true;
+    });
+    if (health && tickedConditions().length) { health.open = true; paintEffect(); }
   }
 
   // A guest can take their dog off this device (owner, 10 Dec 2026: a dog
@@ -113,8 +144,12 @@
     var size = picked('hpDfSize') || 'medium';
     var age = picked('hpDfAge') || 'adult';
     // Keep what the full wizard or an earlier visit said about the dog
-    // (energy, heat, steep ground); only name, size and age come from here.
+    // (energy, steep ground); name, size, age and health come from here.
     var base = existing && existing.name === (name || existing.name) ? existing : {};
+    // The boxes are the dog's conditions now. "Joints or back" is one box; a
+    // dog that had "back" from the fuller profile keeps it while it is ticked.
+    var conditions = tickedConditions();
+    if (conditions.indexOf('joints') !== -1 && Array.isArray(base.conditions) && base.conditions.indexOf('back') !== -1) conditions.push('back');
     var profile = {
       name: name || t('hp.wizard.yourDogCap', 'Your dog'),
       breed: base.breed || '',
@@ -122,10 +157,10 @@
       dob: null,
       ageBand: AGE[age],
       weightBand: WEIGHT[size],
-      conditions: Array.isArray(base.conditions) ? base.conditions : [],
+      conditions: conditions,
       healthNotes: base.healthNotes || '',
-      jointIssues: !!base.jointIssues,
-      heatIssues: !!base.heatIssues,
+      jointIssues: conditions.indexOf('joints') !== -1 || conditions.indexOf('back') !== -1,
+      heatIssues: conditions.indexOf('heat') !== -1,
       behaviour: base.behaviour && typeof base.behaviour === 'object' ? base.behaviour : {},
       steepnessLimit: typeof base.steepnessLimit === 'number' ? base.steepnessLimit : null,
     };
