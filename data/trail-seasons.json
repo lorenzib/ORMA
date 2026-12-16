@@ -12244,18 +12244,6 @@
         "highPoint": 1658
       }
     },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "highPoint": 1591,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1591
-      }
-    },
     "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
       "highPoint": 539,
       "snow": {

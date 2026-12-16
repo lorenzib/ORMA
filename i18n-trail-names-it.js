@@ -834,7 +834,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "liguria-osm-santo-stefano-al-mare-costa-dell-omo": "Da Santo Stefano al Mare alla Costa dell’Omo",
   "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": "Da Santo Stefano d’Aveto al Monte Maggiorasca",
   "liguria-osm-santo-stefano-d-aveto-monte-roncalla": "Da Santo Stefano d’Aveto al Monte Roncalla",
-  "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": "Da Santo Stefano d’Aveto al Passo della Roncalla",
   "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": "Da Santuario dell’Acquasanta alla Pietra di Issel",
   "liguria-osm-suvero-casoni": "Da Suvero a Casoni",
   "liguria-osm-teglia-cancello-dell-avvocato": "Da Teglia a Cancello dell’Avvocato",

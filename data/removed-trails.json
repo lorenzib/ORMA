@@ -184,6 +184,16 @@
       "reason": "roads",
       "note": "52% of the 2.35 km walk is on lanes and service roads, over the half allowed, plus 127 m of the Stiftstraße; there is no official page for the walk. Owner's decision, 9 December 2026.",
       "removedAt": "2026-12-09"
+    },
+    {
+      "id": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+      "name": "Santo Stefano d’Aveto to Passo della Roncalla",
+      "slug": "santo-stefano-d-aveto-to-passo-della-roncalla",
+      "area": "Santo Stefano d’Aveto – Val d’Aveto",
+      "reason": "duplicate",
+      "note": "Built by the coast and pre-Alps OSM lane on path 309, which shares 92% of its line with liguria-osm-santo-stefano-d-aveto-monte-maggiorasca (Santo Stefano d’Aveto to Monte Maggiorasca, path 308), published in an earlier Liguria batch: the Roncalla walk is the lower part of the Maggiorasca walk. Its address now opens that walk. Duplicate check of 15 December 2026; owner's decision to remove the live duplicates, 14 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca"
     }
   ]
 }

@@ -842,7 +842,6 @@
     'liguria-osm-santo-stefano-al-mare-costa-dell-omo': "Santo Stefano al Mare to Costa dell’Omo",
     'liguria-osm-santo-stefano-d-aveto-monte-maggiorasca': "Santo Stefano d’Aveto to Monte Maggiorasca",
     'liguria-osm-santo-stefano-d-aveto-monte-roncalla': "Santo Stefano d’Aveto to Monte Roncalla",
-    'liguria-osm-santo-stefano-d-aveto-passo-della-roncalla': "Santo Stefano d’Aveto to Passo della Roncalla",
     'liguria-osm-santuario-dell-acquasanta-pietra-di-issel': "Santuario dell’Acquasanta to Pietra di Issel",
     'liguria-osm-sottocolle-bragalla': "Sottocolle to Bragalla",
     'liguria-osm-suvero-casoni': "Suvero to Casoni",

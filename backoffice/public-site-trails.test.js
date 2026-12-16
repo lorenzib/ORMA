@@ -904,8 +904,10 @@ describe('the existing-site verification boundary',()=>{
     // Bort and the Kugelweg from Reuti (Bernese Oberland) and the Foisching
     // winter walk from Niederau (Wildschönau), all with the map picture
     // until a photo comes.
-    expect(catalogue).toHaveLength(2667);
-    expect(currentSiteTrails(catalogue)).toHaveLength(2665);
+    // Then 2666 and 2664 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    expect(catalogue).toHaveLength(2666);
+    expect(currentSiteTrails(catalogue)).toHaveLength(2664);
   });
 
   test('requires the artwork the public trail page needs',()=>{
