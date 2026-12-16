@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesalpes-17926",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 380,
+    "highestPointM": 1673,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.571015,
+    "lng": 5.631048,
+    "label": "The car park at the Col de la Haute-Beaume, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.9 km of the walk, out and back, is a mountain path (T2), and near the top it is faint: in fog, stay on the path, as the board warns.",
+    "There is no water on the way, as the board warns: carry enough for you and your dog.",
+    "The forest tracks are also used by forestry vehicles: keep your dog close on them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mont Luzet from the Col de la Haute-Beaume": "Il Mont Luzet dal Col de la Haute-Beaume",
+    "The car park at the Col de la Haute-Beaume, the published start": "Il parcheggio al Col de la Haute-Beaume, la partenza ufficiale",
+    "About 2.9 km of the walk, out and back, is a mountain path (T2), and near the top it is faint: in fog, stay on the path, as the board warns.": "Circa 2,9 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2), e vicino alla cima è poco marcato: con la nebbia resta sul sentiero, come avverte la scheda.",
+    "There is no water on the way, as the board warns: carry enough for you and your dog.": "Lungo il percorso non c’è acqua, come avverte la scheda: portane abbastanza per te e per il cane.",
+    "The forest tracks are also used by forestry vehicles: keep your dog close on them.": "Le piste forestali sono usate anche dai mezzi forestali: lì tieni il cane vicino."
+  }
+}

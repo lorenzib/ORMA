@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-20172",
+  "distanceKm": 7.2,
+  "ascentM": 447,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1505
+    },
+    {
+      "km": 0.6,
+      "elev": 1549
+    },
+    {
+      "km": 1.1,
+      "elev": 1650
+    },
+    {
+      "km": 1.7,
+      "elev": 1719
+    },
+    {
+      "km": 2.2,
+      "elev": 1818
+    },
+    {
+      "km": 2.8,
+      "elev": 1863
+    },
+    {
+      "km": 3.3,
+      "elev": 1908
+    },
+    {
+      "km": 3.8,
+      "elev": 1963
+    },
+    {
+      "km": 4.3,
+      "elev": 1854
+    },
+    {
+      "km": 4.9,
+      "elev": 1760
+    },
+    {
+      "km": 5.4,
+      "elev": 1672
+    },
+    {
+      "km": 6,
+      "elev": 1553
+    },
+    {
+      "km": 6.5,
+      "elev": 1483
+    },
+    {
+      "km": 7.1,
+      "elev": 1506
+    },
+    {
+      "km": 7.2,
+      "elev": 1505
+    }
+  ]
+}

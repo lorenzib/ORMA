@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brentonico-graziani-malga-campo",
+  "distanceKm": 5,
+  "ascentM": 217,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1627
+    },
+    {
+      "km": 0.1,
+      "elev": 1614
+    },
+    {
+      "km": 0.4,
+      "elev": 1644
+    },
+    {
+      "km": 0.8,
+      "elev": 1664
+    },
+    {
+      "km": 1.1,
+      "elev": 1693
+    },
+    {
+      "km": 1.2,
+      "elev": 1698
+    },
+    {
+      "km": 1.5,
+      "elev": 1652
+    },
+    {
+      "km": 1.9,
+      "elev": 1637
+    },
+    {
+      "km": 2.3,
+      "elev": 1665
+    },
+    {
+      "km": 2.6,
+      "elev": 1642
+    },
+    {
+      "km": 3,
+      "elev": 1617
+    },
+    {
+      "km": 3.4,
+      "elev": 1660
+    },
+    {
+      "km": 3.7,
+      "elev": 1698
+    },
+    {
+      "km": 4.1,
+      "elev": 1662
+    },
+    {
+      "km": 4.5,
+      "elev": 1660
+    },
+    {
+      "km": 4.9,
+      "elev": 1614
+    },
+    {
+      "km": 5,
+      "elev": 1627
+    }
+  ]
+}

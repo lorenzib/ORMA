@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-17780",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 256,
+    "highestPointM": 1788,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 44.970387,
+    "lng": 6.499385,
+    "label": "The Parking du Charvet by the pylon, Le Monêtier-les-Bains (Écrins park signs), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Grand Tabuc can flood suddenly in snowmelt or violent storms, the park warns: don’t let your dog near the torrent and don’t go in stormy weather.",
+    "The way down runs above the ravine of the Prés les Fonts torrent, along a wooden fence: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Sagnières from the Charvet car park, Le Monêtier-les-Bains": "Les Sagnières dal parcheggio del Charvet, Le Monêtier-les-Bains",
+    "The Parking du Charvet by the pylon, Le Monêtier-les-Bains (Écrins park signs), the published start": "Il parcheggio del Charvet presso il pilone, Le Monêtier-les-Bains (cartelli del parco degli Écrins), la partenza ufficiale",
+    "The Grand Tabuc can flood suddenly in snowmelt or violent storms, the park warns: don’t let your dog near the torrent and don’t go in stormy weather.": "Il Grand Tabuc può ingrossarsi all’improvviso con il disgelo o con i temporali violenti, avverte il parco: non lasciare avvicinare il cane al torrente e non andare con il temporale.",
+    "The way down runs above the ravine of the Prés les Fonts torrent, along a wooden fence: keep your dog on a short lead there.": "La discesa corre sopra il burrone del torrente dei Prés les Fonts, lungo una staccionata di legno: lì tieni il cane al guinzaglio corto."
+  }
+}

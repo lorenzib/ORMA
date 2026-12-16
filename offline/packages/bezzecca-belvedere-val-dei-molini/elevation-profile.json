@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bezzecca-belvedere-val-dei-molini",
+  "distanceKm": 7.3,
+  "ascentM": 324,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 701
+    },
+    {
+      "km": 0.4,
+      "elev": 694
+    },
+    {
+      "km": 0.6,
+      "elev": 708
+    },
+    {
+      "km": 1.1,
+      "elev": 717
+    },
+    {
+      "km": 1.7,
+      "elev": 772
+    },
+    {
+      "km": 2.3,
+      "elev": 868
+    },
+    {
+      "km": 2.8,
+      "elev": 881
+    },
+    {
+      "km": 3.3,
+      "elev": 1021
+    },
+    {
+      "km": 3.5,
+      "elev": 1038
+    },
+    {
+      "km": 3.9,
+      "elev": 1025
+    },
+    {
+      "km": 4.5,
+      "elev": 919
+    },
+    {
+      "km": 5.1,
+      "elev": 868
+    },
+    {
+      "km": 5.6,
+      "elev": 772
+    },
+    {
+      "km": 6.1,
+      "elev": 723
+    },
+    {
+      "km": 6.7,
+      "elev": 726
+    },
+    {
+      "km": 7.2,
+      "elev": 705
+    },
+    {
+      "km": 7.3,
+      "elev": 701
+    }
+  ]
+}

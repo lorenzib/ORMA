@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesalpes-17550",
+  "distanceKm": 7,
+  "ascentM": 475,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 949
+    },
+    {
+      "km": 0.5,
+      "elev": 1080
+    },
+    {
+      "km": 1.1,
+      "elev": 1204
+    },
+    {
+      "km": 1.6,
+      "elev": 1232
+    },
+    {
+      "km": 2.1,
+      "elev": 1295
+    },
+    {
+      "km": 2.7,
+      "elev": 1276
+    },
+    {
+      "km": 3.2,
+      "elev": 1239
+    },
+    {
+      "km": 3.7,
+      "elev": 1217
+    },
+    {
+      "km": 4.2,
+      "elev": 1196
+    },
+    {
+      "km": 4.7,
+      "elev": 1133
+    },
+    {
+      "km": 5.2,
+      "elev": 1044
+    },
+    {
+      "km": 5.8,
+      "elev": 1013
+    },
+    {
+      "km": 6.3,
+      "elev": 954
+    },
+    {
+      "km": 6.8,
+      "elev": 952
+    },
+    {
+      "km": 6.9,
+      "elev": 935
+    },
+    {
+      "km": 7,
+      "elev": 949
+    }
+  ]
+}
