@@ -1571,5 +1571,7 @@ module.exports = {
   },
   countNote: 'with twenty-two photo-held walks from the French Alps and the Alpi Marittime (Vanoise, Vercors, Haute-Savoie, Haut-Verdon, Ubaye, Valberg, Valle Gesso, Valle Pesio, Val Tanaro) published with their route map (owner, 10 Dec).',
   rows: ROWS,
+  // Place names OSM gives along the lines, which stay as they are in Italian.
+  itMore: { 'Fontaine du Fey-Dessous': 'Fontaine du Fey-Dessous' },
   walks,
 };
