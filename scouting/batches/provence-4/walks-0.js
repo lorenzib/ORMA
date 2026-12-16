@@ -43,7 +43,7 @@ module.exports = [
     terrainDesc: 'Paths climb through woods to the open Plateau de la Lare and follow the Ravin de la Lare, then go down through the forest to the hamlets of Les Selves and Villetalle Basse, with their houses of stone, gypsum mortar and larch. The last climb crosses black marls to a small col above Sauze, on sunny, still-farmed plateaus once called the “grenier à blé” of the upper Var valley.',
     waterDesc: 'The guide mentions the fountain on the village square at the start, but not whether it is drinking water. Bring water and a bowl for your dog.',
     dogNotes: 'The hamlets of Les Selves and Villetalle are still lived in and farmed: keep your dog close and on a lead through them and on the road between them.',
-    tips: 'Start on the village square of Sauze (1,300 m): 9 km with 420 m of climb, 3 h 30 as the Département lists. The Département advises April to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start on the village square of Sauze (1,300 m): 9 km with 420 m of climb, 3 h 30 as the Département lists. The Département advises April to November.',
     desc: 'A loop from Sauze through woods and over sunny plateaus to the Ravin de la Lare and back past the farming hamlets of Les Selves and Villetalle Basse: 9 km, 3 h 30 as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°1 «Hameaux de Sauze»: route, figures and signposts',
@@ -63,7 +63,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Sauze su nei boschi fino al Plateau de la Lare, lungo il Ravin de la Lare e ritorno oltre le frazioni contadine di Les Selves e Villetalle Basse',
       desc: 'Un anello da Sauze tra boschi e altipiani soleggiati fino al Ravin de la Lare e ritorno oltre le frazioni contadine di Les Selves e Villetalle Basse: 9 km, 3 h 30 come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla piazza del paese di Sauze (1.300 m): 9 km con 420 m di dislivello, 3 h 30 come indica il Département. Il Département consiglia da aprile a novembre. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla piazza del paese di Sauze (1.300 m): 9 km con 420 m di dislivello, 3 h 30 come indica il Département. Il Département consiglia da aprile a novembre.',
       terrainType: 'Sentieri nel bosco, altipiani erbosi e una strada tranquilla',
       shadeDesc: 'Ombra per circa metà percorso: i boschi in salita verso il Plateau de la Lare e la foresta in discesa verso Les Selves; gli altipiani e la strada sono aperti.',
       terrainDesc: 'I sentieri salgono nei boschi fino all’aperto Plateau de la Lare e seguono il Ravin de la Lare, poi scendono nella foresta fino alle frazioni di Les Selves e Villetalle Basse, con le loro case di pietra, malta di gesso e larice. L’ultima salita attraversa marne nere fino a un colletto sopra Sauze, su altipiani soleggiati ancora coltivati, un tempo chiamati il “grenier à blé” dell’alta valle del Var.',
@@ -206,7 +206,7 @@ module.exports = [
     terrainDesc: 'Small paths wind through wide larch forests and quiet valleys to the open Col de l’Espaul and the Tête du Garnier, with its view and information signs, in the outer zone of the Mercantour national park. The Lac de Beuil below was partly drained at the end of the 19th century when a tunnel to take its water collapsed; it never filled again, but its old level can still be seen. The way back follows the GR52A from Les Launes.',
     waterDesc: 'The guide names two watering troughs (abreuvoirs) on the way up, but no drinking water, and the Lac de Beuil is partly dry. Bring water and a bowl for your dog.',
     dogNotes: 'The Lac de Beuil, under the larches, is the guide’s picnic spot and a good place to rest your dog; keep it on a lead on the lanes and roads near Beuil and Les Launes.',
-    tips: 'Start at the entrance to the village of Beuil (1,450 m): 12 km with 540 m of climb, 4 h as the Département lists. The Département advises June to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the entrance to the village of Beuil (1,450 m): 12 km with 540 m of climb, 4 h as the Département lists. The Département advises June to November.',
     desc: 'A loop from Beuil through larch woods and small valleys to the Col de l’Espaul, the half-dry Lac de Beuil and the Tête du Garnier, back by Les Launes: 12 km, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°14 «Tour de la Tête du Garnier»: route, figures and signposts',
@@ -226,7 +226,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Beuil tra lariceti e piccoli valloni fino al Col de l’Espaul e al Lac de Beuil, su alla Tête du Garnier e ritorno da Les Launes sul GR52A',
       desc: 'Un anello da Beuil tra lariceti e piccoli valloni fino al Col de l’Espaul, al Lac de Beuil mezzo prosciugato e alla Tête du Garnier, ritorno da Les Launes: 12 km, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dall’ingresso del paese di Beuil (1.450 m): 12 km con 540 m di dislivello, 4 h come indica il Département. Il Département consiglia da giugno a novembre. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dall’ingresso del paese di Beuil (1.450 m): 12 km con 540 m di dislivello, 4 h come indica il Département. Il Département consiglia da giugno a novembre.',
       terrainType: 'Sentieri nel bosco, piste forestali e stradine di paese',
       shadeDesc: 'Un po’ d’ombra (poco più di un terzo del percorso): i lariceti e i larici intorno al Lac de Beuil; i valloni, il colle e la cima sono aperti.',
       terrainDesc: 'Piccoli sentieri si snodano in vasti lariceti e valloni tranquilli fino all’aperto Col de l’Espaul e alla Tête du Garnier, con il suo panorama e i pannelli informativi, nella zona esterna del parco nazionale del Mercantour. Il Lac de Beuil, più in basso, si è svuotato in parte alla fine dell’Ottocento, quando crollò il tunnel scavato per captarne l’acqua; non si è più riempito, ma si vede ancora il livello di un tempo. Il ritorno segue il GR52A da Les Launes.',
@@ -291,7 +291,7 @@ module.exports = [
     terrainDesc: 'An old military track and a path climb among larches and birches to Louch, a wide glacial shelf facing Isola, long the farming heart of the commune, dotted with typical barns, some of them restored. From the barns of Clot Gili a narrow path goes down through meadows and raspberry fields to an old winding paved way above the village roofs.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'Sheep are still kept on the Louch plateau: keep your dog on a lead around the barns and meadows, and close on the narrow paved way down.',
-    tips: 'Start opposite the fire station below the village of Isola (870 m): about 4.8 km with 350 m of climb, 3 h as the Département lists. The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start opposite the fire station below the village of Isola (870 m): about 4.8 km with 350 m of climb, 3 h as the Département lists. The Département advises May to November.',
     desc: 'A short loop from Isola over the Tinée and up through larches and birches to the old barns of the Louch plateau, back down through meadows on an old paved way: 4.8 km on the waymarked route, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°30 «Boucle de Louch»: route, figures and signposts',
@@ -311,7 +311,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Isola oltre la Tinée e su tra larici e betulle fino ai fienili di Louch e di Clot Gili, ritorno tra i prati su un’antica via lastricata',
       desc: 'Un breve anello da Isola oltre la Tinée e su tra larici e betulle fino ai vecchi fienili dell’altipiano di Louch, ritorno tra i prati su un’antica via lastricata: 4,8 km sul percorso segnato, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti di fronte alla caserma dei pompieri sotto il paese di Isola (870 m): circa 4,8 km con 350 m di dislivello, 3 h come indica il Département. Il Département consiglia da maggio a novembre. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti di fronte alla caserma dei pompieri sotto il paese di Isola (870 m): circa 4,8 km con 350 m di dislivello, 3 h come indica il Département. Il Département consiglia da maggio a novembre.',
       terrainType: 'Piste forestali, sentieri nel bosco e un’antica via lastricata',
       shadeDesc: 'Quasi tutto all’ombra (circa nove decimi del percorso): larici e betulle in salita e lungo la pista di Louch; i prati intorno a Clot Gili sono aperti.',
       terrainDesc: 'Un’antica pista militare e un sentiero salgono tra larici e betulle fino a Louch, un ampio ripiano glaciale di fronte a Isola, per lungo tempo il cuore agricolo del comune, punteggiato di fienili tipici, alcuni restaurati. Dai fienili di Clot Gili un sentierino scende tra prati e campi di lamponi fino a un’antica via lastricata a tornanti sopra i tetti del paese.',
@@ -370,7 +370,7 @@ module.exports = [
     terrainDesc: 'A steady zigzag path and forest tracks climb through the Forêt domaniale de Nans, planted with Austrian black pines, to the broad, bare summit of Thiey, a viewpoint over the sea, the Estérel, the Maures, the Verdon mountains and the Mercantour. The way back crosses the slope, passes the Crête de Thiey and goes down through a beech wood and the Vallon de Nans, through bare pastures, garrigue smelling of thyme and conifer and broadleaf woods, with wild peonies in spring.',
     waterDesc: 'The guide mentions a spring just before the track at signpost 68, but does not say whether it runs all year or is safe to drink. Bring water and a bowl for your dog.',
     dogNotes: 'The car park is on the Route Napoléon (D6085): keep your dog on a lead getting out of the car and until you are on the track.',
-    tips: 'Start at the Nans car park on the D6085, a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m): 13 km with 720 m of climb, 5 h as the Département lists. The Département advises April to November; the guide recommends a mistral day for the clearest view from the summit. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the Nans car park on the D6085, a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m): 13 km with 720 m of climb, 5 h as the Département lists. The Département advises April to November; the guide recommends a mistral day for the clearest view from the summit.',
     desc: 'A loop from the Nans car park on the Route Napoléon up through black pines to the bare summit of Thiey, with views from the sea to the Mercantour, back through a beech wood: 13 km, 5 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°6 «Montagne de Thiey»: route, figures and signposts',
@@ -390,7 +390,7 @@ module.exports = [
     it: {
       gloss: 'un anello dal parcheggio di Nans sulla Route Napoléon su tra i pini neri della Forêt domaniale de Nans fino alla cima spoglia del Thiey, ritorno a mezza costa e giù per una faggeta e il Vallon de Nans',
       desc: 'Un anello dal parcheggio di Nans sulla Route Napoléon su tra i pini neri fino alla cima spoglia del Thiey, con vista dal mare al Mercantour, ritorno per una faggeta: 13 km, 5 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio di Nans sulla D6085, qualche chilometro dopo il Pas de la Faye venendo da Saint-Vallier-de-Thiey in direzione Castellane (860 m): 13 km con 720 m di dislivello, 5 h come indica il Département. Il Département consiglia da aprile a novembre; la guida consiglia una giornata di mistral per la vista più limpida dalla cima. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dal parcheggio di Nans sulla D6085, qualche chilometro dopo il Pas de la Faye venendo da Saint-Vallier-de-Thiey in direzione Castellane (860 m): 13 km con 720 m di dislivello, 5 h come indica il Département. Il Département consiglia da aprile a novembre; la guida consiglia una giornata di mistral per la vista più limpida dalla cima.',
       terrainType: 'Piste forestali e sentieri di montagna',
       shadeDesc: 'Quasi tutto all’ombra (circa due terzi del percorso): la pineta di pino nero in salita e la faggeta in discesa; la cima e i pendii più alti sono spogli.',
       terrainDesc: 'Un sentiero a tornanti a pendenza costante e piste forestali salgono nella Forêt domaniale de Nans, piantata a pino nero d’Austria, fino all’ampia cima spoglia del Thiey, un belvedere sul mare, l’Estérel, i Maures, le montagne del Verdon e il Mercantour. Il ritorno taglia il versante, supera la Crête de Thiey e scende per una faggeta e il Vallon de Nans, tra pascoli spogli, garighe profumate di timo e boschi di conifere e latifoglie, con le peonie selvatiche in primavera.',
@@ -455,7 +455,7 @@ module.exports = [
     terrainDesc: 'The GR510 climbs quickly in zigzags from the village into a forest of Austrian black pines and up the Crête du Cloutas, then a path crosses the north side of the Mont d’Auvare above the Roudoule valley, with the Dôme de Barrot to the north. The way down by the Ravin de Favière and an old path along rock walls reaches the village of Auvare; the return on tracks along the south slope is easier and sunny.',
     waterDesc: 'The guide mentions the fountain and wash-house in La Croix-sur-Roudoule at the start, but not whether it is drinking water. Bring water and a bowl for your dog.',
     dogNotes: 'The guide offers an extra climb to the summit of the Mont d’Auvare by a goat path; it is not part of this walk, so stay on the loop with your dog. Keep your dog on a lead where the walk crosses the road at the relais and past the Bergerie de Ville Haute.',
-    tips: 'Start on the village square of La Croix-sur-Roudoule (850 m): about 8.4 km with 720 m of climb, 4 h as the Département lists. The Département advises April to November. The guide recommends a visit to the village of Auvare on the way. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start on the village square of La Croix-sur-Roudoule (850 m): about 8.4 km with 720 m of climb, 4 h as the Département lists. The Département advises April to November. The guide recommends a visit to the village of Auvare on the way.',
     desc: 'A loop from La Croix-sur-Roudoule up through black pines round the north side of the Mont d’Auvare, down to the village of Auvare and back along the sunny south slope: 8.4 km on the waymarked route, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°24 «Tour du Mont d’Auvare»: route, figures and signposts',
@@ -475,7 +475,7 @@ module.exports = [
     it: {
       gloss: 'un anello da La Croix-sur-Roudoule su per il GR510 tra i pini neri fino alla Crête du Cloutas e al Col du Mont, intorno al versante nord del Mont d’Auvare, giù al paese di Auvare e ritorno lungo il soleggiato versante sud',
       desc: 'Un anello da La Croix-sur-Roudoule su tra i pini neri intorno al versante nord del Mont d’Auvare, giù al paese di Auvare e ritorno lungo il soleggiato versante sud: 8,4 km sul percorso segnato, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla piazza del paese di La Croix-sur-Roudoule (850 m): circa 8,4 km con 720 m di dislivello, 4 h come indica il Département. Il Département consiglia da aprile a novembre. La guida consiglia di visitare il paese di Auvare lungo il percorso. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla piazza del paese di La Croix-sur-Roudoule (850 m): circa 8,4 km con 720 m di dislivello, 4 h come indica il Département. Il Département consiglia da aprile a novembre. La guida consiglia di visitare il paese di Auvare lungo il percorso.',
       terrainType: 'Sentieri di montagna e piste',
       shadeDesc: 'Poca ombra (circa un settimo del percorso): la pineta di pino nero dopo il primo colle; la salita dal paese e il ritorno sul versante sud sono aperti e al sole.',
       terrainDesc: 'Il GR510 sale rapido a tornanti dal paese in una pineta di pino nero d’Austria e su per la Crête du Cloutas, poi un sentiero attraversa il versante nord del Mont d’Auvare sopra la valle della Roudoule, con il Dôme de Barrot a nord. La discesa per il Ravin de Favière e un antico sentiero lungo pareti di roccia porta al paese di Auvare; il ritorno su piste lungo il versante sud è più facile e soleggiato.',

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-44142",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.88,
+    "ascentM": 23,
+    "highestPointM": 910,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 45.049918,
+    "lng": 5.448884,
+    "label": "The church square in the centre of Saint-Julien-en-Vercors, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Lanes through the village and the hamlets of Ponson and Les Barons: keep your dog close where cars can pass.",
+    "Cattle or sheep may graze the fields along the path: use the stiles, close the gates and keep your dog on a lead near them, as the board asks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chemin des écoliers from Saint-Julien-en-Vercors": "Il Chemin des écoliers da Saint-Julien-en-Vercors",
+    "The church square in the centre of Saint-Julien-en-Vercors, the published start": "La piazza della chiesa nel centro di Saint-Julien-en-Vercors, la partenza ufficiale",
+    "Lanes through the village and the hamlets of Ponson and Les Barons: keep your dog close where cars can pass.": "Stradine nel paese e nelle frazioni di Ponson e Les Barons: tieni il cane vicino dove possono passare auto.",
+    "Cattle or sheep may graze the fields along the path: use the stiles, close the gates and keep your dog on a lead near them, as the board asks.": "Nei campi lungo il sentiero possono pascolare bovini o pecore: usa i passaggi nelle recinzioni, richiudi i cancelli e tieni il cane al guinzaglio vicino agli animali, come chiede la scheda."
+  }
+}

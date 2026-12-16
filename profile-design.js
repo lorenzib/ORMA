@@ -146,14 +146,40 @@
     if(!engine||typeof engine.steepnessLimit!=='function')return fitness==='low'?0:conditions.length?1:2;
     return engine.steepnessLimit({fitness,ageYears:ageYears(),weightKg:WEIGHT_MID[weight.value]??null,conditions,steepnessLimit:ignoreOwner?null:ownerSteepness});
   }
+  // The distance and heat lines follow the score's own rule (scoring.js,
+  // effectiveOverrides): fitness sets the day's range, then age, health, size
+  // and breed shorten it (owner, 16 Dec 2026: this panel said "no cap" and
+  // ignored age, heart and weight).
+  function checkedConditions(){
+    return [...root.querySelectorAll('#profileConditions input:checked')].map(input=>CONDITION_CODES[input.value]).filter(Boolean);
+  }
+  function traitsOfBreed(){
+    const legacy=document.getElementById('dogBreed');
+    const value=(legacy&&legacy.value)||'';
+    return typeof breedTraits==='function'&&value?breedTraits(value):{};
+  }
+  function distanceImpact(){
+    const conds=checkedConditions(),traits=traitsOfBreed(),years=ageYears(),kg=WEIGHT_MID[weight.value]??null;
+    const base=fitness==='low'?5:fitness==='high'?18:10;
+    let km=base;const why=[];
+    if(years!=null&&(years<1||years>=11)){km*=.5;why.push(years<1?t('account.impact.whyPuppy','puppy'):t('account.impact.whySenior','age'));}
+    else if(years!=null&&years>=8){km*=.75;why.push(t('account.impact.whySenior','age'));}
+    if(conds.includes('cardiac')){km*=.6;why.push(t('account.impact.whyHeart','heart'));}
+    if(conds.includes('joints')||conds.includes('back')||conds.includes('recovering')||traits.backRisk){km*=.75;why.push(conds.includes('recovering')&&!conds.includes('joints')&&!conds.includes('back')?t('account.impact.whyRecovering','recovering'):t('account.impact.whyJoints','joints or back'));}
+    if(conds.includes('overweight')){km*=.75;why.push(t('account.impact.whyWeight','weight'));}
+    if(kg!=null&&kg<5){km*=.8;why.push(t('account.impact.whyTiny','small size'));}
+    return {base,km:Math.max(2,Math.round(km*10)/10),why};
+  }
   function updateImpact(){
-    const joint=!!root.querySelector('input[value="Joint or hip issues"]:checked'),heat=!!root.querySelector('input[value="Heat sensitivity"]:checked');
-    const base=fitness==='low'?5:fitness==='moderate'?10:null;
-    document.getElementById('profileDistanceCap').textContent=base==null?t('account.impact.noCap','no cap'):(num(joint?base*.75:base)+' km');
+    const conds=checkedConditions(),traits=traitsOfBreed();
+    const range=distanceImpact();
+    document.getElementById('profileDistanceCap').textContent=t('account.impact.upTo','up to {km} km',{km:num(range.km)});
     const fitnessLabel=t('account.fitness.'+fitness,fitness.charAt(0).toUpperCase()+fitness.slice(1));
-    document.getElementById('profileDistanceReason').textContent=joint
-      ? t('account.impact.distanceJoint','{fitness} fitness{distance} × joint issues (0.75).',{fitness:fitnessLabel,distance:base?' ('+base+' km)':''})
-      : t('account.impact.distance','{fitness} fitness{distance}.',{fitness:fitnessLabel,distance:base?' ('+base+' km)':''});
+    document.getElementById('profileDistanceReason').textContent=range.why.length
+      ? t('account.impact.distanceWhy','{fitness} fitness ({base} km), shorter for: {why}.',{fitness:fitnessLabel,base:range.base,why:range.why.join(', ')})
+      : t('account.impact.distance','{fitness} fitness{distance}.',{fitness:fitnessLabel,distance:' ('+range.base+' km)'});
+    const heatDeclared=conds.includes('heat');
+    const heat=heatDeclared||conds.includes('cardiac')||conds.includes('overweight')||!!traits.heatSensitive;
     const steep=steepnessLimit();
     const ownerSet=ownerSteepness!==null&&steep<steepnessLimit(true);
     document.getElementById('profileTerrain').textContent=steep>=2
@@ -166,8 +192,10 @@
       : steep===1?t('account.impact.steepModerateReason','Age or a health condition: paths of 18% or more cost 10 points.')
       : t('account.impact.steepGentleReason','Low fitness or more than one limit: each step steeper than gentle (10% or more) costs 10 points.');
     document.getElementById('profileHeat').textContent=heat?t('account.impact.extraCautious','extra cautious'):t('account.impact.standard','standard');
-    document.getElementById('profileHeatReason').textContent=heat
+    document.getElementById('profileHeatReason').textContent=heatDeclared
       ? t('account.impact.heatDeclared','Heat sensitivity is declared and always outranks breed assumptions.')
+      : heat
+      ? t('account.impact.heatOther','A heart or weight condition, or the breed, makes hot walks count more.')
       : t('account.impact.heatStandard','No heat-sensitivity condition declared.');
   }
   // Every section that belongs to the dog profile has its own Save button

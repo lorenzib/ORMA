@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hauteprovence-240749",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.39,
+    "ascentM": 407,
+    "highestPointM": 1715,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.164427,
+    "lng": 6.602117,
+    "label": "The church car park (parking des Pénitents) in Villars-Colmars, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The way down crosses several gullies of loose black marl: take it slowly, and keep your dog close where the ground is crumbly.",
+    "A road is crossed near the start: keep your dog on a lead there and through the village.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Croix du Puy loop from Villars-Colmars": "Anello della Croix du Puy da Villars-Colmars",
+    "The church car park (parking des Pénitents) in Villars-Colmars, the published start": "Il parcheggio della chiesa (parking des Pénitents) a Villars-Colmars, la partenza ufficiale",
+    "The way down crosses several gullies of loose black marl: take it slowly, and keep your dog close where the ground is crumbly.": "La discesa attraversa diversi canaloni di marna nera friabile: affrontala con calma e tieni il cane vicino dove il terreno si sgretola.",
+    "A road is crossed near the start: keep your dog on a lead there and through the village.": "Vicino alla partenza si attraversa una strada: lì e in paese tieni il cane al guinzaglio."
+  }
+}

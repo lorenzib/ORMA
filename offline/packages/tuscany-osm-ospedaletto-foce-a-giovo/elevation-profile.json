@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-ospedaletto-foce-a-giovo",
+  "distanceKm": 2.7,
+  "ascentM": 440,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1238
+    },
+    {
+      "km": 0.2,
+      "elev": 1271
+    },
+    {
+      "km": 0.4,
+      "elev": 1275
+    },
+    {
+      "km": 0.6,
+      "elev": 1301
+    },
+    {
+      "km": 0.8,
+      "elev": 1334
+    },
+    {
+      "km": 1,
+      "elev": 1364
+    },
+    {
+      "km": 1.2,
+      "elev": 1392
+    },
+    {
+      "km": 1.4,
+      "elev": 1418
+    },
+    {
+      "km": 1.6,
+      "elev": 1454
+    },
+    {
+      "km": 1.8,
+      "elev": 1448
+    },
+    {
+      "km": 2,
+      "elev": 1510
+    },
+    {
+      "km": 2.2,
+      "elev": 1566
+    },
+    {
+      "km": 2.5,
+      "elev": 1609
+    },
+    {
+      "km": 2.7,
+      "elev": 1666
+    }
+  ]
+}

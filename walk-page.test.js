@@ -3,13 +3,19 @@ const path = require('path');
 
 const source = fs.readFileSync(path.join(__dirname, 'walk-page.js'), 'utf8');
 
-function renderWalkPage(auth, summary){
+// Only the app records (owner, 16 Dec 2026); these tests run as the app unless
+// they ask for the website, which shows one screen instead.
+function renderWalkPage(auth, summary, { website = false, draft = null } = {}){
+  document.documentElement.classList.toggle('orma-app', !website);
   document.body.innerHTML = `
+    <div id="wrAppOnly" hidden><p id="wrAppOnlyKick"></p><h1 id="wrAppOnlyTitle"></h1><p id="wrAppOnlyText"></p><p id="wrAppOnlySoon" hidden></p>
+      <a id="wrAppOnlyStore" hidden></a><a id="wrAppOnlyPlan"></a><a id="wrAppOnlyBack"></a></div>
     <span id="wrTime"></span><span id="wrDist"></span><span id="wrGps"></span><span id="wrDog"></span>
     <button id="wrStart"></button><button id="wrPause"></button><button id="wrFinish"></button><button id="wrDiscard"></button>
     <div id="wrGate"></div><div id="wrMap"></div>`;
   localStorage.clear();
   if(summary) localStorage.setItem('dolopaws-profile-summary', JSON.stringify(summary));
+  if(draft) localStorage.setItem(draft.key, JSON.stringify(draft.snap));
   const recorder = {
     status:'idle', distanceM:0,
     elapsedMs:jest.fn(() => 0),
@@ -77,6 +83,49 @@ describe('walk recorder authentication restoration', () => {
     expect(document.getElementById('wrDog').textContent).toBe('Recording on this phone');
     view.start.click();
     expect(view.recorder.start).toHaveBeenCalledTimes(1);
+  });
+
+  describe('on the website: recording is in the app (owner, 16 Dec 2026)', () => {
+    const handoff = fs.readFileSync(path.join(__dirname, 'device-handoff.js'), 'utf8');
+    afterEach(() => { delete window.ORMADeviceHandoff; });
+
+    test('a guest sees the app screen, and the phone is never asked for its location', () => {
+      window.eval(handoff);
+      const auth = { currentUser:null, authResolved:true, onChange:fn => fn(null) };
+      renderWalkPage(auth, null, { website:true });
+      const screen = document.getElementById('wrAppOnly');
+      expect(screen.hidden).toBe(false);
+      expect(document.getElementById('wrAppOnlyTitle').textContent).toBe('Recording is in the ORMA app');
+      expect(document.getElementById('wrAppOnlySoon').textContent).toBe('The ORMA app is coming to the App Store soon.');
+      expect(document.getElementById('wrAppOnlySoon').hidden).toBe(false);
+      expect(document.getElementById('wrAppOnlyStore').hidden).toBe(true);
+      expect(navigator.geolocation.getCurrentPosition).not.toHaveBeenCalled();
+    });
+
+    test('a member sees it too', () => {
+      window.eval(handoff);
+      const auth = { currentUser:null, authResolved:false, onChange:jest.fn() };
+      renderWalkPage(auth, { uid:'user-1', name:'Eddie' }, { website:true });
+      expect(document.getElementById('wrAppOnly').hidden).toBe(false);
+      expect(navigator.geolocation.getCurrentPosition).not.toHaveBeenCalled();
+    });
+
+    test('a walk left unfinished in this browser can still be opened', () => {
+      window.eval(handoff);
+      window.confirm = jest.fn(() => false);
+      const auth = { currentUser:null, authResolved:false, onChange:jest.fn() };
+      renderWalkPage(auth, { uid:'user-1', name:'Eddie' }, {
+        website:true,
+        draft:{ key:'dolopaws-walk-draft-user-1', snap:{ points:[{ lat:46.5, lng:11.6 }] } },
+      });
+      expect(document.getElementById('wrAppOnly').hidden).toBe(true);
+    });
+
+    test('the app never shows the screen', () => {
+      const auth = { currentUser:null, authResolved:true, onChange:fn => fn(null) };
+      renderWalkPage(auth, null);
+      expect(document.getElementById('wrAppOnly').hidden).toBe(true);
+    });
   });
 
   test('does not start a walk when location permission is denied', () => {

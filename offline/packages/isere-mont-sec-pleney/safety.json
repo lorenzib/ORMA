@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-mont-sec-pleney",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.9,
+    "ascentM": 39,
+    "highestPointM": 1120,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 45.071,
+    "lng": 5.808434,
+    "label": "Mont Sec, Séchilienne, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pléney from Mont Sec": "Dal Mont Sec a Pléney",
+    "Mont Sec, Séchilienne, where the waymarked path starts": "Mont Sec, Séchilienne, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pra-de-l-ase-aire-du-grand-pre",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 105,
+    "highestPointM": 806,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 44.509099,
+    "lng": 6.312928,
+    "label": "Pra de l'Ase, Chorges, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Aire du Grand Pré from Pra de l'Ase": "Dal Pra de l'Ase ad Aire du Grand Pré",
+    "Pra de l'Ase, Chorges, where the waymarked path starts": "Pra de l'Ase, Chorges, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

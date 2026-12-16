@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-tabernacolo-della-tavoletta-gavigno",
+  "distanceKm": 10.3,
+  "ascentM": 718,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 682
+    },
+    {
+      "km": 0.8,
+      "elev": 665
+    },
+    {
+      "km": 1.6,
+      "elev": 578
+    },
+    {
+      "km": 2.4,
+      "elev": 431
+    },
+    {
+      "km": 2.5,
+      "elev": 424
+    },
+    {
+      "km": 3.2,
+      "elev": 542
+    },
+    {
+      "km": 3.9,
+      "elev": 655
+    },
+    {
+      "km": 4.7,
+      "elev": 729
+    },
+    {
+      "km": 5.2,
+      "elev": 751
+    },
+    {
+      "km": 5.4,
+      "elev": 734
+    },
+    {
+      "km": 6.2,
+      "elev": 632
+    },
+    {
+      "km": 6.9,
+      "elev": 571
+    },
+    {
+      "km": 7.7,
+      "elev": 440
+    },
+    {
+      "km": 8.5,
+      "elev": 516
+    },
+    {
+      "km": 9.3,
+      "elev": 636
+    },
+    {
+      "km": 10.1,
+      "elev": 719
+    },
+    {
+      "km": 10.3,
+      "elev": 682
+    }
+  ]
+}

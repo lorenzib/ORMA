@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bale-di-sopra-monte-briasco",
   "name": "Monte Briasco from Balè di sopra",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:34.359Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:34:10.375Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312200,
+  "packageBytes": 313262,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7897,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Monte Briasco from Balè di sopra OSM offline map",
       "url": "map.svg",
-      "bytes": 109433,
-      "sha256": "f503a7f3b6038ddfdfc149f2dc76fcf04194514028d4f1d1e8cd0f81108b439b"
+      "bytes": 110495,
+      "sha256": "1f932463f87e8ebc4a4274527045af968312efa879faec5623bbe90d6279f95f"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Monte Briasco from Balè di sopra routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 62567,
-      "sha256": "4f247ea89dfba2b25e2debf6bdfc6df3bf5c473d863c5bb426fff8b636c06f86"
+      "sha256": "f0b16abf09ffb1460ce3dca486b5644ac611454c7c4a098adfdfbb40e00e5b72"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Monte Briasco from Balè di sopra safety information",
       "url": "safety.json",
       "bytes": 1697,
-      "sha256": "610ea456fca04a6dee57228f3095996762da57906d1fd421c101f8ab7e58f3c8"
+      "sha256": "24b4a63051329edaa96dcae75abf6cd2298884d2d053743f797790a31b5df0c3"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-planaval-bonalex",
   "name": "Bonalex from Planaval",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:21.549Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:59:42.254Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 303558,
@@ -217,7 +217,7 @@
       "label": "Bonalex from Planaval routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50977,
-      "sha256": "b15308dfc2bdb9e5a4463b7bc40ad57285f7fed2cbd43c3192a430cff95f8e49"
+      "sha256": "a7387df4697d10df8becc033c504f7aa14b9d055cf0715e6dd5823296ab5d4fa"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bonalex from Planaval safety information",
       "url": "safety.json",
       "bytes": 1669,
-      "sha256": "3836f5b5c84977a143d10e0d1c6d77bd071ccd783db8c3af481e3189df9ae116"
+      "sha256": "b1be49641f3a604eea26f61c38f9952dd19afcd9ed05c47288183b56b4a943f5"
     }
   ]
 }

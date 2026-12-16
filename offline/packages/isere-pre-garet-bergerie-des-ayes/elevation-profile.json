@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-pre-garet-bergerie-des-ayes",
+  "distanceKm": 3.5,
+  "ascentM": 249,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 989
+    },
+    {
+      "km": 0.3,
+      "elev": 1038
+    },
+    {
+      "km": 0.5,
+      "elev": 1097
+    },
+    {
+      "km": 0.8,
+      "elev": 1138
+    },
+    {
+      "km": 1.1,
+      "elev": 1173
+    },
+    {
+      "km": 1.4,
+      "elev": 1215
+    },
+    {
+      "km": 1.6,
+      "elev": 1227
+    },
+    {
+      "km": 1.8,
+      "elev": 1240
+    },
+    {
+      "km": 1.9,
+      "elev": 1229
+    },
+    {
+      "km": 2.2,
+      "elev": 1215
+    },
+    {
+      "km": 2.5,
+      "elev": 1178
+    },
+    {
+      "km": 2.7,
+      "elev": 1138
+    },
+    {
+      "km": 3,
+      "elev": 1103
+    },
+    {
+      "km": 3.2,
+      "elev": 1044
+    },
+    {
+      "km": 3.5,
+      "elev": 989
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-vetricia-monte-altaretto",
+  "distanceKm": 5.1,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1326
+    },
+    {
+      "km": 0.4,
+      "elev": 1309
+    },
+    {
+      "km": 0.8,
+      "elev": 1281
+    },
+    {
+      "km": 1,
+      "elev": 1277
+    },
+    {
+      "km": 1.2,
+      "elev": 1304
+    },
+    {
+      "km": 1.6,
+      "elev": 1313
+    },
+    {
+      "km": 2,
+      "elev": 1305
+    },
+    {
+      "km": 2.4,
+      "elev": 1347
+    },
+    {
+      "km": 2.7,
+      "elev": 1359
+    },
+    {
+      "km": 3.1,
+      "elev": 1426
+    },
+    {
+      "km": 3.5,
+      "elev": 1528
+    },
+    {
+      "km": 3.9,
+      "elev": 1643
+    },
+    {
+      "km": 4.3,
+      "elev": 1689
+    },
+    {
+      "km": 4.7,
+      "elev": 1765
+    },
+    {
+      "km": 5.1,
+      "elev": 1856
+    }
+  ]
+}

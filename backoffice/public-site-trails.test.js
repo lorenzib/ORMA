@@ -944,11 +944,27 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    // Then 3052 and 3050 with more walks in Provence & Côte d’Azur: the
+    // Then 3021 and 3019 after removing 18 walks that duplicated older live walks;
+    // each old address now opens the walk it repeated (14 and 16 Dec).
+    // Then 3058 and 3056 with walks on the CAI paths of the Lombard
+    // pre-Alps between the lakes.
+    // Then 3117 and 3115 with 59 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 4).
+    // Then 3139 and 3137 with twenty-two photo-held walks from the French
+    // Alps and the Alpi Marittime (Vanoise, Vercors, Haute-Savoie,
+    // Haut-Verdon, Ubaye, Valberg, Valle Gesso, Valle Pesio, Val Tanaro)
+    // published with their route map (owner, 10 Dec).
+    // Then 3192 and 3190 with 53 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 3b).
+    // Then 3275 and 3273 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3288 and 3286 with more walks in Provence & Côte d’Azur: the
     // wooded hills of the Provence Verte in the Var, from the Sainte-Baume
     // to the Bessillon, and the oak woods of Thèze.
-    expect(catalogue).toHaveLength(3052);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3050);
+    expect(catalogue).toHaveLength(3288);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3286);
   });
 
   test('requires the artwork the public trail page needs',()=>{

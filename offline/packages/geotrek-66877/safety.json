@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-66877",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.97,
+    "ascentM": 573,
+    "highestPointM": 1425,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 45.461132,
+    "lng": 6.444355,
+    "label": "The tree-top adventure park (accrobranche) in the Valmorel resort, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4887218,
+      "lng": 6.4728296,
+      "label": "Fontaine du Fey-Dessous",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4852,
+      "lng": 6.4626272,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4794479,
+      "lng": 6.4579165,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4784666,
+      "lng": 6.4560481,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4791621,
+      "lng": 6.4551981,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4762587,
+      "lng": 6.4555032,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4785924,
+      "lng": 6.4539763,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4709482,
+      "lng": 6.4437265,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4710452,
+      "lng": 6.4435332,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4600501,
+      "lng": 6.441123,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "A long walk (11.7 km, 4 h 30): the board does not advise it for beginners or walkers without some fitness; carry water and food for your dog.",
+    "The loop crosses the D95 twice and passes through the Valmorel resort and the lanes of Les Avanchers: keep your dog on a lead there.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "L’Avancheraine loop from Valmorel": "Anello dell’Avancheraine da Valmorel",
+    "The tree-top adventure park (accrobranche) in the Valmorel resort, the published start": "Il parco avventura sugli alberi (accrobranche) nella stazione di Valmorel, la partenza ufficiale",
+    "A long walk (11.7 km, 4 h 30): the board does not advise it for beginners or walkers without some fitness; carry water and food for your dog.": "Un percorso lungo (11,7 km, 4 h 30): la scheda non lo consiglia ai principianti né a chi non ha un minimo di allenamento; porta acqua e cibo per il cane.",
+    "The loop crosses the D95 twice and passes through the Valmorel resort and the lanes of Les Avanchers: keep your dog on a lead there.": "L’anello attraversa due volte la D95 e passa per la stazione di Valmorel e le stradine di Les Avanchers: lì tieni il cane al guinzaglio.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.": "D’estate sui pascoli ci sono mucche: tieni il cane al guinzaglio corto vicino alle mandrie, aggirale con calma e richiudi i cancelli."
+  }
+}
