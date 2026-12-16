@@ -24121,7 +24121,26 @@ if(document.querySelector('.td2')){
       el.addEventListener('click', () => el.classList.toggle('is-open'));
       el.addEventListener('blur', () => el.classList.remove('is-open'));
       const title = $('trailName');
-      const place = () => { if (title && el.parentNode !== title) title.appendChild(el); };
+      // The mark stays on the line of the name's last word: alone on a line
+      // of its own it read as a stray dot (seen for guests, whose name has
+      // the heart's room, 15 Dec). The last word and the mark sit in one
+      // unbreakable span; the name's text is unchanged.
+      const place = () => {
+        if (!title) return;
+        const kept = title.querySelector('.td-title-keep');
+        if (kept && kept === title.lastChild && kept.contains(el)) return;
+        if (kept) kept.replaceWith(...Array.from(kept.childNodes).filter(node => node !== el));
+        title.appendChild(el);
+        const last = el.previousSibling;
+        const words = last && last.nodeType === 3 ? last.nodeValue.match(/^([\s\S]*\s)?(\S+)\s*$/) : null;
+        if (!words) return;
+        const keep = document.createElement('span');
+        keep.className = 'td-title-keep';
+        keep.style.whiteSpace = 'nowrap';
+        last.nodeValue = words[1] || '';
+        keep.append(words[2], el);
+        title.appendChild(keep);
+      };
       place();
       if (title && window.MutationObserver) new MutationObserver(place).observe(title, { childList: true });
     } else {

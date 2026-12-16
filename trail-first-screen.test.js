@@ -25,6 +25,10 @@ describe('trail page first screen (owner, 14 Dec)', () => {
   test('Reviewed by ORMA is a mark after the name, not a line of its own', () => {
     expect(blueprint).toContain("if (style === 'verified' || style === 'neutral') {");
     expect(blueprint).toContain("el.className = style === 'verified' ? 'td-title-seal' : 'td-title-seal td-title-seal--reviewed';");
+    // The mark never wraps onto a line of its own: it is tied to the name's last word.
+    expect(blueprint).toContain("keep.className = 'td-title-keep';");
+    expect(blueprint).toContain("keep.style.whiteSpace = 'nowrap';");
+    expect(blueprint).toContain('keep.append(words[2], el);');
     // The words are still there for a screen reader, on hover and on a tap.
     expect(blueprint).toContain("el.setAttribute('aria-label', label);");
     expect(blueprint).toContain("el.addEventListener('click', () => el.classList.toggle('is-open'));");
