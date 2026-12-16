@@ -1345,6 +1345,15 @@ html.td-out-of-season:not(.orma-app) .td2-hero .td2-actrow>#heroStartHike{displa
   .td2-hero .td2-more-menu .td2-more-item:hover{background:transparent;}
   .td2-hero .td2-more-menu .offline-package{border-top:0;margin:0;padding:0;}
   .td2-hero .td2-more-menu .offline-package-status{padding:8px 4px 0;}
+  /* Share (16 Dec): the three choices rise as their own bottom panel, the
+     same shape as More, instead of a small list that the tabs cut off. */
+  .td2-hero:has(.td-share-pop:not([hidden])){z-index:95;}
+  .td2-hero:has(.td-share-pop:not([hidden]))::after{content:"";position:fixed;inset:0;z-index:90;background:rgba(20,28,23,.45);}
+  .td2-hero .td-share-pop{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:91;min-width:0;margin:0;gap:0;padding:10px 16px calc(20px + env(safe-area-inset-bottom));border:0;border-radius:18px 18px 0 0;background:#FFFDF7;box-shadow:0 -8px 30px rgba(20,28,23,.18);}
+  .td2-hero .td-share-pop::before{content:"";align-self:center;flex:none;width:40px;height:4px;margin-bottom:8px;border-radius:2px;background:#DDD8C9;}
+  .td2-hero .td-share-pop button,.td2-hero .td-share-pop a{display:flex;align-items:center;min-height:52px;box-sizing:border-box;padding:0 4px;border-radius:0;border-bottom:1px solid #ECE8DC;color:#24302A;font:500 16px 'Inter',sans-serif;}
+  .td2-hero .td-share-pop button:hover,.td2-hero .td-share-pop a:hover{background:transparent;}
+  .td2-hero .td-share-pop>:last-child{border-bottom:0;}
 }
 /* ============================================================
    Trail page, 3 Dec redesign.

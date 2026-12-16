@@ -176,6 +176,7 @@
       else if(!event.shiftKey && document.activeElement === last){ event.preventDefault(); first.focus(); }
       else if(!pop.contains(document.activeElement)){ event.preventDefault(); first.focus(); }
     }
+    if(window.OrmaSheetPull) window.OrmaSheetPull(pop, () => handle.close());
     // A press that starts on the dimmed page closes; one that starts inside
     // the pop-up (selecting text, then letting go outside) does not.
     let pressedOutside = false;

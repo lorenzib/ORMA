@@ -10170,13 +10170,19 @@ function effectiveOverrides(profile, adjustOverride){
   if(puppy || verySenior) distance *= 0.5;
   else if(senior) distance *= 0.75;
   if(conds.includes('cardiac')) distance *= 0.6;
-  if(conds.includes('joints') || conds.includes('back')) distance *= 0.75;
+  // Every orthopedic dog walks a shorter day, as the engine's own rule says:
+  // joints, back, recovering from injury, and back-risk breeds (owner,
+  // 16 Dec 2026: "recovering" and the breeds had lost this cut here).
+  if(orthopedic) distance *= 0.75;
   if(conds.includes('overweight')) distance *= 0.75;
   if(kg != null && kg < 5) distance *= 0.8;
   distance = Math.max(2, Math.round(distance * 10) / 10);
 
+  // A declared low heat tolerance counts too (owner, 16 Dec 2026): the engine
+  // reads it, and this override used to switch it back off.
+  const lowHeatTolerance = !!(profile.behaviour && profile.behaviour.heatTolerance === 'low');
   const heatSensitive = !!(traits.heatSensitive || conds.includes('heat')
-    || conds.includes('cardiac') || conds.includes('overweight'));
+    || conds.includes('cardiac') || conds.includes('overweight') || lowHeatTolerance);
   const fragile = orthopedic || senior;
 
   return {
@@ -18300,6 +18306,7 @@ function initDetailPois(map, trail){
       else if(!event.shiftKey && document.activeElement === last){ event.preventDefault(); first.focus(); }
       else if(!pop.contains(document.activeElement)){ event.preventDefault(); first.focus(); }
     }
+    if(window.OrmaSheetPull) window.OrmaSheetPull(pop, () => handle.close());
     // A press that starts on the dimmed page closes; one that starts inside
     // the pop-up (selecting text, then letting go outside) does not.
     let pressedOutside = false;
@@ -24889,6 +24896,8 @@ if(document.querySelector('.td2')){
       document.addEventListener('click', (e) => {
         if (moreMenu.open && !moreMenu.contains(e.target)) moreMenu.open = false;
       });
+      const morePanel = moreMenu.querySelector('.td2-more-menu');
+      if (morePanel && window.OrmaSheetPull) window.OrmaSheetPull(morePanel, () => { moreMenu.open = false; });
     }
     // Out of season (21 Nov review): the first action is Save, which saves
     // the walk for its season, and Record moves into More. The label is
@@ -24941,6 +24950,7 @@ if(document.querySelector('.td2')){
         sharePop.hidden = true;
         shareBtn.setAttribute('aria-expanded', 'false');
       };
+      if (window.OrmaSheetPull) window.OrmaSheetPull(sharePop, closeShare);
       const updateShareLinks = () => {
         const details = shareDetails();
         if (smsLink) smsLink.href = 'sms:?body=' + encodeURIComponent(details.text);
@@ -27129,6 +27139,13 @@ if(document.querySelector('.td2')){
     // Dog-side gaps are the one thing the reader can fix right now, the
     // card face turns them into a profile CTA instead of a caveat.
     const canOpenWizard = !!(window.DoloPawsWizard && typeof window.DoloPawsWizard.open === 'function');
+    // A dog added with the quick form has a name, size, age and perhaps a
+    // health tick, but no breed or chosen fitness. Once its person is logged
+    // in, the page asks for the rest (owner, 16 Dec 2026): the fuller profile
+    // is where breed, fitness and health are set, and each sharpens the score.
+    const signedIn = !!(window.DoloPawsAuth && window.DoloPawsAuth.currentUser);
+    const tellMore = !!(signedIn && view.dogName && profile && !String(profile.breed || '').trim());
+    const tellMoreText = esc(tr('recommendation.gap.tellMore', 'Tell us more about {name} to sharpen this score →', { name:view.dogName || '' }));
     const gapCta = !view.dogName
       ? (canOpenWizard
         ? `<p class="recommendation-gaps"><button type="button" class="recommendation-add-dog" data-add-dog>${esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'))}</button></p>`
@@ -27138,7 +27155,9 @@ if(document.querySelector('.td2')){
             name:view.dogName,
             fields:friendlyList(view.dogGapFields),
           }))}</a></p>`
-        : '';
+        : tellMore
+          ? `<p class="recommendation-gaps"><a href="account.html">${tellMoreText}</a></p>`
+          : '';
 
     const thisRender = { score:view.score, forName:view.breakdownFor };
     pendingCallout = api.firstRunCallout(previousRender, thisRender, window.t);
@@ -27199,7 +27218,8 @@ if(document.querySelector('.td2')){
       // right under it on phones, where the full card is far below (owner,
       // 16 Dec 2026). The same words and the same door as the card's own line.
       const addDogText = esc(tr('recommendation.gap.addDog', 'Add your dog to sharpen this score →'));
-      const heroAddDog = view.dogName ? ''
+      const heroAddDog = view.dogName
+        ? (tellMore ? ` <a class="td2-verdict-add" href="account.html">${tellMoreText}</a>` : '')
         : canOpenWizard
           ? ` <button type="button" class="td2-verdict-add" data-add-dog>${addDogText}</button>`
           : ` <a class="td2-verdict-add" href="${esc(guestWizardHref())}">${addDogText}</a>`;

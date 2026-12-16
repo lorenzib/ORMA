@@ -186955,7 +186955,7 @@
       terrainDescription: "Paths climb through woods to the open Plateau de la Lare and follow the Ravin de la Lare, then go down through the forest to the hamlets of Les Selves and Villetalle Basse, with their houses of stone, gypsum mortar and larch. The last climb crosses black marls to a small col above Sauze, on sunny, still-farmed plateaus once called the “grenier à blé” of the upper Var valley.",
       waterDescription: "The guide mentions the fountain on the village square at the start, but not whether it is drinking water. Bring water and a bowl for your dog.",
       dogNotes: "The hamlets of Les Selves and Villetalle are still lived in and farmed: keep your dog close and on a lead through them and on the road between them.",
-      tips: "Start on the village square of Sauze (1,300 m): 9 km with 420 m of climb, 3 h 30 as the Département lists. The Département advises April to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the village square of Sauze (1,300 m): 9 km with 420 m of climb, 3 h 30 as the Département lists. The Département advises April to November.",
       sourceLinks: [
         { label: "Randoxygène: Hameaux de Sauze", url: "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html" },
         { label: "Randoxygène: Hameaux de Sauze", url: "https://randoxygene.departement06.fr/haut-var/hameaux-de-sauze-9048.html" },
@@ -187091,7 +187091,7 @@
       terrainDescription: "Small paths wind through wide larch forests and quiet valleys to the open Col de l’Espaul and the Tête du Garnier, with its view and information signs, in the outer zone of the Mercantour national park. The Lac de Beuil below was partly drained at the end of the 19th century when a tunnel to take its water collapsed; it never filled again, but its old level can still be seen. The way back follows the GR52A from Les Launes.",
       waterDescription: "The guide names two watering troughs (abreuvoirs) on the way up, but no drinking water, and the Lac de Beuil is partly dry. Bring water and a bowl for your dog.",
       dogNotes: "The Lac de Beuil, under the larches, is the guide’s picnic spot and a good place to rest your dog; keep it on a lead on the lanes and roads near Beuil and Les Launes.",
-      tips: "Start at the entrance to the village of Beuil (1,450 m): 12 km with 540 m of climb, 4 h as the Département lists. The Département advises June to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the entrance to the village of Beuil (1,450 m): 12 km with 540 m of climb, 4 h as the Département lists. The Département advises June to November.",
       sourceLinks: [
         { label: "Randoxygène: Tour de la Tête du Garnier", url: "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html" },
         { label: "Randoxygène: Tour de la Tête du Garnier", url: "https://randoxygene.departement06.fr/haut-cians/tete-du-garnier-9085.html" },
@@ -187159,7 +187159,7 @@
       terrainDescription: "An old military track and a path climb among larches and birches to Louch, a wide glacial shelf facing Isola, long the farming heart of the commune, dotted with typical barns, some of them restored. From the barns of Clot Gili a narrow path goes down through meadows and raspberry fields to an old winding paved way above the village roofs.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "Sheep are still kept on the Louch plateau: keep your dog on a lead around the barns and meadows, and close on the narrow paved way down.",
-      tips: "Start opposite the fire station below the village of Isola (870 m): about 4.8 km with 350 m of climb, 3 h as the Département lists. The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start opposite the fire station below the village of Isola (870 m): about 4.8 km with 350 m of climb, 3 h as the Département lists. The Département advises May to November.",
       sourceLinks: [
         { label: "Randoxygène: Boucle de Louch", url: "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html" },
         { label: "Randoxygène: Boucle de Louch", url: "https://randoxygene.departement06.fr/haute-tinee-2/boucle-de-louch-9107.html" },
@@ -187226,7 +187226,7 @@
       terrainDescription: "A steady zigzag path and forest tracks climb through the Forêt domaniale de Nans, planted with Austrian black pines, to the broad, bare summit of Thiey, a viewpoint over the sea, the Estérel, the Maures, the Verdon mountains and the Mercantour. The way back crosses the slope, passes the Crête de Thiey and goes down through a beech wood and the Vallon de Nans, through bare pastures, garrigue smelling of thyme and conifer and broadleaf woods, with wild peonies in spring.",
       waterDescription: "The guide mentions a spring just before the track at signpost 68, but does not say whether it runs all year or is safe to drink. Bring water and a bowl for your dog.",
       dogNotes: "The car park is on the Route Napoléon (D6085): keep your dog on a lead getting out of the car and until you are on the track.",
-      tips: "Start at the Nans car park on the D6085, a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m): 13 km with 720 m of climb, 5 h as the Département lists. The Département advises April to November; the guide recommends a mistral day for the clearest view from the summit. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Nans car park on the D6085, a few kilometres past the Pas de la Faye from Saint-Vallier-de-Thiey towards Castellane (860 m): 13 km with 720 m of climb, 5 h as the Département lists. The Département advises April to November; the guide recommends a mistral day for the clearest view from the summit.",
       sourceLinks: [
         { label: "Randoxygène: Montagne de Thiey", url: "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html" },
         { label: "Randoxygène: Montagne de Thiey", url: "https://randoxygene.departement06.fr/siagne-loup/montagne-de-thiey-9082.html" },
@@ -187294,7 +187294,7 @@
       terrainDescription: "The GR510 climbs quickly in zigzags from the village into a forest of Austrian black pines and up the Crête du Cloutas, then a path crosses the north side of the Mont d’Auvare above the Roudoule valley, with the Dôme de Barrot to the north. The way down by the Ravin de Favière and an old path along rock walls reaches the village of Auvare; the return on tracks along the south slope is easier and sunny.",
       waterDescription: "The guide mentions the fountain and wash-house in La Croix-sur-Roudoule at the start, but not whether it is drinking water. Bring water and a bowl for your dog.",
       dogNotes: "The guide offers an extra climb to the summit of the Mont d’Auvare by a goat path; it is not part of this walk, so stay on the loop with your dog. Keep your dog on a lead where the walk crosses the road at the relais and past the Bergerie de Ville Haute.",
-      tips: "Start on the village square of La Croix-sur-Roudoule (850 m): about 8.4 km with 720 m of climb, 4 h as the Département lists. The Département advises April to November. The guide recommends a visit to the village of Auvare on the way. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the village square of La Croix-sur-Roudoule (850 m): about 8.4 km with 720 m of climb, 4 h as the Département lists. The Département advises April to November. The guide recommends a visit to the village of Auvare on the way.",
       sourceLinks: [
         { label: "Randoxygène: Tour du Mont d’Auvare", url: "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html" },
         { label: "Randoxygène: Tour du Mont d’Auvare", url: "https://randoxygene.departement06.fr/moyen-var/tour-du-mont-d-auvare-9216.html" },
@@ -187361,7 +187361,7 @@
       terrainDescription: "A wide, even path climbs out of Sospel along a small valley, then a path runs almost level round to the Collet du Mont Agaisen, inside the outer zone of the Parc national du Mercantour. The rounded summit, an army firing range until 1939, carries an old blockhouse and a paragliding take-off, with a view over the Sospel basin watered by the Bévéra. The first and last stretches are on lanes and steps in Sospel.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "Mountain bikers have built a downhill track on the Mont Agaisen and paragliders take off from the summit: keep your dog close on the way down and away from the take-off area.",
-      tips: "Start at the bridge over the Bévéra in the centre of Sospel (350 m): 9 km with 460 m of climb, 3 h 30 as the Département lists. The Département advises April to November. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      tips: "Start at the bridge over the Bévéra in the centre of Sospel (350 m): 9 km with 460 m of climb, 3 h 30 as the Département lists. The Département advises April to November.",
       sourceLinks: [
         { label: "Randoxygène: Boucle du Mont Agaisen", url: "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html" },
         { label: "Randoxygène: Boucle du Mont Agaisen", url: "https://randoxygene.departement06.fr/bevera-paillon/boucle-du-mont-agaisen-9381.html" },
@@ -187429,7 +187429,7 @@
       terrainDescription: "A path climbs through a pinewood above the Paillon valley, with the quarries and cement works in view at first, to the small ridge of La Colle and up the deep Vallon de Galembert past old arched bridges. A quiet lane runs almost level across the residential Lacs plateau before a path drops down the Ravin de Saint-Martin, below the limestone cliffs of the Pointe de Lourquière, to the perched village of Peillon among terraces, olive trees and cypresses.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The 2 km lane across the Lacs plateau runs between private properties: keep your dog close there and in the narrow streets of Peillon.",
-      tips: "Start at the Grave de Peille railway station (250 m), reached by the RD 21 from the Pont de Peille; trains run from Nice Saint-Roch. 11 km with 520 m of climb, 4 h as the Département lists. Don’t try to drive to Peillon: the guide says access is limited and parking almost impossible. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      tips: "Start at the Grave de Peille railway station (250 m), reached by the RD 21 from the Pont de Peille; trains run from Nice Saint-Roch. 11 km with 520 m of climb, 4 h as the Département lists. Don’t try to drive to Peillon: the guide says access is limited and parking almost impossible.",
       sourceLinks: [
         { label: "Randoxygène: Circuit de Lourquière", url: "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html" },
         { label: "Randoxygène: Circuit de Lourquière", url: "https://randoxygene.departement06.fr/pays-nicois/circuit-de-lourquiere-9299.html" },
@@ -187498,7 +187498,7 @@
       terrainDescription: "A level path and a track lead out of Sainte-Agnès, the highest coastal village in Europe, before a wide path climbs the Ravin de Verroux round the Pointe Siricocca to the broad Col de Verroux, where the coast comes into view. A very good old military path climbs the north side, covered in holm-oak coppice, to the fort on the summit, with views over the Menton Riviera and the peaks behind. The way back follows a stony track almost level towards the Col des Banquettes.",
       waterDescription: "The path passes an abandoned farmhouse below the springs of the Borrigo, but the Département gives no drinking water point. Bring water and a bowl for your dog.",
       dogNotes: "In winter a flock of ewes often shelters in the old fort on the Pointe Siricocca: keep your dog on a lead near the summit, as the Département’s guide asks near flocks.",
-      tips: "Start at the big entrance car park of Sainte-Agnès, opposite the Chapelle Saint-Sébastien (600 m), reached from the Menton exit of the A8 by the Cabrolles link road and the RD 22: 10 km with 530 m of climb, 4 h as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      tips: "Start at the big entrance car park of Sainte-Agnès, opposite the Chapelle Saint-Sébastien (600 m), reached from the Menton exit of the A8 by the Cabrolles link road and the RD 22: 10 km with 530 m of climb, 4 h as the Département lists. The guide gives it for the whole year.",
       sourceLinks: [
         { label: "Randoxygène: Pointe Siricocca", url: "https://randoxygene.departement06.fr/" },
         { label: "Randoxygène: Pointe Siricocca", url: "https://randoxygene.departement06.fr/" },
@@ -187566,7 +187566,7 @@
       terrainDescription: "Lanes and a short path lead out of Le Rouret over the Vallon de Baume Robert, then a path climbs north among oaks and pines through the Gorge des Trucs to a track up the Bois du Rouret, a long slope of downy oaks. At the top, on a crest above the gorges of the Loup, the low Iron Age walls of the Camp Romain hide in the vegetation, with a wide view over the Loup basin to the Cheiron.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The first and last stretches follow lanes through the houses of the Saint-Pons quarter: keep your dog close there.",
-      tips: "Start at the car park behind the town hall in Le Rouret (310 m): 7 km with 240 m of climb, 2 h 30 as the Département lists. The guide gives it for the whole year. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      tips: "Start at the car park behind the town hall in Le Rouret (310 m): 7 km with 240 m of climb, 2 h 30 as the Département lists. The guide gives it for the whole year.",
       sourceLinks: [
         { label: "Randoxygène: Camp Romain", url: "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html" },
         { label: "Randoxygène: Camp Romain", url: "https://randoxygene.departement06.fr/pays-grassois/le-camp-romain-9312.html" },
@@ -187634,7 +187634,7 @@
       terrainDescription: "A track drops from Le Tignet among pines, oaks, mimosas and heather, then a path through lower growth left by the 1986 fire reaches the Siagne. The old Chemin de Saint-Cassien follows the river’s bends on the left bank, past a pillar of the ruined 1889 railway viaduct and through cork oaks, maritime pines, elms, hazels and a gallery forest of hornbeams, before a level path through chestnut woods climbs the Vallon de l’Attelée.",
       waterDescription: "The walk follows the Siagne, but the Département gives no drinking water point. Bring water and a bowl for your dog.",
       dogNotes: "Keep your dog away from the current where the path runs along the Siagne, and keep it with you under the old viaduct pillar.",
-      tips: "Start at the car park opposite the school in the Istre quarter of Le Tignet (250 m), reached from Grasse by the RD 6085 and the RD 2562 through Peymeinade: 7 km with 230 m of climb, 3 h as the Département lists. The guide gives it for the whole year and says it is pleasant even in summer. The national rule asks for a lead off forest tracks from 15 April to 30 June.",
+      tips: "Start at the car park opposite the school in the Istre quarter of Le Tignet (250 m), reached from Grasse by the RD 6085 and the RD 2562 through Peymeinade: 7 km with 230 m of climb, 3 h as the Département lists. The guide gives it for the whole year and says it is pleasant even in summer.",
       sourceLinks: [
         { label: "Randoxygène: Val de Siagne", url: "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html" },
         { label: "Randoxygène: Val de Siagne", url: "https://randoxygene.departement06.fr/pays-grassois/val-de-siagne-9311.html" },
@@ -187701,7 +187701,7 @@
       terrainDescription: "A walk on the sunny lower slopes of the Plateau de Caussols, beside the Route Napoléon: the GR4 and wide dirt tracks climb through the Bois de la Marbrière and over a stone bridge in the Vallon de Rioucougourde. From the 895 m high point, with a ruin and a survey marker, a quieter path runs down the ridge above the Vallon des Bouillides, with wide views over the Siagne basin and Grasse.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "Keep your dog on a lead to cross the Route Napoléon at the start and on the short tarmac road back to the car park. In autumn keep your dog close and on the waymarked paths in the Bois de la Marbrière, where there are hunting posts.",
-      tips: "Start at the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse: 6 km with 360 m of climb, 3 h 30 as the Département lists. The Département gives it for the whole year. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse: 6 km with 360 m of climb, 3 h 30 as the Département lists. The Département gives it for the whole year.",
       sourceLinks: [
         { label: "Randoxygène: Tour de la Marbrière", url: "https://randoxygene.departement06.fr/" },
         { label: "Randoxygène: Tour de la Marbrière", url: "https://randoxygene.departement06.fr/" },
@@ -187905,7 +187905,7 @@
       terrainDescription: "Wide DFCI forest tracks and woodland paths in the Mandelieu communal forest, in the Tanneron massif known for its mimosa. The Sentier du Grand Duc looks out over the Bay of Cannes, the Îles de Lérins and the Siagne plain, then goes down among cork oaks spared by past fires.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "Keep your dog on a lead to cross the D92 at the start. The rest of the walk is on forest tracks and paths with no roads; keep your dog close when you meet other walkers.",
-      tips: "Start at the Grand Duc car park on the D92, 4 km from the centre of Mandelieu-la-Napoule towards Tanneron (A8 exit Mandelieu-centre): 6 km with 220 m of climb, 2 h as the Département lists. The Département gives it for the whole year; the mimosa flowers from January to March. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Grand Duc car park on the D92, 4 km from the centre of Mandelieu-la-Napoule towards Tanneron (A8 exit Mandelieu-centre): 6 km with 220 m of climb, 2 h as the Département lists. The Département gives it for the whole year; the mimosa flowers from January to March.",
       sourceLinks: [
         { label: "Randoxygène: Circuit du Grand Duc", url: "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html" },
         { label: "Randoxygène: Circuit du Grand Duc", url: "https://randoxygene.departement06.fr/pays-cannois/circuit-du-grand-duc-9322.html" },
@@ -187972,7 +187972,7 @@
       terrainDescription: "The walk shows three sides of Lieuche: a cool, shady north-facing forest, a Mediterranean slope of downy oaks and Scots pines, and a farmland descent between cultivation terraces and small valleys of grey marl. Lieuche sits on a sunny shelf in a wooded mountain cirque, looking across to the gorges du Cians, the red earth of the Cluots and the village of Rigaud.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The way down goes through the hamlet of Clot de Marre and back into Lieuche: keep your dog close and on a lead there.",
-      tips: "Start on the village square of Lieuche (880 m): about 9.3 km measured with 360 m of climb, 3 h as the Département lists. The Département advises April to November. In the church on the square is a 1499 Annunciation by Louis Bréa. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the village square of Lieuche (880 m): about 9.3 km measured with 360 m of climb, 3 h as the Département lists. The Département advises April to November. In the church on the square is a 1499 Annunciation by Louis Bréa.",
       sourceLinks: [
         { label: "Randoxygène: Circuit du Grand Palier", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier" },
         { label: "Randoxygène: Circuit du Grand Palier", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-grand-palier" },
@@ -188038,7 +188038,7 @@
       terrainDescription: "From the village a rough track and then the wide Chemin de Saint-Jean climb a sunny, panoramic slope to the Colline Saint-Jean, a rocky plateau above the Var where a small Roman settlement once stood. The chapel, still a yearly pilgrimage site, sits just past a small col; the way back drops down the north side past a little meadow.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The walk starts and ends in the streets of Villars-sur-Var: keep your dog on a lead through the village.",
-      tips: "Start at the car park on the square in Villars-sur-Var (415 m): about 5 km measured with 380 m of climb, 2 h 30 as the Département lists. The Département advises it all year; in summer go early, as the slope faces south. The page notes that the Chemins de Fer de Provence train from Nice serves Villars-sur-Var station, below the village on the D26. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the car park on the square in Villars-sur-Var (415 m): about 5 km measured with 380 m of climb, 2 h 30 as the Département lists. The Département advises it all year; in summer go early, as the slope faces south. The page notes that the Chemins de Fer de Provence train from Nice serves Villars-sur-Var station, below the village on the D26.",
       sourceLinks: [
         { label: "Randoxygène: Chapelle Saint-Jean", url: "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean" },
         { label: "Randoxygène: Chapelle Saint-Jean", url: "https://randoxygene.departement06.fr/annuaire-general/chapelle-saint-jean" },
@@ -188109,7 +188109,7 @@
       terrainDescription: "Old farm paths climb from Libre, a hamlet on a wooded plateau of olive trees above the Roya, through vines, olive groves and pine forest to the ruins of Mairise, in the outer zone of the Mercantour national park. On the way you look both to the often snowy summits of the upper Roya and to the sea between Menton and Ventimiglia; the return passes the Moorish-looking houses of the hamlets of Cotté, Aubé and Bourgogni.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The path starts between houses and gardens and the way back runs through the lived-in hamlets of Cotté, Aubé and Bourgogni: keep your dog on a lead there.",
-      tips: "Start on the square of Libre by the church (480 m): about 7 km measured with 500 m of climb, 3 h as the Département lists. The Département advises it all year; in summer go early. Libre is reached by a narrow, very winding road from Piène Basse. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the square of Libre by the church (480 m): about 7 km measured with 500 m of climb, 3 h as the Département lists. The Département advises it all year; in summer go early. Libre is reached by a narrow, very winding road from Piène Basse.",
       sourceLinks: [
         { label: "Randoxygène: Circuit de Libre", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre" },
         { label: "Randoxygène: Circuit de Libre", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-libre" },
@@ -188175,7 +188175,7 @@
       terrainDescription: "Lanes climb from the village past villas and the last flower farms, where violets are still grown for bouquets, into a wide coppice of holm oaks on the Courmettes mountain, often swept by fire. Higher up, tracks lead to the wide, open Plateau de Pié Martin, and a zigzag path drops through a band of rock to the first houses.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "Part of the walk crosses the private Domaine des Courmettes, where ewes graze: keep your dog on a lead there, close the gates behind you and pass quietly, as the page asks.",
-      tips: "Start on the central square of Tourrettes-sur-Loup: 7.5 km with 450 m of climb, 3 h as the Département lists. Park at the large free car park 500 m east of the village; a free shuttle runs to the centre. The private Domaine des Courmettes, which the walk crosses, is closed on Thursdays in the hunting season, from October to mid-January. From January to March the terraces round the village turn mauve with violets. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the central square of Tourrettes-sur-Loup: 7.5 km with 450 m of climb, 3 h as the Département lists. Park at the large free car park 500 m east of the village; a free shuttle runs to the centre. The private Domaine des Courmettes, which the walk crosses, is closed on Thursdays in the hunting season, from October to mid-January. From January to March the terraces round the village turn mauve with violets.",
       sourceLinks: [
         { label: "Randoxygène: Circuit de Pié Martin", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin" },
         { label: "Randoxygène: Circuit de Pié Martin", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-de-pie-martin" },
@@ -188307,7 +188307,7 @@
       terrainDescription: "The GR5 climbs through the sunny, still-farmed fields, orchards and gardens of Ublan to the Plateau d’Anelle, an old summer-pasture area with many larch-wood hay barns, the “butières”. Above a dry sheep-grazing zone, the path enters the cool woods of the Bois d’Anelle, with views to the frontier ridge and Mont Ténibre (3,031 m), the highest point of the upper Tinée.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The lower part crosses the lived-in farmland of Ublan, with houses, gardens and orchards along the GR5: keep your dog on a lead there.",
-      tips: "Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m): about 11.3 km measured with 630 m of climb, 4 h as the Département lists (allow longer at a gentle pace). The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m): about 11.3 km measured with 630 m of climb, 4 h as the Département lists (allow longer at a gentle pace). The Département advises May to November.",
       sourceLinks: [
         { label: "Randoxygène: Circuit du Bois d’Anelle", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle" },
         { label: "Randoxygène: Circuit du Bois d’Anelle", url: "https://randoxygene.departement06.fr/annuaire-general/circuit-du-bois-danelle" },
@@ -188373,7 +188373,7 @@
       terrainDescription: "The GR5 climbs in stony zigzags above Aspremont, a village grouped on its sunny knoll, to a viewpoint over the Var valley, then traverses old terraces to the foot of the Mont Chauve d’Aspremont (853 m). A small military road winds up through holm oaks to the summit fort among telecom masts, with an unusual view over Nice: the port, the Baie des Anges, the airport and the hills from the Estérel to the Estéron.",
       waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
       dogNotes: "The start and finish follow the Chemin de la Vallière beside the Route de Nice and cross it: keep your dog on a lead there.",
-      tips: "Start at the Aspremont car park (500 m): 8.4 km with 460 m of climb, 3 h as the Département lists. With almost no shade, this is a walk for the cooler months or an early start. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Aspremont car park (500 m): 8.4 km with 460 m of climb, 3 h as the Département lists. With almost no shade, this is a walk for the cooler months or an early start.",
       sourceLinks: [
         { label: "Randoxygène: Tour du Mont Chauve", url: "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve" },
         { label: "Randoxygène: Tour du Mont Chauve", url: "https://randoxygene.departement06.fr/annuaire-general/tour-du-mont-chauve" },
@@ -188644,7 +188644,7 @@
       terrainDescription: "A lane and a short path leave the village of Jouques behind its church, then wide tracks climb gently to the chapel of Notre-Dame de Consolation. The route goes on along the Chemin Notre Dame de Consolation, a track, and ends on the Chemin des Bourgades, a minor road.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "The walk starts in the village streets of Jouques and ends on a minor road: keep your dog on a lead at both ends.",
-      tips: "Start by the Église Saint-Pierre in Jouques: 10 km with 208 m of climb, 3:00 h as measured on the waymarked route. For a shorter walk you can turn round at the chapel. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start by the Église Saint-Pierre in Jouques: 10 km with 208 m of climb, 3:00 h as measured on the waymarked route. For a shorter walk you can turn round at the chapel.",
       sourceLinks: [
         { label: "Chapelle Notre-Dame-de-Consolation (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9517881" },
         { label: "OpenStreetMap: Chapelle Notre-Dame-de-Consolation", url: "https://www.openstreetmap.org/relation/9517881" },
@@ -188709,7 +188709,7 @@
       terrainDescription: "A short, easy outing on wide tracks with a stretch of path in the middle, climbing gently from the D10 to a wayside shrine. Most of the way is under trees, and there is no road after the car park.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "There is no road after the car park, so this is an easy, quiet walk for a dog that is happy on tracks; keep it close near the car park on the D10.",
-      tips: "Start at the Parking du Puits d’Auzon on the D10: 4.5 km with 180 m of climb, 1:30 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Parking du Puits d’Auzon on the D10: 4.5 km with 180 m of climb, 1:30 h as measured on the waymarked route.",
       sourceLinks: [
         { label: "Oratoire de Malivert (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9591726" },
         { label: "OpenStreetMap: Oratoire de Malivert", url: "https://www.openstreetmap.org/relation/9591726" },
@@ -188774,7 +188774,7 @@
       terrainDescription: "A single mountain path climbs steadily from the Col des Portes, some 350 m in about 2 km, to the Garagaï de Cagoloup. It is mostly open, with patches of trees, and there is no road once you leave the col.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "The start is on the D10 at the col: keep your dog on a lead until you are on the path. The climb is steady and partly rough, so it suits a fit dog.",
-      tips: "Start at the Col des Portes on the D10: 4.1 km with 347 m of climb, 2:15 h as measured on the waymarked route. Best on cool days outside summer. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the Col des Portes on the D10: 4.1 km with 347 m of climb, 2:15 h as measured on the waymarked route. Best on cool days outside summer.",
       sourceLinks: [
         { label: "Col des Portes - Garagaï de Cagoloup (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/9610590" },
         { label: "OpenStreetMap: Col des Portes - Garagaï de Cagoloup", url: "https://www.openstreetmap.org/relation/9610590" },
@@ -188839,7 +188839,7 @@
       terrainDescription: "Wide, nearly level tracks in the hills above Allauch, with a short path over the low top of Pueg Auri. The climb is small, so it suits an easy hour with a young or older dog.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "The walk is almost all on wide tracks with very little climbing, good for an easy outing; keep your dog close near the start, where the Chemin des Pradeaux leaves the car parks.",
-      tips: "Start on the Chemin des Pradeaux near the Parking du Parc: 3.2 km with 63 m of climb, 1:00 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start on the Chemin des Pradeaux near the Parking du Parc: 3.2 km with 63 m of climb, 1:00 h as measured on the waymarked route.",
       sourceLinks: [
         { label: "Boucle des Bergers (Département des Bouches-du-Rhône)", url: "https://www.openstreetmap.org/relation/9820164" },
         { label: "OpenStreetMap: Boucle des Bergers", url: "https://www.openstreetmap.org/relation/9820164" },
@@ -188904,7 +188904,7 @@
       terrainDescription: "A loop in the wooded hills above Allauch, about half on paths and half on tracks, with two short rougher stretches of mountain path. There are no roads on the way, and the trees give shade almost all round.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "The loop is almost all under trees and away from roads, a good choice on warm days if you go early; the two rough stretches are short.",
-      tips: "Follow the blue waymarks from the start of the loop: 5.5 km with 137 m of climb, 1:45 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Follow the blue waymarks from the start of the loop: 5.5 km with 137 m of climb, 1:45 h as measured on the waymarked route.",
       sourceLinks: [
         { label: "Boucle du Château de Ners (Département des Bouches-du-Rhône)", url: "https://www.openstreetmap.org/relation/9820253" },
         { label: "OpenStreetMap: Boucle du Château de Ners", url: "https://www.openstreetmap.org/relation/9820253" },
@@ -188970,7 +188970,7 @@
       terrainDescription: "A low coastal walk on a track and a gravel path, almost all under trees, from Carry-le-Rouet towards the Calanque des Eaux Salées. The climbs are short, between about 25 m and 90 m above the sea, and there are no roads on the way.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "The track and path are wide and shaded with no roads, so this is an easy walk for most dogs; keep your dog close at the start near the chapel and the houses of Le Rouet.",
-      tips: "Start near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet: 4.2 km with 139 m of climb, 1:30 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start near the Chapelle Notre-Dame-du-Rouet in Carry-le-Rouet: 4.2 km with 139 m of climb, 1:30 h as measured on the waymarked route.",
       sourceLinks: [
         { label: "La calanque des Eaux Salées (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/sites/default/files/poi/5593278/pdf_2021-07-30T124932000000itineraire-de-randonnee-sur-le-grand-sentier-la-cote-bleue-carry-calanques-des-eaux-salees.pdf" },
         { label: "OpenStreetMap: La calanque des Eaux Salées", url: "https://www.openstreetmap.org/relation/9853478" },
@@ -189037,7 +189037,7 @@
       terrainDescription: "A short, almost level botanical trail on wide tracks round a reed bed at Sausset-les-Pins. It is all off road and mostly under trees.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "A short, level loop that suits a young or older dog; keep it close by the reed bed, where wildlife shelters.",
-      tips: "Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins: 2.1 km with 45 m of climb, 0:45 h as measured on the waymarked route. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start at the beginning of the Sentier botanique de la Roselière in Sausset-les-Pins: 2.1 km with 45 m of climb, 0:45 h as measured on the waymarked route.",
       sourceLinks: [
         { label: "Sentier botanique Roselière (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/circuits/randonnees/sausset-les-pins/149391-sentier-botanique-la-roseliere" },
         { label: "OpenStreetMap: Sentier botanique Roselière", url: "https://www.openstreetmap.org/relation/9859075" },
@@ -189104,7 +189104,7 @@
       terrainDescription: "The first 3.9 km are on paths and short tracks; the route’s own description speaks of the calm of the forest, a canal lined with reeds and views along the hillside. The return crosses the walled village of Saint-Mitre-les-Remparts through its old gates, then follows the Chemin du Crépon and a last path to the start.",
       waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
       dogNotes: "Most of the walk is on paths, but about 1.7 km crosses the village of Saint-Mitre-les-Remparts: keep your dog on a lead from the Boulevard Louis Aragon to the end of the Chemin du Crépon.",
-      tips: "Start where the blue waymarks begin outside Saint-Mitre-les-Remparts: 6.1 km with 124 m of climb, 1:45 h as measured on the waymarked route. Best outside summer, as the path is mostly open. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).",
+      tips: "Start where the blue waymarks begin outside Saint-Mitre-les-Remparts: 6.1 km with 124 m of climb, 1:45 h as measured on the waymarked route. Best outside summer, as the path is mostly open.",
       sourceLinks: [
         { label: "Du Crépon aux Rocalèdes (Département des Bouches-du-Rhône)", url: "https://www.myprovence.fr/document/itineraires-de-randonnees/topo-rando-saint-mitre-crepon.pdf" },
         { label: "OpenStreetMap: Du Crépon aux Rocalèdes", url: "https://www.openstreetmap.org/relation/9902510" },
