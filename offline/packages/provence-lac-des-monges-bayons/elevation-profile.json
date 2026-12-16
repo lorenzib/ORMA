@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-des-monges-bayons",
+  "distanceKm": 12,
+  "ascentM": 597,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1218
+    },
+    {
+      "km": 1,
+      "elev": 1337
+    },
+    {
+      "km": 1.8,
+      "elev": 1290
+    },
+    {
+      "km": 2.7,
+      "elev": 1201
+    },
+    {
+      "km": 3.5,
+      "elev": 1117
+    },
+    {
+      "km": 3.7,
+      "elev": 1125
+    },
+    {
+      "km": 4.6,
+      "elev": 1218
+    },
+    {
+      "km": 5.5,
+      "elev": 1306
+    },
+    {
+      "km": 6.4,
+      "elev": 1486
+    },
+    {
+      "km": 7,
+      "elev": 1566
+    },
+    {
+      "km": 7.2,
+      "elev": 1564
+    },
+    {
+      "km": 8.1,
+      "elev": 1543
+    },
+    {
+      "km": 9,
+      "elev": 1531
+    },
+    {
+      "km": 9.9,
+      "elev": 1421
+    },
+    {
+      "km": 10.9,
+      "elev": 1335
+    },
+    {
+      "km": 11.7,
+      "elev": 1249
+    },
+    {
+      "km": 12,
+      "elev": 1218
+    }
+  ]
+}

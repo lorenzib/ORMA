@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "santo-stefano-di-cadore-osmcai-197-malga-chiastellin",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 639,
+    "highestPointM": 1959,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 46.621442,
+    "lng": 12.651224,
+    "label": "Pra del Belf, where CAI path 197 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.6397013,
+      "lng": 12.6748162,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.6397535,
+      "lng": 12.6748003,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows may graze around Malga Chiastellin in summer: keep your dog on a short lead near the herd and walk calmly past.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Chiastellin from Pra del Belf": "Malga Chiastellin da Pra del Belf",
+    "Pra del Belf, where CAI path 197 begins": "Il Pra del Belf, dove inizia il sentiero CAI 197",
+    "Cows may graze around Malga Chiastellin in summer: keep your dog on a short lead near the herd and walk calmly past.": "D’estate possono pascolare mucche intorno alla Malga Chiastellin: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,15 @@
+// lombardy-civiglio-santuario-di-santa-rita in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 384V from Civiglio up across open slopes and pastures past Chiesetta di San Nicola, San Nicola, Carbunin and CAO to Santuario di Santa Rita, and back the same way": "il sentiero 384V da Civiglio su pendii aperti e pascoli passando per Chiesetta di San Nicola, San Nicola, Carbunin e CAO fino al Santuario di Santa Rita, e ritorno per la stessa via",
+  "Waymarked path 384V from Civiglio up across open slopes and pastures past Chiesetta di San Nicola, San Nicola, Carbunin and CAO to Santuario di Santa Rita, and back the same way: 6.8 km there and back with 373 m of climb, about 2 h 50.": "Il sentiero 384V da Civiglio su pendii aperti e pascoli passando per Chiesetta di San Nicola, San Nicola, Carbunin e CAO fino al Santuario di Santa Rita, e ritorno per la stessa via: 6,8 km andata e ritorno con 373 m di dislivello, circa 2 h 50.",
+  "Start at Civiglio: 3.4 km and about 346 m up to Santuario di Santa Rita, then the same way back, about 2 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Civiglio: 3,4 km e circa 346 m di salita fino al Santuario di Santa Rita, poi ritorno per la stessa via, circa 2 h 50 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Civiglio, Como, where waymarked path 384V starts": "Civiglio, Como, dove parte il sentiero 384V",
+  "Route map of Santuario di Santa Rita from Civiglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Civiglio al Santuario di Santa Rita: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Civiglio (Como), at about 628 m; there is a car park. The red and white signs for waymarked path 384V start here.": "Parti da Civiglio (Como), a circa 628 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 384V.",
+  "Follow the signs for waymarked path 384V past Chiesetta di San Nicola, San Nicola, Carbunin and CAO to Santuario di Santa Rita. Come back the same way.": "Segui i segnavia del sentiero 384V passando per Chiesetta di San Nicola, San Nicola, Carbunin e CAO fino al Santuario di Santa Rita. Torna per la stessa via.",
+  "Waymarked path 384V signs at Civiglio; Chiesetta di San Nicola; San Nicola; Carbunin; CAO; Santuario di Santa Rita; back the same way.": "Segnavia del sentiero 384V a Civiglio; Chiesetta di San Nicola; San Nicola; Carbunin; CAO; Santuario di Santa Rita; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-vedun-jovencan",
+  "distanceKm": 12.1,
+  "ascentM": 392,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1529
+    },
+    {
+      "km": 0.9,
+      "elev": 1677
+    },
+    {
+      "km": 1.8,
+      "elev": 1767
+    },
+    {
+      "km": 2.8,
+      "elev": 1779
+    },
+    {
+      "km": 3.7,
+      "elev": 1795
+    },
+    {
+      "km": 4.6,
+      "elev": 1812
+    },
+    {
+      "km": 5.5,
+      "elev": 1829
+    },
+    {
+      "km": 6,
+      "elev": 1863
+    },
+    {
+      "km": 6.3,
+      "elev": 1860
+    },
+    {
+      "km": 7.2,
+      "elev": 1813
+    },
+    {
+      "km": 8.1,
+      "elev": 1807
+    },
+    {
+      "km": 9,
+      "elev": 1800
+    },
+    {
+      "km": 9.9,
+      "elev": 1771
+    },
+    {
+      "km": 10.9,
+      "elev": 1718
+    },
+    {
+      "km": 11.8,
+      "elev": 1588
+    },
+    {
+      "km": 12.1,
+      "elev": 1529
+    }
+  ]
+}

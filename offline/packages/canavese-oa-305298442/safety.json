@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "canavese-oa-305298442",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 364,
+    "highestPointM": 1064,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 45.494485,
+    "lng": 7.778912,
+    "label": "The centre of Vico Canavese, Piazza Garibaldi, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4945283,
+      "lng": 7.7785673,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4947959,
+      "lng": 7.7766217,
+      "label": "Punto Acqua SMAT Valchiusa",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About half the walk is on quiet asphalt lanes and village streets: keep your dog close for the odd car.",
+    "The diorite quarry is a working site: stay on the track and keep your dog away from the quarry area.",
+    "Cows may graze the pastures in summer: keep your dog on a short lead near them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pastures and the diorite quarry above Vico Canavese": "Vico Canavese, tra pascoli e cave",
+    "The centre of Vico Canavese, Piazza Garibaldi, the published start": "Il centro di Vico Canavese, Piazza Garibaldi, la partenza ufficiale",
+    "About half the walk is on quiet asphalt lanes and village streets: keep your dog close for the odd car.": "Circa metà del percorso è su stradine asfaltate tranquille e vie del paese: tieni il cane vicino per qualche auto.",
+    "The diorite quarry is a working site: stay on the track and keep your dog away from the quarry area.": "La cava di diorite è un cantiere attivo: resta sulla sterrata e tieni il cane lontano dall’area della cava.",
+    "Cows may graze the pastures in summer: keep your dog on a short lead near them.": "D’estate le mucche possono pascolare nei prati: tieni il cane al guinzaglio corto vicino a loro."
+  }
+}

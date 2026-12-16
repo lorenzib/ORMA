@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rovera-baitone-saline",
+  "distanceKm": 10.3,
+  "ascentM": 575,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1660
+    },
+    {
+      "km": 0.8,
+      "elev": 1577
+    },
+    {
+      "km": 1.2,
+      "elev": 1522
+    },
+    {
+      "km": 1.6,
+      "elev": 1560
+    },
+    {
+      "km": 2.3,
+      "elev": 1624
+    },
+    {
+      "km": 3.2,
+      "elev": 1740
+    },
+    {
+      "km": 3.9,
+      "elev": 1786
+    },
+    {
+      "km": 4.7,
+      "elev": 1845
+    },
+    {
+      "km": 5.1,
+      "elev": 1944
+    },
+    {
+      "km": 5.3,
+      "elev": 1883
+    },
+    {
+      "km": 6.1,
+      "elev": 1806
+    },
+    {
+      "km": 6.9,
+      "elev": 1763
+    },
+    {
+      "km": 7.7,
+      "elev": 1665
+    },
+    {
+      "km": 8.5,
+      "elev": 1603
+    },
+    {
+      "km": 9.2,
+      "elev": 1562
+    },
+    {
+      "km": 10,
+      "elev": 1620
+    },
+    {
+      "km": 10.3,
+      "elev": 1660
+    }
+  ]
+}

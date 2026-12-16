@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "santa-colomba-sentiero-delle-canope",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.3,
+    "ascentM": 114,
+    "highestPointM": 963,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.124911,
+    "lng": 11.179775,
+    "label": "The car park at the Lago di Santa Colomba, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1189912,
+      "lng": 11.18747,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 260 m of the walk follows the SP225 by the lake: keep your dog on a short lead there.",
+    "Old mine openings lie beside the path: keep your dog on the path and away from them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Sentiero delle Canope by the Lago di Santa Colomba": "Il Sentiero delle Canope al Lago di Santa Colomba",
+    "The car park at the Lago di Santa Colomba, the published start": "Il parcheggio al Lago di Santa Colomba, la partenza ufficiale",
+    "About 260 m of the walk follows the SP225 by the lake: keep your dog on a short lead there.": "Circa 260 m del percorso seguono la SP225 presso il lago: lì tieni il cane al guinzaglio corto.",
+    "Old mine openings lie beside the path: keep your dog on the path and away from them.": "Accanto al sentiero ci sono antiche aperture di miniera: tieni il cane sul sentiero, lontano da esse."
+  }
+}

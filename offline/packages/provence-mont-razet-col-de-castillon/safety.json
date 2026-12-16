@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-razet-col-de-castillon",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 619,
+    "highestPointM": 1256,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 43.839198,
+    "lng": 7.460739,
+    "label": "The Col de Castillon, by the bus stops (Castillon), the start of the waymarked route"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "About 3.0 km, the climb after Biatonéa and the path up to Mont Razet, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly.",
+    "The route starts and ends right by the D2566 at the Col de Castillon and follows the Chemin de Fontanelle lane for about 500 m each way: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mont Razet loop from the Col de Castillon": "Anello del Mont Razet dal Col de Castillon",
+    "The Col de Castillon, by the bus stops (Castillon), the start of the waymarked route": "Il Col de Castillon, vicino alle fermate del bus (Castillon), l’inizio del percorso segnato",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "About 3.0 km, the climb after Biatonéa and the path up to Mont Razet, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly.": "Circa 3,0 km, la salita dopo Biatonéa e il sentiero fino al Mont Razet, sono segnati come sentiero di montagna (T2): tieni il cane vicino e affronta con calma i tratti più ripidi.",
+    "The route starts and ends right by the D2566 at the Col de Castillon and follows the Chemin de Fontanelle lane for about 500 m each way: keep your dog on a short lead there and watch for cars.": "Il percorso parte e finisce proprio accanto alla D2566 al Col de Castillon e segue la stradina del Chemin de Fontanelle per circa 500 m in ogni senso: lì tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}

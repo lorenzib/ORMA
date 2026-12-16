@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Salwald above Mund: a 5.7 km loop with 471 m of climb, about 2 h 15.": "Parti dal Salwald sopra Mund: un anello di 5,7 km con 471 m di dislivello, circa 2 h 15.",
   "The climb to Brischeru is steep, and about 2.9 km is a narrow mountain path (graded T2): wear proper shoes and keep your dog close": "La salita a Brischeru è ripida, e circa 2,9 km sono uno stretto sentiero di montagna (T2): porta scarpe adatte e tieni il cane vicino",
   "Cattle may graze the Brischeru alp in summer: Valais law asks for a lead near livestock": "D’estate le mucche possono pascolare all’alpe Brischeru: la legge vallesana chiede il guinzaglio vicino al bestiame",
-  "Mountain paths and forest tracks": "Sentieri di montagna e strade nel bosco",
+  "Mountain paths and forest tracks": "Sentieri di montagna e piste forestali",
   "The Salwald restaurant above Mund": "Il ristorante Salwald sopra Mund",
   "Route map of Up to the Brischeru alp from the Salwald above Mund: its line and its climb, drawn by ORMA": "Mappa del percorso Su all’alpe Brischeru dal Salwald sopra Mund: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded by larch forest, open at the Brischeru alp.": "Per lo più all’ombra del bosco di larici, aperto all’alpe Brischeru.",

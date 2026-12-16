@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-panorama-du-velodrome-la-javie",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 349,
+    "highestPointM": 1104,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 24
+  },
+  "trailhead": {
+    "lat": 44.21521,
+    "lng": 6.275952,
+    "label": "The roadside car park on the D900a by the Bès torrent, before the Clue du Péroué (La Javie), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The last climb to the viewpoint is short but steep: take it slowly with your dog.",
+    "The board warns the walk has little shade and should be avoided in strong heat: go early on summer days and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Panorama du Vélodrome from the Bès valley": "Panorama du Vélodrome dalla valle del Bès",
+    "The roadside car park on the D900a by the Bès torrent, before the Clue du Péroué (La Javie), the published start": "Il parcheggio a bordo strada sulla D900a accanto al torrente Bès, prima della Clue du Péroué (La Javie), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The last climb to the viewpoint is short but steep: take it slowly with your dog.": "L’ultima salita al belvedere è breve ma ripida: affrontala con calma insieme al cane.",
+    "The board warns the walk has little shade and should be avoided in strong heat: go early on summer days and carry plenty of water for your dog.": "Il sito avverte che il percorso è poco ombreggiato e da evitare con il gran caldo: d’estate parti presto e porta molta acqua per il cane."
+  }
+}

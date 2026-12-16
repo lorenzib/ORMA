@@ -31,7 +31,7 @@ describe('the dog tab', () => {
     });
     expect(page.querySelector('h1').textContent).toBe('Pippy');
     expect(page.querySelector('.dg-facts').textContent).toBe('Golden Retriever');
-    expect([...page.querySelectorAll('.dg-links a')].map(a => a.getAttribute('href'))).toEqual(['account.html?dog=d1&next=dog.html', 'account.html']);
+    expect([...page.querySelectorAll('.dg-links a')].map(a => a.getAttribute('href'))).toEqual(['account.html?dog=d1&next=journal.html', 'account.html?next=journal.html']);
     expect(page.querySelector('[data-dog-save]')).toBeNull();
     expect(page.querySelector('.dg-week').textContent).toContain('1 walk · 7.1 km');
     expect(page.querySelector('.dg-walk b').textContent).toBe('Völs to the Völser Weiher');
@@ -58,7 +58,7 @@ describe('the dog tab', () => {
     const openSignup = jest.fn();
     window.DoloPawsAuthUI = { openSignup };
     page.querySelector('[data-dog-save]').click();
-    expect(openSignup).toHaveBeenCalledWith({ next:'dog.html' });
+    expect(openSignup).toHaveBeenCalledWith({ next:'journal.html' });
     delete window.DoloPawsAuthUI;
   });
 

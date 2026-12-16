@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "steinegg-kreuzweg",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 294,
+    "highestPointM": 1289,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.474651,
+    "lng": 11.463979,
+    "label": "Where path 4, the Kreuzweg, leaves the Steinegg road (LS/SP132) above Steinegg, the register’s start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4638105,
+      "lng": 11.448999,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The start is on the Steinegg road (LS/SP132): keep your dog on a short lead along the road and while you cross.",
+    "The last 450 m to the chapel follow the quiet Riedl lane, open to farm traffic: keep your dog close.",
+    "The track passes farmed meadows, where Karneid does not allow dogs: keep your dog on the path.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Stations of the Cross path above Steinegg": "La Via Crucis sopra Collepietra",
+    "Where path 4, the Kreuzweg, leaves the Steinegg road (LS/SP132) above Steinegg, the register’s start": "Il punto in cui il sentiero 4, la Via Crucis, lascia la strada di Collepietra (LS/SP132) sopra il paese, la partenza del catasto",
+    "The start is on the Steinegg road (LS/SP132): keep your dog on a short lead along the road and while you cross.": "La partenza è sulla strada di Collepietra (LS/SP132): tieni il cane al guinzaglio corto lungo la strada e mentre attraversi.",
+    "The last 450 m to the chapel follow the quiet Riedl lane, open to farm traffic: keep your dog close.": "Gli ultimi 450 m fino alla cappella seguono la tranquilla stradina del Riedl, aperta ai mezzi agricoli: tieni il cane vicino.",
+    "The track passes farmed meadows, where Karneid does not allow dogs: keep your dog on the path.": "Il percorso passa accanto a prati coltivati, dove Cornedo non ammette i cani: tieni il cane sul sentiero."
+  }
+}

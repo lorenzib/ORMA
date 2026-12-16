@@ -1,0 +1,15 @@
+// piedmont-celle-rifugio-rocca-sella in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 553 from Celle along through the woods past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to Rifugio Rocca Sella, and back the same way": "il sentiero CAI 553 da Celle nel bosco passando per Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo e Muande Saletta fino al Rifugio Rocca Sella, e ritorno per la stessa via",
+  "CAI path 553 from Celle along through the woods past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to Rifugio Rocca Sella, and back the same way: 11.7 km there and back with 545 m of climb, about 4 h 20.": "Il sentiero CAI 553 da Celle nel bosco passando per Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo e Muande Saletta fino al Rifugio Rocca Sella, e ritorno per la stessa via: 11,7 km andata e ritorno con 545 m di dislivello, circa 4 h 20.",
+  "Start at Celle: 5.8 km and about 256 m up to Rifugio Rocca Sella, then the same way back, about 4 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Celle: 5,8 km e circa 256 m di salita fino al Rifugio Rocca Sella, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Celle, Caprie, where CAI path 553 starts": "Celle, Caprie, dove parte il sentiero CAI 553",
+  "Route map of Rifugio Rocca Sella from Celle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Celle al Rifugio Rocca Sella: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Celle (Caprie), at about 1,001 m. The red and white signs for CAI path 553 start here.": "Parti da Celle (Caprie), a circa 1.001 m. Qui partono i segnavia bianco-rossi del sentiero CAI 553.",
+  "Follow the signs for CAI path 553 past Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo and Muande Saletta to Rifugio Rocca Sella. Come back the same way.": "Segui i segnavia del sentiero CAI 553 passando per Rifugio Rocca Sella, Chiesa di Santa Maria Assunta, Camparnaldo e Muande Saletta fino al Rifugio Rocca Sella. Torna per la stessa via.",
+  "CAI path 553 signs at Celle; Rifugio Rocca Sella; Chiesa di Santa Maria Assunta; Camparnaldo; Muande Saletta; Rifugio Rocca Sella; back the same way.": "Segnavia del sentiero CAI 553 a Celle; Rifugio Rocca Sella; Chiesa di Santa Maria Assunta; Camparnaldo; Muande Saletta; Rifugio Rocca Sella; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

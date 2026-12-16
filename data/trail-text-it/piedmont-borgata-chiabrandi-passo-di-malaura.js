@@ -1,0 +1,17 @@
+// piedmont-borgata-chiabrandi-passo-di-malaura in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path U34 from Borgata Chiabrandi up through the woods past San Sisto and Borgata San Sisto to Passo di Malaura, and back the same way": "il sentiero U34 da Borgata Chiabrandi nel bosco passando per San Sisto e Borgata San Sisto fino al Passo di Malaura, e ritorno per la stessa via",
+  "Waymarked path U34 from Borgata Chiabrandi up through the woods past San Sisto and Borgata San Sisto to Passo di Malaura, and back the same way: 7.2 km there and back with 536 m of climb, about 3 h 45.": "Il sentiero U34 da Borgata Chiabrandi nel bosco passando per San Sisto e Borgata San Sisto fino al Passo di Malaura, e ritorno per la stessa via: 7,2 km andata e ritorno con 536 m di dislivello, circa 3 h 45.",
+  "Start at Borgata Chiabrandi: 3.6 km and about 471 m up to Passo di Malaura, then the same way back, about 3 h 45 in all, measured by ORMA. The top is at about 1,631 m, where snow lies late: a walk for summer and early autumn.": "Parti da Borgata Chiabrandi: 3,6 km e circa 471 m di salita fino al Passo di Malaura, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 1.631 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 37% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Borgata Chiabrandi, Brossasco, where waymarked path U34 starts": "Borgata Chiabrandi, Brossasco, dove parte il sentiero U34",
+  "Route map of Passo di Malaura from Borgata Chiabrandi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Chiabrandi al Passo di Malaura: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Borgata Chiabrandi (Brossasco), at about 1,216 m. The red and white signs for waymarked path U34 start here.": "Parti da Borgata Chiabrandi (Brossasco), a circa 1.216 m. Qui partono i segnavia bianco-rossi del sentiero U34.",
+  "Follow the signs for waymarked path U34 past San Sisto and Borgata San Sisto to Passo di Malaura. Come back the same way.": "Segui i segnavia del sentiero U34 passando per San Sisto e Borgata San Sisto fino al Passo di Malaura. Torna per la stessa via.",
+  "Waymarked path U34 signs at Borgata Chiabrandi; San Sisto; Borgata San Sisto; Passo di Malaura; back the same way.": "Segnavia del sentiero U34 a Borgata Chiabrandi; San Sisto; Borgata San Sisto; Passo di Malaura; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "romagna-299-strabatenza-sentiero-del-partigiano-janosik",
+  "distanceKm": 5.4,
+  "ascentM": 313,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 712
+    },
+    {
+      "km": 0.4,
+      "elev": 691
+    },
+    {
+      "km": 0.8,
+      "elev": 623
+    },
+    {
+      "km": 1.2,
+      "elev": 560
+    },
+    {
+      "km": 1.6,
+      "elev": 584
+    },
+    {
+      "km": 2,
+      "elev": 581
+    },
+    {
+      "km": 2.5,
+      "elev": 655
+    },
+    {
+      "km": 2.8,
+      "elev": 697
+    },
+    {
+      "km": 3.2,
+      "elev": 736
+    },
+    {
+      "km": 3.6,
+      "elev": 674
+    },
+    {
+      "km": 4,
+      "elev": 621
+    },
+    {
+      "km": 4.4,
+      "elev": 673
+    },
+    {
+      "km": 4.8,
+      "elev": 716
+    },
+    {
+      "km": 5.3,
+      "elev": 751
+    },
+    {
+      "km": 5.4,
+      "elev": 712
+    }
+  ]
+}

@@ -57,7 +57,7 @@
       td2.classList.toggle('app-trail-photo', view === 'photo');
       buttons.photo.setAttribute('aria-pressed', String(view === 'photo'));
       buttons.map.setAttribute('aria-pressed', String(view === 'map'));
-      if(view === 'map') redrawMap();
+      if(view === 'map'){ redrawMap(); if(typeof fitFacts === 'function') fitFacts(); }
     }
 
     // A trail without a photo is just the map: no switch, no corner picture.
@@ -72,8 +72,30 @@
       photo.addEventListener('load', syncPhoto);
       new MutationObserver(syncPhoto).observe(photo, { attributes:true, attributeFilter:['src', 'hidden'] });
     }
+    // The four facts stay on the first screen: the map gives up the height
+    // the name, the score and the facts need (app-shell.css clamps it). The
+    // text is measured again whenever it changes: a long name, a season
+    // strip or a dog tag each take a line.
+    const facts = document.getElementById('trailFacts');
+    const copy = hero.querySelector('.td2-hero-copy') || hero;
+    let lastCopy = 0;
+    function fitFacts(){
+      if(!facts || td2.classList.contains('app-trail-photo')) return;
+      const mapRect = mapBox.getBoundingClientRect();
+      const factsRect = facts.getBoundingClientRect();
+      if(!mapRect.height || !factsRect.height) return;
+      const need = Math.round(factsRect.bottom - mapRect.bottom) + 10;
+      if(need < 80 || Math.abs(need - lastCopy) < 2) return;
+      lastCopy = need;
+      td2.style.setProperty('--app-trail-copy', need + 'px');
+      redrawMap();
+    }
+    if(window.ResizeObserver) new ResizeObserver(fitFacts).observe(copy);
+    window.addEventListener('load', fitFacts, { once:true });
+
     show('map');
     syncPhoto();
+    fitFacts();
     redrawMap();
     window.addEventListener('load', redrawMap, { once:true });
   }

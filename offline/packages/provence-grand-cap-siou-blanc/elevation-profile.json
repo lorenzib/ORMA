@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-grand-cap-siou-blanc",
+  "distanceKm": 7.8,
+  "ascentM": 205,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 649
+    },
+    {
+      "km": 0.6,
+      "elev": 693
+    },
+    {
+      "km": 1.2,
+      "elev": 760
+    },
+    {
+      "km": 1.5,
+      "elev": 775
+    },
+    {
+      "km": 1.8,
+      "elev": 757
+    },
+    {
+      "km": 2.4,
+      "elev": 706
+    },
+    {
+      "km": 3,
+      "elev": 683
+    },
+    {
+      "km": 3.6,
+      "elev": 656
+    },
+    {
+      "km": 4.2,
+      "elev": 659
+    },
+    {
+      "km": 4.8,
+      "elev": 642
+    },
+    {
+      "km": 5.2,
+      "elev": 614
+    },
+    {
+      "km": 5.8,
+      "elev": 614
+    },
+    {
+      "km": 6.4,
+      "elev": 601
+    },
+    {
+      "km": 6.8,
+      "elev": 591
+    },
+    {
+      "km": 7,
+      "elev": 602
+    },
+    {
+      "km": 7.6,
+      "elev": 640
+    },
+    {
+      "km": 7.8,
+      "elev": 649
+    }
+  ]
+}

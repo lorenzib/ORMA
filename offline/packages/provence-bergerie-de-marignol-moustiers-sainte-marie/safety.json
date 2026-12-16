@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bergerie-de-marignol-moustiers-sainte-marie",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.1,
+    "ascentM": 386,
+    "highestPointM": 1326,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 43.87377,
+    "lng": 6.232408,
+    "label": "The Collet de Naverre on the road to Vénascle (Moustiers-Sainte-Marie), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "About 3.3 km at the end follows the Chemin de Vénascle, a quiet tarmac road: keep your dog on a short lead there and watch for cars.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bergerie de Marignol loop from the Collet de Naverre": "Anello della Bergerie de Marignol dal Collet de Naverre",
+    "The Collet de Naverre on the road to Vénascle (Moustiers-Sainte-Marie), the published start": "Il Collet de Naverre sulla strada per Vénascle (Moustiers-Sainte-Marie), la partenza ufficiale",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "About 3.3 km at the end follows the Chemin de Vénascle, a quiet tarmac road: keep your dog on a short lead there and watch for cars.": "Circa 3,3 km alla fine seguono il Chemin de Vénascle, una strada asfaltata tranquilla: lì tieni il cane al guinzaglio corto e fai attenzione alle auto.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

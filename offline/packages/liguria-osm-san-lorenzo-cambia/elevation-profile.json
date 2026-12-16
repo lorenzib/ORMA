@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-san-lorenzo-cambia",
+  "distanceKm": 7.3,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 347
+    },
+    {
+      "km": 0.6,
+      "elev": 310
+    },
+    {
+      "km": 1.1,
+      "elev": 254
+    },
+    {
+      "km": 1.7,
+      "elev": 220
+    },
+    {
+      "km": 2.2,
+      "elev": 275
+    },
+    {
+      "km": 2.8,
+      "elev": 227
+    },
+    {
+      "km": 3.4,
+      "elev": 199
+    },
+    {
+      "km": 3.8,
+      "elev": 207
+    },
+    {
+      "km": 3.9,
+      "elev": 198
+    },
+    {
+      "km": 4.4,
+      "elev": 208
+    },
+    {
+      "km": 4.9,
+      "elev": 249
+    },
+    {
+      "km": 5.6,
+      "elev": 228
+    },
+    {
+      "km": 6,
+      "elev": 236
+    },
+    {
+      "km": 6.6,
+      "elev": 292
+    },
+    {
+      "km": 7.2,
+      "elev": 334
+    },
+    {
+      "km": 7.3,
+      "elev": 347
+    }
+  ]
+}

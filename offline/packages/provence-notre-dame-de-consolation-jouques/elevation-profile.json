@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-notre-dame-de-consolation-jouques",
+  "distanceKm": 10,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 268
+    },
+    {
+      "km": 0.8,
+      "elev": 332
+    },
+    {
+      "km": 1.5,
+      "elev": 302
+    },
+    {
+      "km": 2.3,
+      "elev": 280
+    },
+    {
+      "km": 3,
+      "elev": 321
+    },
+    {
+      "km": 3.8,
+      "elev": 339
+    },
+    {
+      "km": 4.6,
+      "elev": 360
+    },
+    {
+      "km": 5.1,
+      "elev": 361
+    },
+    {
+      "km": 5.3,
+      "elev": 359
+    },
+    {
+      "km": 6.1,
+      "elev": 349
+    },
+    {
+      "km": 6.8,
+      "elev": 312
+    },
+    {
+      "km": 7.6,
+      "elev": 285
+    },
+    {
+      "km": 8.3,
+      "elev": 306
+    },
+    {
+      "km": 9.1,
+      "elev": 326
+    },
+    {
+      "km": 9.9,
+      "elev": 273
+    },
+    {
+      "km": 10,
+      "elev": 268
+    }
+  ]
+}

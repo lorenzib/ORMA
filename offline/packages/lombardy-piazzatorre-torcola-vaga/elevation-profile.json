@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piazzatorre-torcola-vaga",
+  "distanceKm": 6.5,
+  "ascentM": 590,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1120
+    },
+    {
+      "km": 0.5,
+      "elev": 1234
+    },
+    {
+      "km": 1,
+      "elev": 1294
+    },
+    {
+      "km": 1.5,
+      "elev": 1373
+    },
+    {
+      "km": 2,
+      "elev": 1436
+    },
+    {
+      "km": 2.5,
+      "elev": 1526
+    },
+    {
+      "km": 3,
+      "elev": 1639
+    },
+    {
+      "km": 3.2,
+      "elev": 1709
+    },
+    {
+      "km": 3.4,
+      "elev": 1671
+    },
+    {
+      "km": 3.9,
+      "elev": 1555
+    },
+    {
+      "km": 4.4,
+      "elev": 1455
+    },
+    {
+      "km": 4.9,
+      "elev": 1397
+    },
+    {
+      "km": 5.4,
+      "elev": 1318
+    },
+    {
+      "km": 5.8,
+      "elev": 1258
+    },
+    {
+      "km": 6.3,
+      "elev": 1155
+    },
+    {
+      "km": 6.5,
+      "elev": 1120
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-campelle-sentiero-dell-acqua",
+  "distanceKm": 3.9,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1375
+    },
+    {
+      "km": 0.3,
+      "elev": 1367
+    },
+    {
+      "km": 0.6,
+      "elev": 1390
+    },
+    {
+      "km": 0.9,
+      "elev": 1415
+    },
+    {
+      "km": 1.2,
+      "elev": 1434
+    },
+    {
+      "km": 1.5,
+      "elev": 1471
+    },
+    {
+      "km": 1.8,
+      "elev": 1457
+    },
+    {
+      "km": 2,
+      "elev": 1493
+    },
+    {
+      "km": 2.3,
+      "elev": 1448
+    },
+    {
+      "km": 2.6,
+      "elev": 1440
+    },
+    {
+      "km": 2.9,
+      "elev": 1427
+    },
+    {
+      "km": 3.2,
+      "elev": 1395
+    },
+    {
+      "km": 3.5,
+      "elev": 1389
+    },
+    {
+      "km": 3.8,
+      "elev": 1375
+    },
+    {
+      "km": 3.9,
+      "elev": 1375
+    }
+  ]
+}

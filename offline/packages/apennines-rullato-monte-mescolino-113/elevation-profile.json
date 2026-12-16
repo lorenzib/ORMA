@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rullato-monte-mescolino-113",
+  "distanceKm": 15.3,
+  "ascentM": 516,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 697
+    },
+    {
+      "km": 1.2,
+      "elev": 742
+    },
+    {
+      "km": 2.3,
+      "elev": 777
+    },
+    {
+      "km": 3.5,
+      "elev": 790
+    },
+    {
+      "km": 4.6,
+      "elev": 787
+    },
+    {
+      "km": 5.8,
+      "elev": 825
+    },
+    {
+      "km": 7,
+      "elev": 892
+    },
+    {
+      "km": 7.6,
+      "elev": 948
+    },
+    {
+      "km": 7.9,
+      "elev": 934
+    },
+    {
+      "km": 9.1,
+      "elev": 829
+    },
+    {
+      "km": 10.3,
+      "elev": 790
+    },
+    {
+      "km": 11.4,
+      "elev": 826
+    },
+    {
+      "km": 12.6,
+      "elev": 793
+    },
+    {
+      "km": 13.7,
+      "elev": 784
+    },
+    {
+      "km": 14.9,
+      "elev": 714
+    },
+    {
+      "km": 15.3,
+      "elev": 697
+    }
+  ]
+}

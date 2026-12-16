@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-peyret-cio-della-vaccia",
+  "distanceKm": 7.2,
+  "ascentM": 314,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1030
+    },
+    {
+      "km": 0.6,
+      "elev": 1017
+    },
+    {
+      "km": 1.1,
+      "elev": 951
+    },
+    {
+      "km": 1.7,
+      "elev": 941
+    },
+    {
+      "km": 2.2,
+      "elev": 911
+    },
+    {
+      "km": 2.8,
+      "elev": 967
+    },
+    {
+      "km": 3.3,
+      "elev": 1002
+    },
+    {
+      "km": 3.6,
+      "elev": 1037
+    },
+    {
+      "km": 3.8,
+      "elev": 1012
+    },
+    {
+      "km": 4.3,
+      "elev": 958
+    },
+    {
+      "km": 4.9,
+      "elev": 937
+    },
+    {
+      "km": 5,
+      "elev": 911
+    },
+    {
+      "km": 5.4,
+      "elev": 915
+    },
+    {
+      "km": 6,
+      "elev": 920
+    },
+    {
+      "km": 6.5,
+      "elev": 1006
+    },
+    {
+      "km": 7.1,
+      "elev": 1012
+    },
+    {
+      "km": 7.2,
+      "elev": 1030
+    }
+  ]
+}

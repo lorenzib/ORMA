@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pine-giro-del-ceramont",
+  "distanceKm": 8,
+  "ascentM": 216,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1211
+    },
+    {
+      "km": 0.6,
+      "elev": 1180
+    },
+    {
+      "km": 1.2,
+      "elev": 1207
+    },
+    {
+      "km": 1.9,
+      "elev": 1165
+    },
+    {
+      "km": 2.5,
+      "elev": 1156
+    },
+    {
+      "km": 3.1,
+      "elev": 1121
+    },
+    {
+      "km": 3.7,
+      "elev": 1046
+    },
+    {
+      "km": 4.2,
+      "elev": 969
+    },
+    {
+      "km": 4.3,
+      "elev": 1030
+    },
+    {
+      "km": 4.9,
+      "elev": 1064
+    },
+    {
+      "km": 5.5,
+      "elev": 1144
+    },
+    {
+      "km": 6.1,
+      "elev": 1194
+    },
+    {
+      "km": 6.7,
+      "elev": 1268
+    },
+    {
+      "km": 7.3,
+      "elev": 1233
+    },
+    {
+      "km": 7.9,
+      "elev": 1208
+    },
+    {
+      "km": 8,
+      "elev": 1211
+    }
+  ]
+}

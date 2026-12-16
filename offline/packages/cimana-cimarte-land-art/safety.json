@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cimana-cimarte-land-art",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.6,
+    "ascentM": 34,
+    "highestPointM": 1217,
+    "expectedDuration": "30 min",
+    "difficulty": "Easy",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.950314,
+    "lng": 11.04546,
+    "label": "Malga Cimana dei Presani, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9502275,
+      "lng": 11.0447418,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The forest road is open to farm and forestry vehicles going to the pastures: keep your dog close if one comes.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "CimArte land art in the Cimana woods": "CimArte Land Art nei boschi di Cimana",
+    "Malga Cimana dei Presani, the published start": "Malga Cimana dei Presani, la partenza ufficiale",
+    "The forest road is open to farm and forestry vehicles going to the pastures: keep your dog close if one comes.": "La strada forestale è percorsa dai mezzi agricoli e forestali diretti ai pascoli: se ne arriva uno tieni il cane vicino."
+  }
+}

@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi",
   "Schia is a small ski area: in the snow season keep off the slopes by the start": "Schia è un piccolo comprensorio sciistico: nella stagione della neve stai lontano dalle piste vicino alla partenza",
-  "Forest tracks and paths": "Carrarecce e sentieri nel bosco",
+  "Forest tracks and paths": "Piste forestali e sentieri",
   "Schia below Monte Caio (Tizzano Val Parma), where path 730 starts": "Schia sotto il Monte Caio (Tizzano Val Parma), dove parte il sentiero 730",
   "Route map of From Schia along path 730 over the Monte Caio slopes to Monte Nocellara: its line and its climb, drawn by ORMA": "Mappa del percorso Da Schia al Monte Nocellara sulle pendici del Monte Caio, sentiero 730: il tracciato e la salita, disegnati da ORMA",
   "Half in beech woods, half in clearings.": "Metà nelle faggete, metà nelle radure.",

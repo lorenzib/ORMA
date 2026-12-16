@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-comenduno-ganda",
+  "distanceKm": 7.9,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 379
+    },
+    {
+      "km": 0.6,
+      "elev": 494
+    },
+    {
+      "km": 1.2,
+      "elev": 590
+    },
+    {
+      "km": 1.8,
+      "elev": 631
+    },
+    {
+      "km": 2.4,
+      "elev": 759
+    },
+    {
+      "km": 3,
+      "elev": 883
+    },
+    {
+      "km": 3.6,
+      "elev": 935
+    },
+    {
+      "km": 4,
+      "elev": 962
+    },
+    {
+      "km": 4.2,
+      "elev": 947
+    },
+    {
+      "km": 4.8,
+      "elev": 878
+    },
+    {
+      "km": 5.5,
+      "elev": 780
+    },
+    {
+      "km": 6,
+      "elev": 631
+    },
+    {
+      "km": 6.7,
+      "elev": 591
+    },
+    {
+      "km": 7.2,
+      "elev": 515
+    },
+    {
+      "km": 7.9,
+      "elev": 391
+    }
+  ]
+}

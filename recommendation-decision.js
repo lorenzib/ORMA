@@ -254,7 +254,10 @@
     ['trail.descent.', () => tx('Way down')],
     ['trail.terrain.', () => tx('Steepness')],
     ['trail.exposure.', () => tx('Drops')],
-    ['trail.surface-hazards.', () => tx('Underfoot')],
+    // Not "Underfoot" or "Ground": the factor counts every recorded caution
+    // on the walk (an icy lane, a road stretch, a pond to keep off), 4 points
+    // each and 10 at most, so the name says what it is (14 Dec 2026).
+    ['trail.surface-hazards.', () => tx('Cautions on the way')],
     ['trail.water.', () => tx('Water')],
     ['trail.heat.', () => tx('Heat')],
     ['trail.shade.', () => tx('Shade')],
@@ -540,8 +543,11 @@
     const factorRows = breakdownFactors
       .map((entry, index) => {
         const source = allFactors.find(factor => factor.code === entry.code) || entry;
+        // count: how many recorded cautions one factor stands for, so the
+        // trail page can say they are counted together.
+        const count = source.vars && Number.isFinite(source.vars.count) ? source.vars.count : null;
         return { topic:rowTopic(entry.code), detail:rowDetail(entry, source), code:entry.code,
-          impact:entry.impact, points:rowPoints(entry), index, ...rowStatus(entry) };
+          impact:entry.impact, points:rowPoints(entry), index, ...(count ? { count } : {}), ...rowStatus(entry) };
       })
       .sort((a, b) => toneOrder[a.tone] - toneOrder[b.tone]
         || (a.tone === 'cost' ? a.impact - b.impact : 0) || a.index - b.index)
@@ -605,6 +611,8 @@
       // positive impact alongside the costs reads as a bonus. It closes the
       // list as a note instead, explaining why the total stops where it does.
       breakdownNote:floorEntry ? cardMessage(floorEntry, translate, tr, extra, 'trail') : null,
+      // What the floor added back, so the trail page's sum reaches the score.
+      floorPoints:floorEntry && Number.isFinite(floorEntry.impact) ? floorEntry.impact : 0,
       unknowns:unknowns.slice(0, 5),
       trailUnknowns:trailUnknowns.slice(0, 5),
       // For the homepage card's check lines (see CARD_SENTENCES).

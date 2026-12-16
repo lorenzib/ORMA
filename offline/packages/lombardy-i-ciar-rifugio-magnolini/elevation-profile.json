@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-i-ciar-rifugio-magnolini",
+  "distanceKm": 9.4,
+  "ascentM": 746,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 874
+    },
+    {
+      "km": 0.1,
+      "elev": 863
+    },
+    {
+      "km": 0.8,
+      "elev": 953
+    },
+    {
+      "km": 1.4,
+      "elev": 1090
+    },
+    {
+      "km": 2.1,
+      "elev": 1263
+    },
+    {
+      "km": 2.9,
+      "elev": 1378
+    },
+    {
+      "km": 3.6,
+      "elev": 1517
+    },
+    {
+      "km": 4.3,
+      "elev": 1598
+    },
+    {
+      "km": 4.4,
+      "elev": 1610
+    },
+    {
+      "km": 4.9,
+      "elev": 1610
+    },
+    {
+      "km": 5.6,
+      "elev": 1545
+    },
+    {
+      "km": 6.3,
+      "elev": 1407
+    },
+    {
+      "km": 7,
+      "elev": 1329
+    },
+    {
+      "km": 7.7,
+      "elev": 1160
+    },
+    {
+      "km": 8.4,
+      "elev": 968
+    },
+    {
+      "km": 9.1,
+      "elev": 873
+    },
+    {
+      "km": 9.4,
+      "elev": 874
+    }
+  ]
+}
