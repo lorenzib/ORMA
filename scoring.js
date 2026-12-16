@@ -205,13 +205,19 @@ function effectiveOverrides(profile, adjustOverride){
   if(puppy || verySenior) distance *= 0.5;
   else if(senior) distance *= 0.75;
   if(conds.includes('cardiac')) distance *= 0.6;
-  if(conds.includes('joints') || conds.includes('back')) distance *= 0.75;
+  // Every orthopedic dog walks a shorter day, as the engine's own rule says:
+  // joints, back, recovering from injury, and back-risk breeds (owner,
+  // 16 Dec 2026: "recovering" and the breeds had lost this cut here).
+  if(orthopedic) distance *= 0.75;
   if(conds.includes('overweight')) distance *= 0.75;
   if(kg != null && kg < 5) distance *= 0.8;
   distance = Math.max(2, Math.round(distance * 10) / 10);
 
+  // A declared low heat tolerance counts too (owner, 16 Dec 2026): the engine
+  // reads it, and this override used to switch it back off.
+  const lowHeatTolerance = !!(profile.behaviour && profile.behaviour.heatTolerance === 'low');
   const heatSensitive = !!(traits.heatSensitive || conds.includes('heat')
-    || conds.includes('cardiac') || conds.includes('overweight'));
+    || conds.includes('cardiac') || conds.includes('overweight') || lowHeatTolerance);
   const fragile = orthopedic || senior;
 
   return {

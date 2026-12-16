@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-montaud-le-coing",
+  "distanceKm": 4,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 744
+    },
+    {
+      "km": 0.3,
+      "elev": 731
+    },
+    {
+      "km": 0.4,
+      "elev": 727
+    },
+    {
+      "km": 0.6,
+      "elev": 754
+    },
+    {
+      "km": 0.9,
+      "elev": 793
+    },
+    {
+      "km": 1.2,
+      "elev": 847
+    },
+    {
+      "km": 1.6,
+      "elev": 894
+    },
+    {
+      "km": 1.8,
+      "elev": 907
+    },
+    {
+      "km": 2,
+      "elev": 914
+    },
+    {
+      "km": 2.1,
+      "elev": 906
+    },
+    {
+      "km": 2.4,
+      "elev": 897
+    },
+    {
+      "km": 2.8,
+      "elev": 847
+    },
+    {
+      "km": 3,
+      "elev": 801
+    },
+    {
+      "km": 3.3,
+      "elev": 758
+    },
+    {
+      "km": 3.6,
+      "elev": 728
+    },
+    {
+      "km": 3.9,
+      "elev": 744
+    },
+    {
+      "km": 4,
+      "elev": 744
+    }
+  ]
+}

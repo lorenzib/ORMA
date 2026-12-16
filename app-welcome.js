@@ -27,6 +27,17 @@
     { v:'senior', key:'hp.df.senior', text:'Senior', subKey:'hp.df.seniorSub', sub:'9 and up', band:'9-10' },
   ];
 
+  // The optional health line, as on the homepage (owner, 16 Dec 2026): the
+  // same six boxes, codes and words as homepage-dog-first.js.
+  const CONDITIONS = [
+    { v:'joints', key:'hp.df.cond.joints', text:'Joints or back' },
+    { v:'recovering', key:'hp.df.cond.recovering', text:'Recovering from injury' },
+    { v:'cardiac', key:'hp.df.cond.cardiac', text:'Heart condition' },
+    { v:'overweight', key:'hp.df.cond.overweight', text:'Overweight' },
+    { v:'heat', key:'hp.df.cond.heat', text:'Struggles in heat, flat-nosed' },
+    { v:'vision', key:'hp.df.cond.vision', text:'Poor sight or hearing' },
+  ];
+
   function tx(text, vars){
     const i18n = window.DoloPawsI18n;
     if(i18n && typeof i18n.phrase === 'function') return i18n.phrase(text, vars);
@@ -58,6 +69,33 @@
   let size = 'medium';
   let age = 'adult';
   let dogName = '';
+  let conditions = [];
+  let healthOpen = false;
+
+  function effectLines(){
+    const has = code => conditions.includes(code);
+    const out = [];
+    if(has('joints') || has('recovering')) out.push(label('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    else if(has('cardiac') || has('overweight')) out.push(label('hp.df.fx.heart', 'Shorter walks with less climb.'));
+    if(has('heat') || has('cardiac') || has('overweight')) out.push(label('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
+    if(has('vision')) out.push(label('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
+    return out;
+  }
+  function healthBlock(){
+    const lines = effectLines();
+    return `<div class="app-welcome-health${healthOpen ? ' is-open' : ''}">` +
+      `<button type="button" class="app-welcome-health-head" data-go="health" aria-expanded="${healthOpen}"><span><b>${esc(label('hp.df.healthQ', 'Anything we should go easy on?'))}</b>` +
+      `<small>${esc(healthOpen ? label('hp.df.healthOpenSub', 'Tick what applies. Each one changes the scores.') : label('hp.df.healthSub', 'Optional: joints, heart, heat\u2026'))}</small></span><i aria-hidden="true">${healthOpen ? '\u2013' : '+'}</i></button>` +
+      (healthOpen
+        ? '<div class="app-welcome-conds">' + CONDITIONS.map(option => `<button type="button" class="app-welcome-cond${conditions.includes(option.v) ? ' is-on' : ''}" data-cond="${option.v}" aria-pressed="${conditions.includes(option.v)}">${esc(label(option.key, option.text))}</button>`).join('') + '</div>' +
+          (lines.length ? `<p class="app-welcome-effect" aria-live="polite">${esc(lines.join(' '))}</p>` : '')
+        : '') +
+      '</div>';
+  }
+  function paintHealth(){
+    const block = root && root.querySelector('.app-welcome-health');
+    if(block) block.outerHTML = healthBlock();
+  }
 
   // Each line has a named and an unnamed version (Italian: "di Teo" but
   // "del tuo cane"); the keys are the homepage's.
@@ -110,6 +148,7 @@
         chips('Size', SIZES, size) +
         `<p class="app-welcome-q" id="appWelcomeAgeQ">${esc(line('hp.df.ageQ', 'And {name}\u2019s age?', 'And your dog\u2019s age?'))}</p>` +
         chips('Age', AGES, age) +
+        healthBlock() +
       '</div>' +
       '<div class="app-welcome-foot">' +
         `<button type="button" class="app-welcome-btn is-main" data-go="save">${esc(line('hp.df.show', 'Show {name}\u2019s walks', 'Show your dog\u2019s walks'))}</button>` +
@@ -129,10 +168,10 @@
       fitness: age === 'senior' ? 'low' : 'moderate',
       dob: null, ageBand,
       weightBand: sizeBand,
-      conditions: [],
+      conditions: conditions.slice(),
       healthNotes: '',
-      jointIssues: false,
-      heatIssues: false,
+      jointIssues: conditions.includes('joints'),
+      heatIssues: conditions.includes('heat'),
       behaviour: {},
       steepnessLimit: null,
     };
@@ -155,9 +194,17 @@
     if(sizeChip){ size = sizeChip.dataset.size; pickChip(sizeChip, 'size'); return; }
     const ageChip = event.target.closest('[data-age]');
     if(ageChip){ age = ageChip.dataset.age; pickChip(ageChip, 'age'); return; }
+    const cond = event.target.closest('[data-cond]');
+    if(cond){
+      const code = cond.dataset.cond;
+      conditions = conditions.includes(code) ? conditions.filter(item => item !== code) : conditions.concat(code);
+      paintHealth();
+      return;
+    }
     const go = event.target.closest('[data-go]');
     if(!go) return;
     const action = go.dataset.go;
+    if(action === 'health'){ healthOpen = !healthOpen; paintHealth(); return; }
     if(action === 'dog'){ event.preventDefault(); dog(); }
     else if(action === 'back') first();
     else if(action === 'save') saveDog();

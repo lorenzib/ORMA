@@ -112,7 +112,9 @@ describe('add-dog wizard persistence', () => {
     }));
   });
 
-  test('PROFILE-02 behaviour answers reach the saved profile', async () => {
+  // The Behaviour step is gone (owner, 16 Dec 2026): its questions moved no
+  // score. A dog that already has answers keeps them through an edit.
+  test('the form has four steps and no behaviour questions', () => {
     const auth = {
       currentUser:{ uid:'owner-1' }, addDogProfile:jest.fn(async () => true),
       setDogProfile:jest.fn(async () => true),
@@ -125,18 +127,10 @@ describe('add-dog wizard persistence', () => {
     change('dwBreed', 'Border Collie');
     document.querySelector('[data-key="fitness"][data-value="moderate"]').click();
     document.getElementById('dwNextBtn').click();
+    expect(document.querySelector('input[name="dwCond"]')).not.toBeNull();
     document.getElementById('dwNextBtn').click();
-
-    change('dwB_recall', 'variable');
-    change('dwB_preyDrive', 'high');
-    change('dwB_preferredDurationMin', '90');
-    advanceToSaveStep();
-    document.getElementById('dwNextBtn').click();
-    await flushSave();
-
-    expect(auth.addDogProfile).toHaveBeenCalledWith(expect.objectContaining({
-      behaviour:{ recall:'variable', preyDrive:'high', preferredDurationMin:90 },
-    }));
+    expect(document.getElementById('dwB_recall')).toBeNull();
+    expect(document.getElementById('dwB_preferredDurationMin')).toBeNull();
   });
 
   test('an unanswered behaviour question is left out rather than defaulted', async () => {

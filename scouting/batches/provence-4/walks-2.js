@@ -45,7 +45,7 @@ module.exports = [
     terrainDesc: 'A walk on the sunny lower slopes of the Plateau de Caussols, beside the Route Napoléon: the GR4 and wide dirt tracks climb through the Bois de la Marbrière and over a stone bridge in the Vallon de Rioucougourde. From the 895 m high point, with a ruin and a survey marker, a quieter path runs down the ridge above the Vallon des Bouillides, with wide views over the Siagne basin and Grasse.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'Keep your dog on a lead to cross the Route Napoléon at the start and on the short tarmac road back to the car park. In autumn keep your dog close and on the waymarked paths in the Bois de la Marbrière, where there are hunting posts.',
-    tips: 'Start at the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse: 6 km with 360 m of climb, 3 h 30 as the Département lists. The Département gives it for the whole year. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the Aire du Chêne de l’Empereur (550 m) on the Route Napoléon (D6085) above Grasse: 6 km with 360 m of climb, 3 h 30 as the Département lists. The Département gives it for the whole year.',
     desc: 'A loop from the Route Napoléon above Grasse up through the Bois de la Marbrière to an 895 m viewpoint over the Siagne basin, back down a ridge path: 6 km, 3 h 30 as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°40 «Tour de la Marbrière»: route, figures and signposts',
@@ -62,7 +62,7 @@ module.exports = [
     it: {
       gloss: 'un anello dall’Aire du Chêne de l’Empereur sulla Route Napoléon sopra Grasse, su per il GR4 e piste forestali fino a un punto alto di 895 m, giù per un sentiero di cresta e ritorno sulla pista DFCI del GR51',
       desc: 'Un anello dalla Route Napoléon sopra Grasse, su attraverso il Bois de la Marbrière fino a un belvedere a 895 m sul bacino della Siagne, ritorno giù per un sentiero di cresta: 6 km, 3 h 30 come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dall’Aire du Chêne de l’Empereur (550 m) sulla Route Napoléon (D6085) sopra Grasse: 6 km con 360 m di dislivello, 3 h 30 come indica il Département. Il Département lo indica per tutto l’anno. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dall’Aire du Chêne de l’Empereur (550 m) sulla Route Napoléon (D6085) sopra Grasse: 6 km con 360 m di dislivello, 3 h 30 come indica il Département. Il Département lo indica per tutto l’anno.',
       terrainType: 'Piste forestali e sentieri sassosi',
       shadeDesc: 'In parte all’ombra: poco più di metà del percorso passa sotto gli alberi.',
       terrainDesc: 'Un giro sulle pendici soleggiate dell’altopiano di Caussols, accanto alla Route Napoléon: il GR4 e larghe piste sterrate salgono nel Bois de la Marbrière e superano su un ponte di pietra il Vallon de Rioucougourde. Dal punto alto di 895 m, con un rudere e un cippo topografico, un sentiero più tranquillo scende lungo la cresta sopra il Vallon des Bouillides, con ampie viste sul bacino della Siagne e su Grasse.',
@@ -294,7 +294,7 @@ module.exports = [
     terrainDesc: 'Wide DFCI forest tracks and woodland paths in the Mandelieu communal forest, in the Tanneron massif known for its mimosa. The Sentier du Grand Duc looks out over the Bay of Cannes, the Îles de Lérins and the Siagne plain, then goes down among cork oaks spared by past fires.',
     waterDesc: 'No water point is given by the Département on this walk. Bring water and a bowl for your dog.',
     dogNotes: 'Keep your dog on a lead to cross the D92 at the start. The rest of the walk is on forest tracks and paths with no roads; keep your dog close when you meet other walkers.',
-    tips: 'Start at the Grand Duc car park on the D92, 4 km from the centre of Mandelieu-la-Napoule towards Tanneron (A8 exit Mandelieu-centre): 6 km with 220 m of climb, 2 h as the Département lists. The Département gives it for the whole year; the mimosa flowers from January to March. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the Grand Duc car park on the D92, 4 km from the centre of Mandelieu-la-Napoule towards Tanneron (A8 exit Mandelieu-centre): 6 km with 220 m of climb, 2 h as the Département lists. The Département gives it for the whole year; the mimosa flowers from January to March.',
     desc: 'A loop from the Tanneron road above Mandelieu-la-Napoule down the Sentier du Grand Duc among cork oaks, with views over the Bay of Cannes and the Îles de Lérins: 6 km, 2 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°52 «Circuit du Grand Duc»: route, figures and signposts',
@@ -314,7 +314,7 @@ module.exports = [
     it: {
       gloss: 'un anello dal parcheggio del Grand Duc sulla strada di Tanneron sopra Mandelieu-la-Napoule lungo la pista DFCI di Barbossi e giù per il Sentier du Grand Duc tra le querce da sughero, ritorno in salita su piste forestali e sul Sentier des Chênes-Lièges',
       desc: 'Un anello dalla strada di Tanneron sopra Mandelieu-la-Napoule giù per il Sentier du Grand Duc tra le querce da sughero, con viste sulla baia di Cannes e sulle Îles de Lérins: 6 km, 2 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio del Grand Duc sulla D92, a 4 km dal centro di Mandelieu-la-Napoule in direzione di Tanneron (A8 uscita Mandelieu-centre): 6 km con 220 m di dislivello, 2 h come indica il Département. Il Département lo indica per tutto l’anno; la mimosa fiorisce da gennaio a marzo. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dal parcheggio del Grand Duc sulla D92, a 4 km dal centro di Mandelieu-la-Napoule in direzione di Tanneron (A8 uscita Mandelieu-centre): 6 km con 220 m di dislivello, 2 h come indica il Département. Il Département lo indica per tutto l’anno; la mimosa fiorisce da gennaio a marzo.',
       terrainType: 'Piste forestali e sentieri nel bosco',
       shadeDesc: 'All’ombra quasi per tutto il percorso, sotto querce da sughero e bosco.',
       terrainDesc: 'Larghe piste forestali DFCI e sentieri nel bosco nella foresta comunale di Mandelieu, nel massiccio del Tanneron noto per la mimosa. Il Sentier du Grand Duc guarda sulla baia di Cannes, sulle Îles de Lérins e sulla piana della Siagne, poi scende tra querce da sughero risparmiate dagli incendi del passato.',

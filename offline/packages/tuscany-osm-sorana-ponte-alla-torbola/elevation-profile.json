@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-sorana-ponte-alla-torbola",
+  "distanceKm": 14.1,
+  "ascentM": 745,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 400
+    },
+    {
+      "km": 1.1,
+      "elev": 487
+    },
+    {
+      "km": 2.1,
+      "elev": 581
+    },
+    {
+      "km": 3.2,
+      "elev": 796
+    },
+    {
+      "km": 4.3,
+      "elev": 850
+    },
+    {
+      "km": 5.4,
+      "elev": 750
+    },
+    {
+      "km": 6.2,
+      "elev": 671
+    },
+    {
+      "km": 7.3,
+      "elev": 632
+    },
+    {
+      "km": 8.4,
+      "elev": 739
+    },
+    {
+      "km": 9.5,
+      "elev": 855
+    },
+    {
+      "km": 9.7,
+      "elev": 878
+    },
+    {
+      "km": 10.5,
+      "elev": 837
+    },
+    {
+      "km": 11.6,
+      "elev": 627
+    },
+    {
+      "km": 12.7,
+      "elev": 519
+    },
+    {
+      "km": 13.7,
+      "elev": 422
+    },
+    {
+      "km": 14.1,
+      "elev": 400
+    }
+  ]
+}

@@ -61,7 +61,7 @@ module.exports = [
     terrainDesc: 'The walk shows three sides of Lieuche: a cool, shady north-facing forest, a Mediterranean slope of downy oaks and Scots pines, and a farmland descent between cultivation terraces and small valleys of grey marl. Lieuche sits on a sunny shelf in a wooded mountain cirque, looking across to the gorges du Cians, the red earth of the Cluots and the village of Rigaud.',
     waterDesc: NO_WATER,
     dogNotes: 'The way down goes through the hamlet of Clot de Marre and back into Lieuche: keep your dog close and on a lead there.',
-    tips: 'Start on the village square of Lieuche (880 m): about 9.3 km measured with 360 m of climb, 3 h as the Département lists. The Département advises April to November. In the church on the square is a 1499 Annunciation by Louis Bréa. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start on the village square of Lieuche (880 m): about 9.3 km measured with 360 m of climb, 3 h as the Département lists. The Département advises April to November. In the church on the square is a 1499 Annunciation by Louis Bréa.',
     desc: 'A loop from Lieuche on the old way to Thiéry, up through pines to the Baisse du Grand Palier and back along a corniche above the wild Vallon de l’Arsilane and down past Clot de Marre: 9.3 km as measured on the waymarked route, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Circuit du Grand Palier»: route, figures and signposts',
@@ -74,7 +74,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Lieuche sulla vecchia via verso Thiéry fino alla Baisse du Grand Palier, lungo un sentiero a mezza costa sopra il Vallon de l’Arsilane e ritorno su una pista oltre la frazione di Clot de Marre',
       desc: 'Un anello da Lieuche sulla vecchia via per Thiéry, su tra i pini fino alla Baisse du Grand Palier e ritorno a mezza costa sopra il selvaggio Vallon de l’Arsilane e giù oltre Clot de Marre: 9,3 km misurati sul percorso segnato, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla piazza del paese di Lieuche (880 m): circa 9,3 km misurati con 360 m di dislivello, 3 h come indica il Département. Il Département consiglia da aprile a novembre. Nella chiesa sulla piazza c’è un’Annunciazione di Louis Bréa del 1499. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla piazza del paese di Lieuche (880 m): circa 9,3 km misurati con 360 m di dislivello, 3 h come indica il Département. Il Département consiglia da aprile a novembre. Nella chiesa sulla piazza c’è un’Annunciazione di Louis Bréa del 1499.',
       terrainType: 'Vecchi sentieri, pineta e una pista agricola',
       shadeDesc: 'Ombra per circa un quarto: la pineta in salita verso la Baisse du Grand Palier; il tratto a mezza costa, le marne e la pista in discesa sono aperti.',
       terrainDesc: 'Il percorso mostra tre volti di Lieuche: un bosco a nord fresco e ombroso, un versante mediterraneo di roverelle e pini silvestri e una discesa tra terrazze coltivate e valloncelli di marna grigia. Lieuche sta su un ripiano soleggiato in una conca di montagne boscose, di fronte alle gole del Cians, alle terre rosse dei Cluots e al paese di Rigaud.',
@@ -134,7 +134,7 @@ module.exports = [
     terrainDesc: 'From the village a rough track and then the wide Chemin de Saint-Jean climb a sunny, panoramic slope to the Colline Saint-Jean, a rocky plateau above the Var where a small Roman settlement once stood. The chapel, still a yearly pilgrimage site, sits just past a small col; the way back drops down the north side past a little meadow.',
     waterDesc: NO_WATER,
     dogNotes: 'The walk starts and ends in the streets of Villars-sur-Var: keep your dog on a lead through the village.',
-    tips: 'Start at the car park on the square in Villars-sur-Var (415 m): about 5 km measured with 380 m of climb, 2 h 30 as the Département lists. The Département advises it all year; in summer go early, as the slope faces south. The page notes that the Chemins de Fer de Provence train from Nice serves Villars-sur-Var station, below the village on the D26. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the car park on the square in Villars-sur-Var (415 m): about 5 km measured with 380 m of climb, 2 h 30 as the Département lists. The Département advises it all year; in summer go early, as the slope faces south. The page notes that the Chemins de Fer de Provence train from Nice serves Villars-sur-Var station, below the village on the D26.',
     desc: 'A short loop from Villars-sur-Var up a sunny slope above the Var to the Chapelle Saint-Jean on its rocky plateau and back down the north side: 5 km as measured on the waymarked route, 2 h 30 as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Chapelle Saint-Jean»: route, figures and signposts',
@@ -152,7 +152,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Villars-sur-Var su un versante soleggiato sopra il Var fino alla Chapelle Saint-Jean sul suo pianoro roccioso, ritorno dal versante nord e l’ultimo tratto per la via dell’andata',
       desc: 'Un breve anello da Villars-sur-Var su un versante soleggiato sopra il Var fino alla Chapelle Saint-Jean sul suo pianoro roccioso e ritorno dal versante nord: 5 km misurati sul percorso segnato, 2 h 30 come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio sulla piazza di Villars-sur-Var (415 m): circa 5 km misurati con 380 m di dislivello, 2 h 30 come indica il Département. Il Département lo consiglia tutto l’anno; d’estate parti presto, perché il versante è esposto a sud. La pagina ricorda che il treno dei Chemins de Fer de Provence da Nizza ferma alla stazione di Villars-sur-Var, sotto il paese sulla D26. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dal parcheggio sulla piazza di Villars-sur-Var (415 m): circa 5 km misurati con 380 m di dislivello, 2 h 30 come indica il Département. Il Département lo consiglia tutto l’anno; d’estate parti presto, perché il versante è esposto a sud. La pagina ricorda che il treno dei Chemins de Fer de Provence da Nizza ferma alla stazione di Villars-sur-Var, sotto il paese sulla D26.',
       terrainType: 'Vie del paese, una pista ripida e ampi sentieri',
       shadeDesc: 'Ombra per circa un terzo; il Chemin de Saint-Jean attraversa un versante aperto e soleggiato esposto a sud.',
       terrainDesc: 'Dal paese una pista ripida e poi l’ampio Chemin de Saint-Jean salgono su un versante soleggiato e panoramico fino alla Colline Saint-Jean, un pianoro roccioso sopra il Var dove un tempo sorgeva un piccolo abitato romano. La cappella, ancora meta di un pellegrinaggio annuale, sta appena oltre un colletto; il ritorno scende dal versante nord lungo un piccolo prato.',
@@ -214,7 +214,7 @@ module.exports = [
     terrainDesc: 'Old farm paths climb from Libre, a hamlet on a wooded plateau of olive trees above the Roya, through vines, olive groves and pine forest to the ruins of Mairise, in the outer zone of the Mercantour national park. On the way you look both to the often snowy summits of the upper Roya and to the sea between Menton and Ventimiglia; the return passes the Moorish-looking houses of the hamlets of Cotté, Aubé and Bourgogni.',
     waterDesc: NO_WATER,
     dogNotes: 'The path starts between houses and gardens and the way back runs through the lived-in hamlets of Cotté, Aubé and Bourgogni: keep your dog on a lead there.',
-    tips: 'Start on the square of Libre by the church (480 m): about 7 km measured with 500 m of climb, 3 h as the Département lists. The Département advises it all year; in summer go early. Libre is reached by a narrow, very winding road from Piène Basse. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start on the square of Libre by the church (480 m): about 7 km measured with 500 m of climb, 3 h as the Département lists. The Département advises it all year; in summer go early. Libre is reached by a narrow, very winding road from Piène Basse.',
     desc: 'A loop from the hamlet of Libre above the Roya, up through olive groves and pines to the ruins of Mairise and back past the hamlets of Cotté, Aubé and Bourgogni, with views to the Alps and the sea: 7 km as measured on the waymarked route, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Circuit de Libre»: route, figures and signposts',
@@ -227,7 +227,7 @@ module.exports = [
     it: {
       gloss: 'un anello dalla frazione di Libre sopra la Roya, su tra uliveti e pinete fino ai ruderi di Mairise, giù per il Vallon de Mure e ritorno su una mulattiera lastricata oltre le frazioni di Cotté, Aubé e Bourgogni',
       desc: 'Un anello dalla frazione di Libre sopra la Roya, su tra uliveti e pini fino ai ruderi di Mairise e ritorno oltre le frazioni di Cotté, Aubé e Bourgogni, con vista sulle Alpi e sul mare: 7 km misurati sul percorso segnato, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla piazza di Libre vicino alla chiesa (480 m): circa 7 km misurati con 500 m di dislivello, 3 h come indica il Département. Il Département lo consiglia tutto l’anno; d’estate parti presto. Libre si raggiunge da Piène Basse per una strada stretta e molto tortuosa. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla piazza di Libre vicino alla chiesa (480 m): circa 7 km misurati con 500 m di dislivello, 3 h come indica il Département. Il Département lo consiglia tutto l’anno; d’estate parti presto. Libre si raggiunge da Piène Basse per una strada stretta e molto tortuosa.',
       terrainType: 'Vecchi sentieri agricoli, pineta e una mulattiera lastricata',
       shadeDesc: 'Ombra per circa un terzo: la pineta in salita; gli uliveti, le marne e la mulattiera in discesa sono aperti e soleggiati.',
       terrainDesc: 'Vecchi sentieri agricoli salgono da Libre, una frazione su un pianoro boscoso di ulivi sopra la Roya, tra vigne, uliveti e pinete fino ai ruderi di Mairise, nella zona esterna del parco nazionale del Mercantour. Lungo la strada vedi sia le cime spesso innevate dell’alta Roya sia il mare tra Mentone e Ventimiglia; il ritorno passa tra le case dall’aria moresca delle frazioni di Cotté, Aubé e Bourgogni.',
@@ -290,7 +290,7 @@ module.exports = [
     terrainDesc: 'Lanes climb from the village past villas and the last flower farms, where violets are still grown for bouquets, into a wide coppice of holm oaks on the Courmettes mountain, often swept by fire. Higher up, tracks lead to the wide, open Plateau de Pié Martin, and a zigzag path drops through a band of rock to the first houses.',
     waterDesc: NO_WATER,
     dogNotes: 'Part of the walk crosses the private Domaine des Courmettes, where ewes graze: keep your dog on a lead there, close the gates behind you and pass quietly, as the page asks.',
-    tips: 'Start on the central square of Tourrettes-sur-Loup: 7.5 km with 450 m of climb, 3 h as the Département lists. Park at the large free car park 500 m east of the village; a free shuttle runs to the centre. The private Domaine des Courmettes, which the walk crosses, is closed on Thursdays in the hunting season, from October to mid-January. From January to March the terraces round the village turn mauve with violets. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start on the central square of Tourrettes-sur-Loup: 7.5 km with 450 m of climb, 3 h as the Département lists. Park at the large free car park 500 m east of the village; a free shuttle runs to the centre. The private Domaine des Courmettes, which the walk crosses, is closed on Thursdays in the hunting season, from October to mid-January. From January to March the terraces round the village turn mauve with violets.',
     desc: 'A loop from Tourrettes-sur-Loup up past flower farms and through holm oaks towards the Courmettes, then down across the open Plateau de Pié Martin: 7.5 km, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Circuit de Pié Martin»: route, figures and signposts',
@@ -303,7 +303,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Tourrettes-sur-Loup su per le stradine di Saint-Martin e un sentiero nel bosco di lecci verso le Courmettes, poi giù attraverso l’aperto Plateau de Pié Martin e ritorno per le stesse stradine',
       desc: 'Un anello da Tourrettes-sur-Loup su oltre le coltivazioni di fiori e tra i lecci verso le Courmettes, poi giù attraverso l’aperto Plateau de Pié Martin: 7,5 km, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla piazza centrale di Tourrettes-sur-Loup: 7,5 km con 450 m di dislivello, 3 h come indica il Département. Parcheggia nel grande parcheggio gratuito 500 m a est del paese; una navetta gratuita porta in centro. Il Domaine des Courmettes, proprietà privata che il percorso attraversa, è chiuso il giovedì durante la stagione di caccia, da ottobre a metà gennaio. Da gennaio a marzo le terrazze intorno al paese si colorano di viola con le violette. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla piazza centrale di Tourrettes-sur-Loup: 7,5 km con 450 m di dislivello, 3 h come indica il Département. Parcheggia nel grande parcheggio gratuito 500 m a est del paese; una navetta gratuita porta in centro. Il Domaine des Courmettes, proprietà privata che il percorso attraversa, è chiuso il giovedì durante la stagione di caccia, da ottobre a metà gennaio. Da gennaio a marzo le terrazze intorno al paese si colorano di viola con le violette.',
       terrainType: 'Stradine residenziali, sentieri nel bosco e piste',
       shadeDesc: 'Meno di un terzo all’ombra: il sentiero nel bosco e il sentiero ombreggiato fino alla pista in piano; le stradine e il Plateau de Pié Martin sono aperti.',
       terrainDesc: 'Le stradine salgono dal paese tra ville e le ultime aziende floricole, dove si coltivano ancora le violette per i mazzi, fino a un ampio bosco ceduo di lecci sulla montagna delle Courmettes, spesso percorsa dal fuoco. Più in alto le piste portano all’ampio e aperto Plateau de Pié Martin, e un sentiero a tornanti scende attraverso una fascia rocciosa fino alle prime case.',
@@ -439,7 +439,7 @@ module.exports = [
     terrainDesc: 'The GR5 climbs through the sunny, still-farmed fields, orchards and gardens of Ublan to the Plateau d’Anelle, an old summer-pasture area with many larch-wood hay barns, the “butières”. Above a dry sheep-grazing zone, the path enters the cool woods of the Bois d’Anelle, with views to the frontier ridge and Mont Ténibre (3,031 m), the highest point of the upper Tinée.',
     waterDesc: NO_WATER,
     dogNotes: 'The lower part crosses the lived-in farmland of Ublan, with houses, gardens and orchards along the GR5: keep your dog on a lead there.',
-    tips: 'Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m): about 11.3 km measured with 630 m of climb, 4 h as the Département lists (allow longer at a gentle pace). The Département advises May to November. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the Collège Jean Franco in Saint-Étienne-de-Tinée (1,161 m): about 11.3 km measured with 630 m of climb, 4 h as the Département lists (allow longer at a gentle pace). The Département advises May to November.',
     desc: 'A loop from Saint-Étienne-de-Tinée up through the farmland of Ublan to the barns of the Plateau d’Anelle, through the Bois d’Anelle to the Col d’Anelle and back down the GR5: 11.3 km as measured on the waymarked route, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Circuit du bois d’Anelle»: route, figures and signposts',
@@ -452,7 +452,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Saint-Étienne-de-Tinée su per il GR5 tra le campagne di Ublan fino al Plateau d’Anelle, attraverso il Bois d’Anelle fino al Col d’Anelle e ritorno giù per il GR5',
       desc: 'Un anello da Saint-Étienne-de-Tinée su tra le campagne di Ublan fino ai fienili del Plateau d’Anelle, attraverso il Bois d’Anelle fino al Col d’Anelle e ritorno giù per il GR5: 11,3 km misurati sul percorso segnato, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal Collège Jean Franco a Saint-Étienne-de-Tinée (1.161 m): circa 11,3 km misurati con 630 m di dislivello, 4 h come indica il Département (con passo tranquillo calcola di più). Il Département consiglia da maggio a novembre. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dal Collège Jean Franco a Saint-Étienne-de-Tinée (1.161 m): circa 11,3 km misurati con 630 m di dislivello, 4 h come indica il Département (con passo tranquillo calcola di più). Il Département consiglia da maggio a novembre.',
       terrainType: 'Sentieri di montagna, piste agricole e forestali',
       shadeDesc: 'Ombra per circa un quarto: i boschi di abeti e larici del Bois d’Anelle; le campagne di Ublan e i pascoli sono aperti e soleggiati.',
       terrainDesc: 'Il GR5 sale tra i campi, i frutteti e gli orti soleggiati e ancora coltivati di Ublan fino al Plateau d’Anelle, un antico alpeggio estivo con molti fienili in legno di larice, le “butières”. Oltre una zona arida di pascolo per le pecore, il sentiero entra nei boschi freschi del Bois d’Anelle, con vista sulla cresta di confine e sul Mont Ténibre (3.031 m), la cima più alta dell’alta Tinée.',
@@ -512,7 +512,7 @@ module.exports = [
     terrainDesc: 'Paths climb from the old hamlet of Bergue Inférieur, clinging to a thin sunny slope above the gorges where the green Roya flows, through woods and past ruined barns to the Col de Tate. The way back goes round into the hidden Céva valley with its hamlets of alpine barns, not far from the Vallée des Merveilles, and returns on a traverse below the Corvo ridge, where eagles nest in the cliffs.',
     waterDesc: NO_WATER,
     dogNotes: 'This is a long, steady climb of 670 m, which the Département rates as a sporty walk: give your dog breaks in the shade of the woods.',
-    tips: 'Start in the hamlet of Bergue Inférieur (863 m), reached from Fontan up the many bends of the D42: about 7.7 km measured with 670 m of climb, 4 h as the Département lists. The Département advises April to November. The brief out-and-back from the Col de Tate to the Cime de Corvo (1,525 m) is not in the stored line. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start in the hamlet of Bergue Inférieur (863 m), reached from Fontan up the many bends of the D42: about 7.7 km measured with 670 m of climb, 4 h as the Département lists. The Département advises April to November. The brief out-and-back from the Col de Tate to the Cime de Corvo (1,525 m) is not in the stored line.',
     desc: 'A loop from the hamlet of Bergue Inférieur up through the woods to the Col de Tate below the Cime de Corvo and back through the Céva valley past the Granges d’Amatte: 7.7 km as measured on the waymarked route, 4 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Cime de Corvo»: route, figures and signposts',
@@ -525,7 +525,7 @@ module.exports = [
     it: {
       gloss: 'un anello dalla frazione di Bergue Inférieur sopra la Roya su nei boschi fino al Col de Tate sotto la Cime de Corvo, intorno al versante ovest fino alla pista della Céva e alle Granges d’Amatte e ritorno a mezza costa sotto le pareti dei Brecs',
       desc: 'Un anello dalla frazione di Bergue Inférieur su nei boschi fino al Col de Tate sotto la Cime de Corvo e ritorno per la valle della Céva oltre le Granges d’Amatte: 7,7 km misurati sul percorso segnato, 4 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dalla frazione di Bergue Inférieur (863 m), che si raggiunge da Fontan per i molti tornanti della D42: circa 7,7 km misurati con 670 m di dislivello, 4 h come indica il Département. Il Département consiglia da aprile a novembre. La breve andata e ritorno dal Col de Tate alla Cime de Corvo (1.525 m) non è nella traccia salvata. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dalla frazione di Bergue Inférieur (863 m), che si raggiunge da Fontan per i molti tornanti della D42: circa 7,7 km misurati con 670 m di dislivello, 4 h come indica il Département. Il Département consiglia da aprile a novembre. La breve andata e ritorno dal Col de Tate alla Cime de Corvo (1.525 m) non è nella traccia salvata.',
       terrainType: 'Sentieri nel bosco e di montagna, un tratto di pista',
       shadeDesc: 'Per lo più all’ombra (circa tre quarti): il bosco in salita verso il Col de Tate e per buona parte del giro; il traverso sotto i Brecs è più aperto.',
       terrainDesc: 'I sentieri salgono dalla vecchia frazione di Bergue Inférieur, aggrappata a un magro versante soleggiato sopra le gole dove scorre la verde Roya, tra boschi e fienili in rovina fino al Col de Tate. Il ritorno gira nella nascosta valle della Céva con le sue frazioni di fienili d’alpeggio, non lontano dalla Vallée des Merveilles, e rientra a mezza costa sotto la cresta del Corvo, dove le aquile nidificano nelle pareti.',
@@ -585,7 +585,7 @@ module.exports = [
     terrainDesc: 'The GR5 climbs in stony zigzags above Aspremont, a village grouped on its sunny knoll, to a viewpoint over the Var valley, then traverses old terraces to the foot of the Mont Chauve d’Aspremont (853 m). A small military road winds up through holm oaks to the summit fort among telecom masts, with an unusual view over Nice: the port, the Baie des Anges, the airport and the hills from the Estérel to the Estéron.',
     waterDesc: NO_WATER,
     dogNotes: 'The start and finish follow the Chemin de la Vallière beside the Route de Nice and cross it: keep your dog on a lead there.',
-    tips: 'Start at the Aspremont car park (500 m): 8.4 km with 460 m of climb, 3 h as the Département lists. With almost no shade, this is a walk for the cooler months or an early start. Dogs must be on a lead off forest tracks from 15 April to 30 June (national rule).',
+    tips: 'Start at the Aspremont car park (500 m): 8.4 km with 460 m of climb, 3 h as the Département lists. With almost no shade, this is a walk for the cooler months or an early start.',
     desc: 'A loop from Aspremont up the GR5 and along old terraces to the Mont Chauve d’Aspremont, with a wide view over Nice and the sea from the summit fort: 8.4 km, 3 h as the Département des Alpes-Maritimes lists.',
     sources: [
       'Département des Alpes-Maritimes, Randoxygène page «Tour du mont Chauve»: route, figures and signposts',
@@ -603,7 +603,7 @@ module.exports = [
     it: {
       gloss: 'un anello da Aspremont su per il GR5 sopra il paese e lungo vecchie terrazze fino ai piedi del Mont Chauve d’Aspremont, su per una strada militare fino al forte in cima e ritorno per un sentiero passando per la Baisse de Guigo',
       desc: 'Un anello da Aspremont su per il GR5 e lungo vecchie terrazze fino al Mont Chauve d’Aspremont, con un’ampia vista su Nizza e sul mare dal forte in cima: 8,4 km, 3 h come indica il Département des Alpes-Maritimes.',
-      tips: 'Parti dal parcheggio di Aspremont (500 m): 8,4 km con 460 m di dislivello, 3 h come indica il Département. Quasi senza ombra, è un giro per i mesi più freschi o per una partenza all’alba. Dal 15 aprile al 30 giugno i cani vanno tenuti al guinzaglio fuori dalle piste forestali (regola nazionale).',
+      tips: 'Parti dal parcheggio di Aspremont (500 m): 8,4 km con 460 m di dislivello, 3 h come indica il Département. Quasi senza ombra, è un giro per i mesi più freschi o per una partenza all’alba.',
       terrainType: 'Sentieri sassosi, vecchie terrazze e una stradina asfaltata',
       shadeDesc: 'Quasi niente ombra: terrazze aperte, macchia e qualche gruppo di lecci.',
       terrainDesc: 'Il GR5 sale a tornanti sassosi sopra Aspremont, un paese raccolto sul suo poggio soleggiato, fino a un belvedere sulla valle del Var, poi attraversa vecchie terrazze fino ai piedi del Mont Chauve d’Aspremont (853 m). Una stradina militare sale tra i lecci fino al forte in cima tra le antenne, con una vista insolita su Nizza: il porto, la Baie des Anges, l’aeroporto e le colline dall’Estérel all’Estéron.',

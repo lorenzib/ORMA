@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-planaval-bonalex",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-16T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-16",
       "licence": "ODbL"
     }
   ],

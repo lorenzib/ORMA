@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-chapy-eglise-saints-jacques-et-christophe",
+  "distanceKm": 2.8,
+  "ascentM": 165,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 596
+    },
+    {
+      "km": 0.2,
+      "elev": 613
+    },
+    {
+      "km": 0.5,
+      "elev": 618
+    },
+    {
+      "km": 0.7,
+      "elev": 641
+    },
+    {
+      "km": 0.9,
+      "elev": 636
+    },
+    {
+      "km": 1.1,
+      "elev": 684
+    },
+    {
+      "km": 1.3,
+      "elev": 718
+    },
+    {
+      "km": 1.4,
+      "elev": 734
+    },
+    {
+      "km": 1.5,
+      "elev": 724
+    },
+    {
+      "km": 1.7,
+      "elev": 692
+    },
+    {
+      "km": 1.9,
+      "elev": 642
+    },
+    {
+      "km": 2.1,
+      "elev": 653
+    },
+    {
+      "km": 2.3,
+      "elev": 619
+    },
+    {
+      "km": 2.5,
+      "elev": 617
+    },
+    {
+      "km": 2.8,
+      "elev": 600
+    }
+  ]
+}

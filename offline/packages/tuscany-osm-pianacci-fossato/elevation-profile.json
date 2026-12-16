@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-pianacci-fossato",
+  "distanceKm": 7.1,
+  "ascentM": 437,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 851
+    },
+    {
+      "km": 0.6,
+      "elev": 794
+    },
+    {
+      "km": 1.1,
+      "elev": 731
+    },
+    {
+      "km": 1.6,
+      "elev": 609
+    },
+    {
+      "km": 2.2,
+      "elev": 561
+    },
+    {
+      "km": 2.5,
+      "elev": 544
+    },
+    {
+      "km": 2.7,
+      "elev": 554
+    },
+    {
+      "km": 3.3,
+      "elev": 654
+    },
+    {
+      "km": 3.7,
+      "elev": 665
+    },
+    {
+      "km": 4.3,
+      "elev": 596
+    },
+    {
+      "km": 4.8,
+      "elev": 555
+    },
+    {
+      "km": 5.3,
+      "elev": 576
+    },
+    {
+      "km": 5.9,
+      "elev": 693
+    },
+    {
+      "km": 6.4,
+      "elev": 785
+    },
+    {
+      "km": 7,
+      "elev": 833
+    },
+    {
+      "km": 7.1,
+      "elev": 851
+    }
+  ]
+}

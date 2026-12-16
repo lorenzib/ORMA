@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-marcello-monticelli",
+  "distanceKm": 10.4,
+  "ascentM": 802,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 636
+    },
+    {
+      "km": 0.8,
+      "elev": 749
+    },
+    {
+      "km": 1.6,
+      "elev": 848
+    },
+    {
+      "km": 2.4,
+      "elev": 917
+    },
+    {
+      "km": 3.2,
+      "elev": 1071
+    },
+    {
+      "km": 4,
+      "elev": 1213
+    },
+    {
+      "km": 4.7,
+      "elev": 1364
+    },
+    {
+      "km": 5.2,
+      "elev": 1435
+    },
+    {
+      "km": 5.4,
+      "elev": 1400
+    },
+    {
+      "km": 6.2,
+      "elev": 1244
+    },
+    {
+      "km": 7,
+      "elev": 1139
+    },
+    {
+      "km": 7.8,
+      "elev": 949
+    },
+    {
+      "km": 8.6,
+      "elev": 877
+    },
+    {
+      "km": 9.4,
+      "elev": 773
+    },
+    {
+      "km": 10.2,
+      "elev": 689
+    },
+    {
+      "km": 10.4,
+      "elev": 636
+    }
+  ]
+}

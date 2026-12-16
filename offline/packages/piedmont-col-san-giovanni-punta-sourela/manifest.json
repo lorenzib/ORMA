@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-col-san-giovanni-punta-sourela",
   "name": "Punta Sourela from Col San Giovanni",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:36.769Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:36:05.449Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 451026,
+  "packageBytes": 450319,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.20323,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1811,
-    "edgeCount": 1804,
+    "nodeCount": 1796,
+    "edgeCount": 1789,
     "trailNodeCount": 321,
     "maxRejoinRouteM": 1500
   },
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Punta Sourela from Col San Giovanni routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 84004,
-      "sha256": "a294e173c27792518372d8ead2054662c97fde89001b519e8f0366dd36e68bca"
+      "bytes": 83297,
+      "sha256": "e0b8f0e5cadbcaf26c5cfdc6f17e711fda10f2fdb149744ee59c9b59d30f7284"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Punta Sourela from Col San Giovanni safety information",
       "url": "safety.json",
       "bytes": 1727,
-      "sha256": "c9993dedb41ced40b7c212a356fe263add1f93c65e330b55d1a57f5f1f9e785b"
+      "sha256": "35922c4f54f6712891d5f7f0304e7bc6e01aaf6d27c2db8ba4fcc3189330df68"
     }
   ]
 }

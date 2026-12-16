@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-maulone-di-sotto-salera",
   "name": "Salera from Maulone di sotto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:26.961Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:44:57.182Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 293171,
@@ -217,7 +217,7 @@
       "label": "Salera from Maulone di sotto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35862,
-      "sha256": "e7bf14428dbfc947f9e7e2dcf17e9c1d6140aea16bc1d2b09ed9cb976b30339e"
+      "sha256": "f3a0b409bf41384be2a9b877339dad891926986a838a370751f3a78d8830717f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Salera from Maulone di sotto safety information",
       "url": "safety.json",
       "bytes": 2351,
-      "sha256": "f587276adb493ed201485dd0fa249c7544395c62f4b461d337862d84aaf2c03f"
+      "sha256": "ada287b1eeee6a9d280718c8b30c48c0a4138ef873b55a76322eb55a706e2130"
     }
   ]
 }
