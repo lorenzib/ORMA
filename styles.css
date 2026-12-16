@@ -3980,6 +3980,11 @@ html.early-member .topnav{display:none;}
   transition:background .15s,border-color .15s;
 }
 .li-heart:hover{border-color:#9C3A25;background:#F3D9D2;}
+/* A guest has no Saved (owner, 10 Dec 2026), so a guest gets no hearts either
+   (owner, 15 Dec 2026). mobile-nav.js sets .orma-guest while nobody is signed
+   in: the Saved chip and every card's heart are hidden for that visitor. */
+html.orma-guest .li-saved-toggle,
+html.orma-guest .li-heart.save-btn{display:none!important;}
 .li-heart[aria-pressed="true"]{background:#9C3A25;border-color:#9C3A25;color:#fff;}
 .li-heart[aria-pressed="true"]:hover{background:#83301F;border-color:#83301F;}
 .li-empty{text-align:center;padding:40px 20px;color:var(--ink-soft);}

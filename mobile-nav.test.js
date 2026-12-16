@@ -784,4 +784,13 @@ describe('the dog prompt stays off pages that score nothing',()=>{
     expect(read('styles.css')).toContain('.li-nav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.12);}');
     expect(read('index.html')).toContain('<a href="./?view=explore" aria-current="page" data-i18n="topbar.tab.explore">Explore</a>');
   });
+  test('a guest gets no hearts on the Explore list; a member keeps them', () => {
+    // Owner, 15 Dec 2026: "hide the heart buttons for guests".
+    expect(mobileNav).toContain("document.documentElement.classList.toggle('orma-guest', !member);");
+    const css = read('styles.css');
+    expect(css).toContain('html.orma-guest .li-saved-toggle,');
+    expect(css).toContain('html.orma-guest .li-heart.save-btn{display:none!important;}');
+    // Nothing hides them from a member.
+    expect(css).not.toMatch(/html:not\(\.orma-guest\)[^{]*li-heart[^{]*\{display:none/);
+  });
 });

@@ -383,6 +383,11 @@
   let memberLinksState = !!authSummary();
   function syncMemberLinks(member){
     memberLinksState = !!member;
+    // Hearts are a member's too (owner, 15 Dec 2026): the stylesheet hides
+    // every Save heart while this class says nobody is signed in. A guest
+    // class, not a member one, so a stale cached copy of either file leaves
+    // the hearts showing rather than taking them from a member.
+    document.documentElement.classList.toggle('orma-guest', !member);
     const show = (el, on) => { el.style.display = on ? '' : 'none'; };
     document.querySelectorAll('footer.hp-footer').forEach(footer => {
       footer.querySelectorAll('[data-member-only]').forEach(el => show(el, member));
